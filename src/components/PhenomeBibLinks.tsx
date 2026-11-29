@@ -1,4 +1,6 @@
 import React from "react"
+import {useDoc} from "@docusaurus/plugin-content-docs/client"
+import PmStudyCitation from "./PmStudyCitation"
 
 type PhenomeBibItem = {
   href: string
@@ -23,11 +25,15 @@ type Props = {
 
 /** Phenome §3 bibliography list — opens each citation in a new tab. */
 export default function PhenomeBibLinks({items}: Props): React.JSX.Element {
+  const {frontMatter} = useDoc()
   return (
     <ul className="phenome-bib-links">
       {items.map((item) => (
         <li key={`${item.href}:${item.label}`}>
-          <a
+          {frontMatter.pm_id ? <>
+            <PmStudyCitation identifiers={[item.href]} label={item.label} />
+            {item.dataLevel && <span className="phenome-bib-data-level"> — {item.dataLevel}</span>}
+          </> : <a
             href={item.href}
             className="phenome-bib-link"
             target="_blank"
@@ -45,7 +51,7 @@ export default function PhenomeBibLinks({items}: Props): React.JSX.Element {
             {item.dataLevel ? (
               <span className="phenome-bib-data-level"> — {item.dataLevel}</span>
             ) : null}
-          </a>
+          </a>}
         </li>
       ))}
     </ul>

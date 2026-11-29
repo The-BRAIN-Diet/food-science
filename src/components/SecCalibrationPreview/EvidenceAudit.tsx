@@ -1,3 +1,4 @@
+import PmStudyCitation from "../PmStudyCitation";
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import EvidenceDisclosure from '../EvidenceGaps/Disclosure';
 import React, {useEffect, useRef} from 'react';
@@ -109,7 +110,7 @@ export default function EvidenceAudit({panelId,assessmentRecords,assessmentPmId,
           {audit.assessmentGaps?.length > 0 && <section aria-label="Assessment gaps"><h4>Assessment gaps</h4><p>These records track unfinished or unassessable appraisal, not missing scientific knowledge.</p>{audit.assessmentGaps.map((gap:any) => <EvidenceDisclosure key={gap.id} id={gap.id} label="Assessment gap" title={gap.dimensions.map((d:string)=>secFactors[d].name).join(' / ')} status={gap.status === 'pending' ? 'Pending appraisal' : gap.status === 'unassessable' ? 'Evidence Un-assessable' : 'Resolved'}>
             <p><strong>Record ID:</strong> {gap.id} · <a href={'?review=0#'+(gap.findingId || gap.interventionId).toLowerCase()}>{gap.findingId || gap.interventionId}</a></p>
             <p><strong>Reason:</strong> {gap.reason}</p>
-            <p><strong>Sources:</strong> {gap.sources.map((source:string)=><a key={source} href={source.startsWith('10.')?'https://doi.org/'+source:'/docs/papers/BRAIN-Diet-References#'+source}>{source} </a>)}</p>
+            <p><strong>Sources:</strong> {gap.sources.map((source:string)=><React.Fragment key={source}><PmStudyCitation identifiers={[source]} label={source} href={source.startsWith('10.') ? 'https://doi.org/'+source : '/docs/papers/BRAIN-Diet-References#'+source} fromAudit />{' '}</React.Fragment>)}</p>
             <ul>{gap.attempts.map((attempt:any,i:number)=><li key={i}>{attempt.date}: {attempt.action} — {attempt.outcome}</li>)}</ul>
             <p><strong>Required action:</strong> {gap.resolutionAction}</p>
             {gap.justification && <p><strong>Unassessable determination:</strong> {gap.justification}</p>}
@@ -118,12 +119,12 @@ export default function EvidenceAudit({panelId,assessmentRecords,assessmentPmId,
             <ul>{gap.history.map((h:any,i:number)=><li key={i}>{h.date}: {h.decision}</li>)}</ul>
           </EvidenceDisclosure>)}</section>}
           <p>Unknown is not zero. Inaccessible methods or uncertainty do not justify zero for Bias Protection or Precision; incomplete replication retrieval does not justify zero for Replication. {conditional ? 'Formal SEC remains Not scored until all four judgements are defensible; conditional factors are not established scores.' : 'Completed factor judgements are provisional anchor assessments, not measured quantities or human scientific review.'}</p>
-          <p>Supporting synthesis: {audit.sources.supporting.map(key => <React.Fragment key={key}><a href={key.startsWith('stage2-ref-') ? `?review=0#${key}` : `/docs/papers/BRAIN-Diet-References#${key}`}>{key}</a>{' · '}</React.Fragment>)}</p>
+          <p>Supporting synthesis: {audit.sources.supporting.map(key => <React.Fragment key={key}><PmStudyCitation identifiers={[key]} label={key} href={key.startsWith('stage2-ref-') ? `?review=0#${key}` : `/docs/papers/BRAIN-Diet-References#${key}`} fromAudit />{' · '}</React.Fragment>)}</p>
           <p>{audit.sources.contradictoryAssessment}</p>
-          <ul>{audit.sources.targetedChecks.map(source => <li key={source.doi}><a href={`https://doi.org/${source.doi}`}>{source.doi}</a> · {source.role} · {source.access}. {source.assessment}</li>)}</ul>
-          <p>Contextual evidence: {audit.sources.contextual.map(key => <React.Fragment key={key}><a href={`/docs/papers/BRAIN-Diet-References#${key}`}>{key}</a>{' · '}</React.Fragment>)}</p>
+          <ul>{audit.sources.targetedChecks.map(source => <li key={source.doi}><PmStudyCitation identifiers={[source.doi]} label={source.doi} href={`https://doi.org/${source.doi}`} fromAudit /> · {source.role} · {source.access}. {source.assessment}</li>)}</ul>
+          <p>Contextual evidence: {audit.sources.contextual.map(key => <React.Fragment key={key}><PmStudyCitation identifiers={[key]} label={key} href={`/docs/papers/BRAIN-Diet-References#${key}`} fromAudit />{' · '}</React.Fragment>)}</p>
           <ul>{audit.limitations.slice(1).map(reason => <li key={reason}>{reason}</li>)}</ul>
-          <ul>{audit.sources.retrievalLimited.map(source => <li key={source.url}><a href={source.url}>{source.doi || source.url}</a>: {source.limitation}</li>)}</ul>
+          <ul>{audit.sources.retrievalLimited.map(source => <li key={source.url}><PmStudyCitation identifiers={[source.doi, source.url]} label={source.doi || source.url} href={source.url} fromAudit />: {source.limitation}</li>)}</ul>
           <p>Assessment process: {audit.process}.</p>
           {display.humanReview && <p>Human reviewer: {display.humanReview.reviewerIdentity}. Qualifications: {display.humanReview.qualifications}. Review date: {display.humanReview.reviewDate}. Decision: {display.humanReview.outcome}. Changes: {display.humanReview.changes}.</p>}
           <p>Methodology: {audit.methodology.name}; version {audit.methodology.version || 'not recorded'}. Source: <code>{audit.methodology.source}</code></p>
@@ -134,7 +135,7 @@ export default function EvidenceAudit({panelId,assessmentRecords,assessmentPmId,
             <h4>Prior assessment version {previous.recordVersion}</h4>
             <p>{previous.proposition}{previous.rawScore === null ? ('conditional' in previous && previous.conditional ? ` Conditional estimate: ${previous.conditional.adjustedScore}/8; formal totals not calculated.` : ' Formal totals not calculated.') : ` Raw ${previous.rawScore}/8; adjusted ${previous.adjustedScore}/8.`}</p>
             <p>{previous.stoppingRationale}</p>
-            <ul>{previous.sources.retrievalLimited.map(source => <li key={source.url}><a href={source.url}>{source.doi}</a>: {source.limitation}</li>)}</ul>
+            <ul>{previous.sources.retrievalLimited.map(source => <li key={source.url}><PmStudyCitation identifiers={[source.doi, source.url]} label={source.doi || source.url} href={source.url} fromAudit />: {source.limitation}</li>)}</ul>
           </div>)}
           <p>Original discussion link: not recorded. Research dialogue is supporting history, not the authoritative assessment.</p>
         </div>

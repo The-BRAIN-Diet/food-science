@@ -292,6 +292,18 @@
   color: var(--ifm-color-primary);
 }
 
+.scientific-hypothesis > summary {
+  list-style: none;
+}
+
+.scientific-hypothesis > summary::-webkit-details-marker {
+  display: none;
+}
+
+.scientific-hypothesis[open] > summary > .brs-fm-hub-chevron {
+  transform: rotate(90deg);
+}
+
 .brs-fm-hub-title {
   flex: 1 1 auto;
   min-width: 0;
@@ -386,10 +398,6 @@
   content: "▸";
 }
 
-.brs-fm-hub-item--open .brs-fm-hub-chevron {
-  transform: rotate(90deg);
-}
-
 .brs-fm-hub-pm-list {
   list-style: disc;
   margin: 0.35rem 0 0.5rem 1.5rem;
@@ -420,7 +428,7 @@
   border-left: 2px solid var(--ifm-color-emphasis-200);
 }
 
-.brs-fm-hub-item--open .brs-fm-hub-chevron {
+:is(.brs-fm-hub-summary, .brs-fm-hub-toggle)[aria-expanded="true"] > .brs-fm-hub-chevron {
   transform: rotate(90deg);
 }
 
@@ -2145,6 +2153,11 @@ img[src*="/img/foods/"]:not(.food-page-hero) {
   font-size: 0.93rem;
 }
 
+.brain-sf-evidence {
+  margin-left: 0;
+  list-style: none;
+}
+
 .brain-sf-evidence > li,
 .brain-sf-connected > li,
 .brain-sf-dependency > li {
@@ -2298,4 +2311,16 @@ main:has(.input-substance-food-review) .row > .col:has(.input-substance-food-rev
   .pm1-dietary-influences .brs-fm-hub-panel ul {
     padding-left: 1.15rem;
   }
+}
+
+.scientific-hypothesis-lever-description {
+  display: block;
+  font-weight: normal;
+}
+
+/* Keep a wrapped PM bibliography title clickable between its lines. */
+#pm-main-content li > span[id^="pm-ref-"] + a {
+  display: inline-block;
+  max-width: calc(100% - 3em);
+  vertical-align: top;
 }

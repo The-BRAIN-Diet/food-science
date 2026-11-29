@@ -52,6 +52,9 @@ references:
   - '[FAO (2013) — Dietary Protein Quality Evaluation in Human Nutrition](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)'
   - '[Mariotti and Gardner (2019) — Dietary Protein and Amino Acids in Vegetarian Diets](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)'
   - '[Nowak et al. (1984) — Magnesium gates glutamate-activated channels in mouse central neurones](/docs/papers/BRAIN-Diet-References#nowak_magnesium_nmda_1984)'
+  - "[8] [Jakaria et al. (2019) — Taurine and its analogs in neurological disorders: Focus on therapeutic potential and molecular mechanisms](/docs/papers/BRAIN-Diet-References#md_jakaria_a_taurine_nodate)"
+  - "[9] [Jangra et al. (2024) — Emergence of taurine as a therapeutic agent for neurological disorders](/docs/papers/BRAIN-Diet-References#jangra_emergence_2024)"
+  - "[10] [El Idrissi and Trenkner (1999) — Growth Factors and Taurine Protect against Excitotoxicity by Stabilizing Calcium Homeostasis and Energy Metabolism](/docs/papers/BRAIN-Diet-References#pm_source_10_1523_jneurosci_19_21_09459_1999)"
 kc_applicability_adjudications:
   - kc_id: BRS1(KC1)
     ikc_id: BRS1(KC1)
@@ -246,8 +249,35 @@ dietary_input_assessments:
       sources:
         - docs/foods/almonds.md
         - docs/foods/pumpkin-seeds.md
+hypothesis_exec2:
+  hypothesis_id: PM11-H1
+  assessment:
+    id: sec-brs1-fm4-pm11-pm11-h1-v1
+    date: '2026-11-29'
+    factors: {D: 1, B: 1, P: 1, R: 0}
+    raw: 3
+    adjusted: 3
+    disposition: Owner approved
+    directness: >-
+      Preclinical neural calcium experiments and oral animal exposure support a partial bridge.
+      Effective human neural exposure and calcium regulation after dietary or supplemental intake remain unresolved.
+    bias_protection: >-
+      Controlled preclinical comparisons provide some protection against bias. Their models and exposures
+      limit inference to the registered human dietary proposition.
+    precision: >-
+      The primary calcium experiment reports a reduction at 15 minutes, p < 0.05, with SEM reported
+      across three separate experiments. The measured contrast supports moderate Precision while leaving
+      the magnitude and uncertainty of a human effect unresolved.
+    replication: >-
+      The cellular calcium experiment, oral mouse regional finding and rat whole-brain null address
+      different endpoints. They do not independently replicate the registered dietary proposition.
+    source:
+      href: https://www.jneurosci.org/content/jneuro/19/21/9459.full.pdf
+      label: Primary calcium-overload experiment
 scientific_hypotheses:
   - id: PM11-H1
+    what_this_means: "Taurine could help protect nerve cells when excess glutamate drives calcium too high. Whether food or supplements deliver enough taurine to the relevant sites in the human brain remains unknown."
+    presentation_input: {"label": "Taurine", "reader_description": "Taurine is a compound the body makes and also gets from foods such as fish and shellfish.", "type": "Dietary or supplemental exposure", "disposition": "Proposed protective relationship is Unestablished and unadmitted.", "lever_section": "3.1"}
     title: Taurine Availability and Excitotoxic Calcium Stress
     status: Unestablished
     proposition: >-
@@ -270,6 +300,7 @@ scientific_hypotheses:
           explanation: Establishes the injury context. Taurine was not the protective intervention in this Finding.
     evidence_sources:
       - study_id: md_jakaria_a_taurine_nodate
+        assessment: {"study":"Secondary review of experimental taurine effects.","population":"Cell and animal models covered in the review.","result":"Reviews experimental taurine effects on inhibitory signalling, glutamate-induced calcium influx and neuronal injury.","effect_magnitude":"A quantitative effect estimate is not recorded in this appraisal.","evidence_summary":"Provides preclinical context for the proposed calcium-protection mechanism.","limitations":"Secondary synthesis of cell and animal studies. Primary-study concentrations and exposure conditions require verification."}
         label: Jakaria et al. (2019)
         url: https://www.sciencedirect.com/science/article/pii/S2213231719301971
         role: contextual
@@ -280,6 +311,7 @@ scientific_hypotheses:
           Secondary synthesis of cell and animal studies. Primary-study concentrations and exposure conditions
           require verification.
       - study_id: jangra_emergence_2024
+        assessment: {"study":"Secondary review of experimental neurological actions of taurine.","population":"Preclinical evidence covered in the review.","result":"Reviews inhibitory, calcium-modulating and mitochondrial actions in experimental neurology.","effect_magnitude":"A quantitative effect estimate is not recorded in this appraisal.","evidence_summary":"Provides context for inhibitory signalling, calcium and mitochondrial mechanisms.","limitations":"Potentially overlapping preclinical literature; review citations do not establish independent replication."}
         label: Jangra et al. (2024)
         url: https://doi.org/10.4103/1673-5374.374139
         role: contextual
@@ -288,7 +320,7 @@ scientific_hypotheses:
           Potentially overlapping preclinical literature; review citations do not establish independent
           replication.
     limitations:
-      - Experimental concentrations, preparations and exposure conditions require primary-study verification.
+      - Experimental conditions — The retained primary calcium contrast is preclinical. Its exposure conditions do not establish a dietary or supplementary human dose.
       - >-
         Dietary intake, absorption and neural target-site exposure remain unresolved. Food composition
         establishes no effective neural dose.
@@ -306,6 +338,8 @@ scientific_hypotheses:
       - >-
         No dietary dose, clinical benefit, food ranking or dietary admission is established by this
         hypothesis.
+      - "Experimental model and precision — The primary preclinical calcium contrast reports a 15-minute difference, SEM and three separate experiments. The oral mouse regional result and rat whole-brain null leave effective human neural exposure unresolved."
+      - "Conditional dietary and supplementary research — A specified intake pattern or separate oral supplementation strategy could be investigated with neural exposure and calcium endpoints. Experimental concentrations and administered animal exposures establish no safe and effective human oral dose for this use."
     alternative_explanations:
       - >-
         Osmoregulation, mitochondrial effects and other cellular actions could contribute to experimental
@@ -402,6 +436,18 @@ No mapping established.
 </div>
 </div>
 
+<div class="brs-fm-hub-item" data-brs-fm-hub>
+<div class="brs-fm-hub-shell">
+<button type="button" class="brs-fm-hub-summary" aria-expanded="false">
+<span class="brs-fm-hub-chevron" aria-hidden="true"></span>
+<strong>1.1.4 Hypotheses</strong>
+</button>
+<div class="brs-fm-hub-panel" hidden>
+<ul><ScientificHypothesis leverFor="PM11-H1" sharedLever /></ul>
+</div>
+</div>
+</div>
+
 </div>
 </div>
 
@@ -476,9 +522,7 @@ Buffering capacity can sit beside inflammatory, energetic and glycaemic context.
 </div>
 
 {/* scientific-hypotheses:start */}
-### Scientific Hypotheses
-
-<ScientificHypothesis hypothesis={{"id":"PM11-H1","title":"Taurine Availability and Excitotoxic Calcium Stress","status":"Unestablished","proposition":"Greater taurine availability at neural target sites may limit glutamate-induced calcium overload and downstream cellular injury. Whether dietary or supplemental taurine produces sufficient target-site exposure to influence this process in humans remains unresolved.","proposed_direction":"Taurine availability → glutamate-induced calcium overload and excitotoxic injury","rationale":"The canonical taurine review describes preclinical inhibitory signalling, calcium regulation and mitochondrial protection. Reduced glutamate-induced calcium influx and injury in experimental neurons motivate testing this relationship within PM11.","finding_links":{"supporting":[],"contradictory_or_null":[],"contextual":[{"pm_id":"BRS1-FM4-PM11","finding_id":"PM11-F1","href":"#pm11-f1","label":"Excessive receptor stimulation can produce excitotoxic energy stress","explanation":"Establishes the injury context. Taurine was not the protective intervention in this Finding."}]},"evidence_sources":[{"study_id":"md_jakaria_a_taurine_nodate","label":"Jakaria et al. (2019)","url":"https://www.sciencedirect.com/science/article/pii/S2213231719301971","role":"contextual","proposition":"Reviews experimental taurine effects on inhibitory signalling, glutamate-induced calcium influx and neuronal injury.","limitations":"Secondary synthesis of cell and animal studies. Primary-study concentrations and exposure conditions require verification."},{"study_id":"jangra_emergence_2024","label":"Jangra et al. (2024)","url":"https://doi.org/10.4103/1673-5374.374139","role":"contextual","proposition":"Reviews inhibitory, calcium-modulating and mitochondrial actions in experimental neurology.","limitations":"Potentially overlapping preclinical literature; review citations do not establish independent replication."}],"limitations":["Experimental concentrations, preparations and exposure conditions require primary-study verification.","Dietary intake, absorption and neural target-site exposure remain unresolved. Food composition establishes no effective neural dose.","Preserve distinctions between receptor systems and models; reported GABA-A, GABA-B and glycine-receptor actions cannot be treated as one established pathway.","The canonical page reports overall null or inconsistent human cognitive findings in Cao (2025) and Moore (2026). Those endpoints do not directly test excitotoxic calcium regulation.","The adjunctive psychosis trial reported symptom findings with a null cognitive outcome. Medication context and supplemental exposure limit transfer to ordinary diet and do not establish the proposed mechanism.","PM11-F2 concerns magnesium protection and supplies no taurine-specific support.","No dietary dose, clinical benefit, food ranking or dietary admission is established by this hypothesis."],"alternative_explanations":["Osmoregulation, mitochondrial effects and other cellular actions could contribute to experimental protection.","Experimental protection may depend on exposure conditions that oral intake does not reproduce."],"required_evidence":["Verify original experimental preparations, concentrations, controls and measured calcium/injury endpoints.","Establish matched oral exposure and neural target engagement.","Test which receptor, exchanger or mitochondrial mechanism mediates any protection."],"provenance":["Author-approved hypothesis installation on 14 November 2026 from the rewritten canonical taurine page and the reviewed PM11-H1 proposal.","Human evidence qualifications are retained from the taurine page; no new scientific appraisal or dietary admission accompanies registration."],"review_date":"2026-11-14"}} />
+<ScientificHypothesis hypothesis={{"id":"PM11-H1","what_this_means":"Taurine could help protect nerve cells when excess glutamate drives calcium too high. Whether food or supplements deliver enough taurine to the relevant sites in the human brain remains unknown.","presentation_input":{"label":"Taurine","reader_description":"Taurine is a compound the body makes and also gets from foods such as fish and shellfish.","type":"Dietary or supplemental exposure","disposition":"Proposed protective relationship is Unestablished and unadmitted.","lever_section":"3.1"},"title":"Taurine Availability and Excitotoxic Calcium Stress","status":"Unestablished","proposition":"Greater taurine availability at neural target sites may limit glutamate-induced calcium overload and downstream cellular injury. Whether dietary or supplemental taurine produces sufficient target-site exposure to influence this process in humans remains unresolved.","proposed_direction":"Taurine availability → glutamate-induced calcium overload and excitotoxic injury","rationale":"The canonical taurine review describes preclinical inhibitory signalling, calcium regulation and mitochondrial protection. Reduced glutamate-induced calcium influx and injury in experimental neurons motivate testing this relationship within PM11.","finding_links":{"supporting":[],"contradictory_or_null":[],"contextual":[{"pm_id":"BRS1-FM4-PM11","finding_id":"PM11-F1","href":"#pm11-f1","label":"Excessive receptor stimulation can produce excitotoxic energy stress","explanation":"Establishes the injury context. Taurine was not the protective intervention in this Finding."}]},"evidence_sources":[{"study_id":"md_jakaria_a_taurine_nodate","assessment":{"study":"Secondary review of experimental taurine effects.","population":"Cell and animal models covered in the review.","result":"Reviews experimental taurine effects on inhibitory signalling, glutamate-induced calcium influx and neuronal injury.","effect_magnitude":"A quantitative effect estimate is not recorded in this appraisal.","evidence_summary":"Provides preclinical context for the proposed calcium-protection mechanism.","limitations":"Secondary synthesis of cell and animal studies. Primary-study concentrations and exposure conditions require verification."},"label":"Jakaria et al. (2019)","url":"https://www.sciencedirect.com/science/article/pii/S2213231719301971","role":"contextual","proposition":"Reviews experimental taurine effects on inhibitory signalling, glutamate-induced calcium influx and neuronal injury.","limitations":"Secondary synthesis of cell and animal studies. Primary-study concentrations and exposure conditions require verification."},{"study_id":"jangra_emergence_2024","assessment":{"study":"Secondary review of experimental neurological actions of taurine.","population":"Preclinical evidence covered in the review.","result":"Reviews inhibitory, calcium-modulating and mitochondrial actions in experimental neurology.","effect_magnitude":"A quantitative effect estimate is not recorded in this appraisal.","evidence_summary":"Provides context for inhibitory signalling, calcium and mitochondrial mechanisms.","limitations":"Potentially overlapping preclinical literature; review citations do not establish independent replication."},"label":"Jangra et al. (2024)","url":"https://doi.org/10.4103/1673-5374.374139","role":"contextual","proposition":"Reviews inhibitory, calcium-modulating and mitochondrial actions in experimental neurology.","limitations":"Potentially overlapping preclinical literature; review citations do not establish independent replication."}],"limitations":["Experimental conditions — The retained primary calcium contrast is preclinical. Its exposure conditions do not establish a dietary or supplementary human dose.","Dietary intake, absorption and neural target-site exposure remain unresolved. Food composition establishes no effective neural dose.","Preserve distinctions between receptor systems and models; reported GABA-A, GABA-B and glycine-receptor actions cannot be treated as one established pathway.","The canonical page reports overall null or inconsistent human cognitive findings in Cao (2025) and Moore (2026). Those endpoints do not directly test excitotoxic calcium regulation.","The adjunctive psychosis trial reported symptom findings with a null cognitive outcome. Medication context and supplemental exposure limit transfer to ordinary diet and do not establish the proposed mechanism.","PM11-F2 concerns magnesium protection and supplies no taurine-specific support.","No dietary dose, clinical benefit, food ranking or dietary admission is established by this hypothesis.","Experimental model and precision — The primary preclinical calcium contrast reports a 15-minute difference, SEM and three separate experiments. The oral mouse regional result and rat whole-brain null leave effective human neural exposure unresolved.","Conditional dietary and supplementary research — A specified intake pattern or separate oral supplementation strategy could be investigated with neural exposure and calcium endpoints. Experimental concentrations and administered animal exposures establish no safe and effective human oral dose for this use."],"alternative_explanations":["Osmoregulation, mitochondrial effects and other cellular actions could contribute to experimental protection.","Experimental protection may depend on exposure conditions that oral intake does not reproduce."],"required_evidence":["Verify original experimental preparations, concentrations, controls and measured calcium/injury endpoints.","Establish matched oral exposure and neural target engagement.","Test which receptor, exchanger or mitochondrial mechanism mediates any protection."],"provenance":["Author-approved hypothesis installation on 14 November 2026 from the rewritten canonical taurine page and the reviewed PM11-H1 proposal.","Human evidence qualifications are retained from the taurine page; no new scientific appraisal or dietary admission accompanies registration."],"review_date":"2026-11-14"}} />
 
 {/* scientific-hypotheses:end */}
 
@@ -600,4 +644,7 @@ Each Phenome relationship has <strong>two independent ratings</strong>. They are
 - <span id="pm-ref-5">[5]</span> [FAO (2013) — Dietary Protein Quality Evaluation in Human Nutrition](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 - <span id="pm-ref-6">[6]</span> [Mariotti and Gardner (2019) — Dietary Protein and Amino Acids in Vegetarian Diets](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
 - <span id="pm-ref-7">[7]</span> [Nowak et al. (1984) — Magnesium gates glutamate-activated channels in mouse central neurones](/docs/papers/BRAIN-Diet-References#nowak_magnesium_nmda_1984)
+- <span id="pm-ref-8">[8]</span> [Jakaria et al. (2019) — Taurine and its analogs in neurological disorders: Focus on therapeutic potential and molecular mechanisms](/docs/papers/BRAIN-Diet-References#md_jakaria_a_taurine_nodate)
+- <span id="pm-ref-9">[9]</span> [Jangra et al. (2024) — Emergence of taurine as a therapeutic agent for neurological disorders](/docs/papers/BRAIN-Diet-References#jangra_emergence_2024)
+- <span id="pm-ref-10">[10]</span> [El Idrissi and Trenkner (1999) — Growth Factors and Taurine Protect against Excitotoxicity by Stabilizing Calcium Homeostasis and Energy Metabolism](/docs/papers/BRAIN-Diet-References#pm_source_10_1523_jneurosci_19_21_09459_1999)
 

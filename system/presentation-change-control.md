@@ -88,3 +88,7 @@ Author requested moving constituent weights out of Biological effect into the su
 ### Compact Neuroeshot disclosures — owner approved
 
 15 November 2026: shorten the matrix for paper use and split its ten rows between native details/summary dropdowns titled `1. Significant BRS Contributions` (DHA, EPA, B12) and `2. Insignificant BRS Contributions` (the other seven). Both retain the six approved columns, quantities, contribution distinctions, all evidence URLs and key limitations. A visible qualification makes clear that significant concerns nutritional supply, not demonstrated/statistically significant BRS effects, and insignificant includes unestablished exposure rather than proving biological irrelevance. Capsaicin remains sensory, PM-unassigned. Recipe-only presentation; no component/schema engine, scientific record or ranking changes.
+
+## Resistant-starch Hypothesis — owner approved 29 November 2026
+
+The canonical BRS5–FM1–PM1 / PM1-H1 disclosure sits in Section 4 before Scientific Findings with its sources, methodological limitations and SEC assessment. The existing Resistant starch input appears once under Key Constraints in the standard dietary-input renderer. Keep the existing ID, Unestablished status and Type B non-admission. The corrected rendering is pending owner visual review.

@@ -27,7 +27,6 @@ for(const s of Object.values(sources)){
 fs.writeFileSync('static/bibtex/BRAIN-diet.bib',bib);
 fs.writeFileSync(dir+'/sources.json',JSON.stringify(sources,null,2)+'\n');
 const result=[],newInputs=[],newPractices=[],newParticipants=[],changes=[];
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 function addRef(d,s){const ref='['+s.label+' — '+s.title.replaceAll('[','(').replaceAll(']',')')+'](/docs/papers/BRAIN-Diet-References#'+s.citation_key+')';if(!(d.references||[]).some(r=>JSON.stringify(r).includes(s.citation_key)))(d.references??=[]).push(ref);}
 function finding(d,ids,label,statement,limitation){
  const prefix=d.pm_id.match(/PM\d+/)[0];const n=Math.max(0,...(d.scientific_findings||[]).map(f=>Number(f.id.match(/-F(\d+)$/)?.[1]||0)))+1;
@@ -111,8 +110,6 @@ for(const p of plan){
   if(p.pm_id.startsWith('BRS4')){const projection=renderPmPhenomeSectionBody(d.phenome_relationships||[],{sectionNum:7,findingData:d});if(!body.includes(projection)){const start=b.content.indexOf('## 7. Phenome Connections'),end=b.content.search(/^## 8\. References/m),old=b.content.slice(start,end);assert.ok(body.includes(old));const archive='\n\n{/* preserved-phenome-prose:start */}\n<details>\n<summary>Historical Phenome narrative, retained without new validation</summary>\n\n'+old.replace(/^## 7\. Phenome Connections\s*/, '')+'\n</details>\n{/* preserved-phenome-prose:end */}\n\n';body=body.replace(old,projection+archive);}}
  }
  const newI=newInputs.slice(ni),newP=newPractices.slice(np),newB=newParticipants.slice(nb);
- const disclosure='\n\n'+marker+'\n<details><summary>Stage 2A/2B dietary-target assessment — 23 October 2026</summary>\n\n**'+esc(p.disposition)+'.** '+esc(p.operation)+'\n\n'+esc(p.decision)+'\n\n'+(p.pm_id.startsWith('BRS4')?'**Historical-content boundary:** The inherited food/cofactor lists and Phenome interpretations remain preserved research records; this bounded update does not newly validate their generic dietary or brain-effect claims.\n\n':'')+(p.pm_id==='BRS1-FM1-PM1'?'**Assessment update:** Earlier no-selected-SOP wording records the prior assessment; the qualified texture protocol added in this update is now independently assessed.\n\n':'')+'**New implementation:** '+newI.length+' dietary-input admissions ('+newI.filter(x=>x.prior_status==='unset-candidate').length+' completed Unset candidates), '+newP.length+' practices, '+newB.length+' biochemical participants, '+addedFindings.length+' unscored Findings. Existing accepted inputs, source assessments, mission, KCs, Phenome relationships and scores are retained.\n\n**Source-to-claim boundary:** '+p.sources.map(u=>/^https?:/.test(u)?'[Assessment source]('+u+')':'Existing source assessment in this PM').join('; ')+'. '+esc(p.stopping_rationale)+'\n\n</details>\n{/* /deferred-stage2ab-2026-10-23 */}\n\n';
- const ref=body.search(/^##\s+(?:\d+\.\s+)?References\s*$/m);assert.ok(ref>=0);body=body.slice(0,ref)+disclosure+body.slice(ref);
  body=body.replaceAll('<details><summary>','<details>\n<summary>');
  // Only newly introduced same-line wrappers use this spelling; the baseline uses multiline wrappers.
  body=body.replace(/<div class="brs-fm-hub-item" data-brs-fm-hub><div[^\n]*/g,m=>m.replaceAll('><','>\n<')).replaceAll('</div></div></div>','</div>\n</div>\n</div>');
