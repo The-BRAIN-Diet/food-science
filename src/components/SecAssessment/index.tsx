@@ -1,3 +1,4 @@
+import PmStudyCitation from "../PmStudyCitation";
 import {findingOnMainPage} from '../../lib/scientificFindingPresentation.mjs';
 import {scientificPrincipleIds,scientificPrinciples,scientificPrincipleErrors} from '../../lib/scientificPrinciples.mjs';
 import React from 'react';
@@ -46,7 +47,7 @@ export function CanonicalSecAudit({findings,pmId,page,panelId,frontMatter}:{find
       <h4>{p.title}</h4>
       <p><strong>Biochemical proposition:</strong> {p.proposition}</p>
       <p><strong>Mechanism/pathway:</strong> {p.mechanism}</p>
-      <ul>{p.sources.map((source:any)=><li key={source.href}><a href={source.href}>{source.label}</a>{source.version && ` · ${source.version}`}{source.accessed && ` · Accessed ${source.accessed}`}</li>)}</ul>
+      <ul>{p.sources.map((source:any)=><li key={source.href}><PmStudyCitation identifiers={[source.citation_key, source.href]} label={source.label} href={source.href} fromAudit />{source.version && ` · ${source.version}`}{source.accessed && ` · Accessed ${source.accessed}`}</li>)}</ul>
       <p><strong>Scope limitations:</strong> {p.scope_limitations}</p>
       <p><strong>Classification:</strong> {p.classification_rationale}</p>
       <p>{p.original_finding_id && <><strong>Original identity:</strong> <a href={principleIds.includes(p.original_finding_id) ? `#${p.original_finding_id.toLowerCase()}` : `?review=0#${p.original_finding_id.toLowerCase()}`}>{p.original_finding_id}</a> · </>}Reviewed {p.reviewed_on}</p>

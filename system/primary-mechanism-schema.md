@@ -1462,7 +1462,7 @@ Food disclosures apply equally to canonical §3.1.1–3.1.3 and their prominent 
 
 ### Optional Scientific Hypotheses — controlled pilot
 
-Where explicitly authored, an unnumbered **Scientific Hypotheses** subsection sits immediately before Scientific Findings, outside the mechanism narrative dropdown. It renders only when `scientific_hypotheses` records exist. See [Scientific Hypotheses schema](scientific-hypotheses-schema.md). Preserve §4.1/legacy §5.1 Finding IDs, anchors, counts and all scoring rules. Hypothesis status, including Supported, does not itself admit a mechanism relationship or dietary input. No repository-wide migration is implied.
+Where explicitly authored, Hypothesis dropdowns sit directly below the detailed mechanism explanation and above Scientific Findings. See [Scientific Hypotheses schema](scientific-hypotheses-schema.md). Preserve §4.1/legacy §5.1 Finding IDs, anchors, counts and all scoring rules. Hypothesis status, including Supported, does not itself admit a mechanism relationship or dietary input. The approved BRS5–FM1–PM1 reference retains the scientific record in Section 4 and one existing Resistant starch entry under Key Constraints, as described in [Stage 2B](dietary-input-traceability-contract.md#approved-hypothesis-presentation-and-nutritional-optimisation). Apply the shared Section 4 dropdown format to all Hypotheses. Separate contextual lever placement follows its existing approval process.
 
 ## Intervention presentation: practice before appraisal (2 November 2026)
 

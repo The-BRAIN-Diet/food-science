@@ -31,7 +31,7 @@ function renderEvidenceLinks(refs: EvidenceReference[]): string {
 
 function buildDescriptionHtml(d: DietaryLeverDisclosure): string {
   const description = String(d.readerDescription || "").trim();
-  if (!description) return "";
+  if (!description || description === d.biologicalRole.trim()) return "";
   return `<div class="brs-dietary-lever-description"><p>${escapeHtml(description)}</p></div>`;
 }
 
@@ -48,7 +48,30 @@ function renderInputValue(d: DietaryLeverDisclosure): string {
   return `<a class="brs-dietary-lever-input-link" href="${escapeHtml(d.inputHref)}">${label}</a>`;
 }
 
-function buildDetailHtml(d: DietaryLeverDisclosure): string {
+type LinkedHypothesis = {
+  input_atom_id: string;
+  hypothesis_id: string;
+  assessment: {id: string};
+  upstream_sec_finding_id?: string;
+};
+
+type HypothesisLever = LinkedHypothesis & {status: string; disposition?: string};
+type HypothesisPresentation = {
+  id: string;
+  status: string;
+  proposition: string;
+  limitations: string[];
+  presentation_limitation?: string;
+  presentation_input?: {label: string; type: string; reader_description?: string; disposition: string};
+};
+
+function buildDetailHtml(d: DietaryLeverDisclosure, hypothesis?: HypothesisLever, upstreamAuditHref?: string): string {
+  const hypothesisLinks = hypothesis
+    ? ` · <a href="#${escapeHtml(hypothesis.hypothesis_id.toLowerCase())}">Hypothesis-${escapeHtml(hypothesis.hypothesis_id.split("-H")[1])} (${escapeHtml(hypothesis.status)})</a> · <a href="#${escapeHtml(hypothesis.assessment.id)}">Hypothesis SEC assessment</a>`
+    : "";
+  const upstreamLink = upstreamAuditHref
+    ? ` · <a href="${escapeHtml(upstreamAuditHref)}">Resistant starch resource provision — scoped SEC</a>`
+    : "";
   const limitation = d.evidenceLimitation
     ? `<p class="brs-dietary-lever-detail-limit"><span class="brs-dietary-lever-detail-k">Limitation</span> = ${escapeHtml(d.evidenceLimitation)}</p>`
     : "";
@@ -60,9 +83,9 @@ function buildDetailHtml(d: DietaryLeverDisclosure): string {
       <p><span class="brs-dietary-lever-detail-k">Input</span> = ${renderInputValue(d)}</p>
       <p><span class="brs-dietary-lever-detail-k">Input type</span> = ${escapeHtml(d.inputType)}</p>
       <p><span class="brs-dietary-lever-detail-k">Biological role</span> = ${renderInlineMarkdownLinks(d.biologicalRole)}</p>
-      <p class="brs-dietary-lever-detail-evidence"><span class="brs-dietary-lever-detail-k">Evidence source</span> = ${renderEvidenceLinks(d.evidenceReferences)}</p>
+      <p class="brs-dietary-lever-detail-evidence"><span class="brs-dietary-lever-detail-k">Evidence source</span> = ${hypothesis?.disposition ? hypothesisLinks.replace(/^ · /, "") : renderEvidenceLinks(d.evidenceReferences) + upstreamLink + hypothesisLinks}</p>
       ${limitation}
-      ${d.dietaryInput !== undefined ? `<p><span class="brs-dietary-lever-detail-k">Dietary input</span> = ${d.dietaryInput === true ? "Yes" : d.dietaryInput === false ? "No" : "Unset — clarification required"}${d.dietaryInputNote ? `<br />${escapeHtml(d.dietaryInputNote)}` : ""}</p>` : ""}
+      ${hypothesis?.disposition ? `<p><span class="brs-dietary-lever-detail-k">Dietary input</span> = ${escapeHtml(hypothesis.disposition)}</p>` : d.dietaryInput !== undefined ? `<p><span class="brs-dietary-lever-detail-k">Dietary input</span> = ${d.dietaryInput === true ? "Yes" : d.dietaryInput === false ? "No" : "Unset — clarification required"}${d.dietaryInputNote ? `<br />${escapeHtml(d.dietaryInputNote)}` : ""}</p>` : ""}
       ${buildResearchLinkHtml(d)}
     </div>
   `.trim();
@@ -152,7 +175,7 @@ function setDisclosureOpen(
   if (!open) item.dataset.brsDietaryLeverPinned = "false";
 }
 
-function enhanceListItem(li: HTMLLIElement, disclosure: DietaryLeverDisclosure, root: HTMLElement) {
+function enhanceListItem(li: HTMLLIElement, disclosure: DietaryLeverDisclosure, root: HTMLElement, hypothesis?: HypothesisLever, upstreamAuditHref?: string) {
   if (li.dataset.brsDietaryLeverInit === "true") return;
   const parsed = parseLeverBullet(li.textContent || "");
   if (!parsed) return;
@@ -166,16 +189,17 @@ function enhanceListItem(li: HTMLLIElement, disclosure: DietaryLeverDisclosure, 
   trigger.setAttribute("aria-expanded", "false");
   trigger.setAttribute("aria-haspopup", "dialog");
   trigger.title = "View input evidence";
-  trigger.textContent = parsed.label;
+  const label = hypothesis ? `Hypothesis ${hypothesis.hypothesis_id.split("-H")[1]} - ${parsed.label}` : parsed.label;
+  trigger.textContent = label;
 
   const titleLink = disclosure.titleHref ? document.createElement("a") : null;
   if (titleLink) {
     titleLink.href = disclosure.titleHref!;
-    titleLink.textContent = parsed.label;
+    titleLink.textContent = label;
     titleLink.className = "brs-kc-title-link";
     titleLink.addEventListener("click", (event) => event.stopPropagation());
     trigger.textContent = "▸";
-    trigger.setAttribute("aria-label", `Expand ${parsed.label}`);
+    trigger.setAttribute("aria-label", `Expand ${label}`);
   }
 
   const originLink = disclosure.originTag ? document.createElement("a") : null;
@@ -218,7 +242,15 @@ function enhanceListItem(li: HTMLLIElement, disclosure: DietaryLeverDisclosure, 
   detail.setAttribute("role", "dialog");
   detail.setAttribute("aria-modal", "false");
   detail.setAttribute("aria-label", `${disclosure.title} — input evidence`);
-  detail.innerHTML = buildDetailHtml(disclosure);
+  detail.innerHTML = buildDetailHtml(disclosure, hypothesis, upstreamAuditHref);
+  if (hypothesis) {
+    detail.addEventListener("click", (event) => {
+      const link = (event.target as HTMLElement).closest("a");
+      if (link?.hash !== "#" + hypothesis.assessment.id && link?.hash !== "#" + hypothesis.hypothesis_id.toLowerCase()) return;
+      const target = document.getElementById(hypothesis.hypothesis_id.toLowerCase());
+      if (target instanceof HTMLDetailsElement) target.open = true;
+    });
+  }
 
   // A linked label becomes the enhanced row, so keep its fragment on the row.
   const labelAnchor = li.querySelector<HTMLElement>(":scope > span[id]:only-child");
@@ -236,7 +268,7 @@ function enhanceListItem(li: HTMLLIElement, disclosure: DietaryLeverDisclosure, 
 
   // Dietary summaries must be readable without opening the evidence dialog.
   // Both placements consume the same reviewed presentation; do not duplicate it.
-  if (/^3\.1\.[123]$/.test(disclosure.presentationSection || "")) {
+  if (li.dataset.hypothesisLever || /^3\.1\.[123]$/.test(disclosure.presentationSection || "")) {
     const description = detail.querySelector<HTMLElement>(
       ".brs-dietary-lever-description",
     );
@@ -368,6 +400,13 @@ export default function PmDietaryLeverEnhancer({ frontMatter }: Props): React.Re
   const canonicalPmUrl = new URL(metadata.permalink, siteConfig.url).href;
   useEffect(() => {
     const map = buildDietaryLeverDisclosureMap(frontMatter);
+    const hypothesisRef = frontMatter.hypothesis_exec2 as LinkedHypothesis | undefined;
+    const hypotheses = frontMatter.scientific_hypotheses as HypothesisPresentation[] | undefined;
+    const status = hypotheses?.find((row) => row.id === hypothesisRef?.hypothesis_id)?.status;
+    const findings = frontMatter.scientific_findings as {id: string; sec_assessment_ref?: {id: string; version: number}}[] | undefined;
+    const upstreamAssessment = findings?.find((row) => row.id === hypothesisRef?.upstream_sec_finding_id)?.sec_assessment_ref;
+    const upstreamAuditHref = upstreamAssessment ? `?review=1#sec-${upstreamAssessment.id}-v${upstreamAssessment.version}` : undefined;
+    const hypothesis = hypothesisRef && status ? {...hypothesisRef, status} : undefined;
     for (const disclosure of map.values()) {
       if (disclosure.titleHref) {
         disclosure.titleHref = new URL(disclosure.titleHref, canonicalPmUrl).href;
@@ -388,8 +427,6 @@ export default function PmDietaryLeverEnhancer({ frontMatter }: Props): React.Re
         indicator.href = new URL(indicator.href, canonicalPmUrl).href;
       }
     }
-    if (!map.size) return;
-
     const root = document.querySelector<HTMLElement>(".theme-doc-markdown, .markdown");
     if (!root) return;
 
@@ -433,6 +470,21 @@ export default function PmDietaryLeverEnhancer({ frontMatter }: Props): React.Re
 
     root.querySelectorAll("li").forEach((li) => {
       if (!(li instanceof HTMLLIElement)) return;
+      if (li.dataset.hypothesisLever) {
+        const row = hypotheses?.find((entry) => entry.id === li.dataset.hypothesisLever);
+        const input = row?.presentation_input;
+        if (input && row && hypothesis?.hypothesis_id === row.id) {
+          enhanceListItem(li, {
+            title: input.label,
+            inputType: input.type,
+            readerDescription: input.reader_description,
+            biologicalRole: row.proposition,
+            evidenceLimitation: row.presentation_limitation ?? row.limitations[0],
+            evidenceReferences: [],
+          }, root, {...hypothesis, disposition: input.disposition});
+        }
+        return;
+      }
       const parsed = li.dataset.pmInputLabel
         ? { label: li.dataset.pmInputLabel, foods: li.dataset.pmInputFoods || "" }
         : parseLeverBullet(li.textContent || "");
@@ -445,7 +497,8 @@ export default function PmDietaryLeverEnhancer({ frontMatter }: Props): React.Re
         li.dataset.pmInputLabel = parsed.label;
         li.dataset.pmInputFoods = parsed.foods || "";
         li.dataset.pmInputSection = section;
-        enhanceListItem(li, disclosure, root);
+        enhanceListItem(li, disclosure, root, undefined,
+          hypothesisRef?.input_atom_id === disclosure.atomId ? upstreamAuditHref : undefined);
         attachInputFoodDisclosure(li, inputFoodData, String(frontMatter.pm_id || ""), parsed.label, section);
       }
     });

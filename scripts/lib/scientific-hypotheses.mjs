@@ -2,7 +2,7 @@
 import fs from 'node:fs';import path from 'node:path';import matter from 'gray-matter';
 export const HYPOTHESIS_STATUSES=['Unestablished','Under Review','Supported','Rejected'];
 export const HYPOTHESES_START='{/* scientific-hypotheses:start */}',HYPOTHESES_END='{/* scientific-hypotheses:end */}';
-export function renderScientificHypotheses(data){const rows=data.scientific_hypotheses||[];if(!rows.length)return '';return [HYPOTHESES_START,'### Scientific Hypotheses','',...rows.flatMap(h=>[`<ScientificHypothesis hypothesis={${JSON.stringify(h).replaceAll('<','\\u003c')}} />`,'']),HYPOTHESES_END].join('\n');}
+export function renderScientificHypotheses(data){const rows=data.scientific_hypotheses||[];if(!rows.length)return '';return [HYPOTHESES_START,...rows.flatMap(h=>[`<ScientificHypothesis hypothesis={${JSON.stringify(h).replaceAll('<','\\u003c')}} />`,'']),HYPOTHESES_END].join('\n');}
 export function hypothesisOnlyRelationshipHrefs(data){return new Set((data.scientific_hypotheses||[]).map(h=>h.historical_relationship?.href).filter(Boolean));}
 export function hypothesisExcludesRelationship(data,href){return hypothesisOnlyRelationshipHrefs(data).has(String(href).split('#')[0]);}
 function pmRegistry(root){const dir=path.join(root,'docs/biological-targets');if(!fs.existsSync(dir))return new Map();const result=new Map();for(const name of fs.readdirSync(dir,{recursive:true}).filter(n=>/\.mdx?$/.test(n))){const file=path.join(dir,name);if(!fs.statSync(file).isFile())continue;const d=matter(fs.readFileSync(file,'utf8')).data;if(d.pm_id)result.set(d.pm_id,d);}return result;}
@@ -31,6 +31,12 @@ export function validateScientificHypotheses(data,issues=[],{content='',root=pro
   if((data.dietary_input_traceability||[]).some(a=>a.atom_id===h.id)||(data.dietary_lever_atoms||[]).some(a=>a.atom_id===h.id)||(data.scientific_findings||[]).some(f=>f.id===h.id))add('category_leak',`${h.id}: hypothesis cannot itself become a dietary atom or Finding`);
  }
  const block=renderScientificHypotheses(data);if(!content.includes(block))add('stale_presentation','Hypothesis presentation must match structured records');
- const expectedEnd=content.indexOf(HYPOTHESES_END),finding=content.search(/^### [45]\.1 Scientific Findings\s*$/m);if(expectedEnd<0||finding<expectedEnd||content.slice(expectedEnd+HYPOTHESES_END.length,finding).trim())add('placement','Hypotheses must immediately precede Scientific Findings');
+ const expectedEnd=content.indexOf(HYPOTHESES_END),finding=content.search(/^### [45]\.1 Scientific Findings\s*$/m);const exec2=data.hypothesis_exec2;
+ if(exec2){
+  const assessment=exec2.assessment;
+  if(content.includes('<ScientificHypothesis lever '))add('placement','Render the canonical Hypothesis in Section 4 only');
+  if(rows.length!==1||rows[0].id!==exec2.hypothesis_id||rows[0].status!=='Unestablished'||!assessment?.id||!assessment.precision?.trim()||(data.pm_id==='BRS5-FM1-PM1'&&!/clustering/.test(rows[0].limitations?.join(' ')||'')))add('assessment','EXEC 2 requires the matching Unestablished hypothesis and a traceable assessment');
+ }
+ if(expectedEnd<0||finding<expectedEnd||content.slice(expectedEnd+HYPOTHESES_END.length,finding).trim())add('placement','Hypotheses must immediately precede Scientific Findings');
  return issues;
 }

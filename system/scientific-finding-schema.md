@@ -565,6 +565,10 @@ scientific_findings:
       - >-
 ```
 
+### Stage 2A standard for individual study evidence
+
+For each study in Evidence Considered, record the study design or experiment, population or model, result, effect or magnitude, evidence summary, and limitations. Separate the observed result from the numerical estimate and from its relevance to the assessed proposition. Use the reviewed study record to report the estimate, units, comparator and uncertainty where available. Say which details are unavailable or inapplicable when the record does not support them. Preserve citation identity and evidence provenance in the structured record for traceability. Apply the same six fields to Hypothesis evidence. Stage 2B renders these fields using the [canonical SF5 evidence disclosure](dietary-input-traceability-contract.md#stage-2b-presentation-of-individual-study-evidence).
+
 ## Rules enforced by `validateScientificFindings`
 
 - Finding ids are unique and match `PMn-Fm` (headline) or `PMn-ICk` (interpretive constraint).
@@ -697,6 +701,48 @@ Future Stage 2A/2B runs must preserve six atoms, evidence provenance, conversion
 ## SEC assessment completeness — 2 November 2026
 
 Stage 2A must follow [Assessment completeness](sec-assessments/README.md#assessment-completeness--approved-extension-2-november-2026). Classify scientific propositions separately from appraisal tasks. Track pending or unassessable SEC dimensions with Assessment gaps in the existing versioned assessment; never manufacture a scientific Evidence Gap or numerical zero from missing appraisal. Report eligible/completed/pending/unassessable/missing-status Findings, dimension coverage, and scientific Evidence Gap linkage/review status separately. Run `scripts/check-sec-completeness.mjs --pm <id> --check` and the `--require-appraised` gate before declaring the run scientifically appraised. Preserve old SEC versions and Evidence Gaps; resolution of an Assessment gap triggers dimension reassessment, not automatic closure of a scientific Evidence Gap. Public labels are Evidence Gap, Assessment gap, Pending appraisal and Evidence Un-assessable; do not introduce gap acronyms.
+
+### Approved Hypothesis appraisal and nutritional optimisation
+
+Every active Scientific Finding must make a distinct and material contribution to the PM mission, intervention assessment, implementation requirements, or a significant regulatory dependency, in accordance with Scientific Sufficiency and Proportionality.
+
+Check PM relevance and intervention scope first. Retain biological propositions without a defined intervention as research context. Stop when the retained evidence supports eligibility, ineligibility, a material Assessment Gap, or a scope disposition.
+
+Register each Hypothesis by receiving PM and stable PM-local Hypothesis ID. State the exact proposition, experimental contrasts and measured endpoints, and identify which steps are inferred. Distinguish sources supporting the proposition, contradictory or null evidence, and context. Record the evidence basis and judgement for each D/B/P/R factor against the existing rubric.
+
+Appraise Precision on the contrasts actually measured. Record the analysed units, effect estimate and uncertainty where available. Use Directness for experimental or translational bridges. Incomplete reporting is a limitation. Retain an Assessment Gap when missing information prevents a factor judgement, and explain why the missing information is material. An unassigned factor is neither numerical zero nor a completed assessment.
+
+Record raw total, applicable adjustment and adjusted total once all factors are assigned. Assess eligibility against the existing gate. Record eligibility, scientific status and established admission as independent decisions. A qualifying Hypothesis may remain Unestablished. Hand off the stable identifier, precise wording, source links, assessment reference, status and evidence limitations to Stage 2B.
+
+Treat the dietary pattern as the principal unit of nutritional optimisation. Assess four distinct propositions where relevant. For the substance, identify the biological operation it participates in or may regulate. For the dietary relationship, ask whether dietary exposure can contribute to that operation. For a constituent dietary pattern, ask whether coordinated food selection, frequency and repeated exposure could support the contribution. For a System Optimisation Practice (SOP), ask whether delivery, preparation, timing, combinations, bioavailability or supplementary provision could optimise it.
+
+Recognise a scientifically credible contribution without requiring a single food, meal or substance to produce an independent therapeutic effect. Experimental biological activity alone is insufficient evidence of dietary contribution. Appraise the precise substance–mechanism or intervention–mechanism proposition against the existing SEC rubric. Consider biological conservation, measured effects, achievable exposure, target engagement and delivery context. Cellular and animal studies may support Hypothesis eligibility when a defensible translational bridge exists. Direct human intervention evidence is not an absolute requirement for Hypothesis eligibility or established admission when evidence of biological conservation and converging experimental and translational evidence satisfy the applicable requirements. Assess conservation of the mechanism separately from achievable exposure and target engagement. A conserved mechanism does not by itself establish exposure or engagement.
+
+Distinguish a biological effect from contribution at ordinary dietary exposure, under a defined targeted or repeated dietary pattern, or through a specified supplementary exposure. A lower ordinary exposure than that used experimentally warrants assessment of fit, rather than automatic exclusion. A potential optimisation strategy does not itself establish a defensible translational bridge. Assign D0 when the reviewed evidence does not support a defensible bridge. Retain an Assessment Gap when material information needed to judge the bridge is unavailable. Assign D1 when a defensible bridge exists and material experimental or translational inference remains. Preserve conditional research opportunities independently of the eligibility decision. Appraise materially different exposure strategies independently under the existing rubric, ceilings and gates.
+
+A substance Hypothesis may motivate investigation of food selection and combinations, frequency, duration, preparation, bioavailability, supplementary provision alongside diet, or personalisation based on genetic, metabolic or other relevant biological characteristics. Record these as conditional research opportunities. An SOP Hypothesis requires independent support for its specified intervention and must satisfy the existing eligibility gate. A substance Hypothesis creates no automatic SOP Hypothesis.
+
+**Worked examples — Precision and complementary evidence.** See the [resistant-starch Precision calibration](sec-assessments/README.md#worked-example-moderate-precision-with-incomplete-experimental-unit-reporting). For plant-substrate variety and taurine, distinct animal, cellular or human studies support different steps. A defensible but incomplete bridge supports D1 while the absence of independent confirmation of the registered proposition supports R0.
+
+**Worked example — Genistein and FAAH.** Assay-bounded inhibition and a mouse neural anandamide response after intraperitoneal dosing support the biological relationship. Ordinary and repeated soy-food exposure and purified oral genistein have separate human plasma data. These do not establish relevant neural exposure or FAAH-linked engagement for the registered ordinary-food claim. Retain D0 on current evidence. A targeted dietary pattern or oral supplement is a conditional research opportunity that requires proposition-specific appraisal. [Thors et al.](https://doi.org/10.1038/sj.bjp.0707401) · [Zada et al.](https://doi.org/10.1002/prp2.999) · [Setchell et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3192476/)
+
+#### Key Constraint qualification and Hypothesis reconciliation
+
+Qualify each biological relationship independently under the applicable scientific and SEC requirements. A Key Constraint identifies a resource requirement or limiting condition. A specific input's contribution to that requirement, including supported upstream provision, and any proposed additional regulatory contribution are separate propositions. Contextual placement supplies no evidence of validity.
+
+A PM-level Key Constraint relationship must qualify through either of these routes:
+
+1. **Established Scientific Principle.** Identify the principle and document evidence that the specific dietary input contributes to the biological resource requirement or limiting condition. The principle itself requires no numerical SEC score.
+2. **Completed SEC assessment.** Attach the completed SEC score to the Scientific Finding or Hypothesis that appraises the precise dietary relationship. Apply its existing established-admission or Hypothesis eligibility requirements.
+
+Apply these routes to supported upstream provision and to additional regulatory relationships. For a fermentable resource, qualify preparation-specific delivery and availability for fermentation at the resource-provision boundary. Appraise in-vivo microbial utilisation, specific metabolite production and epithelial delivery, and downstream regulation as separate propositions when asserted. Delimit each completed score to its assessed proposition within a multi-input Finding. Existing admissions retain their current disposition unless a separate, proposition-specific change is approved.
+
+Before registering a Hypothesis, reconcile its precise proposition against existing Scientific Principles, Scientific Findings, dietary levers, Key Constraint entries and SOPs. Keep one scientific disposition for the same proposition. Appraise genuinely distinct biological contributions from the same substance independently.
+
+Retain an existing admission when it still meets the established requirements. If it falls below established requirements and meets Hypothesis eligibility, propose reclassification. If it meets neither requirement, propose withdrawal while preserving the record and provenance. Record the proposition-specific evidence and obtain owner approval before implementing any admission change. Apply the existing SEC rubric, thresholds, ceilings and evidence requirements.
+
+
+For the presentation handoff, use the [Stage 2B Hypothesis label and CSS reference](dietary-input-traceability-contract.md#hypothesis-intervention-label-and-css-reference).
 
 For scientific approval, supply `--base <reviewed-git-ref>` with `--require-appraised` to compare prior canonical Evidence Gap IDs; the approval gate rejects omission of this preservation baseline. Structural report mode remains available without a baseline.
 

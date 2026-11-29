@@ -20280,6 +20280,338 @@
         "assessmentGaps": [],
         "stoppingRationale": "The retrieved evidence permits a judgement on each factor at the exact assessment scope."
       }
+    },
+    {
+      "sha256": "07d863a9dfe3b36218d953e264064c842aaa0e56b560f9c1579d536ddded0285",
+      "record": {
+        "id": "pm1-pm1-f5-assessment",
+        "recordVersion": 3,
+        "pmId": "BRS1-FM1-PM1",
+        "findingId": "PM1-F5",
+        "title": "Food preparation and postprandial amino-acid kinetics",
+        "proposition": "In controlled human feeding studies, changing the physical form or processing of a specific protein-containing food altered postprandial amino-acid kinetics. The measured changes depended on the food, preparation and endpoint.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Directness 2, Bias Protection 1 and Precision 1: no D1/B0/P0 ceiling applies. Replication 0 receives no extra decrement.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-11-29",
+        "humanReview": null,
+        "rationale": {
+          "D": "Two controlled human preparation contrasts directly measure postprandial kinetics in the tested foods. Beef estimates dietary tracer appearance. The blend estimates plasma peak concentration and timing. The finding is bounded to those measured outcomes.",
+          "B": "Randomised crossover designs and matched protein exposures reduce confounding. The blend comparison used double blinding and counterbalanced visits. Visible beef textures and multiple blend endpoints leave residual bias and multiplicity concerns.",
+          "P": "The beef contrast was 61 ± 3% versus 49 ± 3% six-hour dietary phenylalanine appearance (minced versus steak, mean ± SEM, n = 10, p < 0.01). West et al. (2024), Study A, Table 3, nine adults. Dry versus extruded blend peak plasma phenylalanine was 72 ± 3 versus 58 ± 3 µmol/L (p = 0.020). Time to peak was 32 ± 4 versus 83 ± 20 min (p = 0.037). Values are means ± SEM by condition. The authors used paired-sample t tests for peak and time to peak. The SEMs are not uncertainty intervals for the paired differences. Small samples and limited paired-effect uncertainty support P1. The grouped five-hour blend response and the beef secondary nulls do not establish equivalence.",
+          "R": "The distinct experiments support preparation-sensitive kinetics through different food matrices, manipulations and endpoints. Neither exact contrast was independently replicated in this targeted appraisal. The beef thesis and publication describe the same experiment."
+        },
+        "limitations": [
+          "Two small crossover trials in different populations. Plasma phenylalanine kinetics cannot quantify total absorption or cerebral delivery. The findings support no general preparation ranking. Reported condition-level SEMs do not quantify paired-effect uncertainty."
+        ],
+        "sources": {
+          "supporting": [
+            "stage2-ref-pm1-pennings2013",
+            "stage2-ref-pm1-extrusion2024"
+          ],
+          "contextual": [],
+          "contradictoryAssessment": "Beef total plasma essential amino acids and muscle protein synthesis and the blend’s grouped five-hour incremental areas showed no detectable differences. Preserve these as endpoint-specific nulls.",
+          "targetedChecks": [
+            {
+              "doi": "10.3945/ajcn.112.051201",
+              "role": "supporting; endpoint-specific nulls retained",
+              "access": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication.",
+              "assessment": "Randomised crossover; ten older men, mean age 74 years; two visits at least 14 days apart. More dietary phenylalanine appeared after mincing. Total plasma essential-amino-acid concentrations and muscle synthesis did not differ detectably. Six-hour dietary phenylalanine appearance: minced 61% ± 3% versus steak 49% ± 3% (means ± SEM), P < 0.01; 12 percentage-point difference. No paired confidence interval calculated or inferred. Small single trial; mean estimates and standard errors available, paired effect interval not extracted; no equivalence claim for null outcomes. Single empirical dataset; thesis and journal article are the same experiment, not replications."
+            },
+            {
+              "doi": "10.1016/j.tjnut.2024.05.018",
+              "role": "supporting; grouped five-hour endpoint retained as null",
+              "access": "Primary publication, Study A and Table 3",
+              "assessment": "West et al. (2024), Study A, Table 3, nine adults. Dry versus extruded blend peak plasma phenylalanine was 72 ± 3 versus 58 ± 3 µmol/L (p = 0.020). Time to peak was 32 ± 4 versus 83 ± 20 min (p = 0.037). Values are means ± SEM by condition. The authors used paired-sample t tests for peak and time to peak. The SEMs are not uncertainty intervals for the paired differences."
+            }
+          ],
+          "retrievalLimited": [
+            {
+              "doi": "10.3945/ajcn.112.051201",
+              "url": "https://cris.maastrichtuniversity.nl/ws/files/713025/guid-1eacd19b-df59-418a-86f9-f01719b9315f-ASSET1.0.pdf",
+              "limitation": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication. Effect: no unexamined methods, uncertainty or replication credited."
+            }
+          ]
+        },
+        "methodology": {
+          "name": "Synthesised Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "SEC calibration rubric and four-state contract, local 2026-10-18 baseline",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Codex targeted contrast-level verification and appraisal of the current composite PM1-F5, with Instant advisory review. Owner authorised recording upon verification.",
+        "history": [
+          {
+            "date": "2026-10-18",
+            "decision": "Original canonical Finding and evidence preserved in baseline.mdx; this is a new review-only assessment version, not canonical admission."
+          },
+          {
+            "date": "2026-10-18",
+            "decision": "User authorised application to the actual local canonical PM in this isolated checkout. Scores and evidence judgements unchanged; no human scientific review inferred. Tyrosine admission remains Unset. The preparation SOP is not selected or registered pending exact-scope confirmation."
+          },
+          {
+            "date": "2026-11-29",
+            "decision": "Record the provisionally assessed composite PM1-F5 as version 3. Retain the two historical beef-only PM1-F5 snapshots and the independent minced-beef SOP assessment."
+          }
+        ],
+        "previousAssessments": [
+          {
+            "id": "pm1-pm1-f5-assessment",
+            "recordVersion": 2,
+            "pmId": "BRS1-FM1-PM1",
+            "findingId": "PM1-F5",
+            "title": "Mincing changed dietary phenylalanine appearance in older men",
+            "proposition": "In a randomised crossover study of ten older men, 135 g minced beef produced greater six-hour dietary phenylalanine appearance than the same quantity of steak. Total plasma essential-amino-acid concentrations and muscle protein synthesis did not differ detectably between preparations.",
+            "assessmentStatus": "codex-provisional",
+            "assessmentComplete": true,
+            "factors": {
+              "D": 2,
+              "B": 1,
+              "P": 1,
+              "R": 0
+            },
+            "factorStates": {
+              "D": "established",
+              "B": "established",
+              "P": "established",
+              "R": "established"
+            },
+            "rawScore": 4,
+            "adjustedScore": 4,
+            "capRationale": "Directness 2, Bias Protection 1 and Precision 1: no D1/B0/P0 ceiling applies. Replication 0 receives no extra decrement.",
+            "unscoredReason": null,
+            "lastEvidenceAssessmentDate": "2026-10-18",
+            "humanReview": null,
+            "rationale": {
+              "D": "Same-cut beef and isotope-labelled dietary phenylalanine directly test the exact older-men preparation proposition.",
+              "B": "Randomised within-person design and matched source/quantity reduce confounding. Visible texture and consumption-time differences remain; concealment and assay masking were not demonstrated in recovered methods. No critical systematic error was established.",
+              "P": "Reported tracer effect and standard errors support the directional finding, but n=10, no extracted paired interval and negative secondary outcomes limit magnitude and extrapolation; nulls are not scored as equivalence.",
+              "R": "The bounded exact-protocol search and source appraisal yielded one empirical dataset; thesis/journal reports and other processing studies are not independent replications. Independent replication was not established in this assessment."
+            },
+            "limitations": [
+              "One small older-male trial; no independent replication of the exact matched-beef protocol was established in this assessment. No claim that all foods should be minced or that this improves attention.",
+              "Evidence-confidence conclusions must distinguish limitations of the underlying scientific evidence from limitations of the framework's evidence retrieval and assessment. Absence of verified evidence within an assessment must not be represented as evidence of absence.",
+              "Intervention disposition: the matched 135 g lean-beef preparation experiment in ten older men remains scientific evidence only. No approved canonical preparation SOP or food-strategy registration is established; exact intervention scope awaits confirmation."
+            ],
+            "sources": {
+              "supporting": [
+                "stage2-ref-pm1-pennings2013"
+              ],
+              "contextual": [],
+              "contradictoryAssessment": "Supporting and null outcomes are endpoint-specific. No detected total-amino-acid or muscle-synthesis advantage in the same experiment.",
+              "targetedChecks": [
+                {
+                  "doi": "10.3945/ajcn.112.051201",
+                  "role": "supporting; endpoint-specific nulls retained",
+                  "access": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication.",
+                  "assessment": "Randomised crossover; ten older men, mean age 74 years; two visits at least 14 days apart. More dietary phenylalanine appeared after mincing. Total plasma essential-amino-acid concentrations and muscle synthesis did not differ detectably. Six-hour dietary phenylalanine appearance: minced 61% ± 3% versus steak 49% ± 3% (means ± SEM), P < 0.01; 12 percentage-point difference. No paired confidence interval calculated or inferred. Small single trial; mean estimates and standard errors available, paired effect interval not extracted; no equivalence claim for null outcomes. Single empirical dataset; thesis and journal article are the same experiment, not replications."
+                }
+              ],
+              "retrievalLimited": [
+                {
+                  "doi": "10.3945/ajcn.112.051201",
+                  "url": "https://cris.maastrichtuniversity.nl/ws/files/713025/guid-1eacd19b-df59-418a-86f9-f01719b9315f-ASSET1.0.pdf",
+                  "limitation": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication. Effect: no unexamined methods, uncertainty or replication credited."
+                }
+              ]
+            },
+            "methodology": {
+              "name": "Synthesised Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+              "version": "SEC calibration rubric and four-state contract, local 2026-10-18 baseline",
+              "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+            },
+            "process": "Codex PM1 mission-wide bounded Stage 2A/2B reassessment, 2026-10-18; web/PubMed, primary repositories and Scite recovery; no qualified human review inferred.",
+            "history": [
+              {
+                "date": "2026-10-18",
+                "decision": "Original canonical Finding and evidence preserved in baseline.mdx; this is a new review-only assessment version, not canonical admission."
+              },
+              {
+                "date": "2026-10-18",
+                "decision": "User authorised application to the actual local canonical PM in this isolated checkout. Scores and evidence judgements unchanged; no human scientific review inferred. Tyrosine admission remains Unset. The preparation SOP is not selected or registered pending exact-scope confirmation."
+              }
+            ],
+            "previousAssessments": [
+              {
+                "id": "pm1-pm1-f5-assessment",
+                "recordVersion": 1,
+                "pmId": "BRS1-FM1-PM1",
+                "findingId": "PM1-F5",
+                "title": "Mincing changed dietary phenylalanine appearance in older men",
+                "proposition": "In a randomised crossover study of ten older men, 135 g minced beef produced greater six-hour dietary phenylalanine appearance than the same quantity of steak. Total plasma essential-amino-acid concentrations and muscle protein synthesis did not differ detectably between preparations.",
+                "assessmentStatus": "codex-provisional",
+                "assessmentComplete": true,
+                "factors": {
+                  "D": 2,
+                  "B": 1,
+                  "P": 1,
+                  "R": 0
+                },
+                "factorStates": {
+                  "D": "established",
+                  "B": "established",
+                  "P": "established",
+                  "R": "established"
+                },
+                "rawScore": 4,
+                "adjustedScore": 4,
+                "capRationale": "Directness 2, Bias Protection 1 and Precision 1: no D1/B0/P0 ceiling applies. Replication 0 receives no extra decrement.",
+                "unscoredReason": null,
+                "lastEvidenceAssessmentDate": "2026-10-18",
+                "humanReview": null,
+                "rationale": {
+                  "D": "Same-cut beef and isotope-labelled dietary phenylalanine directly test the exact older-men preparation proposition.",
+                  "B": "Randomised within-person design and matched source/quantity reduce confounding. Visible texture and consumption-time differences remain; concealment and assay masking were not demonstrated in recovered methods. No critical systematic error was established.",
+                  "P": "Reported tracer effect and standard errors support the directional finding, but n=10, no extracted paired interval and negative secondary outcomes limit magnitude and extrapolation; nulls are not scored as equivalence.",
+                  "R": "The bounded exact-protocol search and source appraisal yielded one empirical dataset; thesis/journal reports and other processing studies are not independent replications. Independent replication was not established in this assessment."
+                },
+                "limitations": [
+                  "One small older-male trial; no independent replication of the exact matched-beef protocol was established in this assessment. No claim that all foods should be minced or that this improves attention.",
+                  "Evidence-confidence conclusions must distinguish limitations of the underlying scientific evidence from limitations of the framework's evidence retrieval and assessment. Absence of verified evidence within an assessment must not be represented as evidence of absence."
+                ],
+                "sources": {
+                  "supporting": [
+                    "stage2-ref-pm1-pennings2013"
+                  ],
+                  "contextual": [],
+                  "contradictoryAssessment": "Supporting and null outcomes are endpoint-specific. No detected total-amino-acid or muscle-synthesis advantage in the same experiment.",
+                  "targetedChecks": [
+                    {
+                      "doi": "10.3945/ajcn.112.051201",
+                      "role": "supporting; endpoint-specific nulls retained",
+                      "access": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication.",
+                      "assessment": "Randomised crossover; ten older men, mean age 74 years; two visits at least 14 days apart. More dietary phenylalanine appeared after mincing. Total plasma essential-amino-acid concentrations and muscle synthesis did not differ detectably. Six-hour dietary phenylalanine appearance: minced 61% ± 3% versus steak 49% ± 3% (means ± SEM), P < 0.01; 12 percentage-point difference. No paired confidence interval calculated or inferred. Small single trial; mean estimates and standard errors available, paired effect interval not extracted; no equivalence claim for null outcomes. Single empirical dataset; thesis and journal article are the same experiment, not replications."
+                    }
+                  ],
+                  "retrievalLimited": [
+                    {
+                      "doi": "10.3945/ajcn.112.051201",
+                      "url": "https://cris.maastrichtuniversity.nl/ws/files/713025/guid-1eacd19b-df59-418a-86f9-f01719b9315f-ASSET1.0.pdf",
+                      "limitation": "Published abstract plus full experimental chapter 6 in the author institutional thesis; final published quantitative result cross-checked against author-shared publication. Effect: no unexamined methods, uncertainty or replication credited."
+                    }
+                  ]
+                },
+                "methodology": {
+                  "name": "Synthesised Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+                  "version": "SEC calibration rubric and four-state contract, local 2026-10-18 baseline",
+                  "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+                },
+                "process": "Codex PM1 mission-wide bounded Stage 2A/2B reassessment, 2026-10-18; web/PubMed, primary repositories and Scite recovery; no qualified human review inferred.",
+                "history": [
+                  {
+                    "date": "2026-10-18",
+                    "decision": "Original canonical Finding and evidence preserved in baseline.mdx; this is a new review-only assessment version, not canonical admission."
+                  }
+                ],
+                "previousAssessments": [],
+                "stoppingRationale": "Mission steps, all five SOP categories and lifestyle candidates screened. Material source, preparation, timing, exercise and newer-evidence questions received targeted retrieval. Remaining access gaps are explicit; no exhaustive-review claim."
+              }
+            ],
+            "stoppingRationale": "Mission steps, all five SOP categories and lifestyle candidates screened. Material source, preparation, timing, exercise and newer-evidence questions received targeted retrieval. Remaining access gaps are explicit; no exhaustive-review claim."
+          }
+        ],
+        "stoppingRationale": "Targeted verification resolved the composite scope and quantitative blend contrast. The two existing contrasts support moderate Precision and the bounded conclusion. No broad literature review was undertaken."
+      }
+    },
+    {
+      "sha256": "599988dddbfb23647a63f42214cc8f9efdc0078f281be11467ea6e793c778cd3",
+      "record": {
+        "id": "brs5-fm1-pm1-f13-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS5-FM1-PM1",
+        "findingId": "PM1-F13",
+        "title": "Tested resistant starch preparations deliver fermentable substrate",
+        "proposition": "The tested resistant-starch preparations deliver starch to the end of the human small intestine, and recovered material can serve as a fermentable microbial substrate under the tested conditions.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "No D1, B0 or P0 ceiling applies to this scoped proposition.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-11-29",
+        "humanReview": null,
+        "rationale": {
+          "D": "Ileal starch recovery directly measures delivery to the end of the human small intestine. Fermentation of the recovered material directly shows fermentability in the tested assay.",
+          "B": "Controlled feeding and direct recovery with a comparison diet limit bias. Small ileostomy cohorts, transit variation, co-varying meal characteristics and mixed substrate and inoculum limit attribution.",
+          "P": "Delivery: Muir recovered 19.9 ± 5.2 g versus 2.4 ± 0.6 g (mean ± SD, n = 5). Fermentability: Silvester reported significantly more total SCFAs and 17% versus 12% butyrate molar fraction. The accessible primary summary gives no interval for that contrast. Birkett measured 17.5 ± 0.5% versus 15.8 ± 0.6% (means ± SEM, p < 0.005), with absolute butyrate p = 0.055 and changed co-substrates. Together these resolve fermentability under tested conditions while leaving the size and preparation-specific attribution uncertain.",
+          "R": "Muir independently replicated the delivery component using human ileal recovery. Birkett provides partial model-level corroboration of fermentation, with co-varying substrates and authorship shared with Muir. Independent confirmation of the complete preparation-specific delivery plus fermentability proposition was not established."
+        },
+        "limitations": [
+          "Bounded to the tested preparations and fermentable resource availability. Ileostomy recovery and ex-vivo fermentation do not quantify in-vivo microbial utilisation, specific metabolite production or epithelial delivery, or regulation of tight junctions."
+        ],
+        "sources": {
+          "supporting": [
+            "Silvester et al. (1995)",
+            "Muir et al. (1995)"
+          ],
+          "contextual": [
+            "Birkett et al. (2000)",
+            "SF7 retains the wider preparation context."
+          ],
+          "contradictoryAssessment": "The Birkett absolute butyrate contrast was not statistically significant. A molar fraction is not a production rate. No uniform butyrate increase is asserted.",
+          "targetedChecks": [
+            {
+              "doi": "10.1093/ajcn/62.2.403",
+              "role": "supporting",
+              "access": "Primary published abstract",
+              "assessment": "Recovered starch corresponded to 97% of the in-vitro dietary resistant-starch estimate. Fermentation of effluent after resistant-starch diets produced significantly more total short-chain fatty acids and a higher butyrate molar fraction. Butyrate comprised 17% versus 12% of fermentation acids. The accessible abstract reports significance for total acids without a numerical interval. The Table 3 erratum corrects potato flour resistant starch to 57 g/100 g."
+            },
+            {
+              "doi": "10.1093/ajcn/61.1.82",
+              "role": "supporting",
+              "access": "Primary published abstract",
+              "assessment": "The high-resistant-starch meal yielded more recovered ileal starch. 19.9 ± 5.2 g versus 2.4 ± 0.6 g recovered (mean ± SD)."
+            },
+            {
+              "doi": "10.1017/S0007114500001240",
+              "role": "partial corroboration",
+              "access": "Primary full text, Table 5",
+              "assessment": "The high-starch, low-fat diet increased ileal resistant starch and the ex-vivo butyrate molar fraction. Butyrate molar fraction 17.5 ± 0.5% versus 15.8 ± 0.6% (mean ± SEM, p < 0.005). Absolute butyrate 13.8 ± 1.0 versus 12.3 ± 0.6 mmol/L (p = 0.055)."
+            }
+          ],
+          "retrievalLimited": []
+        },
+        "methodology": {
+          "name": "Scientific Evidence Confidence",
+          "version": "Existing D/B/P/R rubric",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Owner approved recording after confirming Precision for both endpoint components. Scientific assessment remains provisional.",
+        "history": [
+          {
+            "date": "2026-11-29",
+            "decision": "Record 5/8 for the SF7 resistant-starch resource-provision component. Retain the existing KC1 admission, SF7 mixed-substrate scope and PM1-H1."
+          }
+        ],
+        "previousAssessments": [],
+        "stoppingRationale": "The controlled ex-vivo evidence supports P1 for fermentability with a bounded preparation scope."
+      }
     }
   ]
 }

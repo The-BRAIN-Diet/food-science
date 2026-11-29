@@ -1,3 +1,5 @@
+import {pmStudyReferences, pmStudyReferenceHref} from "../lib/pmStudyReferences"
+import {useLocation} from "@docusaurus/router"
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import {findingAssociations} from '../lib/pmAssociationPilot.mjs';
 import {isScientificPrinciple} from '../lib/scientificPrinciples.mjs'
@@ -124,11 +126,6 @@ function renderTextWithPmCites(
   return nodes.length ? nodes : text
 }
 
-const EVIDENCE_SOURCE_LABELS: Record<string, string> = {
-  "repository-inherited": "Inherited repository evidence",
-  "bounded-external-search": "Bounded external search",
-}
-
 function formatSec(value: string): string {
   return String(value || "").trim() === "not-yet-scored" ? "Not yet scored" : String(value)
 }
@@ -172,24 +169,8 @@ function Citation({
   )
 }
 
-function CitationNumber({
-  reference,
-  fallback,
-}: {
-  reference?: CanonicalReference
-  fallback: React.JSX.Element
-}): React.JSX.Element {
-  return reference ? <a href={reference.anchor}>[{reference.number}]</a> : fallback
-}
-
-function Assessment({
-  assessment,
-  source,
-  reference,
-}: {
+export function StudyAssessment({assessment}: {
   assessment: IndividualStudyAssessment
-  source: EvidenceSource
-  reference: React.JSX.Element
 }): React.JSX.Element {
   const rows: Array<[string, React.ReactNode]> = [
     ["Study", assessment.study],
@@ -198,8 +179,6 @@ function Assessment({
     ["Effect / Magnitude", assessment.effect_magnitude],
     ["Evidence Summary", assessment.evidence_summary],
     ["Limitations", assessment.limitations],
-    ["Evidence Source", EVIDENCE_SOURCE_LABELS[source] || source],
-    ["Reference", reference],
   ]
   return (
     <dl className="brain-sf-isa">
@@ -213,17 +192,19 @@ function Assessment({
   )
 }
 
-function HubDisclosure({
+export function HubDisclosure({
+  id,
   label,
   children,
   className = "",
 }: {
+  id?: string
   label: React.ReactNode
   children: React.ReactNode
   className?: string
 }): React.JSX.Element {
   return (
-    <div className={`brs-fm-hub-item brain-sf-disclosure ${className}`.trim()} data-brs-fm-hub>
+    <div id={id} className={`brs-fm-hub-item brain-sf-disclosure ${className}`.trim()} data-brs-fm-hub>
       <div className="brs-fm-hub-shell">
         <button type="button" className="brs-fm-hub-summary" aria-expanded="false">
           <span className="brs-fm-hub-chevron" aria-hidden="true" />
@@ -246,8 +227,27 @@ export default function ScientificFinding({
 }): React.JSX.Element | null {
   const rootRef = useRef<HTMLElement>(null)
   const {frontMatter} = useDoc()
+  const resolveStudy = pmStudyReferences(frontMatter.references as string[] | undefined)
+  const fromAudit = new URLSearchParams(useLocation().search).get("review") === "1"
+  const resolvePmReference = (item: EvidenceConsideredItem | ConnectedSupportiveItem) => {
+    if (!frontMatter.pm_id) return item.canonical_reference
+    const reference = resolveStudy([item.citation_key, item.href], item.label)
+    return reference ? {
+      author_year: reference.authorYear,
+      number: reference.number,
+      anchor: pmStudyReferenceHref(reference.number, fromAudit),
+    } : undefined
+  }
   const associations = findingAssociations(frontMatter, finding.id)
   const interventionLinks = associations ? [] : findingInterventionLinks(frontMatter, finding.id)
+  const upstreamContext = frontMatter.hypothesis_exec2 as {
+    upstream_sec_context_finding_id?: string
+    upstream_sec_finding_id?: string
+  } | undefined
+  const scopedAssessment = upstreamContext?.upstream_sec_context_finding_id === finding.id
+    ? (frontMatter.scientific_findings as ScientificFindingData[] | undefined)
+        ?.find(row => row.id === upstreamContext.upstream_sec_finding_id)?.sec_assessment_ref
+    : undefined
   const connected = finding.connected_supportive_evidence || []
   const dependency = finding.evidence_dependency || []
   const informs = finding.informs || []
@@ -306,6 +306,9 @@ export default function ScientificFinding({
             </p>
 
             <HubDisclosure label="Explore the evidence">
+              {scopedAssessment && <p className="brain-sf-field">
+                <a href={`?review=1#sec-${scopedAssessment.id}-v${scopedAssessment.version}`}>Resistant starch resource provision — scoped SEC</a>
+              </p>}
               <p className="brain-sf-field">
                 <strong>Finding Statement:</strong> {finding.finding_statement}
               </p>
@@ -337,41 +340,32 @@ export default function ScientificFinding({
                   const reference = (
                     <Citation
                       label={item.label}
-                      href={item.href}
-                      canonicalReference={item.canonical_reference}
+                      href={frontMatter.pm_id ? undefined : item.href}
+                      canonicalReference={resolvePmReference(item)}
                       dataLevel={item.data_level}
                       exposureContext={item.exposure_context}
                     />
                   )
                   return (
                     <li key={`${finding.id}:${item.citation_key || item.label}`}>
-                      {item.assessment ? (
-                        <HubDisclosure
-                          className="brain-sf-isa-disclosure"
-                          label={
-                            <>
-                              <span className="brain-sf-evidence-label">{reference}</span>
-                              <span className="brain-sf-evidence-finding"> — {item.directional_finding}</span>
-                            </>
-                          }
-                        >
-                          <Assessment
-                            assessment={item.assessment}
-                            source={item.evidence_source}
-                            reference={
-                              <CitationNumber
-                                reference={item.canonical_reference}
-                                fallback={reference}
-                              />
-                            }
-                          />
-                        </HubDisclosure>
-                      ) : (
-                        <>
-                          <span className="brain-sf-evidence-label">{reference}</span>
-                          <span className="brain-sf-evidence-finding"> — {item.directional_finding}</span>
-                        </>
-                      )}
+                      <HubDisclosure
+                        className="brain-sf-isa-disclosure"
+                        label={
+                          <>
+                            <span className="brain-sf-evidence-label">{reference}</span>
+                            <span className="brain-sf-evidence-finding"> — {item.directional_finding}</span>
+                          </>
+                        }
+                      >
+                        <StudyAssessment assessment={item.assessment ?? {
+                          study: item.exposure_context || "Study design details are not recorded in this appraisal.",
+                          population: "Population or experimental model is not recorded in this appraisal.",
+                          result: item.directional_finding,
+                          effect_magnitude: "A quantitative estimate is not recorded in this appraisal.",
+                          evidence_summary: "No separate study-level interpretation is recorded in this appraisal.",
+                          limitations: "Study-specific limitations are not recorded in this appraisal.",
+                        }} />
+                      </HubDisclosure>
                     </li>
                   )
                 })}
@@ -387,8 +381,8 @@ export default function ScientificFinding({
                       <li key={`${finding.id}:cse:${item.label}`}>
                         <Citation
                           label={item.label}
-                          href={item.href}
-                          canonicalReference={item.canonical_reference}
+                          href={frontMatter.pm_id ? undefined : item.href}
+                          canonicalReference={resolvePmReference(item)}
                           dataLevel={item.data_level}
                           exposureContext={item.exposure_context}
                         />

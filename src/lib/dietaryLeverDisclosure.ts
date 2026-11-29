@@ -405,6 +405,7 @@ export function buildDietaryLeverDisclosureMap(
       if (!base?.input) continue;
       const label = String(constituent.label || base.input);
       map.set(dietaryLeverBulletKey(label, "", "3.1.3"), {
+        atomId: String(constituent.pm_atom_id),
         title: String(base.input),
         identityStatus: base.canonical_identity?.status,
         inputHref: base.canonical_identity?.status === "resolved" ? base.canonical_identity.substance_href : undefined,
