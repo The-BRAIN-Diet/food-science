@@ -201,7 +201,7 @@ For liver as a food group, UK guidance is to eat liver or liver products no more
 
 ## References
 
-[1] USDA Agricultural Research Service (2019). [Chicken, liver, all classes, raw](/docs/papers/BRAIN-Diet-References#usda_chicken_liver_raw_sr_legacy_2019). FoodData Central SR Legacy record for raw chicken liver (FDC 171060), including 3,296 µg RAE vitamin A per 100 g (3,290 µg retinol) and a 44 g portion for one liver.
+[1] USDA Agricultural Research Service (2019). [Chicken, liver, all classes, raw](https://fdc.nal.usda.gov/food-details/171060/nutrients). FoodData Central SR Legacy record for raw chicken liver (FDC 171060), including 3,296 µg RAE vitamin A per 100 g (3,290 µg retinol) and a 44 g portion for one liver.
 
 [2] National Institutes of Health Office of Dietary Supplements (2025). [Vitamin A and Carotenoids: Health Professional Fact Sheet](/docs/papers/BRAIN-Diet-References#nih_ods_vitamin_a_2025). Provitamin A carotenoids are converted into retinol. Animal foods, including organ meats, supply preformed retinol and retinyl esters. The adult upper level is 3,000 µg RAE per day and applies to that preformed vitamin A, not to beta-carotene.
 

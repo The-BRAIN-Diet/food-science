@@ -67,4 +67,4 @@ Source-specific USDA glucose entries are distinct from total sugars and carbohyd
 
 [1] Kaelberer et al. (2018). [A gut-brain neural circuit for nutrient sensory transduction](/docs/papers/BRAIN-Diet-References#kaelberer_nutrient_neural_circuit_2018). Mouse neuropod cells sensed luminal glucose and signalled rapidly to vagal neurons. Experimental neural response, not an optimal intake or a benefit from more sugar.
 
-[2] [USDA FoodData Central, SR Legacy (2018)](/docs/papers/BRAIN-Diet-References#usda_sr_foodless_targets_2018). Food-composition provenance; PM evidence and admission remain separate.
+[2] [USDA FoodData Central, SR Legacy (2018)](https://fdc.nal.usda.gov/download-datasets/). Food-composition provenance; PM evidence and admission remain separate.

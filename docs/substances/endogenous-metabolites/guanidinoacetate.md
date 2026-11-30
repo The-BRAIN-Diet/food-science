@@ -44,4 +44,4 @@ Evidence-qualified upstream pathways are resolved relative to each receiving PM;
 
 [1] Edison et al. (2007). [Creatine synthesis: production of guanidinoacetate by the rat and human kidney in vivo](/docs/papers/BRAIN-Diet-References#edison_renal_guanidinoacetate_2007). Human and rat production measurements; PMID 17928413.
 
-[2] UniProt Consortium (2026). [AGAT and GAMT reaction provenance](/docs/papers/BRAIN-Diet-References#uniprot_creatine_synthesis_recovery_2026). P50440 v227 / Q14353 v215; Rhea 13201 / 10656; retrieved 26 October 2026.
+[2] UniProt Consortium (2026). [AGAT and GAMT reaction provenance](https://www.uniprot.org/uniprotkb/P50440/entry). P50440 v227 / Q14353 v215; Rhea 13201 / 10656; retrieved 26 October 2026.

@@ -44,4 +44,4 @@ See the evidence-qualified precursor pathways connected to [NAD metabolism](/doc
 
 ## References
 
-[1] UniProt Consortium (2026). [Human NMNAT1, Q9HAN9](/docs/papers/BRAIN-Diet-References#uniprot_nmnat1_recovery_2026). Entry version 202, Rhea 21360, retrieved 26 October 2026. Oxidised NAD reaction target, not a dietary efficacy study.
+[1] UniProt Consortium (2026). [Human NMNAT1, Q9HAN9](https://www.uniprot.org/uniprotkb/Q9HAN9/entry). Entry version 202, Rhea 21360, retrieved 26 October 2026. Oxidised NAD reaction target, not a dietary efficacy study.

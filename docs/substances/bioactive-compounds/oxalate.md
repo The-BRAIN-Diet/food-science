@@ -37,7 +37,7 @@ The existing Functional Property **Oxalate content** describes composition and c
 
 ## References
 
-[1] PubChem (2026). [Oxalate and oxalic acid chemical identities](/docs/papers/BRAIN-Diet-References#pubchem_oxalate_2026). Compound 71081 identifies the dianion; compound 971 identifies its acid.
+[1] PubChem (2026). [Oxalate and oxalic acid chemical identities](https://pubchem.ncbi.nlm.nih.gov/compound/71081). Compound 71081 identifies the dianion; compound 971 identifies its acid.
 
 [2] Heaney et al. (1988). [Calcium absorbability from spinach](/docs/papers/BRAIN-Diet-References#heaney_spinach_calcium_1988). Human isotope comparison of the tested spinach and milk; food-specific absorption rather than binding alone.
 

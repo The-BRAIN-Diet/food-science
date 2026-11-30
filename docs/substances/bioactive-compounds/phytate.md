@@ -37,7 +37,7 @@ The existing Functional Property **Phytate content** describes this constituent'
 
 ## References
 
-[1] PubChem (2026). [Phytic acid, compound 890](/docs/papers/BRAIN-Diet-References#pubchem_phytic_acid_2026). Chemical reference identity; acid, ion and salt forms require distinction.
+[1] PubChem (2026). [Phytic acid, compound 890](https://pubchem.ncbi.nlm.nih.gov/compound/890). Chemical reference identity; acid, ion and salt forms require distinction.
 
 [2] Hurrell et al. (2003). [Degradation of Phytic Acid in Cereal Porridges Improves Iron Absorption by Human Subjects](/docs/papers/BRAIN-Diet-References#hurrell_phytic_2003). Human absorption evidence for specified phytase-treated cereal matrices, not all foods or minerals.
 
