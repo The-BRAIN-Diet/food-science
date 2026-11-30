@@ -1,6 +1,7 @@
 import React, {
   createContext,
   useContext,
+  useId,
   useLayoutEffect,
   useMemo,
   useState,
@@ -11,16 +12,16 @@ export type ContentPanelName = "advanced" | "therapeutic"
 
 type Slot = {
   panels: Record<ContentPanelName, ReactNode | null>
-  setPanel: (name: ContentPanelName, node: ReactNode | null) => void
+  setPanel: (name: ContentPanelName, id: string, node: ReactNode | null) => void
   useTabPanel: boolean
   setUseTabPanel: (next: boolean) => void
 }
 
 const PageContentTabsContext = createContext<Slot | null>(null)
 
-const emptyPanels: Record<ContentPanelName, ReactNode | null> = {
-  advanced: null,
-  therapeutic: null,
+function renderPanel(entries: Map<string, ReactNode>): ReactNode {
+  if (!entries.size) return null
+  return Array.from(entries, ([id, node]) => <React.Fragment key={id}>{node}</React.Fragment>)
 }
 
 export function AdvancedNutritionProvider({
@@ -28,15 +29,28 @@ export function AdvancedNutritionProvider({
 }: {
   children: ReactNode
 }): ReactNode {
-  const [panels, setPanels] =
-    useState<Record<ContentPanelName, ReactNode | null>>(emptyPanels)
+  const [entries, setEntries] = useState<Record<ContentPanelName, Map<string, ReactNode>>>(() => ({
+    advanced: new Map(),
+    therapeutic: new Map(),
+  }))
   const [useTabPanel, setUseTabPanel] = useState(false)
   const setPanel = useMemo(
-    () => (name: ContentPanelName, node: ReactNode | null) => {
-      setPanels((prev) => (prev[name] === node ? prev : {...prev, [name]: node}))
+    () => (name: ContentPanelName, id: string, node: ReactNode | null) => {
+      setEntries((previous) => {
+        const panel = previous[name]
+        if (node === null ? !panel.has(id) : panel.get(id) === node) return previous
+        const nextPanel = new Map(panel)
+        if (node === null) nextPanel.delete(id)
+        else nextPanel.set(id, node)
+        return {...previous, [name]: nextPanel}
+      })
     },
     [],
   )
+  const panels = useMemo(() => ({
+    advanced: renderPanel(entries.advanced),
+    therapeutic: renderPanel(entries.therapeutic),
+  }), [entries])
   const value = useMemo(
     () => ({panels, setPanel, useTabPanel, setUseTabPanel}),
     [panels, setPanel, useTabPanel],
@@ -63,7 +77,7 @@ export function useAdvancedNutritionSlot(): {
   if (!slot) return null
   return {
     content: slot.panels.advanced,
-    setContent: (node) => slot.setPanel("advanced", node),
+    setContent: (node) => slot.setPanel("advanced", "legacy", node),
     useTabPanel: slot.useTabPanel,
     setUseTabPanel: slot.setUseTabPanel,
   }
@@ -79,12 +93,13 @@ function NamedTabPanel({
   children?: ReactNode
 }): ReactNode {
   const slot = useContext(PageContentTabsContext)
+  const id = useId()
   const setPanel = slot?.setPanel
   useLayoutEffect(() => {
     if (!setPanel) return
-    setPanel(name, children ?? null)
-    return () => setPanel(name, null)
-  }, [children, name, setPanel])
+    setPanel(name, id, children ?? null)
+    return () => setPanel(name, id, null)
+  }, [children, id, name, setPanel])
   if (tabOnly) return null
   if (!slot || slot.useTabPanel) return slot ? null : <>{children}</>
   return <>{children}</>

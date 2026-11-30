@@ -70,40 +70,36 @@ legacy_main_image: /img/foods/liver/liver_medium.webp
 nutrition_supplementary_sources:
   - key: coq10_qual
     label: CoQ10
-    status: Present — quantity not established
-    amount_display: Present
-    source_note: >-
-      Kulczynski et al. (2019), Characteristics of Selected Antioxidative and
-      Bioactive Compounds in Meat and Animal Origin Products. Table 7 identifies
-      individual CoQ10 in beef and pork liver; no representative generic liver
-      amount used.
-    public_note: Reported in beef and pork liver.
-    source_group: liver-coq
+    value: 3.92
+    unit: mg
+    basis: per 100 g
+    measurement_kind: measured
+    source_note: Mattila and Kumpulainen (2001) reported 39.2 µg/g fresh weight, equivalent to 3.92 mg per 100 g.
+    public_note: Fresh beef liver. Mattila and Kumpulainen (2001) reported 39.2 µg/g fresh weight, equivalent to 3.92 mg per 100 g.
+    source_group: liver-coq10_qual
     public_display: table
     omit_substance_card: false
     evidence_status: supported
-    presence_status: presence_supported_amount_unavailable
-    source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
-    notes: beef and pork liver
-    source_reference: '#food-source-3'
+    presence_status: presence_and_amount_supported
+    source_url: https://doi.org/10.1006/jfca.2000.0983
+    notes: Fresh beef liver. Sample-specific value.
+    source_reference: '#food-source-15'
   - key: creatine_qual
     label: Creatine
-    status: Present — quantity not established
-    amount_display: Present
-    source_note: >-
-      Kulczynski et al. (2019), Characteristics of Selected Antioxidative and
-      Bioactive Compounds in Meat and Animal Origin Products. Table 7 separately
-      lists positive creatine for beef muscle, lamb, pork ham, beef liver and
-      tuna. No range assigned across different foods or cuts.
-    public_note: Contains creatine; amounts vary with the cut and cooking.
-    source_group: creatine
+    value: 30
+    unit: mg
+    basis: per 100 g
+    measurement_kind: converted from measurement
+    source_note: Harris et al. (1997) reported 2.3 mmol/kg creatine, equivalent to about 30 mg per 100 g.
+    public_note: Uncooked ox liver. Harris et al. (1997) reported 2.3 mmol/kg creatine, equivalent to about 30 mg per 100 g.
+    source_group: liver-creatine_qual
     public_display: table
     omit_substance_card: false
     evidence_status: supported
-    presence_status: presence_supported_amount_unavailable
-    source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
-    notes: the named meat or fish tissue
-    source_reference: '#food-source-3'
+    presence_status: presence_and_amount_supported
+    source_url: https://pubmed.ncbi.nlm.nih.gov/9160426/
+    notes: Uncooked ox liver. Sample-specific value.
+    source_reference: '#food-source-16'
 substance_relationships:
   - substance: Tyrosine
     substance_id: tyrosine
@@ -199,46 +195,45 @@ substance_relationships:
     source_reference: '#food-source-4'
   - substance: CoQ10
     relationship: contains
-    description: Reported in beef and pork liver.
+    description: Mattila and Kumpulainen (2001) reported 39.2 µg/g fresh weight, equivalent to 3.92 mg per 100 g.
     recovery_origin: legacy-tag-migration
-    evidence_status: supported
     recovery_audit: liver|CoQ10
-    presence_status: presence_supported_amount_unavailable
-    evidence_source: >-
-      Kulczynski et al. (2019), Characteristics of Selected Antioxidative and
-      Bioactive Compounds in Meat and Animal Origin Products
-    evidence_material: beef and pork liver
-    source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
-    source_reference: '#food-source-3'
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: Mattila and Kumpulainen (2001)
+    evidence_material: Fresh beef liver
+    source_url: https://doi.org/10.1006/jfca.2000.0983
+    source_reference: '#food-source-15'
   - substance: Creatine
     relationship: contains
-    description: Contains creatine; amounts vary with the cut and cooking.
+    description: Harris et al. (1997) reported 2.3 mmol/kg creatine, equivalent to about 30 mg per 100 g.
     recovery_origin: legacy-tag-migration
-    evidence_status: supported
     recovery_audit: liver|Creatine
-    presence_status: presence_supported_amount_unavailable
-    evidence_source: >-
-      Kulczynski et al. (2019), Characteristics of Selected Antioxidative and
-      Bioactive Compounds in Meat and Animal Origin Products
-    evidence_material: the named meat or fish tissue
-    source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
-    source_reference: '#food-source-3'
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: Harris et al. (1997)
+    evidence_material: Uncooked ox liver
+    source_url: https://pubmed.ncbi.nlm.nih.gov/9160426/
+    source_reference: '#food-source-16'
 substance_review_candidates: []
 ---
 ## Overview
 
-Liver is a highly nutrient-dense organ meat providing exceptionally high amounts of **vitamin B12**, **folate**, **retinol (vitamin A)**, **heme iron**, and **choline**. These nutrients support one‑carbon metabolism, red blood cell formation, and neurotransmitter-related pathways, making liver a potent “micronutrient booster” when used occasionally rather than daily [1].
+Beef liver provides vitamin B12, folate, preformed vitamin A, iron and choline. The main nutrient tables describe raw beef liver. The comparison below uses separate records for the cooked preparations. [[4]](#food-source-4) [[5]](#food-source-5)
 
-Within the BRAIN Diet framework, liver is typically treated as a periodic offal food that can help close nutrient gaps (especially B12, folate, and retinol) while keeping the overall diet plant-forward. Because liver is also a concentrated source of preformed vitamin A, portion size and frequency matter; gentle cooking and thoughtful sourcing help balance nutrient density with practical tolerability [1,2].
+## Health Notice
+
+- **Purines.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats. Higher short-term purine intake was associated with more flares in people with gout. [[8]](#food-source-8) [[11]](#food-source-11)
+- **Copper.** Beef liver is especially concentrated. The 150 g braised example contains about **21.4 mg**, compared with EFSA’s habitual-intake reference of **4.9 mg/day for a 70 kg adult**. That daily reference does not predict toxicity from one meal. [[7]](#food-source-7)
+- **Retinol.** Preformed vitamin A can accumulate with repeated high intake. Both cooked examples exceed the **3,000 µg/day** adult upper level for habitual preformed vitamin A intake. Consider portion size, frequency, and vitamin A from other foods and supplements. Avoid liver and liver products during pregnancy or when planning pregnancy. [[6]](#food-source-6)
 
 ## Key Nutritional Highlights
 
-- Highest iron among BRAIN Diet meat and organ pages (per 100 g).
-- Nutrient-dense source of complete protein plus highly bioavailable vitamins and minerals.
-- Typically richer than standard muscle meat in vitamin B12 and other micronutrients.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Nutrient concentrations can be very high, so portion size and frequency are useful practical levers.
-- Processing and cooking method still matter for overall dietary context.
+- Raw beef liver provides **59.3 µg vitamin B12**, **290 µg folate** and **333 mg choline** per 100 g. [[4]](#food-source-4)
+- It provides **20.4 g protein** per 100 g and contains all nine essential amino acids. [[4]](#food-source-4)
+- Fresh beef liver measured **3.92 mg CoQ10** per 100 g in one study. [[15]](#food-source-15)
+
+<AdvancedNutrition tabOnly>
 
 ## Advanced Nutrition
 
@@ -248,22 +243,27 @@ Liver supplies cystine, which contributes to cysteine availability. This raw bee
 
 Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
 
+</AdvancedNutrition>
+
 ## Food Context
-
-### Sourcing
-
-- Source from grass-fed/pasture-raised animals when possible for optimal nutrient profile
 
 ### Preparation
 
-- Moderate consumption due to high vitamin A content (retinol can accumulate)
-- Gentle cooking preserves nutrients and prevents formation of advanced glycation end products (AGEs)
-- Important for vegan/vegetarian nutrient gap closure, though not suitable for vegetarians
-- Organ meats (heart, liver), oily fish (sardines, mackerel), beef are top sources for CoQ10
+- USDA recommends cooking beef liver to an internal temperature of **71 °C (160 °F)**, measured with a food thermometer. [[14]](#food-source-14)
 
-### Essential Amino Acid Profile
+**How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level. [[10]](#food-source-10)
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+### Cooked liver: a 150 g comparison
+
+| Nutrient | Raw chicken, per 100 g | Raw beef, per 100 g | Pan-fried chicken, 150 g | Braised beef, 150 g |
+| --- | ---: | ---: | ---: | ---: |
+| Retinol | 3,290 µg | 4,948 µg | 6,440 µg | 14,140 µg |
+| Copper | 0.49 mg | 9.76 mg | 0.80 mg | 21.4 mg |
+| Total purines | 312.2 mg | 219.8 mg | No matched measurement | No matched measurement |
+
+The raw and cooked figures come from separate samples and use different weights. Retinol and copper are from USDA records. The cooked values are rounded calculations from the named preparations. [[12]](#food-source-12) [[5]](#food-source-5)
+
+Kaneko et al. (2014) measured the purine values shown for raw liver. USDA and NIH also report **211.3 mg per 100 g** in a separate cooked beef liver sample. That sample does not establish a purine value for the braised beef entry above. [[9]](#food-source-9) [[13]](#food-source-13)
 
 ## Recipes
 
@@ -277,7 +277,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 ## References
 
-[1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients (review)](/docs/papers/BRAIN-Diet-References#latoch_edible_2024). These nutrients support one‑carbon metabolism, red blood cell formation, and neurotransmitter-related pathways, making liver a potent “micronutrient booster” when used occasionally rather than daily.
+[1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients (review)](/docs/papers/BRAIN-Diet-References#latoch_edible_2024).
 
 [2] Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
 
@@ -288,3 +288,51 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-4" />
 
 [4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169451/nutrients)
+
+<span id="food-source-5" />
+
+[5] USDA (2015). Standard Reference Release 28: [Poultry Products, NDB 05661, chicken liver, pan-fried](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg05.pdf); [Beef Products, NDB 13326, beef liver, braised](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg13.pdf). Values per 100 g edible cooked food; 150 g amounts calculated above.
+
+<span id="food-source-6" />
+
+[6] EFSA (2024). [Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8814), conclusions and section 3.8.1. Compare [NHS vitamin A guidance](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020).
+
+<span id="food-source-7" />
+
+[7] EFSA (2023). [Re-evaluation of the existing health-based guidance values for copper and exposure assessment from all sources](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7728).
+
+<span id="food-source-8" />
+
+[8] West Suffolk NHS Foundation Trust. [Gout and diet](https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/6753-1-Gout-and-diet.pdf). Organ-meat advice concerns gout; it is not a universal purine safe-intake limit.
+
+<span id="food-source-9" />
+
+[9] Kaneko et al. (2014). [Total Purine and Purine Base Content of Common Foodstuffs for Facilitating Nutritional Therapy for Gout and Hyperuricemia](https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html), Table 4.
+
+<span id="food-source-10" />
+
+[10] NIH Office of Dietary Supplements. [Vitamin B12: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/).
+
+<span id="food-source-11" />
+
+[11] Zhang et al. (2012, online publication). [Purine-rich foods intake and recurrent gout attacks](https://pmc.ncbi.nlm.nih.gov/articles/PMC3889483/).
+
+<span id="food-source-12" />
+
+[12] USDA FoodData Central, SR Legacy. [Raw chicken liver (171060)](https://fdc.nal.usda.gov/food-details/171060/nutrients) and [raw beef liver (169451)](https://fdc.nal.usda.gov/food-details/169451/nutrients).
+
+<span id="food-source-13" />
+
+[13] USDA and NIH Office of Dietary Supplements (2026). [Database for the Purine Content of Foods, release 3.0](https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/purine-content-of-foods), Tables 1 and 2.
+
+<span id="food-source-14" />
+
+[14] USDA Food Safety and Inspection Service. [To what temperature should I cook beef?](https://ask.fsis.usda.gov/article/To-what-temperature-should-I-cook-beef)
+
+<span id="food-source-15" />
+
+[15] Mattila and Kumpulainen (2001). [Coenzymes Q9 and Q10: Contents in Foods and Dietary Intake](/docs/papers/BRAIN-Diet-References#mattila_coq_foods_2001). Fresh beef liver result.
+
+<span id="food-source-16" />
+
+[16] Harris et al. (1997). [The concentration of creatine in meat, offal and commercial dog food](https://pubmed.ncbi.nlm.nih.gov/9160426/). Uncooked ox liver result. The separate review in [reference 3](#food-source-3), Table 7, lists 16 mg per 100 g for beef liver. The table above uses the Harris measurement alone.
