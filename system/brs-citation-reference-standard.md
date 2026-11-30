@@ -80,6 +80,8 @@ List studies in the order most relevant to the claim.
 
 ### FM and canonical PM pages
 
+Reserve numbered PM References and the master bibliography for academic publications. Cite database accessions, reaction records and food composition records through direct authoritative links in database verification or Evidence & Audit. Academic papers describing a database remain eligible for the bibliography.
+
 On first mention of a study within an FM or PM section, render `Author et al. (year) [n]`;
 name both authors as `Author and Author (year) [n]`. The square-bracket number
 links to that study's anchored entry in the target page’s §8 (`fm-ref-n` for FM; `pm-ref-n` for PM). Later mentions in the same section
