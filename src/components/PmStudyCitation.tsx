@@ -14,7 +14,7 @@ export default function PmStudyCitation({identifiers, label, href, fromAudit = f
     ? pmStudyReferences(frontMatter.references as string[] | undefined)(identifiers, label)
     : undefined;
   if (reference) {
-    return <>{reference.authorYear} <a href={pmStudyReferenceHref(reference.number, fromAudit)}>[{reference.number}]</a></>;
+    return <>{reference.authorYear} <a href={pmStudyReferenceHref(reference.number, fromAudit)} data-pm-study-key={reference.citationKey}>[{reference.number}]</a></>;
   }
-  return !isPm && href ? <a href={href}>{label}</a> : <>{label}</>;
+  return !isPm && href ? <a href={href}>{label}</a> : <span data-pm-study-key={isPm ? identifiers.find(Boolean) : undefined}>{label}</span>;
 }

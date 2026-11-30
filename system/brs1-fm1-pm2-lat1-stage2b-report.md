@@ -77,3 +77,9 @@ Passed:
 - `node --test scripts/brs1-fm1-stage2b.test.mjs`
 - `npm run test:dietary-lever-traceability` — 17 tests
 - `npm run findings:check` — 6 Findings-owned PM pages, 0 problems
+
+## Execution-priority review — 2026-11-30
+
+The current canonical page supersedes the historical §4.1.1 meal-input disposition above. Its defined breakfast comparison appears once as PM2-SOP-MEAL-COMPOSITION-1, with PM2-DIT-3 as a historical source ID. Preserve the existing qualified admission, its independent appraisal status and the competitive-arm KC1 mapping. Tyrosine and tryptophan remain cargo in this PM. Their upstream dietary provision remains with PM1. No intervention is added and no Finding score is assigned to the protocol.
+
+Placed the breakfast SOP under Dietary & Fasting Protocols, applied descriptive headings, and rewrote SF1 and SF2 interpretation while preserving their exact assessed propositions. The new rendered check detected two reproducible defects in the prior build: the SOP was outside its declared category and the Wurtman link wrapped author text instead of the bracketed number. Both are corrected in source. This is review 1 of 5 under the new pre-file. The key lesson is that a correctly classified source record can still produce a nonconforming reader surface. Use the existing P13 and P15 with rendered enforcement. A separate priority is unnecessary.

@@ -153,14 +153,7 @@ Enriched-protein studies include attention or sleep endpoints, but do not establ
 
 `+body.slice(findingsStart);
 const start=body.indexOf('### 4.1 Scientific Findings'),end=body.indexOf('## 5.',start);
-let block=expectedFindingsSection(data,body).block;
-for(const id of ['PM2-F1','PM2-F2']){
- const marker=`<ScientificFinding finding={{"id":"${id}"`;
- const pos=block.indexOf(marker),last=block.indexOf(' />',pos);
- if(pos<0||last<0)throw Error('Missing generated Finding '+id);
- const n=id.split('-F')[1];
- block=block.slice(0,last+3)+`\n\n{/* scientific-lesson:${id}:start */}\n<p><a href="#pm2-mechanism-f${n}">Mechanistic explanation: ${data.scientific_findings.find(f=>f.id===id).finding_label}</a></p>\n{/* scientific-lesson:${id}:end */}`+block.slice(last+3);
-}
+const block=expectedFindingsSection(data,body).block;
 body=body.slice(0,start)+block+'\n\n'+body.slice(end);
 // Keep the phenome Finding at its existing location; refresh its canonical projection.
 body=body.replace(/<ScientificFinding finding=\{\{"id":"PM2-F3"[^\n]* \/>/,`<ScientificFinding finding={${JSON.stringify(f3)}} pmId={"${data.pm_id}"} />`);

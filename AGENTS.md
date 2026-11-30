@@ -8,6 +8,10 @@ Start with [project-knowledge/START-HERE.md](project-knowledge/START-HERE.md). U
 
 Read [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md) for architecture and authoritative-document pointers, then [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) for the dated work checkpoint. These are navigation/status aids, not replacements for governance or author approval. Verify current Git state and source manifests before resuming; update the handoff after meaningful checkpoints, keeping approved decisions, proposals and incomplete work distinct.
 
+## Mandatory first step for PM reviews
+
+Read [PM Review — Execution Priorities and Lessons Learned](system/pm-review-execution-priorities.md) before PM-specific review or implementation.
+
 ## Agreed PM schema and template changes
 
 - Follow the approved interface template. Before implementing a departure, show the author the current and proposed behaviour, identify the governing schema or instruction, and explain what readers would see differently. Discuss the template change and obtain explicit approval for that departure first. Approval for a data or feature change covers only the presentation changes explicitly agreed. Repairs that restore the agreed template can proceed under the existing instructions.

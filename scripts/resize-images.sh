@@ -5,6 +5,18 @@ set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT_DIR="$(dirname "$SCRIPT_DIR")"
 
+# Lesson cards use the same WebP pipeline, with no cropping or source moves.
+if [ "${1:-}" = "--lesson" ]; then
+  if [ "$#" -ne 3 ] || [ ! -f "$2" ] || [[ "$3" != *.webp ]]; then
+    echo "Usage: $0 --lesson <original image> <output.webp>" >&2
+    exit 2
+  fi
+  mkdir -p "$(dirname "$3")"
+  magick "$2" -auto-orient -resize '800x800>' -strip \
+    -quality 80 -define webp:method=6 "$3"
+  exit 0
+fi
+
 INPUT_DIR="$ROOT_DIR/static/img/foods/originals"
 OUTPUT_DIR="$ROOT_DIR/static/img/foods"
 BACKUP_DIR="$ROOT_DIR/static/img/foods/OrigOld"

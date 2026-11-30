@@ -61,17 +61,6 @@ for(const pm of snapshots){
   mechanism=mechanism.replace('#### Biological process',findings.map(f=>topic(f.id)).join('')+'#### Biological process');
  }
  let body=pm.content.slice(0,start)+mechanism+pm.content.slice(end);
- for(const f of findings){
-  const marker=`{/* scientific-lesson:${f.id}:start */}`;
-  const backlink=`<p><a href="#${target(f.id)}">Mechanistic explanation: ${f.finding_label.replaceAll('&','&amp;').replaceAll('<','&lt;')}</a></p>`;
-  if(body.includes(marker))body=body.replace(marker,marker+'\n'+backlink);
-  else{
-   const node=[...body.matchAll(/<ScientificFinding finding=\{\{[^\n]+ \/>/g)].find(m=>m[0].includes(`"id":"${f.id}"`));
-   if(!node)throw Error('Rendered Finding missing: '+f.id);
-   const at=node.index+node[0].length;
-   body=body.slice(0,at)+`\n\n${marker}\n${backlink}\n{/* scientific-lesson:${f.id}:end */}`+body.slice(at);
-  }
- }
  const a=body.indexOf('### 4.1 Scientific Findings'),b=body.indexOf('## 5.',a);
  if(a<0||b<0)throw Error('Findings boundary missing');
  body=body.slice(0,a)+expectedFindingsSection(pm.data,body).block+'\n\n'+body.slice(b);

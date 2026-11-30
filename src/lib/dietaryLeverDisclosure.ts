@@ -1,4 +1,4 @@
-import {isScientificPrinciple,scientificPrincipleLabel,findingEvidenceHref} from './scientificPrinciples.mjs';
+import {isScientificPrinciple,scientificPrincipleLabel,scientificPrinciples,findingEvidenceHref} from './scientificPrinciples.mjs';
 import {dietaryConfidenceFor} from "./dietaryConfidence.mjs";
 /**
  * Client mirror of scripts/lib/dietary-lever-disclosure.mjs
@@ -220,7 +220,11 @@ function supportingFindingLink(
   const finding = findings.find((row) => String(row?.id || "") === id);
   const label = String(finding?.finding_label || "").trim();
   if (!label) return null;
-  return { id, label: isScientificPrinciple(frontMatter, id) ? scientificPrincipleLabel(finding, frontMatter) : findingReaderLabel(finding, frontMatter), href: findingEvidenceHref(frontMatter, id) };
+  if (isScientificPrinciple(frontMatter, id)) {
+    const principle = scientificPrinciples(frontMatter).find(row => row.original_finding_id === id);
+    return { id, label: scientificPrincipleLabel(finding, frontMatter), href: `?review=1#${principle.id.toLowerCase()}` };
+  }
+  return { id, label: findingReaderLabel(finding, frontMatter), href: findingEvidenceHref(frontMatter, id) };
 }
 
 function evidenceSourceReferences(

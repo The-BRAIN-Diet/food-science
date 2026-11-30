@@ -72,12 +72,15 @@ export default function ScientificHypothesis({hypothesis, leverFor, sharedLever}
   <strong>Historical provenance</strong>{list(h.provenance)}{h.historical_relationship&&<><p><strong>Historical page reference:</strong> {h.historical_relationship.page_pm} → <a href={h.historical_relationship.href}>{h.historical_relationship.linked_pm}</a></p><p><strong>Original explanation:</strong> {h.historical_relationship.original_explanation}</p><p><strong>Prior review explanation:</strong> {h.historical_relationship.review_explanation}</p></>}<p><strong>Reviewed:</strong> {h.review_date}. <code>{h.id}</code></p>
  </>;
  return <details id={anchor} className="scientific-hypothesis" style={{border:'1px dashed #667085',borderRadius:6,padding:'0.6rem 0.8rem',margin:'0.75rem 0'}}>
-  <summary className="brs-fm-hub-summary" style={{cursor:'pointer',fontWeight:600}}><span className="brs-fm-hub-chevron" aria-hidden="true" /><span>Hypothesis-{h.id.split('-H')[1]} — {h.title} <span className="hypothesis-status" style={{fontSize:'0.85em',border:'1px solid #667085',borderRadius:4,padding:'0.1em 0.4em',marginLeft:'0.5em'}}>{h.status}</span></span></summary>
+  <summary className="brs-fm-hub-summary" style={{cursor:'pointer',fontWeight:600}}><span className="brs-fm-hub-chevron" aria-hidden="true" /><span>Hypothesis-{h.id.split('-H')[1]} — {h.title} <span className="hypothesis-status" style={{fontSize:'0.85em',border:'1px solid #667085',borderRadius:4,padding:'0.1em 0.4em',marginLeft:'0.5em'}}>{h.status}</span>{assessment && <span className="brain-sf-confidence-compact">{' · '}<EvidenceConfidenceIndicator score={assessment.adjusted} srPrefix="Synthesised Evidence Confidence" /></span>}</span></summary>
   {h.what_this_means && (
     <div className="brain-sf-interpretation">
       <p className="brain-sf-interpretation-label"><strong>What this means</strong></p>
       <p className="brain-sf-interpretation-body">{h.what_this_means}</p>
     </div>
+  )}
+  {assessment && (
+    <p className="brain-sf-confidence-compact"><strong>Evidence confidence:</strong>{' '}<EvidenceConfidenceIndicator score={assessment.adjusted} srPrefix="Synthesised Evidence Confidence" /></p>
   )}
   <HubDisclosure label="Rationale">
     <p><strong>Scientific hypothesis.</strong> Scientific admission is required before any proposed mechanism relationship can be approved, including when a hypothesis is marked Supported.</p>
@@ -108,7 +111,6 @@ type Assessment = {
 export function HypothesisAssessment({assessment}: {assessment: Assessment}) {
   const {D, B, P, R} = assessment.factors;
   return <HubDisclosure id={assessment.id} className="hypothesis-sec-assessment" label="Explore the Scoring">
-        <p className="brain-sf-confidence-compact"><strong>Evidence confidence:</strong>{' '}<EvidenceConfidenceIndicator score={assessment.adjusted} srPrefix="Synthesised Evidence Confidence" /></p>
         <p><strong>D{D} / B{B} / P{P} / R{R}</strong> · {assessment.raw}/8 raw · {assessment.adjusted}/8 adjusted · {assessment.disposition}, {assessment.date}.</p>
         <ul>
           <li><strong>Directness</strong> · {assessment.directness}</li>
