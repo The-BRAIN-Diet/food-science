@@ -7,6 +7,8 @@ description: Learn about The BRAIN Diet and our mission
 
 The BRAIN Diet (Bio Regulation Algorithm and Integrated Neuronutrition) is a systems-based nutrition framework designed to support brain health through evidence-informed dietary strategies.
 
+[Contact us](/contact/) for enquiries about The BRAIN Diet.
+
 ## Our Story
 
 <img src="/img/team/paul-houston.jpg" alt="Paul Houston" class="team-photo-square" />

@@ -542,7 +542,7 @@
   gap: 0.35rem;
 }
 
-.training-interest-fields :is(input, textarea) {
+.training-interest-fields :is(input, select, textarea) {
   width: 100%;
   padding: 0.65rem;
   border: 1px solid var(--ifm-color-emphasis-300);
@@ -564,7 +564,7 @@
   --ifm-button-border-color: var(--ifm-button-background-color);
 }
 
-.training-interest-fields :is(input, textarea):focus-visible {
+.training-interest-fields :is(input, select, textarea):focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 2px;
 }

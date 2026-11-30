@@ -361,7 +361,9 @@ const config: Config = {
   customFields: {
     includeInternalDocs,
     includeTherapeuticAreas,
-    trainingInterestPrivacyEmail: trainingInterestEnabled ? trainingPrivacyEmail : null,
+    enquiryEnabled: process.env.CONTEXT === 'production' && Boolean(trainingPrivacyEmail),
+    trainingInterestEnabled,
+    privacyEmailParts: trainingPrivacyEmail?.split('@') ?? [],
   },
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -753,6 +755,13 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
+      links: [
+        {label: 'Contact', to: '/contact/'},
+        {label: 'Privacy Policy', to: '/privacy/'},
+        {
+          html: `<a class="footer__link-item" href="https://www.linkedin.com/company/the-brain-diet-limited/" aria-label="The BRAIN Diet on LinkedIn"><img src="/site-icon/linkedin.svg" width="16" height="16" alt="" /> LinkedIn</a>`,
+        },
+      ],
       copyright: `Copyright © ${new Date().getFullYear()} The BRAIN Diet. All rights reserved.<br/>THE BRAIN DIET LIMITED - Company number 16886759 - Registered in the U.K.`,
     },
     prism: {

@@ -7,6 +7,8 @@ description: Meet the Advisory Board of The BRAIN Diet
 
 The BRAIN Diet Advisory Board consists of globally renowned experts in biology, chemistry, nutrition, neurochemistry, and psychology who provide strategic guidance and scientific oversight for The BRAIN Diet framework.
 
+[Contact us](/contact/) for enquiries about The BRAIN Diet.
+
 ## Advisory Board Members
 
 ### Larry Callahan

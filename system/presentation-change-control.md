@@ -92,3 +92,7 @@ Author requested moving constituent weights out of Biological effect into the su
 ## Resistant-starch Hypothesis — owner approved 29 November 2026
 
 The canonical BRS5–FM1–PM1 / PM1-H1 disclosure sits in Section 4 before Scientific Findings with its sources, methodological limitations and SEC assessment. The existing Resistant starch input appears once under Key Constraints in the standard dietary-input renderer. Keep the existing ID, Unestablished status and Type B non-admission. The corrected rendering is pending owner visual review.
+
+## Shared Contact / Enquiries page
+
+The owner requested one Contact page, linked from the footer, About Us and Advisory Board. The page reuses the existing form layout and presents name, email, optional organisation, enquiry category, message and an enquiry-specific privacy notice. Netlify stores enquiries in their own form. Submitting an enquiry does not confer marketing consent. Both forms and the footer link to one Privacy Policy page. The policy offers an email reveal and a Contact form route for privacy requests. The forms do not display an email address.

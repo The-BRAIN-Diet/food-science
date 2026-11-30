@@ -1,4 +1,5 @@
 import type {ReactNode} from 'react';
+import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import {useLocation} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -8,8 +9,7 @@ const formName = 'brain-training-interest';
 
 export default function TrainingInterest(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
-  const privacyEmail = siteConfig.customFields?.trainingInterestPrivacyEmail;
-  const live = typeof privacyEmail === 'string' && privacyEmail.length > 0;
+  const live = siteConfig.customFields?.trainingInterestEnabled === true;
 
   const {search} = useLocation();
   const source = new URLSearchParams(search);
@@ -65,9 +65,9 @@ export default function TrainingInterest(): ReactNode {
         <section id="training-interest-privacy">
           <h2>Privacy</h2>
           {live ? (
-            <p>The BRAIN Diet Company Ltd uses the information you submit to manage training interest and email you about BRAIN training. Netlify processes submissions on our behalf. If you came from a Scientific Lesson, we also record its ID and the originating page to understand which topics prompt interest. To stop updates or ask us to access or delete your details, email <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>.</p>
+            <p>The BRAIN Diet Company Ltd uses the information you submit to manage training interest and email you about BRAIN training. Netlify processes submissions on our behalf. If you came from a Scientific Lesson, we also record its ID and the originating page to understand which topics prompt interest. To withdraw consent or exercise your data protection rights, see our <Link to="/privacy/">Privacy Policy</Link>.</p>
           ) : (
-            <p>This preview does not accept or store names, email addresses or professional background.</p>
+            <p>This preview does not accept or store names, email addresses or professional background. See our <Link to="/privacy/">Privacy Policy</Link>.</p>
           )}
         </section>
       </main>

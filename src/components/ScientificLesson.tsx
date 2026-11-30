@@ -175,7 +175,7 @@ export default function ScientificLesson({
   id, lessonId, pmId, findingId, title, introduction, takeaway, trainingCopy, stages, references,
 }: Props) {
   const {siteConfig} = useDocusaurusContext();
-  const collectingInterest = Boolean(siteConfig.customFields?.trainingInterestPrivacyEmail);
+  const collectingInterest = Boolean(siteConfig.customFields?.trainingInterestEnabled);
   const interestUrl = `/training-interest/?pm=${encodeURIComponent(pmId)}&lesson=${encodeURIComponent(lessonId)}`;
   const panelId = `${id}-panel`;
   return (
