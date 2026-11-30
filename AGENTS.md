@@ -2,15 +2,15 @@
 
 ## Mandatory new-session orientation
 
-Start with [project-knowledge/START-HERE.md](project-knowledge/START-HERE.md). Use [project context](project-knowledge/PROJECT-CONTEXT.md), [decisions](project-knowledge/DECISIONS.md), [handoffs](project-knowledge/handoffs/INDEX.md) and [system authority index](system/INDEX.md). Canonical scientific records and authoritative contracts take precedence over summaries and handoffs; preserve all existing instructions below.
+Read the root [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md) at the beginning of every session and after each context compression. Follow its [Master Task Register](project-knowledge/MASTER-TASK-REGISTER.md) link and consult relevant outstanding tasks before proceeding. Also use the existing [orientation checklist](project-knowledge/START-HERE.md), [decisions](project-knowledge/DECISIONS.md), [handoffs](project-knowledge/handoffs/INDEX.md) and [system authority index](system/INDEX.md). Canonical scientific records and authoritative contracts take precedence over summaries and handoffs.
 
-## Cross-conversation context
+## Task continuity and handover
 
-Read [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md) for architecture and authoritative-document pointers, then [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) for the dated work checkpoint. These are navigation/status aids, not replacements for governance or author approval. Verify current Git state and source manifests before resuming; update the handoff after meaningful checkpoints, keeping approved decisions, proposals and incomplete work distinct.
+Persist new owner instructions in the Master Task Register before implementation. Update task status during implementation and at handover, with the current revision, evidence and remaining work. Preserve outstanding instructions until explicitly completed or withdrawn. Read [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) and verify the Git worktree and sources before resuming. Keep approved decisions, proposals and incomplete work distinct.
 
 ## Mandatory first step for PM reviews
 
-Read [PM Review — Execution Priorities and Lessons Learned](system/pm-review-execution-priorities.md) before PM-specific review or implementation.
+Read [PM Review — Execution Priorities and Lessons Learned](system/pm-review-execution-priorities.md) before PM-specific review, including any Stage 2A or 2B execution. Apply the authoritative Stage 2A and Stage 2B contracts and their linked governance during execution and final validation.
 
 ## Agreed PM schema and template changes
 

@@ -1,0 +1,233 @@
+# Master Task Register
+
+The register tracks work across agents and worktrees. [Project context](../PROJECT-CONTEXT.md) is the entry point. Scientific and presentation authorities remain in the [system index](../system/INDEX.md). Dated handoffs and review reports supply implementation evidence.
+
+## Tasks
+
+| Task | Status | Complete instructions and evidence |
+|---|---|---|
+| PM-001 · PM review execution and recurring errors | Owner-approved operational guidance. Continue applying it to PM reviews. | [Complete P01–P16 and lessons learned](../system/pm-review-execution-priorities.md). [Original request and approval](#pm-001-original-instructions). [PM1 Stage 2A](../system/brs1-fm1-pm1-stage2a-report.md), [PM1 Stage 2B](../system/brs1-fm1-pm1-stage2b-report.md), [PM2 Stage 2A](../system/brs1-fm1-pm2-lat1-stage2a-report.md) and [PM2 Stage 2B](../system/brs1-fm1-pm2-lat1-stage2b-report.md) are implementation records. |
+| PM-002 · Database records in academic references | Implemented and validated locally. Publication pending. | [Original instructions](#pm-002-original-instructions), [Emergency Repair EXEC](../system/pm-emergency-repair-exec.md) and [database provenance archive](../system/database-reference-provenance.bib). The local build and bibliography key validator passed. The older PM reference suite had six failures on both the baseline and the modified checkout. |
+| OPS-001 · Persistent task instructions and recovery test | Implemented locally. The recovered instructions and review pages are available. | [Original instructions](#ops-001-original-instructions). |
+
+## Maintaining the register
+
+- Record a stable task ID, the complete owner instructions, current status, scope and any approval boundary before starting implementation. Keep the verbatim instruction in the entry or link to the existing repository EXEC that contains the full instruction. A short summary or chat-only link is insufficient.
+- Append amendments and link evidence. Update status as work moves through implementation, verification and handover. Record the checkout or commit, validation and remaining action where applicable. Keep pending and blocked tasks open until the owner withdraws them or the work is verified complete. Retain the original entry and its history after completion or withdrawal.
+- This is one Git-tracked register. Before editing from a parallel worktree, locate the current register checkout with `git worktree list` and read the newest shared revision or pending change from that checkout. Coordinate writes when agents are editing the same entry. Commit scoped register updates for handover so other worktrees can read or incorporate the same revision rather than starting another register.
+- The [handoff index](handoffs/INDEX.md) and [review index](../review/INDEX.md) retain earlier workstream instructions and decisions. Bring relevant outstanding tasks forward with their full source and status as they are resumed. An item’s absence from this table does not close it.
+
+To refresh the localhost review, run `node scripts/render-task-review.mjs <existing-localhost-preview-root>` from the repository. The generated pages are for local review. The Markdown sources remain canonical.
+
+## OPS-001 original instructions
+
+> Inspect the existing AGENTS.md and project-context.md files before introducing any new operational memory architecture.
+>
+> Reuse the existing project-context.md as the central project context and navigation point.
+>
+> Establish or reuse a canonical Master Task Register containing the complete original task instructions, implementation status and links to individual EXECs.
+>
+> Update AGENTS.md to require agents to:
+>
+> - Read project-context.md at the beginning of each session and following context compression.
+> - Follow its link to the Master Task Register and consult relevant outstanding tasks.
+> - Persist new instructions in the register before commencing implementation.
+> - Maintain task status throughout implementation and at session handover.
+> - Preserve all outstanding instructions until explicitly completed or withdrawn.
+>
+> Add a prominent link to the Master Task Register within project-context.md.
+>
+> Ensure the register is accessible across parallel agents and Git worktrees and is rendered through the existing browser-based review interface.
+>
+> Recover the complete original emergency repair list as the first test of this architecture.
+>
+> Do not create redundant context files or duplicate existing governance structures.
+
+The owner identified the 10:45 source as `outputs/pm-review-execution-priorities.md` and added:
+
+> The consolidated list is here:
+>
+> /Users/paulhouston/Documents/Codex/2026-11-29/can-x20/outputs/pm-review-execution-priorities.md
+>
+> It contains P01–P16 and the recurring PM errors.
+>
+> Open the complete document in the browser.
+>
+> Preserve it and link it from project-context.md. Update AGENTS.md to require agents to consult it before undertaking PM reviews, including authoritative 2A/2B execution.
+>
+> Reconcile its contents with the emergency repair EXEC and existing implementation records. Do not overwrite or lose any original instructions.
+
+## PM-002 original instructions
+
+> ok we have another error to add to the PM emergency repair list exec '&#x20;
+>
+> - [30] [UniProt Consortium — UniProtKB P00439 — human phenylalanine-4-hydroxylase](https://thebraindiet.org/docs/papers/BRAIN-Diet-References/#pm_source_uniprot_p00439)
+> - [31] [Rhea — Rhea 20273 — phenylalanine hydroxylation](https://thebraindiet.org/docs/papers/BRAIN-Diet-References/#pm_source_rhea_20273)
+> - [32] [UniProt Consortium — UniProtKB P07101 — Tyrosine 3-monooxygenase](https://thebraindiet.org/docs/papers/BRAIN-Diet-References/#pm_source_uniprot_p07101)
+> - [33] [UniProt Consortium — UniProtKB P17752 — Tryptophan 5-hydroxylase 1](https://thebraindiet.org/docs/papers/BRAIN-Diet-References/#pm_source_uniprot_p17752)
+> - [34] [UniProt Consortium — UniProtKB P20711 — Aromatic-L-amino-acid decarboxylase](https://thebraindiet.org/docs/papers/BRAIN-Diet-References/#pm_source_uniprot_p20711)' we never list db entries in the references and especially in our bibliography; that is only for academic references
+
+> please check our bibliography and delete any such refefences
+
+## PM-001 original instructions
+
+> # Executive Instruction — PM Review Execution Architecture
+>
+> ## 1. Objective
+>
+> Reduce the operational complexity of systematic PM review while preserving the authoritative scientific and implementation governance established in Stage 2A and Stage 2B.
+>
+> The existing instructions contain extensive accumulated requirements, historical corrections and implementation decisions. Agents should not depend on recalling thousands of lines of instructions simultaneously to execute a successful PM review.
+>
+> Move towards template-driven, validation-backed execution, concentrating agent intelligence on scientific judgement and evidence interpretation.
+>
+> ## 2. Create a mandatory execution pre-file
+>
+> Create a concise, living document entitled **PM Review — Execution Priorities and Lessons Learned**.
+>
+> This becomes the mandatory first instruction for every PM review.
+>
+> Its purpose is to prioritise recurring execution errors, recent methodological amendments, important scientific distinctions and lessons learned from previous PM reviews.
+>
+> Stage 2A and Stage 2B remain authoritative. The pre-file provides operational prioritisation rather than an alternative governance system.
+>
+> ## 3. Initial execution priorities
+>
+> Use the following owner and ChatGPT-identified priorities as the starting baseline.
+>
+> | ID | Priority | Required behaviour |
+> |---|---|---|
+> | P01 | PM mission and scope | Establish and respect the PM mission before reviewing its science. Avoid scope creep into mechanisms owned by other PMs. |
+> | P02 | Scientific sufficiency and proportionality | Establish material relevance before commissioning additional research or undertaking SEC appraisal. Stop when the science is sufficient. |
+> | P03 | Scientific Finding retention | Do not retain Findings merely because they are scientifically valid. Retain those that materially contribute to biological understanding, intervention justification, credible Hypotheses or significant regulatory dependencies. |
+> | P04 | Scientific Principle creation | Do not automatically create Principles to replace retired Findings. Apply the same sufficiency and proportionality criteria. |
+> | P05 | Direct database verification | Accepted database-verified dietary mappings do not automatically require a standalone Scientific Principle. Reuse verified provenance and create Principles only where they add distinct scientific value. |
+> | P06 | Type A versus Type B | Distinguish biological capacity and resource provision from experimentally supported regulation. Do not require additional-intake benefit for a capacity relationship. |
+> | P07 | Proposition-specific appraisal | Appraise the precise biological relationship being asserted. Do not demand evidence of downstream effects beyond the scope of the relationship. |
+> | P08 | Proposition-level deduplication | Deduplicate biological propositions, not substances. A substance may legitimately support multiple distinct biological relationships. |
+> | P09 | SEC dimensional integrity | Do not penalise indirectness twice through Directness and Precision. Distinguish replication from complementary evidence and missing information from demonstrated weakness. |
+> | P10 | Hypothesis qualification | Distinguish Hypothesis eligibility, scientific status and dietary admission. Preserve the approved Hypothesis architecture and prevent unqualified downstream projections. |
+> | P11 | Scientific interpretation | Make *What this means* biologically and nutritionally informative. Explain significance, practical implications and material connections rather than merely repeating limitations. |
+> | P12 | Scientific narrative duplication | Do not duplicate scientific explanations between the mechanism narrative and individual Findings. Preserve unique scientific content while eliminating repetition. |
+> | P13 | Template-first presentation | Reuse canonical templates, shared renderers, components and CSS. Do not invent alternative presentation structures or local styling. |
+> | P14 | Provenance and governance | Preserve canonical identities, historical assessments and evidence provenance. Escalate material admission changes for owner approval. |
+>
+> These priorities are an initial baseline, not an exhaustive list.
+>
+> ## 4. Codex review and additional recommendations
+>
+> Review the current authoritative Stage 2A and Stage 2B instructions, associated governance contracts, recent PM reviews, correction history and implementation reports.
+>
+> Pay particular attention to:
+>
+> \- Repeated errors requiring owner intervention.
+> \- Recently approved methodological amendments.
+> \- Instructions that agents have repeatedly overlooked or misinterpreted.
+> \- Presentation inconsistencies despite existing templates.
+> \- Unnecessary research, duplication and scope expansion.
+> \- Scientific or technical decisions that have required repeated clarification.
+>
+> Identify additional execution priorities not adequately covered by P01–P14.
+>
+> For each proposed additional priority, explain briefly:
+>
+> \- The recurring error or execution risk.
+> \- The required corrective behaviour.
+> \- Whether it requires agent judgement or can be enforced programmatically.
+> \- Its relative importance to successful PM review.
+>
+> Consolidate overlapping priorities rather than simply expanding the list.
+>
+> Present the proposed complete priority file for owner review.
+>
+> ## 5. Template-first implementation
+>
+> Identify and explicitly reference the canonical:
+>
+> \- PM template and approved reference implementations.
+> \- Shared rendering components.
+> \- CSS and presentation contracts.
+> \- Scientific Principle, Finding and Hypothesis structures.
+> \- Six-atom intervention presentation.
+> \- Evidence and Audit architecture.
+> \- Existing validators and regression checks.
+>
+> Where deterministic requirements are already enforced through templates, schemas, renderers, CSS or validators, rely on those mechanisms rather than reproducing lengthy manual instructions.
+>
+> Identify any recurring presentation or structural errors that could be prevented through existing or improved automated enforcement.
+>
+> Do not undertake a framework-wide rendering refactor during this exercise.
+>
+> ## 6. Mandatory execution sequence
+>
+> For every subsequent PM review:
+>
+> 1. Read the Execution Priorities and Lessons Learned file.
+> 2. Load the canonical template, rendering references and presentation contracts.
+> 3. Establish the PM mission and conduct the initial scientific sufficiency review.
+> 4. Apply the relevant authoritative Stage 2A scientific qualification and appraisal requirements.
+> 5. Apply the relevant authoritative Stage 2B traceability and implementation requirements.
+> 6. Validate the completed PM against the execution priorities, applicable authoritative requirements and automated checks.
+> 7. Present the completed PM for owner review.
+>
+> The execution priorities must guide the review from the outset. Stage 2A and Stage 2B provide the detailed authoritative requirements during execution and the final compliance check.
+>
+> ## 7. Continuous improvement
+>
+> Use the next several PM reviews to refine this operational approach.
+>
+> When a recurring or significant execution error is identified:
+>
+> \- Determine whether the existing priority adequately addresses it.
+> \- Refine an existing priority or propose a new one where necessary.
+> \- Consider whether the error can be prevented through a template, schema, renderer or validator.
+> \- Preserve the authoritative governance while simplifying operational execution.
+>
+> Do not turn the pre-file into another extensive historical instruction document.
+>
+> It should remain concise, prioritised and focused on current execution risks. Retire operational warnings when their underlying failure modes are reliably prevented.
+>
+> ## 8. Deliverables
+>
+> Before proceeding with the next PM, present:
+>
+> 1. The proposed Execution Priorities and Lessons Learned file, incorporating P01–P14 and any additional priorities identified.
+> 2. The canonical template, CSS, renderer and validation references.
+> 3. Any significant contradictions, obsolete instructions or duplicated requirements discovered.
+> 4. Recommendations for reducing agent overhead through existing or improved automated enforcement.
+>
+> Do not rewrite the full Stage 2A or Stage 2B instructions without owner approval.
+>
+> The objective is to improve execution reliability and accelerate PM completion, not to initiate another extensive governance redesign.
+
+> Approve the proposed PM Review — Execution Priorities and Lessons Learned architecture, including P01–P16.
+>
+>
+>
+> Promote the pre-file from proposed to authoritative operational guidance and establish it as the mandatory entry point for subsequent PM reviews.
+>
+>
+>
+> Preserve the distinction between scientific reference implementations and presentation reference implementations.
+>
+>
+>
+> Approve the three targeted automated enforcement improvements:
+>
+> - Verify that SOPs render within their declared intervention category.
+> - Verify that scored Findings resolve their exact pinned SEC assessment.
+> - Verify both citation hops through numbered PM references to the intended bibliography record.
+>
+> Keep these improvements scoped and proportionate. Defer the Scientific Principle validator discrepancy until a genuine qualification requirement necessitates its resolution.
+>
+>
+>
+> Proceed with PM2 using the new execution architecture.
+>
+>
+>
+> During the next five PM reviews, actively identify execution failures and lessons not adequately addressed by the pre-file. Propose concise amendments where necessary, prioritising automated prevention over additional instructions.
+>
+>
+>
+> Do not reopen the wider governance architecture unless a material contradiction or scientific qualification issue is encountered.
