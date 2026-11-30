@@ -361,8 +361,9 @@ const config: Config = {
   customFields: {
     includeInternalDocs,
     includeTherapeuticAreas,
-    enquiryPrivacyEmail: process.env.CONTEXT === 'production' ? trainingPrivacyEmail || null : null,
-    trainingInterestPrivacyEmail: trainingInterestEnabled ? trainingPrivacyEmail : null,
+    enquiryEnabled: process.env.CONTEXT === 'production' && Boolean(trainingPrivacyEmail),
+    trainingInterestEnabled,
+    privacyEmailParts: trainingPrivacyEmail?.split('@') ?? [],
   },
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -754,7 +755,7 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
-      links: [{label: 'Contact', to: '/contact/'}],
+      links: [{label: 'Contact', to: '/contact/'}, {label: 'Privacy Policy', to: '/privacy/'}],
       copyright: `Copyright © ${new Date().getFullYear()} The BRAIN Diet. All rights reserved.<br/>THE BRAIN DIET LIMITED - Company number 16886759 - Registered in the U.K.`,
     },
     prism: {

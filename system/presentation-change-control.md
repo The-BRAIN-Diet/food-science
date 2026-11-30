@@ -95,4 +95,4 @@ The canonical BRS5–FM1–PM1 / PM1-H1 disclosure sits in Section 4 before Scie
 
 ## Shared Contact / Enquiries page
 
-The owner requested one Contact page, linked from the footer, About Us and Advisory Board. The page reuses the existing form layout and presents name, email, optional organisation, enquiry category, message and an enquiry-specific privacy notice. Netlify stores enquiries in their own form. Submitting an enquiry does not confer marketing consent. Public contact details are limited to the existing privacy mailbox.
+The owner requested one Contact page, linked from the footer, About Us and Advisory Board. The page reuses the existing form layout and presents name, email, optional organisation, enquiry category, message and an enquiry-specific privacy notice. Netlify stores enquiries in their own form. Submitting an enquiry does not confer marketing consent. Both forms and the footer link to one Privacy Policy page. The policy offers an email reveal and a Contact form route for privacy requests. The forms do not display an email address.

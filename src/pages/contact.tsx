@@ -1,3 +1,4 @@
+import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
@@ -10,13 +11,13 @@ const categories = [
   ['investment', 'Investment'],
   ['media', 'Media'],
   ['scientific-feedback', 'Scientific feedback'],
+  ['privacy', 'Privacy and data protection'],
   ['general', 'General enquiries'],
 ];
 
 export default function Contact() {
   const {siteConfig} = useDocusaurusContext();
-  const privacyEmail = siteConfig.customFields?.enquiryPrivacyEmail;
-  const live = typeof privacyEmail === 'string' && privacyEmail.length > 0;
+  const live = siteConfig.customFields?.enquiryEnabled === true;
 
   return (
     <Layout title="Contact" description="Send an enquiry to The BRAIN Diet.">
@@ -55,10 +56,11 @@ export default function Contact() {
         <section id="contact-privacy">
           <h2>Privacy</h2>
           {live ? (
-            <p>The BRAIN Diet Limited uses the information you submit to handle and respond to your enquiry. Netlify processes submissions on our behalf. Sending an enquiry does not sign you up for marketing emails. To ask us to access or delete your details, email <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>.</p>
+            <p>The BRAIN Diet Limited uses the information you submit to handle and respond to your enquiry. Netlify processes submissions on our behalf. Sending an enquiry does not subscribe you to marketing communications.</p>
           ) : (
             <p>This preview does not collect or store enquiry details.</p>
           )}
+          <p>For information about how we handle your personal data and how to exercise your rights, please see our <Link to="/privacy/">Privacy Policy</Link>.</p>
         </section>
       </main>
     </Layout>
