@@ -9,6 +9,7 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 | PM-001 · PM review execution and recurring errors | Owner-approved operational guidance. Continue applying it to PM reviews. | [Complete P01–P16 and lessons learned](../system/pm-review-execution-priorities.md). [Original request and approval](#pm-001-original-instructions). [PM1 Stage 2A](../system/brs1-fm1-pm1-stage2a-report.md), [PM1 Stage 2B](../system/brs1-fm1-pm1-stage2b-report.md), [PM2 Stage 2A](../system/brs1-fm1-pm2-lat1-stage2a-report.md) and [PM2 Stage 2B](../system/brs1-fm1-pm2-lat1-stage2b-report.md) are implementation records. |
 | PM-002 · Database records in academic references | **Deployed and verified · 30 November 2026.** | [Original instructions](#pm-002-original-instructions), [Emergency Repair EXEC](../system/pm-emergency-repair-exec.md), [PR #259](https://github.com/The-BRAIN-Diet/food-science/pull/259) and [PR #260](https://github.com/The-BRAIN-Diet/food-science/pull/260). Live PM1 has 29 numbered references and five unnumbered direct database links. All five destinations resolved and all 37 removed records are absent from the live bibliography. |
 | PM-003 · Six legacy PM reference test failures | **Deployed and verified · 30 November 2026.** | [PR #261](https://github.com/The-BRAIN-Diet/food-science/pull/261), [approved EXEC and six individual resolutions](../system/pm-emergency-repair-exec.md#resolve-six-legacy-pm-reference-test-failures). Both live PM9 numbered lists are contiguous. All 122 numbered anchors and bibliography destinations resolve uniquely. The broader suite retains 19 baseline failures. |
+| PM-004 · Resume systematic review after PM1 | PM2 recovered and presented read-only. Owner review and independent Cursor QA pending. PM3 prepared and held. | [Original instructions](#pm-004-original-instructions), [PM2 reconciliation, P01–P16 and Cursor handover](../system/brs1-fm1-pm2-lat1-stage2b-report.md#read-only-owner-reconciliation--30-november-2026). |
 | OPS-001 · Persistent task instructions and recovery test | Implemented locally. The recovered instructions and review pages are available. | [Original instructions](#ops-001-original-instructions). |
 
 ## Maintaining the register
@@ -232,3 +233,175 @@ The owner identified the 10:45 source as `outputs/pm-review-execution-priorities
 >
 >
 > Do not reopen the wider governance architecture unless a material contradiction or scientific qualification issue is encountered.
+
+## PM-004 original instructions
+
+> \# Executive Instruction — Resume Systematic PM Review Following PM1
+>
+> \## 1. Objective
+>
+> Resume systematic Primary Mechanism reviews from the last owner-reviewed implementation, BRS1-FM1-PM1.
+>
+> Apply the accumulated scientific, methodological and implementation improvements established during PM1, PM2, the canonical PM7 exercise and the subsequent repair cycle.
+>
+> The objective is to accelerate scientifically rigorous PM completion through established governance, template-driven implementation and independent quality assurance.
+>
+> Do not reopen the wider methodology or initiate another governance redesign.
+>
+> \## 2. Mandatory context recovery
+>
+> Before commencing scientific or implementation work, read and reconcile the following authoritative records:
+>
+> \- AGENTS.md and applicable nested instructions.
+> \- PROJECT-CONTEXT.md.
+> \- Master Task Register, including PM-001, PM-002 and PM-003.
+> \- PM Review — Execution Priorities and Lessons Learned, including all P01–P16 requirements.
+> \- PM Emergency Repair EXEC and its verification records.
+> \- PM1 Stage 2A and Stage 2B reports and owner decisions.
+> \- PM2 Stage 2A and Stage 2B reports and implementation records.
+> \- Current authoritative Stage 2A and Stage 2B contracts.
+> \- Scientific Sufficiency and Proportionality requirements.
+> \- Current SEC methodology and admission criteria.
+> \- Approved hypothesis and SOP architecture, including the canonical PM7 implementation.
+> \- Canonical PM template, presentation contracts, shared renderers and applicable validators.
+>
+> Identify any subsequent owner-approved amendments and incorporate them into the execution baseline.
+>
+> Confirm that the active worktree contains the latest applicable governance and repair commits, including PRs #259, #260 and #261, subject to their verified merge status.
+>
+> Do not rely on previous conversational context as a substitute for these records.
+>
+> \## 3. Mandatory application of P01–P16
+>
+> The complete PM Review — Execution Priorities and Lessons Learned document is mandatory operational guidance.
+>
+> Every PM review must explicitly consider:
+>
+> \| ID | Execution priority |
+> \|---|---|
+> \| P01 | PM mission and scope |
+> \| P02 | Scientific sufficiency and proportionality |
+> \| P03 | Scientific Finding retention |
+> \| P04 | Scientific Principle creation |
+> \| P05 | Direct database verification |
+> \| P06 | Type A versus Type B relationships |
+> \| P07 | Proposition-specific appraisal |
+> \| P08 | Proposition-level deduplication |
+> \| P09 | SEC dimensional integrity |
+> \| P10 | Hypothesis qualification |
+> \| P11 | Scientific interpretation |
+> \| P12 | Scientific narrative deduplication |
+> \| P13 | Template-first presentation |
+> \| P14 | Provenance and approval |
+> \| P15 | Citation and assessment routes |
+> \| P16 | Review of the served page |
+>
+> Apply these priorities from the beginning of each review, not merely as a retrospective compliance exercise.
+>
+> The final PM review report must include a concise P01–P16 compliance record, identifying:
+>
+> \- Satisfied requirements.
+> \- Requirements not applicable to the PM, with a brief reason.
+> \- Exceptions, unresolved issues or decisions requiring owner approval.
+>
+> Do not accept a generic assertion that all priorities have been followed.
+>
+> Reuse automated validation wherever possible. Reserve manual scientific judgement for requirements that cannot be reliably enforced programmatically.
+>
+> \## 4. Recover and review PM2
+>
+> PM2 was progressed through Stage 2A and Stage 2B, but its implementation has not yet been reviewed by the owner.
+>
+> Before undertaking further PM implementation:
+>
+> 1\. Recover the complete PM2 implementation and associated reports.
+> 2\. Establish the exact reviewed baseline and subsequent changes.
+> 3\. Reconcile PM2 against the current P01–P16 priorities and subsequent approved methodological amendments.
+> 4\. Identify material discrepancies without automatically reopening completed scientific research.
+> 5\. Present the latest rendered PM2 page in the browser.
+> 6\. Provide a concise scientific and implementation summary, including outstanding decisions and validation results.
+>
+> Distinguish implementation completion from owner approval.
+>
+> Do not silently modify PM2 before presenting the reconciliation findings.
+>
+> \## 5. Resume sequential PM execution
+>
+> Following owner review and approval of PM2, resume the natural BRS1-FM1 sequence:
+>
+> \- PM3
+> \- PM4
+> \- PM5
+> \- Subsequent PMs in their canonical order.
+>
+> PM5 remains an important methodological test case but must not be used as a reason to bypass preceding mechanisms.
+>
+> For each PM:
+>
+> 1\. Establish the canonical mission and boundaries.
+> 2\. Inventory existing scientific records and dependencies.
+> 3\. Apply scientific sufficiency and proportionality.
+> 4\. Execute authoritative Stage 2A.
+> 5\. Execute authoritative Stage 2B.
+> 6\. Validate scientific records, presentation and downstream projections.
+> 7\. Undertake independent quality assurance.
+> 8\. Present the rendered PM and review findings for owner approval.
+>
+> Preserve valid existing scientific work. Do not treat systematic review as a requirement to reconstruct each PM from first principles.
+>
+> \## 6. Codex–Cursor coordinated quality assurance
+>
+> Use the approved coordinated-agent approach.
+>
+> Codex remains responsible for scientific review, implementation and reconciliation.
+>
+> Cursor agents should independently assess:
+>
+> \- Scientific reasoning, evidence interpretation and proportionality.
+> \- Governance compliance, including P01–P16, SEC, hypotheses and SOPs.
+> \- Technical implementation, canonical templates, references, rendering and downstream integrity.
+>
+> Prepare a persistent handover identifying the authoritative files, baseline commit, reviewed PM, implementation changes and acceptance criteria.
+>
+> Cursor initially operates in review-only mode. Findings must be recorded and returned to Codex for reconciliation.
+>
+> Do not permit uncontrolled concurrent editing of the same PM.
+>
+> Agent agreement does not constitute independent scientific validation.
+>
+> \## 7. Preserve outstanding decisions and stopping rules
+>
+> The following remain explicitly deferred:
+>
+> \- Scientific Principle validator discrepancy, unless a genuine qualification requirement necessitates resolution.
+> \- PM1 meal-protein distribution.
+> \- The 19 remaining baseline reference and bibliography test failures, unless directly relevant to the PM under review or indicative of a material regression.
+>
+> Do not reopen these matters without a specific justification.
+>
+> Continue the approved five-PM lessons-learned exercise. Prioritise automated prevention of recurring errors over expanding the instruction set.
+>
+> Apply scientific stopping rules throughout. Additional research must materially contribute to the PM mission or an unresolved qualification decision.
+>
+> \## 8. Operational continuity
+>
+> Maintain the Master Task Register as the authoritative operational record.
+>
+> Persist new instructions, approvals, findings and implementation status before proceeding with dependent work.
+>
+> Maintain links between the register, individual PM reports, EXECs and verification records.
+>
+> Use existing project-context and AGENTS.md architecture. Do not create redundant registers or governance documents.
+>
+> \## 9. Immediate deliverables
+>
+> Before commencing PM3, present:
+>
+> 1\. Confirmation of the recovered authoritative execution baseline.
+> 2\. Current scientific review status of BRS1-FM1-PM1 through PM5.
+> 3\. PM2 rendered page and concise reconciliation report.
+> 4\. PM2 P01–P16 compliance record.
+> 5\. Any outstanding owner decisions.
+> 6\. Cursor QA handover readiness.
+>
+> \*\*Immediate instruction: recover PM2 and present it for owner review. Prepare PM3 for subsequent execution, but do not commence its scientific implementation until authorised.\*\*
