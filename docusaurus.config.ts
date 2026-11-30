@@ -361,6 +361,7 @@ const config: Config = {
   customFields: {
     includeInternalDocs,
     includeTherapeuticAreas,
+    enquiryPrivacyEmail: process.env.CONTEXT === 'production' ? trainingPrivacyEmail || null : null,
     trainingInterestPrivacyEmail: trainingInterestEnabled ? trainingPrivacyEmail : null,
   },
 
@@ -753,6 +754,7 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
+      links: [{label: 'Contact', to: '/contact/'}],
       copyright: `Copyright © ${new Date().getFullYear()} The BRAIN Diet. All rights reserved.<br/>THE BRAIN DIET LIMITED - Company number 16886759 - Registered in the U.K.`,
     },
     prism: {
