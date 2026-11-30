@@ -385,7 +385,11 @@
 }
 
 .brs-fm-hub-chevron::before {
-  content: "▸";
+  content: "";
+  width: 0.36em;
+  height: 0.48em;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
 }
 
 .brs-fm-hub-pm-list {
