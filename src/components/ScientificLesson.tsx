@@ -39,6 +39,7 @@ type Props = {
   pmId: string;
   findingId: string;
   title: string;
+  subtitle?: string;
   introduction: ReactNode;
   takeaway?: ReactNode;
   trainingCopy?: ReactNode;
@@ -172,7 +173,7 @@ function TrainingPreview({id, preview, interestUrl}: {id: string; preview: Lesso
 }
 
 export default function ScientificLesson({
-  id, lessonId, pmId, findingId, title, introduction, takeaway, trainingCopy, stages, references,
+  id, lessonId, pmId, findingId, title, subtitle, introduction, takeaway, trainingCopy, stages, references,
 }: Props) {
   const {siteConfig} = useDocusaurusContext();
   const collectingInterest = Boolean(siteConfig.customFields?.trainingInterestEnabled);
@@ -191,6 +192,7 @@ export default function ScientificLesson({
               SCIENTIFIC LESSON · {lessonId}
             </span>
             <strong>{title}</strong>
+            {subtitle && <em>{subtitle}</em>}
           </span>
         </button>
         <div id={panelId} className="brs-fm-hub-panel scientific-lesson-panel" hidden>
