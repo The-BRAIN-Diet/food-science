@@ -282,15 +282,15 @@
   color: var(--ifm-color-primary);
 }
 
-.scientific-hypothesis > summary {
+summary.brs-fm-hub-summary {
   list-style: none;
 }
 
-.scientific-hypothesis > summary::-webkit-details-marker {
+summary.brs-fm-hub-summary::-webkit-details-marker {
   display: none;
 }
 
-.scientific-hypothesis[open] > summary > .brs-fm-hub-chevron {
+details[open] > summary.brs-fm-hub-summary > .brs-fm-hub-chevron {
   transform: rotate(90deg);
 }
 
@@ -2317,4 +2317,18 @@ main:has(.input-substance-food-review) .row > .col:has(.input-substance-food-rev
   display: inline-block;
   max-width: calc(100% - 3em);
   vertical-align: top;
+}
+
+.footer__links:has(> .footer__link-item > a[href="https://www.linkedin.com/company/the-brain-diet-limited/"]) {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer__links > .footer__link-item:has(a[href="https://www.linkedin.com/company/the-brain-diet-limited/"]) {
+  margin-inline-start: auto;
+}
+
+.footer__link-separator:has(+ .footer__link-item > a[href="https://www.linkedin.com/company/the-brain-diet-limited/"]) {
+  display: none;
 }

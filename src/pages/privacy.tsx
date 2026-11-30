@@ -26,7 +26,7 @@ export default function Privacy() {
         {typeof localPart === 'string' && localPart && typeof domain === 'string' && domain && (
           <EmailReveal localPart={localPart} domain={domain} />
         )}
-        <p>You can also use our <Link to="/contact/">Contact form</Link> and choose <strong>Privacy and data protection</strong>. This route works without the email reveal.</p>
+        <p>You can also use our <Link to="/contact/">Contact form</Link> and choose <strong>Privacy and data protection</strong>.</p>
         <p>You can raise a concern with the UK Information Commissioner’s Office. <a href="https://ico.org.uk/make-a-complaint/">How to make a complaint</a>.</p>
       </main>
     </Layout>
