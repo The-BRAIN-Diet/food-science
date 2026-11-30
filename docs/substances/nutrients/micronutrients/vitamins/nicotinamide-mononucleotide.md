@@ -40,6 +40,6 @@ See the evidence-qualified precursor pathways connected to [NAD metabolism](/doc
 
 ## References
 
-[1] UniProt Consortium (2026). [Human NRK1, Q9NWW6](/docs/papers/BRAIN-Diet-References#uniprot_nrk1_recovery_2026). Entry version 170, retrieved 26 October 2026. Rhea 14017 includes oxidised beta-NMN (CHEBI:14649).
+[1] UniProt Consortium (2026). [Human NRK1, Q9NWW6](https://www.uniprot.org/uniprotkb/Q9NWW6/entry). Entry version 170, retrieved 26 October 2026. Rhea 14017 includes oxidised beta-NMN (CHEBI:14649).
 
-[2] UniProt Consortium (2026). [Human NMNAT1, Q9HAN9](/docs/papers/BRAIN-Diet-References#uniprot_nmnat1_recovery_2026). Entry version 202, Rhea 21360, retrieved 26 October 2026. Reaction provenance.
+[2] UniProt Consortium (2026). [Human NMNAT1, Q9HAN9](https://www.uniprot.org/uniprotkb/Q9HAN9/entry). Entry version 202, Rhea 21360, retrieved 26 October 2026. Reaction provenance.

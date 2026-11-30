@@ -40,7 +40,7 @@ See the evidence-qualified precursor pathways connected to [NAD metabolism](/doc
 
 ## References
 
-[1] UniProt Consortium (2026). [Human NRK1, Q9NWW6](/docs/papers/BRAIN-Diet-References#uniprot_nrk1_recovery_2026). Entry version 170, Rhea 14017, retrieved 26 October 2026. Reaction provenance.
+[1] UniProt Consortium (2026). [Human NRK1, Q9NWW6](https://www.uniprot.org/uniprotkb/Q9NWW6/entry). Entry version 170, Rhea 14017, retrieved 26 October 2026. Reaction provenance.
 
 [2] Trammell et al. (2016). [Nicotinamide Riboside Is a Major NAD+ Precursor Vitamin in Cow Milk](/docs/papers/BRAIN-Diet-References#trammell_nr_milk_2016). Primary composition analysis; milk form and sample variability remain.
 

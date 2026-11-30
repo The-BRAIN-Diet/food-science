@@ -30,7 +30,7 @@
 | P12 · Narrative deduplication | Keep unique mechanism context, descriptive topic headings and boundaries in Section 4. Give each Finding its own scientific explanation, with no repeated summary or stand-alone “Mechanistic explanation” link. |
 | P13 · Template first | Start from the canonical template and renderers. Reuse the standard disclosure styles and six atoms. Verify every intervention sits in its governed category, even when its underlying metadata is already correct. |
 | P14 · Provenance and approval | Preserve canonical IDs, exact propositions, immutable SEC assessments, historical sources and valid admissions. Reconcile dependent links and projections before changing active presentation. Escalate material scientific or admission changes for owner approval. |
-| P15 · Citation and assessment routes | Use the canonical author–year citation with a linked bracketed number. Verify both hops through PM References to the matching master bibliography entry. For scored Findings, verify the collapsed score and the exact Evidence & Audit target. |
+| P15 · Citation and assessment routes | Use the canonical author–year citation with a linked bracketed number. Verify both hops through PM References to the matching master bibliography entry. For scored Findings, verify the collapsed score and the exact Evidence & Audit target. Apply the citation hops to academic sources. Keep database records in the verification and audit route. See the [PM Emergency Repair EXEC](pm-emergency-repair-exec.md). |
 | P16 · Review the served page | Verify the rendered page on localhost, including collapsed and expanded states, category nesting and deep links. Build in a separate directory and promote only a completed build. Report scoped failures and baseline failures separately. |
 
 ## Load these references
@@ -49,6 +49,14 @@
 - Choose the affected regression checks from [citation routes](../scripts/pm-reference-cleanup.test.mjs), [Finding presentation](../scripts/scientific-finding-presentation.test.mjs), [Hypothesis rendering](../scripts/brs5-pm1-hypothesis.test.mjs), [Evidence & Audit](../scripts/pm8-evidence-tabs.test.mjs) and [canonical projections](../scripts/canonical-scientific-projections.test.mjs). Run the relevant KC, food and relationship checks when those outputs change.
 - Run the [rendered PM checker](../scripts/check-rendered-pm-review.mjs) with the PM source, built PM HTML and built master bibliography HTML. It checks SOP category ancestry, collapsed Finding score binding and numbered citation routes.
 - On localhost, sample the affected disclosures and their closed/open scoring, category placement, both citation hops and audit deep links. Compare affected admissions, histories and downstream projections against the baseline. Automated structure and link checks support scientific review. Scientific sufficiency, proposition equivalence and interpretation require judgement.
+
+## Major recurring PM error — Database records in academic references
+
+**Failure.** Database accessions and curated records were assigned numbered PM references and added to the master academic bibliography. BRS1–FM1–PM1 references [30]–[34] were the reported example: four UniProtKB records and one Rhea reaction record.
+
+**Required correction.** Reserve numbered PM References and the master bibliography for academic publications. Place database-only records in Database verification or Evidence & Audit. Link directly to the authoritative entry and preserve its accession or reaction ID, available version or retrieval date, and evidence annotations. Keep each academic citation's two-hop route and preserve existing SEC assessments and admissions.
+
+**Review check.** Inspect both the rendered PM References and the master bibliography for database-only records. Verify that affected database links still resolve through the verification route. See [PM-002 in the Master Task Register](../project-knowledge/MASTER-TASK-REGISTER.md#pm-002-original-instructions) and the [Emergency Repair EXEC](pm-emergency-repair-exec.md).
 
 ## Maintain this file
 

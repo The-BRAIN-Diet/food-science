@@ -69,7 +69,7 @@ The tested outcome was mnemonic discrimination, or distinguishing similar rememb
 
 ## References
 
-[1] PubChem (2026). [Spermidine, CID 1102](/docs/papers/BRAIN-Diet-References#pubchem_spermidine_2026). Chemical identity, molecular formula and InChIKey for this substance.
+[1] PubChem (2026). [Spermidine, CID 1102](https://pubchem.ncbi.nlm.nih.gov/compound/1102). Chemical identity, molecular formula and InChIKey for this substance.
 
 [2] Atiya Ali et al. (2011). [Polyamines in foods: development of a food database](/docs/papers/BRAIN-Diet-References#atiya_ali_polyamines_2011). Food-occurrence compilation and original dairy analyses, distinguishing individual polyamines and sample variability.
 

@@ -36,6 +36,6 @@ Relevant qualified pathways are shown with their receiving PM. A chemical identi
 
 ## References
 
-[1] UniProt Consortium (2026). [Human lipolysis, beta-oxidation and ketogenesis enzymes](/docs/papers/BRAIN-Diet-References#uniprot_ketogenesis_recovery_2026). P16233/P11310/P24752/P54868/P35914 and reaction provenance, retrieved 26 October 2026; not a dietary efficacy experiment.
+[1] UniProt Consortium (2026). [Human lipolysis, beta-oxidation and ketogenesis enzymes](https://www.uniprot.org/uniprotkb/P54868/entry). P16233/P11310/P24752/P54868/P35914 and reaction provenance, retrieved 26 October 2026; not a dietary efficacy experiment.
 
-[2] PubChem (2026). [Verified ketone-pathway chemical identities](/docs/papers/BRAIN-Diet-References#pubchem_ketone_identities_2026). CID 6971017, InChIKey WDJHALXBUFZDSR-UHFFFAOYSA-M, retrieved 26 October 2026; chemical identity only.
+[2] PubChem (2026). [Verified ketone-pathway chemical identities](https://pubchem.ncbi.nlm.nih.gov/compound/6971017). CID 6971017, InChIKey WDJHALXBUFZDSR-UHFFFAOYSA-M, retrieved 26 October 2026; chemical identity only.

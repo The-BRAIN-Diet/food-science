@@ -40,8 +40,8 @@ The established reaction route supports precursor identity. The PM6 dietary asse
 
 ## References
 
-[1] UniProt Consortium (2026). [Human riboflavin kinase, Q969G6](/docs/papers/BRAIN-Diet-References#uniprot_rfk_recovery_2026). Entry version 195, retrieved 26 October 2026; Rhea 14357. Curated reaction provenance, not an independent dietary experiment.
+[1] UniProt Consortium (2026). [Human riboflavin kinase, Q969G6](https://www.uniprot.org/uniprotkb/Q969G6/entry). Entry version 195, retrieved 26 October 2026; Rhea 14357. Curated reaction provenance, not an independent dietary experiment.
 
-[2] UniProt Consortium (2026). [Human FLAD1, Q8NFF5](/docs/papers/BRAIN-Diet-References#uniprot_flad1_recovery_2026). Entry version 182, retrieved 26 October 2026; Rhea 17237. Curated FMN-to-FAD reaction provenance.
+[2] UniProt Consortium (2026). [Human FLAD1, Q8NFF5](https://www.uniprot.org/uniprotkb/Q8NFF5/entry). Entry version 182, retrieved 26 October 2026; Rhea 17237. Curated FMN-to-FAD reaction provenance.
 
-[3] UniProt Consortium (2026). [Human glutathione reductase, P00390](/docs/papers/BRAIN-Diet-References#uniprot_gsr_recovery_2026). Retrieved 26 October 2026. Cofactor and regeneration-reaction provenance.
+[3] UniProt Consortium (2026). [Human glutathione reductase, P00390](https://www.uniprot.org/uniprotkb/P00390/entry). Retrieved 26 October 2026. Cofactor and regeneration-reaction provenance.

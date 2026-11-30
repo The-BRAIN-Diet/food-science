@@ -93,4 +93,4 @@ That ounce is a large selenium amount. The selenium guidance is to avoid frequen
 
 ## References
 
-[1] USDA Agricultural Research Service (2019). [Nuts, brazilnuts, dried, unblanched](/docs/papers/BRAIN-Diet-References#usda_brazilnuts_dried_sr_legacy_2019). FoodData Central SR Legacy record, FDC 170569. Selenium is 1917 µg per 100 g, and 543 µg in the 1 oz (28.35 g) portion.
+[1] USDA Agricultural Research Service (2019). [Nuts, brazilnuts, dried, unblanched](https://fdc.nal.usda.gov/food-details/170569/nutrients). FoodData Central SR Legacy record, FDC 170569. Selenium is 1917 µg per 100 g, and 543 µg in the 1 oz (28.35 g) portion.

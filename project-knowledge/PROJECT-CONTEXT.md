@@ -1,5 +1,7 @@
 # BRAIN Diet — concise project context
 
+**[Master Task Register](MASTER-TASK-REGISTER.md)** · [PM Review — Execution Priorities and Lessons Learned](../system/pm-review-execution-priorities.md)
+
 Orientation, verified 3 November 2026. Sources and implementation authority are indexed in [system/INDEX.md](../system/INDEX.md). The existing [root context](../PROJECT-CONTEXT.md) retains technical architecture and repository conventions; this overview does not replace it.
 
 ## Purpose and architecture

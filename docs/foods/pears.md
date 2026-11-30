@@ -122,6 +122,6 @@ Pears are a whole fruit eaten fresh, poached or baked. The edible flesh provides
 
 ## References
 
-[1] USDA Agricultural Research Service (2019). [Pears, raw](/docs/papers/BRAIN-Diet-References#usda_pears_raw_sr_legacy_2019). FoodData Central SR Legacy record for raw pears, the per-100 g composition source for this page.
+[1] USDA Agricultural Research Service (2019). [Pears, raw](https://fdc.nal.usda.gov/food-details/169118/nutrients). FoodData Central SR Legacy record for raw pears, the per-100 g composition source for this page.
 
 [2] Miura, Haginuma & Mizuta (1963). [Quality of pectin in pears, with special reference to the changes during maturation and subsequent after-ripening in Bartlett pears](/docs/papers/BRAIN-Diet-References#miura_bartlett_pear_pectin_1963). Measured water-soluble pectin, protopectin and other pectic fractions in Bartlett pears. The fractions changed with maturity and after-ripening and are not a per-100 g pectin amount for this page.
