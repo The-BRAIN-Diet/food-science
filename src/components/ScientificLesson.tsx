@@ -1,12 +1,25 @@
 import {useState, type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
+import Translate from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 
 type LessonLink = {label: string; href: string};
 export type LessonIllustration = {
   label: string;
   src?: string;
+  renderArtwork?: (label: string) => ReactNode;
   overlays?: {text: string; x: number; y: number; tone: 'molecule' | 'boundary' | 'blood' | 'brain' | 'extracellular' | 'neuron' | 'astrocyte' | 'synapse' | 'release'; arrows?: {direction: 'south' | 'west' | 'east'; length: number; offsetX?: number}[]}[];
+};
+
+export type LessonTrainingPreview = {
+  headline: string;
+  photo: LessonIllustration;
+  plateLabels: readonly [string, string];
+  chart: LessonIllustration;
+  chartLegend?: readonly string[];
+  citation: LessonLink;
+  question: string;
+  invitation: string;
 };
 
 type LessonStage = {
@@ -17,7 +30,7 @@ type LessonStage = {
   answer: ReactNode;
   illustration: LessonIllustration;
   deeperReading?: LessonLink;
-  trainingPreview?: {caption: string; images: {src: string; alt: string}[]};
+  trainingPreview?: LessonTrainingPreview;
 };
 
 type Props = {
@@ -36,7 +49,7 @@ type Props = {
 function IllustrationArtwork({illustration}: {illustration: LessonIllustration}) {
   return (
     <>
-      <img src={illustration.src} alt={illustration.label} loading="lazy" />
+      {illustration.renderArtwork?.(illustration.label) ?? <img src={illustration.src} alt={illustration.label} loading="lazy" />}
       {illustration.overlays?.flatMap(label => label.arrows?.map(arrow => (
         <span
           key={`${label.text}-${arrow.direction}`}
@@ -68,7 +81,7 @@ function IllustrationArtwork({illustration}: {illustration: LessonIllustration})
 function LessonFigure({id, illustration}: {id: string; illustration: LessonIllustration}) {
   const [expanded, setExpanded] = useState(false);
   const [dismissed, setDismissed] = useState(false);
-  if (!illustration.src) {
+  if (!illustration.src && !illustration.renderArtwork) {
     return <figure className="scientific-lesson-figure">
       <div className="scientific-lesson-placeholder">
         <span>Illustration placeholder</span>
@@ -99,14 +112,62 @@ function LessonFigure({id, illustration}: {id: string; illustration: LessonIllus
         }}
       >
         <span className="scientific-lesson-thumbnail">
-          <img src={illustration.src} alt={illustration.label} loading="lazy" />
+          {illustration.renderArtwork?.(illustration.label) ?? <img src={illustration.src} alt={illustration.label} loading="lazy" />}
         </span>
-        <span>{expanded ? 'Close illustration' : 'Enlarge illustration'}</span>
+        <span className="scientific-lesson-image-instruction">
+          {expanded ? <Translate id="lesson.image.close">Close illustration</Translate> : <Translate id="lesson.image.enlarge">Enlarge illustration</Translate>}
+        </span>
       </button>
       <figure id={id} className="scientific-lesson-figure scientific-lesson-enlarged" aria-hidden={!expanded}>
         <IllustrationArtwork illustration={illustration} />
       </figure>
     </div>
+  );
+}
+
+function TrainingPreviewArtwork({illustration, interestUrl}: {illustration: LessonIllustration; interestUrl: string}) {
+  return (
+    <Link className="scientific-lesson-preview-artwork-link" to={interestUrl}>
+      <span className="scientific-lesson-preview-link-label">
+        <Translate id="lesson.training.artworkLink">Explore BRAIN training and certification.</Translate>
+      </span>
+      <IllustrationArtwork illustration={illustration} />
+    </Link>
+  );
+}
+
+function TrainingPreview({id, preview, interestUrl}: {id: string; preview: LessonTrainingPreview; interestUrl: string}) {
+  return (
+    <aside className="scientific-lesson-training-preview" aria-labelledby={`${id}-title`}>
+      <p className="scientific-lesson-preview-eyebrow"><Translate id="lesson.training.caseStudy">BRAIN Training · Scientific Case Study</Translate></p>
+      <h5 id={`${id}-title`}>{preview.headline}</h5>
+      <div className="scientific-lesson-preview-grid">
+        <div className="scientific-lesson-preview-media scientific-lesson-preview-photo">
+          <TrainingPreviewArtwork illustration={preview.photo} interestUrl={interestUrl} />
+          <div className="scientific-lesson-preview-plates">
+            <span>{preview.plateLabels[0]}</span>
+            <span>{preview.plateLabels[1]}</span>
+          </div>
+          <p className="scientific-lesson-preview-caption"><Translate id="lesson.training.illustrativePhoto">Illustrative breakfast image</Translate></p>
+        </div>
+        <div className="scientific-lesson-preview-media">
+          <TrainingPreviewArtwork illustration={preview.chart} interestUrl={interestUrl} />
+          {preview.chartLegend && (
+            <ul className="scientific-lesson-chart-legend">
+              {preview.chartLegend.map((label, index) => <li key={label} data-series={index % 2}>{label}</li>)}
+            </ul>
+          )}
+          <p className="scientific-lesson-preview-caption"><Link to={preview.citation.href}>{preview.citation.label}</Link></p>
+        </div>
+        <div className="scientific-lesson-preview-invitation">
+          <p><strong>{preview.question}</strong></p>
+          <p>{preview.invitation}</p>
+          <Link className="button button--primary scientific-lesson-preview-cta" to={interestUrl}>
+            <Translate id="lesson.training.exploreCertification">Explore BRAIN training &amp; certification →</Translate>
+          </Link>
+        </div>
+      </div>
+    </aside>
   );
 }
 
@@ -147,20 +208,7 @@ export default function ScientificLesson({
                   </details>
                   {stage.deeperReading && <Link to={stage.deeperReading.href}>{stage.deeperReading.label}</Link>}
                 </div>
-                {stage.trainingPreview && (
-                  <aside className="scientific-lesson-training-preview">
-                    <h5>BRAIN Training Preview</h5>
-                    <div className="scientific-lesson-preview-images">
-                      {stage.trainingPreview.images.map(image => (
-                        <img key={image.src} src={image.src} alt={image.alt} loading="lazy" />
-                      ))}
-                    </div>
-                    <p><strong>{stage.trainingPreview.caption}</strong></p>
-                    <Link to={interestUrl}>
-                      {collectingInterest ? "Sign up for full training and certification" : "Preview full training and certification sign-up"}
-                    </Link>
-                  </aside>
-                )}
+                {stage.trainingPreview && <TrainingPreview id={`${id}-${stage.id}-training`} preview={stage.trainingPreview} interestUrl={interestUrl} />}
               </li>
             ))}
           </ol>

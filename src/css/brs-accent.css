@@ -730,27 +730,174 @@
 .scientific-lesson-training-preview {
   grid-column: 1 / -1;
   container-type: inline-size;
-  padding: 0.8rem 1rem;
+  min-width: 0;
+  padding: 0.75rem;
   border: 1px solid var(--brs-accent-border);
   border-radius: 0.65rem;
-  background: var(--brs-accent-tint);
+  background: var(--ifm-background-surface-color);
+  --scientific-preview-carbohydrate: #175a9b;
+  --scientific-preview-protein: #9c4700;
 }
 
-.scientific-lesson-training-preview h5,
-.scientific-lesson-training-preview p {
-  margin: 0 0 0.5rem;
+[data-theme='dark'] .scientific-lesson-training-preview {
+  --scientific-preview-carbohydrate: #91caff;
+  --scientific-preview-protein: #ffb275;
 }
 
-.scientific-lesson-preview-images {
-  display: flex;
-  gap: 0.5rem;
-  align-items: center;
-  margin-bottom: 0.65rem;
+.scientific-lesson-training-preview .scientific-lesson-preview-eyebrow {
+  margin: 0 0 0.2rem;
+  color: var(--ifm-color-primary);
+  font-size: 0.68rem;
+  font-weight: 750;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
-.scientific-lesson-preview-images img {
+.scientific-lesson-training-preview h5 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1rem, 2.5cqi, 1.32rem);
+  line-height: 1.2;
+}
+
+.scientific-lesson-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: start;
+
+}
+
+.scientific-lesson-preview-media {
+  min-width: 0;
+}
+
+.scientific-lesson-preview-artwork-link,
+.scientific-lesson-preview-artwork-link img {
   display: block;
-  width: auto;
-  height: min(8rem, 27cqi);
-  border-radius: 0.35rem;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.scientific-lesson-preview-artwork-link:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
+.scientific-lesson-preview-photo .scientific-lesson-preview-artwork-link img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.scientific-lesson-line-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-size: 28px;
+  background: var(--ifm-background-surface-color);
+  fill: var(--ifm-font-color-base);
+}
+
+.scientific-lesson-chart-gridline {
+  fill: none;
+  stroke: var(--ifm-color-emphasis-300);
+  stroke-width: 2;
+}
+
+.scientific-lesson-line-chart [data-series='0'],
+.scientific-lesson-chart-legend [data-series='0'] { color: var(--scientific-preview-carbohydrate); }
+
+.scientific-lesson-line-chart [data-series='1'],
+.scientific-lesson-chart-legend [data-series='1'] { color: var(--scientific-preview-protein); }
+
+.scientific-lesson-line-chart :is(polyline, .scientific-lesson-chart-error) {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 3;
+}
+
+.scientific-lesson-line-chart polyline {
+  stroke-width: 6;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.scientific-lesson-line-chart :is(circle, rect) { fill: currentColor; }
+
+.scientific-lesson-chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.7rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.69rem;
+}
+
+.scientific-lesson-chart-legend li::before {
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-inline-end: 0.3rem;
+  background: currentColor;
+  content: '';
+}
+
+.scientific-lesson-chart-legend [data-series='0']::before { border-radius: 50%; }
+
+.scientific-lesson-preview-link-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.scientific-lesson-preview-plates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.25rem;
+  margin-top: 0.27rem;
+  font-size: 0.69rem;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.scientific-lesson-preview-plates span:first-child { color: var(--scientific-preview-carbohydrate); }
+.scientific-lesson-preview-plates span:last-child { color: var(--scientific-preview-protein); }
+
+.scientific-lesson-preview-caption {
+  margin: 0.25rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.7rem;
+}
+
+.scientific-lesson-preview-invitation {
+  grid-column: 1 / -1;
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+  padding-top: 0.55rem;
+}
+
+.scientific-lesson-preview-invitation p {
+  margin: 0 0 0.45rem;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.scientific-lesson-preview-cta {
+  padding: 0.28rem 0.52rem;
+  font-size: 0.72rem;
+  white-space: normal;
+  text-align: start;
+  --ifm-button-background-color: var(--brs-accent-identity);
+  --ifm-button-border-color: var(--brs-accent-identity);
+  --ifm-button-color: #fff;
+}
+
+@container (max-width: 28rem) {
+  .scientific-lesson-preview-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
