@@ -38,7 +38,7 @@ for(const page of manifest.pages){
    assert.equal((html.match(new RegExp('id="'+target+'"','g'))||[]).length,1,'unique mechanism anchor');
    assert.match(html,new RegExp(`<h4[^>]*>SF${n} — `));
    assert.ok(html.includes(`href="#${f.id.toLowerCase()}">SF${n} — `));
-   assert.ok(html.includes(`href="#${target}">Mechanistic explanation:`));
+   assert.ok(!html.includes(`href="#${target}">Mechanistic explanation:`));
   }
  });
 }

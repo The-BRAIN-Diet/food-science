@@ -301,12 +301,13 @@ export function validateScientificFindings(data, issues = [], { entityLabel = "p
     if (
       presentation !== FINDING_PRESENTATION_MECHANISTIC &&
       presentation !== FINDING_PRESENTATION_PHENOME &&
-      presentation !== FINDING_PRESENTATION_INTERPRETIVE
+      presentation !== FINDING_PRESENTATION_INTERPRETIVE &&
+      presentation !== "retired"
     ) {
       push(
         issues,
         "finding_presentation_value",
-        `${entityLabel}: ${id} presentation must be "${FINDING_PRESENTATION_MECHANISTIC}", "${FINDING_PRESENTATION_PHENOME}" or "${FINDING_PRESENTATION_INTERPRETIVE}"`,
+        `${entityLabel}: ${id} presentation must be "${FINDING_PRESENTATION_MECHANISTIC}", "${FINDING_PRESENTATION_PHENOME}", "${FINDING_PRESENTATION_INTERPRETIVE}" or "retired"`,
       );
     }
     if (presentation === FINDING_PRESENTATION_PHENOME && !String(finding?.primary_phenome || "").trim()) {

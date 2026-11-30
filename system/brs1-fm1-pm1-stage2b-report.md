@@ -193,3 +193,27 @@ No mapping established.
 ## 2026-10-11 provision consolidation
 
 PM1-DIT-2 is retained in the historical five-atom account above, but removed from active traceability, lever admission and public presentation. Its delivery relationship supplies the defined indispensable-amino-acid pool already admitted as PM1-DIT-1; it does not establish another requirement. Gorissen 2020 remains PM1-F1 evidence of circulating dietary phenylalanine; Mariotti 2019 and Moughan 2024 remain PM1-F2 coverage evidence. No Findings or sources were removed. Public Overview continues to explain protein delivery. DIT-1 remains Direct; DIT-5 and DIT-4 retain their accepted classifications. No KC membership or PM↔KC mapping was added or changed. This is consolidation of presentation/admission, not rejection of dietary protein as a source.
+
+## Systematic PM review — 2026-11-30
+
+The current canonical admissions are PM1-DIT-1 (indispensable amino acid provision), PM1-DIT-4 (dietary tyrosine contribution to circulating precursor supply) and PM1-DIT-5 (tryptophan). DIT-4's current admission supersedes the earlier inventory-only disposition. Phenylalanine remains covered by DIT-1, and the consolidated protein delivery row stays retired. Dietary pattern and protein quality guide coverage of that existing requirement. The evidence does not establish a universal within-meal pairing schedule. KC1 competitive balance addresses BBB transport in PM2. There is no distinct PM1 KC input or PM–KC relationship to qualify through either route.
+
+Keep the three existing 4/8 SOPs within their tested boundaries: 135 g minced beef vs intact steak for dietary phenylalanine appearance in older men, five boiled vs raw eggs for peak circulating essential amino acids in young trained men after exercise, and 20 g whey vs casein for peak dietary phenylalanine appearance in older men. None establishes neurotransmitter, attention, or general clinical benefit. Keep existing exposure, population, intervention and projection boundaries.
+
+**Owner review — meal distribution candidate.** Agergaard et al. compared even and skewed distribution at the same total intake in older adults. Outcomes include whole-body kinetics and amino acid profiles under specific meal schedules. Bouillanne et al. tested pulse feeding versus a spread schedule in a different clinical population. Differences in populations, schedules and outcomes prevent treating the comparisons as exact replication or deriving a universal timing rule. Owner disposition: deferred and unadmitted. No additional appraisal or research commissioned. [Agergaard et al.](https://pubmed.ncbi.nlm.nih.gov/37086618/) · [Bouillanne et al.](https://pubmed.ncbi.nlm.nih.gov/24355438/)
+
+The pre-sleep casein experiment compared provision with placebo following exercise. It does not isolate bedtime versus another delivery time, or sleep as an intervention. Exercise evidence must distinguish muscle incorporation from dietary amino acid appearance. No independent qualification was identified for sleep, exercise, light or circadian exposure, stress/autonomic practices, fasting or hydration as PM1 dietary delivery interventions. Isolated amino acid studies do not justify an ordinary-diet contribution beyond the existing levers or an additional supplement SOP. [Res et al.](https://pubmed.ncbi.nlm.nih.gov/22330017/)
+
+Public maintenance reused the canonical mission component, aligned Implementation Notes with DIT-4 and restored numbered reference order. The PM frontmatter, SEC records, lever and SOP admissions, Phenome mappings and downstream eligibility were preserved. The local build and both hops of the linked reference chain resolved.
+
+Final governance check found that the page still groups its three protocol-specific SEC records in the earlier PM1 assessment-family disclosure. The current evidence-tab contract calls for individual SF-SOP presentations alongside associated Findings in §4.1. This presentation reconciliation remains open. Preserve all three independent assessment pins and existing admissions when resolving it.
+
+### Owner-directed tyrosine reconciliation
+
+PM1-DIT-4 retains its admitted Direct Type A classification and food mappings. The lever links to PM1-SP3 through the reserved PM1-F7 reference, with PM1-SP2 supporting downstream precursor identity. The dietary-supply rationale now identifies tyrosine in food protein and limits the relationship to circulating availability. PM2 transport, downstream pathways and the Phenome mappings retain their independent evidence boundaries.
+
+### Scientific Principle and dietary tyrosine reconciliation
+
+DIT-4 links to SP2 for precursor identity, SF3 for endogenous supply and existing composition and human meal evidence for the dietary contribution. West's preparation contrast measures plasma kinetics, without isolating tyrosine derived from food from endogenous synthesis. The admission remains Direct Type A, bounded to circulating precursor provision. The prior SP3 display is superseded by those links. No replacement scientific assessment or experiment was required.
+
+DIT-4 and DIT-5 retain their existing admissions. Their evidence sources now link the verified precursor identities directly through PM1 References 32 and 33. DIT-4 continues to use the independently documented dietary provision and endogenous supply evidence. DIT-5 retains its dietary adequacy evidence and existing food mapping. Neither lever infers brain delivery or increased neurotransmitter synthesis from circulating supply.

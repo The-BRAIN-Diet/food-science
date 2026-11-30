@@ -45,8 +45,7 @@
 /*
  * EvidenceConfidenceIndicator tokens.
  *
- * Declared per theme rather than inside the blocks above so a nested
- * `data-theme` container can preview either theme on one page.
+ * The canonical dark scoring bar uses the same palette in both page themes.
  *
  * `--brain-evidence-indicator-bg` (the component surface) and
  * `--brain-evidence-inactive` (an unreached marker) are two separate neutral
@@ -63,17 +62,8 @@
   --brain-evidence-high: #4ade80;
 }
 
-/* Only the neutral surfaces and text shift between themes. */
-:root,
-[data-theme='light'] {
-  --brain-evidence-indicator-bg: #e4e6e9;
-  --brain-evidence-indicator-border: rgba(0, 0, 0, 0.12);
-  --brain-evidence-indicator-text: #1c1e21;
-  --brain-evidence-inactive: #9099a1;
-  --brain-evidence-marker-ring: rgba(0, 0, 0, 0.22);
-}
-
-[data-theme='dark'] {
+/* Shared scoring-bar surface, labels, and unreached segments. */
+:root {
   --brain-evidence-indicator-bg: #2b2e33;
   --brain-evidence-indicator-border: rgba(255, 255, 255, 0.1);
   --brain-evidence-indicator-text: #ebedf0;
@@ -1793,6 +1783,10 @@ img[src*="/img/foods/"]:not(.food-page-hero) {
  * Desktop: max-width min(100%, 560px), max-height 360px
  * Mobile (max-width 996px): max-height 320px — see @media block below
  */
+:root {
+  --food-page-hero-max-width: 560px;
+}
+
 .food-page-hero-wrap {
   margin: 0 0 1rem;
 }
@@ -1806,7 +1800,7 @@ img[src*="/img/foods/"]:not(.food-page-hero) {
   display: block;
   width: auto;
   height: auto;
-  max-width: min(100%, 560px);
+  max-width: min(100%, var(--food-page-hero-max-width));
   max-height: 360px;
   object-fit: contain;
   border-radius: 4px;

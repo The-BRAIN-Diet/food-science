@@ -82,7 +82,8 @@ test('EXEC 2 renders visible designation, status, limitations and SEC traceabili
  assert.equal(rationale.children('button').text(),'Rationale');
  assert.match(rationale.text(),/Scientific hypothesis.*Proposition:.*Proposed direction:.*Rationale:/s);
  assert.equal($('#pm1-h1 [id="'+assessment.id+'"]').length,1);
- assert.doesNotMatch($('#pm1-h1 > summary').text(),/3\/8/);
+ assert.match($('#pm1-h1 > summary').text(),/3\/8/);
+ assert.match($('#pm1-h1 > p.brain-sf-confidence-compact').text(),/Evidence confidence:.*3\/8/);
  assert.equal($('#pm1-h1 [id="'+assessment.id+'"] details').length,0);
  assert.match($('[id="'+assessment.id+'"]').text(),/D1 \/ B1 \/ P1 \/ R0.*3\/8 raw.*3\/8 adjusted/);
 });

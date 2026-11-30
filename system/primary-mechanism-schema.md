@@ -173,7 +173,7 @@ Phenome Connections (§7) → References (§8). §6 is unused (Scoreable Inputs 
    - **3.3 Lifestyle Levers** (hub: **Lifestyle Priorities**) — `<details>` dropdown for foundational/recurrent non-dietary behaviour (sleep, meal timing/rhythm, activity, stress recovery, circadian sleep–wake). Not food choice, nutrients, dietary patterns, or cooking. Classify by **use**: routine behaviour here; a defined protocol belongs in §3.2.
 4. Mechanistic Basis — `## 4. Mechanistic Basis` (legacy §5)
    - **Canonical structure (Profile A):** see **PM Mechanistic Basis — Canonical four-part narrative** below. **Reference page:** [BRS1-FM1-PM1](/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation).
-   - **`### Summary` (required):** short prose on why the mechanism matters. Cite claims inline where needed and omit Finding navigation. Place existing lessons immediately after the prose, before the mechanism dropdown.
+   - **`### Summary` (required):** short prose on why the mechanism matters. Cite claims inline where needed and omit Finding navigation. Place existing lessons immediately after the mechanism dropdown, before §4.1.
    - **Body (required):** three or more `#### (…)` blocks after Summary, in order: **primary mechanism** (one or more thematic blocks) → **boundaries** → **integration** (KCs, parent FM, cross-links). Explain how the mechanism works; do not re-define the entity.
    - **Canonical mechanism dropdown:** follow the [PM1 reference layout](pm-evidence-tabs-contract.md#pm1-section-4-reference-layout--one-dropdown-per-finding), using the existing `brs-fm-hub-item` / shell / summary / panel markup. Keep **`### Summary` visible**; place primary mechanism, boundaries and integration blocks inside this single mechanism-detail dropdown and close it before §4.1. Do **not** put Summary or Scientific Findings inside it. Each Scientific Finding has its own independent dropdown in §4.1.
    - **Citations (required where evidence-backed):** keep inline citations in Mechanistic Basis when rewriting or shortening prose — see **PM Mechanistic Basis — Citations** below. Do not drop references to make the narrative “cleaner.”
@@ -1028,9 +1028,9 @@ The Summary is visible on the reference page. The primary mechanism, Boundaries 
 | Step | Heading level | Role |
 |------|---------------|------|
 | 1 | `### Summary` | **Why it matters** — lead with the most important implication (e.g. neurotransmitter biology depends first on an adequate amino-acid pool). |
-| 2 | `#### (…)` primary block(s) | **How it works** — meal-level biology, substrates, cofactor context where mechanistically necessary; citations inline. |
-| 3 | `#### (Boundaries of the mechanism)` (or equivalent) | **What this PM does not cover** — downstream PMs, transport, conversion, other BRS domains; brief, after the mechanism is explained. |
-| 4 | `#### (Integration within BRS…)` (or equivalent) | **Where it sits** — KCs, FM, connected mechanisms; one short placement paragraph. |
+| 2 | Descriptive `####` topic headings | **How it works** — meal-level biology, substrates, cofactor context where mechanistically necessary; citations inline. |
+| 3 | `#### Boundaries of the mechanism` (or equivalent) | **What this PM does not cover** — downstream PMs, transport, conversion, other BRS domains; brief, after the mechanism is explained. |
+| 4 | `#### Integration within BRS…` (or equivalent) | **Where it sits** — KCs, FM, connected mechanisms; one short placement paragraph. |
 
 **Anti-patterns:** opening with the mechanism name or entity ID; leading with scope boundaries; review-paper tone; closing “together, these relationships…” synthesis paragraphs; `Dietary levers include…` or food-example lists in Mechanistic Basis; stripping citations during editorial passes.
 
@@ -1513,9 +1513,9 @@ Scientific Lessons remain permitted. Use the approved GAD lesson disclosure (`sc
 **PM1 placement correction — 4 November 2026:** The owner subsequently requested its lesson above and separate from the Scientific Findings. Place the existing GAD-styled lesson disclosure before §4.1, outside the Findings parent and generated Findings block. Preserve its stable anchor and supporting Finding links. This supersedes the immediately preceding PM1-beneath-F1 placement instruction; it does not move other PM lessons.
 
 
-### Authoritative Scientific Lesson placement — 4 November 2026
+### Authoritative Scientific Lesson placement — updated 30 November 2026
 
-This supersedes earlier lesson-placement amendments above. Place each existing Scientific Lesson **at the end of the Section 4 Summary**, immediately after its summary prose and before mechanistic-detail or Scientific Findings disclosures. Lessons are separate sibling dropdowns, never children of the Scientific Findings parent or an individual Finding, and never appended after References. Reuse the GAD lesson CSS, book icon, concise title and initially collapsed behaviour. Preserve lesson identity, content and supporting Finding links; do not assign a new score or create a Finding. Keep the lesson outside the generated §4.1 block so regeneration cannot move or erase it. This instruction applies to existing lessons; do not invent lessons to populate every PM. Checked canonical PMs: PM1 and GAD/PM9 contain actual lesson disclosures; other authored-lesson markers alone are not lessons.
+This supersedes earlier lesson-placement amendments above. Place each existing Scientific Lesson **after the Section 4 mechanistic-detail dropdown and before §4.1 Scientific Findings**. Lessons are separate sibling dropdowns, never children of the Scientific Findings parent or an individual Finding, and never appended after References. Reuse the GAD lesson CSS, book icon, concise title and initially collapsed behaviour. Preserve lesson identity, content and supporting Finding links; do not assign a new score or create a Finding. Keep the lesson outside the generated §4.1 block so regeneration cannot move or erase it. This instruction applies to existing lessons; do not invent lessons to populate every PM. Checked canonical PMs: PM1 and GAD/PM9 contain actual lesson disclosures; other authored-lesson markers alone are not lessons.
 
 
 ## Approved independent intervention evidence pathway — 5 November 2026

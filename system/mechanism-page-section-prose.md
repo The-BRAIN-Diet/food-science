@@ -77,12 +77,12 @@ PM-scope consequence and review Mission, Overview, and Mechanistic Basis togethe
 
 ```
 ### Summary          → why this mechanism matters (short prose, no SF index)
-#### (…)            → primary mechanism — how it works (one or more blocks)
-#### (Boundaries…)  → what this PM does not cover (downstream PMs, other domains)
-#### (Integration…) → KCs, FM placement, connected mechanisms
+#### [Scientific topic]      → how it works (one block per distinct concept where needed)
+#### Boundaries of the mechanism → scope and downstream mechanisms
+#### Integration within [BRS]    → KCs, FM placement, connected mechanisms
 ```
 
-Keep the Summary visible with inline citations where needed, followed by any existing lessons. Put the topic-based primary blocks, Boundaries and Integration inside one mechanism-detail dropdown. Place §4.1 Scientific Findings after the dropdown. Explain the biology here and keep individual study summaries in their Findings.
+Keep the Summary visible with inline citations where needed. Put the topic-based primary blocks, Boundaries and Integration inside one mechanism-detail dropdown. Place existing Scientific Lessons after the dropdown, then §4.1 Scientific Findings. Explain the biology here and keep individual study summaries in their Findings.
 
 **Write like a framework mechanism, not a review paper.** Explain why the mechanism matters and how it works; do not re-define the entity (that is §1). Do not open §4 with the mechanism name, `BRSn(PMx) describes…`, or scope boundaries.
 

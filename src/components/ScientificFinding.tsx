@@ -52,6 +52,7 @@ export type ConnectedSupportiveItem = {
 }
 
 type CanonicalReference = {
+  citationKey?: string
   author_year: string
   number: number
   anchor: string
@@ -138,12 +139,14 @@ function Citation({
   label,
   href,
   canonicalReference,
+  studyKey,
   dataLevel,
   exposureContext,
 }: {
   label: string
   href?: string
   canonicalReference?: CanonicalReference
+  studyKey?: string
   dataLevel?: string
   exposureContext?: string
 }): React.JSX.Element {
@@ -152,14 +155,14 @@ function Citation({
       {canonicalReference ? (
         <>
           <span>{canonicalReference.author_year}</span>{" "}
-          <a href={canonicalReference.anchor}>[{canonicalReference.number}]</a>
+          <a href={canonicalReference.anchor} data-pm-study-key={canonicalReference.citationKey}>[{canonicalReference.number}]</a>
         </>
       ) : href ? (
         <a href={href} target="_blank" rel="noopener noreferrer">
           {label}
         </a>
       ) : (
-        <span>{label}</span>
+        <span data-pm-study-key={studyKey}>{label}</span>
       )}
       {dataLevel ? <span className="brain-sf-data-level"> — {dataLevel}</span> : null}
       {exposureContext ? (
@@ -235,6 +238,7 @@ export default function ScientificFinding({
     return reference ? {
       author_year: reference.authorYear,
       number: reference.number,
+      citationKey: reference.citationKey,
       anchor: pmStudyReferenceHref(reference.number, fromAudit),
     } : undefined
   }
@@ -253,8 +257,8 @@ export default function ScientificFinding({
   const informs = finding.informs || []
   const title = findingReaderLabel(finding, frontMatter)
   const anchor = finding.id.toLowerCase()
-  const summary = String(finding.finding_summary || "").trim()
   const interpretation = String(finding.finding_interpretation || "").trim()
+    || String(finding.finding_summary || "").trim()
 
   useEffect(() => {
     if (rootRef.current) {
@@ -285,18 +289,16 @@ export default function ScientificFinding({
               <p><strong>Informs {link.kind}:</strong> <a href={link.href}>{link.record_id}</a></p>
               {link.identity_note && <p>{link.identity_note}</p>}
             </div>)}
-            {associations && <p>Association supports and limitations are given in this Finding's summary, interpretation and evidence below. They do not independently establish admission, scoring or efficacy.</p>}
+            {associations && <p>Association supports and limitations are given in this Finding's interpretation and evidence below. They do not independently establish admission, scoring or efficacy.</p>}
             {interventionLinks.map(link=><p key={link.id} data-intervention-id={link.id}>Supports {link.kind}: <a href={link.href}>{link.label}</a></p>)}
-            {summary ? (
-              <p className="brain-sf-lead">{renderTextWithPmCites(summary, finding)}</p>
-            ) : null}
-
             {interpretation ? (
               <div className="brain-sf-interpretation">
                 <p className="brain-sf-interpretation-label">
                   <strong>What this means</strong>
                 </p>
-                <p className="brain-sf-interpretation-body">{interpretation}</p>
+                {interpretation.split(/\n\s*\n/).map((paragraph, index) => (
+                  <p key={index} className="brain-sf-interpretation-body">{renderTextWithPmCites(paragraph, finding)}</p>
+                ))}
               </div>
             ) : null}
 
@@ -342,6 +344,7 @@ export default function ScientificFinding({
                       label={item.label}
                       href={frontMatter.pm_id ? undefined : item.href}
                       canonicalReference={resolvePmReference(item)}
+                      studyKey={frontMatter.pm_id ? item.citation_key : undefined}
                       dataLevel={item.data_level}
                       exposureContext={item.exposure_context}
                     />
@@ -383,6 +386,7 @@ export default function ScientificFinding({
                           label={item.label}
                           href={frontMatter.pm_id ? undefined : item.href}
                           canonicalReference={resolvePmReference(item)}
+                          studyKey={frontMatter.pm_id ? item.citation_key : undefined}
                           dataLevel={item.data_level}
                           exposureContext={item.exposure_context}
                         />

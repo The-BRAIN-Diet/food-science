@@ -36,6 +36,14 @@ if (process.env.NODE_ENV !== 'production') {
 /** Local Training + QA Registry. Never implied by NODE_ENV; requires INCLUDE_INTERNAL_DOCS=true. */
 const includeInternalDocs = process.env.INCLUDE_INTERNAL_DOCS === 'true';
 
+const trainingInterestEnabled =
+  process.env.CONTEXT === 'production' && process.env.BRAIN_TRAINING_INTEREST_ENABLED === 'true';
+const trainingPrivacyEmail = process.env.BRAIN_TRAINING_PRIVACY_EMAIL?.trim();
+if (trainingInterestEnabled && (!trainingPrivacyEmail || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trainingPrivacyEmail))) {
+  throw new Error('An email address for privacy requests is required to enable BRAIN training interest.');
+}
+
+
 /** WIP recipes: included in dev (`npm start`); omitted from production unless internal docs are on. */
 const includeWipRecipes =
   process.env.NODE_ENV !== 'production' || includeInternalDocs;
@@ -353,6 +361,7 @@ const config: Config = {
   customFields: {
     includeInternalDocs,
     includeTherapeuticAreas,
+    trainingInterestPrivacyEmail: trainingInterestEnabled ? trainingPrivacyEmail : null,
   },
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future

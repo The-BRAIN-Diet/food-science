@@ -163,3 +163,11 @@ Passed:
 - `npm run findings:check` — 6 Findings-owned PM pages, 0 problems
 - `npm run test:scientific-findings` — 27 tests
 - `npm run test:dietary-lever-traceability` — 17 tests
+
+## Execution-priority review — 2026-11-30
+
+The canonical mission concerns LAT1 competition at the blood–brain barrier. Circulating supply is upstream in PM1 and neurotransmitter synthesis is downstream. SF1 merits retention for experimentally demonstrated transport and competition, distinct from the verified molecular identities it uses. SF2 merits retention for the human meal and protein-source effects on plasma ratios. Existing source appraisal and SEC pins suffice for these bounded propositions. SF3 connects exposure-specific functional evidence and the central translation gap to existing Phenome links. IC1 restates the inference boundary at the point of interpretation. Its value as a separate record and the rubric applicability of both boundary records remain owner decisions. Preserve both pins and statuses pending adjudication. No standalone Principle or new research was required for this pass.
+
+The nutritional landscape remains bounded to meal composition, protein-source contrasts and separately screened enrichment, timing and lifestyle candidates. Existing reports document contradictory evening-meal and athlete nulls and the limits of patient CSF observations. The evidence supports retaining the defined breakfast practice at its plasma endpoint. It does not qualify an additional timing, supplementation, exercise, sleep or stress practice for this PM. The existing ordinary meal-to-brain and functional Evidence Gap remains material.
+
+The provenance removed from the public reference annex remains in this review history. UniProtKB human SLC3A2 (P08195) and EMDB EMD-9721 (fitted model 6IRS, map released 2019-03-27 and record modified 2025-07-02) were accessed on 2026-10-19. Ashley's evening-meal study (10.1093/ajcn/36.1.143), Fernstrom's protein-source study (10.1016/j.clnu.2012.11.027), Markus's enriched-protein study (10.1093/ajcn/81.5.1026) and the pre-sleep null trial (10.3390/nu17071196) were accessed on 2026-10-19. Legacy anchors now point to the corresponding numbered references. Pardridge and Oldendorf (1975) uses its existing bibliography record at Reference 20.

@@ -80,16 +80,17 @@ test('approved integration preserved original science and dietary decisions; cur
   // requiring the entire evolving ontology and bibliography to equal HEAD.
 });
 
-test('GABA approved corrections and conditional scores survive; lesson remains byte-identical beside F1',()=>{
+test('GABA approved corrections and conditional scores survive; lesson is between the mechanism detail and Findings',()=>{
   const p=pages.find(p=>p.slug==='gaba'),f=id=>p.data.scientific_findings.find(f=>f.id===id);
   assert.match(f('PM9-F1').finding_statement,/suggests potentially recruitable/);
   assert.doesNotMatch(p.data.scientific_findings_intro,/principally.*reserve|governs reserve/);
   assert.match(f('PM9-F2').evidence_considered.find(e=>e.citation_key==='tang_crystal_2005').assessment.population,/sheep/);
   assert.match(f('PM9-F6').finding_statement,/p=0.140/);assert.match(f('PM9-F6').finding_statement,/p=0.011/);
   assert.deepEqual(p.data.system_optimisation_practices,[]);assert.deepEqual(p.data.lifestyle_priorities,[]);
-  // Author-approved lesson placement: end of Section4 summary, before Findings.
+  // Author-approved lesson placement: after the Section 4 mechanism detail, before Findings.
   const begin=p.content.indexOf('<div id="brs1-4-9-f1-l1"'),end=p.content.indexOf('### 4.1',begin);
-  assert.ok(begin>p.content.indexOf('## 4.'));assert.ok(end>begin);
+  const mechanism = p.content.indexOf('<strong>GABA synthesis, GAD activity, and cofactor sufficiency</strong>', p.content.indexOf('## 4.'));
+  assert.ok(mechanism >= 0 && mechanism < begin);assert.ok(end > begin);
   assert.ok(end<p.content.indexOf('<ScientificFinding'));
   assert.match(p.content.slice(begin,end),/brs1-4-9-f1-l1/);
 
