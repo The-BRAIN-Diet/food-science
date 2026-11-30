@@ -50,6 +50,14 @@
 - Run the [rendered PM checker](../scripts/check-rendered-pm-review.mjs) with the PM source, built PM HTML and built master bibliography HTML. It checks SOP category ancestry, collapsed Finding score binding and numbered citation routes.
 - On localhost, sample the affected disclosures and their closed/open scoring, category placement, both citation hops and audit deep links. Compare affected admissions, histories and downstream projections against the baseline. Automated structure and link checks support scientific review. Scientific sufficiency, proposition equivalence and interpretation require judgement.
 
+## Major recurring PM error — Database records in academic references
+
+**Failure.** Database accessions and curated records were assigned numbered PM references and added to the master academic bibliography. BRS1–FM1–PM1 references [30]–[34] were the reported example: four UniProtKB records and one Rhea reaction record.
+
+**Required correction.** Reserve numbered PM References and the master bibliography for academic publications. Place database-only records in Database verification or Evidence & Audit. Link directly to the authoritative entry and preserve its accession or reaction ID, available version or retrieval date, and evidence annotations. Keep each academic citation's two-hop route and preserve existing SEC assessments and admissions.
+
+**Review check.** Inspect both the rendered PM References and the master bibliography for database-only records. Verify that affected database links still resolve through the verification route. See [PM-002 in the Master Task Register](../project-knowledge/MASTER-TASK-REGISTER.md#pm-002-original-instructions) and the [Emergency Repair EXEC](pm-emergency-repair-exec.md).
+
 ## Maintain this file
 
 During each of the next five PM reviews, record only significant or recurring execution errors. First refine an existing priority, then ask whether a template, schema, renderer or validator can reliably prevent recurrence. Keep source-specific history in the PM review record. Retire operational warnings once the failure mode is reliably prevented.
