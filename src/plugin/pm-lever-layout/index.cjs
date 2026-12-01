@@ -191,7 +191,9 @@ function applyLeverLayout(tree, data) {
   if (mission < 0 || overview <= mission) throw new Error(`${data.pm_id}: Mission and Overview required for canonical layout`);
   for (const [id, group] of groups) renumber(group, id, plan.headings[id]);
   const dominance = {type: 'paragraph', children: [{type: 'strong', children: [{type: 'text', value: 'Intervention Dominance:'}]}, {type: 'text', value: ` ${plan.label}`} ]};
-  const leading = [dominance, ...(plan.scope ? [{type: 'paragraph', children: [{type: 'text', value: plan.scope}]}] : []), ...plan.promoted.map(id => groups.get(id))];
+  // A PM may carry its scope in the Finding and audit instead of repeating it here.
+  const showScope = data.intervention_dominance_show_scope !== false && plan.scope;
+  const leading = [dominance, ...(showScope ? [{type: 'paragraph', children: [{type: 'text', value: plan.scope}]}] : []), ...plan.promoted.map(id => groups.get(id))];
   tree.children.splice(overview, 0, ...leading);
   const section3 = tree.children.findIndex(n => n.type === 'heading' && n.depth === 2 && /^3\. (Intervention )?Levers$/.test(text(n)));
   if (section3 < 0) throw new Error(`${data.pm_id}: canonical section 3 required`);

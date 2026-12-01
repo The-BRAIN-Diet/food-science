@@ -1,4 +1,4 @@
-import {useState, type ReactNode} from 'react';
+import {useId, useState, type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import Translate from '@docusaurus/Translate';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -8,7 +8,7 @@ export type LessonIllustration = {
   label: string;
   src?: string;
   renderArtwork?: (label: string) => ReactNode;
-  overlays?: {text: string; x: number; y: number; tone: 'molecule' | 'boundary' | 'blood' | 'brain' | 'extracellular' | 'neuron' | 'astrocyte' | 'synapse' | 'release'; arrows?: {direction: 'south' | 'west' | 'east'; length: number; offsetX?: number}[]}[];
+  overlays?: {text: string; x: number; y: number; tone: 'molecule' | 'boundary' | 'blood' | 'brain' | 'extracellular' | 'neuron' | 'astrocyte' | 'synapse' | 'release'; arrows?: {direction: 'south' | 'west' | 'east'; length: number; offsetX?: number}[]; compact?: boolean; pointers?: {from: [number, number]; to: [number, number]}[]}[];
 };
 
 export type LessonTrainingPreview = {
@@ -48,6 +48,8 @@ type Props = {
 };
 
 function IllustrationArtwork({illustration}: {illustration: LessonIllustration}) {
+  const arrowheadId = useId();
+  const pointers = illustration.overlays?.flatMap(label => label.pointers ?? []) ?? [];
   return (
     <>
       {illustration.renderArtwork?.(illustration.label) ?? <img src={illustration.src} alt={illustration.label} loading="lazy" />}
@@ -65,11 +67,25 @@ function IllustrationArtwork({illustration}: {illustration: LessonIllustration})
           }}
         />
       )) || [])}
+      {pointers.length > 0 && (
+        <svg className="scientific-lesson-pointers" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <marker id={arrowheadId} viewBox="0 0 7 7" markerUnits="userSpaceOnUse" markerWidth="1.5" markerHeight="1.5" refX="6" refY="3.5" orient="auto">
+              <path d="M0 0 L7 3.5 L0 7 Z" fill="currentColor" />
+            </marker>
+          </defs>
+          {pointers.map(({from, to}) => (
+            <line key={to.join(',')} x1={from[0]} y1={from[1]} x2={to[0]} y2={to[1]}
+              stroke="currentColor" strokeWidth="1.5" vectorEffect="non-scaling-stroke" markerEnd={`url(#${arrowheadId})`} />
+          ))}
+        </svg>
+      )}
       {illustration.overlays?.map(label => (
         <span
           key={label.text}
           className="scientific-lesson-overlay"
           data-tone={label.tone}
+          data-compact={label.compact || undefined}
           style={{left: `${label.x}%`, top: `${label.y}%`}}
         >
           {label.text}
@@ -186,7 +202,7 @@ export default function ScientificLesson({
           <span className="brs-fm-hub-chevron" aria-hidden="true" />
           <span className="scientific-lesson-heading">
             <span className="scientific-lesson-kicker">
-              <svg className="scientific-lesson-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <svg className="scientific-lesson-icon" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path fill="currentColor" d="M5 4.5A2.5 2.5 0 0 1 7.5 2H20v16.2A2.8 2.8 0 0 0 17.2 21H7.5A2.5 2.5 0 0 1 5 18.5v-14Zm2.5-.5a.5.5 0 0 0-.5.5v14c0 .3.1.6.3.8.2.2.5.2.7.2H18V4H7.5ZM8 7h8v1.5H8V7Zm0 3.5h8V12H8v-1.5Z" />
               </svg>
               SCIENTIFIC LESSON · {lessonId}

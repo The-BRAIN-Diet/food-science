@@ -12,7 +12,11 @@ export const aminoAcidIllustrations = {
     overlays: [
       {text: translate({id: 'lesson.aminoAcids.foodProtein', message: 'Food protein'}), x: 17, y: 23, tone: 'molecule'},
       {text: translate({id: 'lesson.aminoAcids.intestinalVillus', message: 'Intestinal villus'}), x: 76, y: 35, tone: 'boundary'},
-      {text: translate({id: 'lesson.aminoAcids.tracer', message: 'Stable isotope tracer'}), x: 26, y: 60, tone: 'molecule'},
+      {text: translate({id: 'lesson.aminoAcids.tracer', message: 'Stable isotope tracer'}), x: 26, y: 60, tone: 'molecule', compact: true, pointers: [
+        {from: [25, 57], to: [23.5, 51.8]},
+        {from: [35, 60], to: [54.8, 63.1]},
+        {from: [32, 63], to: [78.3, 78.1]},
+      ]},
     ],
   },
   circulation: {
