@@ -184,6 +184,19 @@ substance_relationships:
     evidence_material: 'Chicken, broilers or fryers, meat and skin, raw'
     source_url: 'https://fdc.nal.usda.gov/food-details/171447/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 1.4 mg coenzyme Q10 in 3 oz fried chicken,
+      about 85 g. That is serving exposure for fried chicken, not this page’s
+      raw composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Chicken, fried
+    preparation_state: fried
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-2'
 main_image: /img/foods/chicken/chicken_medium.webp
 legacy_list_image: /img/foods/chicken/chicken_thumb.webp
 legacy_main_image: /img/foods/chicken/chicken_medium.webp
@@ -300,6 +313,33 @@ nutrition_supplementary_sources:
     food_nutrient_id: 1610591
     source_derivation_id: null
     source_data_points: 0
+  - key: coq10_lpi_fried_portion
+    label: CoQ10
+    status: Portion amount for fried chicken, not this raw panel
+    amount_display: 1.4 mg per 3 oz (about 85 g) fried — serving exposure, not this panel
+    basis: per 3 oz fried portion; about 85 g is the household equivalent, not a separate assay
+    preparation_state: fried
+    evidence_material: Chicken, fried
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 1.4 mg
+      coenzyme Q10 per 3 oz fried chicken. That table compiles Mattila and
+      Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and does
+      not assign this cell to one assay. Three ounces is about 85 g; that gram
+      weight is not a separate measurement. This page’s selected food is raw
+      broiler meat and skin. The fried portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 1.4 mg in 3 oz fried chicken, about 85 g. This is not
+      the raw meat-and-skin composition panel and it is not ranking data.
+    source_reference: '#food-source-2'
+    notes: Serving exposure for fried chicken. Not this page’s composition panel and not ranking data.
 
 ---
 ## Overview
@@ -353,3 +393,5 @@ This food provides a complete essential amino acid profile typical of animal pro
 ## References
 
 [1] Fernstrom et al. (2013). [Large neutral amino acids: dietary effects on brain neurochemistry and function](/docs/papers/BRAIN-Diet-References#fernstrom_lnna_2013). Meal-pattern evidence: large-neutral-amino-acid balance affects tryptophan uptake into the brain; not a chicken feeding trial.
+
+[2] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 1.4 mg coenzyme Q10 per 3 oz fried chicken. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a fried serving, not the raw meat-and-skin panel on this page. <span id="food-source-2"></span>

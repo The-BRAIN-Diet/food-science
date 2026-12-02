@@ -152,6 +152,33 @@ nutrition_supplementary_sources:
     unit: mg
     quantity_citation_pending: true
     source_reference: '#food-source-5'
+  - key: coq10_lpi_fried_portion
+    label: CoQ10
+    status: Portion amount for fried beef, not this raw panel
+    amount_display: 2.6 mg per 3 oz (about 85 g) fried — serving exposure, not this panel
+    basis: per 3 oz fried portion; about 85 g is the household equivalent, not a separate assay
+    preparation_state: fried
+    evidence_material: Beef, fried
+    public_display: table
+    omit_substance_card: true
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 2.6 mg
+      coenzyme Q10 per 3 oz fried beef. That table compiles Mattila and
+      Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and does
+      not assign this cell to one assay. Three ounces is about 85 g; that gram
+      weight is not a separate measurement. This page’s selected food is raw
+      ground beef, 85% lean. The fried portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 2.6 mg in 3 oz fried beef, about 85 g. This is not the
+      raw ground-beef composition panel and it is not ranking data.
+    source_reference: '#food-source-7'
+    notes: Serving exposure for fried beef. Not this page’s composition panel and not ranking data.
   - key: glycine_usda_review01_171796
     label: Glycine
     substance_id: glycine
@@ -533,3 +560,5 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 <span id="food-source-6" />
 
 [6] USDA (2018). [FoodData Central: Beef, ground, 85% lean meat / 15% fat, raw (FDC 171796)](https://fdc.nal.usda.gov/food-details/171796/nutrients). Composition baseline for raw ground beef containing 15% fat; the bioactive estimates use separate sources.
+
+[7] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.6 mg coenzyme Q10 per 3 oz fried beef. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a fried serving, not the raw ground-beef panel on this page. <span id="food-source-7"></span>

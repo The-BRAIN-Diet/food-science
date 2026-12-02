@@ -61,6 +61,34 @@ complementary_pairings: 'Rice, oats, barley, or other grains to complete essenti
 main_image: /img/foods/peanuts/peanuts_medium.webp
 legacy_list_image: /img/foods/peanuts/peanuts_thumb.webp
 legacy_main_image: /img/foods/peanuts/peanuts_medium.webp
+nutrition_supplementary_sources:
+  - key: coq10_lpi_roasted_portion
+    label: CoQ10
+    status: Portion amount for roasted peanuts, not this raw panel
+    amount_display: 0.8 mg per 1 oz (about 28 g) roasted — serving exposure, not this panel
+    basis: per 1 oz roasted portion; about 28 g is the household equivalent, not a separate assay
+    preparation_state: roasted
+    evidence_material: Peanuts, roasted
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 0.8 mg
+      coenzyme Q10 per 1 oz roasted peanuts. That table compiles Mattila and
+      Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and does
+      not assign this cell to one assay. One ounce is about 28 g; that gram
+      weight is not a separate measurement. This page’s selected food is raw
+      peanuts. The roasted portion is serving exposure, not that per-100 g
+      composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 0.8 mg in 1 oz roasted peanuts, about 28 g. This is not
+      the raw peanut composition panel and it is not ranking data.
+    source_reference: '#food-source-1'
+    notes: Serving exposure for roasted peanuts. Not this page’s composition panel and not ranking data.
 substance_relationships:
   - substance: Linoleic Acid
     relationship: contains
@@ -164,6 +192,19 @@ substance_relationships:
     evidence_material: 'Peanuts, all types, raw'
     source_url: 'https://fdc.nal.usda.gov/food-details/172430/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 0.8 mg coenzyme Q10 in 1 oz roasted peanuts,
+      about 28 g. That is serving exposure for roasted peanuts, not this page’s
+      raw composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Peanuts, roasted
+    preparation_state: roasted
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-1'
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
   - id: usda-sr-173806
@@ -294,4 +335,6 @@ Peanuts are rich in lysine but relatively low in sulfur-containing amino acids. 
 <FoodSubstancesFromTable details={frontMatter} />
 
 ## References
+
+[1] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.8 mg coenzyme Q10 per 1 oz roasted peanuts. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the raw peanut panel on this page. <span id="food-source-1"></span>
 
