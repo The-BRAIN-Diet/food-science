@@ -24,7 +24,22 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 | PM-015 · PM1 initial-render graphic flash | Badge sizing fix implemented. Static markup and localhost build verified. | Investigate the momentary viewport-sized graphic on PM1 load and stabilise the lesson badge before styles apply. |
 | PM-016 · PM1 protein timing citation routes | Implemented and verified on localhost. | Route Boirie (1997) and Trommelen (2023) through numbered PM1 References to their bibliography records and verify both hops. Remove the Further reading paragraph and the closing dietary-pattern statement from the lesson insight. |
 | PM-017 · Dietary pattern recognition across existing research | Synthesis complete, pending owner review. [Consolidated table and full food inventory](../review/dietary-pattern-recognition/owner-review.md). | Use all identified foods in the preserved analytical rollups and their source reports to synthesise constituent patterns BRS by BRS and across systems, with evidence, SOPs and gaps. No rescoring, new literature review or production changes. Return the consolidated table for owner review. |
+| PM-018 · Food Wheel navigation | Implemented and verified on localhost. Publication pending. | Link the original Food Wheel to the existing two-ring patterns wheel and verify the link remains available when a food filter is active. |
+| PM-019 · Cross-BRS dietary pattern relevance | Complete, pending owner review. [Matrix, 42 assessments and synthesis](../review/dietary-pattern-recognition/cross-brs-relevance-owner-review.md). | Assess the seven working patterns against BRS1–BRS6. Deliver a 42-cell matrix, a source-linked justification register and blueprint recommendations for owner review. Keep relevance distinct from evidence strength and preserve current scientific and production decisions. [Original instruction](#pm-019-original-instructions). |
+| PM-020 · Eight-pattern consolidation and Blueprint table | Complete, pending owner approval. [Manuscript table](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Supporting register](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md). | Revise the cross-BRS analysis for the owner’s eight-pattern inventory. Move food matrix and preparation to shared methodology. Use the paper dietary-resource records and food analytics to produce a single manuscript table, supporting justification and food-target comparison, inventory recommendation, and future wheel/timing implications. Preserve SEC, admissions and production content. Anthocyanin references checked and added to the draft supporting register as bounded evidence for owner review. |
+| PM-021 · Zhu et al. BDNF appraisal for PM12 | Bibliography added and validated. [Draft appraisal](../review/dietary-pattern-recognition/zhu-pm12-appraisal.md) updated with full mouse-paper comparison. Human full text and supplements unavailable through checked sources, including Scite and the author-copy search. Requested the paper and both supplements from corresponding author Patricia I. Oteiza on 1 December 2026. Awaiting reply. Bias Protection and Precision remain open and formal eligibility is pending. | Add Zhu et al. to the canonical bibliography and assess whether the peripheral response supports a PM12 Hypothesis. Preserve the Blueprint and existing admissions pending review. |
+| PM-022 · Dietary relevance traceability recheck | Complete, pending owner review. [Revised table](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Traceability audit](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md#cross-pattern-traceability-audit). | Reassess mitochondrial complementarity in BRS5 and BRS6 and apply the same dietary substance, qualified food target and PM-operation check to all eight patterns. Leave unsupported cells unmapped. |
+| PM-023 · Defining and complementary Blueprint contributions | Complete, pending owner review. [Revised matrix](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [48 contribution categories](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md#contribution-categories-across-all-48-cells). | Assess all pattern–BRS cells as defining, meaningful complementary or incidental. Keep broad marine and plant resource portfolios. Recheck mitochondrial BRS6 and antioxidant BRS1 with the intended operations. Preserve PM and food records. |
+| PM-024 · Mitochondrial nutrient cross-BRS research coverage | Complete, pending owner review. [Coverage matrix and proposed dispositions](../review/dietary-pattern-recognition/mitochondrial-cross-brs-coverage.md). | Audit prior research coverage and independently screen the named resources across all six BRSs. Return a substance–BRS evidence matrix and proposed Blueprint changes for owner review. Preserve existing SEC decisions and admissions. |
+| PM-025 · Creatine candidate appraisals | Implemented and checked locally on 2026-12-02. PM1-H2 and PM3-F7 recorded. [Propositions, scores and verification](../review/dietary-pattern-recognition/creatine-candidate-appraisals.md). | Appraise intestinal barrier integrity in BRS5–FM1–PM1 and creatine added to exercise in BRS6–FM1–PM3. Owner approved an Unestablished Type B Hypothesis at 3/8 and an HbA1c-only Scientific Finding at 4/8. Keep both Blueprint cells unmapped and existing admissions unchanged. |
+| PM-026 · BRS6 creatine and GLUT4-mediated glucose disposal | Implemented and checked locally on 2026-12-02 as PM3-H1 at 3/8. [Independent rationale](../review/dietary-pattern-recognition/creatine-candidate-appraisals.md#pm-026--independent-brs6-glut4-hypothesis-appraisal). | Independently appraise the Unestablished Type B Hypothesis, preserving supplemental creatine, shared exercise, and the limits of the measured endpoints. Record the Unestablished Type B Hypothesis at 3/8, scoped to creatine added to exercise. Preserve the HbA1c-only Finding at 4/8, the unmapped Blueprint cell and all admissions. |
+| PM-027 · Supplemental CoQ10 and cytokine markers | Appraisal complete, pending owner review. [TNF-α Finding proposal and SEC rationale](../review/dietary-pattern-recognition/coq10-pm7-appraisal.md). | Appraise Lee et al. for BRS3–FM3–PM7 within the tested population and measured markers. Defer the other leads. Present before changing the Blueprint, SEC scores or admissions. |
+| PM-028 · Antioxidant network relevance to BRS1 | Implemented and verified in the consolidated table and localhost Blueprint. BRS1 is principal (C). [Reassessment and evidence](../review/dietary-pattern-recognition/antioxidant-network-brs1-reassessment.md). | Apply the same dependency and nutritional provision criteria used for BRS2–BRS4. Investigate transmitter regulation, neuronal membranes, neuroinflammation, excitotoxicity and synaptic integrity. Promote BRS1 to principal relevance (C), grounded in neuronal redox biology. Keep the noradrenaline relationship separate and preserve SEC scores and admissions. |
+| PM-029 · Constituent Dietary Patterns Wheel view | Implemented and browser-verified, pending owner review. [Matrix source](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Local view](http://127.0.0.1:4196/explore/food-wheel/two-ring/?view=constituent). | Add a selectable wheel view generated from the approved eight-pattern BRS matrix, with principal and wider links and pattern details. Preserve the SOP view and scientific records. Preview locally before deployment. |
+| PM-030 · Constituent wheel food and substance highlighting | Implemented and browser-verified, pending owner review. | When a constituent pattern is selected, highlight documented wheel connections between foods and the pattern’s key substance targets. |
+| PM-031 · Blueberries and coffee in the polyphenol wheel | Implemented and browser-verified locally as composition-only highlights. | Explain and correct missing composition highlights in the constituent view. Preserve existing BRS edges and admissions. |
 | OPS-001 · Persistent task instructions and recovery test | Implemented locally. The recovered instructions and review pages are available. | [Original instructions](#ops-001-original-instructions). |
+| OPS-002 · External email approval and BRAIN website address | Implemented in [AGENTS.md](../AGENTS.md#external-email-on-the-owners-behalf). | Show the owner the full draft before sending any external email on their behalf. Include https://thebraindiet.org in BRAIN correspondence. |
 
 ## Maintaining the register
 
@@ -419,3 +434,154 @@ The owner identified the 10:45 source as `outputs/pm-review-execution-priorities
 > 6\. Cursor QA handover readiness.
 >
 > \*\*Immediate instruction: recover PM2 and present it for owner review. Prepare PM3 for subsequent execution, but do not commence its scientific implementation until authorised.\*\*
+
+
+## PM-019 original instructions
+
+> # Executive Instruction — Cross-BRS Dietary Pattern Relevance Analysis
+>
+> ## 1. Objective
+>
+> Establish the biological relevance of the seven candidate constituent dietary patterns across the six Biological Regulatory Systems (BRS) of the BRAIN Framework.
+>
+> The analysis will inform the BRAIN Dietary Pattern Blueprint, which represents the overlapping contributions of constituent dietary patterns to interconnected biological systems within an overarching Mediterranean-style dietary pattern.
+>
+> ## 2. Constituent dietary patterns
+>
+> Analyse the following seven working patterns:
+>
+> 1. Protein diversity
+> 2. Marine foods
+> 3. One-carbon nutrient complementarity
+> 4. Antioxidant network support
+> 5. Plant diversity
+> 6. Fermented foods
+> 7. Intact food matrices
+>
+> These remain candidate patterns. Their inclusion in this exercise does not constitute formal adoption into the BRAIN Diet.
+>
+> ## 3. Source material
+>
+> Prioritise the existing scientific resources within the framework:
+>
+> - BRS, FM and PM missions and scientific content.
+> - Scientific Findings and Scientific Principles.
+> - Admitted dietary levers and associated SEC assessments.
+> - Existing hypotheses and SOPs.
+> - Cross-BRS scientific relationships.
+> - The nine recovered uncapped food analyses covering 165 food identities.
+> - Existing food–substance–PM relationships and supporting references.
+>
+> Reuse existing research wherever possible. Identify gaps requiring additional literature investigation without initiating an unrestricted research exercise.
+>
+> ## 4. Analytical approach
+>
+> Analyse each constituent dietary pattern against each of the six BRS, producing 42 individual pattern–BRS assessments.
+>
+> For each relationship, establish:
+>
+> - Which biological processes within the BRS are relevant to the dietary pattern?
+> - Which PMs provide direct or indirect scientific support?
+> - Which dietary resources contribute to these processes?
+> - Does the pattern provide complementary resources supporting interconnected mechanisms?
+> - Is the relationship supported by established biological requirements, direct dietary intervention evidence or mechanistic inference?
+> - Are there contradictory Findings, null results or important limitations?
+> - Does the relationship justify principal relevance, wider potential relevance or no current mapping?
+>
+> Do not restrict the analysis to the BRS in which a mechanism is formally located. A dietary pattern may have principal biological relevance to multiple BRS.
+>
+> For example, antioxidant network support may have substantial relevance to neuronal protection and neuroinflammation in BRS1, antioxidant defence in BRS3 and mitochondrial integrity in BRS4.
+>
+> Investigate these relationships rather than presuming their validity.
+>
+> ## 5. Separate biological relevance from evidence strength
+>
+> ### Biological relevance
+>
+> Assess the importance of the dietary pattern to the biological functions represented by each BRS.
+>
+> Use three qualitative classifications:
+>
+> - **Principal relevance:** A substantial and scientifically defensible relationship with important biological functions within the BRS.
+> - **Wider potential relevance:** A meaningful supporting or indirect relationship, including plausible relationships requiring further investigation.
+> - **Unmapped:** Insufficient scientific rationale or evidence currently available to justify representing the relationship.
+>
+> Multiple BRS may have principal relevance to the same dietary pattern.
+>
+> ### Scientific evidence
+>
+> Independently describe the nature and strength of the supporting evidence, distinguishing between:
+>
+> - Established biological requirements and complementarity.
+> - Direct evidence from dietary-pattern interventions.
+> - Evidence from individual food or substance interventions.
+> - Indirect mechanistic evidence.
+> - Unestablished hypotheses.
+> - Contradictory or null evidence.
+>
+> Reference existing SEC assessments where available. Do not introduce a new numerical scoring methodology.
+>
+> Strong biological relevance does not necessarily imply strong evidence of dietary-pattern efficacy.
+>
+> ## 6. Nutrient complementarity and cross-system integration
+>
+> Pay particular attention to complementary biological requirements, using Lester Packer's antioxidant-network model as an illustrative scientific precedent.
+>
+> Identify relationships in which coordinated dietary provision may support multiple interconnected biological processes.
+>
+> Distinguish established biochemical complementarity from demonstrated dietary synergy. Do not assume that evidence supporting individual constituents establishes the efficacy of their combined consumption.
+>
+> Consider the implications for allostatic regulation where scientifically justified.
+>
+> ## 7. Required deliverables
+>
+> ### A. Dietary Pattern–BRS Relationship Matrix
+>
+> Produce a concise matrix containing all seven constituent dietary patterns against the six BRS.
+>
+> Use the following notation:
+>
+> - ● Principal relevance
+> - ○ Wider potential relevance
+> - — Unmapped
+>
+> ### B. Scientific justification register
+>
+> For each of the 42 relationships, record:
+>
+> - Constituent dietary pattern.
+> - BRS.
+> - Proposed relevance classification.
+> - Concise biological rationale.
+> - Supporting FM and PM references.
+> - Relevant dietary resources.
+> - Scientific evidence and existing SEC assessments.
+> - Limitations and contradictory evidence.
+> - Further investigation required, where applicable.
+>
+> ### C. Executive synthesis
+>
+> Identify:
+>
+> - The strongest cross-BRS relationships.
+> - Relationships demonstrating meaningful biological complementarity.
+> - Patterns with insufficient scientific justification for their current representation.
+> - Important relationships missing from the current blueprint.
+> - Recommended amendments to the blueprint.
+> - Whether any constituent pattern should be removed, consolidated or reclassified.
+>
+> ## 8. Governance and constraints
+>
+> Apply Scientific Sufficiency and Proportionality throughout.
+>
+> Do not force connections merely because the Biological Regulatory Systems are interconnected. Each mapped relationship must have its own defensible scientific rationale.
+>
+> Do not infer biological importance solely from the number of connected PMs, foods or substances.
+>
+> Do not modify existing SEC scores, dietary admissions, hypotheses, SOPs or production content.
+>
+> Distinguish gaps in the current framework from evidence against a proposed relationship.
+>
+> Record the exercise and its deliverables in the Master Task Register and present the findings for owner review before implementation.
+>
+> This is a scientific synthesis and cross-system relevance assessment, not a reopening of the PM review programme.

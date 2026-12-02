@@ -35,7 +35,8 @@ export function validateScientificHypotheses(data,issues=[],{content='',root=pro
  if(exec2){
   const assessment=exec2.assessment;
   if(content.includes('<ScientificHypothesis lever '))add('placement','Render the canonical Hypothesis in Section 4 only');
-  if(rows.length!==1||rows[0].id!==exec2.hypothesis_id||rows[0].status!=='Unestablished'||!assessment?.id||!assessment.precision?.trim()||(data.pm_id==='BRS5-FM1-PM1'&&!/clustering/.test(rows[0].limitations?.join(' ')||'')))add('assessment','EXEC 2 requires the matching Unestablished hypothesis and a traceable assessment');
+  const legacyHypothesis=rows.find(h=>h.id===exec2.hypothesis_id);
+  if(legacyHypothesis?.status!=='Unestablished'||!assessment?.id||!assessment.precision?.trim()||(data.pm_id==='BRS5-FM1-PM1'&&!/clustering/.test(legacyHypothesis?.limitations?.join(' ')||'')))add('assessment','EXEC 2 requires the matching Unestablished hypothesis and a traceable assessment');
  }
  if(expectedEnd<0||finding<expectedEnd||content.slice(expectedEnd+HYPOTHESES_END.length,finding).trim())add('placement','Hypotheses must immediately precede Scientific Findings');
  return issues;

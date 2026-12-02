@@ -201,9 +201,28 @@ function ribbon(outer, inner) {
   return `M ${coordinates(foodRadius,outer)} C ${coordinates(outerControl,outer)} ${coordinates(middle,departure)} ${coordinates(middle,departure)} ${arc(middle,departure,arrival)} C ${coordinates(middle,inner)} ${coordinates(innerControl,inner)} ${coordinates(substanceRadius,inner)}`;
 }
 
-function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented) {
+export function matchesPatternTarget(pattern, pair) {
+  return pattern.targetSubstances.includes(pair.substance) &&
+    (!pattern.targetFoods || pattern.targetFoods.includes(pair.food));
+}
+
+function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented) {
   const {foods, substances, pairs} = twoRingModel(data);
-  const interventions = [...brs6Patterns, ...shortlist];
+  const interventions = patterns ? [] : [...brs6Patterns, ...shortlist];
+  // Composition-only targets get visual space in the pattern's principal sector.
+  // Their chords have no BRS destination and cannot light a BRS on selection.
+  for (const pattern of patterns ?? []) {
+    const home = pattern.connections.find(link => link.relevance === 'principal').brs;
+    for (const target of pattern.compositionTargets ?? []) {
+      if (!substances.some(item => item.id === target.substance)) {
+        substances.push({id: target.substance, name: target.substanceName, home, hasChords: true});
+      }
+      if (!foods.some(item => item.id === target.food)) {
+        foods.push({id: target.food, name: target.foodName, home: {brs: home, substance: target.substance}, compositionOnly: true});
+      }
+      pairs.push({...target, compositionOnly: true, power: null, destinations: new Map()});
+    }
+  }
   const colors = new Map(systems.map(id => [id, data.network.colors[data.network.systems.indexOf(id)]]));
   const systemNames = new Map(systems.map(id => [id, data.network.names[data.network.systems.indexOf(id)]]));
   const shortNames = ['Neurochemicals', 'Methylation', 'Inflammation', 'Mitochondria', 'Gut–brain axis', 'Metabolic reg.'];
@@ -257,8 +276,9 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
     const substance = substanceById.get(pair.substance);
     const food = foodById.get(pair.food);
     const node = add(pathLayer, 'path', {
-      class: 'chord', d: ribbon(food.angle, substance.angle), stroke: colors.get(food.home.brs),
-      'data-food': food.id, 'data-substance': substance.id, 'data-brs': food.home.brs
+      class: pair.compositionOnly ? 'chord composition-chord' : 'chord', d: ribbon(food.angle, substance.angle),
+      stroke: pair.compositionOnly ? '#52665d' : colors.get(food.home.brs),
+      'data-food': food.id, 'data-substance': substance.id, ...(!pair.compositionOnly && {'data-brs': food.home.brs})
     });
     return {...pair, node};
   });
@@ -320,7 +340,38 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
 
   const title = add(svg, 'g', {class: 'wheel-legend'});
   add(title, 'text', {y: -4}, 'BRAIN');
-  add(title, 'text', {y: 17}, 'Food Wheel');
+  add(title, 'text', {y: 17}, patterns ? 'Dietary Patterns' : 'Food Wheel');
+
+  const patternChords = [];
+  if (patterns) {
+    patterns.forEach((item, index) => {
+      const angle = north + tau * (index + .5) / patterns.length;
+      const radius = 520;
+      const color = colors.get(item.connections.find(connection => connection.relevance === 'principal')?.brs) ?? '#52665d';
+      for (const {brs, relevance} of item.connections) {
+        const destination = systemAngle(systems.indexOf(brs));
+        const control = (radius + midpointRadius) / 2;
+        const chord = add(interventionLayer, 'path', {
+          class: `pattern-chord ${relevance}`, stroke: colors.get(brs),
+          d: `M ${coordinates(radius, angle)} C ${coordinates(control, angle)} ${coordinates(control, destination)} ${coordinates(midpointRadius, destination)}`,
+          'data-pattern': item.id, 'data-brs': brs, 'data-relevance': relevance,
+        });
+        patternChords.push({item, brs, relevance, chord});
+      }
+
+      const [x, y] = point(radius, angle);
+      const node = addNode('pattern', item, {'data-pattern': item.id, transform: `translate(${x} ${y})`});
+      add(node, 'circle', {r: 12, fill: 'transparent'});
+      add(node, 'circle', {r: 5, fill: color});
+      const lines = item.name.replace(' — provisional', '|Provisional')
+        .replace(' and phospholipid', '|and phospholipid')
+        .replace('network support', '|network support')
+        .replace('nutrient complementarity', 'nutrient|complementarity').split('|');
+      const sign = x < 0 ? -1 : 1;
+      const label = add(node, 'text', {x: 10 * sign, y: -3 * (lines.length - 1), 'text-anchor': sign > 0 ? 'start' : 'end'});
+      lines.forEach((line, i) => add(label, 'tspan', {x: 10 * sign, dy: i ? '1.1em' : '.33em'}, line.trim()));
+    });
+  }
 
   for (const group of groups) {
     const entries = interventions.filter(item => item.brs === group.id);
@@ -330,7 +381,7 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
     const end = middle + halfSpan;
     const color = colors.get(group.id);
     const platform = add(nodeLayer, 'g', {class: 'intervention-platform', 'data-brs': group.id, 'aria-hidden': 'true'});
-    add(platform, 'path', {
+    if (!patterns) add(platform, 'path', {
       d: `M ${coordinates(interventionRadius, start)} ${arc(interventionRadius, start, end)}`,
       fill: 'none', stroke: color, 'stroke-width': 3, 'stroke-opacity': entries.length ? .88 : .48
     });
@@ -353,7 +404,7 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
       d: `M ${coordinates(textRadius, textStart)} ${arc(textRadius, textStart, textEnd)}`
     });
     const anchorLabel = add(anchorLayer, 'text', {class: 'midpoint-tags', 'text-anchor': 'middle'});
-    add(anchorLabel, 'textPath', {href: `#${textPathId}`, startOffset: '50%'}, '• Patterns • Interventions • Preparation');
+    add(anchorLabel, 'textPath', {href: `#${textPathId}`, startOffset: '50%'}, patterns ? '' : '• Patterns • Interventions • Preparation');
     const [numberX, numberY] = point(27, middle);
     add(marker, 'text', {
       class: 'anchor-number', x: numberX.toFixed(2), y: numberY.toFixed(2), dy: '.34em',
@@ -399,25 +450,43 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
       const qualifying = [...path.destinations].filter(([, destination]) =>
         destination.power === null ? showDocumented.checked : destination.power >= cutoff);
       const matching = qualifying.filter(([brs]) => !active || (active.kind === 'food' ? path.food === active.item.id :
-        active.kind === 'substance' ? path.substance === active.item.id : brs === active.item.id));
-      path.node.classList.toggle('is-filtered', !qualifying.length);
-      path.node.classList.toggle('is-muted', Boolean(active) && !matching.length);
-      path.node.classList.toggle('is-active', Boolean(active) && Boolean(matching.length));
-      if (matching.length) visible.push({...path, matching});
+        active.kind === 'substance' ? path.substance === active.item.id :
+        active.kind === 'pattern' ? matchesPatternTarget(active.item, path) : brs === active.item.id));
+      const compositionMatch = path.compositionOnly && showDocumented.checked && (!active ||
+        (active.kind === 'pattern' && matchesPatternTarget(active.item, path)) ||
+        (active.kind === 'food' && path.food === active.item.id) ||
+        (active.kind === 'substance' && path.substance === active.item.id));
+      const matches = compositionMatch || matching.length > 0;
+      path.node.classList.toggle('is-filtered', !qualifying.length && !(path.compositionOnly && showDocumented.checked));
+      path.node.classList.toggle('is-muted', Boolean(active) && !matches);
+      path.node.classList.toggle('is-active', Boolean(active) && matches);
+      if (matches) visible.push({...path, matching});
     }
     const rankedCount = visible.filter(path => path.power !== null).length;
     const documentedCount = visible.length - rankedCount;
     powerValue.value = `${cutoff}%`;
     minimumPower.setAttribute('aria-valuetext', `${cutoff}% minimum source power`);
-    const visibleNodes = new Set(visible.flatMap(path => [path.food, path.substance, ...path.matching.map(([brs]) => brs)]));
+    const visibleNodes = new Set(visible.flatMap(path => active?.kind === 'pattern'
+      ? [path.food, path.substance]
+      : [path.food, path.substance, ...path.matching.map(([brs]) => brs)]));
     if (active?.kind === 'system') {
       for (const item of interventions.filter(item => item.brs === active.item.id)) visibleNodes.add(item.id);
     }
     if (active?.kind === 'intervention') visibleNodes.add(active.item.brs);
+    for (const {item, brs, chord} of patternChords) {
+      const matches = active?.kind === 'pattern' ? active.item === item : active?.kind === 'system' && active.item.id === brs;
+      chord.classList.toggle('is-active', matches);
+      chord.classList.toggle('is-muted', Boolean(active) && !matches);
+      if (matches) {
+        visibleNodes.add(item.id);
+        visibleNodes.add(brs);
+      }
+    }
     for (const node of nodes) {
-      if (node.kind === 'intervention' && !active) visibleNodes.add(node.item.id);
+      if (['intervention', 'pattern'].includes(node.kind) && !active) visibleNodes.add(node.item.id);
       node.node.classList.toggle('is-muted',(Boolean(active) || cutoff > 0 || !showDocumented.checked) && !visibleNodes.has(node.item.id) && node.item !== active?.item);
-      node.node.classList.toggle('is-active', node.item === active?.item);
+      node.node.classList.toggle('is-active', node.item === active?.item ||
+        (active?.kind === 'pattern' && ['food', 'substance'].includes(node.kind) && visibleNodes.has(node.item.id)));
       node.node.setAttribute('aria-pressed', String(node.item === selected?.item));
     }
     for (const {item, chord} of interventionChords) {
@@ -428,7 +497,33 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
     }
     clear.disabled = !selected;
     if (!active) {
+      if (patterns) {
+        const principal = patternChords.filter(link => link.relevance === 'principal').length;
+        readout.textContent = `${patterns.length} constituent patterns · ${principal} principal links · ${patternChords.length - principal} wider links`;
+        return;
+      }
       readout.textContent = `${foods.length} foods · ${substances.length} substances · ${rankedCount} ranked chords · ${documentedCount} documented unranked chords · ${substances.filter(item=>!item.hasChords).length} substances without a food link`;
+      return;
+    }
+    if (active.kind === 'pattern') {
+      const {item} = active;
+      readout.replaceChildren();
+      for (const [label, value] of [
+        [item.name, ''],
+        ['Representative substances', item.substances],
+        ['Principal food targets', item.foods],
+        ['Visible food–substance targets', visible.length ? `${new Set(visible.map(path => path.food)).size} foods · ${new Set(visible.map(path => path.substance)).size} substances · ${new Set(visible.map(path => `${path.food}|${path.substance}`)).size} connections` : 'No documented connections in this wheel under the current filters.'],
+        ['Principal relevance', item.connections.filter(link => link.relevance === 'principal').map(link => link.brs).join(', ')],
+        ['Wider potential relevance', item.connections.filter(link => link.relevance === 'wider').map(link => link.brs).join(', ')],
+      ]) {
+        if (label !== item.name && !value) continue;
+        const line = document.createElement('p');
+        const heading = document.createElement('strong');
+        heading.textContent = label;
+        line.append(heading);
+        if (value) line.append(' · ', value);
+        readout.append(line);
+      }
       return;
     }
     if (active.kind === 'intervention') {
@@ -437,6 +532,16 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
       source.href = item.source;
       source.textContent = item.citation;
       readout.replaceChildren(`${item.name} · ${item.brs} · Unscored. ${item.context} `, source);
+      return;
+    }
+    if (visible.length && visible.every(path => path.compositionOnly)) {
+      readout.replaceChildren(`${active.label} · Documented food composition. `);
+      for (const path of visible) {
+        const source = document.createElement('a');
+        source.href = path.source;
+        source.textContent = `${path.foodName} → ${path.substanceName}`;
+        readout.append(source, ' ');
+      }
       return;
     }
     const brs = systems.filter(id => visible.some(path => path.matching.some(([brs]) => brs === id)));
@@ -474,13 +579,24 @@ function draw(data, shortlist, svg, readout, clear, selectAll, minimumPower, pow
 
 if (typeof document !== 'undefined') {
   const readout = document.querySelector('#readout');
+  const constituentView = new URLSearchParams(location.search).get('view') === 'constituent';
+  if (constituentView) {
+    document.title = 'BRAIN Dietary Pattern Wheel · Constituent Dietary Patterns';
+    document.querySelector('h1').textContent = 'Constituent Dietary Patterns';
+    document.querySelector('#wheel').setAttribute('aria-label', 'Constituent dietary patterns around six biological regulatory systems');
+    document.querySelector('#wheel-intro').textContent = 'Select a pattern to see its representative substances, food targets and highlighted food–substance and BRS connections.';
+    document.querySelector('#sop-view').removeAttribute('aria-current');
+    document.querySelector('#constituent-view').setAttribute('aria-current', 'page');
+    document.querySelector('#pattern-legend').hidden = false;
+    document.querySelector('footer').textContent = 'Pattern lines show biological relevance from the Blueprint matrix. Food composition links show documented presence. The source-power filter applies to ranked food connections.';
+  }
   try {
-    const responses = await Promise.all([fetch('../display-network.json'), fetch('./canonical-links.json'), fetch('./intervention-shortlist.json')]);
+    const responses = await Promise.all([fetch('../display-network.json'), fetch('./canonical-links.json'), fetch(constituentView ? './constituent-patterns.json' : './intervention-shortlist.json')]);
     for (const response of responses) {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
     }
-    const [base, additions, shortlist] = await Promise.all(responses.map(response => response.json()));
-    draw(withCanonicalLinks(base, additions), shortlist, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
+    const [base, additions, viewData] = await Promise.all(responses.map(response => response.json()));
+    draw(withCanonicalLinks(base, additions), constituentView ? [] : viewData, constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
       document.querySelector('#minimum-power'), document.querySelector('#power-value'), document.querySelector('#show-documented'));
   } catch (error) {
     readout.textContent = 'Food Wheel data could not be loaded.';
