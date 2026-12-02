@@ -72,6 +72,34 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9920066/
     notes: pistachio kernels
     source_reference: '#food-source-1'
+  - key: coq10_lpi_roasted_portion
+    label: CoQ10
+    status: Portion amount for roasted pistachios, not this raw panel
+    amount_display: 0.6 mg per 1 oz (about 28 g) roasted — serving exposure, not this panel
+    basis: per 1 oz roasted portion; about 28 g is the household equivalent, not a separate assay
+    preparation_state: roasted
+    evidence_material: Pistachio nuts, roasted
+    public_display: table
+    omit_substance_card: true
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 0.6 mg
+      coenzyme Q10 per 1 oz roasted pistachio nuts. That table compiles Mattila
+      and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and
+      does not assign this cell to one assay. One ounce is about 28 g; that gram
+      weight is not a separate measurement. This page’s selected food is raw
+      pistachio nuts. The roasted portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data. The separate
+      kernel assay remains a presence record without an adopted amount.
+    public_note: >-
+      Serving exposure: 0.6 mg in 1 oz roasted pistachios, about 28 g. This is
+      not the raw pistachio composition panel and it is not ranking data.
+    source_reference: '#food-source-2'
+    notes: Serving exposure for roasted pistachios. Not this page’s composition panel and not ranking data.
 substance_relationships:
   - substance: CoQ10
     relationship: contains
@@ -128,3 +156,5 @@ Pair with legumes or grains to complete essential amino acid coverage.
 <span id="food-source-1" />
 
 [1] [Nano-Liquid Chromatography for Coenzyme Q10 in Pistachio Samples (2023)](/docs/papers/BRAIN-Diet-References#food_composition_cbbabe8383bc)
+
+[2] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.6 mg coenzyme Q10 per 1 oz roasted pistachio nuts. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the raw pistachio panel on this page. <span id="food-source-2"></span>

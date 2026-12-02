@@ -133,6 +133,32 @@ nutrition_supplementary_sources:
   public_display: internal-only
   omit_substance_card: true
   evidence_status: unresolved
+- key: coq10_hold
+  label: CoQ10
+  status: Literature span, not this oil’s composition panel
+  amount_display: 4.1–160 mg/kg — literature span, not this oil
+  basis: published mg/kg literature span; not a composition measurement of this oil and not ranking data
+  evidence_material: Published olive-oil analyses cited for extra-virgin and other olive oils
+  public_display: table
+  omit_substance_card: false
+  evidence_status: supported
+  presence_status: presence_supported_amount_unavailable
+  rank_eligible: false
+  source_url: https://doi.org/10.1021/jf5002167
+  source_group: olive-oil-coq10-hold
+  source_note: >-
+    Zmitek, Rodríguez-Aguilera and Pravst (2014) cite published CoQ10 results
+    in olive oils from 4.1 to 160 mg/kg. Dividing that cited span by 10 gives
+    0.41–16 mg per 100 g of the oils in those analyses. That arithmetic is not
+    a measurement of the oil on this page and is not ranking data. Cultivar and
+    maturity changed the amounts they measured. The Linus Pauling Institute
+    food table names olive oil as a source but does not give a
+    virgin-olive-oil portion. A figure of 0.77 mg per 10 g is not adopted.
+  public_note: >-
+    Published analyses span 4.1–160 mg/kg. That literature range is not the
+    composition panel for this oil and it is not ranking data.
+  source_reference: '#food-source-5'
+  notes: Published literature span, 4.1–160 mg/kg. Not used for ranking.
 polyphenol_profile:
   source: literature_estimates
   typical_range_mg_per_kg: 100-250
@@ -201,15 +227,15 @@ substance_relationships:
     glycoside represented by this canonical substance.
 - substance: CoQ10
   relationship: contains
-  description: HPLC analysis identified CoQ10 in fresh extra-virgin olive oils; cultivar and maturity affected measured content.
+  description: Published olive-oil analyses span 4.1–160 mg/kg of CoQ10. Cultivar and maturity change the amount, so that span is not one oil and is not used for ranking.
   evidence_status: supported
   evidence_source: Žmitek et al. (2014), DOI 10.1021/jf5002167; primary abstract verified 5 November 2026.
   evidence_material: Fresh extra-virgin olive oils from the tested cultivars and maturity stages; not every bottled or heated
     preparation.
   source_url: https://doi.org/10.1021/jf5002167
   presence_status: presence_supported_amount_unestablished
-  limitations: Qualitative occurrence only; no concentration copied from inaccessible tables, no conversion of CoQ9 into CoQ10,
-    no intact ubiquinol claim and no mitochondrial delivery inferred.
+  limitations: The shown span is the published literature range cited by Žmitek et al. (2014), 4.1–160 mg/kg. It is not a
+    measurement of one oil, no CoQ9 value is converted into CoQ10, and no intact ubiquinol or mitochondrial delivery is inferred.
 substance_review_candidates:
 - Oleuropein
 nutrition_value_reviews:
@@ -280,3 +306,5 @@ Extra virgin olive oil is a culinary oil rich in oleic acid. It contains phenoli
 <span id="food-source-4" />
 
 [4] [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f)
+
+[5] Zmitek, Rodríguez-Aguilera and Pravst (2014). [Factors Influencing the Contents of Coenzyme Q10 and Q9 in Olive Oils](/docs/papers/BRAIN-Diet-References#zmitek_factors_2014). HPLC of fresh extra-virgin and commercial olive oils. Cultivar and maturity changed CoQ10. The cited literature spans 4.1 to 160 mg/kg, and that range is shown rather than a single portion amount. <span id="food-source-5"></span>

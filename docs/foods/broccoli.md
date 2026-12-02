@@ -157,7 +157,46 @@ nutrition_supplementary_sources:
     source_group: >-
       Dabeek and Marra 2019 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: coq10_lpi_boiled_portion
+    label: CoQ10
+    status: Portion amount for boiled broccoli, not this raw panel
+    amount_display: 0.5 mg per 1/2 cup chopped, boiled — serving exposure, not this panel
+    basis: per 1/2 cup chopped, boiled portion
+    preparation_state: boiled
+    evidence_material: Broccoli, boiled, chopped
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 0.5 mg
+      coenzyme Q10 per 1/2 cup chopped, boiled broccoli. That table compiles
+      Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al.
+      (1997) and does not assign this cell to one assay. This page’s selected
+      food is raw broccoli. The boiled portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 0.5 mg in 1/2 cup chopped, boiled broccoli. This is not
+      the raw broccoli composition panel and it is not ranking data.
+    source_reference: '#food-source-5'
+    notes: Serving exposure for boiled broccoli. Not this page’s composition panel and not ranking data.
 substance_relationships:
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 0.5 mg coenzyme Q10 in 1/2 cup chopped, boiled
+      broccoli. That is serving exposure for boiled broccoli, not this page’s
+      raw composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Broccoli, boiled, chopped
+    preparation_state: boiled
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-5'
   - substance: 5-Methyltetrahydrofolate
     substance_id: 5-methyltetrahydrofolate
     relationship: contains
@@ -402,3 +441,5 @@ The nutrient table does not give a sulforaphane amount per 100 g. In one UK lot,
 <span id="food-source-4" />
 
 [4] Okunade et al. (2018). [Supplementation of the diet by exogenous myrosinase via mustard seeds to increase the bioavailability of sulforaphane in healthy human subjects after the consumption of cooked broccoli](/docs/papers/BRAIN-Diet-References#okunade_sulforaphane_2018). Twelve adults ate 200 g sous-vide broccoli, with and without 1 g brown mustard powder. Sulforaphane in the florets is reported per g dry weight, and the urinary metabolite per g creatinine. Neither figure is a sulforaphane amount for every 100 g of broccoli.
+
+[5] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.5 mg coenzyme Q10 per 1/2 cup chopped, boiled broccoli. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a boiled serving, not the raw broccoli panel on this page. <span id="food-source-5"></span>

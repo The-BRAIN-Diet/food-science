@@ -67,6 +67,34 @@ main_image: /img/foods/herring/herring_medium.webp
 legacy_list_image: /img/foods/herring/herring_thumb.webp
 legacy_main_image: /img/foods/herring/herring_medium.webp
 protein_profile_note: Complete essential amino acid profile.
+nutrition_supplementary_sources:
+  - key: coq10_lpi_marinated_portion
+    label: CoQ10
+    status: Portion amount for marinated herring, not this raw panel
+    amount_display: 2.3 mg per 3 oz (about 85 g) marinated — serving exposure, not this panel
+    basis: per 3 oz marinated portion; about 85 g is the household equivalent, not a separate assay
+    preparation_state: marinated
+    evidence_material: Herring, marinated
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 2.3 mg
+      coenzyme Q10 per 3 oz marinated herring. That table compiles Mattila and
+      Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and does
+      not assign this cell to one assay. Three ounces is about 85 g; that gram
+      weight is not a separate measurement. This page’s selected food is raw
+      Atlantic herring. The marinated portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 2.3 mg in 3 oz marinated herring, about 85 g. This is
+      not the raw herring composition panel and it is not ranking data.
+    source_reference: '#food-source-4'
+    notes: Serving exposure for marinated herring. Not this page’s composition panel and not ranking data.
 substance_relationships:
   - substance: Tyrosine
     substance_id: tyrosine
@@ -121,6 +149,19 @@ substance_relationships:
     evidence_material: 'Fish, herring, Atlantic, raw'
     source_url: 'https://fdc.nal.usda.gov/food-details/175116/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 2.3 mg coenzyme Q10 in 3 oz marinated herring,
+      about 85 g. That is serving exposure for marinated herring, not this
+      page’s raw composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Herring, marinated
+    preparation_state: marinated
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-4'
 substance_review_candidates: []
 ---
 ## Overview
@@ -170,3 +211,5 @@ This food provides a complete essential amino acid profile typical of animal pro
 [2] DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
 
 [3] As a relatively small pelagic species, herring tends to accumulate less mercury than large predatory fish, which supports its use as a frequent marine omega-3 source within a varied dietary pattern. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+[4] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.3 mg coenzyme Q10 per 3 oz marinated herring. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a marinated serving, not the raw Atlantic herring panel on this page. <span id="food-source-4"></span>

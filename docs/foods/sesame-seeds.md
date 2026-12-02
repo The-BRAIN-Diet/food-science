@@ -110,6 +110,33 @@ nutrition_supplementary_sources:
       technical provenance for food form and measurement details.
     source_url: https://doi.org/10.3390/foods10081752
     source_reference: '#food-source-11'
+  - key: coq10_lpi_roasted_portion
+    label: CoQ10
+    status: Portion amount for roasted sesame seeds, not this dried panel
+    amount_display: 0.7 mg per 1 oz (about 28 g) roasted — serving exposure, not this panel
+    basis: per 1 oz roasted portion; about 28 g is the household equivalent, not a separate assay
+    preparation_state: roasted
+    evidence_material: Sesame seeds, roasted
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 0.7 mg
+      coenzyme Q10 per 1 oz roasted sesame seeds. That table compiles Mattila
+      and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and
+      does not assign this cell to one assay. One ounce is about 28 g; that gram
+      weight is not a separate measurement. This page’s selected food is whole
+      dried sesame seed. The roasted portion is serving exposure, not that
+      per-100 g composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 0.7 mg in 1 oz roasted sesame seeds, about 28 g. This
+      is not the dried sesame composition panel and it is not ranking data.
+    source_reference: '#food-source-13'
+    notes: Serving exposure for roasted sesame seeds. Not this page’s composition panel and not ranking data.
 limiting_amino_acids: Lysine (typical of nuts and seeds).
 complementary_pairings: >-
   Legumes for lysine complementarity; grains are themselves typically
@@ -225,6 +252,19 @@ substance_relationships:
     evidence_material: sesame seeds
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9573514/
     source_reference: '#food-source-10'
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 0.7 mg coenzyme Q10 in 1 oz roasted sesame
+      seeds, about 28 g. That is serving exposure for roasted sesame seeds, not
+      this page’s dried composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Sesame seeds, roasted
+    preparation_state: roasted
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-13'
 substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
@@ -313,3 +353,5 @@ Sesame is a major regulated food allergen. Reactions can be severe, and cross-co
 <span id="food-source-12" />
 
 [12] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170150/nutrients)
+
+[13] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.7 mg coenzyme Q10 per 1 oz roasted sesame seeds. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the dried sesame panel on this page. <span id="food-source-13"></span>

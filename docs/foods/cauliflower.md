@@ -88,7 +88,46 @@ nutrition_supplementary_sources:
       Analytical steaming was extraction treatment, not a cooked-food state.
       One study sample does not establish universal food composition; do not
       add this vitamer value to total folate as an independent nutrient supply.
+  - key: coq10_lpi_boiled_portion
+    label: CoQ10
+    status: Portion amount for boiled cauliflower, not this raw panel
+    amount_display: 0.4 mg per 1/2 cup boiled — serving exposure, not this panel
+    basis: per 1/2 cup boiled portion
+    preparation_state: boiled
+    evidence_material: Cauliflower, boiled
+    public_display: table
+    omit_substance_card: false
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    rank_eligible: false
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_group: lpi-coq10-table-1
+    source_note: >-
+      Linus Pauling Institute Table 1 (updated April 2018) lists 0.4 mg
+      coenzyme Q10 per 1/2 cup boiled cauliflower. That table compiles Mattila
+      and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997) and
+      does not assign this cell to one assay. This page’s selected food is raw
+      cauliflower. The boiled portion is serving exposure, not that per-100 g
+      composition panel, and it is not ranking data.
+    public_note: >-
+      Serving exposure: 0.4 mg in 1/2 cup boiled cauliflower. This is not the
+      raw cauliflower composition panel and it is not ranking data.
+    source_reference: '#food-source-3'
+    notes: Serving exposure for boiled cauliflower. Not this page’s composition panel and not ranking data.
 substance_relationships:
+  - substance: CoQ10
+    relationship: contains
+    description: >-
+      A compiled food table lists 0.4 mg coenzyme Q10 in 1/2 cup boiled
+      cauliflower. That is serving exposure for boiled cauliflower, not this
+      page’s raw composition panel and not ranking data.
+    evidence_status: supported
+    presence_status: presence_supported_amount_unavailable
+    evidence_source: Linus Pauling Institute, Oregon State University (2018), Coenzyme Q10, Table 1
+    evidence_material: Cauliflower, boiled
+    preparation_state: boiled
+    source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
+    source_reference: '#food-source-3'
   - substance: 5-Methyltetrahydrofolate
     substance_id: 5-methyltetrahydrofolate
     relationship: contains
@@ -169,3 +208,5 @@ Within the BRAIN Diet framework, cauliflower is a low-calorie crucifer substitut
 [1] Crucifer isothiocyanate / Nrf2 interest at very low energy density. Houghton & Fassett 2016. [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016)
 
 [2] Vitamin C and folate per 100 g; useful in low-carb vegetable diversity. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+
+[3] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.4 mg coenzyme Q10 per 1/2 cup boiled cauliflower. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a boiled serving, not the raw cauliflower panel on this page. <span id="food-source-3"></span>
