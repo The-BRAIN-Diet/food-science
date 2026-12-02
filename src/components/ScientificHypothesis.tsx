@@ -5,7 +5,6 @@ import {findingAssociations} from '../lib/pmAssociationPilot.mjs';
 import React from 'react';
 import EvidenceConfidenceIndicator from './EvidenceConfidenceIndicator';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
-/** Only the approved EXEC 2 record has a hypothesis-specific SEC presentation. */
 export default function ScientificHypothesis({hypothesis, leverFor, sharedLever}: {hypothesis?:any; leverFor?:string; sharedLever?:boolean}) {
   const {frontMatter}=useDoc();
   const h = hypothesis ?? (frontMatter.scientific_hypotheses as any[] | undefined)?.find(row => row.id === leverFor);
@@ -19,11 +18,10 @@ export default function ScientificHypothesis({hypothesis, leverFor, sharedLever}
     hypothesis_id: string;
     assessment: Assessment;
   } | undefined;
-  if (!leverFor && exec2?.hypothesis_id === h.id) {
-    brokenLinks.collectAnchor(exec2.assessment.id);
-  }
+  const assessments = frontMatter.hypothesis_assessments as Record<string, Assessment> | undefined;
+  const assessment = assessments?.[h.id] ?? (exec2?.hypothesis_id === h.id ? exec2.assessment : undefined);
+  if (!leverFor && assessment) brokenLinks.collectAnchor(assessment.id);
  if (leverFor && sharedLever) return <li id={anchor + "-lever"} data-hypothesis-lever={leverFor}>{h.presentation_input.label}</li>;
- const assessment = exec2?.hypothesis_id === h.id ? exec2.assessment : undefined;
  const atoms = h.presentation_input && <div className="brs-dietary-lever-detail-inner">
     <p><span className="brs-dietary-lever-detail-k">Input</span> = {h.presentation_input.label}</p>
     <p><span className="brs-dietary-lever-detail-k">Input type</span> = {h.presentation_input.type}</p>
@@ -72,7 +70,7 @@ export default function ScientificHypothesis({hypothesis, leverFor, sharedLever}
   <strong>Historical provenance</strong>{list(h.provenance)}{h.historical_relationship&&<><p><strong>Historical page reference:</strong> {h.historical_relationship.page_pm} → <a href={h.historical_relationship.href}>{h.historical_relationship.linked_pm}</a></p><p><strong>Original explanation:</strong> {h.historical_relationship.original_explanation}</p><p><strong>Prior review explanation:</strong> {h.historical_relationship.review_explanation}</p></>}<p><strong>Reviewed:</strong> {h.review_date}. <code>{h.id}</code></p>
  </>;
  return <details id={anchor} className="scientific-hypothesis" style={{border:'1px dashed #667085',borderRadius:6,padding:'0.6rem 0.8rem',margin:'0.75rem 0'}}>
-  <summary className="brs-fm-hub-summary" style={{cursor:'pointer',fontWeight:600}}><span className="brs-fm-hub-chevron" aria-hidden="true" /><span>Hypothesis-{h.id.split('-H')[1]} — {h.title} <span className="hypothesis-status" style={{fontSize:'0.85em',border:'1px solid #667085',borderRadius:4,padding:'0.1em 0.4em',marginLeft:'0.5em'}}>{h.status}</span>{assessment && <span className="brain-sf-confidence-compact">{' · '}<EvidenceConfidenceIndicator score={assessment.adjusted} srPrefix="Synthesised Evidence Confidence" /></span>}</span></summary>
+  <summary className="brs-fm-hub-summary" style={{cursor:'pointer',fontWeight:600}}><span className="brs-fm-hub-chevron" aria-hidden="true" /><span>Hypothesis-{h.id.split('-H')[1]} — {h.title} <span className="hypothesis-status" style={{fontSize:'0.85em',border:'1px solid #667085',borderRadius:4,padding:'0.1em 0.4em',marginLeft:'0.5em'}}>{h.status}</span>{h.relationship_type && <span> · {h.relationship_type}</span>}{assessment && <span className="brain-sf-confidence-compact">{' · '}<EvidenceConfidenceIndicator score={assessment.adjusted} srPrefix="Synthesised Evidence Confidence" /></span>}</span></summary>
   {h.what_this_means && (
     <div className="brain-sf-interpretation">
       <p className="brain-sf-interpretation-label"><strong>What this means</strong></p>

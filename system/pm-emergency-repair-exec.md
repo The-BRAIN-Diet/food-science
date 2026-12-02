@@ -17,9 +17,8 @@ The 37 removed records are preserved in the [database provenance archive](databa
 
 ## Outstanding PM repair work
 
-PM-003 is verified locally and pending merge. The remaining follow-ups are tracked in the [standing PM review instructions](pm-review-execution-priorities.md) and their implementation records.
+PM-003 is deployed and verified. The remaining follow-ups are tracked in the [standing PM review instructions](pm-review-execution-priorities.md) and their implementation records.
 
-- **Legacy PM reference test failures.** All six pass after PM-003. The review and merge remain pending.
 - **Scientific Principle validator discrepancy.** Deferred by the owner until a genuine qualification requirement calls for resolution.
 - **PM1 meal-protein distribution.** Deferred. See the [PM1 Stage 2B report](brs1-fm1-pm1-stage2b-report.md). The owner requested no additional research at this stage.
 - **Monitor the next five PM reviews.** Record significant or recurring execution errors and propose the smallest preventive change, preferably through automated checks.
@@ -27,7 +26,7 @@ PM-003 is verified locally and pending merge. The remaining follow-ups are track
 
 ## Resolve Six Legacy PM Reference Test Failures
 
-**Approval.** Owner approved implementation and a review PR. Merge and deployment are pending review.
+**Status.** Deployed and verified on 30 November 2026 after the owner approved the merge of [PR #261](https://github.com/The-BRAIN-Diet/food-science/pull/261). Both live PM9 reference lists are contiguous. All 122 numbered anchors and bibliography destinations resolve uniquely. Historical disclosures and the GABA PM9 database verification link remain available.
 
 - Use Docusaurus heading-ID preprocessing before MDX compilation and resolve citation keys against both canonical public BibTeX inputs. Preserve heading IDs, bibliography keys, anchors and scientific content. Re-run all six affected subtests.
 - Move BRS4–FM4–PM9 reference [14] into the contiguous numbered list. Move BRS1–FM4–PM9 references [26]–[32] and [34] into its contiguous numbered list and correct the placement of `PmCuratedReferences`. Preserve all citations, numbers, historical disclosures, anchors and legacy database verification links. Preserve assessments, admissions, hypotheses and SOPs.

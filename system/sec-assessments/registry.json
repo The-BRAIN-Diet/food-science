@@ -20612,6 +20612,79 @@
         "previousAssessments": [],
         "stoppingRationale": "The controlled ex-vivo evidence supports P1 for fermentability with a bounded preparation scope."
       }
+    },
+    {
+      "sha256": "9547dda398fbb779f53a9f690943af3ed80fcc74ba5ebbc915d56edd0ac78351",
+      "record": {
+        "recordVersion": 1,
+        "id": "brs6-fm1-pm3-f7-assessment",
+        "pmId": "BRS6-FM1-PM3",
+        "findingId": "PM3-F7",
+        "title": "Creatine added to exercise lowered HbA1c in a type 2 diabetes trial",
+        "proposition": "In adults with type 2 diabetes undertaking the same 12-week exercise programme, adding 5 g/day creatine lowered HbA1c compared with placebo.",
+        "canonicalProposition": "In adults with type 2 diabetes undertaking the same 12-week exercise programme, adding 5 g/day creatine lowered HbA1c compared with placebo.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "recordedOn": "2026-12-02",
+        "lastEvidenceAssessmentDate": "2026-12-01",
+        "process": "Focused primary evidence appraisal in PM-025. Owner approved recording the HbA1c-only assessment on 2026-12-02.",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. No further adjustment.",
+        "rationale": {
+          "D": "The randomised comparison directly measured the stated primary endpoint, HbA1c.",
+          "B": "Randomisation, double blinding, placebo, shared exercise and an objective endpoint provide protection. Allocation concealment and missing-data handling were not fully verified.",
+          "P": "Between-arm difference −1.1 percentage points (95% CI −1.9 to −0.4, p = 0.004). The interval and sample size limit confidence in the magnitude.",
+          "R": "The AMPK substudy used a subset of the same trial. The focused appraisal found no independent repeat of the same population, intervention and HbA1c comparison."
+        },
+        "limitations": [
+          "One small trial with 25 participants analysed. Insulin-sensitivity indices were comparable, and tissue glucose disposal was not directly measured. The study does not establish a creatine–exercise interaction or whole-food equivalence."
+        ],
+        "sources": {
+          "supporting": [
+            "gualano_creatine_exercise_diabetes_2011"
+          ],
+          "contextual": [],
+          "targetedChecks": [
+            {
+              "doi": "10.1249/MSS.0b013e3181fcee7d",
+              "role": "Direct HbA1c comparison",
+              "access": "Primary report and investigator doctoral report",
+              "assessment": "In adults with type 2 diabetes undertaking the same 12-week exercise programme, adding 5 g/day creatine lowered HbA1c compared with placebo. Between-arm difference −1.1 percentage points (95% CI −1.9 to −0.4, p = 0.004)."
+            }
+          ],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Comparable insulin-sensitivity indices are a separate outcome. The focused appraisal found no independent repeat of the HbA1c comparison."
+        },
+        "history": [
+          {
+            "date": "2026-12-01",
+            "decision": "Proposed D2/B1/P1/R0 for HbA1c only."
+          },
+          {
+            "date": "2026-12-02",
+            "decision": "Owner approved recording the Finding and its 4/8 score with admissions unchanged."
+          }
+        ]
+      }
     }
   ]
 }

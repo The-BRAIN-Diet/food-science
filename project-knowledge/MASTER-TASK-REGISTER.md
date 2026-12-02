@@ -8,8 +8,38 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 |---|---|---|
 | PM-001 · PM review execution and recurring errors | Owner-approved operational guidance. Continue applying it to PM reviews. | [Complete P01–P16 and lessons learned](../system/pm-review-execution-priorities.md). [Original request and approval](#pm-001-original-instructions). [PM1 Stage 2A](../system/brs1-fm1-pm1-stage2a-report.md), [PM1 Stage 2B](../system/brs1-fm1-pm1-stage2b-report.md), [PM2 Stage 2A](../system/brs1-fm1-pm2-lat1-stage2a-report.md) and [PM2 Stage 2B](../system/brs1-fm1-pm2-lat1-stage2b-report.md) are implementation records. |
 | PM-002 · Database records in academic references | **Deployed and verified · 30 November 2026.** | [Original instructions](#pm-002-original-instructions), [Emergency Repair EXEC](../system/pm-emergency-repair-exec.md), [PR #259](https://github.com/The-BRAIN-Diet/food-science/pull/259) and [PR #260](https://github.com/The-BRAIN-Diet/food-science/pull/260). Live PM1 has 29 numbered references and five unnumbered direct database links. All five destinations resolved and all 37 removed records are absent from the live bibliography. |
-| PM-003 · Six legacy PM reference test failures | Implemented and verified locally. Review PR pending merge. | All six subtests pass. The local build and all 122 rendered citation checks passed. The broader suite retains 19 baseline failures. [Approved EXEC and six individual resolutions](../system/pm-emergency-repair-exec.md#resolve-six-legacy-pm-reference-test-failures). |
+| PM-003 · Six legacy PM reference test failures | **Deployed and verified · 30 November 2026.** | [PR #261](https://github.com/The-BRAIN-Diet/food-science/pull/261), [approved EXEC and six individual resolutions](../system/pm-emergency-repair-exec.md#resolve-six-legacy-pm-reference-test-failures). Both live PM9 numbered lists are contiguous. All 122 numbered anchors and bibliography destinations resolve uniquely. The broader suite retains 19 baseline failures. |
+| PM-004 · Resume systematic review after PM1 | PM2 recovered and presented read-only. Owner review and independent Cursor QA pending. PM3 prepared and held. | [Original instructions](#pm-004-original-instructions), [PM2 reconciliation, P01–P16 and Cursor handover](../system/brs1-fm1-pm2-lat1-stage2b-report.md#read-only-owner-reconciliation--30-november-2026). |
+| PM-005 · PM1 lesson conclusion heading | Implemented and verified on localhost. Publication pending. | Owner instruction: use “Conclusion — Amino-acid appearance is not brain delivery” as the closing heading. |
+| PM-006 · Define L-type in the PM2 Overview | Implemented and verified on localhost. Awaiting owner review. | Owner instruction during PM2 review: “add that sentence at the first mention of LAT1 in the PM2 Overview, link it to the existing reference and show me in the browser”. |
+| PM-007 · PM2 intervention dominance | Diet-Supported verified on localhost. Placement approved separately under PM-008. | Owner classified PM2 as Diet-Supported, citing circulating competitor concentrations, transporter expression and kinetics, intracellular exchange, and peripheral metabolism and insulin-mediated uptake. |
+| PM-008 · PM2 principal-route placement | Implemented and built for localhost review. | Owner approved moving Dietary Requirements to 3.1, retaining the breakfast SOP under 3.2 and recording Diet-Supported with no principal route established. |
+| PM-009 · PM2 Overview wording | Implemented and verified on localhost. | Owner supplied revised Overview prose and Biological Role, Implementation Notes and Biological Relevance wording. |
+| PM-010 · PM2 dominance presentation | Implemented and verified on localhost. | Owner requested removal of the standalone paragraph beneath Intervention Dominance while preserving material qualifications in the Finding, Evidence & Audit and structured assessment. |
+| PM-011 · BRS1–FM1–PM3 systematic review | Owner requested completion of Stage 2A/2B and localhost review before the next PM. Reconciliation recorded and scoped repairs implemented. Owner decisions, strict Finding SEC completion and independent QA pending. | Owner instruction: “lets move to pm3”. [Existing Stage 2A](../system/dopaminergic-signalling-stage2a-report.md) and [Stage 2B](../system/dopaminergic-signalling-stage2b-report.md). |
+| FOOD-001 · Recover cooked liver comparison | **Deployed and verified.** [PR #262](https://github.com/The-BRAIN-Diet/food-science/pull/262), merge `7c7da5f`. Both live Health Notices and nutrition tables verified. All three chicken liver photo sizes served WebP successfully. | Restore the historical comparison and its references on beef and chicken liver. Historical sources recovered from the parent of `3fa9f7a6`, including NHS gout guidance. No separate purine measurement paper identified as an original citation. Owner approved adding Kaneko et al. as a separate composition note while leaving cooked amounts unquantified. Both pages include the %RDA note and cited gout research. Owner requested that beef liver’s full amino-acid section display only on its Advanced Nutrition tab. Preserve the generated nutrition table alongside the authored section. Owner requests a concise warning and a raw comparison with purine data and copper provenance. Add the supplied chicken liver photo using the standard food image resize script. Move the three liver precautions to a Health Notice above nutritional highlights and fold the Preparation retinol warning into it. Review the beef liver page for misleading rankings and misplaced or unsupported advice. Add separately cited measured beef liver CoQ10 and creatine and check chicken liver evidence. Owner approved adding Kettawan et al.’s measured chicken liver CoQ10. Chicken liver creatine remains deferred. Owner requested a plain-language Chicken Liver Overview modelled on beef liver. |
+| PM-012 · PM1 lesson extrusion citation | Implemented and verified on localhost. | Keep the general SF5 link and remove West et al. from the lesson. SF5 retains the non-tracer extrusion study and Reference 12. The illustration uses a slightly smaller tracer label and three gold pointers to the protein, villus and capillary markers. |
+| PM-013 · PM1 applied nutritional science insight | Implemented and verified on localhost. Pending editorial review. | Add a collapsed lesson insight on fast and slow proteins using Boirie (1997) and Trommelen (2023), DOI-linked references and conceptual responsive SVGs. Preserve the lesson and PM scientific records. Verified disclosure and chart layout at 1440, 390 and 320 px on the [PM1 preview](http://127.0.0.1:4196/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation/#brs1-1-1-f1-l1). |
+| PM-014 · PM1 protein timing editorial refinement | Implemented and verified on localhost at 1440, 390 and 320 px. Five references checked. | Revise only the meal takeaway in the existing disclosure. Cover absorption speed, dose and anabolic duration, turnover, amino-acid complementarity across the day, daily adequacy and the dietary-pattern principle. Preserve studies, graphs and scientific qualifications, verify rendering and references, then stop. |
+| PM-015 · PM1 initial-render graphic flash | Badge sizing fix implemented. Static markup and localhost build verified. | Investigate the momentary viewport-sized graphic on PM1 load and stabilise the lesson badge before styles apply. |
+| PM-016 · PM1 protein timing citation routes | Implemented and verified on localhost. | Route Boirie (1997) and Trommelen (2023) through numbered PM1 References to their bibliography records and verify both hops. Remove the Further reading paragraph and the closing dietary-pattern statement from the lesson insight. |
+| PM-017 · Dietary pattern recognition across existing research | Synthesis complete, pending owner review. [Consolidated table and full food inventory](../review/dietary-pattern-recognition/owner-review.md). | Use all identified foods in the preserved analytical rollups and their source reports to synthesise constituent patterns BRS by BRS and across systems, with evidence, SOPs and gaps. No rescoring, new literature review or production changes. Return the consolidated table for owner review. |
+| PM-018 · Food Wheel navigation | Implemented and verified on localhost. Publication pending. | Link the original Food Wheel to the existing two-ring patterns wheel and verify the link remains available when a food filter is active. |
+| PM-019 · Cross-BRS dietary pattern relevance | Complete, pending owner review. [Matrix, 42 assessments and synthesis](../review/dietary-pattern-recognition/cross-brs-relevance-owner-review.md). | Assess the seven working patterns against BRS1–BRS6. Deliver a 42-cell matrix, a source-linked justification register and blueprint recommendations for owner review. Keep relevance distinct from evidence strength and preserve current scientific and production decisions. [Original instruction](#pm-019-original-instructions). |
+| PM-020 · Eight-pattern consolidation and Blueprint table | Complete, pending owner approval. [Manuscript table](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Supporting register](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md). | Revise the cross-BRS analysis for the owner’s eight-pattern inventory. Move food matrix and preparation to shared methodology. Use the paper dietary-resource records and food analytics to produce a single manuscript table, supporting justification and food-target comparison, inventory recommendation, and future wheel/timing implications. Preserve SEC, admissions and production content. Anthocyanin references checked and added to the draft supporting register as bounded evidence for owner review. |
+| PM-021 · Zhu et al. BDNF appraisal for PM12 | Bibliography added and validated. [Draft appraisal](../review/dietary-pattern-recognition/zhu-pm12-appraisal.md) updated with full mouse-paper comparison. Human full text and supplements unavailable through checked sources, including Scite and the author-copy search. Requested the paper and both supplements from corresponding author Patricia I. Oteiza on 1 December 2026. Awaiting reply. Bias Protection and Precision remain open and formal eligibility is pending. | Add Zhu et al. to the canonical bibliography and assess whether the peripheral response supports a PM12 Hypothesis. Preserve the Blueprint and existing admissions pending review. |
+| PM-022 · Dietary relevance traceability recheck | Complete, pending owner review. [Revised table](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Traceability audit](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md#cross-pattern-traceability-audit). | Reassess mitochondrial complementarity in BRS5 and BRS6 and apply the same dietary substance, qualified food target and PM-operation check to all eight patterns. Leave unsupported cells unmapped. |
+| PM-023 · Defining and complementary Blueprint contributions | Complete, pending owner review. [Revised matrix](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [48 contribution categories](../review/dietary-pattern-recognition/constituent-pattern-supporting-register.md#contribution-categories-across-all-48-cells). | Assess all pattern–BRS cells as defining, meaningful complementary or incidental. Keep broad marine and plant resource portfolios. Recheck mitochondrial BRS6 and antioxidant BRS1 with the intended operations. Preserve PM and food records. |
+| PM-024 · Mitochondrial nutrient cross-BRS research coverage | Complete, pending owner review. [Coverage matrix and proposed dispositions](../review/dietary-pattern-recognition/mitochondrial-cross-brs-coverage.md). | Audit prior research coverage and independently screen the named resources across all six BRSs. Return a substance–BRS evidence matrix and proposed Blueprint changes for owner review. Preserve existing SEC decisions and admissions. |
+| PM-025 · Creatine candidate appraisals | Implemented and checked locally on 2026-12-02. PM1-H2 and PM3-F7 recorded. [Propositions, scores and verification](../review/dietary-pattern-recognition/creatine-candidate-appraisals.md). | Appraise intestinal barrier integrity in BRS5–FM1–PM1 and creatine added to exercise in BRS6–FM1–PM3. Owner approved an Unestablished Type B Hypothesis at 3/8 and an HbA1c-only Scientific Finding at 4/8. Keep both Blueprint cells unmapped and existing admissions unchanged. |
+| PM-026 · BRS6 creatine and GLUT4-mediated glucose disposal | Implemented and checked locally on 2026-12-02 as PM3-H1 at 3/8. [Independent rationale](../review/dietary-pattern-recognition/creatine-candidate-appraisals.md#pm-026--independent-brs6-glut4-hypothesis-appraisal). | Independently appraise the Unestablished Type B Hypothesis, preserving supplemental creatine, shared exercise, and the limits of the measured endpoints. Record the Unestablished Type B Hypothesis at 3/8, scoped to creatine added to exercise. Preserve the HbA1c-only Finding at 4/8, the unmapped Blueprint cell and all admissions. |
+| PM-027 · Supplemental CoQ10 and cytokine markers | Appraisal complete, pending owner review. [TNF-α Finding proposal and SEC rationale](../review/dietary-pattern-recognition/coq10-pm7-appraisal.md). | Appraise Lee et al. for BRS3–FM3–PM7 within the tested population and measured markers. Defer the other leads. Present before changing the Blueprint, SEC scores or admissions. |
+| PM-028 · Antioxidant network relevance to BRS1 | Implemented and verified in the consolidated table and localhost Blueprint. BRS1 is principal (C). [Reassessment and evidence](../review/dietary-pattern-recognition/antioxidant-network-brs1-reassessment.md). | Apply the same dependency and nutritional provision criteria used for BRS2–BRS4. Investigate transmitter regulation, neuronal membranes, neuroinflammation, excitotoxicity and synaptic integrity. Promote BRS1 to principal relevance (C), grounded in neuronal redox biology. Keep the noradrenaline relationship separate and preserve SEC scores and admissions. |
+| PM-029 · Constituent Dietary Patterns Wheel view | Implemented and browser-verified, pending owner review. [Matrix source](../review/dietary-pattern-recognition/constituent-pattern-table.md) · [Local view](http://127.0.0.1:4196/explore/food-wheel/two-ring/?view=constituent). | Add a selectable wheel view generated from the approved eight-pattern BRS matrix, with principal and wider links and pattern details. Preserve the SOP view and scientific records. Preview locally before deployment. |
+| PM-030 · Constituent wheel food and substance highlighting | Implemented and browser-verified, pending owner review. | When a constituent pattern is selected, highlight documented wheel connections between foods and the pattern’s key substance targets. |
+| PM-031 · Blueberries and coffee in the polyphenol wheel | Implemented and browser-verified locally as composition-only highlights. | Explain and correct missing composition highlights in the constituent view. Preserve existing BRS edges and admissions. |
 | OPS-001 · Persistent task instructions and recovery test | Implemented locally. The recovered instructions and review pages are available. | [Original instructions](#ops-001-original-instructions). |
+| OPS-002 · External email approval and BRAIN website address | Implemented in [AGENTS.md](../AGENTS.md#external-email-on-the-owners-behalf). | Show the owner the full draft before sending any external email on their behalf. Include https://thebraindiet.org in BRAIN correspondence. |
 
 ## Maintaining the register
 
@@ -232,3 +262,326 @@ The owner identified the 10:45 source as `outputs/pm-review-execution-priorities
 >
 >
 > Do not reopen the wider governance architecture unless a material contradiction or scientific qualification issue is encountered.
+
+## PM-004 original instructions
+
+> \# Executive Instruction — Resume Systematic PM Review Following PM1
+>
+> \## 1. Objective
+>
+> Resume systematic Primary Mechanism reviews from the last owner-reviewed implementation, BRS1-FM1-PM1.
+>
+> Apply the accumulated scientific, methodological and implementation improvements established during PM1, PM2, the canonical PM7 exercise and the subsequent repair cycle.
+>
+> The objective is to accelerate scientifically rigorous PM completion through established governance, template-driven implementation and independent quality assurance.
+>
+> Do not reopen the wider methodology or initiate another governance redesign.
+>
+> \## 2. Mandatory context recovery
+>
+> Before commencing scientific or implementation work, read and reconcile the following authoritative records:
+>
+> \- AGENTS.md and applicable nested instructions.
+> \- PROJECT-CONTEXT.md.
+> \- Master Task Register, including PM-001, PM-002 and PM-003.
+> \- PM Review — Execution Priorities and Lessons Learned, including all P01–P16 requirements.
+> \- PM Emergency Repair EXEC and its verification records.
+> \- PM1 Stage 2A and Stage 2B reports and owner decisions.
+> \- PM2 Stage 2A and Stage 2B reports and implementation records.
+> \- Current authoritative Stage 2A and Stage 2B contracts.
+> \- Scientific Sufficiency and Proportionality requirements.
+> \- Current SEC methodology and admission criteria.
+> \- Approved hypothesis and SOP architecture, including the canonical PM7 implementation.
+> \- Canonical PM template, presentation contracts, shared renderers and applicable validators.
+>
+> Identify any subsequent owner-approved amendments and incorporate them into the execution baseline.
+>
+> Confirm that the active worktree contains the latest applicable governance and repair commits, including PRs #259, #260 and #261, subject to their verified merge status.
+>
+> Do not rely on previous conversational context as a substitute for these records.
+>
+> \## 3. Mandatory application of P01–P16
+>
+> The complete PM Review — Execution Priorities and Lessons Learned document is mandatory operational guidance.
+>
+> Every PM review must explicitly consider:
+>
+> \| ID | Execution priority |
+> \|---|---|
+> \| P01 | PM mission and scope |
+> \| P02 | Scientific sufficiency and proportionality |
+> \| P03 | Scientific Finding retention |
+> \| P04 | Scientific Principle creation |
+> \| P05 | Direct database verification |
+> \| P06 | Type A versus Type B relationships |
+> \| P07 | Proposition-specific appraisal |
+> \| P08 | Proposition-level deduplication |
+> \| P09 | SEC dimensional integrity |
+> \| P10 | Hypothesis qualification |
+> \| P11 | Scientific interpretation |
+> \| P12 | Scientific narrative deduplication |
+> \| P13 | Template-first presentation |
+> \| P14 | Provenance and approval |
+> \| P15 | Citation and assessment routes |
+> \| P16 | Review of the served page |
+>
+> Apply these priorities from the beginning of each review, not merely as a retrospective compliance exercise.
+>
+> The final PM review report must include a concise P01–P16 compliance record, identifying:
+>
+> \- Satisfied requirements.
+> \- Requirements not applicable to the PM, with a brief reason.
+> \- Exceptions, unresolved issues or decisions requiring owner approval.
+>
+> Do not accept a generic assertion that all priorities have been followed.
+>
+> Reuse automated validation wherever possible. Reserve manual scientific judgement for requirements that cannot be reliably enforced programmatically.
+>
+> \## 4. Recover and review PM2
+>
+> PM2 was progressed through Stage 2A and Stage 2B, but its implementation has not yet been reviewed by the owner.
+>
+> Before undertaking further PM implementation:
+>
+> 1\. Recover the complete PM2 implementation and associated reports.
+> 2\. Establish the exact reviewed baseline and subsequent changes.
+> 3\. Reconcile PM2 against the current P01–P16 priorities and subsequent approved methodological amendments.
+> 4\. Identify material discrepancies without automatically reopening completed scientific research.
+> 5\. Present the latest rendered PM2 page in the browser.
+> 6\. Provide a concise scientific and implementation summary, including outstanding decisions and validation results.
+>
+> Distinguish implementation completion from owner approval.
+>
+> Do not silently modify PM2 before presenting the reconciliation findings.
+>
+> \## 5. Resume sequential PM execution
+>
+> Following owner review and approval of PM2, resume the natural BRS1-FM1 sequence:
+>
+> \- PM3
+> \- PM4
+> \- PM5
+> \- Subsequent PMs in their canonical order.
+>
+> PM5 remains an important methodological test case but must not be used as a reason to bypass preceding mechanisms.
+>
+> For each PM:
+>
+> 1\. Establish the canonical mission and boundaries.
+> 2\. Inventory existing scientific records and dependencies.
+> 3\. Apply scientific sufficiency and proportionality.
+> 4\. Execute authoritative Stage 2A.
+> 5\. Execute authoritative Stage 2B.
+> 6\. Validate scientific records, presentation and downstream projections.
+> 7\. Undertake independent quality assurance.
+> 8\. Present the rendered PM and review findings for owner approval.
+>
+> Preserve valid existing scientific work. Do not treat systematic review as a requirement to reconstruct each PM from first principles.
+>
+> \## 6. Codex–Cursor coordinated quality assurance
+>
+> Use the approved coordinated-agent approach.
+>
+> Codex remains responsible for scientific review, implementation and reconciliation.
+>
+> Cursor agents should independently assess:
+>
+> \- Scientific reasoning, evidence interpretation and proportionality.
+> \- Governance compliance, including P01–P16, SEC, hypotheses and SOPs.
+> \- Technical implementation, canonical templates, references, rendering and downstream integrity.
+>
+> Prepare a persistent handover identifying the authoritative files, baseline commit, reviewed PM, implementation changes and acceptance criteria.
+>
+> Cursor initially operates in review-only mode. Findings must be recorded and returned to Codex for reconciliation.
+>
+> Do not permit uncontrolled concurrent editing of the same PM.
+>
+> Agent agreement does not constitute independent scientific validation.
+>
+> \## 7. Preserve outstanding decisions and stopping rules
+>
+> The following remain explicitly deferred:
+>
+> \- Scientific Principle validator discrepancy, unless a genuine qualification requirement necessitates resolution.
+> \- PM1 meal-protein distribution.
+> \- The 19 remaining baseline reference and bibliography test failures, unless directly relevant to the PM under review or indicative of a material regression.
+>
+> Do not reopen these matters without a specific justification.
+>
+> Continue the approved five-PM lessons-learned exercise. Prioritise automated prevention of recurring errors over expanding the instruction set.
+>
+> Apply scientific stopping rules throughout. Additional research must materially contribute to the PM mission or an unresolved qualification decision.
+>
+> \## 8. Operational continuity
+>
+> Maintain the Master Task Register as the authoritative operational record.
+>
+> Persist new instructions, approvals, findings and implementation status before proceeding with dependent work.
+>
+> Maintain links between the register, individual PM reports, EXECs and verification records.
+>
+> Use existing project-context and AGENTS.md architecture. Do not create redundant registers or governance documents.
+>
+> \## 9. Immediate deliverables
+>
+> Before commencing PM3, present:
+>
+> 1\. Confirmation of the recovered authoritative execution baseline.
+> 2\. Current scientific review status of BRS1-FM1-PM1 through PM5.
+> 3\. PM2 rendered page and concise reconciliation report.
+> 4\. PM2 P01–P16 compliance record.
+> 5\. Any outstanding owner decisions.
+> 6\. Cursor QA handover readiness.
+>
+> \*\*Immediate instruction: recover PM2 and present it for owner review. Prepare PM3 for subsequent execution, but do not commence its scientific implementation until authorised.\*\*
+
+
+## PM-019 original instructions
+
+> # Executive Instruction — Cross-BRS Dietary Pattern Relevance Analysis
+>
+> ## 1. Objective
+>
+> Establish the biological relevance of the seven candidate constituent dietary patterns across the six Biological Regulatory Systems (BRS) of the BRAIN Framework.
+>
+> The analysis will inform the BRAIN Dietary Pattern Blueprint, which represents the overlapping contributions of constituent dietary patterns to interconnected biological systems within an overarching Mediterranean-style dietary pattern.
+>
+> ## 2. Constituent dietary patterns
+>
+> Analyse the following seven working patterns:
+>
+> 1. Protein diversity
+> 2. Marine foods
+> 3. One-carbon nutrient complementarity
+> 4. Antioxidant network support
+> 5. Plant diversity
+> 6. Fermented foods
+> 7. Intact food matrices
+>
+> These remain candidate patterns. Their inclusion in this exercise does not constitute formal adoption into the BRAIN Diet.
+>
+> ## 3. Source material
+>
+> Prioritise the existing scientific resources within the framework:
+>
+> - BRS, FM and PM missions and scientific content.
+> - Scientific Findings and Scientific Principles.
+> - Admitted dietary levers and associated SEC assessments.
+> - Existing hypotheses and SOPs.
+> - Cross-BRS scientific relationships.
+> - The nine recovered uncapped food analyses covering 165 food identities.
+> - Existing food–substance–PM relationships and supporting references.
+>
+> Reuse existing research wherever possible. Identify gaps requiring additional literature investigation without initiating an unrestricted research exercise.
+>
+> ## 4. Analytical approach
+>
+> Analyse each constituent dietary pattern against each of the six BRS, producing 42 individual pattern–BRS assessments.
+>
+> For each relationship, establish:
+>
+> - Which biological processes within the BRS are relevant to the dietary pattern?
+> - Which PMs provide direct or indirect scientific support?
+> - Which dietary resources contribute to these processes?
+> - Does the pattern provide complementary resources supporting interconnected mechanisms?
+> - Is the relationship supported by established biological requirements, direct dietary intervention evidence or mechanistic inference?
+> - Are there contradictory Findings, null results or important limitations?
+> - Does the relationship justify principal relevance, wider potential relevance or no current mapping?
+>
+> Do not restrict the analysis to the BRS in which a mechanism is formally located. A dietary pattern may have principal biological relevance to multiple BRS.
+>
+> For example, antioxidant network support may have substantial relevance to neuronal protection and neuroinflammation in BRS1, antioxidant defence in BRS3 and mitochondrial integrity in BRS4.
+>
+> Investigate these relationships rather than presuming their validity.
+>
+> ## 5. Separate biological relevance from evidence strength
+>
+> ### Biological relevance
+>
+> Assess the importance of the dietary pattern to the biological functions represented by each BRS.
+>
+> Use three qualitative classifications:
+>
+> - **Principal relevance:** A substantial and scientifically defensible relationship with important biological functions within the BRS.
+> - **Wider potential relevance:** A meaningful supporting or indirect relationship, including plausible relationships requiring further investigation.
+> - **Unmapped:** Insufficient scientific rationale or evidence currently available to justify representing the relationship.
+>
+> Multiple BRS may have principal relevance to the same dietary pattern.
+>
+> ### Scientific evidence
+>
+> Independently describe the nature and strength of the supporting evidence, distinguishing between:
+>
+> - Established biological requirements and complementarity.
+> - Direct evidence from dietary-pattern interventions.
+> - Evidence from individual food or substance interventions.
+> - Indirect mechanistic evidence.
+> - Unestablished hypotheses.
+> - Contradictory or null evidence.
+>
+> Reference existing SEC assessments where available. Do not introduce a new numerical scoring methodology.
+>
+> Strong biological relevance does not necessarily imply strong evidence of dietary-pattern efficacy.
+>
+> ## 6. Nutrient complementarity and cross-system integration
+>
+> Pay particular attention to complementary biological requirements, using Lester Packer's antioxidant-network model as an illustrative scientific precedent.
+>
+> Identify relationships in which coordinated dietary provision may support multiple interconnected biological processes.
+>
+> Distinguish established biochemical complementarity from demonstrated dietary synergy. Do not assume that evidence supporting individual constituents establishes the efficacy of their combined consumption.
+>
+> Consider the implications for allostatic regulation where scientifically justified.
+>
+> ## 7. Required deliverables
+>
+> ### A. Dietary Pattern–BRS Relationship Matrix
+>
+> Produce a concise matrix containing all seven constituent dietary patterns against the six BRS.
+>
+> Use the following notation:
+>
+> - ● Principal relevance
+> - ○ Wider potential relevance
+> - — Unmapped
+>
+> ### B. Scientific justification register
+>
+> For each of the 42 relationships, record:
+>
+> - Constituent dietary pattern.
+> - BRS.
+> - Proposed relevance classification.
+> - Concise biological rationale.
+> - Supporting FM and PM references.
+> - Relevant dietary resources.
+> - Scientific evidence and existing SEC assessments.
+> - Limitations and contradictory evidence.
+> - Further investigation required, where applicable.
+>
+> ### C. Executive synthesis
+>
+> Identify:
+>
+> - The strongest cross-BRS relationships.
+> - Relationships demonstrating meaningful biological complementarity.
+> - Patterns with insufficient scientific justification for their current representation.
+> - Important relationships missing from the current blueprint.
+> - Recommended amendments to the blueprint.
+> - Whether any constituent pattern should be removed, consolidated or reclassified.
+>
+> ## 8. Governance and constraints
+>
+> Apply Scientific Sufficiency and Proportionality throughout.
+>
+> Do not force connections merely because the Biological Regulatory Systems are interconnected. Each mapped relationship must have its own defensible scientific rationale.
+>
+> Do not infer biological importance solely from the number of connected PMs, foods or substances.
+>
+> Do not modify existing SEC scores, dietary admissions, hypotheses, SOPs or production content.
+>
+> Distinguish gaps in the current framework from evidence against a proposed relationship.
+>
+> Record the exercise and its deliverables in the Master Task Register and present the findings for owner review before implementation.
+>
+> This is a scientific synthesis and cross-system relevance assessment, not a reopening of the PM review programme.

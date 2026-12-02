@@ -151,3 +151,38 @@ Passed after this correction:
 - `npm run test:dietary-lever-traceability`
 - `npm run findings:check`
 - `npm run qc:generate` and `npm run test:framework-qc`
+
+## Systematic review baseline — 30 November 2026
+
+Owner authorised PM3 review. The local baseline is `a7200f1f`, including merge ancestry for PRs #259, #260 and #261, with separate PM2 edits in the worktree. The served PM3 baseline is available on localhost port 4196. This is an opening reconciliation, with scientific dispositions and independent QA pending.
+
+- **Mission and ownership.** PM3 owns dopamine synthesis through metabolism. PM1 owns circulating precursor supply and phenylalanine conversion. PM2 owns LAT1 competition. Retain the distinct PM3 tyrosine-to-L-DOPA substrate relationship while checking whether SF13 and SF14 add material PM3 science beyond their upstream Findings.
+- **Qualification.** Reconcile the legacy promoted Dietary Requirements group against the current principal-route criteria. Evaluate the synthesis dependencies, provision SOPs, receptor-binding interventions and lifestyle studies at their distinct endpoints. Check the historical FW017 deferred inventory against the current SF12–SF15 records before proposing any admission or retirement.
+- **Validation.** Dietary governance passed for 67 PMs and SEC history passed for 159 snapshots. The rendered checker flags two connected-Finding links as missing numbered references. Their PM1-F3 and PM2-F1 anchors exist. These links lead to canonical Findings, so review the checker's treatment of connected evidence separately from academic citation hops. The legacy dopamine fixture passes 3/5. Its two failed count assertions expect 51 core PMs and 11 PM3 Findings, while the baseline has 53 and 15 respectively.
+
+## Systematic review handover — 1 December 2026
+
+The current canonical page has admitted capacity and provision relationships beyond the older report’s inventory. Vitamin B2 and magnesium have bounded Type A records. The methyl-donor and phenylalanine entries represent upstream supply. Dietary PLP remains unresolved as a direct food route, and BH4/FAD remain biochemical inventory. These decisions do not close unresolved regional target engagement, limiting-state or above-adequacy questions. The older FW017 queue remains historical context for the unresolved portion. Preserve five scoped SOP admissions, two explicitly non-admitted lifestyle records, all pins and existing projections.
+
+**Owner decision:** PM3 is Diet-Supported. Its legacy Section 1.1 promotion has no independent principal-route assessment in current front matter. Propose no principal route established and ordinary Section 3 placement unless a route can be justified on measured influence across the stated mission. Keep the existing layout for owner review. The SF13/SF14 disposition also needs approval because their IDs support existing KC relationships. Keep all existing links until target evidence can be substituted and projections checked.
+
+**Local changes:** Use descriptive Section 4 headings and the existing mechanistic disclosure. Remove internal category boilerplate from the public SOP description. Restore SF14’s existing Reference 31 source as an explicit evidence row while retaining the PM1-F3 connection. The mechanism validator now passes the PM3 citation check and stops at the corresponding PM4 issue. No PM4 work commenced.
+
+| Priority | Result |
+| --- | --- |
+| P01 | Mission and PM1/PM2 boundaries checked. |
+| P02 | Existing evidence reused. Further retrieval depends on retention and appraisal. |
+| P03 | Review of all 15 records documented in Stage 2A. Active disposition changes remain for approval. |
+| P04 | No new Principle proposed. Existing synthesis dependencies require proposition-specific provenance. |
+| P05 | Reuse existing verified reaction identity and provision evidence in any approved migration. |
+| P06 | Capacity, upstream provision and regulation kept distinct. |
+| P07 | Iron absorption, binding potential, PET release signal and enzyme activity remain separately bounded. |
+| P08 | SF13/SF14 overlap with upstream science. Retained until dependent records can be reconciled. |
+| P09 | Existing pins preserved. The 15 legacy pending Findings remain a strict SEC exception. |
+| P10 | No new Hypothesis proposed. No new downstream admission. |
+| P11 | Existing Finding interpretations preserved. Material scope and retention questions listed in Stage 2A. |
+| P12 | Section 4 hierarchy clarified. Consolidation tied to the pending retention decisions. |
+| P13 | Shared presentation reused. SOP category structure preserved. |
+| P14 | Identity, history and admissions preserved. Independent Cursor review remains outstanding. |
+| P15 | SF14 evidence now routes through Reference 31. Two connected-Finding links have valid destination anchors but remain flagged as numbered citations. |
+| P16 | Updated production-mode localhost build prepared for owner review. |

@@ -1,0 +1,370 @@
+[
+  {
+    "id": "protein-diversity",
+    "name": "Protein diversity",
+    "substances": "Indispensable amino acids, including tryptophan, phenylalanine and methionine. Tyrosine, glycine and serine support distinct pathways.",
+    "foods": "Legumes and soy, grains and seeds, eggs and dairy, fish and meat.",
+    "targetSubstances": [
+      "indispensable-amino-acids",
+      "tryptophan",
+      "phenylalanine",
+      "methionine",
+      "tyrosine",
+      "glycine",
+      "serine"
+    ],
+    "connections": [
+      {
+        "brs": "BRS1",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS2",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS3",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS5",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS6",
+        "relevance": "wider"
+      }
+    ]
+  },
+  {
+    "id": "marine-foods",
+    "name": "Marine foods",
+    "substances": "EPA, DHA, protein, B12, choline and selected bioenergetic resources, depending on species and edible part.",
+    "foods": "Sardines, mackerel, herring and salmon for EPA/DHA. Mussels and roe add documented B12 sources.",
+    "targetSubstances": [
+      "epa-eicosapentaenoic-acid",
+      "dha-docosahexaenoic-acid",
+      "indispensable-amino-acids",
+      "vitamin-b12",
+      "choline",
+      "iron",
+      "copper",
+      "vitamin-b2"
+    ],
+    "targetFoods": [
+      "anchovies",
+      "clams",
+      "cockles",
+      "cod",
+      "herring",
+      "lumpfish-roe",
+      "mackerel",
+      "mussels",
+      "oysters",
+      "salmon",
+      "salmon-roe",
+      "sardines",
+      "shrimp",
+      "trout-roe",
+      "tuna"
+    ],
+    "connections": [
+      {
+        "brs": "BRS1",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS2",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS3",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS6",
+        "relevance": "wider"
+      }
+    ]
+  },
+  {
+    "id": "plant-diversity",
+    "name": "Plant diversity",
+    "substances": "Complementary fermentable substrates, plant amino acids, folate, betaine, vitamin C, riboflavin and minerals. Includes preparation-specific resistant starch.",
+    "foods": "Pulses, soy, whole grains, leafy greens, fruit, vegetables, nuts and seeds. Tested resistant-starch preparations have their own scope.",
+    "targetSubstances": [
+      "resistant-starch",
+      "pectin",
+      "inulin",
+      "arabinan",
+      "fructo-galacto-oligosaccharides",
+      "oligofructose",
+      "indispensable-amino-acids",
+      "vitamin-b9",
+      "betaine",
+      "vitamin-c",
+      "vitamin-b2",
+      "iron",
+      "magnesium",
+      "zinc"
+    ],
+    "targetFoods": [
+      "almonds",
+      "amaranth",
+      "apples",
+      "asparagus",
+      "bananas",
+      "beetroot",
+      "bell-peppers",
+      "black-beans",
+      "broccoli",
+      "broccoli-sprouts",
+      "brussels-sprouts",
+      "carrots",
+      "cashews",
+      "cauliflower",
+      "chia-seeds",
+      "chickpeas",
+      "dandelion-greens",
+      "edamame",
+      "flax-seeds",
+      "grapes",
+      "kale",
+      "kidney-beans",
+      "lemon",
+      "lentils",
+      "lupins",
+      "mankai",
+      "oranges",
+      "parsley",
+      "peanuts",
+      "pears",
+      "peas",
+      "pistachios",
+      "pomegranates",
+      "potatoes",
+      "pumpkin-seeds",
+      "quinoa",
+      "romaine-lettuce",
+      "sesame-seeds",
+      "soy",
+      "spinach",
+      "strawberries",
+      "sunflower-seeds",
+      "sweet-potatoes",
+      "swiss-chard",
+      "tahini",
+      "tempeh",
+      "tofu",
+      "walnuts",
+      "wheat-germ"
+    ],
+    "connections": [
+      {
+        "brs": "BRS1",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS2",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS3",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS5",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS6",
+        "relevance": "wider"
+      }
+    ]
+  },
+  {
+    "id": "one-carbon-and-phospholipid-support",
+    "name": "One-carbon and phospholipid support",
+    "substances": "Folate, B12, riboflavin, B6, methionine, betaine, choline and phosphatidylcholine.",
+    "foods": "Egg yolks, soy and marine foods for complementary choline, phospholipid and B12 sources. Leafy greens and legumes for folate, wheat germ and beetroot for betaine. Liver is a documented source with existing intake cautions.",
+    "targetSubstances": [
+      "vitamin-b9",
+      "vitamin-b12",
+      "vitamin-b2",
+      "vitamin-b6",
+      "methionine",
+      "betaine",
+      "choline",
+      "phosphatidylcholine"
+    ],
+    "connections": [
+      {
+        "brs": "BRS1",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS2",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "wider"
+      }
+    ]
+  },
+  {
+    "id": "antioxidant-network-support",
+    "name": "Antioxidant network support",
+    "substances": "Vitamins C and E, glutathione precursors and enzyme cofactors such as selenium and manganese where supported.",
+    "foods": "Peppers, brassicas and citrus, sunflower seeds and almonds, varied protein and documented mineral sources.",
+    "targetSubstances": [
+      "vitamin-c",
+      "vitamin-e",
+      "glycine",
+      "glutamate",
+      "cysteine",
+      "selenium",
+      "manganese"
+    ],
+    "connections": [
+      {
+        "brs": "BRS1",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS2",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS3",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "principal"
+      }
+    ]
+  },
+  {
+    "id": "mitochondrial-nutrient-complementarity",
+    "name": "Mitochondrial nutrient complementarity",
+    "substances": "Riboflavin, niacin, iron, copper, manganese, magnesium, vitamin E, creatine, carnitine, CoQ10 and relevant synthesis substrates. Food occurrence and tissue delivery have separate evidence.",
+    "foods": "Fish, meats and offal for selected preformed resources and cofactors. Mushrooms, legumes, sesame and pistachios for complementary B vitamins and minerals. CoQ10 occurrence is documented in particular pistachio and olive-oil materials.",
+    "targetSubstances": [
+      "vitamin-b2",
+      "nicotinic-acid",
+      "iron",
+      "copper",
+      "manganese",
+      "magnesium",
+      "vitamin-e",
+      "creatine",
+      "l-carnitine",
+      "coq10",
+      "arginine",
+      "glycine",
+      "methionine"
+    ],
+    "connections": [
+      {
+        "brs": "BRS2",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS3",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "principal"
+      }
+    ]
+  },
+  {
+    "id": "polyphenol-rich-foods",
+    "name": "Polyphenol-rich foods",
+    "substances": "Anthocyanins, ellagitannins, selected olive phenolics and other characterised polyphenols. Microbial products depend on conversion.",
+    "foods": "Berries, walnuts, pomegranate and characterised extra-virgin olive oil. Tea and cocoa are distinct contextual sources.",
+    "targetSubstances": [
+      "ellagitannins",
+      "epicatechin",
+      "anthocyanins",
+      "chlorogenic-acids"
+    ],
+    "compositionTargets": [
+      {
+        "food": "blueberries",
+        "foodName": "Blueberries",
+        "substance": "anthocyanins",
+        "substanceName": "Anthocyanins",
+        "source": "/docs/foods/blueberries"
+      },
+      {
+        "food": "coffee",
+        "foodName": "Coffee",
+        "substance": "chlorogenic-acids",
+        "substanceName": "Chlorogenic acids",
+        "source": "/docs/foods/coffee"
+      }
+    ],
+    "connections": [
+      {
+        "brs": "BRS3",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS4",
+        "relevance": "wider"
+      },
+      {
+        "brs": "BRS5",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS6",
+        "relevance": "wider"
+      }
+    ]
+  },
+  {
+    "id": "fermented-foods--provisional",
+    "name": "Fermented foods — provisional",
+    "substances": "Fermentation-derived compounds and microbial exposures that vary by product and processing.",
+    "foods": "Fermented dairy and vegetables represented in the mixed-food evidence. Kefir, yoghurt and fermented vegetables are illustrative choices with product-specific boundaries.",
+    "targetSubstances": [
+      "acetic-acid"
+    ],
+    "targetFoods": [
+      "cheddar-cheese",
+      "miso",
+      "parmesan-cheese",
+      "sauerkraut",
+      "sourdough-bread",
+      "tempeh",
+      "vinegar",
+      "vinegar-pickles"
+    ],
+    "connections": [
+      {
+        "brs": "BRS3",
+        "relevance": "principal"
+      },
+      {
+        "brs": "BRS5",
+        "relevance": "principal"
+      }
+    ]
+  }
+]

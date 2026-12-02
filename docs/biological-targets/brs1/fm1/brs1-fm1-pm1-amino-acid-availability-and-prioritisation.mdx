@@ -1575,7 +1575,6 @@ This mechanism supplies the circulating pool at the start of [BRS1(FM1)](/docs/b
         <p>Researchers can detect this small difference in mass in a blood sample. This allows them to distinguish labelled amino acids originating from a meal from otherwise identical amino acids already circulating in the body.</p>
         <p>This technique is known as <strong>stable isotope tracing</strong>.</p>
         <p><PmStudyCitation identifiers={["gorissen_phenylalanine_2020"]} label="Gorissen et al. (2020)" /></p>
-        <p>Food structure and preparation can influence how quickly amino acids appear in circulation. See the preparation studies in <a href="#pm1-f5">SF5</a>, including the <a href="#pm1-f6">extrusion study formerly listed under SF6</a>.</p>
       </>,
       question: "If labelled amino acids appear in the bloodstream sooner after one meal than another, what have we learned?",
       answer: <>
@@ -1593,6 +1592,40 @@ This mechanism supplies the circulating pool at the start of [BRS1(FM1)](/docs/b
         <p>Our bodies are continually breaking down and rebuilding proteins, releasing and reusing amino acids in a process known as <strong>protein turnover</strong>. Meanwhile, tissues take up amino acids for their own biological needs.</p>
         <p>Some amino acids can also be produced from others. Phenylalanine, for example, can be converted into tyrosine.</p>
         <p>A blood sample therefore captures a snapshot of a constantly changing biological resource pool.</p>
+        <details id="pm1-protein-timing-insight" className="scientific-lesson-question">
+          <summary>Nutritional Science Insight — Fast and slow proteins: does timing matter?</summary>
+          <h4>Whey and casein deliver amino acids at different rates</h4>
+          <p>Boirie et al. gave healthy adults either whey or casein containing a stable-isotope label on leucine. Whey produced a rapid, short-lived rise in circulating amino acids. Casein produced a smaller rise that lasted longer. The label helped researchers track leucine from the meal separately from leucine already circulating or released by the body.</p>
+          <figure className="scientific-lesson-concept-chart">
+            <figcaption><strong>Meal-derived leucine appearing in circulation</strong><br />Conceptual illustration. Curves do not show measured data.</figcaption>
+            <svg viewBox="0 0 320 112" role="img" aria-label="Whey has an early, higher peak and declines quickly. Casein rises more gradually and remains elevated longer.">
+              <path d="M12 8 V100 H308" fill="none" stroke="currentColor" opacity=".55" />
+              <path d="M12 98 C35 98 37 15 73 15 S113 93 191 96 S271 98 308 98" fill="none" stroke="var(--ifm-color-primary)" strokeWidth="3" />
+              <path d="M12 98 C49 98 63 47 112 47 S218 68 308 86" fill="none" stroke="currentColor" strokeWidth="3" strokeDasharray="7 5" />
+            </svg>
+            <span>Time after the meal →</span><br />
+            <span className="scientific-lesson-concept-solid">Whey (solid)</span> · Casein (dashed)
+          </figure>
+          <p>Both proteins increased whole-body protein synthesis. The increase was numerically larger with whey, but the difference between whey and casein was not statistically significant. Casein reduced whole-body protein breakdown and produced a more positive net leucine balance over seven hours. A faster rise in blood therefore tells us something different from how much leucine the body retains.</p>
+          <p>Boirie et al. (1997), <em>PNAS</em> <a href="#pm-ref-35">[35]</a></p>
+          <h4>A larger dose can sustain the muscle response after exercise</h4>
+          <p>Trommelen et al. compared 0, 25 and 100 grams of milk protein after resistance exercise in healthy young men. Compared with 25 grams, 100 grams supported a greater and more prolonged muscle protein synthesis response over the 12-hour observation period. The researchers also measured a more positive whole-body protein balance.</p>
+          <figure className="scientific-lesson-concept-chart">
+            <figcaption><strong>Cumulative muscle protein synthesis response</strong><br />Conceptual illustration. Curves do not show measured data.</figcaption>
+            <svg viewBox="0 0 320 112" role="img" aria-label="The conceptual response accumulates for longer after 100 grams of milk protein and is greater by the end of observation than after 25 grams.">
+              <path d="M12 8 V100 H308" fill="none" stroke="currentColor" opacity=".55" />
+              <path d="M12 98 C59 93 105 63 152 51 S248 27 308 13" fill="none" stroke="var(--ifm-color-primary)" strokeWidth="3" />
+              <path d="M12 98 C53 92 79 74 119 70 S225 67 308 67" fill="none" stroke="currentColor" strokeWidth="3" strokeDasharray="7 5" />
+            </svg>
+            <span>Time after the meal →</span><br />
+            <span className="scientific-lesson-concept-solid">100 g (solid)</span> · 25 g (dashed)
+          </figure>
+          <p>Trommelen et al. (2023), <em>Cell Reports Medicine</em> <a href="#pm-ref-36">[36]</a></p>
+          <h4>What does this mean for meals?</h4>
+          <p><strong>A faster rise does not necessarily mean greater nutritional benefit.</strong> Whey brought amino acids into circulation sooner, while casein produced a more positive whole-body leucine balance over seven hours. Protein above the commonly cited 20–40 g per meal is not automatically wasted. In the post-exercise study, 100 g of milk protein sustained muscle protein synthesis for longer than 25 g in healthy young men. That comparison does not establish an optimal portion or meal schedule.</p>
+          <p><strong>Think across the day.</strong> Between meals, the breakdown and rebuilding of body proteins helps maintain amino acid availability. Different foods can contribute complementary essential amino acids at different meals, so each meal need not supply all of them in adequate proportions on its own. For example, beans at lunch and whole-wheat bread at dinner can contribute to the same day’s amino acid intake. Start by meeting daily protein and essential amino acid needs through a varied diet. A fixed per-meal amount or distribution requires evidence for the specific goal and population.</p>
+          <p>Whole-body protein balance and muscle protein synthesis answer different questions. Neither study measured how much of the meal’s amino acids reached the brain.</p>
+        </details>
       </>,
       question: "Could two blood samples contain the same total amount of phenylalanine but different amounts originating from lunch?",
       answer: <>
@@ -1641,7 +1674,7 @@ This mechanism supplies the circulating pool at the start of [BRS1(FM1)](/docs/b
     }
   ]}
   takeaway={<>
-    <h4>The nutritional insight</h4>
+    <h4>Conclusion — Amino-acid appearance is not brain delivery</h4>
     <p>Eating more of a neurotransmitter precursor does not necessarily mean more reaches the brain or is used to produce neurotransmitters.</p>
     <p>Food structure, preparation, meal composition, competitive transport and cellular metabolism all influence this journey. Greater circulating amino-acid availability does not automatically translate into increased neurotransmitter synthesis or improvements in attention or mood.</p>
     <p>This is why the BRAIN Framework considers interconnected biological mechanisms when developing nutritional strategies, rather than simply maximising individual nutrient intakes.</p>
@@ -1654,8 +1687,7 @@ This mechanism supplies the circulating pool at the start of [BRS1(FM1)](/docs/b
   </>}
   references={[
     {label: "SF1 · Dietary protein and amino-acid availability", href: "#pm1-f1"},
-    {label: "SF5 · Food preparation and postprandial kinetics", href: "#pm1-f5"},
-    {label: "Extrusion and amino-acid kinetics", href: "#pm1-f6"}
+    {label: "SF5 · Food preparation and postprandial kinetics", href: "#pm1-f5"}
   ]}
 />
 
@@ -1867,3 +1899,5 @@ Each Phenome relationship has <strong>two independent ratings</strong>. They are
 - <span id="pm-ref-27">[27]</span> [Tessari et al. (1999) — Phenylalanine hydroxylation across the kidney in humans](/docs/papers/BRAIN-Diet-References#tessari_renal_hydroxylation_1999)
 - <span id="pm-ref-28">[28]</span> [Pennings et al. (2011)](/docs/papers/BRAIN-Diet-References#pennings_whey_2011)
 - <span id="pm-ref-29">[29]</span> [Rand et al. (2003) — Meta-analysis of nitrogen balance studies for estimating protein requirements in healthy adults.](/docs/papers/BRAIN-Diet-References#pm_source_10_1093_ajcn_77_1_109)
+- <span id="pm-ref-35">[35]</span> [Boirie et al. (1997) — Slow and fast dietary proteins differently modulate postprandial protein accretion](/docs/papers/BRAIN-Diet-References#boirie_slow_fast_proteins_1997)
+- <span id="pm-ref-36">[36]</span> [Trommelen et al. (2023) — The anabolic response to protein ingestion during recovery from exercise](/docs/papers/BRAIN-Diet-References#trommelen_anabolic_2023)

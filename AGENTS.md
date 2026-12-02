@@ -8,6 +8,11 @@ Read the root [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md) at the beginning of every
 
 Persist new owner instructions in the Master Task Register before implementation. Update task status during implementation and at handover, with the current revision, evidence and remaining work. Preserve outstanding instructions until explicitly completed or withdrawn. Read [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) and verify the Git worktree and sources before resuming. Keep approved decisions, proposals and incomplete work distinct.
 
+## External email on the owner's behalf
+
+- Show the owner the full draft before sending any external email on their behalf. Include the recipients, subject, complete message and any attachments. Wait for explicit approval of that draft before sending, even if the owner initially asked you to send the email. If the draft changes after approval, show the revised draft and obtain approval again.
+- Include the full website address, https://thebraindiet.org, in BRAIN correspondence.
+
 ## Mandatory first step for PM reviews
 
 Read [PM Review — Execution Priorities and Lessons Learned](system/pm-review-execution-priorities.md) before PM-specific review, including any Stage 2A or 2B execution. Apply the authoritative Stage 2A and Stage 2B contracts and their linked governance during execution and final validation.
