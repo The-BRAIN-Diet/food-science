@@ -40,7 +40,6 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 | PM-031 · Blueberries and coffee in the polyphenol wheel | Implemented and browser-verified locally as composition-only highlights. | Explain and correct missing composition highlights in the constituent view. Preserve existing BRS edges and admissions. |
 | OPS-001 · Persistent task instructions and recovery test | Implemented locally. The recovered instructions and review pages are available. | [Original instructions](#ops-001-original-instructions). |
 | OPS-002 · External email approval and BRAIN website address | Implemented in [AGENTS.md](../AGENTS.md#external-email-on-the-owners-behalf). | Show the owner the full draft before sending any external email on their behalf. Include https://thebraindiet.org in BRAIN correspondence. |
-| FOOD-002 · Dietary CoQ10 composition review | Reviewed on `food/coq10-dietary-sources-2026-12-02` from `origin/main` `3b973f50`. Serving exposure and the olive-oil literature span are recorded and kept out of composition panels and ranking. | [Original continuation instruction](#food-002-original-instructions). |
 
 ## Maintaining the register
 
@@ -586,15 +585,3 @@ The owner identified the 10:45 source as `outputs/pm-review-execution-priorities
 > Record the exercise and its deliverables in the Master Task Register and present the findings for owner review before implementation.
 >
 > This is a scientific synthesis and cross-system relevance assessment, not a reopening of the PM review programme.
-
-## FOOD-002 original instructions
-
-> Continue the original CoQ10 dietary-source task from this clean baseline.
->
-> Complete the scientific and composition review before committing the changes. Preserve the distinction between documented composition, serving-level exposure and qualified ranking data.
->
-> Once complete, validate, commit and prepare the changes for integration into main.
->
-> Do not reopen historical repository issues or undertake unrelated repairs.
->
-> Whenever resuming a historical chat in future, reuse its scientific context but establish a current development baseline before editing.
