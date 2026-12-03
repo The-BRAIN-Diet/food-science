@@ -619,3 +619,7 @@ Owner authorised tracing and resolving the nine ranked-food source mismatches se
 All nine prior pins match the first parent of PR #264. The merged CoQ10 additions changed the pinned pages. Exact merged blobs were repinned. Eight serving exposures and the olive-oil literature range remain ranking-ineligible, with canonical composition panels and the guard unchanged.
 
 Standard production build passed with the publication guard active. All 178 manifest pins matched. A control using the preceding approved versions of the nine food records produced exactly the same 976 ranked selections, with zero publication exclusions after the repair. All 29 scoped tests and the rendered PM1 checker passed. The standard build reported two unrelated liver anchors as warnings. DEV-006 manifest and DEV-005 PM changes prepared as separate commits in one PR.
+
+### DEV-007 — Beef liver Advanced Nutrition anchors
+
+Owner approved fixing both beef liver anchors without changing nutrition content. Push to PR #265, merge only after the updated checks pass, and verify PM1 and both liver links on production.

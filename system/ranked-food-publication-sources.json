@@ -93,7 +93,7 @@
     "docs/foods/lemon.md": "096e6ad6129c062830b19a1429f5f83ce83797f31242489722c4644a4908a27d",
     "docs/foods/lentils.md": "caa74a4784aca44a409eba7559baa612bc71a0b2981426f83d4be48c0e366479",
     "docs/foods/lions-mane-mushroom.md": "2a3d6af3ec44f377b11c5262c6c43a4cf038d6e5e1f264e2af63d94ba67b2b61",
-    "docs/foods/liver.md": "0686889a0b72e1c563feacc7b20b5bdad4bec41d9cdedfae9d29b4f8820416d2",
+    "docs/foods/liver.md": "e1317e7365413e6749c4136ea12ddcd65701bbac039eb583dc2d1e7e91d1db77",
     "docs/foods/lumpfish-roe.md": "9bf44a1a087694635931f893ff72515ed4a40a21794b99d05775402e36e1ebf0",
     "docs/foods/lupin-beans.md": "44913bb16c4df9aba87ad101857e0445d50755bad359c2ba9d0a0886d943f879",
     "docs/foods/lupins.md": "52b14bea0aa9b73ba29edc2595e0ac033ecaf4e5f2fece519c5e80072e99006a",
@@ -293,6 +293,17 @@
         "docs/foods/sesame-seeds.md": "bc60b2fe550b02695cc0bd7f5276774e0947bc054bba98f410df2382df48a0ab"
       },
       "decision_record": "project-knowledge/MASTER-TASK-REGISTER.md#dev-006--ranked-food-publication-hash-reconciliation"
+    },
+    {
+      "date": "2026-12-03",
+      "scope": "Owner-approved anchor-only repair for beef liver. Advanced-tab headings retain their exact anchors and are omitted from the static Highlights table of contents. Nutrition, sources and ranking inputs are unchanged.",
+      "files": [
+        "docs/foods/liver.md"
+      ],
+      "approved_sha256": {
+        "docs/foods/liver.md": "e1317e7365413e6749c4136ea12ddcd65701bbac039eb583dc2d1e7e91d1db77"
+      },
+      "decision_record": "project-knowledge/MASTER-TASK-REGISTER.md#dev-007--beef-liver-advanced-nutrition-anchors"
     }
   ]
 }
