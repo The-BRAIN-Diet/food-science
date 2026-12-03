@@ -235,9 +235,9 @@ Beef liver provides vitamin B12, folate, preformed vitamin A, iron and choline. 
 
 <AdvancedNutrition tabOnly>
 
-## Advanced Nutrition
+<h2 id="advanced-nutrition">Advanced Nutrition</h2>
 
-### Amino acids
+<h3 id="amino-acids">Amino acids</h3>
 
 Liver supplies cystine, which contributes to cysteine availability. This raw beef liver contains **376 mg per 100 g**, about **425 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
 
