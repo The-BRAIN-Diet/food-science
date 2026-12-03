@@ -585,3 +585,37 @@ The owner identified the 10:45 source as `outputs/pm-review-execution-priorities
 > Record the exercise and its deliverables in the Master Task Register and present the findings for owner review before implementation.
 >
 > This is a scientific synthesis and cross-system relevance assessment, not a reopening of the PM review programme.
+
+### DEV-005 — BRS6–FM1–PM1 review
+
+Closed by owner approval and verified on localhost. Prepared for integration. [Stage 2A/2B review, scores and validation](../review/brs6-fm1-pm1-review.md).
+
+Owner instruction: review Glucose Appearance Kinetics under the authoritative PM review process, improve the PM, and score its Scientific Findings. Review the unusually large set of accepted SOPs and present any material admission changes for owner decision.
+
+Owner follow-up — SOP disposition and dietary pattern traceability. Accept the endpoint-scoped Finding scores as the working baseline. Reassess SOP5 matrix ownership, SOP6 preparation and resistant-starch relevance, SOP8 primary versus secondary endpoints and multiplicity, and SOP10 gastric-delivery classification and alternative mechanisms. Preserve useful evidence and require the relevant gate for all transfers or admissions. Return proposed dispositions and SEC eligibility for all ten, reassess dominance after final admission decisions, and document pattern implications without creating a pattern or changing Blueprint or Wheel. Track the two unrelated baseline tests separately.
+
+Follow-up completed for owner decision. [Ten SOP dispositions, candidate ownership and pattern traceability](../review/brs6-fm1-pm1-review.md#owner-follow-up--proposed-final-sop-disposition-3-december-2026). Proposed four scoped withdrawals and six bounded carry-forwards, with Diet-Supported and no principal route after approval. No canonical admission, score or projection changes in this follow-up. Both unrelated test failures are recorded in the review.
+
+Owner approved final disposition on 3 December 2026. Independently appraise exact SOPs 1/2/3/4/7/9 before carry-forward; withdraw PM1 claims 5/6/8/10 with provenance; record Finding approval under SEC rules; prioritise Eelderink with cohort check, retain flatbread and chickpea candidates and register Mitrou for PM3. Confirm Diet-Supported/no principal route, consider a concise scientific lesson, preserve pattern traceability and record provision versus practice. Validate citations, SEC, regressions and localhost.
+
+Final disposition implemented and verified locally. SOPs 1/2/3/4/7/9 retained with independent 4/8 SEC, SOPs 5/6/8/10 withdrawn and archived with provenance. Eight Finding assessments pinned to owner-accepted v2 snapshots under provisional SEC status. Diet-Supported with no principal route. Eelderink separately appraised for PM1 without replication credit, Mitrou queued for PM3, flatbread/chickpea retained as scoped candidates. [Closure record and draft lesson](../review/brs6-fm1-pm1-review.md#final-disposition--owner-approval-3-december-2026).
+
+Owner follow-up: confirm the governing distinction between retaining six existing SOPs and admitting the new Eelderink candidate at the same provisional SEC score. Conditional closure approval and integration preparation, with research, lesson and pattern-methodology records preserved. No unrelated repair or new literature work.
+
+Closure approved after confirming the common SOP eligibility rule. The six carry-forwards have owner-approved existing admissions with exact-protocol reappraisal. Eelderink remains an eligible evidence candidate awaiting separate Stage 2B adjudication; its provisional score is not a rejection criterion. Prepared a DEV-005-only integration diff from 5b0ce878. [Governance and handoff](../review/brs6-fm1-pm1-review.md#admission-governance-and-closure-approval).
+
+Owner approved applying the same eligibility gate to Eelderink. If qualified, admit the exact tracer-tested comparison at provisional 4/8, complete the glucose kinetics lesson and integrate the scoped patch. Defer other research and retain Diet-Supported/no principal route.
+
+Eelderink cleared the independent intervention evidence route and was admitted as PM1-SOP-11 at provisional 4/8 for the exact tracer comparison. The lesson is implemented and both original papers are linked through PM References. Seven practices are active; Diet-Supported/no principal route retained. Other candidates remain deferred.
+
+Scoped validation passed. Standard integration prebuild is blocked by nine ranked-food source hash mismatches reproduced against untouched main 5b0ce878. The staged PM-only changes preserve the publication guard and exclude unrelated edits.
+
+Localhost verification completed for the new SOP, lesson, provisional SEC and both citation hops. The isolated production integration stopped before commit/push at the reproduced publication guard. A diagnostic compile also reached the local Node heap limit.
+
+### DEV-006 — Ranked-food publication hash reconciliation
+
+Owner authorised tracing and resolving the nine ranked-food source mismatches separately from DEV-005, with the publication guard active, then rerunning the standard build and pushing PM1 for PR review if it passes.
+
+All nine prior pins match the first parent of PR #264. The merged CoQ10 additions changed the pinned pages. Exact merged blobs were repinned. Eight serving exposures and the olive-oil literature range remain ranking-ineligible, with canonical composition panels and the guard unchanged.
+
+Standard production build passed with the publication guard active. All 178 manifest pins matched. A control using the preceding approved versions of the nine food records produced exactly the same 976 ranked selections, with zero publication exclusions after the repair. All 29 scoped tests and the rendered PM1 checker passed. The standard build reported two unrelated liver anchors as warnings. DEV-006 manifest and DEV-005 PM changes prepared as separate commits in one PR.

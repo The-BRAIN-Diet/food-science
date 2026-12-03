@@ -20685,6 +20685,1469 @@
           }
         ]
       }
+    },
+    {
+      "sha256": "90641c902867c01b5c655cc56f2f98376b7cd0f7e6130a000635c085f441ed1b",
+      "record": {
+        "id": "brs6-fm1-pm1-f1-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F1",
+        "title": "Cereal structure and processing change the timing of meal-glucose appearance",
+        "proposition": "The tested rye bread and high-slowly-digestible-starch cereal product reduced early model-derived meal-glucose appearance in their respective comparisons.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Both comparisons measured model-derived systemic appearance of meal glucose with tracers.",
+          "B": "Controlled acute crossover comparisons and objective tracer readouts support bias protection. The products differ in several characteristics and blinding and allocation protections are incompletely established.",
+          "P": "Time-resolved tracer contrasts show the direction and window of the shift. Samples were small (nine in the rye comparison and 12 in the cereal tracer cohort), limiting the resolution of magnitude.",
+          "R": "Independent trials support a change in early appearance across two cereal-product contrasts. This is partial replication of the operation across preparations, with no repeat of the exact products."
+        },
+        "sources": {
+          "supporting": [
+            "ostman_glucose_appearance_2019",
+            "vinoy_cereal_processing_2013"
+          ],
+          "contextual": [
+            "reynolds_2019_30638909",
+            "kubota_2020_meal_sequence",
+            "johnston_2004_14694010",
+            "zametkin_cerebral_1990",
+            "wang_dietary_2019"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Independent trials support a change in early appearance across two cereal-product contrasts. This is partial replication of the operation across preparations, with no repeat of the exact products."
+        },
+        "limitations": [
+          "Small acute product comparisons; the rye result does not isolate fibre, and the biscuit study does not establish a generic wholegrain or biscuit benefit."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "a53ef669494db990b32d0dc15390b6843855daf0139f1ff0430c42e7288ac19d",
+      "record": {
+        "id": "brs6-fm1-pm1-f2-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F2",
+        "title": "Meal sequence and a protein preload can delay gastric delivery",
+        "proposition": "Fish before rice delayed estimated rice emptying, and a whey preload delayed scintigraphic emptying in a separate acute comparison.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The crossover comparisons quantified gastric emptying using a labelled-rice breath estimate and scintigraphy, respectively. Neither quantified systemic meal-glucose appearance.",
+          "B": "Within-person timing contrasts and objective methods protect the comparison. Meal sequence was apparent and fish-versus-rice randomisation does not cover the fixed meat condition.",
+          "P": "Fish-first half-times were 83.2 ± 7.2 versus 29.8 ± 3.9 minutes (SEM) in the 12-person type 2 diabetes group. The eight-person whey study detected a scintigraphic difference across conditions. Small samples and different meals limit magnitude.",
+          "R": "Independent crossover studies support delayed gastric delivery for two tested timing strategies. This is partial replication at the level of the delivery operation, with no replication of either exact protocol."
+        },
+        "sources": {
+          "supporting": [
+            "kuwata_meal_sequence_2016",
+            "ma_whey_preload_2009"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Independent crossover studies support delayed gastric delivery for two tested timing strategies. This is partial replication at the level of the delivery operation, with no replication of either exact protocol."
+        },
+        "limitations": [
+          "Protocol- and population-specific; the 55 g whey preload added energy and is not a general protein requirement."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "52242e5888edd34f989bc5a37ef603c28581b3daa5bbeddf79701305ed6c1fc6",
+      "record": {
+        "id": "brs6-fm1-pm1-f3-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F3",
+        "title": "Food structure and cooling affect digestibility, with entry flux still inferred",
+        "proposition": "Pasta structure survived mastication and simulated digestion; cooling the tested chickpea pasta increased measured resistant starch. Both comparisons also measured lower post-meal glycaemia.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The studies measured structure and simulated digestion, resistant starch content and post-meal glycaemia in the respective comparisons. The score covers those endpoints only.",
+          "B": "Controlled acute comparisons and objective assays reduce bias. Preparation was apparent or not demonstrated to be masked, and sample and assay designs differ.",
+          "P": "Reported preparation contrasts and glycaemic summaries resolve the direction within the tested meals. Small groups give limited resolution for the magnitude or population variation.",
+          "R": "The two papers test different preparations and mechanistic endpoints. The reheating comparison in connected evidence is also a different preparation and does not replicate the chickpea resistant-starch contrast."
+        },
+        "sources": {
+          "supporting": [
+            "vanhatalo_pasta_structure_2022",
+            "bojarczuk_chickpea_cooling_2024"
+          ],
+          "contextual": [
+            "hodges_pasta_preparation_2020"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The two papers test different preparations and mechanistic endpoints. The reheating comparison in connected evidence is also a different preparation and does not replicate the chickpea resistant-starch contrast."
+        },
+        "limitations": [
+          "Keep the exact pasta matrices and preparations. Cooling may reduce digestible quantity as well as alter timing; do not call the comparison equal absorbed carbohydrate."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "441f3c66b590491ddf8e9daac209a23310499710a0fc1fb061548b66d5696a9d",
+      "record": {
+        "id": "brs6-fm1-pm1-f4-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F4",
+        "title": "Defined fibre preparations affect appearance differently",
+        "proposition": "The tested beta-glucan meal shifted exogenous appearance later; a guar/chickpea flatbread blend modestly reduced four-hour exogenous appearance without significantly changing its primary half-absorption-time endpoint.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Tracers assess the stated meal-derived endpoints. The beta-glucan timing effect and the flatbread four-hour cumulative estimate are separate findings within this scoped proposition.",
+          "B": "Controlled meals and objective tracer measurements protect the comparisons. Ingredient combinations and incomplete verification of masking and allocation limit stronger protection.",
+          "P": "Time profiles and quantitative contrasts resolve the directions in the tested arms, with limited precision for modest effects in small samples. The flatbread timing null does not establish equivalence.",
+          "R": "The flatbread study does not replicate the beta-glucan timing effect. The primary flatbread half-absorption-time contrast was not significant, and psyllium evidence tests a different preparation and endpoint."
+        },
+        "sources": {
+          "supporting": [
+            "nazare_beta_glucan_2009",
+            "boers_fibre_glucose_kinetics_2017"
+          ],
+          "contextual": [
+            "rigaud_psyllium_emptying_1998"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The flatbread study does not replicate the beta-glucan timing effect. The primary flatbread half-absorption-time contrast was not significant, and psyllium evidence tests a different preparation and endpoint."
+        },
+        "limitations": [
+          "Do not generalise these preparations to all fibre, all guar doses or psyllium; the blend cannot isolate guar from chickpea flour."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "f450f354224bd9aad3bb463b7e6c652a1ca11de84113e83f1b56c0474b16b306",
+      "record": {
+        "id": "brs6-fm1-pm1-f5-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F5",
+        "title": "Sugar linkage can change appearance without establishing lasting clinical benefit",
+        "proposition": "Isomaltulose produced slower oral-glucose appearance than sucrose in the assessed type 2 diabetes tracer/clamp comparison.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The study estimated oral glucose appearance directly with labelled sugars in the studied clamp comparison.",
+          "B": "Randomised double-blind crossover and objective tracer measurements protect the comparison, with no basis to award full protection across all design and analysis features.",
+          "P": "The reported roughly 50-minute prolongation and p=0.004 resolve direction in 11 participants. This small clamp study provides limited precision for effect size or ordinary meals.",
+          "R": "One direct protocol. The longer Brunner trial evaluated HbA1c and cannot replicate the acute tracer result."
+        },
+        "sources": {
+          "supporting": [
+            "ang_isomaltulose_kinetics_2014"
+          ],
+          "contextual": [
+            "brunner_isomaltulose_2012"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "One direct protocol. The longer Brunner trial evaluated HbA1c and cannot replicate the acute tracer result."
+        },
+        "limitations": [
+          "Eleven adults with type 2 diabetes under experimental clamp conditions; acute substitution does not establish a need to add sugar or a long-term benefit."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "302321d63ebba8d0a701d01bf020c2356dbe2ec797ad9858cb448c6486f8d8cd",
+      "record": {
+        "id": "brs6-fm1-pm1-f6-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F6",
+        "title": "Vinegar changed acute glycaemia and a gastric-delivery marker",
+        "proposition": "Vinegar with a starchy meal reduced glucose/insulin responses and the paracetamol emptying-marker response in healthy volunteers.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Direct for measured plasma glucose, insulin and paracetamol responses. Paracetamol is an indirect marker of gastric delivery. The appraisal does not score a quantified emptying or meal-glucose flux effect.",
+          "B": "The source reports randomised meal order, matched bread meals and objective blood measurements. Full protections were not independently verified from the accessible report.",
+          "P": "Reported relative glucose and insulin indices of 64 and 65 and the significant marker contrast support the observed acute direction in ten volunteers. Marker magnitude and gastric-emptying uncertainty are not resolved.",
+          "R": "The gastroparesis ultrasound pilot tests a different population and endpoint. It supplies a safety-relevant boundary, with no replication of the exact healthy-volunteer endpoint set."
+        },
+        "sources": {
+          "supporting": [
+            "liljeberg_vinegar_emptying_1998"
+          ],
+          "contextual": [
+            "hlebowicz_vinegar_gastroparesis_2007"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9630389/",
+              "limitation": "Primary abstract used. Full uncertainty and methodological detail were not independently verified."
+            }
+          ],
+          "contradictoryAssessment": "The gastroparesis ultrasound pilot tests a different population and endpoint. It supplies a safety-relevant boundary, with no replication of the exact healthy-volunteer endpoint set."
+        },
+        "limitations": [
+          "Further slowing is not always desirable: an ultrasound pilot found additional delay in people with diabetic gastroparesis."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "293d6df033cbb3168b04ee63ceb951c9970e04db8e4a3c105fa17fc31bffed1f",
+      "record": {
+        "id": "brs6-fm1-pm1-f7-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F7",
+        "title": "No detectable difference in meal-glucose appearance with the tested mycoprotein drink",
+        "proposition": "The matched-drink tracer trial detected no difference in six-hour exogenous appearance with 20 g mycoprotein (p = 0.50).",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The oral tracer directly addresses six-hour systemic exogenous appearance in the tested matched-drink comparison.",
+          "B": "Randomised double-blind crossover and matched drinks reduce bias. Exogenous appearance was analysable in 12 of 24 participants following tracer enrichment handling, limiting confidence for that endpoint.",
+          "P": "The exogenous time profile has error bars and the between-condition comparison reported p=0.50. This supports a bounded report of a non-detection. The subset and absence of an equivalence margin or precise between-condition interval leave the smallest excluded effect unresolved.",
+          "R": "One independent trial for the exact tracer comparison. Earlier concentration studies cannot replicate the meal-glucose appearance result."
+        },
+        "sources": {
+          "supporting": [
+            "whelehan_mycoprotein_kinetics_2024"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "One independent trial for the exact tracer comparison. Earlier concentration studies cannot replicate the meal-glucose appearance result."
+        },
+        "limitations": [
+          "Twenty-four adults, with reliable dual-tracer exogenous estimates in a 12-person subset; the result does not exclude different matrices or doses."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "46878bf37673136a3be8c835fea0ea0b52674f3d1f21397e00fddd214dd9e036",
+      "record": {
+        "id": "brs6-fm1-pm1-f8-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F8",
+        "title": "Gastric delivery and intestinal transport are distinct parts of entry",
+        "proposition": "Controlled glucose delivery experiments and human glucose–galactose malabsorption evidence identify gastric delivery and functional intestinal transport as separate controls.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Controlled oral and duodenal delivery plus the human SGLT1 loss-of-function evidence directly address distinct steps. Neither constitutes an ordinary dietary intervention.",
+          "B": "Controlled delivery and functional transport validation strengthen causal interpretation. Small physiology and rare-disease experiments limit the degree of protection established.",
+          "P": "Measured delivery under specified load/rate conditions and the functional loss-of-transport contrast resolve the bounded mechanistic observations. Neither provides a precise population estimate for the combined pathway.",
+          "R": "The delivery and transport experiments are complementary, with no independent repeat of the same scoped proposition."
+        },
+        "sources": {
+          "supporting": [
+            "schirra_emptying_incretins_1996",
+            "turk_sglt1_malabsorption_1991"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The delivery and transport experiments are complementary, with no independent repeat of the same scoped proposition."
+        },
+        "limitations": [
+          "These machinery studies do not establish a dietary sodium requirement, a mineral intervention or a KC admission."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "edba823cc871c886f43f1da3695c47047267bd630b1e37abaa2c6db0f45b8917",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-1-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-1",
+        "title": "Wholemeal rye bread in place of the tested refined wheat bread",
+        "proposition": "In nine healthy men, the tested wholemeal rye bread versus refined wheat bread at 50 g available carbohydrate produced lower early tracer-modelled systemic meal-glucose appearance.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "The crossover compared the exact breads and measured meal-glucose appearance with tracer modelling.",
+          "B": "Within-person comparison, matched available carbohydrate and an objective readout protect the result. A visible food contrast and incomplete independent verification of allocation and masking limit confidence.",
+          "P": "The early time-profile contrast resolves direction for the tested breakfasts. Nine participants and model-derived estimates limit precision for magnitude.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "The result applies to the tested breads and does not identify one responsible nutrient."
+        ],
+        "sources": {
+          "supporting": [
+            "ostman_glucose_appearance_2019"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No contradictory independent exact-protocol comparison identified in the scoped review."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "837fa2ed4e26840a55bc0f8d6654eeda6d4b1cf57f3f0d7be1cfff28e84c10a9",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-2-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-2",
+        "title": "Fish before rice in the studied meal sequence",
+        "proposition": "Eating fish before rather than after the same steamed rice prolonged breath-test-estimated rice half-emptying in the studied adults with type 2 diabetes and healthy adults.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "Labelled rice and the breath test measured the specified estimated rice half-emptying endpoint. The measurement does not quantify glucose appearance or intestinal absorption.",
+          "B": "Stratified random allocation of sequence and the within-person fish/rice comparison strengthen the result. Sequence was apparent and the breath endpoint also depends on downstream handling of the label.",
+          "P": "The type 2 diabetes contrast was 83.2 ± 7.2 versus 29.8 ± 3.9 minutes (SEM). The healthy-group contrast was 66.3 ± 5.5 versus 32.4 ± 4.5 minutes. Groups of 12 and 10 limit precision.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "An acute meal result; no claim that protein alone accounts for the effect."
+        ],
+        "sources": {
+          "supporting": [
+            "kuwata_meal_sequence_2016"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No contradictory independent exact-protocol comparison identified in the scoped review."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "34650096e0340c6f8e6a7849574fef11d65852d8f287e5c4ef08b25e4e7f8966",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-3-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-3",
+        "title": "The tested high-slowly-digestible-starch breakfast in place of extruded cereal",
+        "proposition": "The tested high-slowly-digestible-starch biscuit breakfast versus the extruded cereal breakfast reduced tracer-derived glucose appearance at 90–150 minutes and increased it at 210 minutes in the 12-man tracer cohort.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "The labelled cereal comparison directly addresses the timing of systemic meal-glucose appearance.",
+          "B": "The crossover and objective tracer readout support the result. Visible preparations and differences in carbohydrate and accompanying milk limit attribution to processing alone.",
+          "P": "Repeated time points and the later reversal support the observed timing pattern. The small cohort and multiple time-point contrasts constrain the magnitude and exact window.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "Measured in 12 tracer participants after specific breakfasts; no universal product, dose or longer-term outcome claim."
+        ],
+        "sources": {
+          "supporting": [
+            "vinoy_cereal_processing_2013"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No contradictory independent exact-protocol comparison identified in the scoped review."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "90566177d6a470753ed2413f0857718877606fa4b0057e82398ec2d8d4bf6dbc",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-4-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-4",
+        "title": "The studied whey preload before a carbohydrate meal",
+        "proposition": "In eight adults with diet-controlled type 2 diabetes, adding 55 g whey to beef soup 30 minutes before a potato meal prolonged scintigraphic gastric half-emptying relative to the same whey dose in the potato meal.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "Scintigraphy directly evaluates gastric emptying of the studied meal and the same-whey comparison isolates timing within the protocol.",
+          "B": "Randomised crossover and scintigraphy protect the comparison. Whey placement was apparent or not demonstrated to be masked, and the sample is small.",
+          "P": "Half-emptying was 87.3 ± 5.4 versus 53.0 ± 8.3 minutes (SEM) with whey in the meal. The no-whey arm was 39.0 ± 6.2 minutes. The direction is established for this sample, with limited precision for magnitude.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "Eight adults with diet-controlled type 2 diabetes; 55 g whey 30 min before the meal, additional energy, acute results. No universal preload prescription or direct requirement."
+        ],
+        "sources": {
+          "supporting": [
+            "ma_whey_preload_2009"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No contradictory independent exact-protocol comparison identified in the scoped review."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "b3a48d5c8b632a48f33dfe2cccf76a0460c17b69084fbac426a4e4b03bf1cf4a",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-7-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-7",
+        "title": "The tested beta-glucan addition to a polenta meal",
+        "proposition": "In 12 overweight adults, the tested polenta meal with 5 g beta-glucan versus polenta alone shifted systemic meal-glucose appearance from the first two hours to later in the six-hour observation.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "Stable isotope estimates quantify the stated systemic appearance profile under the exact meal contrast.",
+          "B": "Randomised single-blind crossover and objective tracers protect the comparison. Full concealment and analysis protections were not independently established.",
+          "P": "The reported early reduction of approximately 18% and later reversal resolve direction. A 12-person sample limits effect-size precision.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "Twelve overweight adults; no lower overall appearing quantity and no universal fibre effect. Viscosity is a proposed explanation, not a measured mediator."
+        ],
+        "sources": {
+          "supporting": [
+            "nazare_beta_glucan_2009"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No contradictory independent exact-protocol comparison identified in the scoped review."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "bfa8d791d4888594785e7758faa68ffa741a9daa2fd13869c92903550dec41fb",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-9-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-9",
+        "title": "Isomaltulose instead of sucrose in the studied sugar-load comparison",
+        "proposition": "In 11 adults with type 2 diabetes under a euglycaemic-hyperinsulinaemic clamp, the labelled 1 g/kg isomaltulose load prolonged the tracer-derived oral glucose appearance profile versus sucrose.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A independent exact-protocol appraisal and owner-authorised Stage 2B carry-forward.",
+        "rationale": {
+          "D": "Labelled sugars under the clamp directly address the compared oral appearance profiles.",
+          "B": "Randomised double-blind crossover and an objective tracer endpoint support bias protection. Full allocation and analysis safeguards were not independently established.",
+          "P": "The reported approximately 50-minute prolongation (p=0.004) resolves direction in this small sample. The magnitude cannot be generalised to ordinary meals.",
+          "R": "One independent cohort for the exact protocol and endpoint. Related food or meal contrasts do not replicate this proposition."
+        },
+        "limitations": [
+          "Eleven adults with type 2 diabetes under a clamp; not an instruction to add sugar. A separate 12-week trial did not show an HbA1c advantage."
+        ],
+        "sources": {
+          "supporting": [
+            "ang_isomaltulose_kinetics_2014"
+          ],
+          "contextual": [
+            "brunner_isomaltulose_2012"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The separate long-term trial did not detect an HbA1c advantage; this does not address the acute tracer comparison."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Completed independent provisional intervention assessment; existing admission carried forward at the evidenced scope."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "8b68ec1116c16612ef2c83461fb15843e7cf7d12ca30f4d56b39306fa75efc16",
+      "record": {
+        "id": "brs6-fm1-pm1-f1-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F1",
+        "title": "Cereal structure and processing change the timing of meal-glucose appearance",
+        "proposition": "The tested rye bread and high-slowly-digestible-starch cereal product reduced early model-derived meal-glucose appearance in their respective comparisons.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Both comparisons measured model-derived systemic appearance of meal glucose with tracers.",
+          "B": "Controlled acute crossover comparisons and objective tracer readouts support bias protection. The products differ in several characteristics and blinding and allocation protections are incompletely established.",
+          "P": "Time-resolved tracer contrasts show the direction and window of the shift. Samples were small (nine in the rye comparison and 12 in the cereal tracer cohort), limiting the resolution of magnitude.",
+          "R": "Independent trials support a change in early appearance across two cereal-product contrasts. This is partial replication of the operation across preparations, with no repeat of the exact products."
+        },
+        "sources": {
+          "supporting": [
+            "ostman_glucose_appearance_2019",
+            "vinoy_cereal_processing_2013"
+          ],
+          "contextual": [
+            "reynolds_2019_30638909",
+            "kubota_2020_meal_sequence",
+            "johnston_2004_14694010",
+            "zametkin_cerebral_1990",
+            "wang_dietary_2019"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Independent trials support a change in early appearance across two cereal-product contrasts. This is partial replication of the operation across preparations, with no repeat of the exact products."
+        },
+        "limitations": [
+          "Small acute product comparisons; the rye result does not isolate fibre, and the biscuit study does not establish a generic wholegrain or biscuit benefit."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "012f6d050d21e8ebac0f18c026979e81d2c33df31a9a0ae22a1966573bc46205",
+      "record": {
+        "id": "brs6-fm1-pm1-f2-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F2",
+        "title": "Meal sequence and a protein preload can delay gastric delivery",
+        "proposition": "Fish before rice delayed estimated rice emptying, and a whey preload delayed scintigraphic emptying in a separate acute comparison.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The crossover comparisons quantified gastric emptying using a labelled-rice breath estimate and scintigraphy, respectively. Neither quantified systemic meal-glucose appearance.",
+          "B": "Within-person timing contrasts and objective methods protect the comparison. Meal sequence was apparent and fish-versus-rice randomisation does not cover the fixed meat condition.",
+          "P": "Fish-first half-times were 83.2 ± 7.2 versus 29.8 ± 3.9 minutes (SEM) in the 12-person type 2 diabetes group. The eight-person whey study detected a scintigraphic difference across conditions. Small samples and different meals limit magnitude.",
+          "R": "Independent crossover studies support delayed gastric delivery for two tested timing strategies. This is partial replication at the level of the delivery operation, with no replication of either exact protocol."
+        },
+        "sources": {
+          "supporting": [
+            "kuwata_meal_sequence_2016",
+            "ma_whey_preload_2009"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Independent crossover studies support delayed gastric delivery for two tested timing strategies. This is partial replication at the level of the delivery operation, with no replication of either exact protocol."
+        },
+        "limitations": [
+          "Protocol- and population-specific; the 55 g whey preload added energy and is not a general protein requirement."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "fe56d88d8ca4617267ff5936938252e14b60eca95a9dcf496bc9e2b1ad1047c6",
+      "record": {
+        "id": "brs6-fm1-pm1-f3-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F3",
+        "title": "Food structure and cooling affect digestibility, with entry flux still inferred",
+        "proposition": "Pasta structure survived mastication and simulated digestion; cooling the tested chickpea pasta increased measured resistant starch. Both comparisons also measured lower post-meal glycaemia.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The studies measured structure and simulated digestion, resistant starch content and post-meal glycaemia in the respective comparisons. The score covers those endpoints only.",
+          "B": "Controlled acute comparisons and objective assays reduce bias. Preparation was apparent or not demonstrated to be masked, and sample and assay designs differ.",
+          "P": "Reported preparation contrasts and glycaemic summaries resolve the direction within the tested meals. Small groups give limited resolution for the magnitude or population variation.",
+          "R": "The two papers test different preparations and mechanistic endpoints. The reheating comparison in connected evidence is also a different preparation and does not replicate the chickpea resistant-starch contrast."
+        },
+        "sources": {
+          "supporting": [
+            "vanhatalo_pasta_structure_2022",
+            "bojarczuk_chickpea_cooling_2024"
+          ],
+          "contextual": [
+            "hodges_pasta_preparation_2020"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The two papers test different preparations and mechanistic endpoints. The reheating comparison in connected evidence is also a different preparation and does not replicate the chickpea resistant-starch contrast."
+        },
+        "limitations": [
+          "Keep the exact pasta matrices and preparations. Cooling may reduce digestible quantity as well as alter timing; do not call the comparison equal absorbed carbohydrate."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "a62b72f4d57cf4d7f0bfd6cad7209d22b379425bebe9252cd3815ce99d4d8b86",
+      "record": {
+        "id": "brs6-fm1-pm1-f4-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F4",
+        "title": "Defined fibre preparations affect appearance differently",
+        "proposition": "The tested beta-glucan meal shifted exogenous appearance later; a guar/chickpea flatbread blend modestly reduced four-hour exogenous appearance without significantly changing its primary half-absorption-time endpoint.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Tracers assess the stated meal-derived endpoints. The beta-glucan timing effect and the flatbread four-hour cumulative estimate are separate findings within this scoped proposition.",
+          "B": "Controlled meals and objective tracer measurements protect the comparisons. Ingredient combinations and incomplete verification of masking and allocation limit stronger protection.",
+          "P": "Time profiles and quantitative contrasts resolve the directions in the tested arms, with limited precision for modest effects in small samples. The flatbread timing null does not establish equivalence.",
+          "R": "The flatbread study does not replicate the beta-glucan timing effect. The primary flatbread half-absorption-time contrast was not significant, and psyllium evidence tests a different preparation and endpoint."
+        },
+        "sources": {
+          "supporting": [
+            "nazare_beta_glucan_2009",
+            "boers_fibre_glucose_kinetics_2017"
+          ],
+          "contextual": [
+            "rigaud_psyllium_emptying_1998"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The flatbread study does not replicate the beta-glucan timing effect. The primary flatbread half-absorption-time contrast was not significant, and psyllium evidence tests a different preparation and endpoint."
+        },
+        "limitations": [
+          "Do not generalise these preparations to all fibre, all guar doses or psyllium; the blend cannot isolate guar from chickpea flour."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "23fe1cc18751d94bfafe00fa0c1f98a0fb7578be2f2e5ba27ef41517cbf3d7a1",
+      "record": {
+        "id": "brs6-fm1-pm1-f5-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F5",
+        "title": "Sugar linkage can change appearance without establishing lasting clinical benefit",
+        "proposition": "Isomaltulose produced slower oral-glucose appearance than sucrose in the assessed type 2 diabetes tracer/clamp comparison.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The study estimated oral glucose appearance directly with labelled sugars in the studied clamp comparison.",
+          "B": "Randomised double-blind crossover and objective tracer measurements protect the comparison, with no basis to award full protection across all design and analysis features.",
+          "P": "The reported roughly 50-minute prolongation and p=0.004 resolve direction in 11 participants. This small clamp study provides limited precision for effect size or ordinary meals.",
+          "R": "One direct protocol. The longer Brunner trial evaluated HbA1c and cannot replicate the acute tracer result."
+        },
+        "sources": {
+          "supporting": [
+            "ang_isomaltulose_kinetics_2014"
+          ],
+          "contextual": [
+            "brunner_isomaltulose_2012"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "One direct protocol. The longer Brunner trial evaluated HbA1c and cannot replicate the acute tracer result."
+        },
+        "limitations": [
+          "Eleven adults with type 2 diabetes under experimental clamp conditions; acute substitution does not establish a need to add sugar or a long-term benefit."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "c925d773691d2d127a316e2873a77a17db69af171d9a903e1b09523230f6db76",
+      "record": {
+        "id": "brs6-fm1-pm1-f6-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F6",
+        "title": "Vinegar changed acute glycaemia and a gastric-delivery marker",
+        "proposition": "Vinegar with a starchy meal reduced glucose/insulin responses and the paracetamol emptying-marker response in healthy volunteers.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Direct for measured plasma glucose, insulin and paracetamol responses. Paracetamol is an indirect marker of gastric delivery. The appraisal does not score a quantified emptying or meal-glucose flux effect.",
+          "B": "The source reports randomised meal order, matched bread meals and objective blood measurements. Full protections were not independently verified from the accessible report.",
+          "P": "Reported relative glucose and insulin indices of 64 and 65 and the significant marker contrast support the observed acute direction in ten volunteers. Marker magnitude and gastric-emptying uncertainty are not resolved.",
+          "R": "The gastroparesis ultrasound pilot tests a different population and endpoint. It supplies a safety-relevant boundary, with no replication of the exact healthy-volunteer endpoint set."
+        },
+        "sources": {
+          "supporting": [
+            "liljeberg_vinegar_emptying_1998"
+          ],
+          "contextual": [
+            "hlebowicz_vinegar_gastroparesis_2007"
+          ],
+          "targetedChecks": [],
+          "retrievalLimited": [
+            {
+              "url": "https://pubmed.ncbi.nlm.nih.gov/9630389/",
+              "limitation": "Primary abstract used. Full uncertainty and methodological detail were not independently verified."
+            }
+          ],
+          "contradictoryAssessment": "The gastroparesis ultrasound pilot tests a different population and endpoint. It supplies a safety-relevant boundary, with no replication of the exact healthy-volunteer endpoint set."
+        },
+        "limitations": [
+          "Further slowing is not always desirable: an ultrasound pilot found additional delay in people with diabetic gastroparesis."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "bf9d0d55fc4875c2dbb1b5968d6b543649812f8547af4549547c4383edd40927",
+      "record": {
+        "id": "brs6-fm1-pm1-f7-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F7",
+        "title": "No detectable difference in meal-glucose appearance with the tested mycoprotein drink",
+        "proposition": "The matched-drink tracer trial detected no difference in six-hour exogenous appearance with 20 g mycoprotein (p = 0.50).",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "The oral tracer directly addresses six-hour systemic exogenous appearance in the tested matched-drink comparison.",
+          "B": "Randomised double-blind crossover and matched drinks reduce bias. Exogenous appearance was analysable in 12 of 24 participants following tracer enrichment handling, limiting confidence for that endpoint.",
+          "P": "The exogenous time profile has error bars and the between-condition comparison reported p=0.50. This supports a bounded report of a non-detection. The subset and absence of an equivalence margin or precise between-condition interval leave the smallest excluded effect unresolved.",
+          "R": "One independent trial for the exact tracer comparison. Earlier concentration studies cannot replicate the meal-glucose appearance result."
+        },
+        "sources": {
+          "supporting": [
+            "whelehan_mycoprotein_kinetics_2024"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "One independent trial for the exact tracer comparison. Earlier concentration studies cannot replicate the meal-glucose appearance result."
+        },
+        "limitations": [
+          "Twenty-four adults, with reliable dual-tracer exogenous estimates in a 12-person subset; the result does not exclude different matrices or doses."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "43f27c6ed37e07ddc60e32a0195afbc5f61972b78f4eb9d4c1f74d322e054f13",
+      "record": {
+        "id": "brs6-fm1-pm1-f8-assessment",
+        "recordVersion": 2,
+        "pmId": "BRS6-FM1-PM1",
+        "findingId": "PM1-F8",
+        "title": "Gastric delivery and intestinal transport are distinct parts of entry",
+        "proposition": "Controlled glucose delivery experiments and human glucose–galactose malabsorption evidence identify gastric delivery and functional intestinal transport as separate controls.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Finding assessment applies to its measured endpoints only.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "humanReview": null,
+        "rationale": {
+          "D": "Controlled oral and duodenal delivery plus the human SGLT1 loss-of-function evidence directly address distinct steps. Neither constitutes an ordinary dietary intervention.",
+          "B": "Controlled delivery and functional transport validation strengthen causal interpretation. Small physiology and rare-disease experiments limit the degree of protection established.",
+          "P": "Measured delivery under specified load/rate conditions and the functional loss-of-transport contrast resolve the bounded mechanistic observations. Neither provides a precise population estimate for the combined pathway.",
+          "R": "The delivery and transport experiments are complementary, with no independent repeat of the same scoped proposition."
+        },
+        "sources": {
+          "supporting": [
+            "schirra_emptying_incretins_1996",
+            "turk_sglt1_malabsorption_1991"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The delivery and transport experiments are complementary, with no independent repeat of the same scoped proposition."
+        },
+        "limitations": [
+          "These machinery studies do not establish a dietary sodium requirement, a mineral intervention or a KC admission."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Proposition-specific Stage 2A appraisal of an existing Finding. Stage 2B links the exact version for review. Existing intervention admissions are independently governed.",
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Recorded a provisional Finding appraisal with no intervention decision."
+          },
+          {
+            "date": "2026-12-03",
+            "decision": "Owner accepted endpoint-scoped assessment for framework use. Qualified reviewer identity and credentials are not documented; retain Codex provisional SEC status."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "ad96b9491b94cba2e06481a1d31bb90f8ea7990d67dff0c5229e42093418aefd",
+      "record": {
+        "id": "brs6-fm1-pm1-sop-11-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM1-PM1",
+        "interventionId": "PM1-SOP-11",
+        "title": "Tested bran-enriched wheat pasta in place of control wheat bread",
+        "proposition": "In healthy men in an acute crossover, the tested carbon-13-labelled bran-enriched wheat pasta (119 g uncooked) produced lower 0–2-hour systemic meal-derived glucose appearance than the labelled control wheat bread (132 g). Both meals contained 50 g available carbohydrate and were served with matching accompaniments.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "humanReview": null,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "Existing SEC sum and ceilings. Independent intervention appraisal.",
+        "lastEvidenceAssessmentDate": "2026-12-03",
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Stage 2A exact-protocol appraisal and owner-approved Stage 2B independent intervention pathway.",
+        "rationale": {
+          "D": "Dual tracers estimate the specific systemic exogenous glucose appearance contrast for these tested foods. No intestinal absorption or clinical outcome is scored.",
+          "B": "Within-person crossover, matched available carbohydrate and accompaniments, and objective tracer readouts protect the contrast. The visibly different preparations and incompletely established blinding and allocation procedures limit protection.",
+          "P": "Nine participants contributed paired pasta data. The 0–2-hour appearance contrast was reported at p<0.0001 and with SEM in the kinetic analysis. The sample limits the magnitude and generalisability of the estimate.",
+          "R": "The two 2012 reports describe closely matching exposures and participants, and the kinetic paper refers back to the earlier result. They are treated as one evidence unit. The 2015 experiment used a different preparation and portion and does not replicate the exact protocol."
+        },
+        "limitations": [
+          "Ten men enrolled, nine with evaluable pasta data. The foods differed in physical form and preparation. The result applies to these products and meals. Systemic appearance is downstream of intestinal absorption and first-pass handling. The circulating glucose response did not differ significantly, and clinical benefit was untested."
+        ],
+        "sources": {
+          "supporting": [
+            "eelderink_pasta_glucose_appearance_2012",
+            "eelderink_pasta_glucose_clearance_2012"
+          ],
+          "contextual": [],
+          "targetedChecks": [],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Similar circulating glucose responses are compatible with lower meal-derived appearance and lower estimated clearance. They do not contradict the measured appearance contrast."
+        },
+        "history": [
+          {
+            "date": "2026-12-03",
+            "decision": "Owner authorised admission after exact-protocol qualification. Provisional SEC independently recorded."
+          }
+        ]
+      }
     }
   ]
 }
