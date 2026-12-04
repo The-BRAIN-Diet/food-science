@@ -5,8 +5,7 @@ import './styles.css';
 
 export const FoodHeroMedia = createContext<ReactNode>(null);
 
-export function FoodOverview({lead, children, hasScience}: {
-  lead?: string;
+export function FoodOverview({children, hasScience}: {
   children?: ReactNode;
   hasScience?: boolean;
 }) {
@@ -42,9 +41,9 @@ export function FoodOverview({lead, children, hasScience}: {
 
   return <section className="food-layout-food-hero" id="overview">
     <header><h1>{metadata.title}</h1></header>
-    {lead ? <p>{lead}</p> : first}
+    {first}
     {photo}
-    {lead ? children : rest}
+    {rest}
     <nav className="food-layout-hero-links" aria-label="Explore this food">
       {hasScience && <a href="#biological-exploration">Explore the Science</a>}
       <a href="#recipes">Recipes</a>

@@ -1,3 +1,4 @@
+import {foodOverviewHeading} from "./food-overview-section.mjs"
 /**
  * Public-editorial lint for food pages.
  *
@@ -48,7 +49,7 @@ export const PUBLIC_PROSE_ADMIN_PATTERNS = [
  */
 export function extractPublicEditorialProse(markdown) {
   const { content } = matter(markdown)
-  const start = content.search(/^##\s+Overview\s*$/m)
+  const start = content.search(foodOverviewHeading(content))
   if (start === -1) return ""
   const fromOverview = content.slice(start)
   const end = fromOverview.search(/^##\s+(Recipes|Substances|References)\s*$/m)

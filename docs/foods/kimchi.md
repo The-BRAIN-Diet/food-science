@@ -85,8 +85,12 @@ substance_review_candidates:
 import {FoodOverview, ServingSuggestion, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 import kimchiEvidence from '@site/src/data/foodPresentation/kimchi';
 
-<FoodOverview lead={"Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the biological characteristics of a food can extend beyond its original ingredients. During fermentation, microorganisms transform vegetable sugars into organic acids and other metabolites, changing both the flavour and nutritional characteristics of the food. Alongside its plant fibres, these fermentation-derived compounds and microbial exposures provide different resources with which our intestinal ecosystem can interact."} hasScience>
-  <p>As part of a diverse fermented-food pattern, kimchi complements foods such as kefir, yoghurt and sauerkraut, broadening the range of microbial and fermentation-derived exposures in our diet. Human research into fermented-food patterns suggests that these combined dietary exposures can influence gut microbial diversity and aspects of immune regulation.</p>
+<FoodOverview hasScience>
+
+Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the biological characteristics of a food can extend beyond its original ingredients. During fermentation, microorganisms transform vegetable sugars into organic acids and other metabolites, changing both the flavour and nutritional characteristics of the food. Alongside its plant fibres, these fermentation-derived compounds and microbial exposures provide different resources with which our intestinal ecosystem can interact.
+
+As part of a diverse fermented-food pattern, kimchi complements foods such as kefir, yoghurt and sauerkraut, broadening the range of microbial and fermentation-derived exposures in our diet. Human research into fermented-food patterns suggests that these combined dietary exposures can influence gut microbial diversity and aspects of immune regulation.
+
 </FoodOverview>
 
 <ServingSuggestion>
