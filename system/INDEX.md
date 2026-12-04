@@ -4,7 +4,7 @@ Start with [project orientation](../project-knowledge/START-HERE.md). The hierar
 
 ## Project instruction hierarchy
 
-These project-level instructions guide authoring and review. The domain contracts below retain authority over their scientific records, evidence gates and implementation requirements. This hierarchy is proposed for calibration in the food-page pilot before broader adoption.
+This index is the proposed authoritative entry point for Levels 1 and 2. Read and apply both before authoring or reviewing a domain. The domain contracts below retain authority over their scientific records, evidence gates and implementation requirements. This hierarchy is proposed for calibration in the food-page pilot before broader adoption.
 
 ### Level 1 — Mission and objectives
 
