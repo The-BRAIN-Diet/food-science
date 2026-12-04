@@ -1,3 +1,4 @@
+import {INTEGRATED_FOOD_OVERVIEW} from "./food-overview-section.mjs"
 /**
  * Shared validation logic for food pages.
  * Baseline: system/food-page-model.md (EAA, tags).
@@ -140,6 +141,7 @@ function referencesMissingBibLinks(referencesSection) {
     .map((l) => l.trim())
     .filter(Boolean)
     .filter((l) => !/^##\s/.test(l))
+    .filter((l) => !/^<span id="food-source-\d+"\s*\/>$/.test(l))
 
   if (lines.length === 0) {
     issues.push("References section has no entries")
@@ -204,7 +206,7 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
 
     const positions = {}
     for (const { id, re } of CANONICAL_SECTIONS) {
-      positions[id] = sectionIndex(content, re)
+      positions[id] = sectionIndex(content, id === "overview" && fm.food_page_layout === "integrated" ? INTEGRATED_FOOD_OVERVIEW : re)
       if (positions[id] === -1) {
         issues.push(`Missing section: ## ${sectionLabels[id]}`)
       }
@@ -252,7 +254,10 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     if (recipesIdx !== -1 && nutritionIdx !== -1 && recipesIdx > nutritionIdx) {
       issues.push("Component order: <FoodRecipes /> block should appear before <NutritionTable />")
     }
-    if (nutritionIdx !== -1 && substancesIdx !== -1 && nutritionIdx > substancesIdx) {
+    if (fm.food_page_layout === "integrated" && nutritionIdx !== -1 && substancesIdx > nutritionIdx) {
+      issues.push("Component order: ## Substances should appear before <NutritionTable /> on integrated food pages")
+    }
+    if (fm.food_page_layout !== "integrated" && nutritionIdx !== -1 && substancesIdx !== -1 && nutritionIdx > substancesIdx) {
       issues.push("Component order: <NutritionTable /> should appear before ## Substances")
     }
 

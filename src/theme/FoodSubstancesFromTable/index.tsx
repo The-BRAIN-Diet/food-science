@@ -51,6 +51,7 @@ interface SupplementarySource {
 }
 
 interface FoodSubstancesFromTableProps {
+  initiallyOpen?: boolean
   details: Record<string, unknown>
 }
 
@@ -182,6 +183,7 @@ function substanceCardCaption(
  */
 export default function FoodSubstancesFromTable({
   details,
+  initiallyOpen = true,
 }: FoodSubstancesFromTableProps): React.ReactElement {
   const allTags = usePluginData("category-listing") as TagToDocMap
 
@@ -422,7 +424,7 @@ export default function FoodSubstancesFromTable({
 
   return (
     <div className="bok-tag-list">
-      <details open>
+      <details open={initiallyOpen}>
         <summary
           style={{
             cursor: "pointer",

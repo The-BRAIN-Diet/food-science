@@ -1,3 +1,4 @@
+import {foodOverviewHeading} from "./food-overview-section.mjs"
 /**
  * Shared mapping and label helpers for food nutrition tables.
  * Used by NutritionTable / FoodSubstancesFromTable (via nutritionTableMapping.ts)
@@ -607,8 +608,10 @@ export function isQualitativePresentRow(row) {
 }
 
 export function extractOverviewSection(markdownBody) {
-  const match = String(markdownBody || "").match(/(?:^|\n)##\s+Overview\s*\n([\s\S]*?)(?=\n##\s|$)/i)
-  return match ? match[1].trim() : ""
+  const body = String(markdownBody || "")
+  const start = foodOverviewHeading(body).exec(body)
+  if (!start) return ""
+  return body.slice(start.index + start[0].length).split(/^##\s|^<\/FoodOverview>/m, 1)[0].trim()
 }
 
 export function extractBoldPhrases(text) {
