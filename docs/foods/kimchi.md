@@ -76,6 +76,10 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
+import KimchiFoodPreview from '@site/src/components/KimchiFoodPreview';
+
+<KimchiFoodPreview>
+
 ## Overview
 
 Kimchi is a Korean fermented vegetable dish that provides live probiotics, GABA, and postbiotic compounds supporting gut-brain axis communication and neurotransmitter balance.
@@ -92,6 +96,8 @@ Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kef
 
 - Consume unpasteurized for live probiotics
 - Regular but not excessive intake
+
+</KimchiFoodPreview>
 
 ## Recipes
 

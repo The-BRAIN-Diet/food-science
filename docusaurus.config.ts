@@ -359,6 +359,7 @@ const config: Config = {
   tagline: 'Bio Regulation Algorithm and Integrated Neuronutrition',
   favicon: 'site-icon/white.svg',
   customFields: {
+    kimchiFoodPreview: process.env.NODE_ENV === 'development' && process.env.BRAIN_KIMCHI_PREVIEW === '1',
     includeInternalDocs,
     includeTherapeuticAreas,
     enquiryEnabled: process.env.CONTEXT === 'production' && Boolean(trainingPrivacyEmail),

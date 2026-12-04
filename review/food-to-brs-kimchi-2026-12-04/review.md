@@ -76,3 +76,26 @@ Production PilotInterventionDisclosure requires Docusaurus useDoc() and a canoni
 Assign colour from the reviewed PM's owning BRS, or the explicitly labelled context system. Let the existing light/dark BRS tokens define text contrast. The same powder appears under BRS3 and BRS5 with distinct colour and matching explicit labels. Keep unmatched relationships neutral and omit invented entries. No food-level colour or numerical ranking is inferred.
 
 Use [index.html](index.html) for the responsive review. At <=740 px the same eight records reflow into stacked cards, with selected detail directly below its contribution. On desktop all five columns use the same rendered data, and detail spans the entire row width. Deep links such as #immune-powder and #gut-powder expand their corresponding disclosures. All rows start collapsed without a fragment.
+
+## Integrated food-page experiment
+
+The Docusaurus food route retains its identity, hero asset, frontmatter, recipes, basic and advanced nutrition, and generated dietary relationships. With the local opt-in, its introductory content becomes a food-led hero with a 48-word lead and a 66-word continuation. Preparation and serving guidance appears once, before the biological matrix. The older generic probiotic and neurotransmitter claims are not carried into the experiment. No other food route opts in.
+
+The desktop headings repeat beneath each relevant BRS summary. The mobile cards preserve the same propositions. Folate is discoverable through nutrition and its substance page, with no BRS2 row for incidental serving-level provision. BRS1 and BRS4 gaps and the antioxidant-status null stay in this register. BRS3 shows mixed-food pattern context, BRS5 shows the whole-food candidate, and BRS6 shows the precise outcome with PM ownership unresolved. There is no independent food-level score inherited from a pattern. The PM and canonical SOP links are separate from disclosure controls. The experimental whole-food disclosures keep the six-atom ordering while leaving admission unset.
+
+### Scientific routing register
+
+| Proposition ID | Publication identity | Study or cohort | Proposed disposition |
+|---|---|---|---|
+| immune-powder | DOI 10.1038/s41538-025-00593-7 | NCT05898802, exploratory post-hoc substudy | BRS3 candidate. PM7 provides context for cytokine signalling. Antigen presentation, MHC-II transcription and CD4⁺ differentiation are distinct operations. Exact PM ownership and participant-level Precision remain open. |
+| gut-powder | DOI 10.1016/j.jff.2024.106401 | NCT05898802, parent trial | BRS5–FM2–PM4 candidate for formulation-specific relative abundance. Absolute abundance, functional capacity and host benefit remain unestablished. |
+| powder-body-fat | DOI 10.1016/j.jff.2024.106401 | NCT05898802, parent trial | BRS6 contextual outcome. Body-fat mass changes alone do not qualify PM8 inflammatory signalling. |
+| whole-ecology | DOI 10.1002/mnfr.201400780 | Han 2015 cohort | BRS5–FM2–PM4 candidate for the tested fresh-versus-fermented whole-kimchi comparison. SEC remains pending. |
+| fasting-dose | PMC3598433 | Choi 2013 cohort | BRS6 outcome with PM ownership unresolved. D2/B1/P1/R0 applies only to the 7-day between-dose fasting-glucose contrast. |
+| immune-mixed | DOI 10.1016/j.cell.2021.06.019 | Wastyk 2021 cohort | Existing BRS3–FM3–PM7 SOP and pinned 4/8 for the mixed pattern. Kimchi-specific attribution remains unresolved. |
+
+The Lee post-hoc substudy contains 13 paired participants, with 4 placebo, 5 spontaneous fermentation and 4 starter-culture participants. Sequenced cells are nested within people. The selection and participant-level analysis require source verification before scoring. The two publications share one parent trial and receive no replication credit across records. The powder results and isolated-strain candidates remain research outputs. An approximate manufacturing conversion from 3 g powder to 30 g fresh material does not imply efficacy equivalence. There are no new canonical PMs, SOPs or admissions.
+
+Run locally from this checkout with **BRAIN_KIMCHI_PREVIEW=1 npm exec docusaurus -- start --host 127.0.0.1 --port 4217** and open **/docs/foods/kimchi/**. The opt-in is restricted to development mode. General food-template adoption would require separate review of the rendered presentation and of how classified proposition data would enter the existing generation and evidence pipelines.
+
+Presentation scope approved for DEV-009 is the Kimchi route in an isolated localhost preview. The normal food presentation remains the default. No Stage 2A/2B or canonical PM template changes are needed because the experiment does not amend scientific qualification or the canonical six-atom contract.
