@@ -1,6 +1,7 @@
 ---
 id: blueberries
 title: Blueberries
+food_page_layout: integrated
 sidebar_label: Blueberries
 description: 'Berries providing anthocyanins, vitamin C and fibre'
 tags:
@@ -11,6 +12,7 @@ tags:
   - Vitamin C
   - Manganese
   - Polyphenol
+  - Anthocyanins
   - Cyanidin
   - Delphinidin
   - Malvidin
@@ -321,30 +323,142 @@ legacy_list_image: /img/foods/blueberries/blueberries_thumb.webp
 legacy_main_image: /img/foods/blueberries/blueberries_medium.webp
 substance_review_candidates: []
 ---
-## Overview
+import {FoodOverview, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import EvidencePresentation from '@site/src/components/EvidencePresentation';
 
-Blueberries provide **anthocyanins** built from cyanidin, delphinidin, malvidin, peonidin and petunidin glycosides, together with **vitamin C** and fibre [1]. Human blueberry studies have examined cognitive performance with age [2].
+<FoodOverview hasScience>
 
-Within a BRAIN-aligned pattern they are an everyday berry, not a stand-alone intervention. Fresh or frozen whole fruit keeps fibre that juice does not.
+Blueberries are rich in **anthocyanins**, the polyphenols that give the berries their blue-purple colour. After we eat them, these pigments are transformed into other compounds called metabolites. Those metabolites may contribute to the biological effects of the food.
+
+Human research with wild blueberry powder points to an effect on **endothelial function**, measured by how readily an artery widens as blood flow increases.
+
+</FoodOverview>
+
+## Other Nutritional Highlights
+
+- The pigment profiles of tested highbush varieties included anthocyanins derived from cyanidin, delphinidin and malvidin [[1]](#food-source-1).
+- Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
+- The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate and in what amounts [[9]](#food-source-9).
 
 ## Food Context
 
 ### Preparation
 
-- Prefer whole berries when retaining the fruit's fibre is the aim.
+- Fresh or frozen whole berries retain the fruit’s fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
 
 ## Recipes
 
 <FoodRecipes tag="Blueberries" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={[]}
+  rows={[{
+    id: 'blueberries-task-performance',
+    brs: '1',
+    heading: 'Neurotransmitter regulation',
+    preview: 'Mixed cognitive results',
+    context: 'Recall and task switching provide functional context for neural signalling. The study measured performance, and the mechanism remains open.',
+    kind: 'Food',
+    title: 'Wild blueberry powder and cognitive tasks',
+    target: 'BRS1',
+    contribution: 'Immediate verbal recall and corrected task-switching accuracy favoured blueberries. Delayed recall favoured placebo.',
+    status: 'Contextual food-level evidence · Mixed results',
+    evidence: <><a href="#food-source-6">[6]</a>{' '}<a href="#food-source-10">[10]</a></>,
+  }, {
+    id: 'blueberries-phenolic-exposure',
+    brs: '5',
+    heading: 'Gut–brain regulation',
+    preview: 'Phenolic metabolite exposure',
+    context: 'Phenolic metabolites help trace what happens to dietary polyphenols after ingestion. The role of gut microbes remains open.',
+    kind: 'Food',
+    title: 'Wild blueberry powder and phenolic metabolites',
+    target: 'BRS5',
+    contribution: 'Urinary phenolic metabolite excretion increased. Total fasting plasma phenolic metabolites showed no detectable difference.',
+    status: 'Contextual food-level evidence · 4/8 proposed (urinary excretion only)',
+    reference: 6,
+  }, {
+    id: 'blueberries-insulin-sensitivity',
+    brs: '6',
+    heading: 'Adaptive energy regulation',
+    preview: 'Whole-blueberry protocol and insulin sensitivity',
+    context: 'Insulin sensitivity describes how readily the body responds to insulin.',
+    kind: 'Food',
+    title: 'Freeze-dried whole-blueberry powder',
+    target: 'BRS6–FM1–PM3',
+    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1',
+    contribution: 'In adults with obesity and insulin resistance, the tested six-week protocol improved measured insulin sensitivity. A separate trial in a different population found no improvement.',
+    status: '4/8 provisional · Admitted tested protocol',
+    evidence: <><a href="#food-source-3">[3]</a>{' '}<a href="#food-source-4">[4]</a></>,
+  }]}
+/>
+
+<FoodNutrition>
+  <NutritionTable details={frontMatter} />
+</FoodNutrition>
+
+## Research Spotlights & Evidence Checks
+
+<EvidencePresentation
+  kind="spotlight"
+  title="What did the wild blueberry trial measure?"
+  exposureContext="Freeze-dried whole wild blueberry powder"
+  summary={<>The trial found a stronger artery-widening response, mixed results on cognitive tasks and greater urinary excretion of phenolic metabolites <a href="#food-source-6">[6]</a> <a href="#food-source-10">[10]</a>.</>}
+>
+
+Healthy adults aged 65–80 received 26 g of freeze-dried wild blueberry powder daily or a matched placebo for 12 weeks. Of 66 randomised participants, 54 contributed to the per-protocol analysis [[6]](#food-source-6).
+
+- **Vascular function.** Brachial flow-mediated dilation was 0.86 percentage points higher with blueberry powder (95% CI 0.56 to 1.17). Average 24-hour systolic blood pressure, a secondary outcome, was 3.59 mmHg lower (95% CI 0.23 to 6.95 lower). Cerebral blood-flow velocity showed no detectable difference [[6]](#food-source-6).
+- **Cognitive tasks.** Immediate recall was 0.85 words higher (95% CI 0.03 to 1.68), while delayed recall was 1.51 words lower (95% CI 0.16 to 2.86 lower). After correction for a missed outlier, task-switching accuracy still favoured blueberries (F(1,45) = 4.08, p = .049). The corrigendum does not give a revised effect size or confidence interval. These are individual results from a battery of tests and leave overall cognitive benefit unresolved [[6]](#food-source-6) [[10]](#food-source-10).
+- **Phenolic metabolite exposure.** Urinary excretion rose by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma phenolic metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor and the microbial contribution unresolved [[6]](#food-source-6).
+
+The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
+
+</EvidencePresentation>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Lee et al. (2016). [Compositions and Contents Anthocyanins in Blueberry (Vaccinium corymbosum L.) Varieties](/docs/papers/BRAIN-Diet-References#lee_blueberry_anthocyanins_2016). HPLC–MS analysis identified glycosides of cyanidin, delphinidin, malvidin, peonidin and petunidin in highbush blueberries, with marked cultivar variation.
 
+<span id="food-source-2" />
+
 [2] Hein et al. (2019). [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019). Systematic review of blueberry interventions and cognitive performance in aging; findings varied by study design and outcome.
+
+
+<span id="food-source-3" />
+
+[3] Stull et al. (2010). [Bioactives in Blueberries Improve Insulin Sensitivity in Obese, Insulin-Resistant Men and Women](/docs/papers/BRAIN-Diet-References#stull_blueberry_insulin_2010). In 32 adults who completed the trial, 45 g/day of freeze-dried whole-blueberry powder split between two smoothies for six weeks improved clamp-measured insulin sensitivity by 22.2%, versus 4.9% with matched placebo (between-group p = 0.02). The protocol maintained body weight.
+
+<span id="food-source-4" />
+
+[4] Curtis et al. (2019). [Blueberries improve biomarkers of cardiometabolic function in participants with metabolic syndrome](/docs/papers/BRAIN-Diet-References#curtis_blueberry_metabolic_2019). The six-month trial tested 75 or 150 g/day fresh-equivalent blueberry powder and found no improvement in its insulin resistance or clamp-substudy insulin-sensitivity measures.
+
+<span id="food-source-5" />
+
+[5] Lohachoompol et al. (2004). [The Change of Total Anthocyanins in Blueberries and Their Antioxidant Effect After Drying and Freezing](/docs/papers/BRAIN-Diet-References#lohachoompol_blueberry_freezing_2004). In the highbush samples tested, total anthocyanins showed no significant decrease after three months at −20 °C.
+
+<span id="food-source-6" />
+
+[6] Wood et al. (2023). [Wild blueberry (poly)phenols can improve vascular function and cognitive performance in healthy older individuals](/docs/papers/BRAIN-Diet-References#wood_wild_blueberry_2023). Compared 12 weeks of whole wild blueberry powder with placebo in healthy older adults.
+
+<span id="food-source-7" />
+
+[7] Choi et al. (2026). [The effects of blueberry consumption on cerebral blood flow and brain glutathione concentrations in older adults](/docs/papers/BRAIN-Diet-References#choi_blueberry_perfusion_2026). After three months of freeze-dried whole-blueberry powder equivalent to one cup of fresh blueberries daily, the between-group result favoured blueberry for anterior cingulate cortex perfusion. Brain glutathione showed no detectable change. The within-group changes reported for other regions do not establish between-group effects.
+
+<span id="food-source-8" />
+
+[8] Curtis et al. (2024). [Chronic and postprandial effect of blueberries on cognitive function, alertness, and mood in participants with metabolic syndrome](/docs/papers/BRAIN-Diet-References#curtis_blueberry_cognition_2024). The cognitive analysis from the same six-month trial as reference [4](#food-source-4) found no overall benefit for cognitive performance.
+
+<span id="food-source-9" />
+
+[9] Czank et al. (2013). [Human metabolism and elimination of the anthocyanin, cyanidin-3-glucoside](/docs/papers/BRAIN-Diet-References#czank_cyanidin_tracer_2013). A single 500 mg dose of labelled cyanidin-3-glucoside traced transformation products in humans. It does not establish a blueberry-specific exposure or that gut microbes exclusively produced any particular metabolite.
+
+<span id="food-source-10" />
+
+[10] Wood et al. (2025). [Corrigendum to the wild blueberry vascular and cognitive trial](/docs/papers/BRAIN-Diet-References#wood_wild_blueberry_corrigendum_2025). Corrects baseline characteristics, the model description and the task-switching analysis.

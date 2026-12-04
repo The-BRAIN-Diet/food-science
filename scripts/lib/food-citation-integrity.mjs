@@ -1,3 +1,4 @@
+import {foodOverviewHeading, INTEGRATED_FOOD_OVERVIEW_END} from "./food-overview-section.mjs"
 /**
  * Read-only detectors for food-page claim/citation corruption.
  * Flags only — never rewrites pages.
@@ -82,7 +83,7 @@ export function extractHighlights(content) {
 }
 
 export function extractOverview(content) {
-  return extractSection(content, /^##\s+Overview\s*$/m)
+  return extractSection(content, foodOverviewHeading(content), [/^##\s+/m, INTEGRATED_FOOD_OVERVIEW_END])
 }
 
 export function extractReferences(content) {
@@ -129,7 +130,7 @@ export function hasMechanicalOverviewDump(overviewBody) {
 
 function publicEditorialBody(markdown) {
   const { content } = matter(markdown)
-  const start = content.search(/^##\s+Overview\s*$/m)
+  const start = content.search(foodOverviewHeading(content))
   if (start === -1) return ""
   const fromOverview = content.slice(start)
   const end = fromOverview.search(/^##\s+(Recipes|Substances|References)\s*$/m)

@@ -1,3 +1,4 @@
+import {FoodHeroMedia} from '@site/src/components/FoodPagePresentation';
 import FoodDietaryRelationships from '@site/src/components/FoodDietaryRelationships';
 import AminoAcidComposition from '@site/src/components/AminoAcidComposition';
 import React, {useLayoutEffect, useRef, type ReactNode} from "react"
@@ -170,18 +171,10 @@ export default function DocItemContent({children}: Props): ReactNode {
           }
         : null
 
-  return (
-    <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
-      <AdvancedNutritionProvider>
-      <DocUtilityBar>
-        {syntheticTitle && (
-          <header>
-            <Heading as="h1">{syntheticTitle}</Heading>
-          </header>
-        )}
-
-      {(isFoodDoc || (isSubstanceDoc && !ionNotation)) && resolvedMainImage && (
-        <div className="food-page-hero-wrap">
+  const integratedFood = isFoodDoc && frontMatter.food_page_layout === "integrated"
+  const heroPhoto = (
+    resolvedMainImage && (
+      <div className="food-page-hero-wrap">
           <img
             src={resolvedMainImage}
             alt={metadata.title}
@@ -215,7 +208,20 @@ export default function DocItemContent({children}: Props): ReactNode {
             </p>
           )}
         </div>
-      )}
+    )
+  )
+
+  return (
+    <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
+      <AdvancedNutritionProvider>
+      <DocUtilityBar>
+        {syntheticTitle && !integratedFood && (
+          <header>
+            <Heading as="h1">{syntheticTitle}</Heading>
+          </header>
+        )}
+
+      {!integratedFood && (isFoodDoc || (isSubstanceDoc && !ionNotation)) && heroPhoto}
 
       {isSubstanceDoc && ionNotation && (
         <p className="ion-notation-wrap" aria-label={`${metadata.title} ionic form`}>
@@ -249,9 +255,11 @@ export default function DocItemContent({children}: Props): ReactNode {
         </div>
       )}
 
-        <MDXContent>{children}</MDXContent>
+        <FoodHeroMedia.Provider value={integratedFood ? heroPhoto : null}>
+          <MDXContent>{children}</MDXContent>
+        </FoodHeroMedia.Provider>
         <AminoAcidComposition frontMatter={frontMatter} />
-        {metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} />}
+        {!integratedFood && metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} />}
         {isSubstanceDoc && <SubstanceMatrix tag={String(frontMatter.id)} substanceId={String(frontMatter.id)} canonicalOnly />}
         {pmId && <TherapeuticAreaPmLinks pmId={pmId} />}
       </DocUtilityBar>
