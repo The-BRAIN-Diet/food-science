@@ -1,58 +1,73 @@
 # Food Page Schema (Canonical)
 
-For routine authoring, read Level 3 through Integrated food-page rollout. Consult the linked editorial and technical rules as the food requires. Complete Level 4 after implementation.
-
 ## Level 3 — Food-page template and implementation
 
-Before writing or reviewing a food page, read and apply the [project mission](INDEX.md#level-1--mission-and-objectives) and [research and editorial methodology](INDEX.md#level-2--research-and-editorial-methodology). The rules below define the food domain’s research process, authoring structure and data boundaries.
+Read and apply the [project mission](INDEX.md#level-1--mission-and-objectives) and [research and editorial methodology](INDEX.md#level-2--research-and-editorial-methodology) before undertaking food-page work. Follow the five sections below for routine authoring. Consult technical safeguards as applicable.
 
-## Food-page purpose
+### 1. Purpose and audience
 
-A food page explains what is **distinctive** about that food without repeating generic nutrient biology.
+Explain what is nutritionally distinctive about the food, its relevance to biological regulation and its place within a BRAIN-aligned dietary pattern.
 
-A food may be included because it is:
+Food pages are public-facing by default, with pathways to [advanced nutritional understanding and scientific examination](INDEX.md#audience-and-progressive-scientific-disclosure).
 
-- nutritionally or chemically distinctive;
-- representative of a food group or dietary pattern;
-- interesting through its matrix, formulation, or preparation;
-- useful in BRAIN Diet recipes.
+Recipe usefulness is sufficient on its own to justify a food’s inclusion. Do not manufacture biological importance.
 
-**Recipe usefulness is sufficient.** Do not manufacture biological importance. It is acceptable to describe a food neutrally as a meal base, binder, or culinary-support ingredient with limited distinctive nutritional identity.
+<a id="food-page-research-methodology"></a>
 
----
+### 2. Research methodology
 
-## Default reading experience
+**Framework-led research.** Start with canonical composition, verified relationships, Dietary Requirements, Findings, SOPs and existing scientific assessments. Prioritise strong evidence and meaningful, distinct contributions.
 
-Lead with an accessible Overview and practical interpretation. Use Nutritional Highlights and Food Context to develop the reader’s nutritional understanding. Offer the existing composition and Advanced Nutrition views for quantitative data and technical detail. Use Biological contributions, numbered references and canonical PM links for scientific examination. Preserve access to evidence and its limitations as readers move between levels. Use the same records throughout and follow the [project audience disclosure levels](INDEX.md#audience-and-progressive-scientific-disclosure).
+**Wider food-specific research.** Conduct focused discovery on distinctive characteristics the framework does not adequately explain, such as chemical forms, food matrices, bioavailability, complementarity, preparation or relevant human studies.
 
-## Food-page research methodology
+Use **80:20 as an editorial guideline**, with 20% an indicative upper allocation for wider insights. The indicative balance applies to the selection of distinct scientific insights and does not require numerical measurement or enforcement. Include wider insights where they materially improve nutritional understanding. Stop when sufficient understanding has been established or material uncertainty is clear. Route potential new canonical scientific relationships separately through existing governance.
 
-1. **Framework-led research.** Use the BRAIN Framework as the principal source of biological understanding. Start with canonical composition, verified food–substance mappings, Dietary Requirements, Findings, SOPs and scoped SEC assessments. Select strong evidence and meaningful, distinct biological contributions. Consolidate interconnected PMs that tell the same nutritional story.
-2. **Wider food-specific research.** Run a focused discovery exercise on distinctive features the framework does not adequately explain. Investigate relevant nutrient forms, the food matrix, bioavailability, complementary foods or nutrients, preparation and human food studies. Scope the search to specific questions worth answering. A systematic review is outside the scope of ordinary food-page research.
+### 3. Editorial synthesis
 
-Use **80:20 as an editorial guideline**. Framework-led insights should predominate. Treat 20% as an indicative upper allocation for wider research in the finished page. The indicative balance applies to the selection of distinct scientific insights and does not require numerical measurement or enforcement. Some foods warrant no wider insights. Foods with distinctive matrices or preparation effects may justify more when the evidence materially improves nutritional understanding.
+Lead with the strongest distinctive and scientifically supported brain-relevant nutritional insights. For nutrient-rich foods, explain complementary biological contributions. Explain unfamiliar terms in context and avoid generic claims, nutrient inventories and unnecessary repetition.
 
-Distinguish whole-food, constituent, mechanistic and dietary-pattern evidence. Route candidate new BRS relationships separately through scientific appraisal and admission. Food-page evidence alone does not create a canonical relationship, SEC score or SOP.
+Distinguish dietary provision, biological function, demonstrated food-level effects and dietary-pattern evidence. Use the Overview to synthesise defining characteristics, with each substantive detail having one primary home elsewhere on the page.
 
-## Body section order (canonical)
+<a id="body-section-order-canonical"></a>
+<a id="integrated-food-page-rollout"></a>
 
-### Integrated food-page rollout
+### 4. Canonical template
 
-Use one canonical integrated template for the pilot. Set `food_page_layout: integrated`. Existing pages remain on their supported layout until migrated. Follow the [frontmatter contract](food-page-frontmatter-shapes.md).
+Use the existing integrated food-page template, shared components and CSS.
 
-| Order | Authoring decision | Existing implementation |
-|---|---|---|
-| Overview | Explain the food’s distinctive nutritional relevance in proportion to the evidence. Use the [Overview editorial rules](#overview). | [FoodOverview and layout CSS](../src/components/FoodPagePresentation/) render the hero, responsive photo placement and navigation. Use `hasScience` when Biological contributions is present. |
-| Serving Suggestion (optional) | Give a practical portion and evidence-supported serving or pairing advice. | `ServingSuggestion` renders the callout. |
-| Other Nutritional Highlights (optional), then Food Context | Give each significant insight one home. Follow the [section responsibilities](#section-editorial-responsibilities). Include an [Essential Amino Acid Profile](#essential-amino-acid-profile) when applicable. | Use the canonical Markdown headings and [food schema validator](../scripts/lib/food-page-validation.mjs). |
-| Recipes, then Substances when applicable | Select evidence-supported cards. Recipe associations come from existing food tags. | [FoodRecipes](../src/theme/FoodRecipes/index.tsx) and [FoodSubstancesFromTable](../src/theme/FoodSubstancesFromTable/index.tsx). Pass `initiallyOpen={false}` for the integrated substance disclosure. |
-| Biological contributions (when supported) | Select distinct principal relationships. Start with existing ranked qualification for exact verified, admitted relationships, then add proportionate editorial selections where a meaningful contribution would otherwise be missed. Preserve evidence scope and link each selected row to its canonical record. The food page need not reproduce the underlying relationship set. Composition joins carry no food intervention score. | `BiologicalContributions` uses the shared five-column renderer, row disclosures and canonical projection. |
-| Nutritional composition (when available) | Choose coherent, supported composition. Place advanced-only prose in the Advanced Nutrition tab. | `FoodNutrition` wraps [NutritionTable](../src/components/NutritionTable.tsx). Use [AdvancedNutrition](../src/components/AdvancedNutrition/index.tsx) with `tabOnly` for curated technical prose. |
-| References | Write food-relevant annotations and wire both citation hops using the [reference contract](#references). | [Citation lint](../scripts/lib/food-citation-integrity.mjs) and rendered link checks in Level 4. |
+| Section | Editorial responsibility |
+|---|---|
+| Overview | Distinctive nutritional identity and biological relevance. |
+| Serving Suggestion | Optional practical portion and serving guidance. |
+| Other Nutritional Highlights | Additional meaningful insights that have no better home. |
+| Food Context | Evidence-supported sourcing, synergies, preparation and an applicable essential amino-acid profile. |
+| Recipes | Existing generated recipe associations. |
+| Substances | Intentional, evidence-supported substance cards. |
+| Biological contributions | Selected principal Pattern, Food and Substance relationships with canonical evidence disclosures. |
+| Nutritional composition | Canonical composition and Advanced Nutrition. |
+| References | Numbered, source-supported references linked to the canonical bibliography. |
 
-**Worked examples of the same template:** [Kimchi](../docs/foods/kimchi.md) combines a serving suggestion with whole-food and pattern evidence. [Eggs](../docs/foods/eggs.md) illustrates provision across several systems, an EAA profile and technical detail in a tab. [Blueberries](../docs/foods/blueberries.md) demonstrates a shorter composition-led page. Use these pilot pages to see how the template adapts to different food profiles. The rules above govern all three. Editorial acceptance of the rendered pilots is separate.
+Omit optional sections without meaningful content. Use [Kimchi](../docs/foods/kimchi.md), [Eggs](../docs/foods/eggs.md) and [Blueberries](../docs/foods/blueberries.md) as worked examples of different nutritional profiles, subject to rendered owner acceptance.
 
-The canonical validator checks specified headings and ordering, component presence and bibliography-linked entries. Authoring still supplies optional sections, component props, source anchors and editorial evidence. Verify responsive rendering and citation destinations in Level 4.
+For principal Substance rows, start with existing ranked qualification on the exact verified, admitted relationship. Add verified relationships where they contribute distinct, meaningful nutritional understanding. Preserve the underlying relationships at their canonical locations. Composition joins carry no food intervention score.
+
+### 5. Implementation contracts
+
+Use the existing [frontmatter](food-page-frontmatter-shapes.md), [composition and provenance](food-nutrition-schema.md), [food model](food-page-model.md), [ontology](brain-diet-ontology-rules.md) and [citation](#references) contracts. Reuse shared components and canonical records. Keep technical provenance and administrative information in their designated locations.
+
+Complete [Level 4 post-implementation acceptance](#level-4--post-implementation-acceptance) before requesting owner approval.
+
+## Implementation and technical reference
+
+The reference below preserves the existing implementation contracts and scientific safeguards.
+
+| Area | Existing implementation |
+|---|---|
+| Integrated layout | Set `food_page_layout: integrated`. [FoodOverview and layout CSS](../src/components/FoodPagePresentation/) render the hero, responsive photo placement and navigation. Use `hasScience` when Biological contributions is present. `ServingSuggestion` renders the optional callout. |
+| Recipes and Substances | Reuse [FoodRecipes](../src/theme/FoodRecipes/index.tsx) and [FoodSubstancesFromTable](../src/theme/FoodSubstancesFromTable/index.tsx). Pass `initiallyOpen={false}` for the integrated substance disclosure. |
+| Biological contributions | Use the shared five-column renderer, canonical projection and evidence disclosures. |
+| Nutrition | `FoodNutrition` wraps [NutritionTable](../src/components/NutritionTable.tsx). Use [AdvancedNutrition](../src/components/AdvancedNutrition/index.tsx) with `tabOnly` for curated technical prose. |
+| References and validation | Use the [canonical validator](../scripts/lib/food-page-validation.mjs), [citation lint](../scripts/lib/food-citation-integrity.mjs) and Level 4 rendered checks. Authoring still supplies supported evidence, component props and source anchors. |
 
 ### Legacy migration reference
 
@@ -258,7 +273,7 @@ Plain-language register, length and the Almonds calibration remain in the **Over
 - Headline identity compounds still follow Overview → rendered table → editorial Substance admission. Not every chemical noun is an identity constituent.
 - Do not manufacture biological importance. Culinary-support foods may be described as a meal base, binder, or culinary-support ingredient.
 - General substance biology belongs on Substance pages and, where relevant, the future Food BRS Matrix.
-- Inline numeric citations `[1]`, `[2]` when claims need evidence. Synthesise studies; do not narrate them one by one.
+- In legacy Overviews that retain inline citations, use numbered references when claims need evidence. For integrated Overviews, place citations in the supporting section. Synthesise studies; do not narrate them one by one.
 - **Must not:** invented quantities; values copied from a substitute food; downstream metabolites as if present in the food; presenting supplement, substance-class, or neighbouring-food evidence as direct evidence for the food; composition-administration language (see **Public editorial prose versus composition administration**).
 
 ---
