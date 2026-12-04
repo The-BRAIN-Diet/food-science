@@ -114,7 +114,7 @@ The integrated layout applies initially to Kimchi, Eggs and Blueberries. Existin
 3. **Other Nutritional Highlights** and **Food Context** retain their existing editorial responsibilities.
 4. **Recipes** uses the existing generated associations. Place **Substances** directly below it with a separate, collapsed count link. Use intentionally selected, composition-backed cards.
 5. **Biological contributions** starts collapsed. Use existing dietary relationship projections and, where supported, a five-column matrix with PM target, Pattern / Food / Substance, biological contribution, SEC / status and evidence. Keep whole-food observations, pattern context, substance provision, candidates and admitted propositions distinct. Link to canonical science and exact assessments. Editorial tags never establish physiological relationships. Identify provisional experimental evidence explicitly.
-6. **Nutritional composition** starts collapsed and uses the existing composition and Advanced Nutrition architecture. Finish authored content with numbered **References** linked to the canonical bibliography.
+6. **Nutritional composition** starts collapsed and uses the existing composition and Advanced Nutrition architecture. Place advanced-only prose in the Advanced Nutrition tab and omit a duplicate Advanced Nutrition heading from the main page. Finish authored content with numbered **References** linked to the canonical bibliography.
 
 Introductory length and editorial depth follow the strength and relevance of evidence. A food can use the layout without an evidence matrix or a serving suggestion. Keep the existing identity, composition, citation, scientific admission and ranked-publication contracts.
 
@@ -330,7 +330,7 @@ Dietary-pattern or frequency advice is not Preparation.
 
 ## Essential Amino Acid Profile
 
-Include this subsection only when the food has been verified as a meaningful protein/EAA source in normal dietary use. A per-100 g protein value alone does not establish applicability when customary portions are small or the food's dietary role is not protein provision. If the subsection is not applicable, omit it rather than publishing “not a protein source” filler.
+Include a dedicated `### Essential Amino Acid Profile` subsection under Food Context for every verified meaningful protein and essential amino-acid source in normal dietary use, including routinely eaten high-protein foods such as eggs. A per-100 g protein value alone does not establish applicability when customary portions are small or the food's dietary role is not protein provision. If the subsection is not applicable, omit it rather than publishing “not a protein source” filler.
 
 When applicable, this is the sole detailed home for:
 
@@ -339,7 +339,7 @@ When applicable, this is the sole detailed home for:
 - digestibility and protein quality;
 - complementary protein pairing.
 
-Do not repeat these points in Other Nutritional Highlights.
+Keep the protein-profile assessment in that subsection. Omit standalone **Protein profile** lines in the Overview and avoid repeating the assessment in Other Nutritional Highlights.
 
 ---
 

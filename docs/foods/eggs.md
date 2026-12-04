@@ -2,6 +2,7 @@
 id: eggs
 title: Eggs
 food_page_layout: integrated
+eaa_profile_applicable: true
 sidebar_label: Eggs
 description: 'Complete protein with choline, B vitamins, and phospholipids'
 tags:
@@ -343,9 +344,9 @@ import NutritionTable from "@site/src/components/NutritionTable";
 
 <FoodOverview hasScience>
 
-Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. The yolk concentrates **lutein** and **zeaxanthin**. Pasture-raised eggs can provide more vitamin E and omega-3s. Eggs support neurotransmitter synthesis and membrane health.
+Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. Eggs support neurotransmitter synthesis and membrane health.
 
-**Protein profile:** Complete essential amino acid profile.
+The yolk concentrates **lutein** and **zeaxanthin**. Pasture-raised eggs can provide more vitamin E and omega-3s.
 
 </FoodOverview>
 
@@ -353,13 +354,15 @@ Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, a
 
 - The USDA value of 503 µg per 100 g combines lutein and zeaxanthin. Reference [[5]](#food-source-5) reports separate measurements from Perry et al.
 
-## Advanced Nutrition
+<AdvancedNutrition tabOnly>
 
 ### Amino acids
 
 Eggs supply cystine, which contributes to cysteine availability. This raw whole egg contains **272 mg per 100 g**, and **136 mg in one large egg (50 g)**. On that raw weight it is a relatively rich cystine source.
 
 Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+
+</AdvancedNutrition>
 
 ## Food Context
 
@@ -389,7 +392,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
-<BiologicalContributions foodId={frontMatter.id} />
+<BiologicalContributions foodId={frontMatter.id} showRelationshipMatrix />
 
 <FoodNutrition>
   <NutritionTable details={frontMatter} />

@@ -131,8 +131,9 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
   </section>;
 }
 
-export function BiologicalContributions({rows = [], foodId, children}: {
+export function BiologicalContributions({rows = [], foodId, children, showRelationshipMatrix = false}: {
   rows?: readonly FoodEvidenceRow[];
+  showRelationshipMatrix?: boolean;
   foodId: string;
   children?: ReactNode;
 }) {
@@ -143,6 +144,6 @@ export function BiologicalContributions({rows = [], foodId, children}: {
   }>
     {rows.map(row => <EvidenceRow key={row.id} row={row} />)}
     {children}
-    <FoodDietaryRelationships foodId={foodId} />
+    <FoodDietaryRelationships foodId={foodId} asMatrix={showRelationshipMatrix} />
   </FoodDisclosure>;
 }
