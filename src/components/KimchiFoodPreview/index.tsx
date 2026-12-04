@@ -18,13 +18,13 @@ const sources = {
   9: ['Kimchi systematic review', 'https://doi.org/10.1093/nutrit/nuae167'],
 } as const;
 const sections = [
-  {brs: '3', heading: 'Inflammatory regulation', context: 'Fermented-food research provides dietary-pattern context for immune signalling.',
+  {brs: '3', heading: 'Inflammatory regulation', preview: 'Mixed fermented-food pattern', context: 'Fermented-food research provides dietary-pattern context for immune signalling.',
     id: 'immune-mixed', title: 'Mixed fermented-food diet', kind: 'Pattern', target: 'BRS3–FM3–PM7', url: mixedPm,
-    status: '4/8 · Pattern context', contribution: 'Some circulating immune markers changed in a mixed fermented-food trial. The trial did not isolate kimchi.'},
-  {brs: '5', heading: 'Gut–brain regulation', context: 'Fresh and fermented versions of the same vegetable dish can differ in their effects on stool microbial profiles.',
+    status: '4/8 · Pattern context', contribution: 'In a mixed fermented-food trial, the primary cytokine outcome was null. Selected exploratory immune markers changed. The trial did not isolate kimchi.'},
+  {brs: '5', heading: 'Gut–brain regulation', preview: 'Whole-kimchi microbial ecology', context: 'Fresh and fermented versions of the same vegetable dish can differ in their effects on stool microbial profiles.',
     id: 'whole-ecology', title: 'Fresh vs fermented kimchi', kind: 'Food', target: 'BRS5–FM2–PM4 candidate', url: ecologyPm,
     status: 'SEC pending · Candidate', contribution: 'A small human trial found different stool microbial profiles after the two preparations. Effects on microbial function and gut health remain unresolved.'},
-  {brs: '6', heading: 'Adaptive energy regulation', context: 'Short feeding studies have measured blood glucose responses to whole kimchi.',
+  {brs: '6', heading: 'Adaptive energy regulation', preview: 'Whole-kimchi fasting glucose', context: 'Short feeding studies have measured blood glucose responses to whole kimchi.',
     id: 'fasting-dose', title: 'Whole fermented kimchi', kind: 'Food', target: 'PM unresolved', url: null,
     status: '4/8 provisional · Fasting glucose', contribution: 'After seven days, fasting glucose fell by 3.3 mg/dL more in the higher-intake group. The mechanism behind the difference remains unresolved.'},
 ] as const;
@@ -39,24 +39,78 @@ export function useKimchiFoodPreview() {
 export function useKimchiFoodToc() {
   const {toc} = useDoc();
   if (!useKimchiFoodPreview()) return toc;
-  const legacy = new Set(['overview', 'food-context', 'synergies', 'preparation']);
+  const legacy = new Set(['overview', 'food-context', 'synergies', 'preparation', 'references', 'substances', 'recipes']);
   return [
     {id: 'serving-and-preparation', value: 'Serving and preparation', level: 2},
-    {id: 'biological-exploration', value: 'Biological exploration', level: 2},
+    {id: 'biological-exploration', value: 'Biological contributions', level: 2},
+    {id: 'recipes', value: 'Recipes', level: 2},
+    {id: 'nutritional-composition', value: 'Nutritional composition', level: 2},
     ...toc.filter(item => !legacy.has(item.id)),
   ];
 }
 
+function revealFoodAnchor(hash: string) {
+  const target = document.getElementById(hash.slice(1));
+  if (!target) return;
+  let changed = false;
+  for (let parent: HTMLElement | null = target; parent; parent = parent.parentElement) {
+    if (parent instanceof HTMLDetailsElement && !parent.open && parent.dataset.foodDisclosure !== undefined) {
+      parent.open = true;
+      changed = true;
+    }
+  }
+  if (changed) requestAnimationFrame(() => target.scrollIntoView());
+}
+
 export function KimchiIntro() {
   const [expanded, setExpanded] = useState(false);
-  return <div className="kimchi-food-intro">
-    <p>Kimchi is a Korean side dish made by fermenting vegetables such as cabbage or radish. It brings acidity, crunch and often chilli heat to a meal. As the vegetables ferment, microbes turn some of their sugars into acids, changing both the flavour and the composition of the food.</p>
+
+  useEffect(() => {
+    const followHash = () => revealFoodAnchor(window.location.hash);
+    const followLink = (event: MouseEvent) => {
+      const link = event.target instanceof Element ? event.target.closest('a[href^="#"]') : null;
+      if (link instanceof HTMLAnchorElement) revealFoodAnchor(link.hash);
+    };
+    followHash();
+    window.addEventListener('hashchange', followHash);
+    document.addEventListener('click', followLink, true);
+    return () => {
+      window.removeEventListener('hashchange', followHash);
+      document.removeEventListener('click', followLink, true);
+    };
+  }, []);
+
+  return <div className="kimchi-food-intro" id="scientific-summary" tabIndex={-1}>
+    <p>Fermentation gives this Korean vegetable dish its tang and changes the microbes and organic acids it contains. In a small human study, people who ate fresh kimchi had different stool microbial profiles from those who ate fermented kimchi. Preparation can change how the same food interacts with the gut.</p>
+    <p id="kimchi-intro-context" data-expanded={expanded}>A separate short trial found a modest fasting-glucose difference between two amounts of whole kimchi. Kimchi also belongs to a wider fermented-food pattern studied for immune regulation. The mixed-diet study tested several foods together, so kimchi’s individual contribution remains uncertain.</p>
+    <nav className="kimchi-hero-links" aria-label="Explore this food">
+      <a href="#scientific-summary">Scientific Summary</a>
+      <a href="#biological-exploration">Explore the Science</a>
+      <a href="#recipes">Recipes</a>
+    </nav>
     <button className="kimchi-intro-toggle" type="button" aria-expanded={expanded}
       aria-controls="kimchi-intro-context" onClick={() => setExpanded(current => !current)}>
       {expanded ? 'Read less' : 'Read more'}
     </button>
-    <p id="kimchi-intro-context" data-expanded={expanded}>Fermentation changes what you eat and may also change how your gut microbes respond. A small human study found that fresh and fermented kimchi produced different stool microbial profiles. What those changes mean for health is still unclear. As part of a varied diet, kimchi offers another way to eat vegetables and explore fermented foods, with salt content and individual tolerance guiding how much you serve.</p>
   </div>;
+}
+
+export function FoodPreviewDisclosure({id, title, preview, children}: {
+  id: string;
+  title: string;
+  preview?: React.ReactNode;
+  children: React.ReactNode;
+}) {
+  if (!useKimchiFoodPreview()) return <>{children}</>;
+
+  return <details className="kimchi-page-disclosure" id={id} data-food-disclosure="">
+    <summary><span className="kimchi-section-title">{title}</span>{typeof preview === 'string' ? <span>{preview}</span> : preview}</summary>
+    <div className="kimchi-disclosure-panel">{children}</div>
+  </details>;
+}
+
+export function KimchiLegacyReferences({children}: {children: React.ReactNode}) {
+  return useKimchiFoodPreview() ? null : <>{children}</>;
 }
 
 function ScientificSection({section}: {section: typeof sections[number]}) {
@@ -92,8 +146,7 @@ function ScientificSection({section}: {section: typeof sections[number]}) {
         <div className="kimchi-contribution" role="cell">{section.contribution}</div>
         <div className="kimchi-status" role="cell">{section.status}</div>
         <div className="kimchi-evidence" role="cell">
-          {row.refs.slice(0, 1).map(ref => <a key={ref} href={'#ref-' + ref}
-            onClick={() => document.querySelector('.kimchi-study-references')?.setAttribute('open', '')}>Study [{ref}]</a>)}
+          {row.refs.slice(0, 1).map(ref => <a key={ref} href={'#ref-' + ref}>Study [{ref}]</a>)}
         </div>
       </div>
       <div className="kimchi-science-detail" id={section.id + '-detail'} hidden={!open}>
@@ -117,14 +170,18 @@ export default function KimchiFoodPreview({children}: {children: React.ReactNode
   return <div className="kimchi-food-preview">
     <section className="kimchi-practical">
       <h2 id="serving-and-preparation">Serving and preparation</h2>
-      <p>Try about 30 g as a side with a meal if you enjoy it and tolerate it. That is a culinary portion. Studies have yet to establish an effective serving or frequency. A 30 g portion contains about 149 mg of sodium in the <a href="https://fdc.nal.usda.gov/food-details/170392/nutrients">USDA reference record</a>. Compare labels and follow the product’s storage instructions. Serve chilled for crunch or add it to a cooked dish for acidity. Heating and pasteurisation affect the viability of the microbes. For composition, see the nutrition table, including total <a href="/docs/substances/nutrients/micronutrients/vitamins/vitamin-b9">folate (vitamin B9)</a>.</p>
+      <p>Try about 30 g as a side if tolerated. Studies have yet to establish an effective serving or frequency. This portion contains about 149 mg of sodium in the <a href="https://fdc.nal.usda.gov/food-details/170392/nutrients">USDA reference record</a>. Compare labels and follow storage instructions. Serve chilled for crunch or add to cooked dishes for acidity. Heat affects microbial viability.</p>
     </section>
-    <h2 id="biological-exploration">Biological exploration</h2>
+    <FoodPreviewDisclosure id="biological-exploration" title="Biological contributions" preview={
+      <span className="kimchi-brs-preview">{sections.map(section =>
+        <span key={section.brs} data-brs={section.brs}><strong>BRS{section.brs}</strong> {section.preview}</span>)}</span>
+    }>
     {sections.map(section => <ScientificSection key={section.id} section={section} />)}
-    <details className="kimchi-study-references">
+    <details className="kimchi-study-references" data-food-disclosure="">
       <summary>Study references</summary>
       <ul>{Object.entries(sources).map(([number, [label, url]]) =>
         <li id={'ref-' + number} key={number}><a href={url}>[{number}] {label}</a></li>)}</ul>
     </details>
+    </FoodPreviewDisclosure>
   </div>;
 }

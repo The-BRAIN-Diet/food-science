@@ -99,3 +99,16 @@ The Lee post-hoc substudy contains 13 paired participants, with 4 placebo, 5 spo
 Run locally from this checkout with **BRAIN_KIMCHI_PREVIEW=1 npm exec docusaurus -- start --host 127.0.0.1 --port 4217** and open **/docs/foods/kimchi/**. The opt-in is restricted to development mode. General food-template adoption would require separate review of the rendered presentation and of how classified proposition data would enter the existing generation and evidence pipelines.
 
 Presentation scope approved for DEV-009 is the Kimchi route in an isolated localhost preview. The normal food presentation remains the default. No Stage 2A/2B or canonical PM template changes are needed because the experiment does not amend scientific qualification or the canonical six-atom contract.
+
+## Owner review refinements
+
+The revived hero follows the original standalone pilot's editorial grouping, soft surface, prominent title and understated text links. The original science synthesis informs both paragraphs. Scientific Summary anchors to the existing introduction, Explore the Science opens the BRS matrix, and Recipes links to the existing section. The 390 px lead and all three links are visible within the first 900 px in the test browser. The continuation is available through Read more. The compact science header distinguishes BRS3 mixed-pattern evidence, BRS5 whole-kimchi microbial ecology and BRS6 whole-kimchi fasting glucose. The BRS3 row now reports the null primary cytokine outcome and exploratory marker changes explicitly.
+
+The matrix and nutrient tables start collapsed independently. Substance navigation sits with the existing composition content to avoid adding another top-level panel. The existing Advanced Nutrition tab still renders its canonical panel. Native section, study and row links were tested alongside independent keyboard disclosure. The original introductory claims and indirect legacy references are kept outside the opt-in preview. The food description metadata now reflects the reviewed evidence scope.
+
+| Viewport width | Total page height at 9bb9347c | Collapsed refined page height | Distance from page top to the science heading or preview |
+|---|---:|---:|---:|
+| Desktop, 1440 px | 3,415 px | 1,677 px | 937 → 945 px |
+| Mobile, 390 px | 4,777 px | 2,048 px | 1,275 → 1,216 px |
+
+The refined initial page is about 51% shorter on desktop and 57% shorter on mobile. Desktop science starts at essentially the same position. Mobile reaches the science preview about 59 px sooner. Measurements are rendered scroll heights with the science and nutritional composition closed in the refined view. Desktop dark and light and the mobile first screen were reviewed in the browser. The existing prototype remains the only food route with this opt-in.

@@ -81,3 +81,52 @@
   scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
 .kimchi-food-hero .food-page-hero {object-fit: contain; background: var(--ifm-background-surface-color)}
+
+.kimchi-food-hero {
+  background: color-mix(in srgb, var(--ifm-font-color-base) 5%, var(--ifm-background-color));
+  border-radius: 1rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.kimchi-food-hero .food-page-hero {background: transparent}
+.kimchi-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .9rem;
+  margin-top: .65rem;
+  font-size: .9rem;
+}
+.kimchi-hero-links a {text-decoration: underline; text-underline-offset: .15em}
+.kimchi-page-disclosure {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: .6rem;
+  margin: 0 0 1rem;
+}
+.kimchi-page-disclosure > summary {
+  background: var(--ifm-background-surface-color);
+  border-radius: inherit;
+  cursor: pointer;
+  padding: .65rem .85rem;
+}
+.kimchi-section-title {font-size: 1.15rem; font-weight: 700}
+.kimchi-page-disclosure > summary > .kimchi-section-title + span {
+  display: block;
+  margin: .25rem 0 0 1.15rem;
+  font-size: .84rem;
+}
+.kimchi-page-disclosure > summary > .kimchi-brs-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .95rem;
+}
+.kimchi-brs-preview strong {color: var(--ifm-link-color)}
+.kimchi-disclosure-panel {padding: .75rem .85rem 0}
+:is(#scientific-summary, .kimchi-page-disclosure) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem);
+}
+@media (max-width: 996px) {
+  .kimchi-food-hero .food-page-hero {max-height: 11rem}
+  .kimchi-hero-links a {min-height: 36px; display: inline-flex; align-items: center}
+}
+@media (max-width: 430px) {
+  .kimchi-hero-links {font-size: .82rem; column-gap: .6rem}
+}

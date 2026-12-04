@@ -2,7 +2,7 @@
 id: kimchi
 title: Kimchi
 sidebar_label: Kimchi
-description: 'Fermented vegetables providing probiotics, GABA, and postbiotic compounds'
+description: 'Korean fermented vegetables, with research on microbial profiles, food preparation and short-term metabolic responses.'
 tags:
   - Food
   - Kimchi
@@ -76,7 +76,7 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
-import KimchiFoodPreview from '@site/src/components/KimchiFoodPreview';
+import KimchiFoodPreview, {FoodPreviewDisclosure, KimchiLegacyReferences} from '@site/src/components/KimchiFoodPreview';
 
 <KimchiFoodPreview>
 
@@ -103,14 +103,22 @@ Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kef
 
 <FoodRecipes tag="Kimchi" />
 
+<FoodPreviewDisclosure id="nutritional-composition" title="Nutritional composition" preview="Nutrient tables and constituent substances">
+
 <NutritionTable details={frontMatter} />
 
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} />
 
+</FoodPreviewDisclosure>
+
+<KimchiLegacyReferences>
+
 ## References
 
 [1] Kimchi and lacto-fermented vegetables deliver live lactic acid bacteria and organic acids. Jakobi et al. 2024. [The gut-microbiome in adult Attention-deficit/hyperactivity disorder - A Meta-analysis](/docs/papers/BRAIN-Diet-References#jakobi_gut-microbiome_2024)
 
 [2] Fermented vegetables contribute postbiotic metabolites relevant to gut–brain axis modulation. Antony et al. 2023. [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023)
+
+</KimchiLegacyReferences>
