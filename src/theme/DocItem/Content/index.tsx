@@ -1,3 +1,4 @@
+import {KimchiIntro, useKimchiFoodPreview} from '@site/src/components/KimchiFoodPreview';
 import FoodDietaryRelationships from '@site/src/components/FoodDietaryRelationships';
 import AminoAcidComposition from '@site/src/components/AminoAcidComposition';
 import React, {useLayoutEffect, useRef, type ReactNode} from "react"
@@ -75,6 +76,7 @@ export default function DocItemContent({children}: Props): ReactNode {
     else wrapper.removeAttribute("data-brs")
     return () => wrapper.removeAttribute("data-brs")
   }, [brsAccent])
+  const kimchiPreview = useKimchiFoodPreview()
   const pmId =
     typeof (frontMatter as {pm_id?: unknown})?.pm_id === "string"
       ? String((frontMatter as {pm_id: string}).pm_id)
@@ -170,17 +172,13 @@ export default function DocItemContent({children}: Props): ReactNode {
           }
         : null
 
-  return (
-    <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
-      <AdvancedNutritionProvider>
-      <DocUtilityBar>
-        {syntheticTitle && (
-          <header>
-            <Heading as="h1">{syntheticTitle}</Heading>
-          </header>
-        )}
+  const docTitle = syntheticTitle && (
+    <header>
+      <Heading as="h1">{syntheticTitle}</Heading>
+    </header>
+  )
 
-      {(isFoodDoc || (isSubstanceDoc && !ionNotation)) && resolvedMainImage && (
+  const docHeroImage = (isFoodDoc || (isSubstanceDoc && !ionNotation)) && resolvedMainImage && (
         <div className="food-page-hero-wrap">
           <img
             src={resolvedMainImage}
@@ -215,7 +213,18 @@ export default function DocItemContent({children}: Props): ReactNode {
             </p>
           )}
         </div>
-      )}
+  )
+
+  return (
+    <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
+      <AdvancedNutritionProvider>
+      <DocUtilityBar>
+        {kimchiPreview ? (
+          <div className="kimchi-food-hero">
+            {docTitle}
+            <KimchiIntro photo={docHeroImage} />
+          </div>
+        ) : <>{docTitle}{docHeroImage}</>}
 
       {isSubstanceDoc && ionNotation && (
         <p className="ion-notation-wrap" aria-label={`${metadata.title} ionic form`}>

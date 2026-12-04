@@ -2,10 +2,14 @@
 id: kimchi
 title: Kimchi
 sidebar_label: Kimchi
-description: 'Fermented vegetables providing probiotics, GABA, and postbiotic compounds'
+description: 'Korean fermented vegetables, with research on microbial profiles, food preparation and short-term metabolic responses.'
 tags:
   - Food
   - Kimchi
+  - Iron
+  - Vitamin B2
+  - Vitamin B6
+  - Vitamin B9
   - Vegan
   - Vegetarian
 list_image: /img/foods/kimchi/kimchi_thumb.webp
@@ -76,6 +80,10 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
+import KimchiFoodPreview, {FoodPreviewDisclosure, KimchiBiologicalContributions, KimchiLegacyContent} from '@site/src/components/KimchiFoodPreview';
+
+<KimchiFoodPreview>
+
 ## Overview
 
 Kimchi is a Korean fermented vegetable dish that provides live probiotics, GABA, and postbiotic compounds supporting gut-brain axis communication and neurotransmitter balance.
@@ -93,18 +101,38 @@ Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kef
 - Consume unpasteurized for live probiotics
 - Regular but not excessive intake
 
+</KimchiFoodPreview>
+
 ## Recipes
 
 <FoodRecipes tag="Kimchi" />
 
+<KimchiBiologicalContributions />
+
+<FoodPreviewDisclosure id="nutritional-composition" title="Nutritional composition" preview="Nutrient amounts and reference intakes">
+
 <NutritionTable details={frontMatter} />
+
+</FoodPreviewDisclosure>
+
+<KimchiLegacyContent>
 
 ## Substances
 
+</KimchiLegacyContent>
+
+<FoodPreviewDisclosure id="substances" title="Substances" preview="Explore the constituents of kimchi">
+
 <FoodSubstancesFromTable details={frontMatter} />
+
+</FoodPreviewDisclosure>
+
+<KimchiLegacyContent>
 
 ## References
 
 [1] Kimchi and lacto-fermented vegetables deliver live lactic acid bacteria and organic acids. Jakobi et al. 2024. [The gut-microbiome in adult Attention-deficit/hyperactivity disorder - A Meta-analysis](/docs/papers/BRAIN-Diet-References#jakobi_gut-microbiome_2024)
 
 [2] Fermented vegetables contribute postbiotic metabolites relevant to gut–brain axis modulation. Antony et al. 2023. [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023)
+
+</KimchiLegacyContent>

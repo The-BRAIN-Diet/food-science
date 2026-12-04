@@ -1,0 +1,24 @@
+.brs-dietary-lever-trigger {
+  appearance: none;
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  font: inherit;
+  color: var(--ifm-link-color);
+  text-align: left;
+  vertical-align: top;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 0.15em;
+  cursor: pointer;
+}
+
+.brs-dietary-lever-trigger:hover,
+.brs-dietary-lever-trigger:focus-visible {
+  text-decoration-style: solid;
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
