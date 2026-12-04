@@ -368,6 +368,7 @@ Human research with wild blueberry powder points to an effect on **endothelial f
     target: 'BRS1',
     contribution: 'Immediate verbal recall and corrected task-switching accuracy favoured blueberries. Delayed recall favoured placebo.',
     status: 'Contextual food-level evidence · Mixed results',
+    evidence: <><a href="#food-source-6">[6]</a>{' '}<a href="#food-source-10">[10]</a></>,
   }, {
     id: 'blueberries-phenolic-exposure',
     brs: '5',
@@ -378,7 +379,8 @@ Human research with wild blueberry powder points to an effect on **endothelial f
     title: 'Wild blueberry powder and phenolic metabolites',
     target: 'BRS5',
     contribution: 'Urinary phenolic metabolite excretion increased. Total fasting plasma phenolic metabolites showed no detectable difference.',
-    status: '4/8 proposed · Urinary excretion only',
+    status: 'Contextual food-level evidence · 4/8 proposed (urinary excretion only)',
+    reference: 6,
   }, {
     id: 'blueberries-insulin-sensitivity',
     brs: '6',
@@ -391,6 +393,7 @@ Human research with wild blueberry powder points to an effect on **endothelial f
     url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1',
     contribution: 'In adults with obesity and insulin resistance, the tested six-week protocol improved measured insulin sensitivity. A separate trial in a different population found no improvement.',
     status: '4/8 provisional · Admitted tested protocol',
+    evidence: <><a href="#food-source-3">[3]</a>{' '}<a href="#food-source-4">[4]</a></>,
   }]}
 />
 
