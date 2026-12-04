@@ -103,10 +103,24 @@ Order matches `dark-chocolate.md` — context before data, recipes before the nu
 | 5 | Nutrition | `<NutritionTable details={frontMatter} />` | When nutrition layer present |
 | 6 | Substances | `## Substances` + `<FoodSubstancesFromTable />` | When nutrition layer present |
 
+| 7 | References | `## References` | Yes (canonical) |
+
+### Integrated food-page rollout
+
+The integrated layout applies initially to Kimchi, Eggs and Blueberries. Existing pages retain the order above until migrated. Opt in with `food_page_layout: integrated` and use the shared food presentation components.
+
+1. **Overview** uses the food title, approved introduction and existing hero photo in one rounded container. On mobile, place the photo after the first paragraph. Offer links to Recipes, Substances and supported biological content. Keep the hero introduction accessible and free of inline citations and BRS identifiers. Preserve traceability in the supporting sections and numbered references.
+2. **Serving Suggestion** is optional. Give a practical portion and useful advice on serving, preparation or pairing where supported. Put observed nutrient totals, experimental doses and unresolved efficacy in their own sections.
+3. **Other Nutritional Highlights** and **Food Context** retain their existing editorial responsibilities.
+4. **Recipes** uses the existing generated associations. Place **Substances** directly below it with a separate, collapsed count link. Use intentionally selected, composition-backed cards.
+5. **Biological contributions** starts collapsed. Use existing dietary relationship projections and, where supported, a five-column matrix with PM target, Pattern / Food / Substance, biological contribution, SEC / status and evidence. Keep whole-food observations, pattern context, substance provision, candidates and admitted propositions distinct. Link to canonical science and exact assessments. Editorial tags never establish physiological relationships. Identify provisional experimental evidence explicitly.
+6. **Nutritional composition** starts collapsed and uses the existing composition and Advanced Nutrition architecture. Finish authored content with numbered **References** linked to the canonical bibliography.
+
+Introductory length and editorial depth follow the strength and relevance of evidence. A food can use the layout without an evidence matrix or a serving suggestion. Keep the existing identity, composition, citation, scientific admission and ranked-publication contracts.
+
 **Contained Substances** are canonical `contains` records: the food contains the substance, with quantity, basis, preparation and source when measured.
 
 **Related Substances** are generated beneath that list. A verified contained substance must match one registered relationship in `src/data/relatedSubstanceRelationships.mjs`. The food does not then contain the related substance. Show the related name, the intermediate, the relationship type, and the intermediate amount when a verified composition record has one. Do not put the related substance in the nutrient table, do not copy the relationship onto each food page, and do not infer it from prose, tags, or a shared study.
-| 7 | References | `## References` | Yes (canonical) |
 
 The canonical Highlights heading is **Other Nutritional Highlights**. The superseded headings `Key Nutritional Highlights` and `Nutritional Highlights` must not be used as the canonical heading. Existing food pages may still carry a superseded heading until that letter is rewritten; that is a migration state, not a second section.
 

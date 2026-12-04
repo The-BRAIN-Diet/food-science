@@ -1,6 +1,7 @@
 ---
 id: eggs
 title: Eggs
+food_page_layout: integrated
 sidebar_label: Eggs
 description: 'Complete protein with choline, B vitamins, and phospholipids'
 tags:
@@ -337,13 +338,20 @@ nutrition_supplementary_sources:
     source_data_points: 0
 
 ---
+import {FoodOverview, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+<FoodOverview hasScience>
 
-Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. The yolk concentrates **lutein** and **zeaxanthin** [5]. The 503 µg per 100 g on this page is USDA lutein plus zeaxanthin, not a zeaxanthin amount. Pasture-raised eggs can provide more vitamin E and omega-3s. Eggs support neurotransmitter synthesis and membrane health.
+Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. The yolk concentrates **lutein** and **zeaxanthin**. Pasture-raised eggs can provide more vitamin E and omega-3s. Eggs support neurotransmitter synthesis and membrane health.
 
 **Protein profile:** Complete essential amino acid profile.
+
+</FoodOverview>
+
+## Other Nutritional Highlights
+
+- The USDA value of 503 µg per 100 g combines lutein and zeaxanthin. Reference [[5]](#food-source-5) reports separate measurements from Perry et al.
 
 ## Advanced Nutrition
 
@@ -357,7 +365,7 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 ### Synergies
 
-- Pair cooked eggs with carotenoid-rich vegetables such as [spinach](/docs/foods/spinach), tomatoes and carrots; yolk phospholipids help absorb the vegetables’ carotenoids [4].
+- Pair cooked eggs with carotenoid-rich vegetables such as [spinach](/docs/foods/spinach), tomatoes and carrots; yolk phospholipids help absorb the vegetables’ carotenoids [[4]](#food-source-4).
 
 ### Sourcing
 
@@ -365,9 +373,9 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 ### Preparation
 
-- **Cook eggs for protein utilization.** True ileal digestion and amino-acid absorption of egg protein is about **51% when raw and about 91% when cooked** — cooking markedly improves how much of the protein is available [1]. Routine raw eggs also carry a salmonella risk.
-- After resistance exercise, boiled eggs raised peak essential amino-acid concentrations more than raw eggs (~30 g protein from five eggs), but myofibrillar protein synthesis rates did not differ between groups [2].
-- **Yolk xanthophylls and cooking.** Boiling, frying and microwaving reduce total yolk lutein and zeaxanthin by about **6–18%**, with the largest loss in all-E-lutein after boiling (~22.5%). Most xanthophylls remain after ordinary cooking; very high-heat or prolonged frying should be weighed against AGE formation and fat oxidation [3].
+- **Cook eggs for protein utilization.** True ileal digestion and amino-acid absorption of egg protein is about **51% when raw and about 91% when cooked** — cooking markedly improves how much of the protein is available [[1]](#food-source-1). Routine raw eggs also carry a salmonella risk.
+- After resistance exercise, boiled eggs raised peak essential amino-acid concentrations more than raw eggs (~30 g protein from five eggs), but myofibrillar protein synthesis rates did not differ between groups [[2]](#food-source-2).
+- **Yolk xanthophylls and cooking.** Boiling, frying and microwaving reduce total yolk lutein and zeaxanthin by about **6–18%**, with the largest loss in all-E-lutein after boiling (~22.5%). Most xanthophylls remain after ordinary cooking; very high-heat or prolonged frying should be weighed against AGE formation and fat oxidation [[3]](#food-source-3).
 
 ### Essential Amino Acid Profile
 
@@ -377,20 +385,34 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodRecipes tag="Eggs" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions foodId={frontMatter.id} />
+
+<FoodNutrition>
+  <NutritionTable details={frontMatter} />
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Evenepoel et al. (1998). [Digestibility of cooked and raw egg protein in humans as assessed by stable isotope techniques](/docs/papers/BRAIN-Diet-References#evenepoel_digestibility_1998). Cooked egg protein showed ~91% true ileal digestion and amino-acid absorption versus ~51% for raw egg protein.
+
+<span id="food-source-2" />
 
 [2] Fuchs et al. (2022). [Raw vs boiled eggs after resistance exercise](/docs/papers/BRAIN-Diet-References#fuchs_raw_eggs_2022). Post-exercise trial (~30 g protein from five eggs): boiled eggs raised peak essential amino-acid concentrations more than raw eggs; myofibrillar protein synthesis rates did not differ.
 
+<span id="food-source-3" />
+
 [3] Nimalaratne et al. (2012). [Domestic cooking methods and egg yolk xanthophylls](/docs/papers/BRAIN-Diet-References#nimalaratne_cooking_2012). Boiling, frying and microwaving reduced total yolk xanthophylls by 6–18%, with higher Z-isomer content after cooking and the largest all-E-lutein loss after boiling.
 
+<span id="food-source-4" />
+
 [4] Kim et al. (2015). [Effects of egg consumption on carotenoid absorption from co-consumed, raw vegetables](/docs/papers/BRAIN-Diet-References#kim_egg_carotenoid_2015). Randomized crossover in 16 healthy young men: the same raw salad (100 g tomatoes, 62 g carrots, 70 g baby spinach, 25 g romaine, 5 g Chinese wolfberry; all with 3 g canola oil) plus 150 g scrambled whole eggs (~3 eggs) increased TRL carotenoid AUC versus no egg — lutein and zeaxanthin 4- to 5-fold; α-carotene, β-carotene and lycopene 3- to 8-fold. The ~1.5-egg meal did not significantly raise total carotenoid AUC versus control. The authors cite yolk phospholipids as well as total yolk lipid as promoters of intestinal micellarization; the trial did not isolate phospholipids from triglycerides, and arugula was not tested.
+
+<span id="food-source-5" />
 
 [5] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 279 µg trans-zeaxanthin and 288 µg trans-lutein per 100 g in the raw whole egg measured by Perry et al. (2009).

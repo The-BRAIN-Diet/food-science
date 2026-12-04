@@ -188,3 +188,7 @@ After the closing `---` and any MDX import:
 4. **Recipes** – `<FoodRecipes tag="…" />`
 5. **Substances** – `<FoodSubstancesFromTable details={frontMatter} />`
 6. Preparation Notes, Sourcing (if needed), Biological Target Matrix, References.
+
+## Integrated food-page rollout
+
+The optional `food_page_layout: integrated` field selects the approved presentation for migrated foods. Omission retains the current renderer. The field has no composition, ontology, eligibility or ranking semantics. For migrated pages, use the [integrated section order](food-page-schema.md#integrated-food-page-rollout).

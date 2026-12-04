@@ -625,3 +625,7 @@ Food pages list references as markdown links to the global bibliography: `/docs/
 - Letter-audit editorial records: `system/food-page-letter-audit-schema.md`
 - Reference intakes: `system/nutrient-reference-values.md`
 - Recipe and food page structure: docs recipe and food cursor rules.
+
+## Integrated food-page rollout
+
+The integrated layout is a presentation choice. It does not create food–substance, food–PM or pattern edges. Pilot scope and section order are set in the [canonical food-page schema](food-page-schema.md#integrated-food-page-rollout).

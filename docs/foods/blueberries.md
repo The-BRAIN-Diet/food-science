@@ -1,6 +1,7 @@
 ---
 id: blueberries
 title: Blueberries
+food_page_layout: integrated
 sidebar_label: Blueberries
 description: 'Berries providing anthocyanins, vitamin C and fibre'
 tags:
@@ -321,11 +322,19 @@ legacy_list_image: /img/foods/blueberries/blueberries_thumb.webp
 legacy_main_image: /img/foods/blueberries/blueberries_medium.webp
 substance_review_candidates: []
 ---
-## Overview
+import {FoodOverview, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 
-Blueberries provide **anthocyanins** built from cyanidin, delphinidin, malvidin, peonidin and petunidin glycosides, together with **vitamin C** and fibre [1]. Human blueberry studies have examined cognitive performance with age [2].
+<FoodOverview hasScience>
+
+Blueberries provide **anthocyanins** built from cyanidin, delphinidin, malvidin, peonidin and petunidin glycosides, together with **vitamin C** and fibre. Human blueberry studies have examined cognitive performance with age.
 
 Within a BRAIN-aligned pattern they are an everyday berry, not a stand-alone intervention. Fresh or frozen whole fruit keeps fibre that juice does not.
+
+</FoodOverview>
+
+## Other Nutritional Highlights
+
+- Measured anthocyanin profiles varied by cultivar [[1]](#food-source-1). Human cognition studies varied by design and outcome [[2]](#food-source-2).
 
 ## Food Context
 
@@ -337,14 +346,22 @@ Within a BRAIN-aligned pattern they are an everyday berry, not a stand-alone int
 
 <FoodRecipes tag="Blueberries" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions foodId={frontMatter.id} />
+
+<FoodNutrition>
+  <NutritionTable details={frontMatter} />
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Lee et al. (2016). [Compositions and Contents Anthocyanins in Blueberry (Vaccinium corymbosum L.) Varieties](/docs/papers/BRAIN-Diet-References#lee_blueberry_anthocyanins_2016). HPLC–MS analysis identified glycosides of cyanidin, delphinidin, malvidin, peonidin and petunidin in highbush blueberries, with marked cultivar variation.
+
+<span id="food-source-2" />
 
 [2] Hein et al. (2019). [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019). Systematic review of blueberry interventions and cognitive performance in aging; findings varied by study design and outcome.
