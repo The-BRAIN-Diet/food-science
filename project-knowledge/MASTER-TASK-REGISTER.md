@@ -623,3 +623,9 @@ Standard production build passed with the publication guard active. All 178 mani
 ### DEV-007 — Beef liver Advanced Nutrition anchors
 
 Owner approved fixing both beef liver anchors without changing nutrition content. Push to PR #265, merge only after the updated checks pass, and verify PM1 and both liver links on production.
+
+### DEV-008 — Remove BRS6–FM1–PM1 Scientific Lesson
+
+Owner requested removal for now. Keep the Eelderink SOP and scientific evidence.
+
+Lesson removed locally. Scoped MDX and SEC validation passed. Publication pending.
