@@ -6,6 +6,10 @@ description: 'Korean fermented vegetables, with research on microbial profiles, 
 tags:
   - Food
   - Kimchi
+  - Iron
+  - Vitamin B2
+  - Vitamin B6
+  - Vitamin B9
   - Vegan
   - Vegetarian
 list_image: /img/foods/kimchi/kimchi_thumb.webp
@@ -76,7 +80,7 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
-import KimchiFoodPreview, {FoodPreviewDisclosure, KimchiLegacyReferences} from '@site/src/components/KimchiFoodPreview';
+import KimchiFoodPreview, {FoodPreviewDisclosure, KimchiBiologicalContributions, KimchiLegacyContent} from '@site/src/components/KimchiFoodPreview';
 
 <KimchiFoodPreview>
 
@@ -103,17 +107,27 @@ Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kef
 
 <FoodRecipes tag="Kimchi" />
 
-<FoodPreviewDisclosure id="nutritional-composition" title="Nutritional composition" preview="Nutrient tables and constituent substances">
+<KimchiBiologicalContributions />
+
+<FoodPreviewDisclosure id="nutritional-composition" title="Nutritional composition" preview="Nutrient amounts and reference intakes">
 
 <NutritionTable details={frontMatter} />
 
+</FoodPreviewDisclosure>
+
+<KimchiLegacyContent>
+
 ## Substances
+
+</KimchiLegacyContent>
+
+<FoodPreviewDisclosure id="substances" title="Substances" preview="Explore the constituents of kimchi">
 
 <FoodSubstancesFromTable details={frontMatter} />
 
 </FoodPreviewDisclosure>
 
-<KimchiLegacyReferences>
+<KimchiLegacyContent>
 
 ## References
 
@@ -121,4 +135,4 @@ Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kef
 
 [2] Fermented vegetables contribute postbiotic metabolites relevant to gut–brain axis modulation. Antony et al. 2023. [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023)
 
-</KimchiLegacyReferences>
+</KimchiLegacyContent>

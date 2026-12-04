@@ -172,14 +172,13 @@ export default function DocItemContent({children}: Props): ReactNode {
           }
         : null
 
-  const foodHeader = (<>
-        {syntheticTitle && (
-          <header>
-            <Heading as="h1">{syntheticTitle}</Heading>
-          </header>
-        )}
+  const docTitle = syntheticTitle && (
+    <header>
+      <Heading as="h1">{syntheticTitle}</Heading>
+    </header>
+  )
 
-      {(isFoodDoc || (isSubstanceDoc && !ionNotation)) && resolvedMainImage && (
+  const docHeroImage = (isFoodDoc || (isSubstanceDoc && !ionNotation)) && resolvedMainImage && (
         <div className="food-page-hero-wrap">
           <img
             src={resolvedMainImage}
@@ -214,8 +213,7 @@ export default function DocItemContent({children}: Props): ReactNode {
             </p>
           )}
         </div>
-      )}
-  </>)
+  )
 
   return (
     <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
@@ -223,10 +221,10 @@ export default function DocItemContent({children}: Props): ReactNode {
       <DocUtilityBar>
         {kimchiPreview ? (
           <div className="kimchi-food-hero">
-            {foodHeader}
-            <KimchiIntro />
+            {docTitle}
+            <KimchiIntro photo={docHeroImage} />
           </div>
-        ) : foodHeader}
+        ) : <>{docTitle}{docHeroImage}</>}
 
       {isSubstanceDoc && ionNotation && (
         <p className="ion-notation-wrap" aria-label={`${metadata.title} ionic form`}>
