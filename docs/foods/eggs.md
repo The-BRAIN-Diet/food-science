@@ -344,15 +344,15 @@ import NutritionTable from "@site/src/components/NutritionTable";
 
 <FoodOverview hasScience>
 
-Eggs provide protein that supplies the building blocks the body uses to make and repair tissue. The yolk also supplies **choline**, a nutrient the body uses to build cell membranes and make a chemical messenger that helps nerve cells communicate.
+Egg yolks supply choline, which the body uses to build cell membranes and make acetylcholine, a messenger that nerve cells use to communicate. These are two distinct roles for the same nutrient: one in cell structure and one in signalling.
 
-The yolk contains **lutein** and **zeaxanthin**, yellow pigments called carotenoids. They accumulate in the light-sensitive part of the eye, where they help filter blue light and can act as antioxidants, helping limit damage from reactive molecules.
+Eggs supply other resources that nerve cells depend on. Their protein provides tyrosine, a starting material for making dopamine. Selenium supports enzymes that protect the fats in cell membranes from oxidative damage, while iron helps the machinery inside cells turn energy from food into a form they can use.
 
 </FoodOverview>
 
 ## Other Nutritional Highlights
 
-- The USDA value of 503 µg per 100 g combines lutein and zeaxanthin. Reference [[5]](#food-source-5) reports separate measurements from Perry et al.
+- Egg yolks contain **lutein** and **zeaxanthin**, yellow pigments that accumulate in the light-sensitive part of the eye, help filter blue light and can act as antioxidants. The USDA value of 503 µg per 100 g combines the two; Reference [[5]](#food-source-5) reports separate measurements from Perry et al.
 
 <AdvancedNutrition tabOnly>
 
@@ -376,7 +376,7 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 ### Preparation
 
-- **Cook eggs for protein utilization.** True ileal digestion and amino-acid absorption of egg protein is about **51% when raw and about 91% when cooked** — cooking markedly improves how much of the protein is available [[1]](#food-source-1). Routine raw eggs also carry a salmonella risk.
+- **Cook eggs to improve protein digestion.** Evenepoel et al. measured about **91% digestibility for cooked egg protein versus 51% for raw** by the end of the small intestine in five participants with ileostomies [[1]](#food-source-1). [Food preparation and postprandial amino-acid kinetics](/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation/#pm1-f5) treats this as complementary evidence on digestion. The study did not measure amino-acid delivery to the brain. Routine raw eggs also carry a salmonella risk.
 - After resistance exercise, boiled eggs raised peak essential amino-acid concentrations more than raw eggs (~30 g protein from five eggs), but myofibrillar protein synthesis rates did not differ between groups [[2]](#food-source-2).
 - **Yolk xanthophylls and cooking.** Boiling, frying and microwaving reduce total yolk lutein and zeaxanthin by about **6–18%**, with the largest loss in all-E-lutein after boiling (~22.5%). Most xanthophylls remain after ordinary cooking; very high-heat or prolonged frying should be weighed against AGE formation and fat oxidation [[3]](#food-source-3).
 
