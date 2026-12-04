@@ -368,11 +368,7 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 ### Synergies
 
-- Pair cooked eggs with carotenoid-rich vegetables such as [spinach](/docs/foods/spinach), tomatoes and carrots; yolk phospholipids help absorb the vegetables’ carotenoids [[4]](#food-source-4).
-
-### Sourcing
-
-- Consider pasture-raised for higher omega-3 and vitamin content
+- Pair cooked whole eggs with vegetables such as [spinach](/docs/foods/spinach), tomatoes and carrots. In a controlled study, adding 150 g of scrambled whole eggs to a raw vegetable salad increased the absorption of several carotenoids, pigments supplied by the vegetables [[4]](#food-source-4).
 
 ### Preparation
 
