@@ -6,6 +6,8 @@ New sessions: begin at [project-knowledge/START-HERE.md](project-knowledge/START
 
 Stable orientation, prepared 3 November 2026. This is a navigation aid, not a scientific contract or new approval. Read [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) for dated work status. Where a summary and its source disagree, inspect the authoritative contract and dated approval; report unresolved conflicts rather than inventing a rule.
 
+For the proposed four-level mission, methodology, domain and acceptance model, see the [project instruction hierarchy](system/INDEX.md#project-instruction-hierarchy).
+
 ## Architecture and sources of truth
 
 - Docusaurus site: canonical documents and structured front matter in `docs/`; shared rendering in `src/components/`, `src/lib/`, `src/theme/` and `src/css/`; generators and validators in `scripts/`; governance in `system/`.

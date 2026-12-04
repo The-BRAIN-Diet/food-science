@@ -44,6 +44,10 @@ Letter-audit **editorial** records (role, evidence type, depth): `system/food-pa
 
 ---
 
+## Level 3 — Food-page template and implementation
+
+This contract inherits the [project mission](INDEX.md#level-1--mission-and-objectives) and [research and editorial methodology](INDEX.md#level-2--research-and-editorial-methodology). The rules below define the food domain’s research process, authoring structure and data boundaries.
+
 ## Food-page purpose
 
 A food page explains what is **distinctive** about that food without repeating generic nutrient biology.
@@ -58,6 +62,10 @@ A food may be included because it is:
 **Recipe usefulness is sufficient.** Do not manufacture biological importance. It is acceptable to describe a food neutrally as a meal base, binder, or culinary-support ingredient with limited distinctive nutritional identity.
 
 ---
+
+## Default reading experience
+
+Lead with an accessible Overview and practical interpretation. Use Nutritional Highlights and Food Context to develop the reader’s nutritional understanding. Offer the existing composition and Advanced Nutrition views for quantitative data and technical detail. Use Biological contributions, numbered references and canonical PM links for scientific examination. Preserve access to evidence and its limitations as readers move between levels. Use the same records throughout.
 
 ## Food-page research methodology
 
@@ -118,11 +126,11 @@ Order matches `dark-chocolate.md` — context before data, recipes before the nu
 
 The integrated layout applies initially to Kimchi, Eggs and Blueberries. Existing pages retain the order above until migrated. Opt in with `food_page_layout: integrated` and use the shared food presentation components.
 
-1. **Overview** uses the food title, approved introduction and existing hero photo in one rounded container. On mobile, place the photo after the first paragraph. Offer links to Recipes, Substances and supported biological content. Lead with the food’s strongest supported relevance to brain health through the applicable Biological Regulatory Systems. Explain the connection in plain language and reserve formal BRS identifiers for Biological contributions. Choose the most distinctive supported relationship for the lead. Add a second relationship only if it explains meaningful nutritional complementarity. Put complementary studies, preparation results and numerical details in the section where they inform a decision. Trace claims to their canonical evidence there and preserve the measured endpoint and evidence limits. Place secondary benefits elsewhere, such as Other Nutritional Highlights. Where brain relevance is unestablished, describe what the food provides without implying a brain effect. Keep the hero introduction free of inline citations. On first mention in either paragraph, explain in plain language what any unfamiliar nutrient, compound or biological term is and what it does in the context of the food. Omit technical names that do not help explain the food. Preserve traceability in the supporting sections and numbered references.
+1. **Overview** uses the food title, approved introduction and existing hero photo in one rounded container. On mobile, place the photo after the first paragraph. Offer links to Recipes, Substances and supported biological content. Lead with the food’s strongest supported relevance to brain health through the applicable Biological Regulatory Systems. Explain the connection in plain language and reserve formal BRS identifiers for Biological contributions. Choose the most distinctive supported relationship for the lead. Select distinct, supported contributions in proportion to the food’s nutritional complexity. Broaden the introduction for nutrient-dense foods when doing so explains meaningful differences or complementarity. Put complementary studies, preparation results and numerical details in the section where they inform a decision. Trace claims to their canonical evidence there and preserve the measured endpoint and evidence limits. Place secondary benefits elsewhere, such as Other Nutritional Highlights. Where brain relevance is unestablished, describe what the food provides without implying a brain effect. Keep the hero introduction free of inline citations. On first mention in either paragraph, explain in plain language what any unfamiliar nutrient, compound or biological term is and what it does in the context of the food. Omit technical names that do not help explain the food. Preserve traceability in the supporting sections and numbered references.
 2. **Serving Suggestion** is optional. Give a practical portion and useful advice on serving, preparation or pairing where supported. Put observed nutrient totals, experimental doses and unresolved efficacy in their own sections.
 3. **Other Nutritional Highlights** and **Food Context** retain their existing editorial responsibilities. Use Highlights for food-specific nutritional interpretation. Keep links that solely enumerate framework relationships in Biological contributions.
 4. **Recipes** uses the existing generated associations. Place **Substances** directly below it with a separate, collapsed count link. Use intentionally selected, composition-backed cards.
-5. **Biological contributions** starts collapsed. Use one shared matrix and row disclosure for Pattern, Food and Substance evidence. The columns are **PM target**, **Pattern / Food / Substance**, **Biological contribution**, **SEC / Status** and **Evidence**. Keep authored evidence distinct from generated composition-to-PM relationships. Display the latter as Substance rows in expandable BRS groups with counts, including every qualified relationship. Repeat the column headings under each group. In those rows, identify the underlying PM admission and link to it. In the disclosure, retain the dietary input, supported composition and preparation, sources and limitations. A composition join does not establish a food intervention or receive an SEC score. Link assessed propositions to their canonical assessments where available and identify provisional evidence explicitly. Editorial tags never establish physiological relationships.
+5. **Biological contributions** starts collapsed. Use one shared matrix and row disclosure for Pattern, Food and Substance evidence. The columns are **PM target**, **Pattern / Food / Substance**, **Biological contribution**, **SEC / Status** and **Evidence**. Keep authored evidence distinct from generated composition-to-PM relationships. Prioritise the strongest, most meaningful and distinct relationships in the principal presentation. Combine overlapping explanations where they convey the same nutritional insight. Preserve access to the underlying canonical relationships, for example through expandable BRS groups with counts and links. Display composition-to-PM relationships as Substance rows. Repeat the column headings under each group. In those rows, identify the underlying PM admission and link to it. In the disclosure, retain the dietary input, supported composition and preparation, sources and limitations. A composition join does not establish a food intervention or receive an SEC score. Link assessed propositions to their canonical assessments where available and identify provisional evidence explicitly. Editorial tags never establish physiological relationships.
 6. **Nutritional composition** starts collapsed and uses the existing composition and Advanced Nutrition architecture. Place advanced-only prose in the Advanced Nutrition tab and omit a duplicate Advanced Nutrition heading from the main page. Finish authored content with numbered **References** linked to the canonical bibliography.
 
 Introductory length and editorial depth follow the strength and relevance of evidence. A food can use the layout without an evidence matrix or a serving suggestion. Keep the existing identity, composition, citation, scientific admission and ranked-publication contracts.
@@ -431,22 +439,6 @@ See `system/food-page-frontmatter-shapes.md` for full YAML examples.
 
 ---
 
-## Validation modes
-
-| Command | Checks |
-|---------|--------|
-| `npm run nutrition:validate` | EAA when required; no downstream-metabolite tags; directional layer reconciliation (Substances cards missing supported canonical relationships; unsupported quantitative values; qualitative rows lacking source; Overview identity headlines flagged for verification) |
-| `npm run nutrition:validate -- --canonical` | Baseline + canonical section order, optional Other Nutritional Highlights, components, bibliography-linked references |
-| `npm run nutrition:validate -- --canonical --slug almonds` | Canonical checks for one page only |
-| `npm run nutrition:reconcile-layers` | Post-apply **report only**: unsupported canonical cards, Overview compounds requiring presence or quantity evidence, verified table compounds that may need cards, synonym/canonical-ID notes, **proposed** missing substance pages, unpromoted trace rows. Does not create Substance pages. |
-| `node scripts/audit-food-page-layers.mjs --letters A` | Letter-scope audit. A supported qualitative row is **not** an Overview → table gap; remaining work uses precise research-queue states. |
-| `node scripts/food-page-letter-audit.mjs --schema` | Print editorial record schema (role, evidence type, depth). Does not rewrite pages or start a letter batch. |
-| `npm run test:food-truth-levels` | USDA extract ranking + almonds table-backed substance fixtures + three-model documentation tests + A-food calibration fixtures + BibTeX key-join regression |
-
-Canonical mode is intended for **migration batches** (e.g. letter A). Full corpus canonical compliance is incremental; baseline mode stays green for unrelated edits.
-
----
-
 ## Related files
 
 | File | Role |
@@ -500,3 +492,32 @@ Generate PM-input substance–food lists only for `dietary_input === true`. Keep
 
 
 For an explicitly accepted temporary composition hold, preserve the source-specific observation in `nutrition_value_reviews[].original_observation`. Set its canonical `substance_id`, `nutrient_key`, pending correction status and `exclude_from_food_lists: true`. Mapping consumers must suppress that food–substance connection while retaining the review and other food inputs. Withhold dependent totals from active fields; do not turn held or unresolved amounts into zero. This requires an explicit review decision, not merely a missing citation.
+
+
+## Level 4 — Post-implementation acceptance
+
+Review the rendered page against the [project mission and methodology](INDEX.md#project-instruction-hierarchy), the Level 3 food-page contract and the specific task’s scope. Record the baseline, scoped checks, material exceptions and owner decisions in the existing task or review record.
+
+| Check | Acceptance |
+|---|---|
+| Structural and schema | Validate scoped frontmatter, section order, recipes, tabs and disclosures using the existing food validators and suites. Inspect desktop and mobile, including independent disclosures, deep links and both citation hops. |
+| Scientific integrity and canonical relationships | Check source, indication of food form, quantity and provenance. Distinguish composition, mechanisms, experimental outcomes and canonical admission. Verify exact relationships and downstream outputs when affected. Run applicable composition, bibliography, SEC and ranking guards through the existing processes. Publication pins require separate authorisation. |
+| Editorial quality and mission | Read the finished page independently of the schema check. Confirm the default view is public-facing, technically accurate and educationally useful. Verify it explains the most relevant distinct contributions, applies the food research allocation proportionately and gives readers access to deeper evidence and limitations. |
+
+The mechanism CUE contracts under `cue/brain/` cover biological mechanism records. Food acceptance uses the existing JavaScript food validators, reconciliation and tests below. Apply CUE-related checks through the existing mechanism workflow where a separately authorised change affects that domain. Fix material failures, rerun affected checks and record baseline failures separately. Independent editorial review and owner acceptance remain separate from automated success.
+
+### Existing validation commands
+
+| Command | Checks |
+|---------|--------|
+| `npm run nutrition:validate` | EAA when required; no downstream-metabolite tags; directional layer reconciliation (Substances cards missing supported canonical relationships; unsupported quantitative values; qualitative rows lacking source; Overview identity headlines flagged for verification) |
+| `npm run nutrition:validate -- --canonical` | Baseline + canonical section order, optional Other Nutritional Highlights, components, bibliography-linked references |
+| `npm run nutrition:validate -- --canonical --slug almonds` | Canonical checks for one page only |
+| `npm run nutrition:reconcile-layers` | Post-apply **report only**: unsupported canonical cards, Overview compounds requiring presence or quantity evidence, verified table compounds that may need cards, synonym/canonical-ID notes, **proposed** missing substance pages, unpromoted trace rows. Does not create Substance pages. |
+| `node scripts/audit-food-page-layers.mjs --letters A` | Letter-scope audit. A supported qualitative row is **not** an Overview → table gap; remaining work uses precise research-queue states. |
+| `node scripts/food-page-letter-audit.mjs --schema` | Print editorial record schema (role, evidence type, depth). Does not rewrite pages or start a letter batch. |
+| `npm run test:food-truth-levels` | USDA extract ranking + almonds table-backed substance fixtures + three-model documentation tests + A-food calibration fixtures + BibTeX key-join regression |
+
+Canonical mode is intended for **migration batches** (e.g. letter A). Full corpus canonical compliance is incremental; baseline mode stays green for unrelated edits.
+
+---
