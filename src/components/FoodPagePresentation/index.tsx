@@ -112,6 +112,9 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
       <h3>BRS{row.brs} · {row.heading}</h3>
       <p>{row.context}</p>
     </div>
+    <div className="food-layout-matrix-columns" aria-hidden="true">
+        {columns.map(column => <strong key={column}>{column}</strong>)}
+      </div>
     <div className="food-layout-matrix-row" id={row.id}>
       <div className="food-layout-target">{row.url ? <a href={row.url}>{row.target}</a> : row.target}</div>
       <div className="food-layout-entity">
@@ -139,12 +142,7 @@ export function BiologicalContributions({rows = [], foodId, children}: {
       <span key={row.id} data-brs={row.brs}><strong>BRS{row.brs}</strong> {row.preview}</span>
     )}</span>
   }>
-    {rows.length > 0 && <>
-      <div className="food-layout-matrix-columns" aria-hidden="true">
-        {columns.map(column => <strong key={column}>{column}</strong>)}
-      </div>
-      {rows.map(row => <EvidenceRow key={row.id} row={row} />)}
-    </>}
+    {rows.map(row => <EvidenceRow key={row.id} row={row} />)}
     {children}
     <FoodDietaryRelationships foodId={foodId} />
   </FoodDisclosure>;

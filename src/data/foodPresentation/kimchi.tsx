@@ -20,21 +20,54 @@ const detail = {
   'immune-mixed': <p>The admitted practice concerns the mixed diet and its exploratory markers. See the <a href={mixedPm + '#pm7-sop-fermented-food-1'}>canonical SOP</a> and <a href={mixedPm + '#sec-brs3-fm3-pm7-pm7-sop-fermented-food-1-assessment-v1'}>pinned SEC assessment</a>. <a href="/explore/food-wheel/two-ring/?view=constituent">Explore constituent dietary patterns</a>.</p>,
   'whole-ecology': <>
     <dl>
-      <dt>Intervention</dt><dd>180 g/day fresh or fermented kimchi for eight weeks; 24 Korean women with obesity, randomised parallel arms.</dd>
-      <dt>Intervention type</dt><dd>Food preparation comparison</dd>
-      <dt>Biological Relationship</dt><dd>Mechanism of Action Unresolved. Maturation changes the food matrix, organisms and metabolites together. Measured Effect Faecal taxonomic profiles and correlations with blood gene-expression and clinical measures differed. The accessible primary abstract does not report usable between-arm effect sizes or intervals. PM Relevance The direct stool profile is relevant to ecological response. Engraftment, niche competition and host benefit remain unmeasured.</dd>
-      <dt>Limitations</dt><dd>Bias and Precision: verify allocation, masking, attrition, resolved between-arm taxon estimates and correction for multiple taxa. Dose cross-checked from the review, with the primary full methods and supplement still needed for a formal score. No independent repeat of this exact exposure and endpoint confirmed. Other powders or formulations are complementary evidence.</dd>
-      <dt>Intervention admitted</dt><dd>Unset — experimental candidate; no admission</dd>
+      <dt>Intervention</dt>
+      <dd>180 g/day fresh or fermented kimchi for eight weeks; 24 Korean women with obesity, randomised parallel arms.</dd>
+      <dt>Intervention type</dt>
+      <dd>Food preparation comparison</dd>
+      <dt>Biological Relationship</dt>
+      <dd>
+        <p><strong>Mechanism of Action</strong> Unresolved. Maturation changes the food matrix, organisms and metabolites together.</p>
+        <p><strong>Measured Effect</strong> Faecal taxonomic profiles and correlations with blood gene-expression and clinical measures differed. The accessible primary abstract does not report usable between-arm effect sizes or intervals.</p>
+        <p><strong>PM Relevance</strong> The direct stool profile is relevant to ecological response. Engraftment, niche competition and host benefit remain unmeasured.</p>
+      </dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-2">[2]</a></dd>
+      <dt>Limitations</dt>
+      <dd>
+        <ul>
+          <li>Bias and Precision: verify allocation, masking, attrition, resolved between-arm taxon estimates and correction for multiple taxa. Dose cross-checked from the review, with the primary full methods and supplement still needed for a formal score.</li>
+          <li>No independent repeat of this exact exposure and endpoint confirmed. Other powders or formulations are complementary evidence.</li>
+        </ul>
+      </dd>
+      <dt>Intervention admitted</dt>
+      <dd>Unset — experimental candidate; no admission</dd>
     </dl>
 
   </>,
   'fasting-dose': <>
     <dl>
-      <dt>Intervention</dt><dd>Randomised controlled feeding comparison in 100 healthy young adults, 50 per group. 210 versus 15 g/day for seven days with common menus.</dd>
-      <dt>Intervention type</dt><dd>Dietary protocol</dd>
-      <dt>Biological Relationship</dt><dd>Mechanism of Action Unresolved. The study did not isolate fermentation, insulin-sensitive disposal or hepatic glucose production. Measured Effect Fasting glucose change: −5.3 ± 6.2 vs −2.0 ± 4.7 mg/dL (mean ± SD), between-group p = 0.003. Both groups ate kimchi. PM Relevance Fasting glycaemia is a BRS6 outcome. PM3 is context only; clamp or tracer glucose disposal was not measured.</dd>
-      <dt>Limitations</dt><dd>Single short trial in healthy young adults; no no-kimchi arm or verified durable dose response. The fasting endpoint is distinct from glycaemic variability, glucose appearance and insulin-sensitive disposal. Trials using fresh versus fermented products and different populations do not replicate this exact dose comparison.</dd>
-      <dt>Intervention admitted</dt><dd>Unset — experimental candidate; no admission</dd>
+      <dt>Intervention</dt>
+      <dd>Randomised controlled feeding comparison in 100 healthy young adults, 50 per group. 210 versus 15 g/day for seven days with common menus.</dd>
+      <dt>Intervention type</dt>
+      <dd>Dietary protocol</dd>
+      <dt>Biological Relationship</dt>
+      <dd>
+        <p><strong>Mechanism of Action</strong> Unresolved. The study did not isolate fermentation, insulin-sensitive disposal or hepatic glucose production.</p>
+        <p><strong>Measured Effect</strong> Fasting glucose change: −5.3 ± 6.2 vs −2.0 ± 4.7 mg/dL (mean ± SD), between-group p = 0.003. Both groups ate kimchi.</p>
+        <p><strong>PM Relevance</strong> Fasting glycaemia is a BRS6 outcome. PM3 is context only; clamp or tracer glucose disposal was not measured.</p>
+      </dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-3">[3]</a></dd>
+      <dt>Limitations</dt>
+      <dd>
+        <ul>
+          <li>Single short trial in healthy young adults; no no-kimchi arm or verified durable dose response.</li>
+          <li>The fasting endpoint is distinct from glycaemic variability, glucose appearance and insulin-sensitive disposal.</li>
+          <li>Trials using fresh versus fermented products and different populations do not replicate this exact dose comparison.</li>
+        </ul>
+      </dd>
+      <dt>Intervention admitted</dt>
+      <dd>Unset — experimental candidate; no admission</dd>
     </dl>
     <details><summary>Explore the scoring · Provisional 4/8</summary><p>D2 for fasting glucose only; B1 for randomisation, common menus and objective assays with an obvious serving-size contrast; P1 for usable group dispersion and a between-group result with limited duration and population; R0 for one exact protocol. Raw/adjusted 4/8, no ceiling applied. No external specialist review. No score for disposal.</p></details>
   </>,
@@ -44,7 +77,7 @@ const detail = {
 const kimchiEvidence: FoodEvidenceRow[] = sections.map(row => ({
   ...row,
   url: row.url ?? undefined,
-  detail: <>{detail[row.id]}<p>Evidence <a href={'#food-source-' + row.reference}>[{row.reference}]</a></p></>,
+  detail: detail[row.id],
 }));
 
 export default kimchiEvidence;
