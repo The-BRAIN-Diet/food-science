@@ -392,7 +392,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
-<BiologicalContributions foodId={frontMatter.id} showRelationshipMatrix />
+<BiologicalContributions foodId={frontMatter.id} />
 
 <FoodNutrition>
   <NutritionTable details={frontMatter} />

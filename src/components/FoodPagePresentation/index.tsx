@@ -1,6 +1,7 @@
 import React, {Children, createContext, useContext, useEffect, useState, type ReactNode} from 'react';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
-import FoodDietaryRelationships from '../FoodDietaryRelationships';
+import scopes from '../../data/inputMappingScopes.mjs';
+import {foodDietaryRelationships} from '../../lib/foodDietaryProjection.mjs';
 import './styles.css';
 
 export const FoodHeroMedia = createContext<ReactNode>(null);
@@ -17,11 +18,14 @@ export function FoodOverview({children, hasScience}: {
     function reveal(hash: string) {
       const target = document.getElementById(hash.slice(1));
       if (!target) return;
-      const panel = target.closest<HTMLDetailsElement>('details[data-food-disclosure]');
-      if (panel && !panel.open) {
-        panel.open = true;
-        requestAnimationFrame(() => target.scrollIntoView());
+      let opened = false;
+      for (let parent: HTMLElement | null = target; parent; parent = parent.parentElement) {
+        if (parent instanceof HTMLDetailsElement && parent.matches('[data-food-disclosure]') && !parent.open) {
+          parent.open = true;
+          opened = true;
+        }
       }
+      if (opened) requestAnimationFrame(() => target.scrollIntoView());
     }
 
     function followAnchor(event: MouseEvent) {
@@ -88,7 +92,8 @@ export type FoodEvidenceRow = {
   url?: string;
   contribution: string;
   status: string;
-  reference: number;
+  reference?: number;
+  evidence?: ReactNode;
   detail: ReactNode;
 };
 
@@ -106,15 +111,7 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
     return () => window.removeEventListener('hashchange', revealLinkedRow);
   }, [row.id]);
 
-  return <section className="food-layout-science-group" data-brs={row.brs}>
-    <div className="food-layout-science-header">
-      <h3>BRS{row.brs} · {row.heading}</h3>
-      <p>{row.context}</p>
-    </div>
-    <div className="food-layout-matrix-columns" aria-hidden="true">
-        {columns.map(column => <strong key={column}>{column}</strong>)}
-      </div>
-    <div className="food-layout-matrix-row" id={row.id}>
+  return <div className="food-layout-matrix-row" id={row.id}>
       <div className="food-layout-target">{row.url ? <a href={row.url}>{row.target}</a> : row.target}</div>
       <div className="food-layout-entity">
         <button type="button" className="brs-dietary-lever-trigger" aria-expanded={open}
@@ -125,15 +122,86 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
       </div>
       <div className="food-layout-contribution">{row.contribution}</div>
       <div className="food-layout-status">{row.status}</div>
-      <div className="food-layout-evidence">{referenceLink(row.reference)}</div>
+      <div className="food-layout-evidence">{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</div>
       <div className="food-layout-science-detail" id={row.id + '-detail'} hidden={!open}>{row.detail}</div>
+    </div>;
+}
+
+function EvidenceColumns() {
+  return <div className="food-layout-matrix-columns" aria-hidden="true">
+    {columns.map(column => <strong key={column}>{column}</strong>)}
+  </div>;
+}
+
+function EvidenceGroup({row}: {row: FoodEvidenceRow}) {
+  return <section className="food-layout-science-group" data-brs={row.brs}>
+    <div className="food-layout-science-header">
+      <h3>BRS{row.brs} · {row.heading}</h3>
+      <p>{row.context}</p>
     </div>
+    <EvidenceColumns />
+    <EvidenceRow row={row} />
   </section>;
 }
 
-export function BiologicalContributions({rows = [], foodId, children, showRelationshipMatrix = false}: {
+function CompositionEvidenceGroups({foodId, hasAuthoredEvidence}: {foodId: string; hasAuthoredEvidence: boolean}) {
+  const groups = new Map<string, FoodEvidenceRow[]>();
+  for (const relationship of foodDietaryRelationships(scopes, foodId)) {
+    const brs = relationship.brs.replace(/^BRS-?/, '');
+    const evidence = <a href={relationship.pm_page}>PM evidence</a>;
+    const row: FoodEvidenceRow = {
+      id: 'food-supply-' + relationship.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase(),
+      brs,
+      heading: '',
+      preview: '',
+      context: '',
+      kind: 'Substance',
+      title: relationship.input,
+      target: relationship.pm,
+      url: relationship.pm_page,
+      contribution: relationship.biological_role || 'Verified composition linked to an admitted dietary input.',
+      status: relationship.type ? `Admitted PM relationship · Type ${relationship.type}` : 'Admitted PM relationship',
+      evidence,
+      detail: <dl>
+        <dt>Dietary input</dt>
+        <dd>{relationship.substance_page ? <a href={relationship.substance_page}>{relationship.input}</a> : relationship.input}</dd>
+        <dt>Food composition</dt>
+        <dd><ul>{relationship.foods.map(food => <li key={food.id}>
+          {food.material}{food.preparation ? ` · ${food.preparation}` : ''}
+          <ul>{food.observations?.filter(observation => observation.verified && observation.display).map(observation =>
+            <li key={observation.id}>{observation.display} · {observation.basis}
+              {observation.source_url && <> · <a href={observation.source_url}>Composition source</a></>}
+            </li>
+          )}</ul>
+          {food.food_delivery_notes && <p>{food.food_delivery_notes}</p>}
+          {food.limitations && <p>{food.limitations}</p>}
+        </li>)}</ul></dd>
+        <dt>Biological role</dt><dd>{relationship.biological_role || 'See the linked mechanism.'}</dd>
+        <dt>Evidence source</dt><dd>{evidence}</dd>
+        {relationship.limitation && <><dt>Limitation</dt><dd>{relationship.limitation}</dd></>}
+      </dl>,
+    };
+    const entries = groups.get(brs);
+    if (entries) entries.push(row);
+    else groups.set(brs, [row]);
+  }
+
+  if (!groups.size) return hasAuthoredEvidence ? null : <p>No admitted composition-linked dietary relationships are recorded for this food.</p>;
+  return <section id="food-dietary-relationships" aria-label="BRS dietary relationship matrix">
+    <p>These links trace verified food composition to existing PM admissions. Each PM defines the scope and evidence for the relationship.</p>
+    {[...groups].sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
+      <details className="food-layout-science-group" key={brs} id={'food-supply-brs-' + brs.toLowerCase()}
+        data-brs={brs} data-food-disclosure="">
+        <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
+        <EvidenceColumns />
+        {entries.map(row => <EvidenceRow key={row.id} row={row} />)}
+      </details>
+    )}
+  </section>;
+}
+
+export function BiologicalContributions({rows = [], foodId, children}: {
   rows?: readonly FoodEvidenceRow[];
-  showRelationshipMatrix?: boolean;
   foodId: string;
   children?: ReactNode;
 }) {
@@ -142,8 +210,8 @@ export function BiologicalContributions({rows = [], foodId, children, showRelati
       <span key={row.id} data-brs={row.brs}><strong>BRS{row.brs}</strong> {row.preview}</span>
     )}</span>
   }>
-    {rows.map(row => <EvidenceRow key={row.id} row={row} />)}
+    {rows.map(row => <EvidenceGroup key={row.id} row={row} />)}
     {children}
-    <FoodDietaryRelationships foodId={foodId} asMatrix={showRelationshipMatrix} />
+    <CompositionEvidenceGroups foodId={foodId} hasAuthoredEvidence={rows.length > 0} />
   </FoodDisclosure>;
 }
