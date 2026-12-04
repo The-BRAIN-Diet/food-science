@@ -180,14 +180,7 @@ A food page must provide **at least one** valid compositional representation: po
 
 ## Page body (shared)
 
-After the closing `---` and any MDX import:
-
-1. **Overview** – Short paragraph; key bioactives only. Do not repeat the protein profile here if the next subsection is **Essential Amino Acid Profile** (that subsection is the single place for it).
-2. **Essential Amino Acid Profile** (when required) – See EAA Handling Specification in `system/food-page-model.md`.
-3. `<NutritionTable details={frontMatter} />`
-4. **Recipes** – `<FoodRecipes tag="…" />`
-5. **Substances** – `<FoodSubstancesFromTable details={frontMatter} />`
-6. Preparation Notes, Sourcing (if needed), Biological Target Matrix, References.
+Use the [canonical food-page template and body order](food-page-schema.md#level-3--food-page-template-and-implementation). The examples above define frontmatter shapes.
 
 ## Integrated food-page rollout
 

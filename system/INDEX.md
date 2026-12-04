@@ -4,18 +4,45 @@ Start with [project orientation](../project-knowledge/START-HERE.md). The hierar
 
 ## Project instruction hierarchy
 
-This index is the proposed authoritative entry point for Levels 1 and 2. Read and apply both before authoring or reviewing a domain. The domain contracts below retain authority over their scientific records, evidence gates and implementation requirements. This hierarchy is proposed for calibration in the food-page pilot before broader adoption.
+This index is the authoritative entry point for Levels 1 and 2. Read and apply both before authoring or reviewing a domain. The domain contracts below retain authority over their scientific records, evidence gates and implementation requirements. The food-page pilot is the first domain calibration.
 
 ### Level 1 — Mission and objectives
 
-Make accurate nutritional and biological knowledge about brain health accessible to the public while retaining the depth needed by nutritionists, biologists, clinicians and researchers. Explain how food contributes to cognitive function, emotional regulation and brain health through interconnected biological systems. Help readers make sense of the evidence and find its scientific basis. This consolidates the published [BRAIN Diet mission](../src/pages/about-us.md#our-mission) and [editorial purpose](../src/pages/editorial-team.md).
+Develop public understanding of the relationship between nutrition, biological regulation and brain health, enabling people to make informed dietary decisions.
+
+Explain how foods, substances, dietary patterns and lifestyle practices contribute to interconnected biological systems supporting cognitive function, emotional regulation and health.
+
+Make scientific knowledge accessible through everyday food and recipes, while retaining the depth and traceability required by nutritionists, biologists, clinicians and researchers.
+
+Teach biology through food rather than requiring an understanding of biology before food can be understood.
 
 ### Level 2 — Research and editorial methodology
 
-- Apply **Scientific Sufficiency and Proportionality**. Start from the existing verified corpus, identify material unanswered questions and search proportionately. Stop when the evidence is sufficient for the scoped decision or the remaining uncertainty has been described after a bounded search. Preserve relevant null results and limits. Use the detailed [Stage 2A appraisal](scientific-finding-schema.md) and [Stage 2B qualification and traceability](dietary-input-traceability-contract.md) rules where applicable.
-- Select strong, relevant and distinct insights. Explain nutritional complementarity and relationships between biological systems where the evidence supports them. Consolidate repetitive explanations and preserve the distinction between observed effects, plausible mechanisms, dietary provision and admission. Retain one canonical record per proposition and reuse its provenance through the [projection contract](canonical-scientific-projections.md).
-- Apply **progressive scientific disclosure**. Support public understanding, advanced nutritional and biological understanding, and professional examination of methods, evidence and limitations. These are levels of access to the same knowledge. Explain unfamiliar terms in context and preserve the scientific meaning and uncertainty at each depth.
-- Apply domain-specific research rules within their own scope. The food-page editorial allocation belongs to the food-page contract.
+**Reuse before research.** Start with existing canonical knowledge, scientific assessments and qualified relationships. Undertake further research only where it addresses a meaningful gap or adds distinct understanding.
+
+**Scientific Sufficiency and Proportionality.** Scope research to the decision or educational objective. Stop when sufficient evidence has been established or material uncertainty has been identified.
+
+**Scientific integrity.** Preserve evidence boundaries, limitations, canonical ownership and traceability. Distinguish observed effects, biological mechanisms, dietary provision and scientific admission.
+
+**Educational relevance.** Select scientifically meaningful, distinctive and complementary insights. Avoid generic explanations, unnecessary repetition and exhaustive representation of relationships. Improve understanding rather than merely increase information.
+
+**Progressive scientific disclosure.** Communicate the same scientific knowledge at appropriate levels of accessibility without losing accuracy, meaning or traceability.
+
+Apply domain-specific research and implementation contracts within their respective scope.
+
+### Audience and progressive scientific disclosure
+
+Provide three complementary levels of access to scientific knowledge:
+
+- **A — Public understanding:** accessible nutritional insights, meaningful biological explanations and practical application.
+- **B — Advanced understanding:** deeper nutritional and biological relationships, quantitative information, chemical forms and mechanisms.
+- **C — Scientific examination:** research methodology, measured effects, evidence assessments, limitations and canonical scientific records.
+
+These are levels of information accessibility, not fixed reader classifications.
+
+Each domain defines its default entry point and pathways to deeper knowledge. Readers should be able to move between levels without encountering contradictory explanations or unnecessary duplication.
+
+The depth of our science should determine the quality of our simplicity, not the complexity of our communication.
 
 ### Level 3 — Domain templates and implementation
 
