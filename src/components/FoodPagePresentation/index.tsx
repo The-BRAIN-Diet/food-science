@@ -94,7 +94,7 @@ export type FoodEvidenceRow = {
   status: string;
   reference?: number;
   evidence?: ReactNode;
-  detail: ReactNode;
+  detail?: ReactNode;
 };
 
 const columns = ['PM target', 'Pattern / Food / Substance', 'Biological contribution', 'SEC / Status', 'Evidence'];
@@ -114,16 +114,16 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
   return <div className="food-layout-matrix-row" id={row.id}>
       <div className="food-layout-target">{row.url ? <a href={row.url}>{row.target}</a> : row.target}</div>
       <div className="food-layout-entity">
-        <button type="button" className="brs-dietary-lever-trigger" aria-expanded={open}
+        {row.detail ? <button type="button" className="brs-dietary-lever-trigger" aria-expanded={open}
           aria-controls={row.id + '-detail'} onClick={() => setOpen(current => !current)}>
           <span className="food-layout-disclosure-arrow" aria-hidden="true" />{row.title}
-        </button>
+        </button> : <strong>{row.title}</strong>}
         <small>{row.kind}</small>
       </div>
       <div className="food-layout-contribution">{row.contribution}</div>
       <div className="food-layout-status">{row.status}</div>
       <div className="food-layout-evidence">{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</div>
-      <div className="food-layout-science-detail" id={row.id + '-detail'} hidden={!open}>{row.detail}</div>
+      {row.detail && <div className="food-layout-science-detail" id={row.id + '-detail'} hidden={!open}>{row.detail}</div>}
     </div>;
 }
 
@@ -144,9 +144,17 @@ function EvidenceGroup({row}: {row: FoodEvidenceRow}) {
   </section>;
 }
 
-function CompositionEvidenceGroups({foodId, hasAuthoredEvidence}: {foodId: string; hasAuthoredEvidence: boolean}) {
+function CompositionEvidenceGroups({foodId, hasAuthoredEvidence, principalRelationshipIds}: {
+  foodId: string;
+  hasAuthoredEvidence: boolean;
+  principalRelationshipIds?: readonly string[];
+}) {
   const groups = new Map<string, FoodEvidenceRow[]>();
-  for (const relationship of foodDietaryRelationships(scopes, foodId)) {
+  const relationships = foodDietaryRelationships(scopes, foodId);
+  const selected = principalRelationshipIds
+    ? principalRelationshipIds.flatMap(id => relationships.filter(relationship => relationship.id === id))
+    : relationships;
+  for (const relationship of selected) {
     const brs = relationship.brs.replace(/^BRS-?/, '');
     const evidence = <a href={relationship.pm_page}>PM evidence</a>;
     const row: FoodEvidenceRow = {
@@ -191,7 +199,7 @@ function CompositionEvidenceGroups({foodId, hasAuthoredEvidence}: {foodId: strin
     <p>These links trace verified food composition to existing PM admissions. Each PM defines the scope and evidence for the relationship.</p>
     {[...groups].sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
       <details className="food-layout-science-group" key={brs} id={'food-supply-brs-' + brs.toLowerCase()}
-        data-brs={brs} data-food-disclosure="">
+        data-brs={brs} data-food-disclosure="" open={principalRelationshipIds !== undefined}>
         <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
         <EvidenceColumns />
         {entries.map(row => <EvidenceRow key={row.id} row={row} />)}
@@ -200,18 +208,23 @@ function CompositionEvidenceGroups({foodId, hasAuthoredEvidence}: {foodId: strin
   </section>;
 }
 
-export function BiologicalContributions({rows = [], foodId, children}: {
+export function BiologicalContributions({rows = [], foodId, children, principalRelationshipIds}: {
   rows?: readonly FoodEvidenceRow[];
+  principalRelationshipIds?: readonly string[];
   foodId: string;
   children?: ReactNode;
 }) {
   return <FoodDisclosure id="biological-exploration" title="Biological contributions" preview={
-    rows.length > 0 && <span className="food-layout-brs-preview">{rows.map(row =>
-      <span key={row.id} data-brs={row.brs}><strong>BRS{row.brs}</strong> {row.preview}</span>
+    rows.length > 0 && <span className="food-layout-brs-preview">{rows.map((row, index) =>
+      <React.Fragment key={row.id}>
+        {index > 0 && ' '}
+        <span data-brs={row.brs}><strong>BRS{row.brs}</strong> {row.preview}</span>
+      </React.Fragment>
     )}</span>
   }>
     {rows.map(row => <EvidenceGroup key={row.id} row={row} />)}
     {children}
-    <CompositionEvidenceGroups foodId={foodId} hasAuthoredEvidence={rows.length > 0} />
+    <CompositionEvidenceGroups foodId={foodId} hasAuthoredEvidence={rows.length > 0}
+      principalRelationshipIds={principalRelationshipIds} />
   </FoodDisclosure>;
 }

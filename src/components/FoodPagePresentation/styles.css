@@ -49,7 +49,7 @@
   border-inline-start: 3px solid var(--brs-accent-identity);
 }
 .food-layout-science-header h3 {color: var(--brs-accent-readable, var(--ifm-link-color)); margin: 0; font-size: .95rem}
-.food-layout-science-header p {margin: 0; font-size: .87rem}
+.food-layout-science-header p {flex-basis: 100%; margin: 0; font-size: .87rem}
 .food-layout-matrix-columns, .food-layout-matrix-row {display: grid; grid-template-columns: 1.1fr 1.34fr 2.45fr 1fr .65fr}
 .food-layout-matrix-columns {font-size: .77rem; background: var(--ifm-background-surface-color)}
 .food-layout-matrix-row {font-size: .88rem; border-block-end: 1px solid var(--ifm-color-emphasis-300)}
@@ -75,6 +75,8 @@
   .food-layout-food-hero {grid-template-columns: minmax(0, 1fr)}
   .food-layout-food-hero .food-page-hero-wrap {grid-column: 1; grid-row: auto; margin-bottom: var(--ifm-paragraph-margin-bottom)}
   .food-layout-food-hero .food-page-hero {width: min(100%, 16rem); margin-inline: auto}
+}
+@media (max-width: 600px) {
   .food-layout-matrix-columns {display: none}
   .food-layout-matrix-row {display: block; padding: .25rem 0}
   .food-layout-entity button {min-height: 44px}

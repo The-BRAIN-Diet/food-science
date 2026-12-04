@@ -22,6 +22,14 @@ Recipe usefulness is sufficient on its own to justify a food’s inclusion. Do n
 
 Use **80:20 as an editorial guideline**, with 20% an indicative upper allocation for wider insights. The indicative balance applies to the selection of distinct scientific insights and does not require numerical measurement or enforcement. Include wider insights where they materially improve nutritional understanding. Stop when sufficient understanding has been established or material uncertainty is clear. Route potential new canonical scientific relationships separately through existing governance.
 
+**Scientific coverage and ontology completeness.** Where framework-led research returns limited biological coverage or fails to explain a food's distinctive nutritional characteristics, broaden the food-specific research beyond the indicative 80:20 allocation.
+
+Check the food's defining nutritional constituents against the existing substance ontology, including relevant substance families, precursors and transformation products. Identify material gaps in representation or biological relationships without undertaking exhaustive constituent research.
+
+Distinguish missing ontology coverage from insufficient scientific evidence. Route identified gaps through existing scientific governance without delaying proportionate food-level editorial research.
+
+Limited coverage, including contributions confined to a single BRS, should trigger consideration of wider research rather than automatically imply a scientific deficiency.
+
 ### 3. Editorial synthesis
 
 Lead with the strongest distinctive and scientifically supported brain-relevant nutritional insights. For nutrient-rich foods, explain complementary biological contributions. Explain unfamiliar terms in context and avoid generic claims, nutrient inventories and unnecessary repetition.
@@ -43,13 +51,16 @@ Use the existing integrated food-page template, shared components and CSS.
 | Food Context | Evidence-supported sourcing, synergies, preparation and an applicable essential amino-acid profile. |
 | Recipes | Existing generated recipe associations. |
 | Substances | Intentional, evidence-supported substance cards. |
-| Biological contributions | Selected principal Pattern, Food and Substance relationships with canonical evidence disclosures. |
+| Biological contributions | One-line summaries of selected principal Pattern, Food and Substance relationships and clearly labelled BRS context. |
 | Nutritional composition | Canonical composition and Advanced Nutrition. |
+| Research Spotlights & Evidence Checks | Optional expandable detail for meaningful food-led evidence with no owning PM. |
 | References | Numbered, source-supported references linked to the canonical bibliography. |
 
 Omit optional sections without meaningful content. Use [Kimchi](../docs/foods/kimchi.md), [Eggs](../docs/foods/eggs.md) and [Blueberries](../docs/foods/blueberries.md) as worked examples of different nutritional profiles, subject to rendered owner acceptance.
 
-For principal Substance rows, start with existing ranked qualification on the exact verified, admitted relationship. Add verified relationships where they contribute distinct, meaningful nutritional understanding. Preserve the underlying relationships at their canonical locations. Composition joins carry no food intervention score.
+Select principal biological contributions by evidence strength, nutritional significance and distinct educational value. Use existing ranked food-source qualification to guide selection, not as a substitute for scientific judgement. Preserve the underlying relationships at their canonical locations. Composition joins carry no food intervention score.
+
+Use one concise row per contribution in the existing five-column matrix. Link the canonical PM for an established relationship. Where the evidence warrants BRS-level context, use the BRS identifier alone and label the row as food-level evidence. Keep Findings, detailed evidence and assessments in the owning PM. Keep the Overview and Highlights focused on the biological takeaway. For substantive food-led evidence with no owning PM, use the optional **Research Spotlights & Evidence Checks** section before References, following the [Astaxanthin substance template](../docs/substances/bioactive-compounds/carotenoids/astaxanthin.md#research-spotlights--evidence-checks). Reuse `EvidencePresentation` for concise summaries and expandable study detail. State the tested exposure and limitations, link through numbered page references to the bibliography, and retain open mechanism questions for governed review.
 
 ### 5. Implementation contracts
 
@@ -65,7 +76,7 @@ The reference below preserves the existing implementation contracts and scientif
 |---|---|
 | Integrated layout | Set `food_page_layout: integrated`. [FoodOverview and layout CSS](../src/components/FoodPagePresentation/) render the hero, responsive photo placement and navigation. Use `hasScience` when Biological contributions is present. `ServingSuggestion` renders the optional callout. |
 | Recipes and Substances | Reuse [FoodRecipes](../src/theme/FoodRecipes/index.tsx) and [FoodSubstancesFromTable](../src/theme/FoodSubstancesFromTable/index.tsx). Pass `initiallyOpen={false}` for the integrated substance disclosure. |
-| Biological contributions | Use the shared five-column renderer, canonical projection and evidence disclosures. |
+| Biological contributions | Use the shared five-column renderer and canonical PM projection. |
 | Nutrition | `FoodNutrition` wraps [NutritionTable](../src/components/NutritionTable.tsx). Use [AdvancedNutrition](../src/components/AdvancedNutrition/index.tsx) with `tabOnly` for curated technical prose. |
 | References and validation | Use the [canonical validator](../scripts/lib/food-page-validation.mjs), [citation lint](../scripts/lib/food-citation-integrity.mjs) and Level 4 rendered checks. Authoring still supplies supported evidence, component props and source anchors. |
 
