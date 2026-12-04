@@ -344,9 +344,9 @@ import NutritionTable from "@site/src/components/NutritionTable";
 
 <FoodOverview hasScience>
 
-Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. Eggs support neurotransmitter synthesis and membrane health.
+Eggs provide protein that supplies the building blocks the body uses to make and repair tissue. The yolk also supplies **choline**, a nutrient the body uses to build cell membranes and make a chemical messenger that helps nerve cells communicate.
 
-The yolk concentrates **lutein** and **zeaxanthin**. Pasture-raised eggs can provide more vitamin E and omega-3s.
+The yolk contains **lutein** and **zeaxanthin**, yellow pigments called carotenoids. They accumulate in the light-sensitive part of the eye, where they help filter blue light and can act as antioxidants, helping limit damage from reactive molecules.
 
 </FoodOverview>
 
@@ -358,7 +358,7 @@ The yolk concentrates **lutein** and **zeaxanthin**. Pasture-raised eggs can pro
 
 ### Amino acids
 
-Eggs supply cystine, which contributes to cysteine availability. This raw whole egg contains **272 mg per 100 g**, and **136 mg in one large egg (50 g)**. On that raw weight it is a relatively rich cystine source.
+Eggs supply cystine, a pair of linked cysteine molecules. The body can split the pair to use cysteine, a sulfur-containing amino acid used to build proteins. This raw whole egg contains **272 mg per 100 g**, and **136 mg in one large egg (50 g)**. On that raw weight it is a relatively rich cystine source.
 
 Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
 
