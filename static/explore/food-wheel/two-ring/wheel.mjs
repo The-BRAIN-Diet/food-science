@@ -3,30 +3,6 @@ const tau = 2 * Math.PI;
 const substanceRadius = 285;
 const interventionRadius = 580;
 const foodRadius = 432;
-const brs6Fm1 = '/docs/biological-targets/brs6/fm1/';
-const brs6Patterns = [
-  {
-    id: 'rye-substitution', brs: 'BRS6', short: 'Wholemeal rye|swap',
-    name: 'Wholemeal rye replacing refined wheat',
-    context: 'Östman et al. (2019) compared bread meals with 50 g available carbohydrate in a crossover study of nine healthy men. Early tracer-estimated glucose appearance was lower after the tested wholemeal rye bread, while blood glucose profiles were similar. The comparison applies to the tested breads.',
-    source: brs6Fm1 + 'brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-1',
-    citation: 'Östman et al. (2019) · PM1'
-  },
-  {
-    id: 'vinegar-meal', brs: 'BRS6', short: 'Vinaigrette dip',
-    name: 'White-vinegar vinaigrette with bread and cheese',
-    context: 'In Liljeberg and Björck (1998), ten healthy volunteers ate a morning test meal after an overnight fast. They dipped 122 g white wheat bread into a vinaigrette made with 20 g white vinegar, 20 g water and 8 g olive oil, and ate it with 23 g cheese. The meals were consumed over about 12–14 minutes. The lower paracetamol response suggested slower gastric delivery. The study used an indirect marker. A separate study in diabetic gastroparesis found further delay.',
-    source: brs6Fm1 + 'brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-10',
-    citation: 'Liljeberg and Björck (1998) · PM1'
-  },
-  {
-    id: 'whole-grain-pattern', brs: 'BRS6', short: 'Coarse whole|grains',
-    name: 'Less-processed whole-grain pattern',
-    context: 'Åberg et al. (2020) compared intact oats, brown rice and bread made from coarse whole-grain flour and kibbled wheat with a nutrient-matched finely processed whole-grain package in a two-week crossover per condition. Of 31 adults with type 2 diabetes, 28 completed the study. Daily glucose variability fell on two continuous glucose monitoring measures. The trial tested the package as a whole.',
-    source: brs6Fm1 + 'brs6-fm1-pm2-glycaemic-variability-regulation/#pm2-sop-2',
-    citation: 'Åberg et al. (2020) · PM2'
-  }
-];
 const substanceLabels = new Map(Object.entries({
   '5-methyltetrahydrofolate': '5-MTHF',
   'caprylic-triglyceride': 'Trioctanoin',
@@ -206,9 +182,8 @@ export function matchesPatternTarget(pattern, pair) {
     (!pattern.targetFoods || pattern.targetFoods.includes(pair.food));
 }
 
-function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented) {
+function draw(data, interventions, patterns, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented) {
   const {foods, substances, pairs} = twoRingModel(data);
-  const interventions = patterns ? [] : [...brs6Patterns, ...shortlist];
   // Composition-only targets get visual space in the pattern's principal sector.
   // Their chords have no BRS destination and cannot light a BRS on selection.
   for (const pattern of patterns ?? []) {
@@ -291,11 +266,34 @@ function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimum
 
   const nodeLayer = add(svg,'g',{});
   const nodes = [];
+  const preview = document.querySelector('#intervention-preview');
+  function bindInterventionPreview(node, item) {
+    const finding = preview.querySelector('strong');
+    const intervention = preview.querySelector('span');
+    const show = () => {
+      finding.textContent = item.finding || '';
+      finding.hidden = !item.finding;
+      intervention.textContent = item.intervention || item.name;
+      preview.hidden = false;
+      node.setAttribute('aria-describedby', preview.id);
+    };
+    const hide = () => {
+      if (!node.hasAttribute('aria-describedby')) return;
+      preview.hidden = true;
+      node.removeAttribute('aria-describedby');
+    };
+    node.addEventListener('pointerenter', event => { if (event.pointerType !== 'touch') show(); });
+    node.addEventListener('pointerleave', () => { if (document.activeElement !== node) hide(); });
+    node.addEventListener('focus', show);
+    node.addEventListener('blur', hide);
+    node.addEventListener('keydown', event => { if (event.key === 'Escape') hide(); });
+  }
   function addNode(kind,item,attrs) {
-    const label = kind === 'system' ? `${item.id} · ${systemNames.get(item.id)}` : item.name;
+    const label = kind === 'system' ? `${item.id} · ${systemNames.get(item.id)}` : kind === 'intervention' && item.citations?.length ? `${item.citations[0]} · ${item.name}` : item.name;
     const node = add(nodeLayer,'g',{class:`node ${kind}`,role:'button',tabindex:0,'aria-label':label,'aria-pressed':'false',...attrs});
     nodes.push({kind,item,node,label});
-    add(node,'title',{},label);
+    if (kind === 'intervention') bindInterventionPreview(node, item);
+    else add(node,'title',{},label);
     return node;
   }
   function radialLabel(kind,item) {
@@ -412,33 +410,23 @@ function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimum
     }, group.id);
     entries.forEach((item, index) => {
       const angle = start + (end - start) * (index + .5) / entries.length;
-      const offsetLabel = entries.length > 4 && index % 2 === 1;
       const controlRadius = (interventionRadius + midpointRadius) / 2;
       const chord = add(interventionLayer, 'path', {
-        class: offsetLabel ? 'intervention-chord has-leader' : 'intervention-chord', stroke: color,
+        class: 'intervention-chord', stroke: color,
         d: `M ${coordinates(interventionRadius, angle)} C ${coordinates(controlRadius, angle)} ${coordinates(controlRadius, middle)} ${anchor}`,
         'data-brs': item.brs, 'data-intervention': item.id
       });
       interventionChords.push({item, chord});
-      const degrees = group.id === 'BRS6' ? 0 : angle * 180 / Math.PI + 90;
-      const flip = Math.sin(angle) > 0;
+      const degrees = angle * 180 / Math.PI;
+      const flip = Math.cos(angle) < 0;
+      const sign = flip ? -1 : 1;
       const node = addNode('intervention', item, {
         transform: `translate(${coordinates(interventionRadius, angle)}) rotate(${degrees + (flip ? 180 : 0)})`
       });
-      const labelDistance = item.id === 'vinegar-meal' ? 76 : offsetLabel ? 62 : 12;
-      if (offsetLabel) {
-        const leaderEnd = flip ? labelDistance - 5 : -labelDistance + 8;
-        add(node, 'line', {class: 'intervention-leader', x2: 0, y2: leaderEnd, stroke: color});
-        add(node, 'circle', {cy: leaderEnd, r: 2.7, fill: color});
-      }
       add(node, 'circle', {r: 9, fill: 'transparent'});
       add(node, 'circle', {r: 4, fill: color});
-      const labelY = flip ? labelDistance + 7 : -labelDistance;
-      const label = add(node, 'text', {y: labelY, 'text-anchor': 'middle'});
-      const lines = item.short.split('|');
-      lines.forEach((line, index) => {
-        add(label, 'tspan', {x: 0, dy: index ? '1em' : lines.length > 1 && !flip ? '-1em' : 0}, line);
-      });
+      add(node, 'text', {x: 8 * sign, dy: '.34em', 'text-anchor': flip ? 'end' : 'start'},
+        item.citations?.[0] ?? item.citation.split(' · ').at(-1));
     });
   }
 
@@ -531,7 +519,8 @@ function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimum
       const source = document.createElement('a');
       source.href = item.source;
       source.textContent = item.citation;
-      readout.replaceChildren(`${item.name} · ${item.brs} · Unscored. ${item.context} `, source);
+      const studies = item.citations?.length ? ` Studies: ${item.citations.join(', ')}.` : '';
+      readout.replaceChildren(`${item.name} · ${item.brs}. ${item.context}${studies} `, source);
       return;
     }
     if (visible.length && visible.every(path => path.compositionOnly)) {
@@ -579,7 +568,16 @@ function draw(data, shortlist, patterns, svg, readout, clear, selectAll, minimum
 
 if (typeof document !== 'undefined') {
   const readout = document.querySelector('#readout');
-  const constituentView = new URLSearchParams(location.search).get('view') === 'constituent';
+  const view = new URLSearchParams(location.search).get('view');
+  const constituentView = view === 'constituent';
+  const lifestyleView = view === 'lifestyle';
+  if (!constituentView) document.querySelector('#wheel').setAttribute('viewBox', '-740 -740 1480 1480');
+  if (lifestyleView) {
+    document.title = 'BRAIN Food Wheel · Lifestyle Levers';
+    document.querySelector('h1').textContent = 'Lifestyle Levers';
+    document.querySelector('#sop-view').removeAttribute('aria-current');
+    document.querySelector('#lifestyle-view').setAttribute('aria-current', 'page');
+  }
   if (constituentView) {
     document.title = 'BRAIN Dietary Pattern Wheel · Constituent Dietary Patterns';
     document.querySelector('h1').textContent = 'Constituent Dietary Patterns';
@@ -591,12 +589,12 @@ if (typeof document !== 'undefined') {
     document.querySelector('footer').textContent = 'Pattern lines show biological relevance from the Blueprint matrix. Food composition links show documented presence. The source-power filter applies to ranked food connections.';
   }
   try {
-    const responses = await Promise.all([fetch('../display-network.json'), fetch('./canonical-links.json'), fetch(constituentView ? './constituent-patterns.json' : './intervention-shortlist.json')]);
+    const responses = await Promise.all([fetch('../display-network.json'), fetch('./canonical-links.json'), fetch(constituentView ? './constituent-patterns.json' : './interventions.generated.json')]);
     for (const response of responses) {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
     }
     const [base, additions, viewData] = await Promise.all(responses.map(response => response.json()));
-    draw(withCanonicalLinks(base, additions), constituentView ? [] : viewData, constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
+    draw(withCanonicalLinks(base, additions), constituentView ? [] : viewData[lifestyleView ? 'lifestyle' : 'sop'], constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
       document.querySelector('#minimum-power'), document.querySelector('#power-value'), document.querySelector('#show-documented'));
   } catch (error) {
     readout.textContent = 'Food Wheel data could not be loaded.';

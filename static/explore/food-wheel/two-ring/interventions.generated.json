@@ -1,0 +1,1057 @@
+{
+  "sop": [
+    {
+      "id": "BRS1-FM1-PM1::PM1-SOP-DEFERRED-1",
+      "brs": "BRS1",
+      "name": "Minced rather than intact beef in the tested older-adult meal",
+      "citations": [
+        "Pennings B 2013"
+      ],
+      "intervention": "Minced rather than intact beef in the tested older-adult meal",
+      "finding": "The tested texture change increased six-hour appearance of dietary phenylalanine in ten older men.",
+      "context": "The tested texture change increased six-hour appearance of dietary phenylalanine in ten older men. Single crossover with 135 g intrinsically labelled beef. Total plasma EAA concentrations and muscle protein synthesis did not differ detectably. Not a universal meat, protein or neurotransmitter prescription; earlier no-selected-SOP wording records the prior assessment.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation/#pm1-sop-deferred-1",
+      "citation": "BRS1-FM1-PM1 · PM1-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS1-FM1-PM1::PM1-SOP-COOKED-EGG-1",
+      "brs": "BRS1",
+      "name": "Boiled rather than raw eggs in the tested postexercise meal",
+      "citations": [
+        "Fuchs 2022",
+        "Evenepoel 1998"
+      ],
+      "intervention": "Boiled rather than raw eggs in the tested postexercise meal",
+      "finding": "Boiled eggs produced higher peak circulating essential-amino-acid concentrations than raw eggs in the tested postexercise meal, supporting PM1’s circulating precursor-provision function.",
+      "context": "Boiled eggs produced higher peak circulating essential-amino-acid concentrations than raw eggs in the tested postexercise meal, supporting PM1’s circulating precursor-provision function. The 45-man trial compared five eggs after resistance exercise; higher peak concentrations did not establish greater brain delivery or a detectable muscle-protein-synthesis advantage.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation/#pm1-sop-cooked-egg-1",
+      "citation": "BRS1-FM1-PM1 · PM1-SOP-COOKED-EGG-1"
+    },
+    {
+      "id": "BRS1-FM1-PM1::PM1-SOP-WHEY-CASEIN-1",
+      "brs": "BRS1",
+      "name": "20 g whey versus casein in the tested older-adult drink",
+      "citations": [
+        "Pennings 2011"
+      ],
+      "intervention": "20 g whey versus casein in the tested older-adult drink",
+      "finding": "Higher peak dietary phenylalanine appearance with whey; six-hour circulating fraction 58±1% versus 53±1% (SEM).",
+      "context": "Higher peak dietary phenylalanine appearance with whey; six-hour circulating fraction 58±1% versus 53±1% (SEM). Casein appearance was higher later; an earlier peak is not universal superiority or complete absorption. Single fasting test in older men; not an ordinary mixed meal or daily prescription. Dietary tracer appearance is not brain uptake, neurotransmitter synthesis or cognition. No overall treatment effect on total plasma phenylalanine concentration; whey and hydrolysate did not differ in the first two-hour circulating fraction.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation/#pm1-sop-whey-casein-1",
+      "citation": "BRS1-FM1-PM1 · PM1-SOP-WHEY-CASEIN-1"
+    },
+    {
+      "id": "BRS1-FM1-PM2::PM2-SOP-MEAL-COMPOSITION-1",
+      "brs": "BRS1",
+      "name": "The tested carbohydrate-rich breakfast (69.9 g carbohydrate, 5.2 g protein) versus protein-rich breakfast (15.4 g carbohydrate, 46.8 g protein), consumed 3–7 days apart after overnight fasting.",
+      "citations": [
+        "Wurtman 2003",
+        "Ashley 1985",
+        "Fernstrom 2013"
+      ],
+      "intervention": "The tested carbohydrate-rich breakfast (69.9 g carbohydrate, 5.2 g protein) versus protein-rich breakfast (15.4 g carbohydrate, 46.8 g protein), consumed 3–7 days apart after overnight fasting.",
+      "finding": "Plasma tryptophan/LNAA and tyrosine/LNAA responses differed between breakfasts. Both ratios fell from baseline after the protein-rich breakfast; carbohydrate-arm increases were not statistically significant.",
+      "context": "Circulating substrate availability is relevant to competitive BBB transport; blood ratios do not establish net brain uptake. No direct brain uptake, neurotransmitter synthesis, cognition or ADHD outcome was measured. Nine healthy overnight-fasted adults in an acute crossover; not a universal breakfast prescription. Carbohydrate-arm ratio rises were not significant; the protein-rich meal did not demonstrate an increased tyrosine ratio. Whole breakfasts differed in composition. No optimal macronutrient ratio or isolated causal mediator was established. Ashley and Fernstrom studies remain supporting context in SF2, not interchangeable replications of this exact protocol.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm2-lat1-competitive-transport-modulation/#pm2-sop-meal-composition-1",
+      "citation": "BRS1-FM1-PM2 · PM2-SOP-MEAL-COMPOSITION-1"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-SOP-1",
+      "brs": "BRS1",
+      "name": "Pair non-haem iron-containing meals with an ascorbic-acid source",
+      "citations": [
+        "Siegenberg 1991"
+      ],
+      "intervention": "Pair non-haem iron-containing meals with an ascorbic-acid source",
+      "finding": "Ascorbic acid can counter phytate- and polyphenol-related inhibition and improve non-haem iron absorption at the meal level. Iron is a required cofactor for tyrosine hydroxylase.",
+      "context": "Ascorbic acid can counter phytate- and polyphenol-related inhibition and improve non-haem iron absorption at the meal level. Iron is a required cofactor for tyrosine hydroxylase. Evidence supports improved non-haem iron absorption at the meal level; it does not establish improved iron status or any change in dopamine biology or function.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-sop-1",
+      "citation": "BRS1-FM1-PM3 · PM3-SOP-1"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-SOP-2",
+      "brs": "BRS1",
+      "name": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "citations": [
+        "Hurrell 2003",
+        "Chondrou 2024"
+      ],
+      "intervention": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "finding": "Phytase treatment can reduce phytate inhibition and improve non-haem iron absorption from some cereal matrices. Iron is a required cofactor for tyrosine hydroxylase.",
+      "context": "Phytase treatment can reduce phytate inhibition and improve non-haem iron absorption from some cereal matrices. Iron is a required cofactor for tyrosine hydroxylase. Improved absorption was matrix-dependent and did not consistently translate into better long-term iron status; no dopamine-related outcome was measured.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-sop-2",
+      "citation": "BRS1-FM1-PM3 · PM3-SOP-2"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-SOP-3",
+      "brs": "BRS1",
+      "name": "Short-term selective dietary-fat restriction in adults with obesity under controlled conditions",
+      "citations": [
+        "Darcey 2023"
+      ],
+      "intervention": "Short-term selective dietary-fat restriction in adults with obesity under controlled conditions",
+      "finding": "After five days of dietary-fat restriction providing 30% fewer calories than baseline, striatal D2/D3 binding potential was lower than at baseline in adults with obesity. The PET comparison between the equally calorie-restricted fat and carbohydrate diets was not significant; the separately measured food-cue fMRI response differed between diets.",
+      "context": "After five days of dietary-fat restriction providing 30% fewer calories than baseline, striatal D2/D3 binding potential was lower than at baseline in adults with obesity. The PET comparison between the equally calorie-restricted fat and carbohydrate diets was not significant; the separately measured food-cue fMRI response differed between diets. Evidence comes from 17 adults with obesity in a short inpatient experiment; reduced binding potential does not by itself distinguish receptor change from greater endogenous dopamine occupancy.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-sop-3",
+      "citation": "BRS1-FM1-PM3 · PM3-SOP-3"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-SOP-4",
+      "brs": "BRS1",
+      "name": "Short-term very-low-calorie dieting in adults with obesity",
+      "citations": [
+        "Dunn 2017"
+      ],
+      "intervention": "Short-term very-low-calorie dieting in adults with obesity",
+      "finding": "About ten days of very-low-calorie dieting reduced substantia-nigra D2/D3 receptor binding potential in women with obesity, and regional changes tracked reductions in leptin.",
+      "context": "About ten days of very-low-calorie dieting reduced substantia-nigra D2/D3 receptor binding potential in women with obesity, and regional changes tracked reductions in leptin. The uncontrolled study involved 15 women with obesity and cannot establish whether the imaging change reflects altered receptor availability or endogenous dopamine occupancy.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-sop-4",
+      "citation": "BRS1-FM1-PM3 · PM3-SOP-4"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-SOP-TEA-TIMING-1",
+      "brs": "BRS1",
+      "name": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "citations": [
+        "Ahmad Fuzi 2017"
+      ],
+      "intervention": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "finding": "Improved estimated non-haem iron absorption in the tested meal; an upstream supply relationship for iron-dependent tyrosine hydroxylase.",
+      "context": "Improved estimated non-haem iron absorption in the tested meal; an upstream supply relationship for iron-dependent tyrosine hydroxylase. Small nonrandomised fixed-order study in iron-replete women. No brain iron or dopamine endpoint; not a green-tea or universal timing claim.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-sop-tea-timing-1",
+      "citation": "BRS1-FM1-PM3 · PM3-SOP-TEA-TIMING-1"
+    },
+    {
+      "id": "BRS1-FM1-PM4::PM4-SOP-PHYTASE-1",
+      "brs": "BRS1",
+      "name": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "citations": [
+        "Hurrell 2003"
+      ],
+      "intervention": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "finding": "Improved non-haem iron absorption from responsive water-reconstituted cereal matrices supports upstream iron provision for the shared iron-dependent tyrosine-hydroxylase step in noradrenaline synthesis.",
+      "context": "Improved non-haem iron absorption from responsive water-reconstituted cereal matrices supports upstream iron provision for the shared iron-dependent tyrosine-hydroxylase step in noradrenaline synthesis. Small human isotope-absorption studies; results depended on the cereal, tannins and reconstitution medium. No human brain iron, noradrenaline, attention or clinical endpoint. This does not establish an ordinary household soaking method.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation/#pm4-sop-phytase-1",
+      "citation": "BRS1-FM1-PM4 · PM4-SOP-PHYTASE-1"
+    },
+    {
+      "id": "BRS1-FM1-PM4::PM4-SOP-TEA-TIMING-1",
+      "brs": "BRS1",
+      "name": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "citations": [
+        "Ahmad Fuzi 2017"
+      ],
+      "intervention": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "finding": "Higher measured non-haem iron absorption supports upstream iron provision for the shared iron-dependent tyrosine-hydroxylase step in noradrenaline synthesis.",
+      "context": "Higher measured non-haem iron absorption supports upstream iron provision for the shared iron-dependent tyrosine-hydroxylase step in noradrenaline synthesis. Twelve iron-replete premenopausal women; fixed nonrandomised sequence, specific porridge and black-tea preparation. No brain iron, noradrenaline, attention or long-term iron-status endpoint. Do not generalise to coffee, green tea or an optimal timing interval.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation/#pm4-sop-tea-timing-1",
+      "citation": "BRS1-FM1-PM4 · PM4-SOP-TEA-TIMING-1"
+    },
+    {
+      "id": "BRS1-FM1-PM5::PM5-SOP-LIGHT-1",
+      "brs": "BRS1",
+      "name": "Five-morning bright-light protocol in the studied winter context",
+      "citations": [
+        "Harrison 2015"
+      ],
+      "intervention": "Five-morning bright-light protocol in the studied winter context",
+      "finding": "Morning light exposure reduced anterior-cingulate serotonin-transporter binding in the winter subgroup of a controlled healthy-adult experiment.",
+      "context": "Morning light exposure reduced anterior-cingulate serotonin-transporter binding in the winter subgroup of a controlled healthy-adult experiment. Nineteen completers across seasons; winter subgroup n=10. The fall comparison was null. PET binding is not serotonin release, clinical benefit or a universal seasonal response. PM5-F4 identifies reuptake biology; the linked primary study supplies the intervention evidence.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation/#pm5-sop-light-1",
+      "citation": "BRS1-FM1-PM5 · PM5-SOP-LIGHT-1"
+    },
+    {
+      "id": "BRS1-FM1-PM5::PM5-SOP-PHYTASE-1",
+      "brs": "BRS1",
+      "name": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "citations": [
+        "Hurrell 2003"
+      ],
+      "intervention": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "finding": "Improved non-haem iron absorption from responsive water-reconstituted cereal matrices supports upstream iron provision for the shared iron-dependent tryptophan-hydroxylase step in serotonin synthesis.",
+      "context": "Improved non-haem iron absorption from responsive water-reconstituted cereal matrices supports upstream iron provision for the shared iron-dependent tryptophan-hydroxylase step in serotonin synthesis. Small human isotope-absorption studies; results depended on the cereal, tannins and reconstitution medium. No human brain iron, serotonin, attention or clinical endpoint. This does not establish an ordinary household soaking method.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation/#pm5-sop-phytase-1",
+      "citation": "BRS1-FM1-PM5 · PM5-SOP-PHYTASE-1"
+    },
+    {
+      "id": "BRS1-FM1-PM5::PM5-SOP-TEA-TIMING-1",
+      "brs": "BRS1",
+      "name": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "citations": [
+        "Ahmad Fuzi 2017"
+      ],
+      "intervention": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "finding": "Higher measured non-haem iron absorption supports upstream iron provision for the shared iron-dependent tryptophan-hydroxylase step in serotonin synthesis.",
+      "context": "Higher measured non-haem iron absorption supports upstream iron provision for the shared iron-dependent tryptophan-hydroxylase step in serotonin synthesis. Twelve iron-replete premenopausal women; fixed nonrandomised sequence, specific porridge and black-tea preparation. No brain iron, serotonin, attention or long-term iron-status endpoint. Do not generalise to coffee, green tea or an optimal timing interval.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation/#pm5-sop-tea-timing-1",
+      "citation": "BRS1-FM1-PM5 · PM5-SOP-TEA-TIMING-1"
+    },
+    {
+      "id": "BRS1-FM2-PM6::PM6-SOP-EGG-PHOSPHOLIPID-1",
+      "brs": "BRS1",
+      "name": "Egg-yolk phospholipid versus choline bitartrate",
+      "citations": [
+        "Smolders 2019"
+      ],
+      "intervention": "Egg-yolk phospholipid versus choline bitartrate",
+      "finding": "Approximately fourfold choline iAUC versus bitartrate; betaine and dimethylglycine responses also higher.",
+      "context": "Approximately fourfold choline iAUC versus bitartrate; betaine and dimethylglycine responses also higher. Single3-g choline challenge, not ordinary egg consumption or a daily dose recommendation; lower-dose effect may differ. No plasma phospholipid-DHA response; no between-drink TAG-DHA difference after dose correction. Do not claim DHA superiority. Faecal-consistency changes reported more often with phospholipid drink; not long-term tolerability evidence. Plasma concentration/iAUC is not measured absorption fraction, brain choline, acetylcholine synthesis or cognition. 37 g isolated egg phospholipids in a defined drink, not37 g egg yolk; whole-food equivalence untested. Specific causal mediator unresolved; omit a collapsed mechanism summary pending adequate identification.",
+      "source": "/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support/#pm6-sop-egg-phospholipid-1",
+      "citation": "BRS1-FM2-PM6 · PM6-SOP-EGG-PHOSPHOLIPID-1"
+    },
+    {
+      "id": "BRS1-FM3-PM7::PM7-SOP-DHA-1",
+      "brs": "BRS1",
+      "name": "Defined DHA supplementation in older adults with low baseline DHA intake",
+      "citations": [
+        "Yassine 2026"
+      ],
+      "intervention": "Defined DHA supplementation in older adults with low baseline DHA intake",
+      "finding": "In adults aged 55–80 with low dietary DHA intake and dementia risk factors, 2 g/day DHA increased the cerebrospinal-fluid DHA-to-arachidonic-acid ratio at six months; this provides evidence of CNS exposure upstream of membrane incorporation.",
+      "context": "In adults aged 55–80 with low dietary DHA intake and dementia risk factors, 2 g/day DHA increased the cerebrospinal-fluid DHA-to-arachidonic-acid ratio at six months; this provides evidence of CNS exposure upstream of membrane incorporation. CSF exposure is not neuronal-membrane incorporation; cognition and brain volumes did not improve over 24 months, and all participants also received B vitamins.",
+      "source": "/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation/#pm7-sop-dha-1",
+      "citation": "BRS1-FM3-PM7 · PM7-SOP-DHA-1"
+    },
+    {
+      "id": "BRS1-FM3-PM7::PM7-SOP-FISH-CAPSULES-1",
+      "brs": "BRS1",
+      "name": "Tested fish-meal versus fish-oil capsule regimens over 16 weeks",
+      "citations": [
+        "Harris 2007"
+      ],
+      "intervention": "Tested fish-meal versus fish-oil capsule regimens over 16 weeks",
+      "finding": "Red-cell DHA increased from3.22 to4.83% with fish and3.34 to4.86% with capsules; no detected between-regimen DHA difference.",
+      "context": "Red-cell DHA increased from3.22 to4.83% with fish and3.34 to4.86% with capsules; no detected between-regimen DHA difference. Red-cell DHA is peripheral exposure, not neuronal incorporation, cognition or clinical benefit. No detected DHA group difference; nonsignificance is not equivalence. Post-hoc power could not detect RBC EPA+DHA differences below1.5 percentage points. Small unblinded active-comparator study without untreated control; fish adherence self-reported and groups differed in age. Specified albacore tuna, farmed Atlantic salmon and tested DHA-rich capsules; not arbitrary fish/capsule interchangeability. More fishy aftertaste with capsules; lipid changes do not establish cardiovascular benefit.",
+      "source": "/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation/#pm7-sop-fish-capsules-1",
+      "citation": "BRS1-FM3-PM7 · PM7-SOP-FISH-CAPSULES-1"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-SOP-1",
+      "brs": "BRS1",
+      "name": "Experimental DHA–UMP co-supplementation",
+      "citations": [
+        "Sakamoto 2007"
+      ],
+      "intervention": "Experimental DHA–UMP co-supplementation",
+      "finding": "DHA plus uridine monophosphate (UMP) increased gerbil hippocampal spine density more than DHA alone in the tested exposure.",
+      "context": "DHA plus uridine monophosphate (UMP) increased gerbil hippocampal spine density more than DHA alone in the tested exposure. Four weeks, choline present in all diets, small animal-level sample. UMP alone was not significant for spine density. This is an experimental combination, not a human supplementation recommendation.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-sop-1",
+      "citation": "BRS1-FM5-PM12 · PM12-SOP-1"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-SOP-2",
+      "brs": "BRS1",
+      "name": "Experimental spermidine supplementation in ageing",
+      "citations": [
+        "Gupta 2016"
+      ],
+      "intervention": "Experimental spermidine supplementation in ageing",
+      "finding": "Spermidine feeding prevented ageing-related enlargement of presynaptic release sites in fruit flies.",
+      "context": "Spermidine feeding prevented ageing-related enlargement of presynaptic release sites in fruit flies. It did not restore reduced synapse numbers. Human wheat-germ-extract memory results were null; neither those results nor the fly study establish human structural benefit.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-sop-2",
+      "citation": "BRS1-FM5-PM12 · PM12-SOP-2"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-SOP-3",
+      "brs": "BRS1",
+      "name": "Active-period feeding under obesogenic exposure (experimental)",
+      "citations": [
+        "Chakraborty 2025"
+      ],
+      "intervention": "Active-period feeding under obesogenic exposure (experimental)",
+      "finding": "A defined active-period feeding schedule changed regional spine maintenance in mice exposed to an obesogenic diet.",
+      "context": "A defined active-period feeding schedule changed regional spine maintenance in mice exposed to an obesogenic diet. Four-week mouse protocol after prolonged high-fat/high-sucrose exposure. Regionally opposite structural responses; no human eating-window target or general healthy-adult benefit established.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-sop-3",
+      "citation": "BRS1-FM5-PM12 · PM12-SOP-3"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-SOP-DEFERRED-1",
+      "brs": "BRS1",
+      "name": "Experimental magnesium-L-threonate exposure",
+      "citations": [
+        "Slutsky I 2010"
+      ],
+      "intervention": "Experimental magnesium-L-threonate exposure",
+      "finding": "The tested formulation changed presynaptic structural markers in rats.",
+      "context": "The tested formulation changed presynaptic structural markers in rats. Puncta are markers, not ultrastructurally verified contact counts. Formulation- and region-specific animal evidence does not establish that ordinary magnesium foods increase human synapses or improve ADHD.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-sop-deferred-1",
+      "citation": "BRS1-FM5-PM12 · PM12-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS2-FM1-PM1::PM1-SOP-FOLATE-STEAM-1",
+      "brs": "BRS2",
+      "name": "Steam spinach or broccoli rather than boiling in the tested conditions",
+      "citations": [
+        "McKillop 2002",
+        "Froese 2019"
+      ],
+      "intervention": "Steam spinach or broccoli rather than boiling in the tested conditions",
+      "finding": "Preserves dietary folate upstream of the admitted folate-to-5-MTHF substrate supply for methionine synthase; no measured remethylation response.",
+      "context": "Preserves dietary folate upstream of the admitted folate-to-5-MTHF substrate supply for methionine synthase; no measured remethylation response. Controlled food-composition experiment, not a feeding trial. Total folate is not a 5-MTHF quantity. No absorption, tissue flux or clinical outcome was measured; other foods and preparation objectives differ.",
+      "source": "/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation/#brs2-pm1-sop-folate-steam-1",
+      "citation": "BRS2-FM1-PM1 · PM1-SOP-FOLATE-STEAM-1"
+    },
+    {
+      "id": "BRS2-FM1-PM1::PM1-SOP-NORI-B12-1",
+      "brs": "BRS2",
+      "name": "Tested roasted-nori daily protocol",
+      "citations": [
+        "Froese 2019"
+      ],
+      "intervention": "Tested roasted-nori daily protocol",
+      "finding": "Improved B12-status markers and lower baseline-adjusted homocysteine versus control after four weeks. Upstream B12 supply; not direct methionine-synthase flux.",
+      "context": "Improved B12-status markers and lower baseline-adjusted homocysteine versus control after four weeks. Upstream B12 supply; not direct methionine-synthase flux. Between-group MMA and folate changes were not significant; no significant advantage of 8 over 5 g. Product B12 varies; not all seaweed is equivalent. Did not eliminate deficiency in all participants; no replacement for established deficiency treatment. Small, short, unblinded study; no tissue flux or clinical benefit measured.",
+      "source": "/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation/#brs2-pm1-sop-nori-b12-1",
+      "citation": "BRS2-FM1-PM1 · PM1-SOP-NORI-B12-1"
+    },
+    {
+      "id": "BRS2-FM1-PM2::PM2-SOP-MALTED-OATS-1",
+      "brs": "BRS2",
+      "name": "Tested malted and soaked oat porridge",
+      "citations": [
+        "Larsson 1996",
+        "Evans 2002",
+        "Breksa 1999"
+      ],
+      "intervention": "Tested malted and soaked oat porridge",
+      "finding": "Higher fractional zinc absorption than matched untreated-oat porridge; upstream provision of admitted catalytic zinc, not measured BHMT activity.",
+      "context": "Higher fractional zinc absorption than matched untreated-oat porridge; upstream provision of admitted catalytic zinc, not measured BHMT activity. Pilot-plant malting and controlled soaking are not household overnight oats; acute absorption in ten adults does not establish tissue BHMT flux, long-term zinc status or clinical benefit.",
+      "source": "/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation/#brs2-pm2-sop-malted-oats-1",
+      "citation": "BRS2-FM1-PM2 · PM2-SOP-MALTED-OATS-1"
+    },
+    {
+      "id": "BRS3-FM1-PM1::PM1-SOP-DEFERRED-1",
+      "brs": "BRS3",
+      "name": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "citations": [
+        "Ghanim 2009"
+      ],
+      "intervention": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "finding": "NF-kB DNA-binding activity rose after the tested high-fat/high-carbohydrate meal but not after the isocaloric fibre/fruit-rich comparison. The mechanism of that difference was not isolated.",
+      "context": "NF-kB DNA-binding activity rose after the tested high-fat/high-carbohydrate meal but not after the isocaloric fibre/fruit-rich comparison. The mechanism of that difference was not isolated. Two parallel groups of ten healthy lean adults; random allocation was not described. The 910-kcal meals differed in several foods and macronutrients, so fibre, fruit, orange juice and individual constituents are not isolated. Mononuclear NF-kB DNA binding was an electrophoretic mobility-shift assay. Plasma CRP and TNF-alpha did not change after either meal. MMP-9 rose after the high-fat/high-carbohydrate meal only and is not an NF-kB measurement. LPS and LBP changes are the neighbouring gut-derived endpoint, not this transcriptional result. No brain or clinical benefit was measured.",
+      "source": "/docs/biological-targets/brs3/fm1/brs3-fm1-pm1-nf-kb-signalling-regulation/#brs3-pm1-sop-meal-nfkb-1",
+      "citation": "BRS3-FM1-PM1 · PM1-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS3-FM1-PM2::PM2-SOP-DEFERRED-1",
+      "brs": "BRS3",
+      "name": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "citations": [
+        "Ghanim 2009"
+      ],
+      "intervention": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "finding": "Plasma endotoxin rose from 0.39 ± 0.07 to 0.58 ± 0.10 EU/ml at 3 hours after the high-fat/high-carbohydrate meal (47 ± 14% over baseline), and LPS-binding protein rose by 34 ± 14% at 2 hours. The fibre/fruit-rich meal caused no significant change in either. The mechanism of that difference was not isolated.",
+      "context": "Plasma endotoxin rose from 0.39 ± 0.07 to 0.58 ± 0.10 EU/ml at 3 hours after the high-fat/high-carbohydrate meal (47 ± 14% over baseline), and LPS-binding protein rose by 34 ± 14% at 2 hours. The fibre/fruit-rich meal caused no significant change in either. The mechanism of that difference was not isolated. Two parallel groups of ten healthy lean adults; random allocation was not described. The 910-kcal meals differed in several foods and macronutrients, so fibre, fruit and orange juice are not isolated. Plasma endotoxin was a limulus amebocyte lysate, and LPS-binding protein was an immunoassay. The fibre/fruit meal contained more measurable endotoxin than the high-fat meal, so the meal's own endotoxin does not explain the plasma difference. CRP and TNF-alpha did not change. Mononuclear NF-kB DNA binding is the neighbouring transcriptional endpoint, not this result. No brain or clinical benefit was measured.",
+      "source": "/docs/biological-targets/brs3/fm1/brs3-fm1-pm2-gut-derived-inflammatory-signalling/#pm2-sop-deferred-1",
+      "citation": "BRS3-FM1-PM2 · PM2-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS3-FM2-PM3::PM3-SOP-1",
+      "brs": "BRS3",
+      "name": "Myrosinase-completed broccoli sprout homogenate",
+      "citations": [
+        "Riedl 2009",
+        "Wise 2016"
+      ],
+      "intervention": "Myrosinase-completed broccoli sprout homogenate",
+      "finding": "Three daily doses of broccoli sprouts, blended with water and daikon sprouts and held at 37°C so myrosinase could finish forming sulforaphane, increased phase II enzyme RNA in nasal cells of healthy adults. The authors read that shared pattern as Nrf2-linked induction. They did not measure Nrf2 protein or its movement into the nucleus.",
+      "context": "Three daily doses of broccoli sprouts, blended with water and daikon sprouts and held at 37°C so myrosinase could finish forming sulforaphane, increased phase II enzyme RNA in nasal cells of healthy adults. The authors read that shared pattern as Nrf2-linked induction. They did not measure Nrf2 protein or its movement into the nucleus. This is three days of that homogenate in healthy adults and nasal enzyme RNA, not brain Nrf2, an ordinary broccoli serving, or the four-week sprout-extract capsules that did not raise lung target-gene expression in COPD.",
+      "source": "/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#pm3-sop-1",
+      "citation": "BRS3-FM2-PM3 · PM3-SOP-1"
+    },
+    {
+      "id": "BRS3-FM2-PM5::PM5-SOP-PHENOLIC-OLIVE-OIL-1",
+      "brs": "BRS3",
+      "name": "25 mL/day (22 g) raw olive oil replacing other raw fats; 366 versus 2.7 mg/kg phenolics, with intermediate 164 mg/kg arm; three weeks each, two-week washouts.",
+      "citations": [
+        "Covas 2006"
+      ],
+      "intervention": "25 mL/day (22 g) raw olive oil replacing other raw fats; 366 versus 2.7 mg/kg phenolics, with intermediate 164 mg/kg arm; three weeks each, two-week washouts.",
+      "finding": "Oxidised LDL changed −3.21 U/L (95% CI −5.1 to −0.8) with high phenolics; dose trend supported. F2-isoprostanes did not vary significantly by phenolic exposure.",
+      "context": "Oxidised LDL changed −3.21 U/L (95% CI −5.1 to −0.8) with high phenolics; dose trend supported. F2-isoprostanes did not vary significantly by phenolic exposure. No claim of reduced inflammatory signalling or universal systemic antioxidant effect. Defined oils; retail EVOO label does not guarantee tested phenolic concentration. Short interventions in healthy men; diet self-report and co-food interactions remain limitations.",
+      "source": "/docs/biological-targets/brs3/fm2/brs3-fm2-pm5-lipid-peroxidation-control/#pm5-sop-phenolic-olive-oil-1",
+      "citation": "BRS3-FM2-PM5 · PM5-SOP-PHENOLIC-OLIVE-OIL-1"
+    },
+    {
+      "id": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1",
+      "brs": "BRS3",
+      "name": "Vitamin C supplementation and vitamin E retention",
+      "citations": [
+        "Bruno 2006"
+      ],
+      "intervention": "Vitamin C supplementation and vitamin E retention",
+      "finding": "Abstract reports 25% and 45% slower fractional disappearance in smokers; no corresponding effect in nonsmokers.",
+      "context": "Abstract reports 25% and 45% slower fractional disappearance in smokers; no corresponding effect in nonsmokers. No significant change in nonsmoker disappearance, tocopherol maximal concentration/time-to-maximum, or F2-isoprostanes in either group. Small smoker-specific response; no general population supplementation rule. Retention cannot establish reduced oxidative injury or clinical benefit. Low-ascorbate diet and 17-day supplementation with day-14 tracer challenge; not a recommendation to restrict vitamin C or to offset smoking harms.",
+      "source": "/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling/#pm6-sop-vitamin-c-retention-1",
+      "citation": "BRS3-FM2-PM6 · PM6-SOP-VITAMIN-C-RETENTION-1"
+    },
+    {
+      "id": "BRS3-FM3-PM7::PM7-SOP-EPA-DHA-TAN-1",
+      "brs": "BRS3",
+      "name": "Five softgels daily for eight weeks with the evening meal, providing approximately 1.62 g EPA, 1.09 g DHA and 0.24 g n‑3 DPA per day. Both arms took 81 mg/day aspirin.",
+      "citations": [
+        "Tan 2018"
+      ],
+      "intervention": "Five softgels daily for eight weeks with the evening meal, providing approximately 1.62 g EPA, 1.09 g DHA and 0.24 g n‑3 DPA per day. Both arms took 81 mg/day aspirin.",
+      "finding": "Fasting plasma IL‑6, IL‑1β and TNF‑α were lower at weeks 4 and 8 versus mineral-oil placebo after baseline adjustment.",
+      "context": "Fasting plasma IL‑6, IL‑1β and TNF‑α were lower at weeks 4 and 8 versus mineral-oil placebo after baseline adjustment. Small double-blind pilot. Analysed n=35 of 40 (16/21 supplement, 19/19 placebo). All three cytokines started higher in the supplement arm. Baseline adjustment addressed imbalance, with limited robustness reporting. Adjusted follow-up tests support direction. Adjusted effect sizes and confidence intervals were not separately reported. The analysed formulation was tested with shared aspirin. Effects without aspirin, at other doses or from ordinary foods remain unestablished. Study-specific plasma concentrations over eight weeks. Receptor signalling, long-term effects and clinical benefit were not established.",
+      "source": "/docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation/#pm7-sop-epa-dha-tan-1",
+      "citation": "BRS3-FM3-PM7 · PM7-SOP-EPA-DHA-TAN-1"
+    },
+    {
+      "id": "BRS3-FM3-PM7::PM7-SOP-FERMENTED-FOOD-1",
+      "brs": "BRS3",
+      "name": "Ten-week high-fermented-food dietary pattern",
+      "citations": [
+        "Wastyk 2021"
+      ],
+      "intervention": "Ten-week high-fermented-food dietary pattern",
+      "finding": "19/93 serum proteins decreased, including IL-6, IL-10 and IL-12b; microbiota diversity increased as a separate endpoint.",
+      "context": "19/93 serum proteins decreased, including IL-6, IL-10 and IL-12b; microbiota diversity increased as a separate endpoint. Primary cytokine response score was not significant in either arm; ex vivo signalling capacity was unchanged. Wastyk et al. (2021) reported no significant change in self-reported cognition or well-being. The trial used a high-fibre comparator and had no usual-diet control arm. Two participants entered the high-fibre arm by request without randomisation. The study team was unblinded. The sample was modest, and the protein findings were exploratory. Diversity did not establish causal mediation of immune effects; IL-10 is not simply a harmful pro-inflammatory marker. Mixed fermented foods; no isolated yogurt/kimchi efficacy or universal six-serving prescription. Transient bloating during ramp-up.",
+      "source": "/docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation/#pm7-sop-fermented-food-1",
+      "citation": "BRS3-FM3-PM7 · PM7-SOP-FERMENTED-FOOD-1"
+    },
+    {
+      "id": "BRS4-FM1-PM3::PM3-SOP-1",
+      "brs": "BRS4",
+      "name": "Limit unnecessary cumulative heat exposure when retaining creatine in pork products",
+      "citations": [
+        "Mora 2008"
+      ],
+      "intervention": "Limit unnecessary cumulative heat exposure when retaining creatine in pork products",
+      "finding": "Controlled pork-loin and cooked-ham experiments found greater creatine-to-creatinine conversion with higher heat exposure, especially at the product surface.",
+      "context": "Controlled pork-loin and cooked-ham experiments found greater creatine-to-creatinine conversion with higher heat exposure, especially at the product surface. Evidence is limited to processed pork matrices and does not establish higher creatine intake or cerebral target engagement.",
+      "source": "/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-sop-1",
+      "citation": "BRS4-FM1-PM3 · PM3-SOP-1"
+    },
+    {
+      "id": "BRS4-FM1-PM3::PM3-SOP-2",
+      "brs": "BRS4",
+      "name": "Consider creatine monohydrate only in defined low-intake or high-demand contexts",
+      "citations": [
+        "Dolan 2019",
+        "Avgerinos 2018",
+        "Gordji-Nejad 2024"
+      ],
+      "intervention": "Consider creatine monohydrate only in defined low-intake or high-demand contexts",
+      "finding": "Human reviews indicate that supplementation can raise cerebral total creatine or phosphocreatine modestly and variably, while a small crossover trial during sleep deprivation found concurrent changes in cerebral high-energy phosphates and cognitive performance.",
+      "context": "Human reviews indicate that supplementation can raise cerebral total creatine or phosphocreatine modestly and variably, while a small crossover trial during sleep deprivation found concurrent changes in cerebral high-energy phosphates and cognitive performance. Effective dosing and responder characteristics remain uncertain, and cognitive trials do not consistently measure cerebral target engagement.",
+      "source": "/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-sop-2",
+      "citation": "BRS4-FM1-PM3 · PM3-SOP-2"
+    },
+    {
+      "id": "BRS4-FM2-PM4::PM4-SOP-FAT",
+      "brs": "BRS4",
+      "name": "Experimental high-fat meal and five-day feeding exposure",
+      "citations": [
+        "Anderson EJ 2009"
+      ],
+      "intervention": "Experimental high-fat meal and five-day feeding exposure",
+      "finding": "The specified exposure changed muscle mitochondrial H2O2-emitting potential; this records an adverse experimental response, not a recommended diet.",
+      "context": "The specified exposure changed muscle mitochondrial H2O2-emitting potential; this records an adverse experimental response, not a recommended diet. More than 60% energy from fat; no comparator-fat or food-specific protective recommendation. Net emission is not gross production.",
+      "source": "/docs/biological-targets/brs4/fm2/brs4-fm2-pm4-ros-production-and-control/#pm4-sop-fat",
+      "citation": "BRS4-FM2-PM4 · PM4-SOP-FAT"
+    },
+    {
+      "id": "BRS4-FM3-PM6::PM6-SOP-DEFERRED-1",
+      "brs": "BRS4",
+      "name": "Experimental carnitine/carbohydrate loading protocol",
+      "citations": [
+        "Wall BT 2011"
+      ],
+      "intervention": "Experimental carnitine/carbohydrate loading protocol",
+      "finding": "The tested 24-week exposure increased muscle carnitine and changed exercise-dependent fuel handling.",
+      "context": "The tested 24-week exposure increased muscle carnitine and changed exercise-dependent fuel handling. Lipid use is partly inferred from glycogen sparing; CPT transport flux was not directly measured. Large carbohydrate co-exposure and extracted formulation are not meat/dairy effects or a routine dietary recommendation.",
+      "source": "/docs/biological-targets/brs4/fm3/brs4-fm3-pm6-carnitine-mediated-fat-transport/#pm6-sop-deferred-1",
+      "citation": "BRS4-FM3-PM6 · PM6-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS4-FM3-PM7::PM7-SOP-DEFERRED-1",
+      "brs": "BRS4",
+      "name": "Four-day ketogenic liquid formula in the studied healthy-adult experiment",
+      "citations": [
+        "Courchesne-Loyer A 2017"
+      ],
+      "intervention": "Four-day ketogenic liquid formula in the studied healthy-adult experiment",
+      "finding": "The defined formula raised tracer/model-estimated cerebral acetoacetate metabolism.",
+      "context": "The defined formula raised tracer/model-estimated cerebral acetoacetate metabolism. Small short-term nonrandomised study; PET metabolic rates are tracer/model estimates, not direct neuronal oxidation measurements. Combined total ketone energy contribution was estimated separately. No ADHD efficacy or endorsement of routine ketogenic dieting.",
+      "source": "/docs/biological-targets/brs4/fm3/brs4-fm3-pm7-ketone-utilisation-capacity/#pm7-sop-deferred-1",
+      "citation": "BRS4-FM3-PM7 · PM7-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS4-FM4-PM9::PM9-SOP-CALORIE-RESTRICTION-1",
+      "brs": "BRS4",
+      "name": "25% energy restriction for six months versus weight-maintenance control; separate12.5% restriction plus12.5% exercise arm not pooled.",
+      "citations": [
+        "Civitarese 2007"
+      ],
+      "intervention": "25% energy restriction for six months versus weight-maintenance control; separate12.5% restriction plus12.5% exercise arm not pooled.",
+      "finding": "Muscle mtDNA increased35±5% in restriction arm; citrate-synthase protein and tested mitochondrial enzyme activities did not increase.",
+      "context": "Muscle mtDNA increased35±5% in restriction arm; citrate-synthase protein and tested mitochondrial enzyme activities did not increase. Marker change must not be relabelled improved mitochondrial respiration. Weight and fat-free mass fell; not a general-population restriction prescription. Small exploratory molecular analysis; multiple endpoints and unblinded exposure. No brain-energy, longevity or ADHD benefit established.",
+      "source": "/docs/biological-targets/brs4/fm4/brs4-fm4-pm9-mitochondrial-biogenesis/#pm9-sop-calorie-restriction-1",
+      "citation": "BRS4-FM4-PM9 · PM9-SOP-CALORIE-RESTRICTION-1"
+    },
+    {
+      "id": "BRS5-FM1-PM1::PM1-SOP-1",
+      "brs": "BRS5",
+      "name": "Include dietary fat with provitamin-A vegetables",
+      "citations": [
+        "Brown 2004",
+        "Cantorna 2019"
+      ],
+      "intervention": "Include dietary fat with provitamin-A vegetables",
+      "finding": "Dietary fat supports absorption of vegetable provitamin-A carotenoids upstream of the vitamin A–retinoid biology recorded for this PM.",
+      "context": "Dietary fat supports absorption of vegetable provitamin-A carotenoids upstream of the vitamin A–retinoid biology recorded for this PM. Measured carotenoid absorption, not vitamin A conversion, intestinal retinoic-acid delivery or improved tight-junction function. Applies to the tested vegetable meal; do not generalise to every fat-soluble compound, impose the study fat dose, or promise reduced permeability.",
+      "source": "/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity/#pm1-sop-1",
+      "citation": "BRS5-FM1-PM1 · PM1-SOP-1"
+    },
+    {
+      "id": "BRS5-FM1-PM1::PM1-SOP-GLUTAMINE-1",
+      "brs": "BRS5",
+      "name": "Glutamine for selected postinfectious IBS-D",
+      "citations": [
+        "Zhou 2019"
+      ],
+      "intervention": "Glutamine for selected postinfectious IBS-D",
+      "finding": "L:M baseline0.11±0.03 to0.05±0.01 on glutamine; control0.11±0.04 to0.10±0.03. Between-group change test P<0.0001.",
+      "context": "L:M baseline0.11±0.03 to0.05±0.01 on glutamine; control0.11±0.04 to0.10±0.03. Between-group change test P<0.0001. Of 115 randomised participants, 106 completed the trial. The reported withdrawal counts are internally inconsistent, and the analysis used completers. Whey protein is not biologically inert; authors note possible IBS sensitivity. No significant symptom exacerbation was observed in control. Permeability was secondary; no direct junction-protein or mediator measurement. Not generalisable to IBS with normal permeability, other disease types, children, pregnancy/lactation or excluded renal/hepatic impairment. No significant control-arm permeability change; adverse-event rates similar and no serious adverse events reported. Long-term safety not established. The glutamine group went from 0.11 at baseline to 0.05 after treatment. The control group’s post-treatment value was 0.10. Table 3 reports the between-group comparison of changes.",
+      "source": "/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity/#pm1-sop-glutamine-1",
+      "citation": "BRS5-FM1-PM1 · PM1-SOP-GLUTAMINE-1"
+    },
+    {
+      "id": "BRS5-FM1-PM2::PM2-SOP-DEFERRED-1",
+      "brs": "BRS5",
+      "name": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "citations": [
+        "Ghanim 2009"
+      ],
+      "intervention": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "finding": "The meal comparison measured different acute plasma endotoxin/LBP responses.",
+      "context": "The meal comparison measured different acute plasma endotoxin/LBP responses. Small parallel-group acute comparison; multiple ingredients and macronutrients differed. No isolated fibre, fruit or constituent effect; LAL/LBP are not direct proof of gut leakage, portal origin, LPS bioactivity or brain benefit. CRP and TNF-alpha did not change.",
+      "source": "/docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment/#pm2-sop-deferred-1",
+      "citation": "BRS5-FM1-PM2 · PM2-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS5-FM2-PM5::PM5-SOP-POTATO-RS2-1",
+      "brs": "BRS5",
+      "name": "Unheated extracted potato resistant-starch supplementation",
+      "citations": [
+        "Baxter 2019"
+      ],
+      "intervention": "Unheated extracted potato resistant-starch supplementation",
+      "finding": "Potato-arm faecal butyrate increased about 29%; 63% increased and 37% were unchanged or decreased.",
+      "context": "Potato-arm faecal butyrate increased about 29%; 63% increased and 37% were unchanged or decreased. Faecal concentration is not production flux, epithelial exposure or brain signalling. Extracted unheated RS2 supplement; not cooked/cooled potato meals or a verified equivalent banana dose. Maize resistant starch and inulin did not significantly raise butyrate; no alpha-diversity change. Small supplement groups, incompletely masked participants, background diet uncontrolled and sample-completeness exclusions. Individual microbiota-dependent heterogeneity; universal response is unsupported.",
+      "source": "/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#pm5-sop-potato-rs2-1",
+      "citation": "BRS5-FM2-PM5 · PM5-SOP-POTATO-RS2-1"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-1",
+      "brs": "BRS6",
+      "name": "Wholemeal rye bread in place of the tested refined wheat bread",
+      "citations": [
+        "Östman 2019"
+      ],
+      "intervention": "Wholemeal rye bread in place of the tested refined wheat bread",
+      "finding": "The tested replacement slowed early model-derived glucose appearance.",
+      "context": "The tested replacement slowed early model-derived glucose appearance. The result applies to the tested breads and does not identify one responsible nutrient.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-1",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-1"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-2",
+      "brs": "BRS6",
+      "name": "Fish before rice in the studied meal sequence",
+      "citations": [
+        "Kuwata 2016"
+      ],
+      "intervention": "Fish before rice in the studied meal sequence",
+      "finding": "Fish first delayed gastric emptying, an upstream control of carbohydrate delivery.",
+      "context": "Fish first delayed gastric emptying, an upstream control of carbohydrate delivery. An acute meal result; no claim that protein alone accounts for the effect.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-2",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-2"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-3",
+      "brs": "BRS6",
+      "name": "The tested high-slowly-digestible-starch breakfast in place of extruded cereal",
+      "citations": [
+        "Vinoy 2013"
+      ],
+      "intervention": "The tested high-slowly-digestible-starch breakfast in place of extruded cereal",
+      "finding": "The high-slowly-digestible-starch product redistributed glucose appearance from earlier to later in the morning.",
+      "context": "The high-slowly-digestible-starch product redistributed glucose appearance from earlier to later in the morning. Measured in 12 tracer participants after specific breakfasts; no universal product, dose or longer-term outcome claim.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-3-evidence",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-3"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-4",
+      "brs": "BRS6",
+      "name": "The studied whey preload before a carbohydrate meal",
+      "citations": [
+        "Ma 2009"
+      ],
+      "intervention": "The studied whey preload before a carbohydrate meal",
+      "finding": "Whey given before the studied meal delayed scintigraphic gastric emptying and stimulated insulin and gut hormones.",
+      "context": "Whey given before the studied meal delayed scintigraphic gastric emptying and stimulated insulin and gut hormones. Eight adults with diet-controlled type 2 diabetes; 55 g whey 30 min before the meal, additional energy, acute results. No universal preload prescription or direct requirement.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-4-evidence",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-4"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-7",
+      "brs": "BRS6",
+      "name": "The tested beta-glucan addition to a polenta meal",
+      "citations": [
+        "Nazare 2009"
+      ],
+      "intervention": "The tested beta-glucan addition to a polenta meal",
+      "finding": "The studied 5 g beta-glucan addition redistributed exogenous glucose appearance from the first two hours to later in the six-hour period.",
+      "context": "The studied 5 g beta-glucan addition redistributed exogenous glucose appearance from the first two hours to later in the six-hour period. Twelve overweight adults; no lower overall appearing quantity and no universal fibre effect. Viscosity is a proposed explanation, not a measured mediator.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-7-evidence",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-7"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-9",
+      "brs": "BRS6",
+      "name": "Isomaltulose instead of sucrose in the studied sugar-load comparison",
+      "citations": [
+        "Ang 2014",
+        "Brunner 2012"
+      ],
+      "intervention": "Isomaltulose instead of sucrose in the studied sugar-load comparison",
+      "finding": "The tested substitution slowed estimated oral-glucose appearance under the study conditions.",
+      "context": "The tested substitution slowed estimated oral-glucose appearance under the study conditions. Eleven adults with type 2 diabetes under a clamp; not an instruction to add sugar. A separate 12-week trial did not show an HbA1c advantage.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-9-evidence",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-9"
+    },
+    {
+      "id": "BRS6-FM1-PM1::PM1-SOP-11",
+      "brs": "BRS6",
+      "name": "Tested bran-enriched wheat pasta in place of control wheat bread",
+      "citations": [
+        "Eelderink 2012"
+      ],
+      "intervention": "Tested bran-enriched wheat pasta in place of control wheat bread",
+      "finding": "Lower 0–2-hour systemic exogenous glucose appearance with the tested pasta. The glucose concentration responses did not differ significantly.",
+      "context": "The tested substitution reduced early systemic meal-derived glucose appearance. Ten men enrolled, nine with evaluable pasta data. The foods differed in physical form and preparation. The result applies to these products and meals. Systemic appearance is downstream of intestinal absorption and first-pass handling. The circulating glucose response did not differ significantly, and clinical benefit was untested.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics/#pm1-sop-11",
+      "citation": "BRS6-FM1-PM1 · PM1-SOP-11"
+    },
+    {
+      "id": "BRS6-FM1-PM2::PM2-SOP-2",
+      "brs": "BRS6",
+      "name": "Less-processed whole-grain food package (two-week trial)",
+      "citations": [
+        "Åberg S 2020"
+      ],
+      "intervention": "Less-processed whole-grain food package (two-week trial)",
+      "finding": "In adults with type 2 diabetes, the tested less-processed whole-grain package reduced daily glucose standard deviation and mean amplitude of glycaemic excursions (MAGE) versus a nutrient-matched finely processed package over two weeks.",
+      "context": "In adults with type 2 diabetes, the tested less-processed whole-grain package reduced daily glucose standard deviation and mean amplitude of glycaemic excursions (MAGE) versus a nutrient-matched finely processed package over two weeks. A food package, not an isolated grain or fibre effect; unmasked foods, short duration. Concealed randomisation, blinded CGM, initial masked analysis and intention-to-treat models support appraisal.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/#pm2-sop-2",
+      "citation": "BRS6-FM1-PM2 · PM2-SOP-2"
+    },
+    {
+      "id": "BRS6-FM1-PM2::PM2-SOP-3",
+      "brs": "BRS6",
+      "name": "Early eating with front-loaded calories (six-day trial)",
+      "citations": [
+        "Bruno 2024",
+        "Jamshed H 2019"
+      ],
+      "intervention": "Early eating with front-loaded calories (six-day trial)",
+      "finding": "In a small prediabetes crossover, the tested early, front-loaded eating schedule reduced mean amplitude of glycaemic excursions (MAGE) over six days versus later calorie distribution; mean glucose and several other variability/range measures were inconclusive.",
+      "context": "In a small prediabetes crossover, the tested early, front-loaded eating schedule reduced mean amplitude of glycaemic excursions (MAGE) over six days versus later calorie distribution; mean glucose and several other variability/range measures were inconclusive. Small sample, no washout; timing, eating-window length and calorie distribution cannot be separated.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/#pm2-sop-3",
+      "citation": "BRS6-FM1-PM2 · PM2-SOP-3"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-1",
+      "brs": "BRS6",
+      "name": "Diet-induced weight reduction when excess adiposity is relevant",
+      "citations": [
+        "Magkos 2016"
+      ],
+      "intervention": "Diet-induced weight reduction when excess adiposity is relevant",
+      "finding": "The assessed programme improved measured insulin sensitivity in adults with obesity.",
+      "context": "The assessed programme improved measured insulin sensitivity in adults with obesity. This is conditional on the studied metabolic context, not a general recommendation to lose weight.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-1",
+      "citation": "BRS6-FM1-PM3 · PM3-SOP-1"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-DEFERRED-1",
+      "brs": "BRS6",
+      "name": "Conditional oral arginine supplementation in the tested type-2-diabetes protocol",
+      "citations": [
+        "Piatti PM 2001"
+      ],
+      "intervention": "Conditional oral arginine supplementation in the tested type-2-diabetes protocol",
+      "finding": "The studied 9 g/day exposure improved clamp-measured glucose disposal in a small clinical comparison.",
+      "context": "The studied 9 g/day exposure improved clamp-measured glucose disposal in a small clinical comparison. Incomplete normalisation; small selected clinical population. cGMP change does not isolate causal NO mediation. The 9 g/day supplement protocol is not equivalent to arginine-containing food.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-deferred-1",
+      "citation": "BRS6-FM1-PM3 · PM3-SOP-DEFERRED-1"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-EARLY-EATING-1",
+      "brs": "BRS6",
+      "name": "Six-hour early eating window with weight-maintenance feeding",
+      "citations": [
+        "Sutton 2018"
+      ],
+      "intervention": "Six-hour early eating window with weight-maintenance feeding",
+      "finding": "OGTT-derived insulin-resistance index decreased 36 ± 10 U/mg (p=0.005).",
+      "context": "OGTT-derived insulin-resistance index decreased 36 ± 10 U/mg (p=0.005). OGTT-derived index, not clamp disposal, tissue signalling or a directly measured circadian mechanism. Fasting and OGTT glucose unchanged; hs-CRP, IL-6 and cortisol unchanged. Eight male completers, unmasked supervised efficacy trial; four withdrawals. Eating-window duration and early timing coupled; pretest fast unmatched. Sequence/period effects affected some other outcomes, not the selected index. Fasting triglycerides and total cholesterol increased; not a uniformly beneficial metabolic profile. Highly supervised protocol does not establish general feasibility or an unsupervised fasting prescription.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-early-eating-1",
+      "citation": "BRS6-FM1-PM3 · PM3-SOP-EARLY-EATING-1"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-BLUEBERRY-1",
+      "brs": "BRS6",
+      "name": "45 g/day freeze-dried whole-blueberry powder in two smoothies for six weeks",
+      "citations": [
+        "Stull 2010",
+        "Curtis 2019"
+      ],
+      "intervention": "45 g/day freeze-dried whole-blueberry powder in two smoothies for six weeks",
+      "finding": "Insulin sensitivity increased 22.2 ± 5.8% versus 4.9 ± 4.5% (SEM; between-group p=0.02).",
+      "context": "In obese, insulin-resistant adults without diabetes, six weeks of 45 g/day freeze-dried whole-blueberry powder in two matched smoothies improved clamp-measured insulin sensitivity compared with placebo under weight-maintenance conditions. One small double-blind randomized trial (32 completers; 27 women), six weeks; randomization and allocation-concealment procedures were not described in sufficient detail to establish full bias protection; adherence was self-reported. A separate six-month trial in metabolic syndrome (115 completers; 75 or 150 g/day fresh-equivalent powder) found no improvement in HOMA-IR or clamp-substudy insulin sensitivity. This differs in dose and population and is not replication of the positive protocol. The tested Tifblue/Rubel whole-food blend does not isolate anthocyanins, flavonols or an intracellular mediator. No constituent-specific dietary admission follows. 45 g/day powder was divided into two smoothies at least six hours apart; participants compensated for smoothie energy and maintained weight and activity. Fresh-fruit equivalence is approximate, not a validated substitute protocol or minimum effective dose. Insulin sensitivity improved 22.2 ± 5.8% versus 4.9 ± 4.5% (SEM; p=0.02); small groups constrain effect precision. No brain insulin action, cognitive mediation, diabetes prevention or durable clinical benefit was demonstrated. Weight and measured inflammatory markers did not improve.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1",
+      "citation": "BRS6-FM1-PM3 · PM3-SOP-BLUEBERRY-1"
+    },
+    {
+      "id": "BRS6-FM2-PM4::PM4-SOP-1",
+      "brs": "BRS6",
+      "name": "Aligned sleep–wake and meal scheduling",
+      "citations": [
+        "Scheer 2009"
+      ],
+      "intervention": "Aligned sleep–wake and meal scheduling",
+      "finding": "The experiment establishes that combined behavioural misalignment disrupts daily cortisol timing.",
+      "context": "The experiment establishes that combined behavioural misalignment disrupts daily cortisol timing. The evidence shows that a twelve-hour misalignment disrupts cortisol timing. Restoring an already abnormal rhythm, ordinary schedule variation and the separate contribution of each cue were not tested.",
+      "source": "/docs/biological-targets/brs6/fm2/brs6-fm2-pm4-cortisol-rhythm-regulation/#pm4-sop-1",
+      "citation": "BRS6-FM2-PM4 · PM4-SOP-1"
+    },
+    {
+      "id": "BRS6-FM2-PM4::PM4-SOP-2",
+      "brs": "BRS6",
+      "name": "Early time-restricted eating (8 am–2 pm)",
+      "citations": [
+        "Jamshed H 2019"
+      ],
+      "intervention": "Early time-restricted eating (8 am–2 pm)",
+      "finding": "Four days of eating between 8 am and 2 pm lowered evening cortisol compared with a 12-hour window at the same energy intake.",
+      "context": "Four days of eating between 8 am and 2 pm lowered evening cortisol compared with a 12-hour window at the same energy intake. One four-day crossover trial in eleven adults with overweight, with two cortisol samples per day. Window length and timing were coupled, and rhythm phase was not measured.",
+      "source": "/docs/biological-targets/brs6/fm2/brs6-fm2-pm4-cortisol-rhythm-regulation/#pm4-sop-2",
+      "citation": "BRS6-FM2-PM4 · PM4-SOP-2"
+    },
+    {
+      "id": "BRS6-FM3-PM6::PM6-SOP-1",
+      "brs": "BRS6",
+      "name": "Focused-attention meditation after an acute stressor",
+      "citations": [
+        "Borchardt 2018"
+      ],
+      "intervention": "Focused-attention meditation after an acute stressor",
+      "finding": "The trial found recovery of skin conductance alongside cardiac HRV.",
+      "context": "The trial found recovery of skin conductance alongside cardiac HRV. Acute student sample; HRV recovery was not unique to meditation.",
+      "source": "/docs/biological-targets/brs6/fm3/brs6-fm3-pm6-sympathetic-activation-and-parasympathetic-recovery/#pm6-sop-1",
+      "citation": "BRS6-FM3-PM6 · PM6-SOP-1"
+    },
+    {
+      "id": "BRS6-FM3-PM7::PM7-SOP-1",
+      "brs": "BRS6",
+      "name": "Slow-paced breathing at six cycles per minute",
+      "citations": [
+        "You 2021"
+      ],
+      "intervention": "Slow-paced breathing at six cycles per minute",
+      "finding": "The tested breathing pace increased during-session RMSSD, a cardiac vagal-associated measure.",
+      "context": "The tested breathing pace increased during-session RMSSD, a cardiac vagal-associated measure. Session HRV is respiration-dependent and does not show durable whole-body vagal improvement.",
+      "source": "/docs/biological-targets/brs6/fm3/brs6-fm3-pm7-vagal-tone-hrv-regulation/#pm7-sop-1",
+      "citation": "BRS6-FM3-PM7 · PM7-SOP-1"
+    },
+    {
+      "id": "BRS6-FM3-PM7::PM7-SOP-2",
+      "brs": "BRS6",
+      "name": "EPA+DHA supplementation (studied combined formulation)",
+      "citations": [
+        "Sauder 2013"
+      ],
+      "intervention": "EPA+DHA supplementation (studied combined formulation)",
+      "finding": "The higher-dose combined exposure changed RMSSD and total power in the trial.",
+      "context": "The higher-dose combined exposure changed RMSSD and total power in the trial. Small elevated-triglyceride sample; no separated EPA/DHA necessity or routine benefit claim.",
+      "source": "/docs/biological-targets/brs6/fm3/brs6-fm3-pm7-vagal-tone-hrv-regulation/#pm7-sop-2",
+      "citation": "BRS6-FM3-PM7 · PM7-SOP-2"
+    },
+    {
+      "id": "BRS6-FM4-PM8::PM8-SOP-1",
+      "brs": "BRS6",
+      "name": "Hypocaloric dietary weight-loss programme in adults with obesity",
+      "citations": [
+        "You T 2014",
+        "Arvidsson E 2004",
+        "Siklova-Vitkova M 2012",
+        "Stomby A 2015"
+      ],
+      "intervention": "Hypocaloric dietary weight-loss programme in adults with obesity",
+      "finding": "A studied dietary programme can alter adipose endocrine output: lower ex vivo leptin release was observed in women with obesity; adiponectin responses depend on the study and depot.",
+      "context": "A studied dietary programme can alter adipose endocrine output: lower ex vivo leptin release was observed in women with obesity; adiponectin responses depend on the study and depot. Studied 10–20-week programmes and multiphase follow-up predominantly involved women with obesity. Energy restriction, weight loss and co-interventions are not independently separable. Ex vivo release is not whole-body flux; lower leptin is not a universal goal and adiponectin did not consistently increase. No food-specific effect, individual caloric target or brain benefit is inferred.",
+      "source": "/docs/biological-targets/brs6/fm4/brs6-fm4-pm8-metabolic-inflammation-and-adipose-stress-signalling/#pm8-sop-1",
+      "citation": "BRS6-FM4-PM8 · PM8-SOP-1"
+    },
+    {
+      "id": "BRS6-FM4-PM8::PM8-SOP-2",
+      "brs": "BRS6",
+      "name": "Milled flaxseed in the studied balanced-diet protocol",
+      "citations": [
+        "Ahmadniay Motlagh H 2021",
+        "Abbasi S 2023"
+      ],
+      "intervention": "Milled flaxseed in the studied balanced-diet protocol",
+      "finding": "The tested milled-flaxseed protocol changed circulating adiponectin in overweight or obese women.",
+      "context": "The tested milled-flaxseed protocol changed circulating adiponectin in overweight or obese women. 30 g/day for 12 weeks is the tested protocol, not a universal effective dose. Differential dropout, concurrent weight change and pooled null/heterogeneous adiponectin evidence limit generalisation. No isolated ALA/lignan/fibre, secretion or brain claim.",
+      "source": "/docs/biological-targets/brs6/fm4/brs6-fm4-pm8-metabolic-inflammation-and-adipose-stress-signalling/#pm8-sop-2",
+      "citation": "BRS6-FM4-PM8 · PM8-SOP-2"
+    },
+    {
+      "id": "BRS6-FM4-PM9::PM9-SOP-1",
+      "brs": "BRS6",
+      "name": "Food-related mindfulness training",
+      "citations": [
+        "Torske 2024"
+      ],
+      "intervention": "Food-related mindfulness training",
+      "finding": "The tested programme reduced reported stress-eating tendencies and cravings.",
+      "context": "The tested programme reduced reported stress-eating tendencies and cravings. Self-report and pseudo-randomized allocation; neural mediation and real-world intake remain unproven.",
+      "source": "/docs/biological-targets/brs6/fm4/brs6-fm4-pm9-stress-induced-appetite-reward-drive-modulation/#pm9-sop-1",
+      "citation": "BRS6-FM4-PM9 · PM9-SOP-1"
+    }
+  ],
+  "lifestyle": [
+    {
+      "id": "BRS1-FM1-PM3::PM3-LP-1",
+      "brs": "BRS1",
+      "name": "Acute voluntary cardiovascular exercise",
+      "citations": [
+        "Ando 2024"
+      ],
+      "intervention": "Acute voluntary cardiovascular exercise",
+      "finding": "Voluntary mild-to-moderate cycling produced a PET signal consistent with dorsal-striatal dopamine release, which was associated with faster Go/No-Go reaction time.",
+      "context": "Voluntary mild-to-moderate cycling produced a PET signal consistent with dorsal-striatal dopamine release, which was associated with faster Go/No-Go reaction time. Evidence is limited to a small acute study in healthy adults; the dopamine–performance association was correlational and does not establish chronic or clinical benefit.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-lp-1",
+      "citation": "BRS1-FM1-PM3 · PM3-LP-1"
+    },
+    {
+      "id": "BRS1-FM1-PM3::PM3-LP-2",
+      "brs": "BRS1",
+      "name": "Avoid acute total sleep deprivation",
+      "citations": [
+        "Volkow 2012"
+      ],
+      "intervention": "Avoid acute total sleep deprivation",
+      "finding": "One night of total sleep deprivation reduced PET-measured ventral-striatal D2/D3 receptor availability and was associated with lower alertness in healthy adults.",
+      "context": "One night of total sleep deprivation reduced PET-measured ventral-striatal D2/D3 receptor availability and was associated with lower alertness in healthy adults. Evidence concerns acute total sleep deprivation in a small healthy sample and does not establish effects of habitual sleep patterns.",
+      "source": "/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/#pm3-lp-2",
+      "citation": "BRS1-FM1-PM3 · PM3-LP-2"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-LS-1",
+      "brs": "BRS1",
+      "name": "Skill learning and practice",
+      "citations": [
+        "Xu 2009"
+      ],
+      "intervention": "Skill learning and practice",
+      "finding": "Learning and practising a new motor skill can form and selectively stabilise dendritic spines in mice.",
+      "context": "Learning and practising a new motor skill can form and selectively stabilise dendritic spines in mice. Mouse motor tasks and spine imaging; not a human practice dose, verified synapse count or general cognitive-treatment claim.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-ls-1",
+      "citation": "BRS1-FM5-PM12 · PM12-LS-1"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-LS-2",
+      "brs": "BRS1",
+      "name": "Sleep after learning",
+      "citations": [
+        "Yang 2014",
+        "Li 2017",
+        "de Vivo 2017"
+      ],
+      "intervention": "Sleep after learning",
+      "finding": "Sleep can support formation, selective retention, removal and resizing of connections after learning.",
+      "context": "Sleep can support formation, selective retention, removal and resizing of connections after learning. Mouse sleep/REM manipulations and ultrastructure differ by age, region and endpoint. More spines is not always better; no universal human sleep duration is derived.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-ls-2",
+      "citation": "BRS1-FM5-PM12 · PM12-LS-2"
+    },
+    {
+      "id": "BRS1-FM5-PM12::PM12-LS-3",
+      "brs": "BRS1",
+      "name": "Physical activity",
+      "citations": [
+        "Stranahan 2007"
+      ],
+      "intervention": "Physical activity",
+      "finding": "Voluntary running changed spine density and dendritic structure in selected regions of adult rat brains.",
+      "context": "Voluntary running changed spine density and dendritic structure in selected regions of adult rat brains. Two-month rat wheel-running exposure; no human exercise prescription, synapse-mediated cognitive effect or uniform whole-brain change is established.",
+      "source": "/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity/#pm12-ls-3",
+      "citation": "BRS1-FM5-PM12 · PM12-LS-3"
+    },
+    {
+      "id": "BRS4-FM1-PM2::PM2-LP-1",
+      "brs": "BRS4",
+      "name": "Aerobic or resistance training",
+      "citations": [
+        "de Guia 2019"
+      ],
+      "intervention": "Aerobic or resistance training",
+      "finding": "Twelve weeks of aerobic or resistance training increased skeletal-muscle NAMPT protein, the enzyme that limits nicotinamide salvage, in young and older adults.",
+      "context": "Twelve weeks of aerobic or resistance training increased skeletal-muscle NAMPT protein, the enzyme that limits nicotinamide salvage, in young and older adults. The study measured NAMPT protein, not NAD⁺ concentration. Adipose NAMPT did not change after high-intensity interval training. Attention and cognitive energy were not measured.",
+      "source": "/docs/biological-targets/brs4/fm1/brs4-fm1-pm2-nad-metabolism/#pm2-lp-1",
+      "citation": "BRS4-FM1-PM2 · PM2-LP-1"
+    },
+    {
+      "id": "BRS4-FM2-PM4::PM4-LIFE-EX",
+      "brs": "BRS4",
+      "name": "Regular aerobic activity and recovery from inactivity",
+      "citations": [
+        "Gram M 2015"
+      ],
+      "intervention": "Regular aerobic activity and recovery from inactivity",
+      "finding": "Aerobic retraining after immobilisation restored skeletal-muscle mitochondrial H2O2 emission toward baseline.",
+      "context": "Aerobic retraining after immobilisation restored skeletal-muscle mitochondrial H2O2 emission toward baseline. The supporting experiment used six weeks of supervised retraining after two weeks of immobilisation in men; this is not a universal exercise dose or a brain outcome.",
+      "source": "/docs/biological-targets/brs4/fm2/brs4-fm2-pm4-ros-production-and-control/#pm4-life-ex",
+      "citation": "BRS4-FM2-PM4 · PM4-LIFE-EX"
+    },
+    {
+      "id": "BRS4-FM3-PM8::PM8-LP-DEFERRED-1",
+      "brs": "BRS4",
+      "name": "Combined progressive exercise as studied in men with type 2 diabetes",
+      "citations": [
+        "Meex RC 2010"
+      ],
+      "intervention": "Combined progressive exercise as studied in men with type 2 diabetes",
+      "finding": "The programme improved the clamp-associated respiratory-exchange flexibility index in the diabetes group.",
+      "context": "The programme improved the clamp-associated respiratory-exchange flexibility index in the diabetes group. No inactive randomised comparator; whole-body RER is an index of substrate switching, not a brain-specific assay. The flexibility change was not significant in healthy controls.",
+      "source": "/docs/biological-targets/brs4/fm3/brs4-fm3-pm8-metabolic-fuel-switching/#pm8-lp-deferred-1",
+      "citation": "BRS4-FM3-PM8 · PM8-LP-DEFERRED-1"
+    },
+    {
+      "id": "BRS4-FM4-PM9::PM9-LP-DEFERRED-1",
+      "brs": "BRS4",
+      "name": "Low-volume interval cycling in the tested two-week protocol",
+      "citations": [
+        "Little JP 2010"
+      ],
+      "intervention": "Low-volume interval cycling in the tested two-week protocol",
+      "finding": "The studied training increased muscle mitochondrial enzyme/protein and TFAM markers.",
+      "context": "The studied training increased muscle mitochondrial enzyme/protein and TFAM markers. No inactive control, small male sample. These are mitochondrial-content and regulatory markers, not direct counting of newly formed brain mitochondria. Total PGC-1alpha was unchanged.",
+      "source": "/docs/biological-targets/brs4/fm4/brs4-fm4-pm9-mitochondrial-biogenesis/#pm9-lp-deferred-1",
+      "citation": "BRS4-FM4-PM9 · PM9-LP-DEFERRED-1"
+    },
+    {
+      "id": "BRS5-FM1-PM1::PM1-LP-1",
+      "brs": "BRS5",
+      "name": "Reduce alcohol exposure",
+      "citations": [
+        "Elamin 2014",
+        "Leclercq 2014"
+      ],
+      "intervention": "Reduce alcohol exposure",
+      "finding": "Reducing ethanol exposure removes a demonstrated epithelial barrier stressor; recovery during abstinence is documented in alcohol-dependent patients with elevated permeability.",
+      "context": "Reducing ethanol exposure removes a demonstrated epithelial barrier stressor; recovery during abstinence is documented in alcohol-dependent patients with elevated permeability. Recovery evidence concerns alcohol-dependent patients with elevated permeability, not every drinker. Abstinence was part of detoxification rather than a randomised isolated intervention. The acute trial delivered ethanol intraduodenally; ordinary drinking patterns and long-term symptoms were not tested.",
+      "source": "/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity/#pm1-lp-1",
+      "citation": "BRS5-FM1-PM1 · PM1-LP-1"
+    },
+    {
+      "id": "BRS6-FM1-PM2::PM2-LIFE-2",
+      "brs": "BRS6",
+      "name": "Supervised interval walking (two-week trial)",
+      "citations": [
+        "Karstoft K 2017"
+      ],
+      "intervention": "Supervised interval walking (two-week trial)",
+      "finding": "Two weeks of the tested supervised interval-walking programme reduced mean amplitude of glycaemic excursions (MAGE) versus an inactive control period in a small type 2 diabetes crossover trial.",
+      "context": "Two weeks of the tested supervised interval-walking programme reduced mean amplitude of glycaemic excursions (MAGE) versus an inactive control period in a small type 2 diabetes crossover trial. Small unmasked trial, baseline imbalance and missing sensor record; oxidative-stress markers did not improve. No blanket superiority to all continuous exercise.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/#pm2-life-2",
+      "citation": "BRS6-FM1-PM2 · PM2-LIFE-2"
+    },
+    {
+      "id": "BRS6-FM1-PM2::PM2-LIFE-3",
+      "brs": "BRS6",
+      "name": "Four brief vigorous activity bouts daily (48-hour trial)",
+      "citations": [
+        "Babir FJ 2026"
+      ],
+      "intervention": "Four brief vigorous activity bouts daily (48-hour trial)",
+      "finding": "Four brief vigorous bodyweight bouts daily produced small secondary continuous glucose monitoring (CGM) variability improvements over 48 hours in inactive adults with well-controlled type 2 diabetes; the primary mean-glucose contrast was not significant.",
+      "context": "Four brief vigorous bodyweight bouts daily produced small secondary continuous glucose monitoring (CGM) variability improvements over 48 hours in inactive adults with well-controlled type 2 diabetes; the primary mean-glucose contrast was not significant. Small secondary effects without multiplicity adjustment; short washout permits carryover. Not evidence for gentle walking or lasting clinical benefit.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/#pm2-life-3",
+      "citation": "BRS6-FM1-PM2 · PM2-LIFE-3"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-LIFE-1",
+      "brs": "BRS6",
+      "name": "Regular aerobic activity (studied training)",
+      "citations": [
+        "Kirwan 2009"
+      ],
+      "intervention": "Regular aerobic activity (studied training)",
+      "finding": "The studied training improved insulin-responsive glucose disposal.",
+      "context": "The studied training improved insulin-responsive glucose disposal. Short type 2 diabetes experiment; long-term magnitude and individual responses vary.",
+      "source": "/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-life-1",
+      "citation": "BRS6-FM1-PM3 · PM3-LIFE-1"
+    },
+    {
+      "id": "BRS6-FM2-PM4::PM4-LIFE-1",
+      "brs": "BRS6",
+      "name": "Sufficient, unrestricted sleep",
+      "citations": [
+        "Leproult 1997",
+        "Spiegel 1999"
+      ],
+      "intervention": "Sufficient, unrestricted sleep",
+      "finding": "Sleep loss raised next-evening cortisol and delayed its evening fall; repeated short sleep raised evening cortisol.",
+      "context": "Sleep loss raised next-evening cortisol and delayed its evening fall; repeated short sleep raised evening cortisol. Laboratory sleep restriction in small samples of young men from one laboratory. The evidence shows harm from sleep loss; it does not define an optimal sleep duration or show correction of an existing rhythm problem.",
+      "source": "/docs/biological-targets/brs6/fm2/brs6-fm2-pm4-cortisol-rhythm-regulation/#pm4-life-1",
+      "citation": "BRS6-FM2-PM4 · PM4-LIFE-1"
+    },
+    {
+      "id": "BRS6-FM3-PM6::PM6-LP-GUIDED-BREATHING-1",
+      "brs": "BRS6",
+      "name": "Six minutes of app-guided Papworth–Benson diaphragmatic breathing with heart-wave feedback versus passive control or rumination after a laboratory speech stressor.",
+      "citations": [
+        "Plans 2019"
+      ],
+      "intervention": "Six minutes of app-guided Papworth–Benson diaphragmatic breathing with heart-wave feedback versus passive control or rumination after a laboratory speech stressor.",
+      "finding": "Recovery RMSSD 65.9 versus39.88 ms in passive control; group P=.001. Heart-rate group P=.08; subjective stress recovered in all arms.",
+      "context": "Recovery RMSSD 65.9 versus39.88 ms in passive control; group P=.001. Heart-rate group P=.08; subjective stress recovered in all arms. No verified six-breaths/minute prescription; remove that preliminary-discovery shorthand. Table 1 does not show significant HF difference versus passive control; narrative overgeneralisation is not adopted. Monitoring ended after six minutes; breathing itself affects HRV. Developer employees authored study; editorial notice flags nonregistration. No cardiovascular-disease prevention claim.",
+      "source": "/docs/biological-targets/brs6/fm3/brs6-fm3-pm6-sympathetic-activation-and-parasympathetic-recovery/#pm6-lp-guided-breathing-1",
+      "citation": "BRS6-FM3-PM6 · PM6-LP-GUIDED-BREATHING-1"
+    },
+    {
+      "id": "BRS6-FM3-PM7::PM7-LP-DEFERRED-1",
+      "brs": "BRS6",
+      "name": "Aerobic conditioning in the tested twelve-week programme",
+      "citations": [
+        "Sloan RP 2009"
+      ],
+      "intervention": "Aerobic conditioning in the tested twelve-week programme",
+      "finding": "The randomised training comparison increased high-frequency RR variability, with sex-dependent autonomic effects.",
+      "context": "The randomised training comparison increased high-frequency RR variability, with sex-dependent autonomic effects. Sex-dependent findings, respiration/context-sensitive cardiac proxy, not direct whole-body vagal traffic or universal recovery improvement.",
+      "source": "/docs/biological-targets/brs6/fm3/brs6-fm3-pm7-vagal-tone-hrv-regulation/#pm7-lp-deferred-1",
+      "citation": "BRS6-FM3-PM7 · PM7-LP-DEFERRED-1"
+    },
+    {
+      "id": "BRS6-FM4-PM8::PM8-LL-1",
+      "brs": "BRS6",
+      "name": "Aerobic exercise with context-specific adipose endocrine responses",
+      "citations": [
+        "Højbjerre L 2007",
+        "Moghadasi M 2012",
+        "Polak J 2006"
+      ],
+      "intervention": "Aerobic exercise with context-specific adipose endocrine responses",
+      "finding": "Defined aerobic exercise can engage local adipokine regulation, with acute interstitial adiponectin and training-related transcript responses in some human contexts.",
+      "context": "Defined aerobic exercise can engage local adipokine regulation, with acute interstitial adiponectin and training-related transcript responses in some human contexts. Interstitial concentration is not secretion rate; transcripts are not released protein or receptor sensitivity. Acute and chronic protocols, sex, adiposity and weight change differ; one training study found no tissue-transcript change. No universal dose, optimal hormone direction or brain/clinical benefit established.",
+      "source": "/docs/biological-targets/brs6/fm4/brs6-fm4-pm8-metabolic-inflammation-and-adipose-stress-signalling/#pm8-ll-1",
+      "citation": "BRS6-FM4-PM8 · PM8-LL-1"
+    }
+  ]
+}
