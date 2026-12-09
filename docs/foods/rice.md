@@ -66,6 +66,7 @@ substance_relationships:
       0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -78,6 +79,7 @@ substance_relationships:
       44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -90,6 +92,7 @@ substance_relationships:
       114 mg in brown basmati and 30 mg in white basmati per 100 g cooked. These are total phosphorus amounts; absorption was not measured.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -102,6 +105,7 @@ substance_relationships:
       6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -114,6 +118,7 @@ substance_relationships:
       0.08 mg in brown basmati and 0.03 mg in white basmati per 100 g cooked. Enriched white rice can differ.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -126,6 +131,7 @@ substance_relationships:
       1.5 mg measured niacin in brown basmati and 0.2 mg in white basmati per 100 g cooked. These values exclude calculated niacin equivalents from tryptophan.
     evidence_status: supported
     evidence_source: CoFID 2021, entries 11-867 and 11-858
+    food_delivery_notes: Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.
     evidence_material: Brown basmati and white basmati, distinct CoFID entries
     preparation_state: Boiled in unsalted water
     source_reference: '#food-source-4'
@@ -140,11 +146,12 @@ substance_relationships:
       reheating. The measured values apply to the tested preparation.
     evidence_status: supported
     evidence_source: Sonia et al. (2015)
+    food_delivery_notes: White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.
     evidence_material: Tested white rice cooked, refrigerated and reheated
     preparation_state: Refrigerated at 4°C for 24 hours after cooking, then reheated
     source_reference: '#food-source-3'
     source_url: https://doi.org/10.6133/apjcn.2015.24.4.13
-    presence_status: presence_and_amount_supported
+    presence_status: product_or_preparation_dependent
 substance_review_candidates: []
 ---
 ## Overview

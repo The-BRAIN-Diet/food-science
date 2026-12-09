@@ -82,7 +82,13 @@ if (!ranked.some(edge => edge.food_id === 'brazil-nuts' && edge.substance_id ===
 data.relatedSources=JSON.parse(fs.readFileSync(review?reviewDir+'/explore/pm-explorer/pm-sources.json':'static/explore/pm-explorer/pm-sources.json')).foods.filter(f=>f.status==='contextual-related').map(f=>({edge_id:[f.food,f.substance,f.pm,'related'].join('|'),food_id:f.food,substance_id:f.substance,pm_id:f.pm,brs:'BRS5',status:'contextual-related',layer:f.layer,relationship_ids:f.member_pathways.map(p=>'resistant-starch-'+p.related_id),limitations:[f.limitation],network:'approved',food_pair_id:f.food+'|'+f.substance,related_source:f,direct_containment:false}));
  data.displaySelections=[...ranked,...data.documentedUnranked,...data.relatedSources];
 for(const e of [...data.documentedUnranked,...data.relatedSources]){
- if(!data.foods.some(f=>f.id===e.food_id)){const s=e.sources[0];data.foods.push({id:e.food_id,title:s.food_title,page:s.food_page,record:s.food_record,targets:0,pairs:[]});}
+ if (!data.foods.some(food => food.id === e.food_id)) {
+  const source = e.sources?.[0] ?? e.related_source;
+  data.foods.push({
+   id: e.food_id, title: source.food_title, page: source.food_page,
+   record: source.food_record ?? null, targets: 0, pairs: []
+  });
+ }
  let pair=data.foodPairs.find(p=>p.id===e.food_pair_id);if(!pair){pair={id:e.food_pair_id,food:e.food_id,substance:e.substance_id,existing:true,sources:[],observations:[],occurrences:[],qualified:[]};data.foodPairs.push(pair);}pair.qualified.push(e);
 }
 // Display labels describe the food materials in the selected source records.
