@@ -255,7 +255,7 @@ These entries report total dietary fibre. They do not quantify how much will fer
 
 ### Inorganic arsenic
 
-Inorganic arsenic tends to concentrate in the bran. Milling away the bran lowers concentrations on average and also removes fibre and some micronutrients. Origin, cultivation conditions and processing can produce considerable variation within any rice type [5].
+Brown rice generally contains more inorganic arsenic than white rice because arsenic tends to accumulate in the bran. Removing the bran reduces arsenic concentrations but also removes some fibre, vitamins and minerals. Concentrations vary considerably depending on where and how rice is grown <a href="#food-source-5">[5]</a>.
 
 <figure className="scientific-lesson-concept-chart">
   <figcaption>Mean inorganic arsenic in EFSA occurrence samples (µg/kg rice).</figcaption>
@@ -272,11 +272,11 @@ Inorganic arsenic tends to concentrate in the bran. Milling away the bran lowers
   </svg>
 </figure>
 
-Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Table 4. The reported means were 128–131 µg/kg for brown rice (382 samples), 98–102 for parboiled rice (131) and 74–79 for white rice (337). These are bounds from handling results below reporting limits. The figures describe the sampled grain categories and do not estimate individual cooked portions [5].
-
-**Cooking with low-arsenic water.** Boiling in 6–10 parts water to one part rice and draining can reduce inorganic arsenic. This method can also wash away added folate, iron, niacin and thiamine from enriched rice. Rinsing alone had little effect on cooked-rice arsenic in FDA testing and can remove enrichment nutrients [6]. In a study of selected brown and white rice samples, boiling for five minutes, discarding the water, then finishing by absorption in fresh water reduced inorganic arsenic and retained some nutrients better than reported for excess-water cooking. Results depend on the rice and cooking water [7].
+**Cooking tip:** Cooking rice in plenty of low-arsenic water and draining it afterwards can reduce arsenic content, although some nutrients may also be lost. Another approach is to boil the rice for five minutes, discard the water and finish cooking in fresh water <a href="#food-source-6">[6]</a>, <a href="#food-source-7">[7]</a>.
 
 ### Manganese and the whole diet
+
+Brown rice is a richer source of manganese than white rice. Manganese is an essential mineral involved in energy metabolism and the body's antioxidant defence systems.
 
 <figure className="scientific-lesson-concept-chart">
   <figcaption>Manganese in cooked basmati (mg per 100 g edible portion).</figcaption>
@@ -290,9 +290,22 @@ Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Tab
   </svg>
 </figure>
 
-The Blueprint’s modelled seven-day menu changed several grain portions and carbohydrate sources together. Average manganese fell from **9.4 to 7.3 mg/day**, with at least **37.8 g/day of fibre** in the adjusted menu. The calculation did not isolate the effect of replacing brown rice [9].
+Manganese is also found in whole grains, nuts, seeds, legumes and tea. A diet rich in these foods can provide substantial quantities. EFSA has established a safe adult intake level of 8 mg per day, although exceeding this level does not necessarily indicate harm <a href="#food-source-10">[10]</a>.
 
-EFSA set an adult safe level of **8 mg/day** and found insufficient evidence to establish a tolerable upper intake level. The safe level is an intake at which EFSA could be confident of no adverse effects. Exceeding it does not establish toxicity [10]. White rice can supply carbohydrate within a diet that also provides fibre from whole grains, legumes and other plants.
+Whilst brown rice offers nutritional advantages, white rice can be a valuable alternative within a diverse diet that already provides plenty of fibre and micronutrients from other foods.
+
+<details>
+<summary>Scientific references and methods</summary>
+
+**Arsenic comparison.** Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Table 4. The reported means were 128–131 µg/kg for brown rice (382 samples), 98–102 for parboiled rice (131) and 74–79 for white rice (337). These are bounds from handling results below reporting limits. The figures describe the sampled grain categories and do not estimate individual cooked portions <a href="#food-source-5">[5]</a>.
+
+**Cooking methods and trade-offs.** Boiling in 6–10 parts water to one part rice and draining can reduce inorganic arsenic. This method can also wash away added folate, iron, niacin and thiamine from enriched rice. Rinsing alone had little effect on cooked-rice arsenic in FDA testing and can remove enrichment nutrients <a href="#food-source-6">[6]</a>. In a study of selected brown and white rice samples, boiling for five minutes, discarding the water, then finishing by absorption in fresh water reduced inorganic arsenic and retained some nutrients better than reported for excess-water cooking. Results depend on the rice and cooking water <a href="#food-source-7">[7]</a>.
+
+**Manganese comparison.** The chart compares CoFID entries 11-867 and 11-858, brown and white basmati boiled in unsalted water. Values are per 100 g of edible cooked rice. Concentrations can vary by variety and preparation <a href="#food-source-4">[4]</a>.
+
+**EFSA safe level.** EFSA found insufficient evidence to establish a tolerable upper intake level. The adult safe level of 8 mg/day identifies an intake at which EFSA could be confident of no adverse effects <a href="#food-source-10">[10]</a>.
+
+</details>
 
 </details>
 
@@ -318,7 +331,5 @@ EFSA set an adult safe level of **8 mg/day** and found insufficient evidence to 
 [7] <span id="food-source-7" />Menon et al. (2021). [Arsenic removal and nutrient retention in rice](/docs/papers/BRAIN-Diet-References#menon_rice_cooking_2021)
 
 [8] <span id="food-source-8" />UK Food Standards Agency. [Cooling and reheating rice](https://www.food.gov.uk/print/pdf/node/4286)
-
-[9] <span id="food-source-9" />BRAIN Dietary Pattern Blueprint. [Adjusted seven-day menu and nutrient adequacy](https://github.com/The-BRAIN-Diet/food-science/blob/699484ff9deb8a445a2ddbdef4c46f47b44be669/review/dietary-pattern-recognition/nutrient-adequacy.md#adjusted-menu-and-before-and-after-comparison)
 
 [10] <span id="food-source-10" />EFSA (2023). [Adult manganese safe level](https://www.efsa.europa.eu/en/plain-language-summary/scientific-opinion-tolerable-upper-intake-level-manganese)
