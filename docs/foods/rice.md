@@ -55,6 +55,24 @@ limiting_amino_acids: Lysine (typical of grains).
 complementary_pairings: >-
   Lentils, chickpeas, or other legumes for complete essential amino acid
   profile.
+nutrition_supplementary_sources:
+  - key: resistant_starch_reheated_white_rice
+    label: Resistant starch
+    substance_id: resistant-starch
+    value: 1.65
+    unit: g
+    basis: per 100 g cooked, refrigerated and reheated rice
+    measurement_kind: measured
+    rank_eligible: false
+    unranked_reason: Preparation-specific assay with no approved comparable food pool.
+    evidence_material: Tested white rice cooked, refrigerated and reheated
+    preparation_state: Refrigerated at 4°C for 24 hours after cooking, then reheated
+    source_reference: '#food-source-3'
+    source_url: https://doi.org/10.6133/apjcn.2015.24.4.13
+    source_note: Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.
+    notes: Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.
+    public_display: table
+    omit_substance_card: true
 main_image: /img/foods/rice/rice_medium.webp
 legacy_list_image: /img/foods/rice/rice_thumb.webp
 legacy_main_image: /img/foods/rice/rice_medium.webp
