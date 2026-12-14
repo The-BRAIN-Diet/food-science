@@ -1318,6 +1318,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -2299,6 +2351,59 @@
     },
     {
       "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Resistant starch",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F5"
+        ],
+        "citation_keys": [
+          "robertson_resistant_starch_clamp_2005",
+          "bodinham_resistant_starch_diabetes_2014"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Preparation-, dose- and population-specific. The positive study used 30 g/day for four weeks in ten healthy participants; this is not an effective whole-food dose. Preserve the later 40 g/day type-2-diabetes null. SCFA mediation and universal benefit are unestablished; no brain or ADHD inference."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
       "fm": "BRS6(FM4)",
       "pm": "BRS6-FM4-PM8",
       "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
@@ -2348,7 +2453,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2403,7 +2508,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2458,7 +2563,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2513,7 +2618,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2568,7 +2673,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2623,7 +2728,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2678,7 +2783,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2733,7 +2838,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2788,7 +2893,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2843,7 +2948,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2898,7 +3003,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2953,7 +3058,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -3008,52 +3113,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS6",
-      "fm": "BRS6(FM4)",
-      "pm": "BRS6-FM4-PM8",
-      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
-      "dietary_input": "Urolithin A",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "urolithin-a",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM8-F22",
-          "PM8-F23"
-        ],
-        "citation_keys": [
-          "toney_urolithin_2019",
-          "xia_urolithin_thermogenesis_2020",
-          "zelicha_effect_2022",
-          "singh_urolithin_atlas_2022"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Endocrine engagement is demonstrated in animal studies only, using administered urolithin A. In humans, a rise in urinary urolithin A tracked visceral-fat loss but was not randomised, and four-month supplementation did not change fat mass. Production depends on gut microbiota and varies between people; no food-effective dose or human adipokine effect is established."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },

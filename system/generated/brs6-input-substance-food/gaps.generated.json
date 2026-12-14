@@ -26,6 +26,11 @@
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
     },
     {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS6-FM4-PM8",
+      "id": "PM8-DIT-13"
+    },
+    {
       "kind": "no-structured-admissions",
       "pm_id": "BRS6-FM4-PM9",
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
@@ -42,12 +47,6 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS6-FM4-PM8::PM8-DIT-13",
-      "input": "Urolithin A",
-      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],

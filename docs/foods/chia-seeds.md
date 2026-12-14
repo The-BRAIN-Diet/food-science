@@ -123,6 +123,35 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170554/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170554"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.143
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170554/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1532756."
+    evidence_material: "Seeds, chia seeds, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170554"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.049
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170554/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1532759."
+    evidence_material: "Seeds, chia seeds, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

@@ -670,17 +670,21 @@ Maintains gut-vagal and enteric neuromodulation capacity through microbial, barr
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS5 maintain adaptive gut–brain interface resilience that enables BRS1 to sustain neurotransmitter regulation under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these gut–brain interface capacities, BRS5 functions as an upstream enabling system, reducing the likelihood that impaired gut-derived signalling or substrate availability progressively constrains neurochemical regulation within BRS1 as peripheral immune or metabolic load accumulates. Maintaining BRS5 therefore complements neurotransmitter precursor and cofactor biology by preserving the biological environment within which resilient neurotransmitter regulation can be sustained, rather than substituting for neurotransmitter regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS5 maintain gut barrier integrity, microbial metabolite signalling capacity and gut–vagal neuromodulation required to preserve stable peripheral-to-central signalling during prolonged physiological demand. Rather than acting through a single gut–brain pathway, these integrated capacities collectively regulate how host–microbial signalling shapes the biological environment within which BRS1 sustains neurotransmitter regulation.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011">Bravo et al., 2011</a> — Demonstrated that gut microbiota can modulate central neurochemical regulation through vagal signalling pathways — supporting the framework interpretation that impaired gut–brain communication may become a principal constraint on neurotransmitter regulation during sustained peripheral perturbation.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Synthesised how microbial metabolite and vagal signalling interact with central nervous system function — supporting the interpretation of BRS5 as an upstream enabling system preserving BRS1 adaptive performance during sustained physiological demand.</p></li>
-</ul>
+<p>Barrier integrity shapes host exposure to microbial products, microbial metabolism changes the signals available to the host, and vagal pathways relay selected signals to the brain. These capacities jointly shape the conditions for neurotransmission, with some effects mediated through BRS3.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS1</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation">Vagal/ENS signalling</a></td><td>Can change central receptor expression and autonomic-linked transmitter tone</td><td>Conditional; largely preclinical</td><td><a href="/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011">Bravo et al., 2011</a> — Mouse study: a Lactobacillus strain altered emotional behaviour and central GABA receptor expression via the vagus nerve.</td></tr>
+<tr><td>Microbial metabolites and tryptophan handling</td><td>May alter precursor availability or neuroactive metabolite routing</td><td>Conditional; often mediated through BRS3</td><td><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Reviews microbiota–gut–brain signalling, including sex differences; it does not establish a clinical BRS5 → BRS1 treatment effect.</td></tr>
+</tbody>
+</table>
+</div>
+<p>A direct BRS5 → BRS1 claim should be reserved for vagal and selected metabolite signals. Inflammatory or kynurenine consequences of gut immune activation belong to <code>BRS5 → BRS3 → BRS1</code>. Stress-axis consequences belong to <a href="/docs/biological-targets/dependencies/brs5-to-brs6">BRS5 → BRS6</a>.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>Human causal evidence that gut interventions restore BRS1 neurotransmitter function is limited. Bravo et al. is a mouse vagus-dependent study, not a human ADHD trial. The dependency is retained as a conditional framework interpretation.</p>
 
 
 </div>
@@ -700,17 +704,22 @@ Maintains gut-vagal and enteric neuromodulation capacity through microbial, barr
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS5 maintain adaptive gut barrier and microbial immune containment that enables BRS3 to sustain proportionate inflammatory tone under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these gut–immune interface capacities, BRS5 functions as an upstream enabling system, reducing the likelihood that gut-derived immune signalling progressively amplifies systemic inflammatory burden within BRS3 as peripheral load accumulates. Maintaining BRS5 therefore complements direct immune-modulatory biology within BRS3 by preserving barrier containment rather than substituting for inflammatory regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS5 maintain gut barrier integrity, microbial ecological stability and gut-derived immune signalling containment required to limit inappropriate inflammatory spillover during prolonged physiological demand. Rather than acting through a single barrier mechanism, these integrated capacities collectively regulate how peripheral immune signals shape inflammatory tone within BRS3.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#omahony_serotonin_2015">O'Mahony et al., 2015</a> — Synthesised microbiota–gut–brain communication pathways linking gut ecology to peripheral and central inflammatory biology — supporting the framework interpretation that BRS5 gut–immune signalling shapes BRS3 inflammatory tone.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#slavich_stress_inflammation_2014">Slavich &amp; Irwin, 2014</a> — Established stress-to-inflammation signalling as a systems-level pathway reshaping immune and neuroendocrine biology — supporting the interpretation that gut–immune perturbation can propagate inflammatory burden across BRS3 and connected systems.</p></li>
-</ul>
+<p>The gut barrier influences which microbial products reach host tissues, while microbial ecology and metabolite production influence what is available to reach them. Together these capacities help limit inappropriate inflammatory spillover and shape the signals BRS3 must respond to.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS3</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td>Barrier/microbial immune sensing</td><td>Can increase systemic inflammatory signalling</td><td>Conditional</td><td>The attached evidence does not quantify this route in humans.</td></tr>
+<tr><td>Gut tryptophan / microbial metabolite traffic</td><td>Can alter precursor and neuroimmune metabolite supply</td><td>Conditional; downstream BRS1 effects are mediated</td><td><a href="/docs/papers/BRAIN-Diet-References#omahony_serotonin_2015">O'Mahony et al., 2015</a> — Reviews microbiota, tryptophan metabolism and serotonin along the gut–brain axis; it is not a barrier-integrity trial.</td></tr>
+</tbody>
+</table>
+</div>
+<p>This page is about inflammatory load, not neurotransmitter synthesis. Stress-driven inflammation remains <a href="/docs/biological-targets/dependencies/brs6-to-brs3">BRS6 → BRS3</a> and should not be counted as a BRS5 product.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>Barrier-to-inflammation biology is plausible, but the currently attached reviews do not demonstrate a quantitative gut-barrier lesion driving BRS3 in humans. O'Mahony et al. primarily review serotonin and tryptophan along the microbiome–gut–brain axis. Slavich and Irwin review stress-to-inflammation, which is a BRS6 route. The named dependency is retained as a framework interpretation pending stronger gut-immune evidence.</p>
+<p><a href="/docs/papers/BRAIN-Diet-References#slavich_stress_inflammation_2014">Slavich and Irwin, 2014</a> — Reviews stress as an inflammatory signal; assigned here only as a caution that inflammatory load may originate in BRS6 rather than BRS5.</p>
 
 
 </div>
@@ -730,17 +739,21 @@ Maintains gut-vagal and enteric neuromodulation capacity through microbial, barr
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS5 maintain adaptive microbial metabolite signalling capacity that enables BRS4 to sustain bioenergetic reserve under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these gut-derived metabolic signalling capacities, BRS5 functions as an upstream enabling system, reducing the likelihood that impaired microbial metabolite availability progressively constrains mitochondrial bioenergetic capacity within BRS4 as systemic metabolic load accumulates. Maintaining BRS5 therefore complements substrate and cofactor biology within BRS4 by preserving gut-derived energetic support rather than substituting for mitochondrial regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS5 maintain fermentable-fibre-driven microbial ecology, short-chain fatty acid signalling and gut-derived metabolic inputs required to support cellular energy handling during prolonged physiological demand. Rather than acting through a single metabolite, these integrated capacities collectively influence how peripheral metabolic signals shape bioenergetic reserve within BRS4.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard et al., 2014</a> — Linked mitochondrial energy metabolism, glucose handling and stress-related pathophysiology — supporting the framework interpretation that metabolic and neuroendocrine load shapes bioenergetic capacity within BRS4.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Synthesised microbial metabolite signalling intersecting metabolic and neuroendocrine adaptive regulation — supporting the interpretation of BRS5 as an upstream enabler of BRS4 bioenergetic performance.</p></li>
-</ul>
+<p>Fermentable substrates support microbial communities that produce short-chain fatty acids. These products can act as fuels or signals, depending on tissue exposure and utilisation. Their contribution to mitochondrial reserve is a conditional connection.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS4</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling">SCFA production and signalling</a></td><td>Potential fuel and signalling input to cellular energy metabolism</td><td>Conditional</td><td><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Reviews microbial metabolite signalling in gut–brain biology; it does not demonstrate that those metabolites restore mitochondrial reserve.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Do not treat Picard’s mitochondrial allostatic-load account as BRS5 evidence. That work concerns glucocorticoid and glucose load from BRS6. A genuine BRS5 → BRS4 claim requires metabolite-to-mitochondria evidence, not stress-to-mitochondria evidence reused from another dependency.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p><strong>Flagged for review.</strong> The previous citation set did not establish this named dependency: Picard et al. 2014 supports BRS6 → BRS4; Jaggar et al. 2020 is a gut–brain review, not a mitochondrial bioenergetics trial. The page is retained as a conditional SCFA/metabolite hypothesis until stronger human or mechanistic sources are attached. It should not be read as an evidenced energetic treatment pathway.</p>
+<p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard et al. (2014)</a> concerns the separate BRS6 → BRS4 stress pathway.</p>
 
 
 </div>
@@ -760,17 +773,21 @@ Maintains gut-vagal and enteric neuromodulation capacity through microbial, barr
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS5 maintain adaptive gut–vagal neuromodulation and microbial signalling that enables BRS6 to sustain stress-axis responsiveness under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these gut–brain interface capacities, BRS5 functions as an upstream enabling system, reducing the likelihood that impaired vagal or microbial signalling progressively disrupts autonomic and HPA-axis regulation within BRS6 as peripheral load accumulates. Maintaining BRS5 therefore complements neuroendocrine biology within BRS6 by preserving gut-derived modulatory input rather than substituting for stress-axis regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS5 maintain gut barrier integrity, microbial metabolite signalling and gut–vagal neuromodulation required to regulate autonomic tone and stress-axis responsiveness during prolonged physiological demand. Rather than acting through a single microbial pathway, these integrated capacities collectively shape how peripheral signals influence neuroendocrine recovery capacity within BRS6.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011">Bravo et al., 2011</a> — Demonstrated that gut microbiota modulate HPA-axis stress responses via vagal pathways — supporting the framework interpretation that BRS5 gut–vagal signalling shapes BRS6 stress-axis responsiveness.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#thayer_2012_22178086">Thayer et al., 2012</a> — Linked autonomic regulatory capacity to stress neurobiology and central nervous system function — supporting the interpretation of vagal–neuroendocrine integration as a BRS5 → BRS6 enabling pathway.</p></li>
-</ul>
+<p>Barrier integrity and microbial metabolism shape the signals reaching enteric and immune sensors. Vagal and autonomic pathways can relay selected signals to stress circuits, providing a route by which gut physiology may influence stress responsiveness and recovery.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS6</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation">Vagal/ENS signalling</a></td><td>Can alter HPA-axis and autonomic responses</td><td>Conditional; key evidence is preclinical</td><td><a href="/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011">Bravo et al., 2011</a> — Mouse study in which gut bacteria modulated stress-related central signalling via the vagus nerve.</td></tr>
+<tr><td>Autonomic coupling (HRV-related)</td><td>Associates vagal tone with stress neurobiology</td><td>Conditional; not gut-specific by itself</td><td><a href="/docs/papers/BRAIN-Diet-References#thayer_2012_22178086">Thayer et al., 2012</a> — Meta-analysis linking heart-rate variability to neuroimaging markers of stress and health; not a gut-metabolite trial.</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is a peripheral-to-stress-axis route. It should not be collapsed into BRS5 → BRS1. Transmitter effects, if any, remain <code>BRS5 → BRS6 → BRS1</code> or other mediated paths.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>Bravo et al. show vagus-dependent HPA-related effects in mice. Thayer et al. meta-analyse heart-rate variability and neuroimaging; that supports autonomic–brain coupling, not a demonstrated gut intervention on BRS6. The dependency is retained as conditional.</p>
 
 
 </div>

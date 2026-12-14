@@ -4,6 +4,7 @@ Generated from structured PM/KC records; excludes SOPs, lifestyle, tags and narr
 
 | Relationship ID | PM | Input | Accounting | Substance | Upstream / pool | Qualification |
 | --- | --- | --- | --- | --- | --- | --- |
+| BRS-X(Circadian-FM1-PM1)::PM1-DIT-1 | BRS-X(Circadian-FM1-PM1) | Caffeine | A PM-owned dietary relationship | caffeine |  | Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established. |
 | BRS-X(Circadian-FM1-PM3)::PM3-DIT-1 | BRS-X(Circadian-FM1-PM3) | Tryptophan | A PM-owned dietary relationship | tryptophan | BRS1-FM1-PM5 | Dietary input = Unset. Type A derived gate is unresolved because serotonin, N-acetylserotonin and melatonin are not canonical substance identities. No extra-intake claim. |
 | BRS-X(Circadian-FM1-PM3)::PM3-DIT-2 | BRS-X(Circadian-FM1-PM3) | S-adenosylmethionine (SAM) | E Endogenous/biochemical dependency | s-adenosylmethionine | BRS2-FM1-PM3 | Biochemical context/accounting retained independently of dietary-input applicability. Biochemical dependency only. Indirect dietary provision stays on BRS2 SAMe synthesis. No direct dietary requirement is classified here. |
 | BRS-X(Circadian-FM1-PM3)::PM3-DIT-3 | BRS-X(Circadian-FM1-PM3) | Acetyl-CoA | E Endogenous/biochemical dependency | acetyl-coa |  | Biochemical context/accounting retained independently of dietary-input applicability. Biochemical substrate only. Not a dietary requirement. |

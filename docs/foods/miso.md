@@ -76,6 +76,51 @@ nutrition_supplementary_sources:
     source_note: This value uses a documented composition interpretation. See FCIR-018.
     public_note: This value uses a documented composition interpretation.
     source_group: This value uses a documented composition interpretation.
+  - key: "arginine_usda_172442"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.784
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172442/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1695451."
+    evidence_material: "Miso"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172442"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.601
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172442/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1695446."
+    evidence_material: "Miso"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "l_carnitine_furusho_2026"
+    label: "L-Carnitine"
+    substance_id: "l-carnitine"
+    value: 0.22
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    source_note: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 0.22 ± 0.02 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store rice-koji miso"
+    preparation_state: "as purchased"
+    rank_eligible: false
+    measurement_kind: measured
+    unranked_reason: Study sample differs from the canonical cut or formulation.
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_relationships:
   - substance: Sodium
     relationship: contains
@@ -87,6 +132,16 @@ substance_relationships:
     evidence_material: Miso
     source_url: 'https://fdc.nal.usda.gov/food-details/172442/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: "L-Carnitine"
+    substance_id: "l-carnitine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 0.22 ± 0.02 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store rice-koji miso"
+    preparation_state: "as purchased"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    requires_supplementary_key: "l_carnitine_furusho_2026"
+    material_limitations: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
 ---
 ## Overview

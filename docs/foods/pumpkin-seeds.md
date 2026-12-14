@@ -240,6 +240,34 @@ nutrition_supplementary_sources:
     source_derivation_id: A
     source_data_points: 0
 
+  - key: "arginine_usda_170556"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 5.353
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170556/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1532866."
+    evidence_material: "Seeds, pumpkin and squash seed kernels, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170556"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.673
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170556/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1532869."
+    evidence_material: "Seeds, pumpkin and squash seed kernels, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

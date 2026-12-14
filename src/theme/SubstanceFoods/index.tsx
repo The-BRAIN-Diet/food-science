@@ -2,7 +2,8 @@ import {useDoc} from '@docusaurus/plugin-content-docs/client'
 import {resolveAggregateFoodSources} from '../../lib/aggregateFoodComposition.mjs'
 import {AggregateSourceTable} from '../../components/AminoAcidComposition'
 import React from "react"
-import {canonicalFoodRelationships} from "@site/src/data/foodSubstanceRelationships.mjs"
+import registry from "@site/registry/substances.json"
+import {canonicalFoodRelationships, familyFoodOccurrences} from "@site/src/data/foodSubstanceRelationships.mjs"
 import {CONSTITUENT_PATHWAY_PAGES, constituentPathwayFoods, relatedSubstancesForFood, relatedViaLabel} from "@site/src/data/relatedSubstanceRelationships.mjs"
 import {isPublicSupplementaryRow, substanceLabelsOverlap} from "@site/src/data/nutritionTableMapping"
 import { usePluginData } from "@docusaurus/useGlobalData"
@@ -57,6 +58,7 @@ type SubstanceRelationship = {
   evidence_material?: string
   requires_supplementary_key?: string
   chemical_form?: string
+  preparation_state?: string
 }
 
 type FoodRelationship = {
@@ -85,7 +87,7 @@ function DocItemImage({ relationship }: { relationship: FoodRelationship }) {
               typeof row.value === 'number' && isPublicSupplementaryRow(doc.frontMatter,row)).map(row =>
               <p key={row.key}>{row.value} {row.unit} {row.basis} · {row.measurement_kind}. {row.chemical_form}. {row.notes}</p>);
           })}
-          {(relationship.edges || [relationship.edge]).filter(edge=>edge.food_delivery_notes).map((edge,index)=><details key={index}><summary>Composition &amp; delivery qualification</summary><p>{edge.evidence_material}. {edge.chemical_form}.</p><p>{edge.food_delivery_notes}</p>{edge.source_url && <Link to={edge.source_url}>Primary composition source</Link>}</details>)}
+          {(relationship.edges || [relationship.edge]).filter(edge=>edge.food_delivery_notes).map((edge,index)=><details key={index}><summary>Composition &amp; delivery qualification</summary><p>{[edge.evidence_material, edge.preparation_state, edge.chemical_form].filter(Boolean).join(" · ")}</p><p>{edge.food_delivery_notes}</p>{edge.source_url && <Link to={edge.source_url}>Primary composition source</Link>}</details>)}
 
         </div>
       </div>
@@ -126,6 +128,7 @@ export default function SubstanceFoods({ tag, directOnly = false, emptyRelatedEx
   }
   const substanceFoods: FoodRelationship[] = []
   for (const food of uniqueFoods) {
+    if (food.frontMatter.retired_identity) continue
     const explicit = Array.isArray(food.frontMatter.substance_relationships)
       ? (canonicalFoodRelationships(food.frontMatter) as unknown[])
           .filter((item): item is SubstanceRelationship => {
@@ -140,7 +143,20 @@ export default function SubstanceFoods({ tag, directOnly = false, emptyRelatedEx
           })
       : []
 
-    if (explicit.length) substanceFoods.push({doc: food, edge:explicit[0], edges:explicit})
+    const inherited = familyFoodOccurrences(food.frontMatter, substance.id, registry).map(occurrence => ({
+      substance: occurrence.memberLabel,
+      relationship: "contains",
+      evidence_material: occurrence.material,
+      preparation_state: occurrence.preparation,
+      chemical_form: occurrence.chemicalForm,
+      source_url: occurrence.sourceUrl,
+      food_delivery_notes: [
+        occurrence.relationship === "glycoside-of" ? `Documented ${occurrence.memberLabel.toLowerCase()} glycosides.` : `Documented ${occurrence.memberLabel.toLowerCase()}.`,
+        occurrence.qualification,
+      ].filter(Boolean).join(" "),
+    }))
+    const edges = [...explicit, ...inherited]
+    if (edges.length) substanceFoods.push({doc: food, edge:edges[0], edges})
   }
 
   // Sort by order, then by title

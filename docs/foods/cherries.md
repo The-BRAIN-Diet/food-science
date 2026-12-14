@@ -93,6 +93,34 @@ nutrition_supplementary_sources:
     public_display: table
     evidence_status: supported
     source_url: 'https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf'
+  - key: "arginine_usda_171719"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.018
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171719/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1633879."
+    evidence_material: "Cherries, sweet, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171719"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.03
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171719/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1633882."
+    evidence_material: "Cherries, sweet, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Vitamin C
     relationship: contains

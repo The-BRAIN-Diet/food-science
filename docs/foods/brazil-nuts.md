@@ -61,6 +61,35 @@ substance_relationships:
     source_url: https://fdc.nal.usda.gov/food-details/170569/nutrients
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170569"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.14
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170569/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1534121."
+    evidence_material: "Nuts, brazilnuts, dried, unblanched"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170569"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.676
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170569/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1534124."
+    evidence_material: "Nuts, brazilnuts, dried, unblanched"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

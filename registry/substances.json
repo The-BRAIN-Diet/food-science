@@ -126,6 +126,35 @@
     "inchikey": "",
     "list_image": ""
   },
+  "chlorogenic-acids": {
+    "path": "bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acids.md",
+    "title": "Chlorogenic Acids",
+    "tags": [
+      "bioactive",
+      "polyphenol"
+    ],
+    "identity_type": "substance-family",
+    "family_members": {
+      "chlorogenic-acid": "member"
+    },
+    "list_image": "/img/icons/bioactive.svg"
+  },
+  "chlorogenic-acid": {
+    "path": "bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acid.md",
+    "tags": [
+      "bioactive",
+      "phenolic-acid",
+      "polyphenol"
+    ],
+    "title": "Chlorogenic Acid",
+    "aliases": [
+      "5-O-caffeoylquinic acid",
+      "5-caffeoylquinic acid",
+      "5-CQA"
+    ],
+    "inchikey": "CWVRJTMFETXNAD-JUHZACGLSA-N",
+    "list_image": "/img/icons/bioactive.svg"
+  },
   "hydroxytyrosol": {
     "path": "bioactive-compounds/polyphenols/phenolic-acids/hydroxytyrosol.md",
     "tags": [
@@ -990,6 +1019,24 @@
     "title": "Eriocitrin",
     "inchikey": "",
     "list_image": ""
+  },
+  "anthocyanins": {
+    "path": "bioactive-compounds/polyphenols/anthocyanins/index.md",
+    "title": "Anthocyanins",
+    "tags": [
+      "bioactive",
+      "polyphenol"
+    ],
+    "identity_type": "substance-family",
+    "family_members": {
+      "cyanidin": "glycoside-of",
+      "delphinidin": "glycoside-of",
+      "malvidin": "glycoside-of",
+      "peonidin": "glycoside-of",
+      "petunidin": "glycoside-of",
+      "pelargonidin": "glycoside-of"
+    },
+    "list_image": "/img/icons/bioactive.svg"
   },
   "pelargonidin": {
     "path": "bioactive-compounds/polyphenols/anthocyanins/pelargonidin.md",

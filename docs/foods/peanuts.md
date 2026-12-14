@@ -89,6 +89,51 @@ nutrition_supplementary_sources:
       the raw peanut composition panel and it is not ranking data.
     source_reference: '#food-source-1'
     notes: Serving exposure for roasted peanuts. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_172430"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 3.085
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172430/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1694552."
+    evidence_material: "Peanuts, all types, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172430"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.271
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172430/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1694555."
+    evidence_material: "Peanuts, all types, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_16087"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 32
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28"
+    source_note: "USDA Choline Release 2, NDB 16087, reports 32 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A)."
+    evidence_material: "Peanuts, all types, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Linoleic Acid
     relationship: contains
@@ -205,6 +250,16 @@ substance_relationships:
     preparation_state: roasted
     source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
     source_reference: '#food-source-1'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 16087, reports 32 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A)."
+    evidence_material: "Peanuts, all types, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28"
+    requires_supplementary_key: "pc_choline_moiety_usda_16087"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
   - id: usda-sr-173806

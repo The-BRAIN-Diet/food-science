@@ -1,0 +1,1121 @@
+{
+  "schema_version": 1,
+  "governance": "system/sop-lifestyle-six-atom-presentation.md",
+  "wheel_shortlist": [
+    "ascorbate-with-non-haem-iron",
+    "lower-phytate-rye-iron",
+    "pork-or-salmon-with-phytate-rich-meals",
+    "food-strategy-735d3d83f14f",
+    "folate-steaming",
+    "lower-phytate-cereal-zinc",
+    "food-strategy-b91b56073a99",
+    "broccoli-vitamin-c-retention",
+    "BRS3-FM3-PM7::PM7-SOP-FERMENTED-FOOD-1",
+    "fat-with-carotenoid-meals",
+    "cooled-reheated-starch",
+    "food-strategy-304668100177",
+    "carbohydrate-last-type-2-diabetes",
+    "BRS6-FM1-PM3::PM3-SOP-EARLY-EATING-1",
+    "BRS6-FM1-PM3::PM3-SOP-BLUEBERRY-1",
+    "BRS6-FM4-PM8::PM8-SOP-2",
+    "food-strategy-f10ef9a22773"
+  ],
+  "practices": [
+    {
+      "id": "BRS-X(Circadian-FM1-PM2)::PM2-SOP-1",
+      "title": "Defined meal schedules and plasma glucose rhythm timing",
+      "protocol_links": [
+        {
+          "pm": "BRS-X(Circadian-FM1-PM2)",
+          "atom_id": "PM2-SOP-1",
+          "source": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm2-feeding-time-circadian-synchronisation.mdx"
+        }
+      ],
+      "status": "admitted",
+      "assessment": {
+        "proposition_and_sources": "In controlled human laboratory schedules, changing the timing of meals changes the phase of the endogenous plasma glucose rhythm measured during a subsequent constant routine. [Wehrens](https://pubmed.ncbi.nlm.nih.gov/28578930/) · [Chellappa](https://pubmed.ncbi.nlm.nih.gov/34860550/)",
+        "evidence_and_rationale": "D2 direct phase measurement, B1 controlled exposure with fixed order in Wehrens, P1 informative direction with small samples, R1 independent corroboration of glucose timing across differing protocols.",
+        "application_boundary": "The studies used short controlled schedules in healthy adults. The glucose rhythm is a peripheral metabolic readout. The adipose PER2 result is specific to Wehrens. These comparisons do not establish an optimal eating window, a universal shift-work regimen or lasting clinical benefit.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      }
+    },
+    {
+      "id": "BRS-X(Hormones-PM4)::PM4-SOP-1",
+      "title": "Low-GI dietary pattern in PCOS",
+      "protocol_links": [
+        {
+          "pm": "BRS-X(Hormones-PM4)",
+          "atom_id": "PM4-SOP-1",
+          "source": "docs/biological-targets/brs-x/hormones/fm1/brs-x-hormones-pm4-metabolic-reproductive-hormone-integration.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "BRS-X(Hormones-PM7)::PM7-SOP-1",
+      "title": "Wheat bran",
+      "protocol_links": [
+        {
+          "pm": "BRS-X(Hormones-PM7)",
+          "atom_id": "PM7-SOP-1",
+          "source": "docs/biological-targets/brs-x/hormones/fm1/brs-x-hormones-pm7-circulating-sex-hormone-availability.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "BRS1-FM3-PM7::PM7-SOP-DHA-1",
+      "title": "Defined DHA supplementation in older adults with low baseline DHA intake",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM3-PM7",
+          "atom_id": "PM7-SOP-DHA-1",
+          "source": "docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "BRS3-FM3-PM7::PM7-SOP-EPA-DHA-TAN-1",
+      "title": "Five softgels daily for eight weeks with the evening meal, providing approximately 1.62 g EPA, 1.09 g DHA and 0.24 g n‑3 DPA per day. Both arms took 81 mg/day aspirin.",
+      "protocol_links": [
+        {
+          "pm": "BRS3-FM3-PM7",
+          "atom_id": "PM7-SOP-EPA-DHA-TAN-1",
+          "source": "docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS3-FM3-PM7::PM7-SOP-FERMENTED-FOOD-1",
+      "title": "Ten-week high-fermented-food dietary pattern",
+      "protocol_links": [
+        {
+          "pm": "BRS3-FM3-PM7",
+          "atom_id": "PM7-SOP-FERMENTED-FOOD-1",
+          "source": "docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS4-FM1-PM3::PM3-SOP-COINGESTION-1",
+      "title": "Creatine monohydrate with carbohydrate or protein–carbohydrate during loading",
+      "protocol_links": [
+        {
+          "pm": "BRS4-FM1-PM3",
+          "atom_id": "PM3-SOP-COINGESTION-1",
+          "source": "docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "BRS5-FM2-PM5::PM5-SOP-POTATO-RS2-1",
+      "title": "Unheated extracted potato resistant-starch supplementation",
+      "protocol_links": [
+        {
+          "pm": "BRS5-FM2-PM5",
+          "atom_id": "PM5-SOP-POTATO-RS2-1",
+          "source": "docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-BLUEBERRY-1",
+      "title": "45 g/day freeze-dried whole-blueberry powder in two smoothies for six weeks",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM3",
+          "atom_id": "PM3-SOP-BLUEBERRY-1",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS6-FM1-PM3::PM3-SOP-EARLY-EATING-1",
+      "title": "Six-hour early eating window with weight-maintenance feeding",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM3",
+          "atom_id": "PM3-SOP-EARLY-EATING-1",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS6-FM4-PM8::PM8-SOP-1",
+      "title": "Hypocaloric dietary weight-loss programme in adults with obesity",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM4-PM8",
+          "atom_id": "PM8-SOP-1",
+          "source": "docs/biological-targets/brs6/fm4/brs6-fm4-pm8-metabolic-inflammation-and-adipose-stress-signalling.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "BRS6-FM4-PM8::PM8-SOP-2",
+      "title": "Milled flaxseed in the studied balanced-diet protocol",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM4-PM8",
+          "atom_id": "PM8-SOP-2",
+          "source": "docs/biological-targets/brs6/fm4/brs6-fm4-pm8-metabolic-inflammation-and-adipose-stress-signalling.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "ascorbate-with-non-haem-iron",
+      "title": "Consume a tested ascorbate-rich food with the non-haem iron meal to increase iron absorption",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM3",
+          "atom_id": "PM3-SOP-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx"
+        }
+      ],
+      "owners": [
+        "docs/substances/nutrients/micronutrients/minerals/trace/iron.md"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation.mdx"
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Consume a tested ascorbate-rich food with the non-haem iron meal to increase iron absorption.** Adding 100 g guava to the habitual rice meal increased isotope-derived iron absorption in 16 adolescents per the study abstract; fractional zinc absorption did not significantly improve. In a sequential field study, limeade supplying 25 mg ascorbate with meals increased mean absorption from 6.6% to 22.9%. An independent longer limeade trial found no iron-status improvement. [Guava study](https://pubmed.ncbi.nlm.nih.gov/23596161/) · [Díaz 2003](https://pubmed.ncbi.nlm.nih.gov/12936926/) · [García 2003](https://ajcn.nutrition.org/article/S0002-9165%2822%2903294-4/fulltext)",
+        "evidence_and_rationale": "**Food-pair family D2/B1/P1/R1 = 5/8.** Direct human isotope endpoints; within-person contrasts and objective tracing offset some bias, with non-randomised order or period limitations. Small cohorts and heterogeneous matrices constrain precision. Guava and limeade conceptually replicate an absorption proposition, not the exact portion or iron-status outcome. The exact guava and limeade protocols each score **4/8 with R0**.",
+        "application_boundary": "**Everyday food pairing with scoped examples. Propose expanding the BRS1 PM3 iron-delivery SOP evidence with these food variants**, sharing the qualified upstream link with PM4 and PM5. The existing Siegenberg added-ascorbate pin stays unscored pending original allocation/control and paired-uncertainty verification. Do not overwrite that pin or imply demonstrated efficacy for an arbitrary fruit/legume portion. [Siegenberg 1991](https://doi.org/10.1093/ajcn/53.2.537)",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "status": "admitted",
+      "separate_assessments": [
+        {
+          "variant": "guava with the studied rice meal",
+          "status": "provisional",
+          "proposition_and_sources": "[Adding 100 g guava to the habitual rice meal increased measured iron absorption in 16 adolescents](https://pubmed.ncbi.nlm.nih.gov/23596161/).",
+          "evidence_and_rationale": "Direct human isotope endpoint and objective within-person measurement. Small cohort, meal-specific estimate and no independent replication of the exact meal. Fractional zinc absorption did not significantly improve.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4
+        },
+        {
+          "variant": "limeade with the studied meals",
+          "status": "provisional",
+          "proposition_and_sources": "[Limeade supplying 25 mg ascorbate with meals increased mean measured iron absorption from 6.6% to 22.9% in the sequential field study](https://pubmed.ncbi.nlm.nih.gov/12936926/).",
+          "evidence_and_rationale": "Direct human isotope endpoint and objective within-person measurement. Sequential design and limited precision for other meal matrices. No independent replication of the exact protocol. A separate longer study found no improvement in iron status.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4
+        }
+      ]
+    },
+    {
+      "id": "black-tea-after-iron-meal",
+      "title": "Black tea one hour after rather than with an iron-containing porridge meal",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM3",
+          "atom_id": "PM3-SOP-TEA-TIMING-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx"
+        },
+        {
+          "pm": "BRS1-FM1-PM4",
+          "atom_id": "PM4-SOP-TEA-TIMING-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx"
+        },
+        {
+          "pm": "BRS1-FM1-PM5",
+          "atom_id": "PM5-SOP-TEA-TIMING-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "protocol_links": [],
+      "id": "broccoli-vitamin-c-retention",
+      "title": "Use the tested no-immersion cooking method to retain vitamin C in selected vegetables",
+      "owners": [
+        "docs/foods/broccoli.md"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling.mdx"
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Steam rather than boil the tested broccoli to retain vitamin C.** Lee reports vegetable- and method-specific true retention accounting for weight change. Yuan found better vitamin C retention with steaming in the tested broccoli comparison. [Lee 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6049644/) · [Yuan 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2722699/)",
+        "evidence_and_rationale": "**D2/B1/P1/R1 = 5/8** for matched broccoli steaming versus boiling under the studied conditions. Objective composition assays, limited batches and time/temperature regimes, independent conceptual corroboration. No score for a universal cooking hierarchy.",
+        "application_boundary": "**Everyday. New evidence to link on broccoli and to BRS3 PM6 as upstream vitamin C provision.** Propose a food-level retention example. Do not imply increased antioxidant recycling or transfer to spinach, all cooking durations or all vitamins.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "status": "admitted"
+    },
+    {
+      "protocol_links": [],
+      "id": "carbohydrate-last-type-2-diabetes",
+      "title": "Eat the carbohydrate portion after the other tested meal components to reduce acute glucose excursions in studied adults with type 2 diabetes",
+      "owners": [
+        "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Eat the carbohydrate portion after the other tested meal components to reduce acute glucose excursions in studied adults with type 2 diabetes.** Shukla reports a smaller postprandial glucose excursion; the independent vegetables-first crossover supports the broader sequencing proposition with a different meal. [Shukla 2017](https://pubmed.ncbi.nlm.nih.gov/28989726/) · [Imai crossover](https://www.jstage.jst.go.jp/article/tonyobyo/55/1/55_1_1/_article/-char/en)",
+        "evidence_and_rationale": "**D2/B1/P1/R1 = 5/8** for studied acute comparisons in type 2 diabetes. Crossover and objective glucose measures; limited sample, exposure visibility and meal-specific estimates. R1 conceptual.",
+        "application_boundary": "**Practical in the studied context.** Propose a BRS6 PM2 sequencing SOP for the measured outcome alongside the existing PM1 fish–rice gastric-emptying variant. Connect the two without pooling endpoints or implying clinical benefit.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "related_practice_ids": [
+        "food-strategy-053016fdaaca"
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "chilled-potato-resistant-starch",
+      "title": "Chill the tested cooked potatoes to increase measured resistant starch relative to hot service",
+      "owners": [
+        "docs/foods/potatoes.md"
+      ],
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Chill the tested cooked potatoes to increase measured resistant starch relative to hot service.** Raatz compared three cultivars and baking/boiling, with chilled samples higher than hot and reheated samples overall. [Raatz 2016](https://pubmed.ncbi.nlm.nih.gov/27132853/)",
+        "evidence_and_rationale": "**D2/B1/P1/R0 = 4/8** for the exact potato contrast. Structured cooking/temperature comparison and objective assay, restricted material and single experimental line. Different cultivars within the same study are not independent studies.",
+        "application_boundary": "**Specified preparation, composition only.** Keep the qualified potato record. Do not recover the extracted-potato RS2 supplement as a whole-potato SOP or use the experimental six-day holding condition as household guidance.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "adjusted_sec": 4
+      },
+      "status": "provisional"
+    },
+    {
+      "id": "controlled-brown-bean-phytate-reduction",
+      "title": "Controlled soaking and phytate degradation in brown beans",
+      "status": "unestablished",
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "In the tested brown-bean preparation, controlled soaking at pH 7 and 55 °C for 4, 8 and 17 hours reduced measured phytate by 79%, 87% and 98%, respectively. [Gustafsson and Sandberg](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1365-2621.1995.tb05626.x)",
+        "evidence_and_rationale": "D2 for the tested chemical endpoint. R0 for the exact procedure. Assessment Gaps for B and P: accessible primary abstract gives results but does not resolve analytical controls, sample preparation across comparisons, independent batches or variability. A separate common-bean soaking and cooking experiment found lower phytate, while Lestienne et al. found that reductions varied by grain or legume and that iron could leach into soak water. This is complementary evidence for preparation-dependent composition, not replication of the exact 55 °C brown-bean treatment. Neither study closes the original B/P gaps. [Common-bean experiment](https://www.jstage.jst.go.jp/article/jnsv1973/49/2/49_2_81/_article/-char/en) · [Lestienne et al.](https://horizon.documentation.ird.fr/exl-doc/pleins_textes/divers11-08/010036800.pdf).",
+        "application_boundary": "Lower phytate in the laboratory does not establish human iron or zinc absorption, including after final household cooking. Laboratory composition evidence only. A warm or acidified soak has no verified household time–temperature control, microbiological or residual lectin validation in this evidence. Follow the dried-bean package and local safety guidance for soaking and thorough boiling in fresh water. [EFSA lectin assessment](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk).",
+        "factors": {
+          "D": 2,
+          "B": null,
+          "P": null,
+          "R": 0
+        },
+        "adjusted_sec": null
+      }
+    },
+    {
+      "id": "controlled-pulse-steeping-alpha-galactosides",
+      "title": "Controlled steeping and alpha-galactoside reduction in pulses",
+      "status": "provisional",
+      "owners": [
+        "docs/foods/lentils.md",
+        "docs/foods/chickpeas.md"
+      ],
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "The tested 3-hour pH 4, 45 °C steeping treatment reduced seed alpha-galactosides by up to 65% in chickpeas, 85% in lentils and 52% in beans. The study distinguished hydrolysis from diffusion into soak water. [Avezum et al.](https://www.sciencedirect.com/science/article/pii/S0963996924008020)",
+        "evidence_and_rationale": "D2 for assayed seed composition. B1 defined temperature and pH contrasts and measurements of sugars in seed and water. P1 species-specific reductions resolve direction under the tested conditions but do not characterise household variability. R0 for the exact process. Existing Vidal-Valverde lentil soaking evidence supports the broader phenomenon under different conditions, without replicating this protocol.",
+        "application_boundary": "Changes in seed raffinose-family oligosaccharides do not establish symptom relief, mineral absorption or downstream microbial effects. Recipe performance depends on seed identity, soak-water disposal and the subsequent cook. Laboratory composition evidence only. A warm or acidified soak has no verified household time–temperature control, microbiological or residual lectin validation in this evidence. Follow the dried-bean package and local safety guidance for soaking and thorough boiling in fresh water. [EFSA lectin assessment](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk).",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "adjusted_sec": 4
+      }
+    },
+    {
+      "protocol_links": [],
+      "id": "cooled-reheated-starch",
+      "title": "Refrigerate and reheat the tested cooked white rice or chickpea pasta to raise measured resistant starch relative to the same freshly cooked food",
+      "owners": [
+        "docs/foods/rice.md",
+        "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/resistant-starch.md"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling.mdx"
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Refrigerate and reheat the tested cooked white rice or chickpea pasta to raise measured resistant starch relative to the same freshly cooked food.** The reported contrasts were 1.65 vs 0.64 g/100 g for rice and 3.65 vs 1.83 g/100 g for chickpea pasta. Both used 24 hours at 4°C before reheating. [Sonia 2015](https://apjcn.qdu.edu.cn/24_4_24.pdf) · [Bojarczuk 2024](https://doi.org/10.3390/metabo14110585)",
+        "evidence_and_rationale": "**Each exact food: D2/B1/P1/R0 = 4/8.** Defined same-food comparisons and objective assays resolve direction; limited material and analytical replication constrain magnitude. **Scoped family across these two tested foods: D2/B1/P1/R1 = 5/8**, as independent conceptual replication of preparation-dependent formation. This cannot be applied to every starch or treated as replication of either exact recipe.",
+        "application_boundary": "**Everyday with specified handling.** Propose one preparation family with separate food variants under BRS5 KC1/PM5 substrate provision. Keep preparation and food-safety qualifications already on the rice page. No assumption of butyrate formation or epithelial effects.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "separate_assessments": [
+        {
+          "proposition_and_sources": "**The specified cooled/reheated white rice or chickpea pasta lowers the measured acute glycaemic response relative to the freshly cooked comparator.** Sonia’s single-blind randomised crossover enrolled 15 healthy adults; glucose iAUC was 125 vs 152 mmol·min/L, p=0.047. Bojarczuk tested 12 healthy adults and reported GI 33 vs 39. In each, higher measured resistant starch and lower glycaemia co-occurred. [Rice](https://apjcn.qdu.edu.cn/24_4_24.pdf) · [Chickpea pasta](https://www.mdpi.com/2218-1989/14/11/585)",
+          "evidence_and_rationale": "**Each exact food D2/B1/P1/R0 = 4/8.** Controlled within-person meals and measured glucose; small groups and a marginal rice estimate limit precision. The other food provides conceptual support for the preparation family, not replication of an exact glycaemic response.",
+          "application_boundary": "**Everyday with preparation limits, research evidence for the regulatory proposition.** Preserve BRS6 PM1 SF3 and the withdrawn glucose-entry SOP disposition. Propose a qualified acute glycaemia candidate under BRS6–FM1–PM2. No evidence that resistance caused the difference, that glucose appearance slowed, or that fermentation increased.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "contextual_pm_links": [
+            "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+          ],
+          "status": "provisional"
+        }
+      ],
+      "variants": [
+        "cooked white rice",
+        "tested chickpea pasta"
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "fat-with-carotenoid-meals",
+      "title": "Include fat with the tested raw vegetable meals to improve carotenoid absorption",
+      "protocol_links": [
+        {
+          "pm": "BRS5-FM1-PM1",
+          "atom_id": "PM1-SOP-1",
+          "source": "docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity.mdx"
+        }
+      ],
+      "owners": [
+        "docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity.mdx"
+      ],
+      "contextual_pm_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Include fat with the tested raw vegetable meals to improve carotenoid absorption.** Brown’s dressing study and Unlu’s avocado/avocado-oil studies support meal absorption; Kim’s randomised crossover adds scrambled whole egg as a tested matrix. With 150 g eggs, TRL carotenoids increased, while the smaller egg serving did not significantly increase total carotenoid AUC. Unlu tested avocado fruit with salsa for lycopene, and avocado fruit or oil with salad for the reported salad carotenoids. [Brown 2004](https://doi.org/10.1093/ajcn/80.2.396) · [Unlu 2005](https://doi.org/10.1093/jn/135.3.431) · [Kim 2015](https://pubmed.ncbi.nlm.nih.gov/26016861/)",
+        "evidence_and_rationale": "**D2/B1/P1/R1 = 5/8** for the scoped meal family. Within-person controlled meals and TRL assays, with small cohorts and differing fat matrices limiting magnitude. Independent studies conceptually replicate uptake, with no exact replication of individual variants. **Egg–salad alone 4/8 with R0.**",
+        "application_boundary": "**Everyday at the family level; tested portions for exact variants.** Retain BRS5–FM1–PM1 SOP1 and propose adding meal variants to its evidence. Discuss provitamin-A absorption in that PM. Lycopene has no provitamin-A role and belongs with the food/substance evidence unless independently connected to a relevant PM operation.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "status": "admitted"
+    },
+    {
+      "id": "folate-steaming",
+      "title": "Steam rather than boil the tested spinach or broccoli to retain total folate",
+      "protocol_links": [
+        {
+          "pm": "BRS2-FM1-PM1",
+          "atom_id": "PM1-SOP-FOLATE-STEAM-1",
+          "source": "docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation.mdx"
+        }
+      ],
+      "owners": [
+        "docs/foods/broccoli.md",
+        "docs/foods/spinach.md"
+      ],
+      "contextual_pm_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Steam rather than boil the tested spinach or broccoli to retain total folate.** McKillop found 100% vs 49% retention in spinach and 91% vs 44% in broccoli under the tested cooking conditions. Independent industrial steam-versus-water blanching gives partial corroboration on the same vegetables. [McKillop 2002](https://pubmed.ncbi.nlm.nih.gov/12493090/) · [De Souza and Eitenmiller 1986](https://doi.org/10.1111/j.1365-2621.1986.tb13895.x)",
+        "evidence_and_rationale": "**D2/B1/P1/R1 = 5/8.** Direct food assay; controlled cooking and assay QC protect against key biases, but the sampling and laboratory setting are restricted. Duplicate assays and three experiments inform direction and variability without resolving all domestic conditions. Independent blanching is conceptual replication; it is a different process.",
+        "application_boundary": "**Everyday. Propose completing BRS2–FM1–PM1 SOP-FOLATE-STEAM and returning it to the practical inventory after approval.** The outcome is total folate retained, with no folate-vitamer, absorption or remethylation claim.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-00271bfb09df",
+      "title": "Isomaltulose instead of sucrose in the studied sugar-load comparison",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-9",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-053016fdaaca",
+      "title": "Fish before rice in the studied meal sequence",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-2",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-07783aa4511c",
+      "title": "EPA+DHA supplementation (studied combined formulation)",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM3-PM7",
+          "atom_id": "PM7-SOP-2",
+          "source": "docs/biological-targets/brs6/fm3/brs6-fm3-pm7-vagal-tone-hrv-regulation.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-1f42c89b4a16",
+      "title": "Twelve-week supplied diet: LA 1% energy, EPA .16% and DHA .38%; compare low-LA/low-n3 and high-LA/low-n3 diets.",
+      "protocol_links": [
+        {
+          "pm": "BRS-X(ECS-PM2)",
+          "atom_id": "PM2-SOP-LOW-LA-HIGH-N3-1",
+          "source": "docs/biological-targets/brs-x/ecs/fm1/brs-x-ecs-pm2-omega-3-derived-endocannabinoidome-signalling.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-2795f34292bc",
+      "title": "20 g whey versus casein in the tested older-adult drink",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM1",
+          "atom_id": "PM1-SOP-WHEY-CASEIN-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-296741631293",
+      "title": "Glutamine for selected postinfectious IBS-D",
+      "protocol_links": [
+        {
+          "pm": "BRS5-FM1-PM1",
+          "atom_id": "PM1-SOP-GLUTAMINE-1",
+          "source": "docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-2b4f3e1e8a5d",
+      "title": "The tested high-slowly-digestible-starch breakfast in place of extruded cereal",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-3",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-304668100177",
+      "title": "Tested bran-enriched wheat pasta in place of control wheat bread",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-11",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-30f51165f095",
+      "title": "The tested beta-glucan addition to a polenta meal",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-7",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-330542e5f55b",
+      "title": "Egg-yolk phospholipid versus choline bitartrate",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM2-PM6",
+          "atom_id": "PM6-SOP-EGG-PHOSPHOLIPID-1",
+          "source": "docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-39329d80422a",
+      "title": "The studied whey preload before a carbohydrate meal",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-4",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-4601009eb275",
+      "title": "Diet-induced weight reduction when excess adiposity is relevant",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM3",
+          "atom_id": "PM3-SOP-1",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-485ec8fa28a2",
+      "title": "Less-processed whole-grain food package (two-week trial)",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM2",
+          "atom_id": "PM2-SOP-2",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+        }
+      ],
+      "status": "provisional",
+      "assessment": {
+        "proposition_and_sources": "The tested less-processed whole-grain package improved short-term glycaemia in adults with type 2 diabetes over two weeks versus finely milled whole-grain foods. [Reynolds et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7372063/)",
+        "evidence_and_rationale": "D2 for the measured package comparison. B1 randomised crossover with glucose monitoring but visibly different foods and free-living intake. P1 informative short-term glucose outcomes with a small study. R0 for the two-week package and variability claim. A separate meal study supports acute postprandial effects of bread particle size. [Four-bread trial](https://pubmed.ncbi.nlm.nih.gov/31744812/).",
+        "application_boundary": "The acute bread trial does not replicate two-week glycaemic variability. Neither study establishes HbA1c or clinical outcomes from the package.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "adjusted_sec": 4
+      }
+    },
+    {
+      "id": "food-strategy-6d9c0fa97324",
+      "title": "Minced rather than intact beef in the tested older-adult meal",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM1",
+          "atom_id": "PM1-SOP-DEFERRED-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-735d3d83f14f",
+      "title": "Tested fish-meal versus fish-oil capsule regimens over 16 weeks",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM3-PM7",
+          "atom_id": "PM7-SOP-FISH-CAPSULES-1",
+          "source": "docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-8ae28ecbcef4",
+      "title": "Vitamin C supplementation and vitamin E retention",
+      "protocol_links": [
+        {
+          "pm": "BRS3-FM2-PM6",
+          "atom_id": "PM6-SOP-VITAMIN-C-RETENTION-1",
+          "source": "docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-9693baf6cdc4",
+      "title": "Conditional oral arginine supplementation in the tested type-2-diabetes protocol",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM3",
+          "atom_id": "PM3-SOP-DEFERRED-1",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-abe6da411a78",
+      "title": "Early time-restricted eating (8 am–2 pm)",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM2-PM4",
+          "atom_id": "PM4-SOP-2",
+          "source": "docs/biological-targets/brs6/fm2/brs6-fm2-pm4-cortisol-rhythm-regulation.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-b82469682ec7",
+      "title": "Wholemeal rye bread in place of the tested refined wheat bread",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM1",
+          "atom_id": "PM1-SOP-1",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-b91b56073a99",
+      "title": "25 mL/day (22 g) raw olive oil replacing other raw fats; 366 versus 2.7 mg/kg phenolics, with intermediate 164 mg/kg arm; three weeks each, two-week washouts.",
+      "protocol_links": [
+        {
+          "pm": "BRS3-FM2-PM5",
+          "atom_id": "PM5-SOP-PHENOLIC-OLIVE-OIL-1",
+          "source": "docs/biological-targets/brs3/fm2/brs3-fm2-pm5-lipid-peroxidation-control.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-c40bd474f157",
+      "title": "25% energy restriction for six months versus weight-maintenance control; separate12.5% restriction plus12.5% exercise arm not pooled.",
+      "protocol_links": [
+        {
+          "pm": "BRS4-FM4-PM9",
+          "atom_id": "PM9-SOP-CALORIE-RESTRICTION-1",
+          "source": "docs/biological-targets/brs4/fm4/brs4-fm4-pm9-mitochondrial-biogenesis.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-c8d6c2de9a7c",
+      "title": "Use validated phytate-reducing preparation methods for high-phytate cereals",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM3",
+          "atom_id": "PM3-SOP-2",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx"
+        },
+        {
+          "pm": "BRS1-FM1-PM4",
+          "atom_id": "PM4-SOP-PHYTASE-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx"
+        },
+        {
+          "pm": "BRS1-FM1-PM5",
+          "atom_id": "PM5-SOP-PHYTASE-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "food-strategy-d01445d73fbe",
+      "title": "Consider creatine monohydrate only in defined low-intake or high-demand contexts",
+      "protocol_links": [
+        {
+          "pm": "BRS4-FM1-PM3",
+          "atom_id": "PM3-SOP-2",
+          "source": "docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-e67a5bf54b65",
+      "title": "Early eating with front-loaded calories (six-day trial)",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM1-PM2",
+          "atom_id": "PM2-SOP-3",
+          "source": "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-f10ef9a22773",
+      "title": "Food-related mindfulness training",
+      "protocol_links": [
+        {
+          "pm": "BRS6-FM4-PM9",
+          "atom_id": "PM9-SOP-1",
+          "source": "docs/biological-targets/brs6/fm4/brs6-fm4-pm9-stress-induced-appetite-reward-drive-modulation.mdx"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "food-strategy-f69b067d45e3",
+      "title": "Tested fibre/fruit-rich mixed meal versus the high-fat/high-carbohydrate comparison",
+      "protocol_links": [
+        {
+          "pm": "BRS3-FM1-PM1",
+          "atom_id": "PM1-SOP-DEFERRED-1",
+          "source": "docs/biological-targets/brs3/fm1/brs3-fm1-pm1-nf-kb-signalling-regulation.mdx"
+        },
+        {
+          "pm": "BRS3-FM1-PM2",
+          "atom_id": "PM2-SOP-DEFERRED-1",
+          "source": "docs/biological-targets/brs3/fm1/brs3-fm1-pm2-gut-derived-inflammatory-signalling.mdx"
+        },
+        {
+          "pm": "BRS5-FM1-PM2",
+          "atom_id": "PM2-SOP-DEFERRED-1",
+          "source": "docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment.mdx"
+        }
+      ],
+      "status": "unestablished"
+    },
+    {
+      "id": "food-strategy-pm1-cooked-egg-1",
+      "title": "Boiled rather than raw eggs in the tested postexercise meal",
+      "protocol_links": [
+        {
+          "pm": "BRS1-FM1-PM1",
+          "atom_id": "PM1-SOP-COOKED-EGG-1",
+          "source": "docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation.mdx"
+        }
+      ],
+      "status": "provisional"
+    },
+    {
+      "id": "lower-phytate-cereal-zinc",
+      "title": "Use tested leavening that reduces bran phytate to improve zinc absorption",
+      "protocol_links": [
+        {
+          "pm": "BRS2-FM1-PM2",
+          "atom_id": "PM2-SOP-MALTED-OATS-1",
+          "source": "docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation.mdx"
+        }
+      ],
+      "owners": [
+        "docs/foods/oats.md"
+      ],
+      "contextual_pm_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Use the specified malted and soaked oats rather than untreated oats in the studied porridge.** Larsson found fractional zinc absorption of 18.3% versus 11.8%; a separate iron experiment found 6.0% versus 4.4% under the lowest phytate condition. [Larsson 1996](https://doi.org/10.1079/BJN19960075) **Use tested leavening that reduces bran phytate to improve zinc absorption.** Nävert measured increased zinc absorption with reduced-phytate bran bread; adding phytate back attenuated the response. [Nävert 1985](https://doi.org/10.1079/BJN19850009)",
+        "evidence_and_rationale": "**Zinc D2/B1/P1/R0 = 4/8.** Direct human isotope comparison and defined food material; small meal experiments limit precision and independent replication of the exact recipe is absent. Iron is a separate outcome, not another zinc replication. **Exact bread D2/B1/P1/R0 = 4/8.** Direct human tracer outcome and phytate-addback control; uncertain applicability and magnitude across recipes. **Combined with malted oats, D2/B1/P1/R1 = 5/8** for the scoped proposition that verified phytate reduction in the tested oat and bran meals improved fractional zinc absorption. Recipes remain different.",
+        "application_boundary": "**Defined preparation. New evidence for BRS2 PM2.** Propose one cereal phytate-reduction supply family with separately described variants. Keep the exact malted-oat SEC and add bread provenance. No finished-product equivalence inferred.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "separate_assessments": [
+        {
+          "variant": "malted and soaked oat porridge",
+          "proposition_and_sources": "**Use the specified malted and soaked oats rather than untreated oats in the studied porridge.** Larsson found fractional zinc absorption of 18.3% versus 11.8%; a separate iron experiment found 6.0% versus 4.4% under the lowest phytate condition. [Larsson 1996](https://doi.org/10.1079/BJN19960075)",
+          "evidence_and_rationale": "**Zinc D2/B1/P1/R0 = 4/8.** Direct human isotope comparison and defined food material; small meal experiments limit precision and independent replication of the exact recipe is absent. Iron is a separate outcome, not another zinc replication.",
+          "application_boundary": "**Defined preparation.** Record the completed provisional appraisal on the existing BRS2–FM1–PM2 malted-oats SOP for approval, preserving its existing disposition. Ordinary soaking does not reproduce controlled malting.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        }
+      ],
+      "status": "admitted"
+    },
+    {
+      "protocol_links": [],
+      "id": "lower-phytate-rye-iron",
+      "title": "Choose the tested sourdough-dephytinised wholegrain rye bread over the high-phytate comparator to increase meal iron absorption",
+      "owners": [
+        "docs/foods/sourdough-bread.md"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation.mdx"
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Choose the tested sourdough-dephytinised wholegrain rye bread over the high-phytate comparator to increase meal iron absorption.** Two single-blind double-isotope crossovers in women (8 and 17 analysed) reported 7.0% vs 19.1% at 80 g and a 3.5-fold mean paired ratio at 120 g. The comparator used scalded rye; fermentation products also differed. Brune independently supports the low-phytate rye-bread absorption proposition. A 12-week parallel trial did not find improved iron status. [Hoppe 2025](https://doi.org/10.3390/nu17243891) · [Brune 1992](https://jn.nutrition.org/article/S0022-3166%2823%2904587-X/fulltext) · [Hoppe longer trial](https://pubmed.ncbi.nlm.nih.gov/29796932/)",
+        "evidence_and_rationale": "**D2/B1/P1/R1 = 5/8** for defined lower-phytate rye breads and acute iron absorption. Objective paired isotope measurements and matched iron support bias protection; fixed ABBA sequence, processing differences and small samples limit inference. Both Hoppe cohorts support consistency, with Brune as the separate research line. No isolated phytate mediation or long-term status inference.",
+        "application_boundary": "**Defined product. New priority for approval.** Extend the sourdough food page and propose a distinct bread-preparation variant in the shared BRS1 PM3–5 iron-delivery family. A sourdough label alone does not establish comparable phytate reduction or response.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "related_practice_ids": [
+        "food-strategy-c8d6c2de9a7c"
+      ],
+      "status": "admitted"
+    },
+    {
+      "id": "milled-flaxseed-delivery",
+      "title": "Mill flaxseed for ALA and enterolignan exposure",
+      "owners": [
+        "docs/foods/flax-seeds.md"
+      ],
+      "related_practice_ids": [
+        "BRS6-FM4-PM8::PM8-SOP-2"
+      ],
+      "status": "provisional",
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "Milled seed, baked into the tested muffins, increased plasma alpha-linolenic acid (ALA) from baseline at one month. Whole-seed recipients did not show a significant rise. [Austria et al.](https://pubmed.ncbi.nlm.nih.gov/18689552/)",
+        "evidence_and_rationale": "D2 for the reported plasma response, with the significance pattern alone insufficient to establish the between-form contrast. B1 randomised forms and objective concentrations, with differential attrition. P1 informative direction within the milled arm, with no verified comparative effect interval. R0 for this exact form comparison. A separate milled-dose trial supports plasma exposure without a whole-seed comparator. [Dose study](https://pubmed.ncbi.nlm.nih.gov/25808116/).",
+        "application_boundary": "Used as preparation evidence. Plasma ALA, EPA/DHA conversion and adiponectin are distinct outcomes.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "adjusted_sec": 4
+      },
+      "separate_assessments": [
+        {
+          "proposition_and_sources": "Ground flaxseed increased relative plasma enterolignan exposure versus whole and crushed seed in a 12-person randomised crossover. Whole and crushed seed yielded 28% and 43% of exposure relative to ground seed, respectively. [Kuijsten et al.](https://doi.org/10.1093/jn/135.12.2812)",
+          "evidence_and_rationale": "D2 direct plasma metabolite outcome. B1 randomised within-person comparison with matched seed intake and objective assay. P1 clear direction, small cohort and variable response. R0 for the exact form comparison. Ground-seed interventions without a whole-seed comparator are supportive of exposure only.",
+          "application_boundary": "Microbial enterolignan production and circulating ALA are distinct. These studies converge on preparation relevance without replication credit across analytes.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        }
+      ]
+    },
+    {
+      "id": "mustard-with-cooked-broccoli",
+      "title": "Add active mustard seed powder to tested cooked broccoli preparations",
+      "owners": [
+        "docs/foods/broccoli.md"
+      ],
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "Adding active mustard seed powder after cooking increased measured sulforaphane formation in the tested broccoli preparations. [Okunade et al.](https://pubmed.ncbi.nlm.nih.gov/29806738/) · [Abukhabta et al.](https://link.springer.com/article/10.1007/s00394-020-02322-0) · [Ghawi et al.](https://pubmed.ncbi.nlm.nih.gov/23411305/)",
+        "evidence_and_rationale": "D2 direct food assays. B1 matched cooked comparators and objective measurements; broader lot and analytical controls are limited. P1 consistent direction, with magnitude specific to preparation and powder. R1 separate experimental datasets and preparations, with overlapping investigators, not an external laboratory replication or replication of the exact 1 g recipe. Abukhabta reported 0.58 to 10.90 µmol/g dry weight with 2% mustard powder. The SEC R1 descriptor permits partial confirmation in separate empirical samples with shared investigators and methods. The 1 g comparison and the 2% mustard experiment used separate broccoli preparations and cooked controls. Formation is the replicated result.",
+        "application_boundary": "Owner admitted the scoped food-formation outcome on 12 December 2026. Retain the exact 1 g food comparison and human urinary SF-NAC separately. The ileal-effluent and seed-extract studies use different matrices or endpoints and do not replicate the exact urinary meal result. The seed-extract crossover also reported a treatment-order limitation. [Seed extract crossover](https://www.nature.com/articles/s41598-026-39389-4). Use mustard allergy constraints. Trials did not establish NRF2 activation or clinical effects.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "separate_assessments": [
+        {
+          "proposition_and_sources": "**Add the tested mustard to cooked broccoli to increase urinary sulforaphane metabolite.** Twelve healthy adults completed randomised crossover visits with seven-day washout. Creatinine-normalised 24-hour urinary SF-NAC was 44.7 vs 9.8 µmol/g, with wide individual variation. [Okunade 2018](https://pubmed.ncbi.nlm.nih.gov/29806738/)",
+          "evidence_and_rationale": "**D2/B1/P1/R0 = 4/8.** Exact measured endpoint, controlled randomised visits and objective assay; small cohort, variable response and single line. Raw-vs-cooked broccoli studies are mechanistic support for myrosinase relevance, not exact mustard replication. [Vermeulen 2008](https://pubmed.ncbi.nlm.nih.gov/18950181/)",
+          "application_boundary": "**Defined practical food variant.** Link formation and urinary exposure under one broccoli preparation, with both SEC targets traceable. Retain the sprout homogenate as an experimental Finding about nasal markers. Do not infer NRF2 engagement from urine.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        },
+        {
+          "proposition_and_sources": "**Add active mustard seed powder to tested cooked broccoli preparations.** Food sulforaphane was 8.58 versus 1.06 µmol/g dry weight in the tested analytical comparison. This result applies to the material prepared for the study. [Okunade 2018, full study](https://centaur.reading.ac.uk/77433/1/Okunade%20et%20al%202018%20mnfr201700980%20accepted%20for%20publication%20Sulforaphane%20%20Bioavailability%20Paper.pdf)",
+          "evidence_and_rationale": "**D2/B1/P1/R0 = 4/8** for formation. Controlled food preparation and assay; a narrow material comparison resolves direction without estimating between-batch generalisability. The urinary finding belongs to a different outcome.",
+          "application_boundary": "**Feasible with a defined preparation.** Keep as an explicit broccoli food-preparation relationship. Attach the exact candidate to BRS3–FM2–PM3; the experimental sprout homogenate remains a separate exposure.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        }
+      ],
+      "status": "admitted",
+      "contextual_pm_links": [
+        "docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation.mdx"
+      ]
+    },
+    {
+      "id": "pork-or-salmon-with-phytate-rich-meals",
+      "title": "Tested pork or salmon with a phytate-rich meal",
+      "owners": [
+        "docs/substances/nutrients/micronutrients/minerals/trace/iron.md",
+        "docs/foods/pork.md",
+        "docs/foods/salmon.md"
+      ],
+      "contextual_pm_links": [
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx",
+        "docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation.mdx"
+      ],
+      "status": "admitted",
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "In the studied meal comparisons in young women, adding the tested pork or salmon portion to a phytate-rich meal increased acute non-haem iron absorption. [Pork trial](https://pubmed.ncbi.nlm.nih.gov/12499338/) · [Salmon trial](https://pubmed.ncbi.nlm.nih.gov/18460487/)",
+        "evidence_and_rationale": "D2 for the scoped absorption outcome. B1 controlled meals and tracer measurement with exposure visibility. P1 clear direction, limited samples and meal-specific magnitude. R1 conceptual replication across independent trials with different foods, doses and populations. Independent human experiments by Björn-Rasmussen and Hallberg also found higher food-iron absorption with tested animal tissues. Their meals and mechanistic comparisons differ from the pork and salmon protocols. They strengthen conceptual convergence without establishing a universal effect or changing R1. [Primary study](https://karger.com/anm/article-abstract/23/3/192/380086/Effect-of-Animal-Proteins-on-the-Absorption-of).",
+        "application_boundary": "Owner admitted the scoped acute absorption outcome on 12 December 2026. PM links describe upstream iron provision. A controlled pairing can enhance absorption without demonstrating a superadditive interaction, isolated mechanism or long-term status improvement.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "separate_assessments": [
+        {
+          "proposition_and_sources": "Adding 50 or 75 g pork longissimus to the studied high-phytate, low-vitamin-C rice, tomato sauce, pea purée and wheat roll meal increased measured non-haem iron absorption by 44% and 57%, respectively. The 25 g contrast was nonsignificant (P=0.13). [Baech et al.](https://pubmed.ncbi.nlm.nih.gov/12499338/)",
+          "evidence_and_rationale": "D2 direct human tracer outcome. B1 paired meal comparisons, with random assignment to dose groups and an objective endpoint, but visible meal differences. P1 direction clear at 50 and 75 g, with 45 participants across three dose groups and no universal minimum effective portion. R0 for this exact meal.",
+          "application_boundary": "Acute effect in healthy young women. The preparation does not establish a chronic change in iron status or ingredient-level superadditivity.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        },
+        {
+          "proposition_and_sources": "Adding 100 g of the tested sous-vide salmon to a phytate-rich bean meal increased mean measured non-haem iron absorption from 4.52% to 6.68% (p<0.001) in 21 young women with low iron stores. [Navas-Carretero et al.](https://digital.csic.es/bitstream/10261/293881/2/oilfgishpost.pdf)",
+          "evidence_and_rationale": "D2 direct stable-isotope estimate. B1 objective paired crossover with ferritin accounted for, with visible meal differences. P1 direction informative despite substantial spread (SD 3.0 and 4.1 percentage points) and a small sample. R0 for the exact salmon and bean combination.",
+          "application_boundary": "Use the tested pairing and population as the inference boundary. The study does not establish an effect of any fish, a preparation-specific mechanism, or a long-term change in iron status.",
+          "factors": {
+            "D": 2,
+            "B": 1,
+            "P": 1,
+            "R": 0
+          },
+          "adjusted_sec": 4,
+          "status": "provisional"
+        }
+      ]
+    },
+    {
+      "id": "roasted-nori-b12",
+      "title": "Use the tested roasted nori in vegetarians to improve selected B12-status markers over four weeks",
+      "owners": [
+        "docs/foods/nori.md"
+      ],
+      "protocol_links": [
+        {
+          "pm": "BRS2-FM1-PM1",
+          "atom_id": "PM1-SOP-NORI-B12-1",
+          "source": "docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation.mdx"
+        }
+      ],
+      "assessment": {
+        "proposition_and_sources": "**Use the tested roasted nori in vegetarians to improve selected B12-status markers over four weeks.** Thirty vegetarians were randomised to no nori, 5 g/day or 8 g/day. At 5 g/day, the adjusted serum B12 difference was +59 pmol/L (95% CI 25–93); holoTC and homocysteine also changed. The MMA comparison was non-significant and 8 g did not significantly outperform 5 g. [2024 nori trial](https://doi.org/10.1007/s00394-024-03505-9)",
+        "evidence_and_rationale": "**D2/B1/P1/R0 = 4/8** for marker changes, supported by random assignment and objective outcomes with open-label exposure and small arms. Confidence intervals resolve direction for selected biomarkers, not a population-wide effect size. The two dose arms are one trial.",
+        "application_boundary": "**Defined product and population.** Propose attaching the appraisal to existing BRS2–FM1–PM1 nori SOP. Keep the product-specific evidence and avoid a universal replacement for established B12 provision or treatment.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "adjusted_sec": 4
+      },
+      "status": "provisional"
+    },
+    {
+      "protocol_links": [],
+      "id": "tomato-matrix-lycopene",
+      "title": "Increase lycopene exposure using a defined tomato matrix or added oil",
+      "owners": [
+        "docs/foods/tomatoes.md",
+        "docs/substances/bioactive-compounds/carotenoids/lycopene.md"
+      ],
+      "contextual_pm_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Increase lycopene exposure using a defined tomato matrix or added oil.** In Fielding’s randomised, 23-person parallel study, 470 g tomatoes/day cooked with 25 mL oil for five days increased plasma lycopene in the oil arm. In Gärtner’s equal-lycopene meal comparison with 15 g corn oil in both arms, tomato paste produced a 3.8-fold chylomicron AUC response relative to fresh tomato. Other controlled tomato processing work supports effects of defined matrix/isomer differences. [Fielding 2005](https://apjcn.qdu.edu.cn/14_2_8.pdf) · [Gärtner 1997](https://ajcn.nutrition.org/article/S0002-9165%2823%2917891-9/fulltext) · [Van het Hof 2000](https://pubmed.ncbi.nlm.nih.gov/10801917/) · [Defined tomato sauces](https://pubmed.ncbi.nlm.nih.gov/17391568/)",
+        "evidence_and_rationale": "**Fielding D2/B1/P1/R0 = 4/8** for plasma lycopene after the defined oil contrast; objective assay, brief open food exposure and small sample. **Defined processed tomato matrices D2/B1/P1/R1 = 5/8** for comparative post-meal exposure, based on objective measures and conceptual replication with different products. Within-arm percentages from Fielding do not quantify a direct absorption contrast. Oil pairing and matrix modification are distinct.",
+        "application_boundary": "**Everyday food substitution with study-specific limits.** Add tested tomato paste and cooking/oil variants to tomatoes and lycopene. Keep BRS3 PM5’s oxidised-LDL olive-oil SOP separate. The exposure studies do not establish inhibition of lipid peroxidation, optimal cooking duration or special efficacy of all canned tomatoes.",
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "adjusted_sec": 5
+      },
+      "status": "admitted"
+    },
+    {
+      "id": "vinegar-meal-glycaemia",
+      "title": "Vinegar with the tested starchy meal changes acute glycaemia and a gastric-delivery marker",
+      "owners": [
+        "docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation.mdx"
+      ],
+      "protocol_links": [],
+      "assessment": {
+        "proposition_and_sources": "**Vinegar with the tested starchy meal changes acute glycaemia and a gastric-delivery marker.** PM1’s existing SF6 appraisal is 4/8. The marker is indirect for gastric emptying. The acute defined vinegar meal effect, digestive marker and forearm glucose uptake are separate claims. [Liljeberg and Björck](https://doi.org/10.1038/sj.ejcn.1600572) · [Mitrou defined exposure](https://doi.org/10.1155/2015/175204)",
+        "evidence_and_rationale": "**Keep existing Finding appraisal.** The broader candidate has an **Assessment Gap** for the precise PM2 formulation across trials and its bias and precision appraisal. No fresh score for all vinegar use.",
+        "application_boundary": "**Defined meal, research context.** Keep the prior PM1 withdrawal. Reserve any PM2 proposal for exact handling and comparator verification, with the existing gastroparesis limitation visible.",
+        "factors": null,
+        "adjusted_sec": null
+      },
+      "status": "unestablished"
+    }
+  ]
+}

@@ -91,6 +91,20 @@ nutrition_supplementary_sources:
       Analytical steaming was extraction treatment, not a cooked-food state.
       One study sample does not establish universal food composition; do not
       add this vitamer value to total folate as an independent nutrient supply.
+  - key: "arginine_usda_169991"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.117
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169991/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1485901."
+    evidence_material: "Chard, swiss, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: 5-Methyltetrahydrofolate
     substance_id: 5-methyltetrahydrofolate

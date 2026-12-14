@@ -105,6 +105,14 @@ export function buildSubstanceInputPages(root = ROOT) {
     for (const name of names) add(name, href);
   }
 
+  const registry = JSON.parse(fs.readFileSync(path.join(root, "registry/substances.json"), "utf8"));
+  for (const [id, family] of Object.entries(registry)) {
+    if (family.identity_type !== "substance-family" || !family.path?.endsWith("/index.md")) continue;
+    const file = path.join(root, "docs/substances", family.path);
+    if (!fs.existsSync(file) || matter(fs.readFileSync(file, "utf8")).data.id !== id) continue;
+    add(family.title, `/docs/substances/${family.path.slice(0, -"/index.md".length)}`);
+  }
+
   for (const form of readRegisteredSubstanceForms(root).values()) {
     if (!form.href || form.network_activation === "held") continue;
     for (const name of [form.id.replace(/-/g, " "), form.title, ...form.aliases]) add(name, form.href);

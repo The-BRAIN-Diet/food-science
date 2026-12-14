@@ -1,5 +1,6 @@
 ---
 id: anthocyanins
+identity_type: substance-family
 title: Anthocyanins
 sidebar_label: Anthocyanins
 description: Glycosylated flavonoid pigments derived from anthocyanidin parent structures. Human evidence typically concerns anthocyanin-rich foods, mixed extracts, or specific glycosides rather than isolated anthocyanidin aglycones.
@@ -41,16 +42,6 @@ Class-level human evidence from berries, cherries, grapes, purple plant foods, a
 
 ## Foods
 
-Foods in this ontology are tagged with the specific anthocyanidin backbones they contain. Open an individual entry below to see those food lists. Do not read a food tag as evidence that the isolated parent compound was studied in that food.
+The food list draws on documented occurrence of the family or of glycosides associated with a registered anthocyanidin backbone. It retains the cited food material and preparation. An aglycone identity or a food tag alone cannot establish that the food contains its glycosides.
 
-## Biological Mechanisms and Implications
-
-The mappings below are **anthocyanin-family** relationships. They are not substance-specific mappings for cyanidin, delphinidin, malvidin, pelargonidin, peonidin, or petunidin.
-
-<SubstanceMatrix tag="Anthocyanins" />
-
-## References
-
-- Blueberry interventions (whole fruit / blueberry products), not isolated anthocyanidins, are the evidence base for cognitive-performance findings in aging in this systematic review. Hein & Whyte 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
-- High-flavonoid dietary intake, not a named anthocyanidin or anthocyanin glycoside, is the intervention linked to cognitive change and serum BDNF in these controlled trials. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
-- Food-derived bioactives as a class, including phenolics, are discussed in relation to gut microbiota composition and metabolite profiles; this is not a finding for an isolated anthocyanidin. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+<SubstanceFoods tag="Anthocyanins" directOnly />

@@ -613,6 +613,96 @@
     },
     {
       "class": "related-substance",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "intermediate_id": "resistant-starch",
+      "intermediate_label": "Resistant starch",
+      "related_id": "acetate",
+      "related_label": "Acetate",
+      "relationship": "microbial-production",
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "contained_amount": {
+        "display": "1.65 g per 100 g cooked, refrigerated and reheated rice",
+        "low": 1.65,
+        "high": 1.65,
+        "unit": "g",
+        "basis": "per 100 g cooked, refrigerated and reheated rice",
+        "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13"
+      },
+      "related_quantity": null,
+      "evidence": {
+        "citation_keys": [
+          "fassler_resistant_starch_2006",
+          "sobh_tolerability_2022"
+        ],
+        "statement": "Resistant-starch fermentation can yield acetate among the short-chain fatty acids produced in suitable communities."
+      },
+      "limitation": "The food's resistant-starch range is not an acetate concentration or yield. Community and preparation change the product mixture.",
+      "quantity_policy": "The contained amount belongs to the intermediate substance. Do not add intermediate amounts into the related substance, and do not count one food twice for the same pathway."
+    },
+    {
+      "class": "related-substance",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "intermediate_id": "resistant-starch",
+      "intermediate_label": "Resistant starch",
+      "related_id": "butyrate",
+      "related_label": "Butyrate",
+      "relationship": "microbial-production",
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "contained_amount": {
+        "display": "1.65 g per 100 g cooked, refrigerated and reheated rice",
+        "low": 1.65,
+        "high": 1.65,
+        "unit": "g",
+        "basis": "per 100 g cooked, refrigerated and reheated rice",
+        "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13"
+      },
+      "related_quantity": null,
+      "evidence": {
+        "citation_keys": [
+          "baxter_fermentable_fibers_2019",
+          "fassler_resistant_starch_2006"
+        ],
+        "statement": "Defined resistant-starch preparations can support microbial butyrate production in suitable communities."
+      },
+      "limitation": "A resistant-potato-starch response and RS2/RS3 culture results do not transfer to every ordinary food. No butyrate quantity or yield is assigned from the food's resistant-starch content.",
+      "quantity_policy": "The contained amount belongs to the intermediate substance. Do not add intermediate amounts into the related substance, and do not count one food twice for the same pathway."
+    },
+    {
+      "class": "related-substance",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "intermediate_id": "resistant-starch",
+      "intermediate_label": "Resistant starch",
+      "related_id": "propionate",
+      "related_label": "Propionate",
+      "relationship": "microbial-production",
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "contained_amount": {
+        "display": "1.65 g per 100 g cooked, refrigerated and reheated rice",
+        "low": 1.65,
+        "high": 1.65,
+        "unit": "g",
+        "basis": "per 100 g cooked, refrigerated and reheated rice",
+        "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13"
+      },
+      "related_quantity": null,
+      "evidence": {
+        "citation_keys": [
+          "fassler_resistant_starch_2006",
+          "sobh_tolerability_2022"
+        ],
+        "statement": "Resistant-starch fermentation can yield propionate among the short-chain fatty acids produced in suitable communities."
+      },
+      "limitation": "The food's resistant-starch range is not a propionate concentration or yield. Community and preparation change the product mixture.",
+      "quantity_policy": "The contained amount belongs to the intermediate substance. Do not add intermediate amounts into the related substance, and do not count one food twice for the same pathway."
+    },
+    {
+      "class": "related-substance",
       "food_id": "romaine-lettuce",
       "food_title": "Romaine Lettuce",
       "food_page": "/docs/foods/romaine-lettuce",
@@ -1010,6 +1100,53 @@
             "unit": "g",
             "basis": "per 100 g, moisture-corrected",
             "source_url": "https://doi.org/10.1016/j.foodchem.2016.03.120"
+          },
+          "rank_eligible": false,
+          "direct_containment": false,
+          "relative_power": null,
+          "rank_status": "unranked",
+          "rank_reason": "One food is measured on this basis. It is not ranked against foods measured on another basis."
+        }
+      ]
+    },
+    {
+      "comparison_group": "resistant-starch|g|per 100 g cooked, refrigerated and reheated rice",
+      "intermediate_id": "resistant-starch",
+      "basis": "per 100 g cooked, refrigerated and reheated rice",
+      "unit": "g",
+      "related_id": null,
+      "threshold": 10,
+      "basis_isolated": true,
+      "ranked": [],
+      "unranked": [
+        {
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "intermediate_id": "resistant-starch",
+          "intermediate_label": "Resistant starch",
+          "related_id": "acetate",
+          "related_label": "Acetate",
+          "related_href": "/docs/substances/microbial-metabolites/scfas/acetate",
+          "relationship": "microbial-production",
+          "relationship_label": "Microbial production",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "evidence": {
+            "citation_keys": [
+              "fassler_resistant_starch_2006",
+              "sobh_tolerability_2022"
+            ],
+            "statement": "Resistant-starch fermentation can yield acetate among the short-chain fatty acids produced in suitable communities."
+          },
+          "limitation": "The food's resistant-starch range is not an acetate concentration or yield. Community and preparation change the product mixture.",
+          "quantity": null,
+          "contained_amount": {
+            "display": "1.65 g per 100 g cooked, refrigerated and reheated rice",
+            "low": 1.65,
+            "high": 1.65,
+            "unit": "g",
+            "basis": "per 100 g cooked, refrigerated and reheated rice",
+            "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13"
           },
           "rank_eligible": false,
           "direct_containment": false,

@@ -53,6 +53,21 @@ main_image: /img/foods/heart/heart_medium.webp
 legacy_list_image: /img/foods/heart/heart_thumb.webp
 legacy_main_image: /img/foods/heart/heart_medium.webp
 nutrition_supplementary_sources:
+  - key: "creatine_harris_1997"
+    label: "Creatine"
+    substance_id: "creatine"
+    value: 295
+    unit: "mg"
+    basis: "per 100 g edible portion"
+    evidence_material: "Uncooked ox heart"
+    preparation_state: "raw"
+    source_url: "https://pubmed.ncbi.nlm.nih.gov/9160426/"
+    source_note: "Harris et al. (1997) measured 22.5 mmol creatine/kg uncooked ox heart, approximately 295 mg/100 g using 131.13 g/mol."
+    measurement_kind: "converted from measurement"
+    rank_eligible: true
+    comparison_group: "harris-1997-uncooked-ox-offal"
+    public_display: "table"
+    evidence_status: "supported"
   - key: coq10_qual
     label: CoQ10
     status: Present — quantity not established
@@ -73,6 +88,15 @@ nutrition_supplementary_sources:
     notes: Beef heart tissue
 protein_profile_note: Complete essential amino acid profile.
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_material: "Uncooked ox heart"
+    preparation_state: "raw"
+    evidence_source: "Harris et al. (1997) measured 22.5 mmol creatine/kg uncooked ox heart, approximately 295 mg/100 g using 131.13 g/mol."
+    source_url: "https://pubmed.ncbi.nlm.nih.gov/9160426/"
+    requires_supplementary_key: "creatine_harris_1997"
   - substance: Iron
     relationship: contains
     description: >-

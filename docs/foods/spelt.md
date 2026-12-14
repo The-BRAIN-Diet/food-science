@@ -61,6 +61,35 @@ complementary_pairings: >-
 main_image: /img/foods/spelt/spelt_medium.webp
 legacy_list_image: /img/foods/spelt/spelt_thumb.webp
 legacy_main_image: /img/foods/spelt/spelt_medium.webp
+nutrition_supplementary_sources:
+  - key: "arginine_usda_169745"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.687
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169745/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1466314."
+    evidence_material: "Spelt, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169745"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.725
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169745/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1466317."
+    evidence_material: "Spelt, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

@@ -1246,6 +1246,206 @@
   {
     "brs": "BRS4",
     "fm": "BRS4(FM1)",
+    "pm": "BRS4-FM1-PM2",
+    "biological_mechanism": "Maintain NAD⁺ availability so redox reactions and mitochondrial signalling stay adequately powered.",
+    "dietary_input": "Nicotinamide (a form of vitamin B3)",
+    "type": "A",
+    "classification": "direct",
+    "canonical_substance_id": "nicotinamide",
+    "ontology_connections": {
+      "identity": "resolved",
+      "conversion": "not-applicable",
+      "food": "supported"
+    },
+    "scientific_admission": "admitted",
+    "admission_basis": "historical-decision-pending-reconciliation",
+    "food_target": "chicken",
+    "food_title": "Chicken (studied breast material)",
+    "food_material": "Chicken breast purchased in Turkey; cooking state not established",
+    "material_equivalence_status": "review-required",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
+    "ontology_relationship_status": "material-equivalence-review",
+    "reconciled_sources": [],
+    "mapping_status": "research-supported-provisional",
+    "food_evidence": {
+      "statement": "Form-specific HPLC after the documented extraction supports the qualitative method-releasable niacin pool in this sample.",
+      "sources": [
+        "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+      ],
+      "retrieved": "2026-10-23",
+      "kind": "primary-food-composition"
+    },
+    "pm_evidence": {
+      "finding_ids": [
+        "PM2-F1"
+      ],
+      "citation_keys": [
+        "covarrubias_nad_2021"
+      ]
+    },
+    "preparation": "Laboratory acid extraction at 121 °C; not a cooking recommendation or native-free-vitamer measurement",
+    "delivery": "direct-input-source",
+    "conversion_pathway": [],
+    "limitations": [
+      "The review identifies the salvage substrate. It does not show that eating more nicotinamide, once intake is adequate, raises NAD⁺. The myopathy niacin study used nicotinic acid at pharmacological doses.",
+      "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form."
+    ],
+    "missing_ontology_edge": null
+  },
+  {
+    "brs": "BRS4",
+    "fm": "BRS4(FM1)",
+    "pm": "BRS4-FM1-PM2",
+    "biological_mechanism": "Maintain NAD⁺ availability so redox reactions and mitochondrial signalling stay adequately powered.",
+    "dietary_input": "Nicotinamide (a form of vitamin B3)",
+    "type": "A",
+    "classification": "direct",
+    "canonical_substance_id": "nicotinamide",
+    "ontology_connections": {
+      "identity": "resolved",
+      "conversion": "not-applicable",
+      "food": "supported"
+    },
+    "scientific_admission": "admitted",
+    "admission_basis": "historical-decision-pending-reconciliation",
+    "food_target": "chickpeas",
+    "food_title": "Chickpeas (studied analytical material)",
+    "food_material": "Chickpea samples purchased in Turkey; cooking state not established",
+    "material_equivalence_status": "review-required",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
+    "ontology_relationship_status": "material-equivalence-review",
+    "reconciled_sources": [],
+    "mapping_status": "research-supported-provisional",
+    "food_evidence": {
+      "statement": "Form-specific HPLC after the documented extraction supports the qualitative method-releasable niacin pool in this sample.",
+      "sources": [
+        "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+      ],
+      "retrieved": "2026-10-23",
+      "kind": "primary-food-composition"
+    },
+    "pm_evidence": {
+      "finding_ids": [
+        "PM2-F1"
+      ],
+      "citation_keys": [
+        "covarrubias_nad_2021"
+      ]
+    },
+    "preparation": "Laboratory acid extraction at 121 °C; not a cooking recommendation or native-free-vitamer measurement",
+    "delivery": "direct-input-source",
+    "conversion_pathway": [],
+    "limitations": [
+      "The review identifies the salvage substrate. It does not show that eating more nicotinamide, once intake is adequate, raises NAD⁺. The myopathy niacin study used nicotinic acid at pharmacological doses.",
+      "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form."
+    ],
+    "missing_ontology_edge": null
+  },
+  {
+    "brs": "BRS4",
+    "fm": "BRS4(FM1)",
+    "pm": "BRS4-FM1-PM2",
+    "biological_mechanism": "Maintain NAD⁺ availability so redox reactions and mitochondrial signalling stay adequately powered.",
+    "dietary_input": "Nicotinic acid (a form of vitamin B3)",
+    "type": "A",
+    "classification": "direct",
+    "canonical_substance_id": "nicotinic-acid",
+    "ontology_connections": {
+      "identity": "resolved",
+      "conversion": "not-applicable",
+      "food": "supported"
+    },
+    "scientific_admission": "admitted",
+    "admission_basis": "historical-decision-pending-reconciliation",
+    "food_target": "chicken",
+    "food_title": "Chicken (studied breast material)",
+    "food_material": "Chicken breast purchased in Turkey; cooking state not established",
+    "material_equivalence_status": "review-required",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
+    "ontology_relationship_status": "material-equivalence-review",
+    "reconciled_sources": [],
+    "mapping_status": "research-supported-provisional",
+    "food_evidence": {
+      "statement": "Form-specific HPLC after the documented extraction supports the qualitative method-releasable niacin pool in this sample.",
+      "sources": [
+        "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+      ],
+      "retrieved": "2026-10-23",
+      "kind": "primary-food-composition"
+    },
+    "pm_evidence": {
+      "finding_ids": [
+        "PM2-F1",
+        "PM2-F4"
+      ],
+      "citation_keys": [
+        "covarrubias_nad_2021",
+        "pirinen_niacin_2020"
+      ]
+    },
+    "preparation": "Laboratory acid extraction at 121 °C; not a cooking recommendation or native-free-vitamer measurement",
+    "delivery": "direct-input-source",
+    "conversion_pathway": [],
+    "limitations": [
+      "In five adults with mitochondrial myopathy, niacin at 750–1,000 mg/day raised blood NAD⁺ and brought muscle NAD⁺ to the control level. That is medical dosing in a deficiency disease, not a result for adequate everyday intake, and attention was not measured.",
+      "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form."
+    ],
+    "missing_ontology_edge": null
+  },
+  {
+    "brs": "BRS4",
+    "fm": "BRS4(FM1)",
+    "pm": "BRS4-FM1-PM2",
+    "biological_mechanism": "Maintain NAD⁺ availability so redox reactions and mitochondrial signalling stay adequately powered.",
+    "dietary_input": "Nicotinic acid (a form of vitamin B3)",
+    "type": "A",
+    "classification": "direct",
+    "canonical_substance_id": "nicotinic-acid",
+    "ontology_connections": {
+      "identity": "resolved",
+      "conversion": "not-applicable",
+      "food": "supported"
+    },
+    "scientific_admission": "admitted",
+    "admission_basis": "historical-decision-pending-reconciliation",
+    "food_target": "chickpeas",
+    "food_title": "Chickpeas (studied analytical material)",
+    "food_material": "Chickpea samples purchased in Turkey; cooking state not established",
+    "material_equivalence_status": "review-required",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
+    "ontology_relationship_status": "material-equivalence-review",
+    "reconciled_sources": [],
+    "mapping_status": "research-supported-provisional",
+    "food_evidence": {
+      "statement": "Form-specific HPLC after the documented extraction supports the qualitative method-releasable niacin pool in this sample.",
+      "sources": [
+        "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+      ],
+      "retrieved": "2026-10-23",
+      "kind": "primary-food-composition"
+    },
+    "pm_evidence": {
+      "finding_ids": [
+        "PM2-F1",
+        "PM2-F4"
+      ],
+      "citation_keys": [
+        "covarrubias_nad_2021",
+        "pirinen_niacin_2020"
+      ]
+    },
+    "preparation": "Laboratory acid extraction at 121 °C; not a cooking recommendation or native-free-vitamer measurement",
+    "delivery": "direct-input-source",
+    "conversion_pathway": [],
+    "limitations": [
+      "In five adults with mitochondrial myopathy, niacin at 750–1,000 mg/day raised blood NAD⁺ and brought muscle NAD⁺ to the control level. That is medical dosing in a deficiency disease, not a result for adequate everyday intake, and attention was not measured.",
+      "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form."
+    ],
+    "missing_ontology_edge": null
+  },
+  {
+    "brs": "BRS4",
+    "fm": "BRS4(FM1)",
     "pm": "BRS4-FM1-PM3",
     "biological_mechanism": "Enable rapid ATP buffering so high-energy-demand tissues can meet sudden metabolic spikes.",
     "dietary_input": "Creatine",
@@ -1263,7 +1463,7 @@
     "food_title": "Beef",
     "food_material": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
     "material_equivalence_status": "review-required",
-    "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
     "ontology_relationship_status": "material-equivalence-review",
     "reconciled_sources": [],
     "mapping_status": "research-supported-provisional",
@@ -1305,6 +1505,56 @@
     "conversion_pathway": [],
     "limitations": [
       "The brain also synthesises creatine, and exogenous exposure produces smaller and less consistent cerebral responses than skeletal-muscle responses."
+    ],
+    "missing_ontology_edge": null
+  },
+  {
+    "brs": "BRS4",
+    "fm": "BRS4(FM3)",
+    "pm": "BRS4-FM3-PM6",
+    "biological_mechanism": "Enable long-chain fatty-acid transport into mitochondria so fat-derived ATP production can proceed.",
+    "dietary_input": "L-Carnitine",
+    "type": "A",
+    "classification": "direct",
+    "canonical_substance_id": "l-carnitine",
+    "ontology_connections": {
+      "identity": "resolved",
+      "conversion": "not-applicable",
+      "food": "supported"
+    },
+    "scientific_admission": "admitted",
+    "admission_basis": "versioned-assessment",
+    "food_target": "beef",
+    "food_title": "Beef",
+    "food_material": "Beef meat samples in the primary radioisotopic composition study",
+    "material_equivalence_status": "review-required",
+    "material_equivalence_reason": "Preparation equivalence is not established.",
+    "ontology_relationship_status": "material-equivalence-review",
+    "reconciled_sources": [],
+    "mapping_status": "research-supported-provisional",
+    "food_evidence": {
+      "statement": "The primary food-analysis report explicitly identifies this meat among measured L-carnitine sources.",
+      "sources": [
+        "https://doi.org/10.1016/j.foodchem.2003.09.023"
+      ],
+      "retrieved": "2026-10-23",
+      "kind": "primary-food-composition"
+    },
+    "pm_evidence": {
+      "finding_ids": [
+        "PM6-F2"
+      ],
+      "citation_keys": [
+        "gobin_cpt1a_deficiency_2003",
+        "demarquoy_carnitine_food_composition_2004"
+      ]
+    },
+    "preparation": "Cut and preparation unresolved in retrieved publisher text; no quantity or equivalence to cooked meals inferred",
+    "delivery": "direct-input-source",
+    "conversion_pathway": [],
+    "limitations": [
+      "Functional dependency and food composition support Capacity, not a need to increase intake. Endogenous synthesis, tissue uptake and conservation also sustain the pool. The existing extracted carnitine/carbohydrate intervention is formulation-specific; meat or dairy effects on transport flux, brain function or ADHD are not established.",
+      "Qualitative food supply only. No carnitine amount, tissue uptake or ordinary-food intervention effect inferred. Independent verification of material/preparation is required before a canonical food edge."
     ],
     "missing_ontology_edge": null
   },

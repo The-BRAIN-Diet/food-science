@@ -1316,6 +1316,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -2297,6 +2349,59 @@
     },
     {
       "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Resistant starch",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F5"
+        ],
+        "citation_keys": [
+          "robertson_resistant_starch_clamp_2005",
+          "bodinham_resistant_starch_diabetes_2014"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Preparation-, dose- and population-specific. The positive study used 30 g/day for four weeks in ten healthy participants; this is not an effective whole-food dose. Preserve the later 40 g/day type-2-diabetes null. SCFA mediation and universal benefit are unestablished; no brain or ADHD inference."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
       "fm": "BRS6(FM4)",
       "pm": "BRS6-FM4-PM8",
       "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
@@ -2346,7 +2451,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2401,7 +2506,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2456,7 +2561,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2511,7 +2616,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2566,7 +2671,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2621,7 +2726,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2676,7 +2781,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2731,7 +2836,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2786,7 +2891,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2841,7 +2946,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2896,7 +3001,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -2951,7 +3056,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -3006,52 +3111,7 @@
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS6",
-      "fm": "BRS6(FM4)",
-      "pm": "BRS6-FM4-PM8",
-      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
-      "dietary_input": "Urolithin A",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "urolithin-a",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM8-F22",
-          "PM8-F23"
-        ],
-        "citation_keys": [
-          "toney_urolithin_2019",
-          "xia_urolithin_thermogenesis_2020",
-          "zelicha_effect_2022",
-          "singh_urolithin_atlas_2022"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Endocrine engagement is demonstrated in animal studies only, using administered urolithin A. In humans, a rise in urinary urolithin A tracked visceral-fat loss but was not randomised, and four-month supplementation did not change fat mass. Production depends on gut microbiota and varies between people; no food-effective dose or human adipokine effect is established."
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
       ],
       "missing_ontology_edge": null
     },
@@ -3291,7 +3351,7 @@
   "pattern_candidates": [],
   "scope": "BRS6",
   "schema_version": 4,
-  "source_revision": 1794678169214.678,
+  "source_revision": 1797261077147.3496,
   "pilot_pms": [
     "BRS6-FM1-PM1",
     "BRS6-FM1-PM2",
@@ -5186,6 +5246,54 @@
           "substance_title": "Magnesium"
         },
         {
+          "id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+          "substance_id": "magnesium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Brown basmati and white basmati, distinct CoFID entries",
+          "preparation": "Boiled in unsalted water",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        },
+        {
           "id": "salmon-roe::magnesium::chum salmon oncorhynchus keta salted roe ikura::salted",
           "substance_id": "magnesium",
           "food_id": "salmon-roe",
@@ -6693,6 +6801,110 @@
             }
           ],
           "substance_title": "Resistant starch"
+        },
+        {
+          "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+          "substance_id": "resistant-starch",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "range": null,
+              "material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "comparison_group": null,
+              "low": 1650,
+              "high": 1650,
+              "display": "1.65 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            },
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "presence_status": "qualitative",
+              "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Resistant starch"
         }
       ],
       "food_target_reconciliations": [
@@ -6934,7 +7146,7 @@
           "rausch_omega3_adipokines_2021"
         ]
       },
-      "limitation": "Admission concerns a circulating hormone response in studied supplement/enriched-oil contexts. It does not establish adipose secretion, receptor sensitivity, universal benefit, ordinary-food efficacy or a food-effective dose. Mixture and carrier effects are not attributed to DHA alone; DHA-specific attribution uses the separate DHA-versus-EPA trial.",
+      "limitation": "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food.",
       "derived_target_atom_id": null,
       "derived_target": null,
       "qualification": "Type B regulatory relationship; no dietary necessity, brain efficacy or ordinary-food intervention equivalence.",
@@ -7957,8 +8169,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "Microbial metabolite of dietary ellagitannins that raised circulating adiponectin and local adipose thyroid-hormone activation in rodent obesity models.",
-      "dietary_input": true,
-      "dietary_input_note": "Type B regulatory relationship admitted with a preclinical-evidence limitation on owner instruction (12 November 2026). Dietary delivery is precursor-mediated through ellagitannin-rich foods; supplements are not equated with food.",
+      "dietary_input": false,
+      "dietary_input_note": "Owner-approved preclinically qualified relationship retained. Dietary delivery is through ellagitannin precursors via Related Substances. No direct food provision of urolithin A is established.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -7986,40 +8198,10 @@
       "limitation": "Endocrine engagement is demonstrated in animal studies only, using administered urolithin A. In humans, a rise in urinary urolithin A tracked visceral-fat loss but was not randomised, and four-month supplementation did not change fat mass. Production depends on gut microbiota and varies between people; no food-effective dose or human adipokine effect is established.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Type B regulatory relationship admitted with a preclinical-evidence limitation on owner instruction (12 November 2026). Dietary delivery is precursor-mediated through ellagitannin-rich foods; supplements are not equated with food.",
-      "presentations": [
-        {
-          "label": "Urolithin A",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Owner-approved preclinically qualified relationship retained. Dietary delivery is through ellagitannin precursors via Related Substances. No direct food provision of urolithin A is established.",
+      "presentations": [],
       "relationship_owner": "BRS6-FM4-PM8",
-      "canonical_supply_owner": [],
-      "food_delivery_assessment": {
-        "review_date": "2026-11-12",
-        "status": "no-ordinary-food-source",
-        "classification": "E",
-        "reason": "Urolithin A is not present in foods. Gut microbes in producers form it from ellagitannins and ellagic acid, for example from walnuts and pomegranate; the amount formed varies between people.",
-        "sources": [
-          "https://doi.org/10.1039/C4FO00092G",
-          "https://doi.org/10.1038/s41430-021-00950-1"
-        ],
-        "admission_changed": false
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "admission_errors": [],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Urolithin A: Urolithin A is not present in foods. Gut microbes in producers form it from ellagitannins and ellagic acid, for example from walnuts and pomegranate; the amount formed varies between people."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
@@ -8178,6 +8360,9 @@
             {
               "key": "ellagitannins_commercial_juice",
               "label": "Ellagitannins",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
               "value": 156.17,
               "unit": "mg",
               "basis": "per 100 mL",
@@ -8198,7 +8383,6 @@
               "nutrition_value_reviews": [],
               "limitations": "Gil et al. 2000 Table 3, juice 3: gallagyl-type tannins 1561.7 mg/L, including punicalagin. Commercial whole-fruit pressing extracts rind tannins. This is not free ellagic acid and not a fresh-aril value.",
               "id": "docs/foods/pomegranates.md#nutrition_supplementary_sources/ellagitannins_commercial_juice",
-              "rank_eligible": false,
               "comparison_group": null,
               "low": 156.17,
               "high": 156.17,
@@ -8219,6 +8403,9 @@
             {
               "key": "ellagitannins_commercial_juice",
               "label": "Ellagitannins",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
               "value": 156.17,
               "unit": "mg",
               "basis": "per 100 mL",
@@ -8446,7 +8633,7 @@
         ],
         "admission_changed": false
       },
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS6-FM4-PM8::PM8-DIT-13"
       ]
@@ -14414,6 +14601,9 @@
         {
           "key": "ellagitannins_commercial_juice",
           "label": "Ellagitannins",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
           "value": 156.17,
           "unit": "mg",
           "basis": "per 100 mL",
@@ -14434,7 +14624,6 @@
           "nutrition_value_reviews": [],
           "limitations": "Gil et al. 2000 Table 3, juice 3: gallagyl-type tannins 1561.7 mg/L, including punicalagin. Commercial whole-fruit pressing extracts rind tannins. This is not free ellagic acid and not a fresh-aril value.",
           "id": "docs/foods/pomegranates.md#nutrition_supplementary_sources/ellagitannins_commercial_juice",
-          "rank_eligible": false,
           "comparison_group": null,
           "low": 156.17,
           "high": 156.17,
@@ -14455,6 +14644,9 @@
         {
           "key": "ellagitannins_commercial_juice",
           "label": "Ellagitannins",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
           "value": 156.17,
           "unit": "mg",
           "basis": "per 100 mL",
@@ -14913,6 +15105,126 @@
       ],
       "presence_records": [],
       "qualification": []
+    },
+    {
+      "id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Brown basmati and white basmati, distinct CoFID entries",
+      "preparation": "Boiled in unsalted water",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page."
+    },
+    {
+      "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+      "substance_id": "resistant-starch",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Tested white rice cooked, refrigerated and reheated",
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "resistant_starch_reheated_white_rice",
+          "label": "Resistant starch",
+          "substance_id": "resistant-starch",
+          "value": 1.65,
+          "unit": "g",
+          "basis": "per 100 g cooked, refrigerated and reheated rice",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+          "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "source_reference": "#food-source-3",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+          "public_display": "table",
+          "omit_substance_card": true,
+          "range": null,
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "comparison_group": null,
+          "low": 1650,
+          "high": 1650,
+          "display": "1.65 g"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        },
+        {
+          "key": "resistant_starch_reheated_white_rice",
+          "label": "Resistant starch",
+          "substance_id": "resistant-starch",
+          "value": 1.65,
+          "unit": "g",
+          "basis": "per 100 g cooked, refrigerated and reheated rice",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+          "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "source_reference": "#food-source-3",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+          "public_display": "table",
+          "omit_substance_card": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "presence_status": "qualitative",
+          "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation."
     },
     {
       "id": "rice::magnesium::rice white long grain regular raw unenriched::raw",
@@ -19595,18 +19907,22 @@
       "title": "Rice",
       "page": "/docs/foods/rice",
       "substance_ids": [
-        "magnesium"
+        "magnesium",
+        "resistant-starch"
       ],
       "unique_dietary_inputs": [
-        "magnesium"
+        "magnesium",
+        "resistant-starch"
       ],
-      "unique_input_coverage": 1,
+      "unique_input_coverage": 2,
       "biological_reach": 1,
       "connected_pms": [
         "BRS6-FM1-PM3"
       ],
       "shared_pools": [],
       "sources": [
+        "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+        "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
         "rice::magnesium::rice white long grain regular raw unenriched::raw"
       ]
     },
@@ -20561,6 +20877,11 @@
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
     },
     {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS6-FM4-PM8",
+      "id": "PM8-DIT-13"
+    },
+    {
       "kind": "no-structured-admissions",
       "pm_id": "BRS6-FM4-PM9",
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
@@ -20577,19 +20898,13 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS6-FM4-PM8::PM8-DIT-13",
-      "input": "Urolithin A",
-      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],
   "summary": {
     "dietary_input": {
-      "yes": 5,
-      "no": 0,
+      "yes": 4,
+      "no": 1,
       "unset": 0
     },
     "pms": 8,
@@ -20602,11 +20917,11 @@
       "E": 0,
       "unresolved": 0
     },
-    "unique_dietary_substances": 5,
+    "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 177,
-    "quantified_observations": 168,
-    "qualitative_materials": 15,
+    "food_source_materials": 179,
+    "quantified_observations": 169,
+    "qualitative_materials": 17,
     "gaps": 9,
     "conflicts": 0
   }

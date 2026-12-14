@@ -22148,6 +22148,378 @@
           }
         ]
       }
+    },
+    {
+      "sha256": "433bc1018dff86bbccef1b67fcc03b74c5020ce2a1d457e0cb39053b5444b21a",
+      "record": {
+        "id": "brs5-pm4-f5-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS5-FM2-PM4",
+        "findingId": "PM4-F5",
+        "proposition": "In tested Faecalibacterium prausnitzii cultures, extracellular flavins and thiols enabled electron transfer to oxygen and supported growth at an oxic–anoxic interface.",
+        "recordedOn": "2026-12-08",
+        "lastEvidenceAssessmentDate": "2026-12-08",
+        "assessmentStatus": "not-scored",
+        "assessmentComplete": false,
+        "humanReview": null,
+        "process": "Scoped Finding recorded; full appraisal pending.",
+        "methodology": {
+          "name": "SEC calibration rubric proposal",
+          "version": null,
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "factors": {
+          "D": 2,
+          "B": null,
+          "P": null,
+          "R": null
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "unresolved",
+          "P": "unresolved",
+          "R": "unresolved"
+        },
+        "rawScore": null,
+        "adjustedScore": null,
+        "rationale": {
+          "D": "The culture assays directly address the culture proposition.",
+          "B": "Appraise culture and assay controls.",
+          "P": "Extract contrast precision and experimental-unit counts.",
+          "R": "Assess independent confirmation of the exact culture proposition."
+        },
+        "limitations": [
+          "Culture results are strain- and condition-specific. Human colonic electron transfer, dietary riboflavin delivery to the shuttle and increased human butyrate production were not established."
+        ],
+        "sources": {
+          "supporting": [
+            "khan_faecalibacterium_electron_shuttle_2012"
+          ],
+          "contextual": [],
+          "contradictory": [],
+          "targetedChecks": [],
+          "contradictoryAssessment": "Butyrate decreased under specific culture conditions and is a distinct endpoint. Exact-proposition evidence appraisal remains pending.",
+          "retrievalLimited": []
+        },
+        "assessmentGaps": [
+          {
+            "id": "PM4-F5-ASSESSMENT-B-1",
+            "pmId": "BRS5-FM2-PM4",
+            "findingId": "PM4-F5",
+            "dimensions": [
+              "B"
+            ],
+            "sources": [
+              "khan_faecalibacterium_electron_shuttle_2012"
+            ],
+            "reason": "Appraise culture and assay controls.",
+            "attempts": [
+              {
+                "date": "2026-12-08",
+                "action": "Reviewed culture evidence for PM placement.",
+                "outcome": "Full dimension appraisal remains pending."
+              }
+            ],
+            "resolutionAction": "Appraise culture and assay controls.",
+            "status": "pending",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "decision": "Track the pending dimension."
+              }
+            ],
+            "evidenceGapIds": []
+          },
+          {
+            "id": "PM4-F5-ASSESSMENT-P-1",
+            "pmId": "BRS5-FM2-PM4",
+            "findingId": "PM4-F5",
+            "dimensions": [
+              "P"
+            ],
+            "sources": [
+              "khan_faecalibacterium_electron_shuttle_2012"
+            ],
+            "reason": "Extract contrast precision and experimental-unit counts.",
+            "attempts": [
+              {
+                "date": "2026-12-08",
+                "action": "Reviewed culture evidence for PM placement.",
+                "outcome": "Full dimension appraisal remains pending."
+              }
+            ],
+            "resolutionAction": "Extract contrast precision and experimental-unit counts.",
+            "status": "pending",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "decision": "Track the pending dimension."
+              }
+            ],
+            "evidenceGapIds": []
+          },
+          {
+            "id": "PM4-F5-ASSESSMENT-R-1",
+            "pmId": "BRS5-FM2-PM4",
+            "findingId": "PM4-F5",
+            "dimensions": [
+              "R"
+            ],
+            "sources": [
+              "khan_faecalibacterium_electron_shuttle_2012"
+            ],
+            "reason": "Assess independent confirmation of the exact culture proposition.",
+            "attempts": [
+              {
+                "date": "2026-12-08",
+                "action": "Reviewed culture evidence for PM placement.",
+                "outcome": "Full dimension appraisal remains pending."
+              }
+            ],
+            "resolutionAction": "Assess independent confirmation of the exact culture proposition.",
+            "status": "pending",
+            "history": [
+              {
+                "date": "2026-12-08",
+                "decision": "Track the pending dimension."
+              }
+            ],
+            "evidenceGapIds": []
+          }
+        ],
+        "history": [
+          {
+            "version": 1,
+            "date": "2026-12-08",
+            "decision": "Initial bounded Finding recorded without a total."
+          }
+        ]
+      }
+    },
+    {
+      "sha256": "4229a77f833cdb168e83cb6080bbbf1eb7c94a6fbfa6cda33b6ef3048ea43db7",
+      "record": {
+        "id": "brs-x-circadian-fm1-pm2-f1-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS-X(Circadian-FM1-PM2)",
+        "findingId": "PM2-F1",
+        "title": "Five-hour meal delay and measured human phase responses",
+        "proposition": "In ten healthy men, delaying all meals by five hours delayed the plasma glucose rhythm by 5.69 ± 1.29 hours; in seven men with complete adipose profiles, PER2 phase was delayed by 0.97 ± 0.29 hours. No significant phase shift was detected in melatonin or cortisol.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "No existing SEC ceiling applies.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-12-12",
+        "humanReview": null,
+        "rationale": {
+          "D": "Direct plasma and adipose phase measures under the tested schedule.",
+          "B": "Controlled light, sleep and standardised sampling; early condition always preceded late.",
+          "P": "Informative directional effects with SEM, small cohorts and seven adipose profiles.",
+          "R": "One exact study; the other controlled glucose-phase experiment did not test the adipose endpoint."
+        },
+        "sources": {
+          "supporting": [
+            "wehrens_meal_timing_2017"
+          ],
+          "contextual": [],
+          "targetedChecks": [
+            {
+              "doi": "10.1016/j.cub.2017.04.059",
+              "role": "Direct experimental evidence",
+              "access": "Full primary text, PMC5483233",
+              "assessment": "Figures 2 and 4: ten healthy men in a fixed-order 13-day protocol; seven complete adipose profiles. Mean ± SEM phase shifts, 37-hour constant routines with hourly isocaloric snacks; light and sleep schedules held constant."
+            }
+          ],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No significant phase shifts in melatonin, cortisol, adipose PER3 or BMAL1 were detected."
+        },
+        "limitations": [
+          "Fixed order and small sample.",
+          "Glucose and adipose PER2 are distinct readouts."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Targeted appraisal of primary human protocols and review of existing PM evidence. No qualified-human SEC review is claimed.",
+        "history": [
+          {
+            "date": "2026-12-12",
+            "decision": "Exact single-study result appraised separately."
+          }
+        ],
+        "previousAssessments": [],
+        "completenessVersion": 1,
+        "assessmentGaps": [],
+        "stoppingRationale": "Evidence sufficient for the scoped outcome. Durability and equivalence of tissue markers are separate questions."
+      }
+    },
+    {
+      "sha256": "492f46423026f39ac69bf7b8e33605533281fbe8b35d53e107cd1b9b5081c293",
+      "record": {
+        "id": "brs-x-circadian-fm1-pm2-pm2-sop-1-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS-X(Circadian-FM1-PM2)",
+        "interventionId": "PM2-SOP-1",
+        "title": "Defined meal schedules and plasma glucose rhythm timing",
+        "proposition": "In controlled human laboratory schedules, changing the timing of meals changes the phase of the endogenous plasma glucose rhythm measured during a subsequent constant routine.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 1
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 5,
+        "adjustedScore": 5,
+        "capRationale": "No existing SEC ceiling applies.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-12-12",
+        "humanReview": null,
+        "rationale": {
+          "D": "Direct measurement of plasma glucose phase during constant routines after defined schedules.",
+          "B": "Controlled laboratory exposures and objective sampling. Wehrens used fixed order; Chellappa randomised groups under simulated night work.",
+          "P": "Direction was resolved under the tested protocols; small samples and different schedules constrain effect magnitude.",
+          "R": "Independent human experimental groups corroborate responsiveness of glucose rhythm phase across different schedules. No replication credit for PER2, an optimum window, or secondary reports from the same cohort."
+        },
+        "sources": {
+          "supporting": [
+            "wehrens_meal_timing_2017",
+            "chellappa_daytime_eating_2021"
+          ],
+          "contextual": [],
+          "targetedChecks": [
+            {
+              "doi": "10.1016/j.cub.2017.04.059",
+              "role": "Direct experimental evidence",
+              "access": "Full primary text, PMC5483233",
+              "assessment": "Figures 2 and 4: ten healthy men in a fixed-order 13-day protocol; seven complete adipose profiles. Mean ± SEM phase shifts, 37-hour constant routines with hourly isocaloric snacks; light and sleep schedules held constant."
+            },
+            {
+              "doi": "10.1126/sciadv.abh1061",
+              "role": "Independent conceptual corroboration of glucose phase",
+              "access": "Full primary text, PMC8641939 and DLR repository",
+              "assessment": "Twenty randomised, 19 analysed. Daytime-only eating versus day/night eating during simulated night work; glucose-rhythm interaction P=0.001. Nighttime eating shifted endogenous glucose timing while daytime eating preserved the studied phase relationship to core body temperature."
+            }
+          ],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "Late versus early TRE did not significantly shift estimated monocyte phase (P=0.10); a distinct tissue marker and protocol."
+        },
+        "limitations": [
+          "The studies used short controlled schedules in healthy adults. The glucose rhythm is a peripheral metabolic readout. The adipose PER2 result is specific to Wehrens. These comparisons do not establish an optimal eating window, a universal shift-work regimen or lasting clinical benefit.",
+          "Preserved glucose–temperature phase relationship in simulated night work is narrower than clinical improvement or biological alignment across tissues."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Targeted appraisal of primary human protocols and review of existing PM evidence. No qualified-human SEC review is claimed.",
+        "history": [
+          {
+            "date": "2026-12-12",
+            "decision": "Admitted for the scoped plasma glucose phase effect under the owner-directed assessment."
+          }
+        ],
+        "previousAssessments": [],
+        "completenessVersion": 1,
+        "assessmentGaps": [],
+        "stoppingRationale": "Evidence sufficient for the scoped outcome. Durability and equivalence of tissue markers are separate questions."
+      }
+    },
+    {
+      "sha256": "4c55a302fe8d160445f0f872aa4373728aaedfbf2e41a3b1bd722b1245bbe1b3",
+      "record": {
+        "id": "brs6-fm4-pm9-mindfulness-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS6-FM4-PM9",
+        "interventionId": "PM9-SOP-1",
+        "title": "Food-related mindfulness training",
+        "proposition": "In adults aged 18–45 reporting moderate to high stress and a tendency to eat under stress, 31 daily 15-minute sessions of food-related mindfulness training may reduce immediate self-reported stress eating, emotional eating and food cravings compared with active health training.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "No ceiling applies.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-12-12",
+        "humanReview": null,
+        "rationale": {
+          "D": "The human trial directly measured all three questionnaire outcomes in the intended scoped population. The proposition is limited to immediate self-report.",
+          "B": "A matched active control strengthens the comparison. Pseudo-random allocation, self-report and adherence-based inclusion leave risk of bias. The final analysis included 66 participants.",
+          "P": "Group-by-time p < .001 for cravings, p = .030 for emotional eating and p = .048 for stress eating. The sample and multiple comparisons limit confidence in magnitude and robustness.",
+          "R": "The independent trial corroborates emotional eating only. No independent replication of the combined scoped proposition."
+        },
+        "sources": {
+          "supporting": [
+            "torske_mindfulness_2024"
+          ],
+          "contextual": [],
+          "targetedChecks": [
+            {
+              "doi": "10.1038/s41598-024-57687-7",
+              "role": "Direct intervention evidence",
+              "access": "Full primary paper, Methods and Behavioural Results.",
+              "assessment": "Active-control trial measured stress eating, emotional eating and cravings through questionnaires."
+            }
+          ],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "The independent trial corroborates emotional eating only. No independent replication of the combined scoped proposition."
+        },
+        "limitations": [
+          "Effects on observed food intake under stress, durability and causal neural mediation remain unresolved."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Independent intervention appraisal. Existing published SOP placement retained by owner clarification. SEC 4/8 is below the current gate for a new established admission.",
+        "history": [
+          {
+            "date": "2026-12-12",
+            "decision": "Recorded intervention-specific appraisal and retained existing published SOP placement."
+          }
+        ],
+        "previousAssessments": [],
+        "completenessVersion": 1,
+        "assessmentGaps": [],
+        "stoppingRationale": "The exact measured outcomes are appraised. Broader claims remain unresolved."
+      }
     }
   ]
 }

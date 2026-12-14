@@ -41,7 +41,7 @@ The underlying one-carbon, phosphatidylcholine and transsulfuration pathways are
 ## Supporting Evidence
 
 - [Chiang et al., 1996](/docs/papers/BRAIN-Diet-References#chiang_s-adenosylmethionine_1996) — Reviews S-adenosylmethionine as the principal cellular methyl donor and its roles in transmethylation pathways.
-- [Vance, 2014](/docs/papers/BRAIN-Diet-References#vance_phospholipid_2014) — Reviews PEMT-dependent phosphatidylethanolamine methylation to phosphatidylcholine and the contribution of that route to membrane phospholipid pools.
+- [Vance, 2013](/docs/papers/BRAIN-Diet-References#vance_phospholipid_2014) — Reviews PEMT-dependent phosphatidylethanolamine methylation to phosphatidylcholine and the contribution of that route to membrane phospholipid pools.
 - [Gibellini and Smith, 2010](/docs/papers/BRAIN-Diet-References#gibellini_kennedy_2010) — Reviews de novo phosphatidylcholine and phosphatidylethanolamine synthesis through the CDP-choline/Kennedy pathway.
 - [Lu, 2013](/docs/papers/BRAIN-Diet-References#lu_glutathione_synthesis_2013) — Reviews glutathione synthesis and the contribution of cysteine supply, including transsulfuration-linked precursor availability.
 - [Kennedy, 2016](/docs/papers/BRAIN-Diet-References#kennedy_b_2016) — Reviews B-vitamin involvement in one-carbon metabolism and brain function, supporting the general relevance of nutritional sufficiency without establishing a direct clinical BRS2 → BRS1 effect.

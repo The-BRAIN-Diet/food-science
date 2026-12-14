@@ -208,6 +208,79 @@ nutrition_supplementary_sources:
       technical provenance for food form and measurement details.
     source_url: https://doi.org/10.3390/foods10081752
     source_reference: '#food-source-6'
+  - key: "arginine_usda_174270"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 3.153
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174270/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845153."
+    evidence_material: "Soybeans, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_174270"
+    label: "Serine"
+    substance_id: "serine"
+    value: 2.357
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174270/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845156."
+    evidence_material: "Soybeans, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "arginine_usda_174271"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.291
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174271/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845269."
+    evidence_material: "Soybeans, mature cooked, boiled, without salt"
+    preparation_state: "boiled"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_174271"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.965
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174271/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845272."
+    evidence_material: "Soybeans, mature cooked, boiled, without salt"
+    preparation_state: "boiled"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_16108"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 65
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28"
+    source_note: "USDA Choline Release 2, NDB 16108, reports 65 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code C)."
+    evidence_material: "Soybeans, mature seeds, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Spermidine
     relationship: contains
@@ -310,6 +383,16 @@ substance_relationships:
     evidence_material: soybeans and the named soy foods
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2020434/
     source_reference: '#food-source-5'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 16108, reports 65 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code C)."
+    evidence_material: "Soybeans, mature seeds, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28"
+    requires_supplementary_key: "pc_choline_moiety_usda_16108"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []

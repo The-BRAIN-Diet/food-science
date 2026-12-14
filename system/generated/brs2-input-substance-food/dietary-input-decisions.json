@@ -357,8 +357,8 @@
     "relationship_id": "BRS2-FM2-PM6::PM6-DIT-7",
     "source_record": "docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis.mdx#dietary_input_traceability/PM6-DIT-7",
     "input": "N-acetylcysteine",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {

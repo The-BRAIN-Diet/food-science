@@ -86,6 +86,35 @@ substance_relationships:
     source_url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5331551/'
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_169998"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.131
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169998/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1486425."
+    evidence_material: "Corn, sweet, yellow, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169998"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.153
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169998/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1486428."
+    evidence_material: "Corn, sweet, yellow, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

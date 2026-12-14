@@ -100,6 +100,34 @@ nutrition_supplementary_sources:
       not the raw pistachio composition panel and it is not ranking data.
     source_reference: '#food-source-2'
     notes: Serving exposure for roasted pistachios. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_170184"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.134
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1501546."
+    evidence_material: "Nuts, pistachio nuts, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170184"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.283
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1501549."
+    evidence_material: "Nuts, pistachio nuts, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: CoQ10
     relationship: contains

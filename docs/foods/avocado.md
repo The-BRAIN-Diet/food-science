@@ -151,6 +151,34 @@ nutrition_supplementary_sources:
       portion. Study-specific mean; no separation of the USDA combined-analyte
       value.
     source_reference: '#food-source-2'
+  - key: "arginine_usda_171705"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.088
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171705/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1632799."
+    evidence_material: "Avocados, raw, all commercial varieties"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171705"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.114
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171705/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1632802."
+    evidence_material: "Avocados, raw, all commercial varieties"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

@@ -51,6 +51,35 @@ nutrition_source:
 main_image: /img/foods/ginger/ginger_medium.webp
 legacy_list_image: /img/foods/ginger/ginger_thumb.webp
 legacy_main_image: /img/foods/ginger/ginger_medium.webp
+nutrition_supplementary_sources:
+  - key: "arginine_usda_169231"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.043
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169231/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425765."
+    evidence_material: "Ginger root, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169231"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.045
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169231/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425768."
+    evidence_material: "Ginger root, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

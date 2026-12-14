@@ -10130,6 +10130,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -24190,6 +24242,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -25207,61 +25311,6 @@
     },
     {
       "brs": "BRS2",
-      "fm": "BRS2(FM2)",
-      "pm": "BRS2-FM2-PM6",
-      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
-      "dietary_input": "N-acetylcysteine",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "n-acetylcysteine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F2"
-        ],
-        "citation_keys": [
-          "sekhar_glutathione_2011"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [
-        {
-          "from": "n-acetylcysteine",
-          "to": "cysteine",
-          "process": "Supplemental N-acetylcysteine supplies a cysteine precursor in the tested combined glycine protocol.",
-          "dependencies": [],
-          "limitations": "The synthesis increase was measured in older adults given this precursor together with glycine. It does not show an effect of N-acetylcysteine alone, of ordinary foods, or of supplementation outside that group, and it is not a neuronal or clinical result. All three studies measured blood-cell, not neuronal, synthesis. The sulfur-amino-acid-free diet was an experimental amino-acid formula in seven young men for 10 days. The older-adult increase required combined supplementation and was not an isolated N-acetylcysteine or glycine test, not an ADHD trial, and not ordinary food. The cysteine-free arm used only four young men and two days of adaptation. Concentration did not track synthesis rate in the sulfur-amino-acid-free study.",
-          "evidence": {
-            "statement": "Supplemental cysteine precursor given with glycine to older adults, in whom erythrocyte glutathione synthesis increased.",
-            "sources": [
-              "docs/papers/BRAIN-Diet-References#sekhar_glutathione_2011"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "The synthesis increase was measured in older adults given this precursor together with glycine. It does not show an effect of N-acetylcysteine alone, of ordinary foods, or of supplementation outside that group, and it is not a neuronal or clinical result."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
       "fm": "BRS2(FM3)",
       "pm": "BRS2-FM3-PM7",
       "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
@@ -26058,6 +26107,1260 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "almonds",
+      "food_title": "Almonds",
+      "food_material": "Nuts, almonds",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/almonds.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 12061, reports 40 mg of choline moiety in phosphatidylcholine per 100 g food (N = 5, confidence code A).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=23",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "as described by USDA",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "asparagus",
+      "food_title": "Asparagus",
+      "food_material": "Asparagus, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/asparagus.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11011, reports 0.9 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "bananas",
+      "food_title": "Bananas",
+      "food_material": "Bananas, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/bananas.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09040, reports 0.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=18",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "beetroot",
+      "food_title": "Beetroot",
+      "food_material": "Beets, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/beetroot.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11080, reports 0.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "black-pepper",
+      "food_title": "Black Pepper",
+      "food_material": "Spices, pepper, black",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/black-pepper.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 02030, reports 1.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "as described by USDA",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "blueberries",
+      "food_title": "Blueberries",
+      "food_material": "Blueberries, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/blueberries.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09050, reports 1.8 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=18",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "broccoli",
+      "food_title": "Broccoli",
+      "food_material": "Broccoli, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/broccoli.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11090, reports 0.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "cabbage",
+      "food_title": "Cabbage",
+      "food_material": "Cabbage, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/cabbage.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11109, reports 0.3 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "carrots",
+      "food_title": "Carrots",
+      "food_material": "Carrots, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/carrots.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11124, reports 0.8 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "chicken-liver",
+      "food_title": "Chicken Liver",
+      "food_material": "Chicken, liver, all classes, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/chicken-liver.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 05027, reports 120 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=15",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "cinnamon",
+      "food_title": "Cinnamon",
+      "food_material": "Spices, cinnamon, ground",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/cinnamon.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 02010, reports 2.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "ground",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "cloves",
+      "food_title": "Cloves",
+      "food_material": "Spices, cloves, ground",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/cloves.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 02011, reports 6.8 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "ground",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "cranberries",
+      "food_title": "Cranberries",
+      "food_material": "Cranberries, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/cranberries.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09078, reports 2.6 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=18",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "cucumber",
+      "food_title": "Cucumber",
+      "food_material": "Cucumber, with peel, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/cucumber.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11205, reports 0.6 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "edamame",
+      "food_title": "Edamame",
+      "food_material": "Edamame, frozen, unprepared",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/edamame.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11211, reports 43 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "frozen",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "egg-yolks",
+      "food_title": "Egg Yolks",
+      "food_material": "Egg, yolk, raw, fresh",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/egg-yolks.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 01125, reports 630 mg of choline moiety in phosphatidylcholine per 100 g food.",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=12",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "eggs",
+      "food_title": "Eggs",
+      "food_material": "Egg, whole, raw, fresh",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/eggs.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 01123, reports 240 mg of choline moiety in phosphatidylcholine per 100 g food.",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=12",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "flax-seeds",
+      "food_title": "Flax Seeds",
+      "food_material": "Seeds, flaxseed",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/flax-seeds.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 12220, reports 36 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=24",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "as described by USDA",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "liver",
+      "food_title": "Liver (beef)",
+      "food_material": "Beef, variety meats and by-products, liver, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/liver.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 13325, reports 170 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=26",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "mussels",
       "food_title": "Mussels",
       "food_material": "Mytilus mussel edible tissue",
@@ -26124,6 +27427,138 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "onions",
+      "food_title": "Onions",
+      "food_material": "Onions, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/onions.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11282, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oregano",
+      "food_title": "Oregano",
+      "food_material": "Spices, oregano, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/oregano.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 02027, reports 2.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "oysters",
       "food_title": "Oysters",
       "food_material": "Pacific oyster edible tissue",
@@ -26142,6 +27577,270 @@
           "relationship_type": "contains",
           "presence_status": "presence_supported_amount_unavailable",
           "limitations": "Reported in Pacific oyster edible tissue."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "peanuts",
+      "food_title": "Peanuts",
+      "food_material": "Peanuts, all types, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peanuts.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 16087, reports 32 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pears",
+      "food_title": "Pears",
+      "food_material": "Pears, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pears.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09252, reports 2.7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 3, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "raspberries",
+      "food_title": "Raspberries",
+      "food_material": "Raspberries, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/raspberries.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09302, reports 7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "romaine-lettuce",
+      "food_title": "Romaine Lettuce",
+      "food_material": "Lettuce, cos or romaine, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/romaine-lettuce.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11251, reports 0.7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 3, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
         }
       ],
       "pm_evidence": {
@@ -26256,6 +27955,72 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 15236, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=27",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "soy-lecithin",
       "food_title": "Soy Lecithin",
       "food_material": "food-grade soybean or sunflower lecithin",
@@ -26285,6 +28050,138 @@
         ]
       },
       "preparation": "Oil",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "soy",
+      "food_title": "Mature soybeans",
+      "food_material": "Soybeans, mature seeds, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/soy.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 16108, reports 65 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code C).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=28",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "strawberries",
+      "food_title": "Strawberries",
+      "food_material": "Strawberries, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/strawberries.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09316, reports 4.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -26388,6 +28285,138 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "sunflower-seeds",
+      "food_title": "Sunflower Seeds",
+      "food_material": "Seeds, sunflower seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/sunflower-seeds.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 12036, reports 29 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=24",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "tomatoes",
+      "food_title": "Tomatoes",
+      "food_material": "Tomatoes, red, ripe, raw, year round average",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/tomatoes.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11529, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=23",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "trout-roe",
       "food_title": "Trout Roe",
       "food_material": "rainbow trout roe",
@@ -26417,6 +28446,270 @@
         ]
       },
       "preparation": null,
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "turmeric",
+      "food_title": "Turmeric",
+      "food_material": "Spices, turmeric, ground",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/turmeric.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 02043, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "ground",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "vinegar-pickles",
+      "food_title": "Vinegar Pickles",
+      "food_material": "Pickles, cucumber, dill or kosher dill",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/vinegar-pickles.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 11937, reports 1.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "as described by USDA",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "walnuts",
+      "food_title": "Walnuts",
+      "food_material": "Nuts, walnuts, english",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/walnuts.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 12155, reports 21 mg of choline moiety in phosphatidylcholine per 100 g food (N = 5, confidence code A).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=24",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "as described by USDA",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "phosphatidylcholine",
+          "to": "choline",
+          "process": "Dietary phosphatidylcholine supplies choline through digestion/remodelling; the receiving PM records methyl-derived labelling separately from intact-headgroup incorporation.",
+          "dependencies": [],
+          "limitations": "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit.",
+          "evidence": {
+            "statement": "Dietary phosphatidylcholine can provide choline for its methyl-donor provision relationship to PEMT-dependent formation.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#bockmann_choline_supplements_2023"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Phosphatidylcholine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "phosphatidylcholine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "watermelon",
+      "food_title": "Watermelon",
+      "food_material": "Watermelon, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/watermelon.md#substance_relationships/Phosphatidylcholine",
+          "evidence": "USDA Choline Release 2, NDB 09326, reports 0.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B).",
+          "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "raw",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {

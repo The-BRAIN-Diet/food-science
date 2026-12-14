@@ -132,6 +132,34 @@ nutrition_supplementary_sources:
     unit: mg
     quantity_citation_pending: true
     source_reference: '#food-source-7'
+  - key: "arginine_usda_169593"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.111
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169593/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1455463."
+    evidence_material: "Cocoa, dry powder, unsweetened"
+    preparation_state: "dry powder"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169593"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.846
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169593/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1455466."
+    evidence_material: "Cocoa, dry powder, unsweetened"
+    preparation_state: "dry powder"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 nutrition_functional_metrics:
   - key: total_polyphenols_proxy
     label: Total polyphenols (Folin-type)

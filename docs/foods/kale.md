@@ -153,6 +153,34 @@ nutrition_supplementary_sources:
     source_group: >-
       Dabeek and Marra 2019 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: "arginine_usda_168421"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.163
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168421/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1359252."
+    evidence_material: "Kale, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168421"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.123
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168421/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1359207."
+    evidence_material: "Kale, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: 5-Methyltetrahydrofolate
     substance_id: 5-methyltetrahydrofolate

@@ -92,7 +92,63 @@ substance_relationships:
     evidence_material: 'Tomatoes, red, ripe, raw, year round average'
     source_url: 'https://fdc.nal.usda.gov/food-details/170457/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11529, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B)."
+    evidence_material: "Tomatoes, red, ripe, raw, year round average"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=23"
+    requires_supplementary_key: "pc_choline_moiety_usda_11529"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170457"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.021
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170457/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1525302."
+    evidence_material: "Tomatoes, red, ripe, raw, year round average"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170457"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.026
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170457/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1525305."
+    evidence_material: "Tomatoes, red, ripe, raw, year round average"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11529"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 0.5
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=23"
+    source_note: "USDA Choline Release 2, NDB 11529, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B)."
+    evidence_material: "Tomatoes, red, ripe, raw, year round average"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 ---
 ## Overview
 
@@ -126,6 +182,11 @@ Within the BRAIN Diet framework, prolonged cooking increases access to lycopene 
 ## References
 
 [1] The bioaccessibility of carotenoids in vegetables is remarkably low—lycopene in canned and fresh tomatoes is less than 1%. Fielding & Rowley 2005. [Increases in plasma lycopene concentration after consumption of tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005)
+
+### Measured lycopene exposure from tomato preparations
+
+In the tested protocols, cooking tomatoes with olive oil increased plasma lycopene, and tomato paste produced a greater postprandial chylomicron lycopene response than an equal-lycopene fresh-tomato meal with the same added corn oil. The approved food-level practice is limited to lycopene exposure in the tested preparations. [Fielding et al.](https://apjcn.qdu.edu.cn/14_2_8.pdf) · [Gärtner et al.](https://ajcn.nutrition.org/article/S0002-9165%2823%2917891-9/fulltext)
+
 
 [2] Eat your beans with vitamin C-rich foods (e.g., tomatoes, peppers, citrus) to enhance iron absorption; vitamin C significantly improves non-heme iron absorption by reducing ferric to ferrous iron. Hallberg & Brune 1989. [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989)
 

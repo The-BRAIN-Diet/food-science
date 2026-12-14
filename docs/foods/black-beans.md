@@ -77,6 +77,34 @@ nutrition_supplementary_sources:
       boiling. Raw beans in the same assay were about 31 g per 100 g dry weight.
     source_group: Fabbri et al. 2016
     notes: Dry weight of cooked beans. Not a fresh cooked weight.
+  - key: "arginine_usda_173734"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.337
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173734/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1802304."
+    evidence_material: "Beans, black, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_173734"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.175
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173734/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1802307."
+    evidence_material: "Beans, black, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/black-beans/black-beans_medium.webp
 legacy_list_image: /img/foods/black-beans/black-beans_thumb.webp
 legacy_main_image: /img/foods/black-beans/black-beans_medium.webp

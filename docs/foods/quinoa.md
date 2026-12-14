@@ -145,6 +145,34 @@ nutrition_supplementary_sources:
     ndb_id: '20035'
     source_sample_count: 1
     source_printed_page: 31
+  - key: "arginine_usda_168874"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.091
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168874/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1395439."
+    evidence_material: "Quinoa, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168874"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.567
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168874/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1395442."
+    evidence_material: "Quinoa, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Betaine
     relationship: contains

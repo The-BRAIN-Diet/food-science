@@ -97,6 +97,34 @@ nutrition_supplementary_sources:
       https://www.cambridge.org/core/journals/british-journal-of-nutrition/article/effect-of-the-form-of-the-sesamebased-diet-on-the-absorption-of-lignans/549A8449C1B4189F2B1C04838D2121EE
     notes: sesame tahini
     source_reference: '#food-source-8'
+  - key: "arginine_usda_170189"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.521
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170189/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1502063."
+    evidence_material: "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+    preparation_state: "roasted and toasted"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170189"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.927
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170189/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1502066."
+    evidence_material: "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)"
+    preparation_state: "roasted and toasted"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 limiting_amino_acids: Lysine (typical of nuts and seeds).
 complementary_pairings: >-
   Legumes for lysine complementarity; grains are themselves typically

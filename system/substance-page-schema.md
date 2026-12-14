@@ -49,6 +49,12 @@ The default public view is **Nutritional Highlights**. Longer biological researc
 
 ---
 
+## Registered chemical families
+
+Use a documented family identity and a registry `family_members` map when grouping separately registered constituents. A `member` entry denotes a constituent within the family. For anthocyanidin backbone IDs, `glycoside-of` restricts aggregation to cited records that document glycoside occurrence. An isolated aglycone is chemically distinct from its glycosides. A family page and its member page may retain independent stable URLs.
+
+Derive qualitative family presence from supported, cited food occurrence, preserving source, material, preparation, constituent identity and relevant qualifications. Keep direct family analyses distinguishable from derived occurrence. Do not copy constituent amounts, sum a family total, or inherit PM evidence, efficacy or admission. A food tag or a relationship to a metabolic precursor is insufficient.
+
 ## Body section order (canonical, Nutritional Highlights)
 
 Order matches `astaxanthin.md` — identity, practical dietary context and evidence qualification before generated lists:

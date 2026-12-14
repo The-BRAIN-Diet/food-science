@@ -4,14 +4,24 @@ import test from 'node:test';
 import {buildInterventionFoodSubstance} from './lib/intervention-food-substance.mjs';
 import {projectInterventionWheel} from './lib/intervention-wheel.mjs';
 
-test('SOP wheel contains all canonical numbered-system SOPs with unique owning record links', () => {
+test('SOP wheel follows the approved numbered-system shortlist', () => {
   const root = process.cwd();
   const records = buildInterventionFoodSubstance(root).records;
-  const expected = records.filter(record => /^BRS[1-6]$/.test(record.brs) && record.field === 'system_optimisation_practices');
   const actual = JSON.parse(fs.readFileSync('static/explore/food-wheel/two-ring/interventions.generated.json', 'utf8'));
   assert.deepEqual(actual, projectInterventionWheel(root, records));
-  assert.deepEqual(actual.sop.map(record => record.id), expected.map(record => record.id));
-  assert.equal(new Set(actual.sop.map(record => record.source)).size, actual.sop.length);
+  const {wheel_shortlist: shortlist, practices} = JSON.parse(fs.readFileSync('registry/dietary-optimisation-practices.json', 'utf8'));
+  const selected = practices.filter(practice => shortlist.includes(practice.id));
+  const links = selected.flatMap(practice => [
+    ...practice.protocol_links.map(link => link.pm + '::' + link.atom_id),
+    ...(practice.contextual_pm_links ?? []).map(file => {
+      const pm = fs.readFileSync(file, 'utf8').match(/^pm_id: (.+)$/m)[1];
+      return practice.protocol_links.some(link => link.pm === pm) ? null : pm + '::' + practice.id;
+    }).filter(Boolean),
+  ]);
+  assert.equal(actual.sop.length, 23);
+  assert.deepEqual(actual.sop.map(record => record.id).sort(), links.sort());
+  assert.equal(new Set(actual.sop.map(record => record.id)).size, actual.sop.length);
+  assert.ok(actual.sop.every(record => record.source && record.context));
   for (const id of ['PM1-SOP-6', 'PM1-SOP-10']) {
     assert.ok(!actual.sop.some(record => record.id === 'BRS6-FM1-PM1::' + id));
   }

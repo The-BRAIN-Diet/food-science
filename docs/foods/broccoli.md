@@ -183,6 +183,51 @@ nutrition_supplementary_sources:
       the raw broccoli composition panel and it is not ranking data.
     source_reference: '#food-source-5'
     notes: Serving exposure for boiled broccoli. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_170379"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.191
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170379/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1518822."
+    evidence_material: "Broccoli, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170379"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.121
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170379/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1518825."
+    evidence_material: "Broccoli, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11090"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 0.1
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    source_note: "USDA Choline Release 2, NDB 11090, reports 0.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B)."
+    evidence_material: "Broccoli, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: CoQ10
     relationship: contains
@@ -395,6 +440,16 @@ substance_relationships:
       1 g brown mustard powder
     source_url: https://doi.org/10.1002/mnfr.201700980
     source_reference: '#food-source-4'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11090, reports 0.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 2, confidence code B)."
+    evidence_material: "Broccoli, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    requires_supplementary_key: "pc_choline_moiety_usda_11090"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview
@@ -415,6 +470,11 @@ The nutrient table does not give a sulforaphane amount per 100 g. In one UK lot,
 - In the Okunade sous-vide series at 100 °C, myrosinase activity fell by 40% after 2 minutes and by 90% after 6 minutes. None was measurable after 8 minutes. The feeding meal was cooked for 20 minutes [4].
 - After that long cook, urinary sulforaphane-NAC was still detected. The authors read that remainder as conversion by gut microbes, and it varied between the 12 adults [4].
 - Adding 1 g brown mustard powder after cooking supplied active myrosinase. In the florets, 8.58 / 1.06 = 8.1, reported as an 8-fold rise. In urine, 44.7 / 9.8 = 4.6 from the published means. The average of each person's increase was 4.7-fold, from 1.7-fold to 10-fold [4].
+
+### Mustard powder and sulforaphane formation
+
+Adding active mustard seed powder after cooking increased measured sulforaphane formation in separate broccoli preparations. One cooked comparison rose from 1.06 to 8.58 µmol/g dry weight, while a separate experiment using 2% mustard powder rose from 0.58 to 10.90 µmol/g dry weight. The amounts apply to the respective preparations. Food sulforaphane formation and urinary metabolite exposure are assessed separately. [Okunade et al.](https://pubmed.ncbi.nlm.nih.gov/29806738/) · [Abukhabta et al.](https://link.springer.com/article/10.1007/s00394-020-02322-0)
+
 
 ## Recipes
 

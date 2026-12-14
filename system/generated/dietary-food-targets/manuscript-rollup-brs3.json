@@ -1025,6 +1025,59 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
@@ -4852,6 +4905,60 @@
         ]
       },
       "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Manganese",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -9347,6 +9454,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
@@ -13671,6 +13830,58 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [

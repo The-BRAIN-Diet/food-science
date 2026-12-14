@@ -96,7 +96,47 @@ nutrition_supplementary_sources:
     source_group: >-
       Liu et al. 2023 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: "arginine_usda_171688"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.006
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1631379."
+    evidence_material: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171688"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.01
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1631382."
+    evidence_material: "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
+  - substance: Chlorogenic Acid
+    substance_id: chlorogenic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: product_or_preparation_dependent
+    evidence_source: 'Marks et al. (2007)'
+    evidence_material: 'raw flesh of the tested English cider and dessert apples'
+    preparation_state: raw
+    source_url: 'https://doi.org/10.1002/jsfa.2778'
+    citation_keys:
+      - marks_apple_cqa_2007
+    description: '5-CQA was a major phenolic in the flesh of the tested varieties.'
   - substance: Pectin
     relationship: contains
     evidence_status: supported

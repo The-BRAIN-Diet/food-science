@@ -97,6 +97,34 @@ nutrition_supplementary_sources:
       Fructans, 7.51 ± 0.209 g per 100 g fresh weight. Not a fructooligosaccharide
       amount and not a combined fructo-oligosaccharide plus galacto-oligosaccharide amount.
     source_group: Jovanovic-Malinovska et al. 2014
+  - key: "arginine_usda_169230"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.634
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169230/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425680."
+    evidence_material: "Garlic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169230"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.19
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169230/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425683."
+    evidence_material: "Garlic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Manganese
     relationship: contains

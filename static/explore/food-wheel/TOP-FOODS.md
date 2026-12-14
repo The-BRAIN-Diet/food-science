@@ -1,6 +1,6 @@
 # Shared PM/Wheel ranked sources
 
-Snapshot: 682e4da0617af57788a83135d36947f31658dbe3d5b8c1ae6cc60245d66056c7
+Snapshot: 5ae2260a859998af4ad162b9941bde3e0bd0454fedd803237d78944689bb1f74
 
 Provisional source power ≥10%; up to ten; no padding. Original quantities, states and sources retained.
 
@@ -637,6 +637,16 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS2-FM2-PM5|methionine|mussels|8|49.447513812154696|0.537 g per 100 g edible portion|cooked|https://fdc.nal.usda.gov/food-details/174217/nutrients|
 |BRS2-FM2-PM5|methionine|sunflower-seeds|9|45.48802946593002|0.494 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170562/nutrients|
 |BRS2-FM2-PM5|methionine|beef|10|44.01473296500921|0.478 g per 100 g edible portion|cooked|https://fdc.nal.usda.gov/food-details/174032/nutrients|
+|BRS2-FM2-PM5|serine|soy|1|100|2.357 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/174270/nutrients|
+|BRS2-FM2-PM5|serine|lupins|2|79.29571489181161|1.869 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/172423/nutrients|
+|BRS2-FM2-PM5|serine|pumpkin-seeds|3|70.98005939753924|1.673 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170556/nutrients|
+|BRS2-FM2-PM5|serine|egg-yolks|4|56.25795502757743|1.326 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/172184/nutrients|
+|BRS2-FM2-PM5|serine|pistachios|5|54.43360203648706|1.283 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/170184/nutrients|
+|BRS2-FM2-PM5|serine|kidney-beans|6|54.39117522274077|1.282 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/175193/nutrients|
+|BRS2-FM2-PM5|serine|peanuts|7|53.92448027153161|1.271 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/172430/nutrients|
+|BRS2-FM2-PM5|serine|anchovies|8|50.021213406873144|1.179 g per 100 g edible portion|canned in oil, drained|https://fdc.nal.usda.gov/food-details/174183/nutrients|
+|BRS2-FM2-PM5|serine|black-beans|9|49.85150615188799|1.175 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/173734/nutrients|
+|BRS2-FM2-PM5|serine|amaranth|10|48.705982180738225|1.148 g per 100 g edible portion|uncooked|https://fdc.nal.usda.gov/food-details/170682/nutrients|
 |BRS2-FM2-PM5|vitamin-b6|sage|1|100|2.69 mg per 100 g edible portion||docs/foods/sage.md#nutrition_per_100g/vitamin_b6_mg|
 |BRS2-FM2-PM5|vitamin-b6|pistachios|2|63.19702602230484|1.7 mg per 100 g edible portion|raw|docs/foods/pistachios.md#nutrition_per_100g/vitamin_b6_mg|
 |BRS2-FM2-PM5|vitamin-b6|sunflower-seeds|3|50|1.345 mg per 100 g edible portion|dried|docs/foods/sunflower-seeds.md#nutrition_per_100g/vitamin_b6_mg|
@@ -798,14 +808,6 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS3-FM2-PM6|vitamin-e|spirulina|8|14.216661927779356|5 mg per 100 g edible portion|dried|docs/foods/spirulina.md#nutrition_per_100g/vitamin_e_mg|
 |BRS3-FM2-PM6|vitamin-e|turmeric|9|12.595962468012509|4.43 mg per 100 g edible portion||docs/foods/turmeric.md#nutrition_per_100g/vitamin_e_mg|
 |BRS3-FM2-PM6|vitamin-e|salmon|10|10.093829968723343|3.55 mg per 100 g edible portion|raw|docs/foods/salmon.md#nutrition_per_100g/vitamin_e_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|salmon-roe|1|100|2000 mg per 100 g edible portion|salted|https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|mackerel|2|70.05|1401 mg per 100 g edible portion|raw|docs/foods/mackerel.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|anchovies|3|64.60000000000001|1292 mg per 100 g edible portion|canned|docs/foods/anchovies.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|salmon|4|55.2|1104 mg per 100 g edible portion|raw|docs/foods/salmon.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|tuna|5|44.5|890 mg per 100 g edible portion|raw|docs/foods/tuna.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|herring|6|43.1|862 mg per 100 g edible portion|raw|docs/foods/herring.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|sardines|7|25.45|509 mg per 100 g edible portion|canned|docs/foods/sardines.md#nutrition_per_100g/dha_mg|
-|BRS3-FM3-PM7|dha-docosahexaenoic-acid|mussels|8|12.65|253 mg per 100 g edible portion|raw|docs/foods/mussels.md#nutrition_per_100g/dha_mg|
 |BRS3-FM3-PM8|dha-docosahexaenoic-acid|salmon-roe|1|100|2000 mg per 100 g edible portion|salted|https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7|
 |BRS3-FM3-PM8|dha-docosahexaenoic-acid|mackerel|2|70.05|1401 mg per 100 g edible portion|raw|docs/foods/mackerel.md#nutrition_per_100g/dha_mg|
 |BRS3-FM3-PM8|dha-docosahexaenoic-acid|anchovies|3|64.60000000000001|1292 mg per 100 g edible portion|canned|docs/foods/anchovies.md#nutrition_per_100g/dha_mg|
@@ -901,7 +903,16 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS4-FM1-PM2|tryptophan|mussels|8|45.17766497461929|0.267 g per 100 g edible portion|cooked|https://fdc.nal.usda.gov/food-details/174217/nutrients|
 |BRS4-FM1-PM2|tryptophan|salmon|9|41.96277495769882|0.248 g per 100 g edible portion|cooked|https://fdc.nal.usda.gov/food-details/175168/nutrients|
 |BRS4-FM1-PM2|tryptophan|tofu|10|39.76311336717428|0.235 g per 100 g edible portion|firm, calcium-set|https://fdc.nal.usda.gov/food-details/172475/nutrients|
-|BRS4-FM1-PM3|arginine|lupins|1|100|3.877 g per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/arginine_g|
+|BRS4-FM1-PM3|arginine|pumpkin-seeds|1|100|5.353 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170556/nutrients|
+|BRS4-FM1-PM3|arginine|lupins|2|72.42667662992714|3.877 g per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/arginine_g|
+|BRS4-FM1-PM3|arginine|soy|3|58.901550532411726|3.153 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/174270/nutrients|
+|BRS4-FM1-PM3|arginine|peanuts|4|57.63123482159537|3.085 g per 100 g edible portion|raw|https://fdc.nal.usda.gov/food-details/172430/nutrients|
+|BRS4-FM1-PM3|arginine|sesame-seeds|5|49.13132822716234|2.63 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170150/nutrients|
+|BRS4-FM1-PM3|arginine|tahini|6|47.09508686717728|2.521 g per 100 g edible portion|roasted and toasted|https://fdc.nal.usda.gov/food-details/170189/nutrients|
+|BRS4-FM1-PM3|arginine|almonds|7|46.04894451709322|2.465 g per 100 g edible portion|as described by USDA|https://fdc.nal.usda.gov/food-details/170567/nutrients|
+|BRS4-FM1-PM3|arginine|sunflower-seeds|8|44.890715486643|2.403 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170562/nutrients|
+|BRS4-FM1-PM3|arginine|walnuts|9|42.555576312348215|2.278 g per 100 g edible portion|as described by USDA|https://fdc.nal.usda.gov/food-details/170187/nutrients|
+|BRS4-FM1-PM3|arginine|chia-seeds|10|40.03362600410985|2.143 g per 100 g edible portion|dried|https://fdc.nal.usda.gov/food-details/170554/nutrients|
 |BRS4-FM1-PM3|glycine|pumpkin-seeds|1|100|1.843 g per 100 g edible portion|Seeds, pumpkin and squash seed kernels, dried|https://fdc.nal.usda.gov/food-details/170556/nutrients|
 |BRS4-FM1-PM3|glycine|sunflower-seeds|2|79.27292457948997|1.461 g per 100 g edible portion|Seeds, sunflower seed kernels, dried|https://fdc.nal.usda.gov/food-details/170562/nutrients|
 |BRS4-FM1-PM3|glycine|almonds|3|77.53662506782419|1.429 g per 100 g edible portion|Nuts, almonds|https://fdc.nal.usda.gov/food-details/170567/nutrients|

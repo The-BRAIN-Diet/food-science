@@ -92,6 +92,35 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170416/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170416"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.122
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170416/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1522011."
+    evidence_material: "Parsley, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170416"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.136
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170416/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1522014."
+    evidence_material: "Parsley, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

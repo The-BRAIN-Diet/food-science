@@ -70,10 +70,50 @@ nutrition_supplementary_sources:
       Russet Burbank potatoes, baked or boiled, served hot, chilled, or reheated.
     source_group: Raatz et al. 2016
     notes: Moisture-corrected. Baked or boiled; hot, chilled six days, or reheated.
+  - key: "arginine_usda_170026"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.101
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170026/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1488845."
+    evidence_material: "Potatoes, flesh and skin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170026"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.074
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170026/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1488848."
+    evidence_material: "Potatoes, flesh and skin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/potatoes/potatoes_medium.webp
 legacy_list_image: /img/foods/potatoes/potatoes_thumb.webp
 legacy_main_image: /img/foods/potatoes/potatoes_medium.webp
 substance_relationships:
+  - substance: Chlorogenic Acid
+    substance_id: chlorogenic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: product_or_preparation_dependent
+    evidence_source: 'Piñeros-Niño et al. (2017)'
+    evidence_material: 'cooked potato tubers from tested Solanum tuberosum group Phureja genotypes'
+    preparation_state: cooked
+    source_url: 'https://doi.org/10.1002/fsn3.403'
+    citation_keys:
+      - pineros_nino_potato_cqa_2017
+    description: 'UHPLC measured 5-CQA separately from its isomers. This record concerns the tested cooked tubers.'
   - substance: Potassium
     relationship: contains
     description: 'USDA FoodData Central reports potassium in Potatoes, flesh and skin, raw.'

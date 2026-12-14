@@ -232,8 +232,10 @@
       "limitations": "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form.",
       "relationship": "contains",
       "mapping_status": "research-supported-provisional",
-      "material_equivalence_status": "not-applicable",
-      "ontology_relationship_status": "missing-context-edge"
+      "material_equivalence_status": "review-required",
+      "ontology_relationship_status": "material-equivalence-review",
+      "display_material_context": true,
+      "material_equivalence_reason": "Preparation equivalence is not established."
     },
     {
       "food_id": "chicken",
@@ -257,8 +259,10 @@
       "limitations": "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form.",
       "relationship": "contains",
       "mapping_status": "research-supported-provisional",
-      "material_equivalence_status": "not-applicable",
-      "ontology_relationship_status": "missing-context-edge"
+      "material_equivalence_status": "review-required",
+      "ontology_relationship_status": "material-equivalence-review",
+      "display_material_context": true,
+      "material_equivalence_reason": "Preparation equivalence is not established."
     },
     {
       "food_id": "chickpeas",
@@ -282,8 +286,10 @@
       "limitations": "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form.",
       "relationship": "contains",
       "mapping_status": "research-supported-provisional",
-      "material_equivalence_status": "not-applicable",
-      "ontology_relationship_status": "missing-context-edge"
+      "material_equivalence_status": "review-required",
+      "ontology_relationship_status": "material-equivalence-review",
+      "display_material_context": true,
+      "material_equivalence_reason": "Preparation equivalence is not established."
     },
     {
       "food_id": "chickpeas",
@@ -307,8 +313,10 @@
       "limitations": "No numerical amount, free-vitamer pool, cooking yield, bioavailability or food-to-NAD effect inferred. Total niacin is not relabelled as either form.",
       "relationship": "contains",
       "mapping_status": "research-supported-provisional",
-      "material_equivalence_status": "not-applicable",
-      "ontology_relationship_status": "missing-context-edge"
+      "material_equivalence_status": "review-required",
+      "ontology_relationship_status": "material-equivalence-review",
+      "display_material_context": true,
+      "material_equivalence_reason": "Preparation equivalence is not established."
     },
     {
       "food_id": "beef",
@@ -793,8 +801,10 @@
       "research_batch": "brs4-candidate-reconciliation-2026-10-23",
       "relationship": "contains",
       "mapping_status": "research-supported-provisional",
-      "material_equivalence_status": "not-applicable",
-      "ontology_relationship_status": "missing-context-edge"
+      "material_equivalence_status": "review-required",
+      "ontology_relationship_status": "material-equivalence-review",
+      "display_material_context": true,
+      "material_equivalence_reason": "Preparation equivalence is not established."
     },
     {
       "food_id": "lamb",

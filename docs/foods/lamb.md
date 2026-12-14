@@ -70,6 +70,34 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
     notes: the named meat or fish tissue
     source_reference: '#food-source-7'
+  - key: "arginine_usda_174370"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.984
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174370/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1852538."
+    evidence_material: "Lamb, ground, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_174370"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.615
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174370/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1852541."
+    evidence_material: "Lamb, ground, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Tyrosine
     substance_id: tyrosine

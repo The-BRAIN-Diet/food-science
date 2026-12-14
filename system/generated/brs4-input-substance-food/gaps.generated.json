@@ -108,6 +108,11 @@
       "status": "unresolved-identity"
     },
     {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS4-FM3-PM7",
+      "id": "PM7-DIT-RECOVERY-CAPRYLIC-TRIGLYCERIDE"
+    },
+    {
       "kind": "no-structured-admissions",
       "pm_id": "BRS4-FM3-PM8",
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
@@ -129,24 +134,6 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS4-FM1-PM2::PM2-DIT-1",
-      "input": "Nicotinamide (a form of vitamin B3)",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS4-FM1-PM2::PM2-DIT-2",
-      "input": "Nicotinic acid (a form of vitamin B3)",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS4-FM3-PM6::PM6-DIT-CARNITINE-1",
-      "input": "L-Carnitine",
-      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [
@@ -162,19 +149,19 @@
     {
       "pm_id": "BRS4-FM1-PM1",
       "record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx",
-      "accepted_relationships": 5,
+      "accepted_relationships": 6,
       "structured_atoms": 5
     },
     {
       "pm_id": "BRS4-FM1-PM10",
       "record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm10-coenzyme-q-biosynthesis-and-pool-availability.mdx",
-      "accepted_relationships": 7,
+      "accepted_relationships": 8,
       "structured_atoms": 7
     },
     {
       "pm_id": "BRS4-FM1-PM2",
       "record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm2-nad-metabolism.mdx",
-      "accepted_relationships": 5,
+      "accepted_relationships": 6,
       "structured_atoms": 5
     },
     {
@@ -220,5 +207,104 @@
       "structured_atoms": 0
     }
   ],
-  "pools": []
+  "pools": [
+    {
+      "id": "BRS4(KC2)",
+      "title": "Mitochondrial Cofactor Sufficiency",
+      "record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx",
+      "dependent_pms": [
+        "BRS4-FM1-PM1",
+        "BRS4-FM1-PM10",
+        "BRS4-FM1-PM2"
+      ],
+      "constituent_relationships": [
+        {
+          "kc_id": "BRS4(KC2)",
+          "ikc_id": "BRS4-KC2-KIT-5",
+          "constituent_id": "BRS4-KC2-KIT-5",
+          "relationship_id": "PM1-DIT-3-KC2-SUPPLY",
+          "relationship_type": "supported-upstream-supply",
+          "membership": "admitted",
+          "label": "Riboflavin",
+          "presentation_section": "3.1.3",
+          "source_record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx#kc_input_traceability/BRS4-KC2-KIT-5",
+          "substance_id": "vitamin-b2",
+          "id": "BRS4(KC2)::BRS4-KC2-KIT-5",
+          "pm_id": "BRS4-FM1-PM1",
+          "dependent_pms": [
+            "BRS4-FM1-PM1"
+          ]
+        },
+        {
+          "kc_id": "BRS4(KC2)",
+          "ikc_id": "BRS4-KC2-KIT-2",
+          "constituent_id": "BRS4-KC2-KIT-2",
+          "relationship_id": "PM1-DIT-1-KC2-SUPPLY",
+          "relationship_type": "supported-upstream-supply",
+          "membership": "admitted",
+          "label": "Iron",
+          "presentation_section": "3.1.3",
+          "source_record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx#kc_input_traceability/BRS4-KC2-KIT-2",
+          "substance_id": "iron",
+          "id": "BRS4(KC2)::BRS4-KC2-KIT-2",
+          "pm_id": "BRS4-FM1-PM1",
+          "dependent_pms": [
+            "BRS4-FM1-PM1",
+            "BRS4-FM1-PM10"
+          ]
+        },
+        {
+          "kc_id": "BRS4(KC2)",
+          "ikc_id": "BRS4-KC2-KIT-3",
+          "constituent_id": "BRS4-KC2-KIT-3",
+          "relationship_id": "PM1-KC2-MG-KC2-SUPPLY",
+          "relationship_type": "supported-upstream-supply",
+          "membership": "admitted",
+          "label": "Magnesium",
+          "presentation_section": "3.1.3",
+          "source_record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx#kc_input_traceability/BRS4-KC2-KIT-3",
+          "substance_id": "magnesium",
+          "id": "BRS4(KC2)::BRS4-KC2-KIT-3",
+          "pm_id": "BRS4-FM1-PM1",
+          "dependent_pms": [
+            "BRS4-FM1-PM1"
+          ]
+        },
+        {
+          "kc_id": "BRS4(KC2)",
+          "ikc_id": "BRS4-KC2-KIT-6",
+          "constituent_id": "BRS4-KC2-KIT-6",
+          "relationship_id": "PM2-DIT-1-KC2-SUPPLY",
+          "relationship_type": "supported-upstream-supply",
+          "membership": "admitted",
+          "label": "Nicotinamide",
+          "presentation_section": "3.1.3",
+          "source_record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx#kc_input_traceability/BRS4-KC2-KIT-6",
+          "substance_id": "nicotinamide",
+          "id": "BRS4(KC2)::BRS4-KC2-KIT-6",
+          "pm_id": "BRS4-FM1-PM2",
+          "dependent_pms": [
+            "BRS4-FM1-PM2"
+          ]
+        },
+        {
+          "kc_id": "BRS4(KC2)",
+          "ikc_id": "BRS4-KC2-KIT-7",
+          "constituent_id": "BRS4-KC2-KIT-7",
+          "relationship_id": "PM2-DIT-2-KC2-SUPPLY",
+          "relationship_type": "supported-upstream-supply",
+          "membership": "admitted",
+          "label": "Nicotinic acid",
+          "presentation_section": "3.1.3",
+          "source_record": "docs/biological-targets/brs4/kc/brs4-kc2-mitochondrial-cofactor-sufficiency.mdx#kc_input_traceability/BRS4-KC2-KIT-7",
+          "substance_id": "nicotinic-acid",
+          "id": "BRS4(KC2)::BRS4-KC2-KIT-7",
+          "pm_id": "BRS4-FM1-PM2",
+          "dependent_pms": [
+            "BRS4-FM1-PM2"
+          ]
+        }
+      ]
+    }
+  ]
 }

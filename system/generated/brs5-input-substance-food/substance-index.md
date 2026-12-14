@@ -7,23 +7,16 @@ Generated from the same authoritative records as the PM disclosures. The preview
 | [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Vitamin A (Retinoids; β-Carotene precursor)](http://localhost:3000/docs/substances/nutrients/micronutrients/vitamins/vitamin-a) — vitamin-a | [Anchovies](http://localhost:3000/docs/foods/anchovies) — 12 µg (per 100 g edible portion) · canned<br/>[Apples](http://localhost:3000/docs/foods/apples) — 3 µg (per 100 g edible portion) · raw<br/>[Asparagus](http://localhost:3000/docs/foods/asparagus) — 38 µg (per 100 g edible portion) · raw<br/>[Aubergine](http://localhost:3000/docs/foods/aubergine) — 1 µg (per 100 g edible portion) · raw<br/>[Avocado](http://localhost:3000/docs/foods/avocado) — 7 µg (per 100 g edible portion) · raw<br/>[Bananas](http://localhost:3000/docs/foods/bananas) — 3 µg (per 100 g edible portion) · raw<br/>[Barley](http://localhost:3000/docs/foods/barley) — 1 µg (per 100 g edible portion) · preparation unknown<br/>[Beef](http://localhost:3000/docs/foods/beef) — 4 µg (per 100 g edible portion) · raw<br/>[Beetroot](http://localhost:3000/docs/foods/beetroot) — 2 µg (per 100 g edible portion) · raw<br/>[Bell Peppers](http://localhost:3000/docs/foods/bell-peppers) — 157 µg (per 100 g edible portion) · raw | [Grass-Fed Butter](http://localhost:3000/docs/foods/grass-fed-butter) — Quantity not established · preparation unknown |
 | [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Zinc](http://localhost:3000/docs/substances/nutrients/micronutrients/minerals/trace/zinc) — zinc | [Almonds](http://localhost:3000/docs/foods/almonds) — 3.12 mg (per 100 g edible portion) · preparation unknown<br/>[Amaranth](http://localhost:3000/docs/foods/amaranth) — 2.87 mg (per 100 g edible portion) · uncooked<br/>[Anchovies](http://localhost:3000/docs/foods/anchovies) — 2.44 mg (per 100 g edible portion) · canned<br/>[Apples](http://localhost:3000/docs/foods/apples) — 0.04 mg (per 100 g edible portion) · raw<br/>[Asparagus](http://localhost:3000/docs/foods/asparagus) — 0.54 mg (per 100 g edible portion) · raw<br/>[Aubergine](http://localhost:3000/docs/foods/aubergine) — 0.16 mg (per 100 g edible portion) · raw<br/>[Avocado](http://localhost:3000/docs/foods/avocado) — 0.64 mg (per 100 g edible portion) · raw<br/>[Bananas](http://localhost:3000/docs/foods/bananas) — 0.15 mg (per 100 g edible portion) · raw<br/>[Barley](http://localhost:3000/docs/foods/barley) — 2.77 mg (per 100 g edible portion) · preparation unknown<br/>[Beef](http://localhost:3000/docs/foods/beef) — 4.48 mg (per 100 g edible portion) · raw | [Cockles](http://localhost:3000/docs/foods/cockles) — Quantity not established · raw<br/>[Crab](http://localhost:3000/docs/foods/crab) — Quantity not established · frozen<br/>[Sourdough Bread](http://localhost:3000/docs/foods/sourdough-bread) — Quantity not established · preparation unknown<br/>[Whole Grains](http://localhost:3000/docs/foods/whole-grains) — Quantity not established · preparation unknown |
 | [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Glutamine](http://localhost:3000/docs/substances/nutrients/macronutrients/amino-acids/conditionals/glutamine) — glutamine | [Eggs](http://localhost:3000/docs/foods/eggs) — 0.559 g (per 100 g reference egg as food) · form not known | [Beef](http://localhost:3000/docs/foods/beef) — Quantity not established · form not known<br/>[Tofu](http://localhost:3000/docs/foods/tofu) — Quantity not established · form not known |
-| [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.3 Key Constraints / Upstream Resources — Upstream/shared relationship<br/>[BRS5-FM2-PM5](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Fructo-oligosaccharides / galacto-oligosaccharides](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructo-galacto-oligosaccharides) — fructo-galacto-oligosaccharides | No comparable quantified food sources | None recorded |
+| [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.3 Key Constraints / Upstream Resources — Upstream/shared relationship | [Fructo-oligosaccharides / galacto-oligosaccharides](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructo-galacto-oligosaccharides) — fructo-galacto-oligosaccharides | No comparable quantified food sources | None recorded |
 | [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.3 Key Constraints / Upstream Resources — Upstream/shared relationship<br/>[BRS5-FM2-PM4](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship<br/>[BRS5-FM2-PM5](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Pectin](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/pectin) — pectin | No comparable quantified food sources | [Apples](http://localhost:3000/docs/foods/apples) — Quantity not established · raw<br/>[Apples](http://localhost:3000/docs/foods/apples) — Quantity not established · raw<br/>[Lemon](http://localhost:3000/docs/foods/lemon) — Quantity not established · raw<br/>[Oranges](http://localhost:3000/docs/foods/oranges) — Quantity not established · raw<br/>[Pears](http://localhost:3000/docs/foods/pears) — Quantity not established · raw |
-| [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.3 Key Constraints / Upstream Resources — Upstream/shared relationship<br/>[BRS5-FM2-PM4](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship<br/>[BRS5-FM2-PM5](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Resistant starch](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/resistant-starch) — resistant-starch | [Bananas](http://localhost:3000/docs/foods/bananas) — 2.7–25.3 g (per 100 g fresh weight) · Green/unripe; cultivar and ripening state matter<br/>[Black Beans](http://localhost:3000/docs/foods/black-beans) — 3–5 g (per 100 g dry weight) · Cooked; cooking duration and cooling protocol remain study-specific<br/>[Chickpeas](http://localhost:3000/docs/foods/chickpeas) — 3–5 g (per 100 g dry weight) · Cooked; cooking duration and cooling protocol remain study-specific<br/>[Potatoes](http://localhost:3000/docs/foods/potatoes) — 2.2–5.4 g (per 100 g, moisture-corrected) · Baked or boiled, then chilled to 4°C; distinguish reheated material | None recorded |
-| [BRS5-FM1-PM2](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Oligofructose](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructans/oligofructose) — oligofructose | No comparable quantified food sources | None recorded |
-| [BRS5-FM1-PM2](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Type 2 resistant starch (tested aged-mouse exposure)](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/resistant-starch#rs2-zhang-2020) — resistant-starch-type-2-zhang-2020 | No comparable quantified food sources | None recorded |
-| [BRS5-FM1-PM3](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm3-keystone-taxa-support) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Oligofructose-enriched inulin](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructans/inulin#oligofructose-enriched-inulin-schroeder-2018) — oligofructose-enriched-inulin-schroeder-2018 | No comparable quantified food sources | None recorded |
-| [BRS5-FM1-PM3](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm3-keystone-taxa-support) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Bifidobacterium longum NCC2705](http://localhost:3000/docs/substances/bifidobacterium-longum#ncc2705) — bifidobacterium-longum-ncc2705 | No comparable quantified food sources | None recorded |
+| [BRS5-FM1-PM1](http://localhost:3000/docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity) — 3.1.3 Key Constraints / Upstream Resources — Upstream/shared relationship<br/>[BRS5-FM2-PM4](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship<br/>[BRS5-FM2-PM5](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Resistant starch](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/resistant-starch) — resistant-starch | [Bananas](http://localhost:3000/docs/foods/bananas) — 2.7–25.3 g (per 100 g fresh weight) · Green/unripe; cultivar and ripening state matter<br/>[Black Beans](http://localhost:3000/docs/foods/black-beans) — 3–5 g (per 100 g dry weight) · Cooked; cooking duration and cooling protocol remain study-specific<br/>[Chickpeas](http://localhost:3000/docs/foods/chickpeas) — 3–5 g (per 100 g dry weight) · Cooked; cooking duration and cooling protocol remain study-specific<br/>[Potatoes](http://localhost:3000/docs/foods/potatoes) — 2.2–5.4 g (per 100 g, moisture-corrected) · Baked or boiled, then chilled to 4°C; distinguish reheated material<br/>[Rice](http://localhost:3000/docs/foods/rice) — 1.65 g (per 100 g cooked, refrigerated and reheated rice) · Refrigerated at 4°C for 24 hours after cooking, then reheated | None recorded |
 | [BRS5-FM2-PM4](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Arabinan](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/arabinan) — arabinan | No comparable quantified food sources | [Peas](http://localhost:3000/docs/foods/peas) — Quantity not established · raw cotyledons |
 | [BRS5-FM2-PM4](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship<br/>[BRS5-FM2-PM5](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Inulin](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructans/inulin) — inulin | [Asparagus](http://localhost:3000/docs/foods/asparagus) — 1.3 g (per 100 g dry matter) · Lyophilized edible spear; hot-water extract. Root excluded. | None recorded |
 | [BRS5-FM2-PM6](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Ellagic acid](http://localhost:3000/docs/substances/bioactive-compounds/polyphenols/phenolic-acids/ellagic-acid) — ellagic-acid | No comparable quantified food sources | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) — 3.79 mg (per 100 mL) · Commercial single-strength juice; not aril-only juice |
 | [BRS5-FM2-PM6](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Ellagitannins](http://localhost:3000/docs/substances/bioactive-compounds/polyphenols/ellagitannins) — ellagitannins | No comparable quantified food sources | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) — 156.17 mg (per 100 mL) · Juice sample<br/>[Walnuts](http://localhost:3000/docs/foods/walnuts) — Quantity not established · Kernels |
 | [BRS5-FM2-PM6](http://localhost:3000/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Epicatechin](http://localhost:3000/docs/substances/bioactive-compounds/polyphenols/flavan-3-ols/epicatechin) — epicatechin | No comparable quantified food sources | [Cacao Nibs (Raw)](http://localhost:3000/docs/foods/cacao-nibs-raw) — Quantity not established · preparation unknown<br/>[Cacao Powder](http://localhost:3000/docs/foods/cacao-powder) — Quantity not established · dry powder<br/>[Cacao Powder](http://localhost:3000/docs/foods/cacao-powder) — 196 mg (basis unknown; unverified amount) · dry powder<br/>[Cocoa](http://localhost:3000/docs/foods/cocoa) — Quantity not established · dry powder<br/>[Cocoa](http://localhost:3000/docs/foods/cocoa) — 34 mg (basis unknown; unverified amount) · dry powder<br/>[Dark Chocolate](http://localhost:3000/docs/foods/dark-chocolate) — Quantity not established · preparation unknown<br/>[Dark Chocolate](http://localhost:3000/docs/foods/dark-chocolate) — 70.4 mg (basis unknown; unverified amount) · preparation unknown |
-| [BRS5-FM3-PM7](http://localhost:3000/docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Lacticaseibacillus rhamnosus JB-1](http://localhost:3000/docs/substances/lacticaseibacillus-rhamnosus#jb-1) — lacticaseibacillus-rhamnosus-jb-1 | No comparable quantified food sources | None recorded |
-| [BRS5-FM3-PM7](http://localhost:3000/docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Glucose](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/glucose) — glucose | [Bananas](http://localhost:3000/docs/foods/bananas) — 4.98 g (per 100 g edible portion) · raw<br/>[Grapes](http://localhost:3000/docs/foods/grapes) — 7.2 g (per 100 g edible portion) · raw | None recorded |
 | [BRS5-FM3-PM7](http://localhost:3000/docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Linoleic Acid (LA, n-6)](http://localhost:3000/docs/substances/nutrients/macronutrients/fatty-acids/pufas/omega-6/linoleic-acid) — linoleic-acid | [Almonds](http://localhost:3000/docs/foods/almonds) — 12.32 g (per 100 g edible portion) · preparation unknown<br/>[Amaranth](http://localhost:3000/docs/foods/amaranth) — 2.736 g (per 100 g edible portion) · uncooked<br/>[Anchovies](http://localhost:3000/docs/foods/anchovies) — 0.362 g (per 100 g edible portion) · canned<br/>[Apples](http://localhost:3000/docs/foods/apples) — 0.043 g (per 100 g edible portion) · raw<br/>[Asparagus](http://localhost:3000/docs/foods/asparagus) — 0.04 g (per 100 g edible portion) · raw<br/>[Aubergine](http://localhost:3000/docs/foods/aubergine) — 0.063 g (per 100 g edible portion) · raw<br/>[Avocado](http://localhost:3000/docs/foods/avocado) — 1.674 g (per 100 g edible portion) · raw<br/>[Avocado Oil](http://localhost:3000/docs/foods/avocado-oil) — 12.53 g (per 100 g edible portion) · Oil<br/>[Bananas](http://localhost:3000/docs/foods/bananas) — 0.046 g (per 100 g edible portion) · raw<br/>[Barley](http://localhost:3000/docs/foods/barley) — 0.999 g (per 100 g edible portion) · preparation unknown | None recorded |
 | [BRS5-FM3-PM8](http://localhost:3000/docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Tryptophan](http://localhost:3000/docs/substances/nutrients/macronutrients/amino-acids/essential/tryptophan) — tryptophan | [Mature soybeans](http://localhost:3000/docs/foods/soy) — 0.591 g (per 100 g edible portion) · raw<br/>[Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) — 0.576 g (per 100 g edible portion) · dried<br/>[Turkey](http://localhost:3000/docs/foods/turkey) — 0.241 g (per 100 g edible portion) · raw | None recorded |
-| [BRS5-FM3-PM8](http://localhost:3000/docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability) — 3.1.1 Dietary Inputs & Regulatory Modulators — PM-owned dietary relationship | [Apple pectin (studied preparation)](http://localhost:3000/docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/pectin#apple-pectin-sinha-2024) — apple-pectin-sinha-2024 | No comparable quantified food sources | None recorded |
 
 ## Vitamin A (Retinoids; β-Carotene precursor) — vitamin-a
 
@@ -339,7 +332,7 @@ Food sources identified; quantities not established.
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (4)</summary>
+<summary>All mapped food sources (5)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -347,50 +340,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Black Beans](http://localhost:3000/docs/foods/black-beans) | Cooked black beans — Cooked; cooking duration and cooling protocol remain study-specific | 3–5 g (per 100 g dry weight) | docs/foods/black-beans.md#nutrition_supplementary_sources/resistant_starch_qual; docs/foods/black-beans.md#substance_relationships/Resistant%20starch; docs/foods/black-beans.md#nutrition_supplementary_sources/resistant_starch_qual |
 | [Chickpeas](http://localhost:3000/docs/foods/chickpeas) | Cooked chickpeas — Cooked; cooking duration and cooling protocol remain study-specific | 3–5 g (per 100 g dry weight) | docs/foods/chickpeas.md#nutrition_supplementary_sources/resistant_starch_qual; docs/foods/chickpeas.md#substance_relationships/Resistant%20starch; docs/foods/chickpeas.md#nutrition_supplementary_sources/resistant_starch_qual |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Yukon Gold, Dark Red Norland and Russet Burbank potatoes — Baked or boiled, then chilled to 4°C; distinguish reheated material | 2.2–5.4 g (per 100 g, moisture-corrected) | docs/foods/potatoes.md#nutrition_supplementary_sources/resistant_starch_qual; docs/foods/potatoes.md#substance_relationships/Resistant%20starch; docs/foods/potatoes.md#nutrition_supplementary_sources/resistant_starch_qual |
-
-</details>
-
-## Oligofructose — oligofructose
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
-
-</details>
-
-## Type 2 resistant starch (tested aged-mouse exposure) — resistant-starch-type-2-zhang-2020
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
-
-</details>
-
-## Oligofructose-enriched inulin — oligofructose-enriched-inulin-schroeder-2018
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
-
-</details>
-
-## Bifidobacterium longum NCC2705 — bifidobacterium-longum-ncc2705
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
+| [Rice](http://localhost:3000/docs/foods/rice) | Tested white rice cooked, refrigerated and reheated — Refrigerated at 4°C for 24 hours after cooking, then reheated | 1.65 g (per 100 g cooked, refrigerated and reheated rice) | docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice; docs/foods/rice.md#substance_relationships/Resistant%20starch; docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice |
 
 </details>
 
@@ -463,31 +413,6 @@ Food sources identified; no verified comparable quantities available.
 | [Cocoa](http://localhost:3000/docs/foods/cocoa) | Cocoa, dry powder, unsweetened — dry powder | 34 mg (basis unknown; unverified amount) | docs/foods/cocoa.md#nutrition_supplementary_sources/epicatechin_mg; docs/foods/cocoa.md#nutrition_supplementary_sources/epicatechin_mg |
 | [Dark Chocolate](http://localhost:3000/docs/foods/dark-chocolate) | cocoa beans and cocoa products | Quantity not established | docs/foods/dark-chocolate.md#substance_relationships/Epicatechin |
 | [Dark Chocolate](http://localhost:3000/docs/foods/dark-chocolate) | Chocolate, dark, 70-85% cacao solids | 70.4 mg (basis unknown; unverified amount) | docs/foods/dark-chocolate.md#nutrition_supplementary_sources/epicatechin_mg; docs/foods/dark-chocolate.md#nutrition_supplementary_sources/epicatechin_mg |
-
-</details>
-
-## Lacticaseibacillus rhamnosus JB-1 — lacticaseibacillus-rhamnosus-jb-1
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
-
-</details>
-
-## Glucose — glucose
-
-Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
-
-<details>
-<summary>All mapped food sources (2)</summary>
-
-| Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
-| --- | --- | --- | --- |
-| [Bananas](http://localhost:3000/docs/foods/bananas) | Bananas, raw — raw | 4.98 g (per 100 g edible portion) | docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944; docs/foods/bananas.md#substance_relationships/Glucose; docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944 |
-| [Grapes](http://localhost:3000/docs/foods/grapes) | Grapes, red or green (European type, such as Thompson seedless), raw — raw | 7.2 g (per 100 g edible portion) | docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683; docs/foods/grapes.md#substance_relationships/Glucose; docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683 |
 
 </details>
 
@@ -647,27 +572,26 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 
 </details>
 
-## Apple pectin (studied preparation) — apple-pectin-sinha-2024
-
-No food-source mappings for this preparation.
-
-<details>
-<summary>All mapped food sources (0)</summary>
-
-No eligible dietary food list is generated. Check the PM dietary-input decision separately from sourcing coverage.
-
-</details>
-
 ## Biological context and unresolved accounting
 
 Separate from dietary relationship filters.
 
 - BRS5-FM1-PM1 — Butyrate: PM-owned dietary relationship
 - BRS5-FM1-PM1 — Retinoic acid: PM-owned dietary relationship
+- BRS5-FM1-PM2 — Oligofructose: PM-owned dietary relationship
+- BRS5-FM1-PM2 — Type 2 resistant starch (tested aged-mouse exposure): PM-owned dietary relationship
+- BRS5-FM1-PM2 — Fish-oil-containing meal (tested comparison): PM-owned dietary relationship
+- BRS5-FM1-PM2 — Milk-fat physical structure (tested comparison): PM-owned dietary relationship
 - BRS5-FM1-PM2 — Zinc: Endogenous/biochemical dependency
 - BRS5-FM1-PM2 — Magnesium: Endogenous/biochemical dependency
+- BRS5-FM1-PM3 — Oligofructose-enriched inulin: PM-owned dietary relationship
+- BRS5-FM1-PM3 — Bifidobacterium longum NCC2705: PM-owned dietary relationship
+- BRS5-FM2-PM5 — Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation): PM-owned dietary relationship
 - BRS5-FM2-PM5 — Acetate: Endogenous/biochemical dependency
 - BRS5-FM2-PM5 — Propionate: Endogenous/biochemical dependency
 - BRS5-FM2-PM5 — Butyrate: Endogenous/biochemical dependency
+- BRS5-FM3-PM7 — Lactobacillus rhamnosus JB-1: PM-owned dietary relationship
+- BRS5-FM3-PM7 — Glucose: PM-owned dietary relationship
 - BRS5-FM3-PM7 — Glutamate: Endogenous/biochemical dependency
+- BRS5-FM3-PM8 — Apple pectin (studied preparation): PM-owned dietary relationship
 - BRS5-FM3-PM8 — Pyridoxal 5′-phosphate (PLP; active vitamin B6 cofactor): Endogenous/biochemical dependency

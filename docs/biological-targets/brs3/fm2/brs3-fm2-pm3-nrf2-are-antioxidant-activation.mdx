@@ -384,6 +384,9 @@ evidence_gaps:
       - riedl_sulforaphane_airway_2009
     review_date: '2026-10-26'
 ---
+
+import PilotInterventionDisclosure from '@site/src/components/PilotInterventionDisclosure';
+
 <p class="brs-pm-thumbnail-wrap">
   <img
     src="/img/biological-targets/brs3-portrait-thumbnail.png"
@@ -480,24 +483,19 @@ Defence-gene transcription rises when stress releases Nrf2 from Keap1
 </button>
 <div class="brs-fm-hub-panel" hidden>
 
-<p>Only the category with a reviewed practice is shown.</p>
 
-<div class="brs-hub-sop-categories" data-brs-sop-categories>
-<div class="brs-fm-hub-item brs-hub-sop-category" data-brs-fm-hub data-brs-sop-category="food_prep" data-brs-sop-populated="true">
-<div class="brs-fm-hub-shell">
-<button type="button" class="brs-fm-hub-summary" aria-expanded="false">
-<span class="brs-fm-hub-chevron" aria-hidden="true"></span>
-<strong>Food Preparation & Delivery</strong>
-</button>
-<div class="brs-fm-hub-panel" hidden>
-<p class="brs-hub-sop-category-desc">A three-day broccoli sprout homogenate, prepared with added myrosinase, raised phase II enzyme gene expression in nasal cells. This is not an ordinary broccoli serving or a sulforaphane capsule.</p>
+<PilotInterventionDisclosure id="mustard-with-cooked-broccoli" hideFoodLinks title="Active mustard powder with tested cooked broccoli">
+<div className="brs-dietary-lever-detail-inner">
+<p><span className="brs-dietary-lever-detail-k">Intervention</span> = Active mustard powder with tested cooked broccoli</p>
+<p><span className="brs-dietary-lever-detail-k">Intervention type</span> = Dietary optimisation practice</p>
+<p><span className="brs-dietary-lever-detail-k">Biological relationship</span> = <strong>Measured outcome:</strong> Adding active mustard seed powder increased measured sulforaphane formation in the tested preparations. Sulforaphane is already a regulatory input of this PM.</p>
+<p><span className="brs-dietary-lever-detail-k">Evidence source</span> = <a href="/docs/foods/broccoli">Owning record</a>. <a href="https://pubmed.ncbi.nlm.nih.gov/29806738/">Okunade et al.</a> · <a href="https://link.springer.com/article/10.1007/s00394-020-02322-0">Abukhabta et al.</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/23411305/">Ghawi et al.</a></p>
+<p><span className="brs-dietary-lever-detail-k">Limitations</span> = Admission concerns formation in food. The separate human urinary-exposure assessment remains provisional at 4/8. The food experiments did not measure Nrf2 activation.</p>
+<p><span className="brs-dietary-lever-detail-k">Intervention admitted</span> = Yes, for the scoped outcome. Existing practice assessment: 5/8 (D2/B1/P1/R1).</p>
+</div>
+</PilotInterventionDisclosure>
 
-- <span id="pm3-sop-1">Myrosinase-completed broccoli sprout homogenate</span>
-
-</div>
-</div>
-</div>
-</div>
+[See the separate broccoli-sprout homogenate experiment in §4.1](#pm3-sop-1).
 
 </div>
 </div>
@@ -552,6 +550,11 @@ This PM supports endogenous defence capacity within [BRS3(FM2)](/docs/biological
 </div>
 
 ### 4.1 Scientific Findings
+
+<span id="pm3-sop-1" />
+
+A three-day broccoli sprout homogenate, prepared with added myrosinase, raised phase II enzyme gene expression in nasal cells. The exposure was a defined homogenate.
+
 
 #### Summary
 

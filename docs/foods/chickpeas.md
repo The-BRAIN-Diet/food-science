@@ -78,6 +78,68 @@ nutrition_supplementary_sources:
       assay were 4.32 g per 100 g of the dried sample.
     source_group: Fabbri et al. 2016
     notes: Dry weight of cooked chickpeas. Not a fresh cooked weight.
+  - key: "arginine_usda_173756"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.939
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173756/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1804076."
+    evidence_material: "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_173756"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.036
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173756/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1804079."
+    evidence_material: "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "nicotinic_acid_jast_2019"
+    label: "Nicotinic acid"
+    substance_id: "nicotinic-acid"
+    value: 1.681
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    source_note: "Çatak (2019), Table 3: 1.681 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market chickpea sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+  - key: "nicotinamide_jast_2019"
+    label: "Nicotinamide"
+    substance_id: "nicotinamide"
+    value: 1.412
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    source_note: "Çatak (2019), Table 3: 1.412 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market chickpea sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
 main_image: /img/foods/chickpeas/chickpeas_medium.webp
 legacy_list_image: /img/foods/chickpeas/chickpeas_thumb.webp
 legacy_main_image: /img/foods/chickpeas/chickpeas_medium.webp
@@ -212,6 +274,28 @@ substance_relationships:
     preparation_state: "Cooked; cooking duration and cooling protocol remain study-specific"
     source_url: "https://doi.org/10.1016/j.nfs.2016.02.002"
     material_limitations: "Dry-weight assay. Do not convert it to cooked fresh weight. Room-temperature holding in the study is not a food-handling instruction."
+  - substance: "Nicotinic acid"
+    substance_id: "nicotinic-acid"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Çatak (2019), Table 3: 1.681 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market chickpea sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    requires_supplementary_key: "nicotinic_acid_jast_2019"
+    material_limitations: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    chemical_form: "acid-extractable nicotinic acid"
+  - substance: "Nicotinamide"
+    substance_id: "nicotinamide"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Çatak (2019), Table 3: 1.412 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market chickpea sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    requires_supplementary_key: "nicotinamide_jast_2019"
+    material_limitations: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    chemical_form: "acid-extractable nicotinamide"
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
   - id: usda-sr-173757

@@ -20,7 +20,7 @@ BRS6 allocates cortisol rhythm, autonomic tone and glycaemic supply. Those media
 
 | Route | Contribution to BRS4 | Relationship |
 | --- | --- | --- |
-| Glucocorticoid signalling | Can induce mitochondrial allostatic load | Direct |
+| Glucocorticoid signalling | Modulates mitochondrial oxidation, membrane potential and calcium-holding capacity according to dose and exposure duration | Direct in the rodent experiments |
 | Glucose / insulin instability | Alters mitochondrial fuel supply and glucotoxicity risk | Direct |
 
 </div>
@@ -31,9 +31,10 @@ This is a primary stress-to-energy bridge. Downstream inflammatory and transmitt
 
 ## Boundary and Evidence Status
 
-Mitochondrial allostatic load is a reviewed mechanistic model, not a demonstrated ADHD pathway. The dependency does not establish that changing cortisol or meal pattern restores mitochondrial function or clinical outcomes.
+Du et al. found a biphasic response to corticosterone in rodent experiments, including primary cortical neurons. Lower concentrations or shorter exposures enhanced measures of mitochondrial function, while prolonged high exposure impaired them. These results concern the conditions tested. Picard et al. use mitochondrial allostatic load as a model for how repeated or dysregulated stress signalling and glucose exposure might produce cumulative mitochondrial changes. The model leaves the full cascade in humans, its relevance to ADHD and the effects of changing cortisol or meal patterns unresolved.
 
 ## Supporting Evidence
 
+- [Du et al. (2009)](https://doi.org/10.1073/pnas.0812671106) — Primary experimental evidence for glucocorticoid regulation of mitochondrial oxidation, membrane potential and calcium-holding capacity. The experiments implicated mitochondrial glucocorticoid receptor and Bcl-2 signalling.
 - [Picard, Juster and McEwen, 2014](/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014) — Proposes mitochondrial allostatic load as a route by which glucocorticoids, glucose imbalance and chronic stress damage bioenergetic capacity.
 - [McEwen, 2006](/docs/papers/BRAIN-Diet-References#mcewen_stress_mediators_2006) — Reviews protective and damaging effects of stress mediators, including metabolic allocation under sustained demand.

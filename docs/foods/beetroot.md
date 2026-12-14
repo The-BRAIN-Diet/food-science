@@ -142,6 +142,51 @@ nutrition_supplementary_sources:
     ndb_id: '11080'
     source_sample_count: 1
     source_printed_page: 21
+  - key: "arginine_usda_169145"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.042
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169145/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1417010."
+    evidence_material: "Beets, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169145"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.059
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169145/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1417013."
+    evidence_material: "Beets, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11080"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 0.4
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    source_note: "USDA Choline Release 2, NDB 11080, reports 0.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Beets, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Betaine
     relationship: contains
@@ -222,6 +267,16 @@ substance_relationships:
     evidence_material: beetroot root
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8229785/
     source_reference: '#food-source-2'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11080, reports 0.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Beets, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    requires_supplementary_key: "pc_choline_moiety_usda_11080"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_card_captions:
   Betaine: Occurs directly in raw beets; 129 mg per 100 g in the erratum-corrected Zeisel assay.
 substance_review_candidates: []

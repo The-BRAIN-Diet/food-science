@@ -61,6 +61,11 @@
       "status": "unresolved-identity"
     },
     {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS2-FM2-PM6",
+      "id": "PM6-DIT-7"
+    },
+    {
       "kind": "substance-identity",
       "pm_id": "BRS2-FM3-PM7",
       "id": "PM7-DIT-8",
@@ -108,18 +113,6 @@
       "relationship_id": "BRS2-FM1-PM4::PM4-DIT-2",
       "input": "Dietary protein",
       "reason": "Identity/compound-class mapping unresolved; no dietary equivalent inferred."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS2-FM2-PM5::PM5-DIT-4",
-      "input": "Serine",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS2-FM2-PM6::PM6-DIT-7",
-      "input": "N-acetylcysteine",
-      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],

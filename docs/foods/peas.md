@@ -76,6 +76,34 @@ nutrition_supplementary_sources:
       Esparza et al. (2021) supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
     source_url: 'https://doi.org/10.3390/foods10081752'
+  - key: "arginine_usda_170419"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.428
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170419/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1522280."
+    evidence_material: "Peas, green, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170419"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.181
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170419/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1522283."
+    evidence_material: "Peas, green, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Spermidine
     relationship: contains

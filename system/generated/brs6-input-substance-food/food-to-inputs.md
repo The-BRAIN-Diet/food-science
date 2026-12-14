@@ -110,7 +110,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Quinoa | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Radicchio | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Raspberries | 1 | magnesium | BRS6-FM1-PM3 |  |
-| Rice | 1 | magnesium | BRS6-FM1-PM3 |  |
+| Rice | 2 | magnesium; resistant-starch | BRS6-FM1-PM3 |  |
 | Romaine Lettuce | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Rosemary | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Saffron | 1 | magnesium | BRS6-FM1-PM3 |  |

@@ -89,32 +89,32 @@
     "relationship_id": "BRS5-FM1-PM2::PM2-DIT-1",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment.mdx#dietary_input_traceability/PM2-DIT-1",
     "input": "Oligofructose",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
     "relationship_id": "BRS5-FM1-PM2::PM2-DIT-2",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment.mdx#dietary_input_traceability/PM2-DIT-2",
     "input": "Type 2 resistant starch (tested aged-mouse exposure)",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
     "relationship_id": "BRS5-FM1-PM2::PM2-DIT-3",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment.mdx#dietary_input_traceability/PM2-DIT-3",
     "input": "Fish-oil-containing meal (tested comparison)",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
     "relationship_id": "BRS5-FM1-PM2::PM2-DIT-4",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm2-lps-endotoxin-containment.mdx#dietary_input_traceability/PM2-DIT-4",
     "input": "Milk-fat physical structure (tested comparison)",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
@@ -137,16 +137,16 @@
     "relationship_id": "BRS5-FM1-PM3::PM3-DIT-1",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm3-keystone-taxa-support.mdx#dietary_input_traceability/PM3-DIT-1",
     "input": "Oligofructose-enriched inulin",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
     "relationship_id": "BRS5-FM1-PM3::PM3-DIT-2",
     "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm3-keystone-taxa-support.mdx#dietary_input_traceability/PM3-DIT-2",
     "input": "Bifidobacterium longum NCC2705",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
@@ -209,8 +209,8 @@
     "relationship_id": "BRS5-FM2-PM5::PM5-DIT-2",
     "source_record": "docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling.mdx#dietary_input_traceability/PM5-DIT-2",
     "input": "Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation)",
-    "dietary_input": true,
-    "note": "Historical Type A/Direct record retained; current scientific admission requires review and is excluded from admitted manuscript food-target output. Dietary input Yes records historical dietary applicability, not renewed approval.",
+    "dietary_input": false,
+    "note": "The studied FOS/GOS mixture remains unresolved for PM-specific admission. This result supplies no dietary provision or food projection.",
     "flags": []
   },
   {
@@ -281,16 +281,16 @@
     "relationship_id": "BRS5-FM3-PM7::PM7-DIT-1",
     "source_record": "docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation.mdx#dietary_input_traceability/PM7-DIT-1",
     "input": "Lactobacillus rhamnosus JB-1",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {
     "relationship_id": "BRS5-FM3-PM7::PM7-DIT-2",
     "source_record": "docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation.mdx#dietary_input_traceability/PM7-DIT-2",
     "input": "Glucose",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Glucose was a defined luminal stimulus in the tested mouse circuit. The response supplies no PM-specific dietary provision or food projection.",
     "flags": []
   },
   {
@@ -306,7 +306,7 @@
     "source_record": "docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation.mdx#dietary_input_traceability/PM7-DIT-DEFERRED-1",
     "input": "Linoleic acid",
     "dietary_input": true,
-    "note": "Admitted provision/exposure is distinct from a food-specific intervention effect.",
+    "note": "Feinle et al. tested a mixed-triglyceride emulsion infused into the duodenum with and without lipase inhibition in humans. The study supports the digestion step through gut-hormone and motility responses. It did not measure linoleic-acid-specific vagal activity.",
     "flags": []
   },
   {
@@ -329,8 +329,8 @@
     "relationship_id": "BRS5-FM3-PM8::PM8-DIT-2",
     "source_record": "docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability.mdx#dietary_input_traceability/PM8-DIT-2",
     "input": "Apple pectin (studied preparation)",
-    "dietary_input": true,
-    "note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+    "dietary_input": false,
+    "note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
     "flags": []
   },
   {

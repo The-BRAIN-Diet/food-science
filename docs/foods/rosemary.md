@@ -97,6 +97,34 @@ nutrition_supplementary_sources:
     unit: mg
     quantity_citation_pending: true
     source_reference: '#food-source-4'
+  - key: "arginine_usda_173473"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.153
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173473/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1781778."
+    evidence_material: "Rosemary, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_173473"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.129
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173473/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1781781."
+    evidence_material: "Rosemary, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/rosemary/rosemary_medium.webp
 legacy_list_image: /img/foods/rosemary/rosemary_thumb.webp
 legacy_main_image: /img/foods/rosemary/rosemary_medium.webp

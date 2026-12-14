@@ -68,6 +68,51 @@ nutrition_supplementary_sources:
       technical provenance for fruit and ripeness.
     evidence_status: supported
     source_url: 'https://doi.org/10.2503/jjshs.32.27'
+  - key: "arginine_usda_169118"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.01
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1414797."
+    evidence_material: "Pears, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169118"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.015
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1414800."
+    evidence_material: "Pears, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_09252"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 2.7
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19"
+    source_note: "USDA Choline Release 2, NDB 09252, reports 2.7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 3, confidence code B)."
+    evidence_material: "Pears, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Pectin
     substance_id: pectin
@@ -89,6 +134,16 @@ substance_relationships:
     food_delivery_notes: >-
       Qualitative presence in Bartlett pear fruit. No per-100 g pectin amount
       is established. Ripeness changes the balance of pectic fractions.
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 09252, reports 2.7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 3, confidence code B)."
+    evidence_material: "Pears, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19"
+    requires_supplementary_key: "pc_choline_moiety_usda_09252"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 micronutrient_table: complete
 nutrition_source:
   database: USDA FoodData Central

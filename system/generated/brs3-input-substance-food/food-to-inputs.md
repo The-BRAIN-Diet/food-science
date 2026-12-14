@@ -121,7 +121,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Quinoa | 7 | magnesium; iron; manganese; zinc; vitamin-b2; copper; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Radicchio | 8 | zinc; selenium; copper; manganese; iron; magnesium; vitamin-c; vitamin-e; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Raspberries | 8 | vitamin-c; zinc; selenium; vitamin-e; vitamin-b2; copper; manganese; iron; magnesium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Rice | 7 | vitamin-e; iron; magnesium; copper; manganese; vitamin-b2; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Rice | 7 | manganese; magnesium; selenium; vitamin-e; iron; copper; vitamin-b2; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Romaine Lettuce | 8 | zinc; selenium; copper; manganese; iron; magnesium; vitamin-c; vitamin-e; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Rosemary | 6 | zinc; iron; magnesium; copper; manganese; vitamin-b2; vitamin-c | BRS3-FM2-PM4; BRS3-FM2-PM6 |  |
 | Saffron | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |

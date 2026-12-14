@@ -71,6 +71,20 @@ nutrition_supplementary_sources:
     source_group: >-
       Houghton 2016 supports this qualitative constituent record. See technical
       provenance for food form and measurement details.
+  - key: "arginine_usda_170383"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.203
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170383/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1519286."
+    evidence_material: "Brussels sprouts, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Vitamin B9
     relationship: contains

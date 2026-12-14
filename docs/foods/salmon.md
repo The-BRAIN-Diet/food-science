@@ -130,6 +130,51 @@ nutrition_supplementary_sources:
     food_nutrient_id: 1918104
     source_derivation_id: A
     source_data_points: 0
+  - key: "arginine_usda_175167"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.221
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175167/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1918063."
+    evidence_material: "Fish, salmon, Atlantic, farmed, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_175167"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.896
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175167/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1918066."
+    evidence_material: "Fish, salmon, Atlantic, farmed, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_15236"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 22
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=27"
+    source_note: "USDA Choline Release 2, NDB 15236, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Fish, salmon, Atlantic, farmed, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 main_image: /img/foods/salmon/salmon_medium.webp
 legacy_list_image: /img/foods/salmon/salmon_thumb.webp
 legacy_main_image: /img/foods/salmon/salmon_medium.webp
@@ -228,6 +273,16 @@ substance_relationships:
     evidence_material: salmon fillet
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11952918/
     source_reference: '#food-source-3'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 15236, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Fish, salmon, Atlantic, farmed, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=27"
+    requires_supplementary_key: "pc_choline_moiety_usda_15236"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 nutrition_value_reviews:
   - title: 'Astaxanthin amount: citation attachment pending'

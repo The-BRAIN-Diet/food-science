@@ -102,6 +102,21 @@ substance_relationships:
       is unavailable.
     source_reference: '#food-source-4'
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_168564"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.105
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168564/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1370414."
+    evidence_material: "Radicchio, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 
