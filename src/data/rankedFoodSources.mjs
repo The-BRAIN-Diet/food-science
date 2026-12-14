@@ -16,6 +16,16 @@ export function referenceRestriction(source, observation) {
   return separatePanels.get(fdc) || null;
 }
 
+const unitFactors = {g: 1000, mg: 1, 'µg': .001, ug: .001};
+
+export function isRankEligibleObservation(source, observation) {
+  return !referenceRestriction(source, observation) &&
+    !['internal-only', 'excluded-error', 'substance-only'].includes(observation.public_display) &&
+    !observation.ranking_hold && observation.verified && observation.rank_eligible &&
+    Boolean(observation.comparison_group && unitFactors[observation.unit] &&
+      (observation.value > 0 || observation.range?.[0] > 0));
+}
+
 // Author-confirmed 6 November 2026. Ranking is a derived display selection,
 // not an admission. Reuse the existing calculation and its provisional threshold.
 // retainFoodForms is opt-in for the uncapped analytical report; display defaults are unchanged.
@@ -27,8 +37,8 @@ export function selectRankedFoodSources(sources, maximum = RANKED_FOOD_POLICY.ma
     for (const o of [...source.observations].sort((a,b)=>String(a.record).localeCompare(String(b.record)))) {
       const restriction = referenceRestriction(source, o);
       if (restriction) { excluded.push({food_id:source.food_id,record:o.record,reason:restriction}); continue; }
-      const factor = {g:1000,mg:1,'µg':.001,ug:.001}[o.unit];
-      if (['internal-only','excluded-error','substance-only'].includes(o.public_display) || o.ranking_hold || !o.verified || !o.rank_eligible || !o.comparison_group || !factor || !(o.value>0 || o.range?.[0]>0)) {
+      const factor = unitFactors[o.unit];
+      if (!isRankEligibleObservation(source, o)) {
         excluded.push({food_id:source.food_id,record:o.record,reason:o.ranking_hold || (!o.verified?'Unverified or held canonical quantity':o.range?'Measurement range; no point ranking or midpoint substitution':!factor?'Unsupported unit conversion':!(o.value>0)?'No positive point concentration':!o.comparison_group?'No authorised compatible comparison pool for this measurement basis':'Canonical observation not rank-eligible')}); continue;
       }
       // Ordinary edible preparations compete. Preparation remains source metadata.

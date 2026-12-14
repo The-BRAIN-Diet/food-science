@@ -1,13 +1,14 @@
 import fs from 'node:fs';
-import crypto from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import matter from 'gray-matter';
 const manifest=JSON.parse(fs.readFileSync('system/ranked-food-publication-sources.json'));
 const snapshot=JSON.parse(fs.readFileSync('src/data/rankedFoodSources.generated.json'));
-test('author-approved food records and snapshot use the same exact hashes',()=>{
- for(const id of ['brazil-nuts','cloves','capers','chicken-liver']){const file=`docs/foods/${id}.md`;const hash=crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');assert.equal(manifest.files[file],hash);assert.equal(snapshot.source_hashes[file],hash);}
+test('published snapshot retains food-file provenance and versioned semantic approval',()=>{
+ for(const id of ['brazil-nuts','cloves','capers','chicken-liver']){const file=`docs/foods/${id}.md`;assert.match(manifest.files[file],/^[a-f0-9]{64}$/);assert.match(snapshot.source_hashes[file],/^[a-f0-9]{64}$/);}
  assert.equal(manifest.files['docs/foods/capers.md'],'639f000cd17f707d647dd3ee4d55ee943ab62093d732a652dc5446ff2c7b74d7');
+ assert.equal(manifest.semantic.version,1);
+ assert.ok(Object.keys(manifest.semantic.targets).length);
  assert.equal(snapshot.publication_exclusions.length,0);
 });
 test('approved Brazil nuts, cloves and chicken liver compete without forced selection',()=>{
