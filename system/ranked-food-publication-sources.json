@@ -308,7 +308,7 @@
   ],
   "semantic": {
     "version": 1,
-    "policy": "d5c1e6a4201dc49676226756e993aaf7e93c2160470d0e3be2f6ecc80b5b7f03",
+    "policy": "0b2659c1702bf5caf52ae6a4b0376167a44628523ebfc9a093eba1b8c4a275d6",
     "targets": {
       "BRS-X(ECS-PM1)|zinc": "b38eeb16a6497b039ce93f883fcbae94a3a48d84fdb74e9704357ff2571d7a68",
       "BRS-X(ECS-PM2)|dha-docosahexaenoic-acid": "941275ead1880f95b788590ebf87c2e7a52da14ee41bc748ea9178c426762621",
@@ -410,7 +410,7 @@
       "BRS4-FM1-PM1|iron": "fa31a4dc5a046ba5808ee678cf261dd7dcceab75979d5dc8308620392f8dc4dc",
       "BRS4-FM1-PM1|vitamin-b2": "23a597f76e1264988b90368a21f4aa7cdba5ca099c8917f8ca382956cf16160d",
       "BRS4-FM1-PM2|tryptophan": "c0f375c111542472d84539cffc815fa88aace2ba283132bdd696e2b9a75851c3",
-      "BRS4-FM1-PM3|arginine": "f71358ecb64320de1a37efcb4b49df93fc87004646ed4bc21baf8ba01d3fecd4",
+      "BRS4-FM1-PM3|arginine": "c177ee9b1b183a483bf54311dbf58c97da0c806b80196da213175e3e4f358aea",
       "BRS4-FM1-PM3|glycine": "acf040a4c213e376caf39aefbd15a1c4372da04d7e07e26c773d1bf75e9a2c5e",
       "BRS4-FM1-PM3|methionine": "243b4f73819317043fd7604661ee61b84af4fe05b11e03b382452a42e033a569",
       "BRS4-FM2-PM5|manganese": "d4292d4b4e9039a96a78aebb3daec721e9d94832c134ca949c608df56d8d28a2",
@@ -420,7 +420,8 @@
       "BRS5-FM3-PM7|linoleic-acid": "22fb55637679d0973fb9c8a8f819811a43e4c8a424ced89bb1902d374b55bafd",
       "BRS5-FM3-PM8|tryptophan": "424a5e09b33946072256d8f11f2a7d85ff9255f4795e828afa75129d51cb29b4",
       "BRS6-FM1-PM3|magnesium": "6c31985dbf7685d3d5469ef787b250fde0cabf9ad2c6ed2c157f9eff158c2cf8",
-      "BRS6-FM4-PM8|dha-docosahexaenoic-acid": "6c62e47e852a1afae60610672936b594fd986c39c1fdd9a92974d38039f881bf"
+      "BRS6-FM4-PM8|dha-docosahexaenoic-acid": "6c62e47e852a1afae60610672936b594fd986c39c1fdd9a92974d38039f881bf",
+      "BRS2-FM2-PM5|serine": "3e0fbc1a7abc74cb18ff3182955e37304b13801310b9d757f2bf7757f2270535"
     },
     "competitors": {
       "BRS-X(Circadian-FM1-PM1)|caffeine": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -497,7 +498,7 @@
       "BRS2-FM1-PM4|vitamin-b9": "6fc767c40a8797f6851d1d34d07e0fe9c4d786fbc8f288a28e50854853eed6a1",
       "BRS2-FM2-PM5|methionine": "4aeb38e109a019b4bb38e3f892f18b5c98267f1f56c2f57f9be8461b082ef214",
       "BRS2-FM2-PM5|pyridoxal-5-phosphate": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-      "BRS2-FM2-PM5|serine": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "BRS2-FM2-PM5|serine": "7b03fd00d1b51433f0f4a8b5f0905102f07445d982628b1d9c68afa8faca1929",
       "BRS2-FM2-PM5|vitamin-b6": "d34e6d36eb4106f0b3d3505c7d6adb2744220966737a68094ba13214afbd1fd2",
       "BRS2-FM2-PM6|cysteine": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "BRS2-FM2-PM6|glutamate": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -542,7 +543,7 @@
       "BRS4-FM1-PM2|nicotinamide-riboside": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "BRS4-FM1-PM2|nicotinic-acid": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "BRS4-FM1-PM2|tryptophan": "ab3b785e5495e2617890924ae6e5dcfdba7f549942fe19405254a07743833138",
-      "BRS4-FM1-PM3|arginine": "0efcab9e8c8ef648f84bd8e10323c560888d3bd30711172d95022e077aab94fe",
+      "BRS4-FM1-PM3|arginine": "c93a8acde49df9d82d657b969e195ba1af947650e968089938bab9e191571b6b",
       "BRS4-FM1-PM3|creatine": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "BRS4-FM1-PM3|glycine": "8d2b08c793e21e13b95e78c032594a838b445d9877f73373c19ad97be0962235",
       "BRS4-FM1-PM3|methionine": "4aeb38e109a019b4bb38e3f892f18b5c98267f1f56c2f57f9be8461b082ef214",
@@ -582,6 +583,17 @@
       "BRS6-FM4-PM8|ellagitannins": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "BRS6-FM4-PM8|urolithin-a": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
     },
-    "reproduced_from": "d458c37fe5c26199554e9d6a5150293348d9637d"
+    "reproduced_from": "d458c37fe5c26199554e9d6a5150293348d9637d",
+    "scientific_publication_approvals": [
+      {
+        "date": "2026-12-14",
+        "targets": [
+          "BRS2-FM2-PM5|serine",
+          "BRS4-FM1-PM3|arginine"
+        ],
+        "authority": "Owner approval of the USDA-verified as-listed edible-mass rankings, subject to existing eligibility rules.",
+        "review": "review/dietary-pattern-recognition/ranked-food-candidate-review.md"
+      }
+    ]
   }
 }

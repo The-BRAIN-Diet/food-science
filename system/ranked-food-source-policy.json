@@ -3,6 +3,15 @@
   "scope": "Ranking only; admissions and source values unchanged",
   "target_holds": [
     {
+      "target_id": "BRS4-FM1-PM3|creatine",
+      "reason": "Ranked publication pending full Harris et al. (1997) methodology and analytical comparability review. Keep the uncooked ox heart and liver composition records available as unranked evidence.",
+      "source_records": [
+        "docs/foods/heart.md#nutrition_supplementary_sources/creatine_harris_1997",
+        "docs/foods/liver.md#nutrition_supplementary_sources/creatine_qual"
+      ],
+      "authority": "Owner-directed creatine publication hold, 14 December 2026"
+    },
+    {
       "target_id": "BRS2-FM2-PM6|n-acetylcysteine",
       "reason": "The admitted exposure is supplemental NAC combined with glycine. Ordinary-food ranking is not appropriate to this protocol; retain the admission and trial limitations.",
       "source_records": [
