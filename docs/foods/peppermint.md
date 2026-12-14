@@ -46,6 +46,35 @@ nutrition_source:
 main_image: /img/foods/peppermint/peppermint_medium.webp
 legacy_list_image: /img/foods/peppermint/peppermint_thumb.webp
 legacy_main_image: /img/foods/peppermint/peppermint_medium.webp
+nutrition_supplementary_sources:
+  - key: "arginine_usda_173474"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.173
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173474/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1781881."
+    evidence_material: "Peppermint, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_173474"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.146
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173474/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1781884."
+    evidence_material: "Peppermint, fresh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

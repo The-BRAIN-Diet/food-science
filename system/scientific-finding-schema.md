@@ -877,3 +877,7 @@ Apply [SOP/Lifestyle food–substance joins](sop-lifestyle-six-atom-presentation
 ## PM8 association and Investigations pilot — owner-approved 15 November 2026
 
 For BRS6-FM4-PM8 only, apply the [scoped association/lifecycle contract](pm-evidence-tabs-contract.md#pm8-association-and-investigations-pilot--owner-approved-15-november-2026). Section 4 SFs remain the shared foundation; explicit many-to-many references do not create admissions, scores or food relationships. SOPs remain practices, even when accepted; Dietary Levers require separate input-specific admission. Investigations groups existing questions by recorded review activity; historical decisions and Unestablished hypotheses remain distinct. Do not migrate other PMs or reactivate QC.
+
+## Dietary SOP scientific status
+
+Apply the [SOP scientific status and practical relevance rules](sop-lifestyle-six-atom-presentation.md#dietary-sop-scientific-status). Use the existing exact-proposition SEC assessment, keep non-applicable experimental interventions with their Scientific Findings, and preserve the evidence and admission history.

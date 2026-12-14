@@ -86,6 +86,34 @@ nutrition_supplementary_sources:
     source_url: https://dirros.openscience.si/Dokument.php?id=36758&lang=eng
     notes: mackerel or sardine edible muscle
     source_reference: '#food-source-4'
+  - key: "arginine_usda_175139"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.473
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175139/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1915799."
+    evidence_material: "Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+    preparation_state: "canned in oil, drained"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_175139"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.004
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175139/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1915806."
+    evidence_material: "Fish, sardine, Atlantic, canned in oil, drained solids with bone"
+    preparation_state: "canned in oil, drained"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 protein_profile_note: Complete essential amino acid profile.
 substance_relationships:
   - substance: Tyrosine

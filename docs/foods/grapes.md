@@ -155,6 +155,34 @@ nutrition_supplementary_sources:
     fdc_id: 174683
     evidence_status: supported
     public_display: public
+  - key: "arginine_usda_174683"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.13
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174683/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1877502."
+    evidence_material: "Grapes, red or green (European type, such as Thompson seedless), raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_174683"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.022
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174683/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1877527."
+    evidence_material: "Grapes, red or green (European type, such as Thompson seedless), raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Potassium
     relationship: contains

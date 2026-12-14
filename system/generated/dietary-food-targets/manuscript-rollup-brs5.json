@@ -2754,253 +2754,6 @@
     },
     {
       "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Oligofructose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "oligofructose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F4"
-        ],
-        "citation_keys": [
-          "cani_glp2_endotoxemia_2009",
-          "parnell_oligofructose_lps_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The human result used 21 g/day for 12 weeks in 37 adults; it does not establish nutritional necessity, clinical benefit or equivalent effects from every food or fibre."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Type 2 resistant starch (tested aged-mouse exposure)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "resistant-starch-type-2-zhang-2020",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F4"
-        ],
-        "citation_keys": [
-          "zhang_rs2_endotoxin_2020"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Sixteen-week mouse protocol; no human dose or equivalence to cooled potatoes, rice or green bananas. Measured metabolite changes do not prove SCFA mediation."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Fish-oil-containing meal (tested comparison)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": null,
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F3"
-        ],
-        "citation_keys": [
-          "lyte_meal_endotoxin_2016"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Acute comparison of entire meals with differing fatty-acid profiles. Differences from the lower-fat olive-oil control were not significant. No isolated DHA/EPA effect, cofactor status, chronic containment or inflammation benefit established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Milk-fat physical structure (tested comparison)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": null,
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F3"
-        ],
-        "citation_keys": [
-          "vors_emulsion_endotoxemia_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Eight normal-weight men did not show the same area difference. Physical emulsification is not equivalent to every emulsifier additive; no general avoidance rule or clinical benefit follows."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM3",
-      "biological_mechanism": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "dietary_input": "Oligofructose-enriched inulin",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "oligofructose-enriched-inulin-schroeder-2018",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "schroeder_bifidobacteria_2018"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "A defined mouse exposure, not an indispensable nutrient or a human dose recommendation. The responsible microbial effector was not isolated; combining it with NCC2705 did not preserve the penetrability effect."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM3",
-      "biological_mechanism": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "dietary_input": "Bifidobacterium longum NCC2705",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "bifidobacterium-longum-ncc2705",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "schroeder_bifidobacteria_2018"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Strain-specific preclinical modulation does not establish a human dietary requirement, clinical benefit or equivalence to fermented foods. Penetrability and thickness were not restored by the strain."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
       "fm": "BRS5(FM2)",
       "pm": "BRS5-FM2-PM4",
       "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
@@ -3626,6 +3379,58 @@
       "fm": "BRS5(FM2)",
       "pm": "BRS5-FM2-PM4",
       "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
+      "dietary_input": "Resistant starch (RS2/RS3)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "ze_resistant_starch_2012"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Cultures and one donor’s faecal rescue do not establish oral R. bromii efficacy, uniform human processing, equivalence to RS4 or clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM4",
+      "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
       "dietary_input": "Inulin",
       "type": "A",
       "classification": "direct",
@@ -4075,6 +3880,60 @@
         ]
       },
       "preparation": "Baked or boiled, then chilled to 4°C; distinguish reheated material",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Utilisation and product distribution depend on starch structure, processing, accessibility, primary degraders and cross-feeding partners. Evidence for one formulation does not establish an equivalent butyrate response from another preparation or whole food. No predictable yield, intake target or brain benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM5",
+      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
+      "dietary_input": "Resistant starch",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1"
+        ],
+        "citation_keys": [
+          "baxter_fermentable_fibers_2019",
+          "ze_resistant_starch_2012",
+          "fassler_resistant_starch_2006"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -5076,156 +4935,6 @@
       "fm": "BRS5(FM3)",
       "pm": "BRS5-FM3-PM7",
       "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Lactobacillus rhamnosus JB-1",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "lacticaseibacillus-rhamnosus-jb-1",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F1"
-        ],
-        "citation_keys": [
-          "bravo_ingestion_2011",
-          "kelly_jb1_translation_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The human placebo-controlled trial did not reproduce overall stress/cognitive benefit. No generic probiotic, fermented-food or nutritional-necessity claim."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Glucose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "glucose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "bananas",
-      "food_title": "Bananas",
-      "food_material": "Bananas, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/bananas.md#substance_relationships/Glucose",
-          "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-          "source_reference": null,
-          "citation_keys": [
-            "usda_sr_foodless_targets_2018"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F2"
-        ],
-        "citation_keys": [
-          "kaelberer_nutrient_neural_circuit_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Experimental neural response is not an optimal intake, an inadequacy threshold or benefit from more sugar."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Glucose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "glucose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "grapes",
-      "food_title": "Grapes",
-      "food_material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/grapes.md#substance_relationships/Glucose",
-          "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-          "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-          "source_reference": null,
-          "citation_keys": [
-            "usda_sr_foodless_targets_2018"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F2"
-        ],
-        "citation_keys": [
-          "kaelberer_nutrient_neural_circuit_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Experimental neural response is not an optimal intake, an inadequacy threshold or benefit from more sugar."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
       "dietary_input": "Linoleic acid",
       "type": "B",
       "classification": "direct",
@@ -5262,14 +4971,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5314,14 +5024,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5366,14 +5077,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5418,14 +5130,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5470,14 +5183,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5522,14 +5236,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5574,14 +5289,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5626,14 +5342,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "roasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5678,14 +5395,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5730,14 +5448,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5782,14 +5501,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5850,14 +5570,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "salted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": "salmon-roe → linoleic-acid [Chum salmon (Oncorhynchus keta), salted roe (ikura); salted]"
     },
@@ -6017,47 +5738,6 @@
       "conversion_pathway": [],
       "limitations": [
         "Substrate participation is not benefit from increased intake; host absorption, endogenous competition and microbial compartmentation differ from brain precursor delivery."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM8",
-      "biological_mechanism": "Maintain gut-side processing that shapes neurotransmitter precursor availability.",
-      "dietary_input": "Apple pectin (studied preparation)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "apple-pectin-sinha-2024",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM8-F1"
-        ],
-        "citation_keys": [
-          "sinha_dietary_2024"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The experiment does not establish equivalence to all fibre or pectin foods, a human intake recommendation or brain neurotransmitter benefit."
       ],
       "missing_ontology_edge": null
     }

@@ -68,6 +68,34 @@ nutrition_supplementary_sources:
     source_group: >-
       Typical USDA-reported beta-carotene order-of-magnitude for raw orange
       sweet potato; values vary by cultivar and storage.
+  - key: "arginine_usda_168482"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.055
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168482/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1364150."
+    evidence_material: "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168482"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.088
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168482/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1364153."
+    evidence_material: "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/sweet-potatoes/sweet-potatoes_medium.webp
 legacy_list_image: /img/foods/sweet-potatoes/sweet-potatoes_thumb.webp
 legacy_main_image: /img/foods/sweet-potatoes/sweet-potatoes_medium.webp

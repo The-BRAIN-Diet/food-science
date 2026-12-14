@@ -8,7 +8,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import matter from 'gray-matter';
 import { readRegisteredSubstanceForms } from './substance-input-pages.mjs';
-import { canonicalContainsRelationships } from '../../src/data/foodSubstanceRelationships.mjs';
+import { canonicalContainsRelationships, familyFoodOccurrences } from '../../src/data/foodSubstanceRelationships.mjs';
 import { selectQuantified, PILOT_PMS } from '../../src/data/inputSubstanceFoodSelection.mjs';
 export { selectQuantified } from '../../src/data/inputSubstanceFoodSelection.mjs';
 import { checkExactFoodMatch } from './composition-provenance.mjs';
@@ -46,7 +46,7 @@ export function buildInputSubstanceFood(root, { brs = 'BRS1', additionalSubstanc
             continue;
         const file = 'docs/substances/' + r.path;
         const exists = fs.existsSync(path.join(root, file)), d = exists ? load(file).data : {};
-        substances[id] = { id, title: d.title || r.title || id, aliases: unique([...(r.aliases || []), ...(d.aliases || []), ...(d.synonyms || [])]), page: exists ? '/docs/substances/' + r.path.replace(/\.mdx?$/, '') : null, record: registryFile + '#' + id, exists, identity_type:d.identity_type, constituent_ids:d.constituent_ids, food_delivery_assessment:d.food_delivery_assessment };
+        substances[id] = { id, title: d.title || r.title || id, aliases: unique([...(r.aliases || []), ...(d.aliases || []), ...(d.synonyms || [])]), page: exists ? '/docs/substances/' + r.path.replace(/(?:\/index)?\.mdx?$/, '') : null, record: registryFile + '#' + id, exists, identity_type:d.identity_type, constituent_ids:d.constituent_ids, food_delivery_assessment:d.food_delivery_assessment };
         for (const name of [id, r.title, d.title, d.sidebar_label, ...(d.aliases || []), ...(d.synonyms || [])]) {
             alias(name, id);
             const par = String(name || '').match(/^(.+?)\s*\((.+)\)$/);
@@ -171,6 +171,7 @@ export function buildInputSubstanceFood(root, { brs = 'BRS1', additionalSubstanc
     // Food composition is ontology-owned. Build sources for every resolved
     // mapped substance; dietary_input only governs dietary admission/roll-up.
     const needed = new Set([...relationships.map(r => r.substance_id).filter(Boolean), ...additionalSubstanceIds.filter(id => substances[id])].filter(id => substances[id]?.network_activation !== "held"));
+    const neededFamilies = [...needed].filter(id => registry[id]?.identity_type === 'substance-family');
     for (const f of walk(path.join(root, 'docs/foods'))) {
         const doc = load(path.relative(root, f)), d = doc.data, foodId = d.id || path.basename(f).replace(/\.mdx?$/, ''), page = '/docs/' + doc.file.replace(/^docs\//, '').replace(/\.mdx?$/, ''), validPanel = checkExactFoodMatch(d, foodId).length === 0 && d.composition_status !== 'withdrawn', src = d.nutrition_source;
         if (d.retired_identity) continue;
@@ -240,6 +241,24 @@ export function buildInputSubstanceFood(root, { brs = 'BRS1', additionalSubstanc
         }
         for (const row of (Array.isArray(d.nutrition_authorised_specifications) ? d.nutrition_authorised_specifications : d.nutrition_authorised_specifications ? [d.nutrition_authorised_specifications] : [])) {
             gaps.push({ kind: 'specialist-specification-not-joined', food_id: foodId, record: doc.file, reason: 'Authorised specification schema needs a material-specific adapter; no generic amount inferred.' });
+        }
+        for (const familyId of neededFamilies) {
+            if (heldSubstances.has(familyId)) continue;
+            for (const occurrence of familyFoodOccurrences(d, familyId, registry)) {
+                const e = entry(familyId, occurrence.material || material, occurrence.preparation ?? null);
+                e.presence_records.push({
+                    record: doc.file + '#substance_relationships/' + encodeURIComponent(occurrence.sourceLabel),
+                    relationship_type: 'contains',
+                    presence_status: 'supported-qualitative',
+                    source_url: occurrence.sourceUrl || null,
+                    source_reference: occurrence.sourceReference || null,
+                    citation_keys: occurrence.citationKeys,
+                    constituent_substance_id: occurrence.memberId,
+                    constituent_relationship: occurrence.relationship,
+                    chemical_form: occurrence.chemicalForm || null,
+                    limitations: occurrence.qualification || null,
+                });
+            }
         }
         foodSources.push(...entries.values());
         if (includeProfileConstituents) foodSources.push(...resolveAminoAcidProfileSources(d, needed, doc.file, {analysisCompositionOnly}));

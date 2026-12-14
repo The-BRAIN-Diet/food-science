@@ -30,6 +30,10 @@ Iron is an essential mineral that plays a central role in oxygen transport throu
 - **Inhibitors and timing:** Tea and coffee polyphenols can reduce non-heme iron absorption when taken with meals; spacing intake can help.
 - **Processing support:** Soaking and sprouting legumes/grains can reduce phytate burden and improve non-heme iron availability.
 
+### Pork or salmon with phytate-rich meals
+
+In separate human tracer studies, adding the tested pork or salmon portion to a phytate-rich meal increased acute non-haem iron absorption. In the pork study, absorption increased with 50 and 75 g, while the 25 g comparison was nonsignificant. In young women with low iron stores, 100 g of the tested salmon increased mean absorption from 4.52% to 6.68% with the bean meal. These results concern absorption from the tested meals. Long-term iron status, an equivalent response to arbitrary portions and superadditive synergy remain unestablished. [Pork trial](https://pubmed.ncbi.nlm.nih.gov/12499338/) · [Salmon trial](https://pubmed.ncbi.nlm.nih.gov/18460487/)
+
 ## Recipes
 
 <SubstanceRecipes tag="Iron" />

@@ -75,6 +75,22 @@ nutrition_source:
   last_checked: '2026-08-15'
   source_reference: '#food-source-6'
 nutrition_supplementary_sources:
+  - key: "creatine_polak_longissimus_24h"
+    label: "Creatine"
+    substance_id: "creatine"
+    value: 605
+    unit: "mg"
+    basis: "per 100 g raw sample"
+    source_url: "https://doi.org/10.1007/s00217-006-0491-x"
+    source_note: "Polak et al. (2007): 6.05 mg/g at 24 hours post mortem (605 mg/100 g). Separate samples aged 14 and 28 days at 1 °C yielded 586 and 566 mg/100 g."
+    evidence_material: "Raw beef longissimus dorsi, 24 hours post mortem"
+    preparation_state: "raw, non-aged reference"
+    measurement_kind: "measured"
+    rank_eligible: false
+    unranked_reason: "Defined muscle observation. The cooked-beef amount under citation review remains distinct and held."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
   - key: glutamine_lenders
     label: Glutamine
     substance_id: glutamine
@@ -211,10 +227,65 @@ nutrition_supplementary_sources:
     food_nutrient_id: 1641442
     source_derivation_id: AR
     source_data_points: 0
+  - key: "arginine_usda_171796"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.21
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171796/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1641413."
+    evidence_material: "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171796"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.744
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171796/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1641416."
+    evidence_material: "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "l_carnitine_furusho_2026"
+    label: "L-Carnitine"
+    substance_id: "l-carnitine"
+    value: 45.58
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    source_note: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 45.58 ± 4.94 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground beef"
+    preparation_state: "as purchased"
+    rank_eligible: false
+    measurement_kind: measured
+    unranked_reason: Study sample differs from the canonical cut or formulation.
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 main_image: /img/foods/beef/beef_medium.webp
 legacy_list_image: /img/foods/beef/beef_thumb.webp
 legacy_main_image: /img/foods/beef/beef_medium.webp
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Polak et al. (2007): 6.05 mg/g at 24 hours post mortem (605 mg/100 g). Separate samples aged 14 and 28 days at 1 °C yielded 586 and 566 mg/100 g."
+    evidence_material: "Raw beef longissimus dorsi, 24 hours post mortem"
+    preparation_state: "raw, non-aged reference"
+    source_url: "https://doi.org/10.1007/s00217-006-0491-x"
+    requires_supplementary_key: "creatine_polak_longissimus_24h"
+    material_limitations: "Defined muscle observation. The cooked-beef amount under citation review remains distinct and held."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -398,6 +469,16 @@ substance_relationships:
     material_limitations: Protein-bound residues; no free-amino-acid dose or hydrolysed Glx amount inferred.
     food_delivery_notes: Protein-bound residues; no free-amino-acid dose or hydrolysed Glx amount inferred.
     chemical_form: protein-bound glutamate residues
+  - substance: "L-Carnitine"
+    substance_id: "l-carnitine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 45.58 ± 4.94 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground beef"
+    preparation_state: "as purchased"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    requires_supplementary_key: "l_carnitine_furusho_2026"
+    material_limitations: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
 nutrition_value_reviews:
   - title: 'Creatine amount: citation attachment pending'

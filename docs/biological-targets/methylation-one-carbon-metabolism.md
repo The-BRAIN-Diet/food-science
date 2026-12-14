@@ -656,17 +656,23 @@ Maintains methylation-membrane coupling by linking methyl-donor capacity to phos
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS2 maintain adaptive methyl-donor and cofactor capacity that enables BRS1 to sustain neurotransmitter regulation under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these one-carbon metabolic capacities, BRS2 functions as an upstream enabling system, reducing the likelihood that methyl-donor or cofactor insufficiency progressively limits monoamine synthesis and wider neurotransmitter regulation within BRS1 as metabolic demand intensifies. Maintaining BRS2 therefore complements neurotransmitter precursor availability by preserving the biological environment within which resilient neurochemical regulation can be sustained, rather than substituting for neurotransmitter regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS2 maintain methylation cycle efficiency, transsulfuration-linked redox coupling and methylation–membrane integrity required to sustain methyl-donor reserves, cofactor chemistry and membrane-related neurochemical support during prolonged physiological demand. Rather than acting through a single biosynthetic step, these integrated capacities collectively preserve the cofactor and methylation context required for stable neurotransmitter regulation within BRS1.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#chiang_s-adenosylmethionine_1996">Chiang et al., 1996</a> — Reviews S-adenosylmethionine as the principal cellular methyl donor and its roles in transmethylation pathways.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#kennedy_b_2016">Kennedy, 2016</a> — Reviews B-vitamin involvement in one-carbon metabolism and brain function; it does not establish a clinical BRS2 → BRS1 effect.</p></li>
-</ul>
+<p>Methylation-cycle throughput maintains the methyl-donor and cofactor context for selected neurotransmitter reactions. Phosphatidylcholine formation supports membranes, while transsulfuration contributes to redox defence through BRS3. These capacities support different parts of neurotransmitter regulation as demand changes.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th>Route</th><th>Contribution to BRS1</th><th>Relationship</th><th>Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs2/fm1/brs2-fm1-pm3-same-synthesis">SAMe-dependent methyl transfer</a></td><td>Supports selected methylation reactions involved in gene regulation and neuroactive-compound metabolism.</td><td>Direct, context-dependent</td><td><a href="/docs/papers/BRAIN-Diet-References#chiang_s-adenosylmethionine_1996">Chiang et al. (1996)</a> reviews SAMe as a cellular methyl donor.</td></tr>
+<tr><td><a href="/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation">PEMT-related phosphatidylcholine synthesis</a></td><td>Contributes to the membrane and vesicular environment for neuronal signalling.</td><td>Direct enabling relationship</td><td><a href="/docs/papers/BRAIN-Diet-References#vance_phospholipid_2014">Vance (2013)</a> reviews the PEMT route.</td></tr>
+<tr><td><a href="/docs/biological-targets/brs2/fm2/brs2-fm2-pm5-transsulfuration-pathway">Transsulfuration</a> → <a href="/docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis">glutathione synthesis</a></td><td>Provides cysteine for <a href="/docs/substances/bioactive-compounds/glutathione">glutathione</a>, supporting the redox environment in which neurotransmitter systems operate.</td><td>Mediated through <a href="/docs/biological-targets/inflammation-oxidative-stress">BRS3</a></td><td><a href="/docs/papers/BRAIN-Diet-References#lu_glutathione_synthesis_2013">Lu (2013)</a> reviews cysteine availability and glutathione synthesis.</td></tr>
+</tbody>
+</table>
+</div>
+<p>The complementary <a href="/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation">CDP-choline/Kennedy pathway</a> also forms phosphatidylcholine. It supplies the same membrane phospholipid by a separate route outside BRS2 methyl transfer (<a href="/docs/papers/BRAIN-Diet-References#gibellini_kennedy_2010">Gibellini and Smith, 2010</a>).</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>The underlying reactions are established biochemistry. Their integration as a BRS2 → BRS1 dependency is a framework interpretation. <a href="/docs/papers/BRAIN-Diet-References#kennedy_b_2016">Kennedy (2016)</a> provides B-vitamin and brain-function context. Whether increasing methyl donors raises monoamine production, whether one-carbon insufficiency generally causes ADHD-related neurotransmitter dysfunction, and whether targeting these routes yields clinical benefit remain unestablished.</p>
+<p><a href="/docs/substances/bioactive-compounds/endogenous-cofactors/tetrahydrobiopterin">BH4</a>, a cofactor for aromatic amino-acid hydroxylases, comes from a separate biosynthetic pathway.</p>
 
 
 </div>
@@ -686,17 +692,22 @@ Maintains methylation-membrane coupling by linking methyl-donor capacity to phos
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS2 maintain adaptive one-carbon metabolic flux and transsulfuration coupling that enables BRS3 to sustain antioxidant defence and redox resilience under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these methyl-donor and transsulfuration capacities, BRS2 functions as an upstream enabling system, reducing the likelihood that constrained one-carbon flux progressively limits glutathione-centred redox defence within BRS3 as metabolic demand intensifies. Maintaining BRS2 therefore complements direct antioxidant substrate biology within BRS3 by preserving biosynthetic capacity rather than substituting for inflammatory and oxidative regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS2 maintain methylation cycle efficiency and transsulfuration-linked substrate routing required to sustain cysteine and glutathione precursor availability during prolonged physiological demand. Rather than acting through a single enzymatic step, these integrated capacities collectively connect one-carbon metabolism to redox defence capacity within BRS3.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#kumar_transsulfuration_2017">Kumar et al., 2017</a> — Described transsulfuration flux from homocysteine to cysteine and glutathione — supporting the framework interpretation that BRS2 substrate routing enables BRS3 redox defence capacity.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#chiang_s-adenosylmethionine_1996">Chiang et al., 1996</a> — Established one-carbon flux allocation as a determinant of downstream transsulfuration and cellular redox chemistry — supporting the interpretation of BRS2 as an upstream enabling system for BRS3 antioxidant resilience.</p></li>
-</ul>
+<p>Methyl-cycle activity and transsulfuration share the homocysteine pool. Their coordination helps maintain cysteine availability for glutathione synthesis as demand changes, linking one-carbon metabolism to BRS3 antioxidant capacity.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th>Route</th><th>Contribution to BRS3</th><th>Relationship</th><th>Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs2/fm2/brs2-fm2-pm5-transsulfuration-pathway">Transsulfuration (CBS/CTH)</a></td><td>Routes homocysteine toward cysteine.</td><td>Direct substrate provision</td><td>The linked PM documents the pathway. <a href="/docs/papers/BRAIN-Diet-References#chiang_s-adenosylmethionine_1996">Chiang et al. (1996)</a> explains the upstream SAMe-dependent methylation context.</td></tr>
+<tr><td><a href="/docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis">Glutathione synthesis</a></td><td>Uses cysteine to supply <a href="/docs/substances/bioactive-compounds/glutathione">glutathione</a> for peroxide reduction, electrophile conjugation and related thiol chemistry.</td><td>Direct substrate dependency</td><td><a href="/docs/papers/BRAIN-Diet-References#lu_glutathione_synthesis_2013">Lu (2013)</a> reviews cysteine availability and glutathione synthesis.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Homocysteine can be remethylated or routed into transsulfuration. That allocation connects methyl-cycle activity to the availability of glutathione precursors during sustained demand. Any downstream contribution to <a href="/docs/biological-targets/neurotransmitter-regulation">BRS1</a> is mediated through BRS3 redox support.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>The underlying reactions are established. How much glutathione is produced depends on more than cysteine supply. These pathways leave open whether nutritional changes alter inflammatory outcomes or confer clinical benefit.</p>
+<p><strong>Citation under review:</strong> The standalone page cites <a href="/docs/papers/BRAIN-Diet-References#kumar_transsulfuration_2017">Kumar et al. (2017)</a>. Its identifiers could not be verified and its replacement is pending.</p>
 
 
 </div>

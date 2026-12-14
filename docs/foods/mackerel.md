@@ -105,6 +105,34 @@ nutrition_supplementary_sources:
       https://www.jstage.jst.go.jp/article/suisan1932/51/9/51_9_1461/_article/-char/en
     notes: mackerel muscle
     source_reference: '#food-source-4'
+  - key: "arginine_usda_175119"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.113
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175119/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1913969."
+    evidence_material: "Fish, mackerel, Atlantic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_175119"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.759
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175119/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1913972."
+    evidence_material: "Fish, mackerel, Atlantic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Tyrosine
     substance_id: tyrosine

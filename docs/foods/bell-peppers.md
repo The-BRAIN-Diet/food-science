@@ -93,6 +93,35 @@ substance_relationships:
     evidence_material: Studied red pepper fruit
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170108"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.036
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170108/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1495513."
+    evidence_material: "Peppers, sweet, red, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170108"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.05
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170108/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1495516."
+    evidence_material: "Peppers, sweet, red, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

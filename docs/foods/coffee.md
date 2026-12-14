@@ -49,17 +49,30 @@ nutrition_supplementary_sources:
     source_group: >-
       Coffee is a dietary source of chlorogenic acids and related polyphenols;
       USDA SR Legacy does not report total polyphenols for brewed coffee.
+substance_relationships:
+  - substance: Chlorogenic Acid
+    substance_id: chlorogenic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: product_or_preparation_dependent
+    evidence_source: 'Moeenfard et al. (2014)'
+    evidence_material: 'tested brewed coffee preparations'
+    preparation_state: brewed
+    source_url: 'https://doi.org/10.1155/2014/965353'
+    citation_keys:
+      - moeenfard_coffee_cqa_2014
+    description: 'HPLC-DAD measured 5-CQA separately from 3-CQA and 4-CQA. Concentrations varied across the tested coffees and brew methods.'
 ---
 ## Overview
 
-Coffee provides **caffeine**, a adenosine-receptor antagonist that increases striatal **dopamine D2/D3 receptor availability** and acute alertness [1]. Coffee polyphenols contribute to dietary flavonoid intake [2].
+Coffee provides **caffeine**, an adenosine-receptor antagonist that increases striatal **dopamine D2/D3 receptor availability** and acute alertness [1]. Brewed coffee contains [chlorogenic acid](/docs/substances/bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acid), a phenolic acid measured in several brewing methods [2].
 
 Within the BRAIN Diet framework, coffee is a polyphenol beverage used morning-to-midday; caffeine timing affects sleep — stop ~8 hours before bed if sensitive [1]. Avoid taking with iron-rich plant meals if optimising non-heme iron absorption.
 
 ## Key Nutritional Highlights
 
 - Caffeine modulates dopamine receptor availability and alertness [1].
-- Chlorogenic-acid polyphenols add flavonoid intake [2].
+- Chlorogenic acid content varies with the coffee and brewing method [2].
 - Timing matters for sleep; individual caffeine metabolism varies.
 - Unsweetened brews only; polyphenol–iron absorption competition with meals.
 
@@ -86,4 +99,4 @@ Within the BRAIN Diet framework, coffee is a polyphenol beverage used morning-to
 
 [1] Caffeine modulates dopamine receptor availability and alertness. Volkow & Wang 2015. [Caffeine increases striatal dopamine D2/D3 receptor availability in the human brain](/docs/papers/BRAIN-Diet-References#volkow_caffeine_2015)
 
-[2] Chlorogenic-acid polyphenols add flavonoid intake. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[2] Moeenfard et al. (2014). [Quantification of Caffeoylquinic Acids in Coffee Brews by HPLC-DAD](/docs/papers/BRAIN-Diet-References#moeenfard_coffee_cqa_2014).

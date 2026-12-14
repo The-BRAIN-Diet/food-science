@@ -172,6 +172,35 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+nutrition_supplementary_sources:
+  - key: "arginine_usda_175193"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.46
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175193/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1920336."
+    evidence_material: "Beans, kidney, all types, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_175193"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.282
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175193/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1920339."
+    evidence_material: "Beans, kidney, all types, mature seeds, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

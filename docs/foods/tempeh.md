@@ -136,6 +136,34 @@ nutrition_supplementary_sources:
       technical provenance for food form and measurement details.
     source_url: https://doi.org/10.3390/foods10081752
     source_reference: '#food-source-5'
+  - key: "arginine_usda_174272"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.252
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174272/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845360."
+    evidence_material: "Tempeh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_174272"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.019
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/174272/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1845363."
+    evidence_material: "Tempeh"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Spermidine
     relationship: contains

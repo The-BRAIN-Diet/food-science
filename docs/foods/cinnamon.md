@@ -80,6 +80,51 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3854496/
     notes: cinnamon bark
     source_reference: '#food-source-2'
+  - key: "arginine_usda_171320"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.166
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171320/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1600516."
+    evidence_material: "Spices, cinnamon, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171320"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.195
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171320/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1600519."
+    evidence_material: "Spices, cinnamon, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_02010"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 2.4
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    source_note: "USDA Choline Release 2, NDB 02010, reports 2.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, cinnamon, ground"
+    preparation_state: "ground"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Cinnamaldehyde
     relationship: contains
@@ -92,6 +137,16 @@ substance_relationships:
     evidence_material: cinnamon bark
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3854496/
     source_reference: '#food-source-2'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 02010, reports 2.4 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, cinnamon, ground"
+    preparation_state: "ground"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    requires_supplementary_key: "pc_choline_moiety_usda_02010"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

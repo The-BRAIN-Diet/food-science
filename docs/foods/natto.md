@@ -109,6 +109,34 @@ nutrition_supplementary_sources:
       technical provenance for food form and measurement details.
     source_url: https://doi.org/10.3390/foods10081752
     source_reference: '#food-source-5'
+  - key: "arginine_usda_172443"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.909
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172443/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1695617."
+    evidence_material: "Natto"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172443"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.121
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172443/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1695620."
+    evidence_material: "Natto"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Spermidine
     relationship: contains

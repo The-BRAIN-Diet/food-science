@@ -71,6 +71,34 @@ nutrition_supplementary_sources:
     source_group: >-
       Getahun & Chung 1999 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: "arginine_usda_170068"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.15
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170068/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1492413."
+    evidence_material: "Watercress, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170068"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.06
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170068/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1492416."
+    evidence_material: "Watercress, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Beta-Carotene
     relationship: contains

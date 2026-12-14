@@ -114,6 +114,34 @@ nutrition_supplementary_sources:
       raw cauliflower composition panel and it is not ranking data.
     source_reference: '#food-source-3'
     notes: Serving exposure for boiled cauliflower. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_169986"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.086
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169986/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1485523."
+    evidence_material: "Cauliflower, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169986"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.086
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169986/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1485526."
+    evidence_material: "Cauliflower, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: CoQ10
     relationship: contains

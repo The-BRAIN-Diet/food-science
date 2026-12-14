@@ -137,6 +137,34 @@ nutrition_supplementary_sources:
       is not the dried sesame composition panel and it is not ranking data.
     source_reference: '#food-source-13'
     notes: Serving exposure for roasted sesame seeds. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_170150"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.63
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170150/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1498768."
+    evidence_material: "Seeds, sesame seeds, whole, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170150"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.967
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170150/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1498771."
+    evidence_material: "Seeds, sesame seeds, whole, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 limiting_amino_acids: Lysine (typical of nuts and seeds).
 complementary_pairings: >-
   Legumes for lysine complementarity; grains are themselves typically

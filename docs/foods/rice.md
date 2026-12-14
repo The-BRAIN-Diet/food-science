@@ -73,6 +73,34 @@ nutrition_supplementary_sources:
     notes: Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.
     public_display: table
     omit_substance_card: true
+  - key: "arginine_usda_169756"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.594
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169756/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1467280."
+    evidence_material: "Rice, white, long-grain, regular, raw, unenriched"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169756"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.375
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169756/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1467283."
+    evidence_material: "Rice, white, long-grain, regular, raw, unenriched"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/rice/rice_medium.webp
 legacy_list_image: /img/foods/rice/rice_thumb.webp
 legacy_main_image: /img/foods/rice/rice_medium.webp

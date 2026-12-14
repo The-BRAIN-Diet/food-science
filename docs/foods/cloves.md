@@ -66,6 +66,51 @@ nutrition_supplementary_sources:
     evidence_status: supported
     presence_status: presence_and_amount_supported
     source_url: http://phenol-explorer.eu/contents/show/2/291/797
+  - key: "arginine_usda_171321"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.32
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171321/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1600581."
+    evidence_material: "Spices, cloves, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171321"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.24
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171321/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1600584."
+    evidence_material: "Spices, cloves, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_02011"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 6.8
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    source_note: "USDA Choline Release 2, NDB 02011, reports 6.8 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, cloves, ground"
+    preparation_state: "ground"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Quercetin
     relationship: contains
@@ -79,6 +124,16 @@ substance_relationships:
     preparation_state: Dried bud
     source_url: http://phenol-explorer.eu/contents/show/2/291/797
     presence_status: presence_and_amount_supported
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 02011, reports 6.8 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, cloves, ground"
+    preparation_state: "ground"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    requires_supplementary_key: "pc_choline_moiety_usda_02011"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

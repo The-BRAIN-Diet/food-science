@@ -73,6 +73,16 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Table 3: 407.08 ± 24.24 mg/100 g (mean ± SD of triplicate determinations). Aqueous homogenisation, perchloric acid treatment and assay kit; creatinine measured separately."
+    evidence_material: "Raw minced chicken leg muscle, Taiwan supermarket samples"
+    preparation_state: "raw, minced before marinating"
+    source_url: "https://doi.org/10.3390/pr13010153"
+    requires_supplementary_key: "creatine_raw_minced_leg_processes_2025"
+    material_limitations: "Product and assay-specific. Keep separate from the primary meat-and-skin panel and from the uncooked ox-offal ranking."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -197,6 +207,38 @@ substance_relationships:
     preparation_state: fried
     source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
     source_reference: '#food-source-2'
+  - substance: "L-Carnitine"
+    substance_id: "l-carnitine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 3.83 ± 0.31 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground chicken"
+    preparation_state: "as purchased"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    requires_supplementary_key: "l_carnitine_furusho_2026"
+    material_limitations: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
+  - substance: "Nicotinic acid"
+    substance_id: "nicotinic-acid"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Çatak (2019), Table 2: 3.739 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market breast sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    requires_supplementary_key: "nicotinic_acid_jast_2019"
+    material_limitations: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    chemical_form: "acid-extractable nicotinic acid"
+  - substance: "Nicotinamide"
+    substance_id: "nicotinamide"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Çatak (2019), Table 2: 5.442 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market breast sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    requires_supplementary_key: "nicotinamide_jast_2019"
+    material_limitations: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    chemical_form: "acid-extractable nicotinamide"
 main_image: /img/foods/chicken/chicken_medium.webp
 legacy_list_image: /img/foods/chicken/chicken_thumb.webp
 legacy_main_image: /img/foods/chicken/chicken_medium.webp
@@ -281,6 +323,22 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 nutrition_supplementary_sources:
+  - key: "creatine_raw_minced_leg_processes_2025"
+    label: "Creatine"
+    substance_id: "creatine"
+    value: 407.08
+    unit: "mg"
+    basis: "per 100 g raw sample"
+    source_url: "https://doi.org/10.3390/pr13010153"
+    source_note: "Table 3: 407.08 ± 24.24 mg/100 g (mean ± SD of triplicate determinations). Aqueous homogenisation, perchloric acid treatment and assay kit; creatinine measured separately."
+    evidence_material: "Raw minced chicken leg muscle, Taiwan supermarket samples"
+    preparation_state: "raw, minced before marinating"
+    measurement_kind: "measured"
+    rank_eligible: false
+    unranked_reason: "Product and assay-specific. Keep separate from the primary meat-and-skin panel and from the uncooked ox-offal ranking."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
   - key: glycine_usda_review01_171447
     label: Glycine
     substance_id: glycine
@@ -341,6 +399,85 @@ nutrition_supplementary_sources:
     source_reference: '#food-source-2'
     notes: Serving exposure for fried chicken. Not this page’s composition panel and not ranking data.
 
+  - key: "arginine_usda_171447"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.169
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171447/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1610580."
+    evidence_material: "Chicken, broilers or fryers, meat and skin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171447"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.657
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171447/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1610583."
+    evidence_material: "Chicken, broilers or fryers, meat and skin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "l_carnitine_furusho_2026"
+    label: "L-Carnitine"
+    substance_id: "l-carnitine"
+    value: 3.83
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    source_note: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 3.83 ± 0.31 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground chicken"
+    preparation_state: "as purchased"
+    rank_eligible: false
+    measurement_kind: measured
+    unranked_reason: Study sample differs from the canonical cut or formulation.
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
+  - key: "nicotinic_acid_jast_2019"
+    label: "Nicotinic acid"
+    substance_id: "nicotinic-acid"
+    value: 3.739
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    source_note: "Çatak (2019), Table 2: 3.739 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market breast sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+  - key: "nicotinamide_jast_2019"
+    label: "Nicotinamide"
+    substance_id: "nicotinamide"
+    value: 5.442
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.ejast.org/archive/view_article?pid=jast-61-3-138"
+    source_note: "Çatak (2019), Table 2: 5.442 mg per 100 g after autoclaving homogenised material in 0.1 N HCl at 121 °C for 30 minutes and HPLC separation."
+    evidence_material: "Turkish market breast sample"
+    preparation_state: "Initial cooking state unspecified; laboratory acid extraction"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
 ---
 ## Overview
 

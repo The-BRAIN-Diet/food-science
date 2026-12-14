@@ -136,7 +136,7 @@ test('duplicate qualitative citations share the evidence material and retain bot
   assert.ok(rows[0].presence_records.some(p=>p.record.includes('#nutrition_supplementary_sources/')));
  }
  assert.equal(pc.find(f=>f.food_id==='oysters').material,'Pacific oyster edible tissue');
- assert.equal(selectQuantified(pc).qualification,'Food sources identified; quantities not established.');
+ assert.equal(selectQuantified(pc.filter(f=>['mussels','oysters'].includes(f.food_id))).qualification,'Food sources identified; quantities not established.');
 });
 
 test('quinoa DHA hold preserves the source observation and suppresses lists without erasing other inputs', () => {
@@ -208,7 +208,9 @@ test('BRS2 generation inventories every structured atom and consumes recorded di
  for(const pm of b.coverage){const data=matter(fs.readFileSync(pm.record,'utf8')).data;for(const a of data.dietary_lever_atoms||[])assert.ok(b.relationships.some(r=>r.id===pm.pm_id+'::'+a.atom_id));}
  assert.ok(b.relationships.every(r=>r.brs==='BRS2'));
  assert.equal(new Set(b.relationships.map(r=>r.id)).size,b.relationships.length);
- assert.deepEqual(b.summary.dietary_input,{yes:39,no:17,unset:1}); // Includes GNMT glycine and the independently adjudicated PEMT methionine/SAM supply route.
+ assert.deepEqual(b.summary.dietary_input,{yes:38,no:18,unset:1});
+ assert.equal(b.relationships.find(r=>r.id==='BRS2-FM2-PM6::PM6-DIT-7').dietary_input,false);
+ assert.ok(!b.manuscript_rows.some(r=>r.pm==='BRS2-FM2-PM6'&&r.dietary_input==='N-acetylcysteine'));
  assert.equal(b.relationships.find(r=>r.id==='BRS2-FM1-PM4::PM4-DIT-DEFERRED-1').scientific_admission,'admitted');
  assert.ok(b.food_sources.length>0);
  assert.equal(b.pools.length,2);

@@ -1537,3 +1537,7 @@ Apply [Canonical scientific truth and presentation consistency](canonical-scient
 For BRS6-FM4-PM8 only, apply the [scoped association/lifecycle contract](pm-evidence-tabs-contract.md#pm8-association-and-investigations-pilot--owner-approved-15-november-2026). Section 4 SFs remain the shared foundation; explicit many-to-many references do not create admissions, scores or food relationships. SOPs remain practices, even when accepted; Dietary Levers require separate input-specific admission. Investigations groups existing questions by recorded review activity; historical decisions and Unestablished hypotheses remain distinct. Do not migrate other PMs or reactivate QC.
 
 PM1 Circadian scoped owner-approved presentation (16 November 2026): 3.1 Dietary Influences; nested 3.1.1.1 Supportive Dietary Inputs and 3.1.1.2 Disruptive Dietary Inputs within 3.1.1. Preserve 3.1.2 Cofactors/Substrates and 3.1.3 Key Constraints. Machine-readable presentation_section remains 3.1.1; no change to Type B, admissions or other PMs. See review/circadian-caffeine-2026-11-16/report.md. Type B regulation does not imply benefit; lead public prose with the evidenced effect and limitations.
+
+## Dietary SOP scientific status
+
+Apply the [SOP scientific status and practical relevance rules](sop-lifestyle-six-atom-presentation.md#dietary-sop-scientific-status). Use the existing exact-proposition SEC assessment, keep non-applicable experimental interventions with their Scientific Findings, and preserve the evidence and admission history.

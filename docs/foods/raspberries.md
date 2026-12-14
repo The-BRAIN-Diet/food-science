@@ -91,6 +91,23 @@ nutrition_supplementary_sources:
     public_display: table
     evidence_status: supported
     source_url: 'https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf'
+  - key: "pc_choline_moiety_usda_09302"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 7
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19"
+    source_note: "USDA Choline Release 2, NDB 09302, reports 7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Raspberries, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Vitamin B9
     relationship: contains
@@ -140,6 +157,16 @@ substance_relationships:
     evidence_material: 'Raspberries, raw; NDB 09302'
     source_url: 'https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf'
     presence_status: presence_supported_amount_unavailable
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 09302, reports 7 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Raspberries, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=19"
+    requires_supplementary_key: "pc_choline_moiety_usda_09302"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

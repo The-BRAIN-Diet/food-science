@@ -529,8 +529,8 @@ evidence_status: stage-2b-dietary-addressability
 pm_kc_relationships: []
 dietary_input_traceability:
   - atom_id: PM2-DIT-1
-    dietary_input: true
-    dietary_input_note: 'Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.'
+    dietary_input: false
+    dietary_input_note: "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection."
     input: Oligofructose
     input_type: defined dietary exposure
     biological_role: Oligofructose lowered plasma LPS in adults with overweight/obesity; separate obese-mouse experiments support a GLP-2-sensitive barrier route.
@@ -551,8 +551,8 @@ dietary_input_traceability:
         - inulin
       projection_status: blocked
   - atom_id: PM2-DIT-2
-    dietary_input: true
-    dietary_input_note: 'Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.'
+    dietary_input: false
+    dietary_input_note: "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection."
     input: Type 2 resistant starch (tested aged-mouse exposure)
     input_type: defined dietary exposure
     biological_role: 'In aged female mice on a high-fat diet, adding 20% type 2 resistant starch lowered serum and faecal LPS and increased colonic mucin.'
@@ -579,8 +579,8 @@ dietary_input_traceability:
       pm_atom_id: BRS5-FM1-PM2::PM2-DIT-3
       status: resolved
       substance_applicability: not-applicable
-    dietary_input: true
-    dietary_input_note: 'Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.'
+    dietary_input: false
+    dietary_input_note: "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection."
     input: Fish-oil-containing meal (tested comparison)
     input_type: dietary matrix
     biological_role: 'In twenty healthy adults, serum endotoxin was lower after the tested fish-oil-containing n-3 meal than after the tested coconut-oil-rich meal.'
@@ -602,8 +602,8 @@ dietary_input_traceability:
       pm_atom_id: BRS5-FM1-PM2::PM2-DIT-4
       status: resolved
       substance_applicability: not-applicable
-    dietary_input: true
-    dietary_input_note: 'Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.'
+    dietary_input: false
+    dietary_input_note: "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection."
     input: Milk-fat physical structure (tested comparison)
     input_type: preparation characteristic
     biological_role: 'In eight obese men, the same 40 g milk-fat load as an emulsion produced a higher early chylomicron-LPS peak but a lower eight-hour plasma LPS area than a spread.'
@@ -693,26 +693,6 @@ dietary_lever_atoms:
     relationship_layer: biochemical-requirement
     claim_ceiling: biological-dependency
 dietary_lever_presentations:
-  - atom_id: PM2-DIT-1
-    label: Oligofructose
-    presentation_section: 3.1.1
-    reader_description: Oligofructose reduced circulating endotoxin in the tested human and mouse contexts.
-    description_finding_id: PM2-F4
-  - atom_id: PM2-DIT-2
-    label: Type 2 resistant starch (tested aged-mouse exposure)
-    presentation_section: 3.1.1
-    reader_description: The tested resistant-starch exposure lowered endotoxin measurements in aged mice on a high-fat diet.
-    description_finding_id: PM2-F4
-  - atom_id: PM2-DIT-3
-    label: Fish-oil-containing meal (tested comparison)
-    presentation_section: 3.1.1
-    reader_description: The tested fish-oil-containing meal produced a lower endotoxin readout than the coconut-oil-rich comparison meal.
-    description_finding_id: PM2-F3
-  - atom_id: PM2-DIT-4
-    label: Milk-fat physical structure (tested comparison)
-    presentation_section: 3.1.1
-    reader_description: Physical structure changed the timing and cumulative endotoxin readout of the tested milk-fat meal.
-    description_finding_id: PM2-F3
   - atom_id: PM2-DIT-5
     label: Zinc
     presentation_section: 3.1.2
@@ -882,7 +862,7 @@ Restriction of microbial-product entry; modification of lipid-associated transpo
 </button>
 <div class="brs-fm-hub-panel" hidden>
 
-The admitted dietary relationships are exposure-specific state regulation, not universal nutritional requirements. Four experimental identities remain flagged before identity-based projection.
+The experimental exposures inform endotoxin containment within the tested protocols. Their evidence is retained with the Scientific Findings.
 
 <div class="brs-fm-hub-item" data-brs-fm-hub data-pm-lever-section="3.1.1" id="pm-lever-dietary-1">
 <div class="brs-fm-hub-shell">
@@ -892,10 +872,8 @@ The admitted dietary relationships are exposure-specific state regulation, not u
 </button>
 <div class="brs-fm-hub-panel" hidden>
 
-- Oligofructose
-- Type 2 resistant starch (tested aged-mouse exposure)
-- Fish-oil-containing meal (tested comparison)
-- Milk-fat physical structure (tested comparison)
+No substance-level inputs currently admitted.
+
 
 </div>
 </div>

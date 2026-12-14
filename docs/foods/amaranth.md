@@ -146,6 +146,34 @@ nutrition_supplementary_sources:
     ndb_id: '20001'
     source_sample_count: 1
     source_printed_page: 31
+  - key: "arginine_usda_170682"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.06
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170682/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1543021."
+    evidence_material: "Amaranth grain, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170682"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.148
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170682/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1543024."
+    evidence_material: "Amaranth grain, uncooked"
+    preparation_state: "uncooked"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Phytate
     substance_id: phytate

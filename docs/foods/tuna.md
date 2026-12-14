@@ -69,6 +69,16 @@ nutrition_source:
   last_checked: '2026-08-15'
 protein_profile_note: Complete essential amino acid profile.
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Quaresma et al. (2026), Table 5: Atlantic 485.3, Indian 569.4 and Pacific 571.3 mg/100 g edible portion. Range represents regional means."
+    evidence_material: "Yellowfin tuna (Thunnus albacares) loin; study cohorts from three oceans"
+    preparation_state: "thawed, uncooked loin"
+    source_url: "https://doi.org/10.3389/fnut.2026.1796270"
+    requires_supplementary_key: "creatine_quaresma_yellowfin_loins"
+    material_limitations: "Yellowfin-specific regional comparison. No value assigned to the primary bluefin panel."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -173,6 +183,22 @@ main_image: /img/foods/tuna/tuna_medium.webp
 legacy_list_image: /img/foods/tuna/tuna_thumb.webp
 legacy_main_image: /img/foods/tuna/tuna_medium.webp
 nutrition_supplementary_sources:
+  - key: "creatine_quaresma_yellowfin_loins"
+    label: "Creatine"
+    substance_id: "creatine"
+    range: [485.3,571.3]
+    unit: "mg"
+    basis: "per 100 g edible portion"
+    source_url: "https://doi.org/10.3389/fnut.2026.1796270"
+    source_note: "Quaresma et al. (2026), Table 5: Atlantic 485.3, Indian 569.4 and Pacific 571.3 mg/100 g edible portion. Range represents regional means."
+    evidence_material: "Yellowfin tuna (Thunnus albacares) loin; study cohorts from three oceans"
+    preparation_state: "thawed, uncooked loin"
+    measurement_kind: "measured"
+    rank_eligible: false
+    unranked_reason: "Yellowfin-specific regional comparison. No value assigned to the primary bluefin panel."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
   - key: creatine_qual
     label: Creatine
     status: Present — quantity not established
@@ -191,6 +217,34 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
     notes: the named meat or fish tissue
     source_reference: '#food-source-2'
+  - key: "arginine_usda_173706"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.396
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173706/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1799988."
+    evidence_material: "Fish, tuna, fresh, bluefin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_173706"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.952
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/173706/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1799991."
+    evidence_material: "Fish, tuna, fresh, bluefin, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
   - id: usda-sr-173709

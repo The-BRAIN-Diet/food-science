@@ -1,4 +1,32 @@
 const systems = ['BRS1', 'BRS2', 'BRS3', 'BRS4', 'BRS5', 'BRS6'];
+const interventionLabels = new Map([
+  ['PM3-SOP-1', 'Vitamin C with non-haem iron'],
+  ['ascorbate-with-non-haem-iron', 'Vitamin C with non-haem iron'],
+  ['lower-phytate-rye-iron', 'Lower-phytate rye bread'],
+  ['pork-or-salmon-with-phytate-rich-meals', 'Pork or salmon with phytate-rich meals'],
+  ['PM7-SOP-FISH-CAPSULES-1', 'Tested fish meals for DHA'],
+  ['PM3-LP-1', 'Single session of aerobic exercise'],
+  ['PM3-LP-2', 'Avoiding total sleep deprivation'],
+  ['PM1-SOP-FOLATE-STEAM-1', 'Steaming spinach or broccoli'],
+  ['PM2-SOP-MALTED-OATS-1', 'Malted and soaked oat porridge'],
+  ['PM5-SOP-PHENOLIC-OLIVE-OIL-1', 'Higher-phenolic olive oil'],
+  ['PM7-SOP-FERMENTED-FOOD-1', 'High-fermented-food pattern'],
+  ['PM1-SOP-1', 'Fat with raw vegetable meals'],
+  ['PM1-SOP-11', 'Bran-enriched pasta vs wheat bread'],
+  ['PM3-SOP-EARLY-EATING-1', 'Six-hour early eating window'],
+  ['PM3-SOP-BLUEBERRY-1', 'Whole-blueberry powder smoothies'],
+  ['PM8-SOP-2', 'Milled flaxseed'],
+  ['broccoli-vitamin-c-retention', 'Steaming broccoli for vitamin C'],
+  ['cooled-reheated-starch', 'Cooling and reheating rice or chickpea pasta'],
+  ['carbohydrate-last-type-2-diabetes', 'Carbohydrate-last meal sequence'],
+  ['PM4-LIFE-EX', 'Aerobic retraining after inactivity'],
+  ['PM8-LP-DEFERRED-1', 'Progressive exercise in type 2 diabetes'],
+  ['PM9-LP-DEFERRED-1', 'Low-volume interval cycling'],
+  ['PM2-LIFE-3', 'Brief bouts of vigorous activity'],
+  ['PM6-LP-GUIDED-BREATHING-1', 'Guided breathing after a stressor'],
+  ['PM7-LP-DEFERRED-1', 'Twelve-week aerobic conditioning'],
+  ['PM8-LL-1', 'Aerobic exercise and adiponectin'],
+]);
 const tau = 2 * Math.PI;
 const substanceRadius = 285;
 const interventionRadius = 580;
@@ -426,7 +454,7 @@ function draw(data, interventions, patterns, svg, readout, clear, selectAll, min
       add(node, 'circle', {r: 9, fill: 'transparent'});
       add(node, 'circle', {r: 4, fill: color});
       add(node, 'text', {x: 8 * sign, dy: '.34em', 'text-anchor': flip ? 'end' : 'start'},
-        item.citations?.[0] ?? item.citation.split(' · ').at(-1));
+        interventionLabels.get(item.id.split('::').at(-1)) ?? item.name);
     });
   }
 
@@ -571,12 +599,19 @@ if (typeof document !== 'undefined') {
   const view = new URLSearchParams(location.search).get('view');
   const constituentView = view === 'constituent';
   const lifestyleView = view === 'lifestyle';
+  const combinedView = view === 'combined';
   if (!constituentView) document.querySelector('#wheel').setAttribute('viewBox', '-740 -740 1480 1480');
   if (lifestyleView) {
     document.title = 'BRAIN Food Wheel · Lifestyle Levers';
     document.querySelector('h1').textContent = 'Lifestyle Levers';
     document.querySelector('#sop-view').removeAttribute('aria-current');
     document.querySelector('#lifestyle-view').setAttribute('aria-current', 'page');
+  }
+  if (combinedView) {
+    document.title = 'BRAIN Food Wheel · SOPs and Lifestyle Levers';
+    document.querySelector('h1').textContent = 'SOPs and Lifestyle Levers';
+    document.querySelector('#sop-view').removeAttribute('aria-current');
+    document.querySelector('#combined-view').setAttribute('aria-current', 'page');
   }
   if (constituentView) {
     document.title = 'BRAIN Dietary Pattern Wheel · Constituent Dietary Patterns';
@@ -594,7 +629,10 @@ if (typeof document !== 'undefined') {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
     }
     const [base, additions, viewData] = await Promise.all(responses.map(response => response.json()));
-    draw(withCanonicalLinks(base, additions), constituentView ? [] : viewData[lifestyleView ? 'lifestyle' : 'sop'], constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
+    const interventions = constituentView ? [] : combinedView
+      ? [...viewData.sop, ...viewData.lifestyle]
+      : viewData[lifestyleView ? 'lifestyle' : 'sop'];
+    draw(withCanonicalLinks(base, additions), interventions, constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
       document.querySelector('#minimum-power'), document.querySelector('#power-value'), document.querySelector('#show-documented'));
   } catch (error) {
     readout.textContent = 'Food Wheel data could not be loaded.';

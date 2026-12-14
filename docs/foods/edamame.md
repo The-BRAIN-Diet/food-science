@@ -70,6 +70,51 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2020434/
     notes: soybeans and the named soy foods
     source_reference: '#food-source-3'
+  - key: "arginine_usda_168410"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.682
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168410/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1358399."
+    evidence_material: "Edamame, frozen, unprepared"
+    preparation_state: "frozen, unprepared"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168410"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.627
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168410/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1358402."
+    evidence_material: "Edamame, frozen, unprepared"
+    preparation_state: "frozen, unprepared"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11211"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 43
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    source_note: "USDA Choline Release 2, NDB 11211, reports 43 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Edamame, frozen, unprepared"
+    preparation_state: "frozen"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Iron
     relationship: contains
@@ -108,6 +153,16 @@ substance_relationships:
     evidence_material: soybeans and the named soy foods
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2020434/
     source_reference: '#food-source-3'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11211, reports 43 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Edamame, frozen, unprepared"
+    preparation_state: "frozen"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    requires_supplementary_key: "pc_choline_moiety_usda_11211"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

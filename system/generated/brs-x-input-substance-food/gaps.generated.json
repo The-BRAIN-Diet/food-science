@@ -2,11 +2,6 @@
   "gaps": [
     {
       "kind": "no-structured-admissions",
-      "pm_id": "BRS-X(Circadian-FM1-PM1)",
-      "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
-    },
-    {
-      "kind": "no-structured-admissions",
       "pm_id": "BRS-X(Circadian-FM1-PM2)",
       "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
     },
@@ -151,6 +146,12 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
+    },
+    {
+      "kind": "mapping-gap",
+      "relationship_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "input": "Caffeine",
+      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],
@@ -158,8 +159,8 @@
     {
       "pm_id": "BRS-X(Circadian-FM1-PM1)",
       "record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx",
-      "accepted_relationships": 0,
-      "structured_atoms": 0
+      "accepted_relationships": 1,
+      "structured_atoms": 1
     },
     {
       "pm_id": "BRS-X(Circadian-FM1-PM2)",

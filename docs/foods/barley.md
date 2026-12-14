@@ -64,6 +64,34 @@ nutrition_supplementary_sources:
     source_group: >-
       Representative value for barley flour; beta-glucan content varies by
       cultivar and processing.
+  - key: "arginine_usda_170283"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.625
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170283/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1509469."
+    evidence_material: "Barley, hulled"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170283"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.527
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170283/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1509472."
+    evidence_material: "Barley, hulled"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 main_image: /img/foods/barley/barley_medium.webp
 legacy_list_image: /img/foods/barley/barley_thumb.webp
 legacy_main_image: /img/foods/barley/barley_medium.webp

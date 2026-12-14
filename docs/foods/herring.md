@@ -68,6 +68,22 @@ legacy_list_image: /img/foods/herring/herring_thumb.webp
 legacy_main_image: /img/foods/herring/herring_medium.webp
 protein_profile_note: Complete essential amino acid profile.
 nutrition_supplementary_sources:
+  - key: "creatine_hughes_atlantic_flesh"
+    label: "Creatine"
+    substance_id: "creatine"
+    range: [350,420]
+    unit: "mg"
+    basis: "per 100 g flesh"
+    source_url: "https://doi.org/10.1002/jsfa.2740111204"
+    source_note: "Hughes (1960) reported creatine 350–420 mg/100 g flesh, with creatinine reported separately."
+    evidence_material: "Raw fresh British Atlantic herring flesh (Clupea harengus)"
+    preparation_state: "raw, fresh flesh"
+    measurement_kind: "measured"
+    rank_eligible: false
+    unranked_reason: "Observed range on a flesh basis. No midpoint or single rank assigned. Pacific herring is a separate species."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
   - key: coq10_lpi_marinated_portion
     label: CoQ10
     status: Portion amount for marinated herring, not this raw panel
@@ -95,7 +111,45 @@ nutrition_supplementary_sources:
       not the raw herring composition panel and it is not ranking data.
     source_reference: '#food-source-4'
     notes: Serving exposure for marinated herring. Not this page’s composition panel and not ranking data.
+  - key: "arginine_usda_175116"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.075
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175116/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1913730."
+    evidence_material: "Fish, herring, Atlantic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_175116"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.733
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/175116/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1913733."
+    evidence_material: "Fish, herring, Atlantic, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Hughes (1960) reported creatine 350–420 mg/100 g flesh, with creatinine reported separately."
+    evidence_material: "Raw fresh British Atlantic herring flesh (Clupea harengus)"
+    preparation_state: "raw, fresh flesh"
+    source_url: "https://doi.org/10.1002/jsfa.2740111204"
+    requires_supplementary_key: "creatine_hughes_atlantic_flesh"
+    material_limitations: "Observed range on a flesh basis. No midpoint or single rank assigned. Pacific herring is a separate species."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains

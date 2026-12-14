@@ -119,3 +119,15 @@ Render documented identity links directly beneath the intervention title, using 
 The chord consumer uses the very same generated records/typed edges: PM-to-intervention, named identity, documented composition and intervention-context-to-BRS. These edges are not dietary-input admissions or therapeutic-effect assertions. Keep composition provenance and original PM/SOP identifiers. A pattern is not expanded into foods without recorded constituent evidence.
 
 Validation: `node --test scripts/intervention-food-substance.test.mjs`, existing dietary/Findings/SEC checks, `npm run presentation:check`, and representative browser inspection. Counts distinguish complete recorded food–substance pairs, partial identity-only mapping and unmapped records (including behaviour where a mapping is unnecessary). This is mapping completeness, not evidence confidence.
+
+## Dietary SOP scientific status
+
+Practical dietary relevance is required for consideration as an SOP. Keep experimental interventions without meaningful dietary applicability with their Scientific Findings, retaining the exposure, measured outcome, limitation and evidence or assessment link.
+
+- **Admitted** — the exact proposition satisfies the existing scientific admission criteria.
+- **Provisional** — evidence is promising but insufficient for full admission.
+- **Unestablished** — the practice is plausible and needs further scientific substantiation.
+
+Apply the [existing SEC methodology](sec-assessments/README.md) to each precise proposition. Keep incomplete assessments explicit. Preserve existing decisions and refer any proposed revision of a recorded admission through existing governance. Retention, formation and absorption can each be a measured outcome in their own right. Keep the scope of any downstream inference explicit.
+
+Use the [practice records](../registry/dietary-optimisation-practices.json) to connect the owning food, substance or PM and its exact evidence to related PM records. Count a shared practice once. A contextual PM reference does not create a local admission. Practical roll-ups include admitted propositions within their recorded scope.

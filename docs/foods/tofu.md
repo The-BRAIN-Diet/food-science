@@ -133,6 +133,34 @@ nutrition_supplementary_sources:
     source_url: https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Choline/Choln02.pdf
     notes: firm tofu
     source_reference: '#food-source-4'
+  - key: "arginine_usda_172475"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.369
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172475/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1698057."
+    evidence_material: "Tofu, raw, firm, prepared with calcium sulfate"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172475"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.015
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172475/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1698060."
+    evidence_material: "Tofu, raw, firm, prepared with calcium sulfate"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Tyrosine
     relationship: contains

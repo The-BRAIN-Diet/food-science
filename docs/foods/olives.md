@@ -49,6 +49,35 @@ nutrition_source:
 main_image: /img/foods/olives/olives_medium.webp
 legacy_list_image: /img/foods/olives/olives_thumb.webp
 legacy_main_image: /img/foods/olives/olives_medium.webp
+nutrition_supplementary_sources:
+  - key: "arginine_usda_169094"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.067
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169094/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1412721."
+    evidence_material: "Olives, ripe, canned (small-extra large)"
+    preparation_state: "canned"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169094"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.031
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169094/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1412724."
+    evidence_material: "Olives, ripe, canned (small-extra large)"
+    preparation_state: "canned"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

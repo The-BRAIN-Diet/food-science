@@ -76,7 +76,63 @@ substance_relationships:
     evidence_material: 'Cabbage, raw'
     source_url: 'https://fdc.nal.usda.gov/food-details/169975/nutrients'
     presence_status: presence_and_amount_supported
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11109, reports 0.3 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Cabbage, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    requires_supplementary_key: "pc_choline_moiety_usda_11109"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_169975"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.075
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169975/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1484474."
+    evidence_material: "Cabbage, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169975"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.053
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169975/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1484477."
+    evidence_material: "Cabbage, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11109"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 0.3
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=21"
+    source_note: "USDA Choline Release 2, NDB 11109, reports 0.3 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Cabbage, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 ---
 ## Overview
 

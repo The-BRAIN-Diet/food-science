@@ -121,6 +121,51 @@ nutrition_supplementary_sources:
       Present in white onion. Not conventional beta-galacto-oligosaccharides, and
       not a class-specific amount.
     source_group: Jovanovic-Malinovska et al. 2014
+  - key: "arginine_usda_170000"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.104
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170000/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1486575."
+    evidence_material: "Onions, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170000"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.021
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170000/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1486578."
+    evidence_material: "Onions, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11282"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 0.5
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    source_note: "USDA Choline Release 2, NDB 11282, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Onions, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Kaempferol
     relationship: contains
@@ -188,6 +233,16 @@ substance_relationships:
     material_limitations: >-
       Not galacto-oligosaccharides as a conventional beta-GOS preparation, and
       not the combined experimental FOS/GOS preparation.
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11282, reports 0.5 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Onions, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    requires_supplementary_key: "pc_choline_moiety_usda_11282"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

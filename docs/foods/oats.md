@@ -100,6 +100,34 @@ nutrition_supplementary_sources:
     source_group: >-
       FDC 2346 supports this source-specific measurement. See technical
       provenance for food form and measurement details.
+  - key: "arginine_usda_169705"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.192
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169705/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1463000."
+    evidence_material: "Oats (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169705"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.75
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169705/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1463003."
+    evidence_material: "Oats (Includes foods for USDA's Food Distribution Program)"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 nutrition_functional_metrics:
   - key: total_oat_phenolics_proxy
     label: Total phenolics (grain matrix)

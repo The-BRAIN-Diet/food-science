@@ -93,6 +93,35 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/168890/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_168890"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.595
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168890/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1396780."
+    evidence_material: "Wheat, hard red winter"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168890"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.586
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168890/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1396783."
+    evidence_material: "Wheat, hard red winter"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

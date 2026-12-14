@@ -171,6 +171,9 @@ nutrition_supplementary_sources:
     notes: Free ellagic acid. One commercial juice sample.
   - key: ellagitannins_commercial_juice
     label: Ellagitannins
+    measurement_kind: measured
+    rank_eligible: false
+    unranked_reason: Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.
     value: 156.17
     unit: mg
     basis: per 100 mL

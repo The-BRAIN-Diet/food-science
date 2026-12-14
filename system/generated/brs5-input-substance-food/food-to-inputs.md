@@ -12,7 +12,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Aubergine | 3 | vitamin-a; linoleic-acid; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Avocado Oil | 1 | linoleic-acid | BRS5-FM3-PM7 |  |
 | Avocado | 3 | vitamin-a; magnesium; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Bananas | 5 | resistant-starch; glucose; vitamin-a; linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM2-PM5; BRS5-FM3-PM7 | BRS5(KC1) |
+| Bananas | 4 | resistant-starch; glucose; vitamin-a; linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM2-PM5; BRS5-FM3-PM7 | BRS5(KC1) |
 | Barley | 3 | magnesium; vitamin-a; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Beef | 4 | zinc; glutamine; glutamate; magnesium; linoleic-acid; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Beetroot | 3 | magnesium; vitamin-a; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
@@ -67,7 +67,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Garlic | 2 | magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Ghee | 3 | vitamin-a; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Ginger | 2 | zinc; linoleic-acid; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Grapes | 4 | glucose; vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Grapes | 3 | glucose; vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Grass-Fed Butter | 1 | vitamin-a | BRS5-FM1-PM1 |  |
 | Greek Yogurt | 3 | magnesium; zinc; vitamin-a; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Green Tea | 1 | zinc; magnesium | BRS5-FM1-PM1 |  |
@@ -116,7 +116,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Quinoa | 3 | magnesium; zinc; vitamin-a; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Radicchio | 3 | linoleic-acid; zinc; magnesium; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Raspberries | 3 | linoleic-acid; zinc; vitamin-a; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Rice | 2 | magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Rice | 3 | magnesium; resistant-starch; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM2-PM5; BRS5-FM3-PM7 | BRS5(KC1) |
 | Romaine Lettuce | 3 | vitamin-a; linoleic-acid; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Rosemary | 3 | linoleic-acid; zinc; magnesium; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Saffron | 1 | magnesium; zinc | BRS5-FM1-PM1 |  |

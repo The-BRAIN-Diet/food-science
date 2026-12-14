@@ -132,6 +132,35 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170162/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+nutrition_supplementary_sources:
+  - key: "arginine_usda_170162"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 2.123
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170162/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1499780."
+    evidence_material: "Nuts, cashew nuts, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_170162"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.079
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/170162/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1499783."
+    evidence_material: "Nuts, cashew nuts, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 ---
 ## Overview
 

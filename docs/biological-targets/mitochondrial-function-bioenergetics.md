@@ -774,17 +774,21 @@ Maintains mitochondrial capacity expansion and adaptation through biogenesis and
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS4 maintain the adaptive bioenergetic reserve that enables BRS1 to sustain neurotransmitter regulation under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these bioenergetic capacities, BRS4 reduces the likelihood that energetic limitation becomes the principal rate-limiting constraint on neurotransmitter regulation within BRS1 as allostatic load accumulates. BRS4 is not itself a neurotransmitter system. Instead, it functions as an upstream enabling system that preserves the bioenergetic conditions required for resilient neurotransmitter regulation. Maintaining BRS4 therefore complements neurotransmitter precursor and cofactor biology by preserving adaptive bioenergetic capacity rather than substituting for neurotransmitter regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS4 maintain energetic reserve, metabolic flexibility, oxidative resilience and adaptive mitochondrial capacity required to sustain neurotransmission during prolonged cognitive, metabolic and physiological demand. Rather than acting through a single pathway, these integrated capacities collectively preserve neuronal energy availability and reduce the likelihood that sustained physiological demand degrades neurotransmitter regulation within BRS1.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#harris_synaptic_energy_2012">Harris et al., 2012</a> — Demonstrated that synaptic signalling accounts for the largest proportion of neuronal energy expenditure and that sustained neurotransmission depends upon adequate mitochondrial ATP supply during increasing energetic demand.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_synapses_2015">Picard, 2015</a> — Reframed mitochondria as dynamic signalling and energetic organelles that coordinate cellular energetics with neuronal activity, supporting the interpretation of BRS4 as an upstream enabling system preserving BRS1 adaptive performance.</p></li>
-</ul>
+<p>ATP production meets the immediate energy cost of synaptic signalling. Energetic reserve and fuel flexibility help maintain supply as cognitive and physiological demand changes, while redox protection and mitochondrial adaptation help preserve that capacity over time. Together, these functions support sustained neurotransmission.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS1</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td>Mitochondrial ATP supply for synaptic signalling</td><td>Enables the energy cost of neurotransmission</td><td>Direct</td><td><a href="/docs/papers/BRAIN-Diet-References#harris_synaptic_energy_2012">Harris et al., 2012</a> — Reviews synaptic energy use and supply, showing that signalling accounts for a large share of neuronal ATP demand.</td></tr>
+<tr><td>Mitochondrial signalling and redox coupling</td><td>Shapes the intracellular environment of synapses</td><td>Conditional</td><td><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_synapses_2015">Picard, 2015</a> — Reviews mitochondria as signalling and energetic organelles coordinating cellular energetics with neuronal activity.</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is a resource constraint rather than a transmitter-synthesis pathway. BRS4 does not specify which neurotransmitter is released; it sets whether signalling can be energetically sustained. Chronic stress and glucose dysregulation may reach BRS4 through <a href="/docs/biological-targets/metabolic-neuroendocrine-stress">BRS6</a> (<a href="/docs/biological-targets/dependencies/brs6-to-brs4">BRS6 → BRS4</a>), so some BRS1 energetic strain is mediated rather than native to BRS4 alone.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>Synaptic energy dependence is established neurophysiology. Treating BRS4 as an upstream constraint on BRS1 is a framework interpretation. The relationship does not establish that raising mitochondrial nutrients improves neurotransmitter function or ADHD outcomes.</p>
 
 
 </div>
@@ -804,17 +808,21 @@ Maintains mitochondrial capacity expansion and adaptation through biogenesis and
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS5 maintain adaptive microbial metabolite signalling capacity that enables BRS4 to sustain bioenergetic reserve under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these gut-derived metabolic signalling capacities, BRS5 functions as an upstream enabling system, reducing the likelihood that impaired microbial metabolite availability progressively constrains mitochondrial bioenergetic capacity within BRS4 as systemic metabolic load accumulates. Maintaining BRS5 therefore complements substrate and cofactor biology within BRS4 by preserving gut-derived energetic support rather than substituting for mitochondrial regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS5 maintain fermentable-fibre-driven microbial ecology, short-chain fatty acid signalling and gut-derived metabolic inputs required to support cellular energy handling during prolonged physiological demand. Rather than acting through a single metabolite, these integrated capacities collectively influence how peripheral metabolic signals shape bioenergetic reserve within BRS4.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard et al., 2014</a> — Linked mitochondrial energy metabolism, glucose handling and stress-related pathophysiology — supporting the framework interpretation that metabolic and neuroendocrine load shapes bioenergetic capacity within BRS4.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Synthesised microbial metabolite signalling intersecting metabolic and neuroendocrine adaptive regulation — supporting the interpretation of BRS5 as an upstream enabler of BRS4 bioenergetic performance.</p></li>
-</ul>
+<p>Fermentable substrates support microbial communities that produce short-chain fatty acids. These products can act as fuels or signals, depending on tissue exposure and utilisation. Their contribution to mitochondrial reserve is a conditional connection.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS4</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td><a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling">SCFA production and signalling</a></td><td>Potential fuel and signalling input to cellular energy metabolism</td><td>Conditional</td><td><a href="/docs/papers/BRAIN-Diet-References#jaggar_sex_microbiota_gut_brain_axis_2020">Jaggar et al., 2020</a> — Reviews microbial metabolite signalling in gut–brain biology; it does not demonstrate that those metabolites restore mitochondrial reserve.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Do not treat Picard’s mitochondrial allostatic-load account as BRS5 evidence. That work concerns glucocorticoid and glucose load from BRS6. A genuine BRS5 → BRS4 claim requires metabolite-to-mitochondria evidence, not stress-to-mitochondria evidence reused from another dependency.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p><strong>Flagged for review.</strong> The previous citation set did not establish this named dependency: Picard et al. 2014 supports BRS6 → BRS4; Jaggar et al. 2020 is a gut–brain review, not a mitochondrial bioenergetics trial. The page is retained as a conditional SCFA/metabolite hypothesis until stronger human or mechanistic sources are attached. It should not be read as an evidenced energetic treatment pathway.</p>
+<p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard et al. (2014)</a> concerns the separate BRS6 → BRS4 stress pathway.</p>
 
 
 </div>
@@ -834,17 +842,21 @@ Maintains mitochondrial capacity expansion and adaptation through biogenesis and
 </a>
 </div>
 <div class="brs-fm-hub-panel" hidden>
-<h4 class="brs-hub-integration-section-title">Biological Contribution</h4>
-<p>Collectively, the Functional Mechanisms within BRS6 maintain adaptive neuroendocrine and glycaemic stability that enables BRS4 to sustain mitochondrial bioenergetic capacity under prolonged physiological demand.</p>
-<h4 class="brs-hub-integration-section-title">Systems Significance</h4>
-<p>By preserving these stress–metabolic regulatory capacities, BRS6 functions as the principal gateway through which neuroendocrine and metabolic resources are allocated across the integrated Biological Regulatory System network. This reduces the likelihood that chronic stress-mediated metabolic dysregulation progressively compromises mitochondrial function within BRS4 as allostatic load accumulates. Maintaining BRS6 therefore complements substrate and cofactor biology within BRS4 by preserving systemic energetic stability rather than substituting for mitochondrial regulation itself.</p>
 <h4 class="brs-hub-integration-section-title">Integrated Regulatory Capacity</h4>
-<p>Together, the Functional Mechanisms within BRS6 maintain glycaemic–insulin stability, HPA-axis rhythm and stress–metabolic load allocation required to sustain mitochondrial energetic recovery during prolonged physiological demand. Rather than acting through glucocorticoids alone, these integrated capacities collectively coordinate how whole-body stress biology shapes bioenergetic reserve and recovery within BRS4.</p>
-<h4 class="brs-hub-integration-section-title">Supporting Evidence</h4>
-<ul class="brs-hub-integration-evidence-list">
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard et al., 2014</a> — Proposed mitochondrial allostatic load as the subcellular mechanism through which glucocorticoids, glucose imbalance and chronic stress damage bioenergetic capacity — supporting the BRS6 ↔ BRS4 adaptive bridge within the framework.</p></li>
-<li class="brs-hub-integration-evidence-item"><p><a href="/docs/papers/BRAIN-Diet-References#mcewen_stress_mediators_2006">McEwen, 2006</a> — Established allostasis and allostatic load as frameworks for cumulative biological wear under stress-mediated metabolic allocation — supporting the interpretation that BRS6 coordinates systemic load that constrains BRS4 recovery capacity.</p></li>
-</ul>
+<p>Glucose and insulin regulation influence fuel delivery, while cortisol timing and stress-responsive allocation shape when that fuel is mobilised. Their coordination helps match energy supply to demand and supports mitochondrial reserve and recovery.</p>
+<h4 class="brs-hub-integration-section-title">Principal Routes and Evidence</h4>
+<div class="markdown-table-scroll">
+<table>
+<thead><tr><th scope="col">Route</th><th scope="col">Contribution to BRS4</th><th scope="col">Relationship</th><th scope="col">Supporting evidence</th></tr></thead>
+<tbody>
+<tr><td>Glucocorticoid signalling</td><td>Can induce mitochondrial allostatic load</td><td>Direct</td><td><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard, Juster and McEwen, 2014</a> — Proposes mitochondrial allostatic load as a route by which glucocorticoids, glucose imbalance and chronic stress damage bioenergetic capacity. <a href="/docs/papers/BRAIN-Diet-References#mcewen_stress_mediators_2006">McEwen, 2006</a> — Reviews protective and damaging effects of stress mediators, including metabolic allocation under sustained demand.</td></tr>
+<tr><td>Glucose / insulin instability</td><td>Alters mitochondrial fuel supply and glucotoxicity risk</td><td>Direct</td><td><a href="/docs/papers/BRAIN-Diet-References#picard_mitochondrial_allostatic_load_2014">Picard, Juster and McEwen, 2014</a> — Proposes mitochondrial allostatic load as a route by which glucocorticoids, glucose imbalance and chronic stress damage bioenergetic capacity.</td></tr>
+</tbody>
+</table>
+</div>
+<p>This is a primary stress-to-energy bridge. Downstream inflammatory and transmitter effects may continue as <code>BRS6 → BRS4 → BRS3 → BRS1</code> (see <a href="/docs/biological-targets/dependencies/brs6-to-brs1#cascade-6">BRS6 → BRS1</a>). Gut metabolites are not part of this page.</p>
+<h4 class="brs-hub-integration-section-title">Evidence Boundaries</h4>
+<p>Mitochondrial allostatic load is a reviewed mechanistic model, not a demonstrated ADHD pathway. The dependency does not establish that changing cortisol or meal pattern restores mitochondrial function or clinical outcomes.</p>
 
 
 </div>

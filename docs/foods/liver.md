@@ -88,7 +88,12 @@ nutrition_supplementary_sources:
     label: Creatine
     value: 30
     unit: mg
-    basis: per 100 g
+    basis: per 100 g edible portion
+    substance_id: creatine
+    evidence_material: Uncooked ox liver
+    preparation_state: raw
+    rank_eligible: true
+    comparison_group: harris-1997-uncooked-ox-offal
     measurement_kind: converted from measurement
     source_note: Harris et al. (1997) reported 2.3 mmol/kg creatine, equivalent to about 30 mg per 100 g.
     public_note: Uncooked ox liver. Harris et al. (1997) reported 2.3 mmol/kg creatine, equivalent to about 30 mg per 100 g.
@@ -100,6 +105,51 @@ nutrition_supplementary_sources:
     source_url: https://pubmed.ncbi.nlm.nih.gov/9160426/
     notes: Uncooked ox liver. Sample-specific value.
     source_reference: '#food-source-16'
+  - key: "arginine_usda_169451"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.241
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169451/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1443246."
+    evidence_material: "Beef, variety meats and by-products, liver, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169451"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.905
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169451/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1443249."
+    evidence_material: "Beef, variety meats and by-products, liver, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_13325"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 170
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=26"
+    source_note: "USDA Choline Release 2, NDB 13325, reports 170 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A)."
+    evidence_material: "Beef, variety meats and by-products, liver, raw"
+    preparation_state: "raw"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Tyrosine
     substance_id: tyrosine
@@ -215,6 +265,16 @@ substance_relationships:
     evidence_material: Uncooked ox liver
     source_url: https://pubmed.ncbi.nlm.nih.gov/9160426/
     source_reference: '#food-source-16'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 13325, reports 170 mg of choline moiety in phosphatidylcholine per 100 g food (N = 4, confidence code A)."
+    evidence_material: "Beef, variety meats and by-products, liver, raw"
+    preparation_state: "raw"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=26"
+    requires_supplementary_key: "pc_choline_moiety_usda_13325"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

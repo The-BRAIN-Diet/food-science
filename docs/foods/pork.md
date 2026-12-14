@@ -54,6 +54,16 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 substance_relationships:
+  - substance: "Creatine"
+    substance_id: "creatine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Mora et al. (2008), Table 1, reproduced in the author’s thesis, printed page 127: 351.82 ± 16.90 mg/100 g muscle (mean ± SD, four muscles), HILIC."
+    evidence_material: "Raw pork longissimus dorsi muscle"
+    preparation_state: "raw, uncooked muscle"
+    source_url: "https://riunet.upv.es/server/api/core/bitstreams/1048f763-cc8f-4a2f-93b3-8a094f2ae3d4/content"
+    requires_supplementary_key: "creatine_mora_longissimus"
+    material_limitations: "Defined pork muscle; the primary whole-loin panel includes separable fat. The assay differs from the chicken and ox-offal records."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -109,10 +119,36 @@ substance_relationships:
     evidence_material: the named meat or fish tissue
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
     source_reference: '#food-source-3'
+  - substance: "L-Carnitine"
+    substance_id: "l-carnitine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 12.76 ± 1.09 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground pork"
+    preparation_state: "as purchased"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    requires_supplementary_key: "l_carnitine_furusho_2026"
+    material_limitations: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 main_image: /img/foods/pork/pork_medium.webp
 legacy_list_image: /img/foods/pork/pork_thumb.webp
 legacy_main_image: /img/foods/pork/pork_medium.webp
 nutrition_supplementary_sources:
+  - key: "creatine_mora_longissimus"
+    label: "Creatine"
+    substance_id: "creatine"
+    value: 351.82
+    unit: "mg"
+    basis: "per 100 g muscle"
+    source_url: "https://riunet.upv.es/server/api/core/bitstreams/1048f763-cc8f-4a2f-93b3-8a094f2ae3d4/content"
+    source_note: "Mora et al. (2008), Table 1, reproduced in the author’s thesis, printed page 127: 351.82 ± 16.90 mg/100 g muscle (mean ± SD, four muscles), HILIC."
+    evidence_material: "Raw pork longissimus dorsi muscle"
+    preparation_state: "raw, uncooked muscle"
+    measurement_kind: "measured"
+    rank_eligible: false
+    unranked_reason: "Defined pork muscle; the primary whole-loin panel includes separable fat. The assay differs from the chicken and ox-offal records."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
   - key: creatine_qual
     label: Creatine
     status: Present — quantity not established
@@ -131,6 +167,51 @@ nutrition_supplementary_sources:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
     notes: the named meat or fish tissue
     source_reference: '#food-source-3'
+  - key: "arginine_usda_167818"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.245
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/167818/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1307037."
+    evidence_material: "Pork, fresh, loin, whole, separable lean and fat, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_167818"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.815
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/167818/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1307040."
+    evidence_material: "Pork, fresh, loin, whole, separable lean and fat, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "l_carnitine_furusho_2026"
+    label: "L-Carnitine"
+    substance_id: "l-carnitine"
+    value: 12.76
+    unit: "mg"
+    basis: "per 100 g food"
+    source_url: "https://www.jstage.jst.go.jp/article/massspectrometry/15/1/15_A0191/_html/-char/en"
+    source_note: "Furusho et al. (2026), Table 3. Chiral LC–MS/MS measured free L-carnitine; mean ± SE 12.76 ± 1.09 mg per 100 g (n = 3)."
+    evidence_material: "Japanese grocery-store ground pork"
+    preparation_state: "as purchased"
+    rank_eligible: false
+    measurement_kind: measured
+    unranked_reason: Study sample differs from the canonical cut or formulation.
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
 ---
 ## Overview

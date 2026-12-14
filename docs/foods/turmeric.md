@@ -81,6 +81,51 @@ nutrition_supplementary_sources:
     unit: mg
     quantity_citation_pending: true
     source_reference: '#food-source-3'
+  - key: "arginine_usda_172231"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.54
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172231/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1678835."
+    evidence_material: "Spices, turmeric, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172231"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.28
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172231/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1678838."
+    evidence_material: "Spices, turmeric, ground"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_02043"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 22
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    source_note: "USDA Choline Release 2, NDB 02043, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, turmeric, ground"
+    preparation_state: "ground"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/turmeric/turmeric_medium.webp
 legacy_list_image: /img/foods/turmeric/turmeric_thumb.webp
@@ -99,6 +144,16 @@ substance_relationships:
     evidence_material: ground Curcuma longa rhizome
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7238329/
     source_reference: '#food-source-3'
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 02043, reports 22 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, turmeric, ground"
+    preparation_state: "ground"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    requires_supplementary_key: "pc_choline_moiety_usda_02043"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 nutrition_value_reviews:
   - title: 'Curcumin amount: citation attachment pending'

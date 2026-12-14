@@ -46,6 +46,63 @@ complementary_pairings: Grains and legumes for balanced essential amino acid pro
 main_image: /img/foods/oregano/oregano_medium.webp
 legacy_list_image: /img/foods/oregano/oregano_thumb.webp
 legacy_main_image: /img/foods/oregano/oregano_medium.webp
+nutrition_supplementary_sources:
+  - key: "arginine_usda_171328"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.449
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171328/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1601189."
+    evidence_material: "Spices, oregano, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_171328"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.314
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/171328/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1601162."
+    evidence_material: "Spices, oregano, dried"
+    preparation_state: "dried"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_02027"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 2.1
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    source_note: "USDA Choline Release 2, NDB 02027, reports 2.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, oregano, dried"
+    preparation_state: "dried"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+substance_relationships:
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 02027, reports 2.1 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Spices, oregano, dried"
+    preparation_state: "dried"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
+    requires_supplementary_key: "pc_choline_moiety_usda_02027"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 ---
 ## Overview
 

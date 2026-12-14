@@ -1,5 +1,13 @@
 [
   {
+    "relationship_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+    "source_record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx#dietary_input_traceability/PM1-DIT-1",
+    "input": "Caffeine",
+    "dietary_input": true,
+    "note": "Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established.",
+    "flags": []
+  },
+  {
     "relationship_id": "BRS-X(Circadian-FM1-PM3)::PM3-DIT-1",
     "source_record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability.mdx#dietary_input_traceability/PM3-DIT-1",
     "input": "Tryptophan",

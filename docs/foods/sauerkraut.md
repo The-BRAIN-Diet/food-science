@@ -77,6 +77,34 @@ nutrition_supplementary_sources:
       fermentation.
     notes: fermented cabbage
     source_reference: '#food-source-3'
+  - key: "arginine_usda_169279"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.053
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169279/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1429582."
+    evidence_material: "Sauerkraut, canned, solids and liquids"
+    preparation_state: "canned"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169279"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.037
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169279/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1429585."
+    evidence_material: "Sauerkraut, canned, solids and liquids"
+    preparation_state: "canned"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Vitamin K2
     relationship: contains

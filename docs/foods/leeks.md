@@ -69,6 +69,34 @@ nutrition_supplementary_sources:
     source_group: >-
       Dabeek and Marra 2019 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: "arginine_usda_169246"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.078
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169246/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1426885."
+    evidence_material: "Leeks, (bulb and lower leaf-portion), raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169246"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.092
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169246/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1426888."
+    evidence_material: "Leeks, (bulb and lower leaf-portion), raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Kaempferol
     relationship: contains

@@ -84,6 +84,34 @@ nutrition_supplementary_sources:
     source_group: >-
       FDC 1724 supports this source-specific measurement. See technical
       provenance for food form and measurement details.
+  - key: "arginine_usda_172420"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 1.903
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172420/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1693760."
+    evidence_material: "Lentils, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_172420"
+    label: "Serine"
+    substance_id: "serine"
+    value: 1.136
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/172420/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1693763."
+    evidence_material: "Lentils, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_relationships:
   - substance: Cysteine
     relationship: contains

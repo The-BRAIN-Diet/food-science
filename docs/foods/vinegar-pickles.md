@@ -71,6 +71,51 @@ nutrition_supplementary_sources:
       https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525825-vinegar-definitions-adulteration-vinegar-eels
     evidence_status: supported
     presence_status: presence_supported_amount_unavailable
+  - key: "arginine_usda_168558"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.04
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168558/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1369899."
+    evidence_material: "Pickles, cucumber, dill or kosher dill"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_168558"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.018
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/168558/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1369902."
+    evidence_material: "Pickles, cucumber, dill or kosher dill"
+    preparation_state: "as described by USDA"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "pc_choline_moiety_usda_11937"
+    label: "Phosphatidylcholine (choline moiety)"
+    substance_id: "phosphatidylcholine"
+    value: 1.2
+    unit: "mg"
+    basis: "per 100 g food (choline moiety)"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    source_note: "USDA Choline Release 2, NDB 11937, reports 1.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Pickles, cucumber, dill or kosher dill"
+    preparation_state: "as described by USDA"
+    rank_eligible: false
+    measurement_kind: "measured"
+    unranked_reason: "Choline-moiety basis differs from intact phosphatidylcholine mass."
+    public_display: "table"
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
   - substance: Sodium
     relationship: contains
@@ -97,6 +142,16 @@ substance_relationships:
     source_url: >-
       https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525825-vinegar-definitions-adulteration-vinegar-eels
     presence_status: presence_supported_amount_unavailable
+  - substance: "Phosphatidylcholine"
+    substance_id: "phosphatidylcholine"
+    relationship: "contains"
+    evidence_status: "supported"
+    evidence_source: "USDA Choline Release 2, NDB 11937, reports 1.2 mg of choline moiety in phosphatidylcholine per 100 g food (N = 1, confidence code B)."
+    evidence_material: "Pickles, cucumber, dill or kosher dill"
+    preparation_state: "as described by USDA"
+    source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=22"
+    requires_supplementary_key: "pc_choline_moiety_usda_11937"
+    material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
 ## Overview

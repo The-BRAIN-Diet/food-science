@@ -78,6 +78,11 @@ nutrition_supplementary_sources:
     source_reference: '#food-source-4'
   - key: chlorogenic_acid_qual
     label: Chlorogenic Acid
+    substance_id: chlorogenic-acid
+    evidence_material: 'fresh pulp of white Cloud Nine and purple Lucia aubergines'
+    preparation_state: raw
+    source_url: 'https://doi.org/10.1016/j.lwt.2015.06.061'
+    citation_keys: [zaro_eggplant_cga_cooking_2015]
     status: Present — quantity not established
     amount_display: Present — quantity not established
     public_display: table
@@ -87,16 +92,56 @@ nutrition_supplementary_sources:
       typically 80–95% of hydroxycinnamic acids in eggplant flesh. USDA SR
       Legacy (Eggplant, raw; FDC 169228) does not quantify chlorogenic acid.
       Cultivar and cooking ranges are too wide for a single per-100 g USDA-style
-      number. This row records presence, not a Substances card.
+      number. This row records presence in the documented materials.
     public_note: >-
       Plazas et al. 2013 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
     source_group: >-
       Plazas et al. 2013 supports this qualitative constituent record. See
       technical provenance for food form and measurement details.
+  - key: "arginine_usda_169228"
+    label: "Arginine"
+    substance_id: "arginine"
+    value: 0.057
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169228/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425454."
+    evidence_material: "Eggplant, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
+  - key: "serine_usda_169228"
+    label: "Serine"
+    substance_id: "serine"
+    value: 0.042
+    unit: "g"
+    basis: "per 100 g edible portion"
+    source_url: "https://fdc.nal.usda.gov/food-details/169228/nutrients"
+    source_note: "USDA SR Legacy food-nutrient row 1425457."
+    evidence_material: "Eggplant, raw"
+    preparation_state: "raw"
+    comparison_group: "edible::source-specific"
+    rank_eligible: true
+    public_display: "table"
+    evidence_status: "supported"
 substance_card_captions:
   Delphinidin: Parent aglycone; present principally as glycosides including nasunin.
 substance_relationships:
+  - substance: Chlorogenic Acid
+    substance_id: chlorogenic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: product_or_preparation_dependent
+    evidence_source: 'Zaro et al. (2015)'
+    evidence_material: 'fresh pulp of white Cloud Nine and purple Lucia aubergines'
+    preparation_state: raw
+    source_url: 'https://doi.org/10.1016/j.lwt.2015.06.061'
+    citation_keys:
+      - zaro_eggplant_cga_cooking_2015
+    description: 'HPLC identified 5-CQA in both cultivars. Cultivar and preparation influence measured content.'
   - substance: Delphinidin
     relationship: contains
     description: Delphinidin glycosides occur mainly in purple or black aubergine skin.
