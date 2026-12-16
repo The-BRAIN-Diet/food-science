@@ -1,5 +1,6 @@
 ---
 id: salmon
+food_page_layout: integrated
 title: Salmon
 sidebar_label: Salmon
 description: Oily fish rich in EPA/DHA, protein, and B vitamins
@@ -76,6 +77,90 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 nutrition_supplementary_sources:
+  - key: epa_cooked_usda_175168
+    label: "EPA (cooked salmon)"
+    substance_id: epa-eicosapentaenoic-acid
+    value: 690
+    unit: mg
+    basis: per 100 g edible portion
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 175168
+      food_name: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1918229."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record."
+  - key: dha_cooked_usda_175168
+    label: "DHA (cooked salmon)"
+    substance_id: dha-docosahexaenoic-acid
+    value: 1457
+    unit: mg
+    basis: per 100 g edible portion
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 175168
+      food_name: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1918227."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record."
+  - key: vitamin_b12_cooked_usda_175168
+    label: "Vitamin B12 (cooked salmon)"
+    substance_id: vitamin-b12
+    value: 2.8
+    unit: µg
+    basis: per 100 g edible portion
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 175168
+      food_name: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1918244."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record."
+  - key: selenium_cooked_usda_175168
+    label: "Selenium (cooked salmon)"
+    substance_id: selenium
+    value: 41.4
+    unit: µg
+    basis: per 100 g edible portion
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 175168
+      food_name: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1918252."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record."
   - key: astaxanthin_mg
     label: Astaxanthin
     notes: >-
@@ -179,6 +264,50 @@ main_image: /img/foods/salmon/salmon_medium.webp
 legacy_list_image: /img/foods/salmon/salmon_thumb.webp
 legacy_main_image: /img/foods/salmon/salmon_medium.webp
 substance_relationships:
+  - substance: EPA
+    substance_id: epa-eicosapentaenoic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA SR Legacy April 2018
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    description: "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+  - substance: DHA
+    substance_id: dha-docosahexaenoic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA SR Legacy April 2018
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    description: "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+  - substance: Vitamin B12
+    substance_id: vitamin-b12
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA SR Legacy April 2018
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    description: "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+  - substance: Selenium
+    substance_id: selenium
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA SR Legacy April 2018
+    evidence_material: "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/175168/nutrients
+    source_reference: "#food-source-6"
+    description: "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -377,59 +506,108 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+import NutritionTable from '@site/src/components/NutritionTable';
+import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 
-Salmon is an oily fish providing long-chain omega-3 fatty acids **EPA** and **DHA**, **vitamin B12**, **selenium**, the carotenoid **astaxanthin**, and high-quality protein. These intrinsic compounds support membrane phospholipid structure, mitochondrial function, and antioxidant capacity in neural and vascular tissues [1,2]. Regular inclusion of salmon and other oily fish helps reach evidence-based omega-3 intakes that are associated with cardiometabolic and cognitive benefits in many populations
+<span id="overview" />
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
+
+DHA is part of the membranes that surround nerve cells. EPA is one of the fats the body can use to make signals involved in winding down inflammation. The Biological Contributions section links these roles to the underlying mechanisms.
+
+</FoodOverview>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portion.** A 110 g portion weighed raw provides about 2.2 g of EPA and DHA combined in the USDA reference for farmed Atlantic salmon. Amounts vary with species and production [[4]](#food-source-4).
+- **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
+- **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+
+<span id="key-nutritional-highlights" />
+
+## Other Nutritional Highlights
+
+- **Astaxanthin** is a carotenoid pigment that contributes to salmon’s orange-pink colour. In farmed salmon, the amount can vary with feed [[3]](#food-source-3).
 
 ## Food Context
 
-### Sourcing
-
-Both wild-caught and responsibly farm-raised salmon can be good options. Where possible, choose salmon that is sustainably sourced and labelled as free from routine antibiotics and unnecessary additives, whether wild or farmed.
-
-Please be sure to research your supermarket and their suppliers — many are moving towards more sustainable, ethical sourcing (e.g. [M&S Aquaculture and Fisheries](https://corporate.marksandspencer.com/sustainability/our-products/aquaculture-and-fisheries)). For a balanced overview of wild versus farmed salmon, see resources such as the summary from [North Coast Seafoods](https://www.northcoastseafoods.com/blogs/know-seafood/farm-raised-vs-wild-caught-salmon).
-
-The U.S. Food and Drug Administration (FDA) and Environmental Protection Agency (EPA) jointly publish [guidance on fish mercury levels](https://www.fda.gov/food/environmental-contaminants-food/technical-information-development-fdaepa-advice-about-eating-fish-those-who-might-become-or-are). They categorize fish into "Best Choices", "Good Choices", and "Choices to Avoid" based on average mercury concentrations and safe weekly intake levels. Salmon is repeatedly in the "Best Choices" category because it consistently has low mercury relative to the reference dose used to set safety advice (≤0.15 µg/g).
-
 ### Preparation
 
-- Best prepared with gentle cooking to preserve omega-3s and prevent oxidation
-- Avoid high-heat cooking that creates advanced glycation end products (AGEs)
+- Bake gently or poach for a moist texture and to avoid heavy browning or charring.
 
-### Essential Amino Acid Profile
+### Synergies
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodAminoAcidProfile details={frontMatter}>
+
+- **Protein.** Salmon supplies all nine indispensable amino acids [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+
+### Sourcing
+
+- Both wild and farmed salmon are options. Look for the species and origin on the label when comparing products.
 
 ## Recipes
 
 <FoodRecipes tag="Salmon" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={[
+    'BRS1-FM3-PM7::PM7-DIT-1',
+    'BRS3-FM3-PM8::PM8-DIT-1',
+    'BRS1-FM1-PM1::PM1-DIT-1',
+    'BRS2-FM1-PM1::PM1-DIT-4',
+    'BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM',
+    'BRS4-FM1-PM3::PM3-DIT-RECOVERY-METHIONINE',
+  ]}
+  publicContributions={{
+    'BRS1-FM3-PM7::PM7-DIT-1': 'DHA is an omega-3 fat that forms part of nerve-cell membranes, where many of the proteins that help cells send and receive signals sit.',
+    'BRS3-FM3-PM8::PM8-DIT-1': 'The body can use EPA to make signals involved in winding down inflammation.',
+    'BRS1-FM1-PM1::PM1-DIT-1': 'Salmon provides all nine amino acids the body must get from food. Cells use them to make and renew proteins.',
+    'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to recycle homocysteine into methionine, helping cells carry out methylation.',
+    'BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM': 'Selenium helps an antioxidant enzyme protect the fats in cell membranes from oxidative damage.',
+    'BRS4-FM1-PM3::PM3-DIT-RECOVERY-METHIONINE': 'Methionine helps the body make creatine, which helps cells meet brief increases in energy demand.',
+  }}
+/>
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Regular inclusion of salmon and other oily fish helps reach evidence-based omega-3 intakes that are associated with cardiometabolic and cognitive benefits in many populations. McNamara & Carlson 2006. [Omega-3 fatty acids and neuropsychiatric function](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+<span id="food-source-1" />
 
-[2] DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial. Stonehouse et al. 2013. [DHA supplementation and cognitive outcomes in adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
+[1] McNamara & Carlson (2006). [Omega-3 fatty acids and neuropsychiatric function](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Background review of long-chain omega-3 fats and nervous system function.
+
+<span id="food-source-2" />
+
+[2] Stonehouse et al. (2013). [DHA supplementation and cognitive outcomes in adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013). Tested supplemental DHA in healthy young adults, with improvements in some memory and reaction-time measures.
 
 <span id="food-source-3" />
 
-[3] [Salmon fillet nutritional composition feeding study (2025)](/docs/papers/BRAIN-Diet-References#food_composition_5cdbf4d42fc5)
+[3] Ytrestøyl et al. (2025). [Feed composition and astaxanthin in Atlantic salmon](/docs/papers/BRAIN-Diet-References#food_composition_5cdbf4d42fc5). Examined how farmed salmon feed affected pigment retention in the flesh.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/175167/nutrients)
+[4] USDA (2018). [Raw farmed Atlantic salmon, FDC 175167](/docs/papers/BRAIN-Diet-References#usda_atlantic_farmed_salmon_raw_175167). SR Legacy composition for the raw edible portion.
+
+<span id="food-source-5" />
+
+[5] US FDA and EPA (2021). [Advice about eating fish](/docs/papers/BRAIN-Diet-References#fda_epa_advice_eating_fish_2021). Species-specific mercury guidance for pregnancy, breastfeeding and children.
+
+<span id="food-source-6" />
+
+[6] USDA (2018). [Cooked farmed Atlantic salmon, FDC 175168](/docs/papers/BRAIN-Diet-References#usda_atlantic_farmed_salmon_cooked_175168). SR Legacy composition for the edible portion cooked by dry heat.

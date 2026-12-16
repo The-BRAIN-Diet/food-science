@@ -1,4 +1,5 @@
 .food-layout-food-hero {
+  container: food-hero / inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
   column-gap: clamp(1rem, 3vw, 2rem);
@@ -31,6 +32,22 @@
   height: auto;
   border-radius: .75rem;
 }
+.food-layout-food-hero[data-square-photo] .food-page-hero {
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+.food-layout-food-hero[data-landscape-photo] {
+  grid-template-columns: minmax(0, 1fr);
+}
+.food-layout-food-hero[data-landscape-photo] .food-page-hero-wrap {
+  grid-column: 1;
+  grid-row: auto;
+  margin-bottom: var(--ifm-paragraph-margin-bottom);
+}
+.food-layout-food-hero[data-landscape-photo] .food-page-hero {
+  max-width: min(100%, var(--food-page-hero-max-width));
+  margin-inline: auto;
+}
 .food-layout-practical {
   background: var(--ifm-background-surface-color);
   padding: .8rem 1rem;
@@ -38,7 +55,8 @@
   margin-bottom: 1.25rem;
 }
 .food-layout-practical h2 {font-size: 1.15rem; margin: 0 0 .4rem; scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem)}
-.food-layout-practical p {margin: 0}
+.food-layout-practical p, .food-layout-practical ul {margin: 0}
+.food-layout-practical li + li {margin-top: .35rem}
 .food-layout-science-group {margin-bottom: .85rem}
 .food-layout-science-header {
   padding: .42rem .65rem;
@@ -71,10 +89,12 @@
 .food-layout-science-detail[hidden] {display: none}
 .food-layout-science-detail dt {font-weight: 700; margin-top: .5rem}
 .food-layout-science-detail dd {margin: 0 0 .35rem}
-@media (max-width: 996px) {
-  .food-layout-food-hero {grid-template-columns: minmax(0, 1fr)}
-  .food-layout-food-hero .food-page-hero-wrap {grid-column: 1; grid-row: auto; margin-bottom: var(--ifm-paragraph-margin-bottom)}
-  .food-layout-food-hero .food-page-hero {width: min(100%, 16rem); margin-inline: auto}
+@container food-hero (max-width: 35rem) {
+  .food-layout-food-hero > :is(header, p, nav, .food-page-hero-wrap) {grid-column: 1 / -1}
+  .food-layout-food-hero .food-page-hero-wrap {
+    grid-row: auto;
+    margin-bottom: var(--ifm-paragraph-margin-bottom);
+  }
 }
 @media (max-width: 600px) {
   .food-layout-matrix-columns {display: none}
