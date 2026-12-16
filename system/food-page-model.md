@@ -166,7 +166,7 @@ Violating these boundaries causes downstream metabolites and strategy advice to 
 
 **When required:** Include the **"Essential Amino Acid Profile"** subsection only when the food has been verified as a meaningful protein/EAA source in normal dietary use (e.g. meats, fish, eggs, protein-rich dairy, soy foods, legumes, seeds, nuts and protein-contributing grains). A value of ≥5 g protein per 100 g triggers review but does not by itself make the section applicable.
 
-**Enforcement:** Any food page that meets this rule **must** include the Essential Amino Acid Profile subsection. Omission is a validation failure.
+**Enforcement:** Any food page that meets this rule must include its Essential Amino Acid Profile. Integrated pages nest `FoodAminoAcidProfile` under Food Context → Synergies. Legacy pages keep the existing subsection heading. Omission is a validation failure.
 
 **Content rules for the EAA section:**
 - Classify the protein profile appropriately (complete vs plant incomplete).

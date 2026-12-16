@@ -256,7 +256,7 @@ export default function FoodSubstancesFromTable({
     return (
       normalized === foodTitle ||
       normalized === foodSidebar ||
-      normalized.toLowerCase() === foodId.toLowerCase()
+      normalized.toLowerCase().replace(/\s+/g, "-") === foodId.toLowerCase()
     )
   }
   const foodTagLabels = Array.isArray(foodTags)

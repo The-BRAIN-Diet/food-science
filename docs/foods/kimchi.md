@@ -82,32 +82,32 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
-import {FoodOverview, ServingSuggestion, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 import kimchiEvidence from '@site/src/data/foodPresentation/kimchi';
 
 <FoodOverview hasScience>
 
-Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the biological characteristics of a food can extend beyond its original ingredients. During fermentation, microorganisms transform vegetable sugars into organic acids and other metabolites, changing both the flavour and nutritional characteristics of the food. Alongside its plant fibres, these fermentation-derived compounds and microbial exposures provide different resources with which our intestinal ecosystem can interact.
-
-As part of a diverse fermented-food pattern, kimchi complements foods such as kefir, yoghurt and sauerkraut, broadening the range of microbial and fermentation-derived exposures in our diet. Human research into fermented-food patterns suggests that these combined dietary exposures can influence gut microbial diversity and aspects of immune regulation.
+Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the biological characteristics of a food can extend beyond its original ingredients. Fermentation gives kimchi its tang as microbes use some of the vegetables’ sugars to produce compounds such as lactic and acetic acids [[1]](#food-source-1). The vegetables still supply fibre, so kimchi brings both plant fibre and fermentation products to a meal.
 
 </FoodOverview>
 
-<ServingSuggestion>
-  <p>Serve about 30 g as a side if tolerated. Pair it with lightly seasoned vegetables and whole grains to add fibre to the meal without needing more kimchi. Serve it chilled or add it after cooking to keep its crunch and avoid prolonged heat exposure for any live cultures.</p>
-</ServingSuggestion>
+## Overview Continued
+
+As part of a diverse fermented-food pattern, kimchi complements foods such as kefir, yoghurt and sauerkraut, broadening the range of microbial and fermentation-derived exposures in our diet. The Biological Contributions section brings together evidence on microbial profiles and immune markers.
+
+<span id="serving-and-preparation" />
+
+<NutritionalGuidanceAndSafety>
+
+- **Serving.** Try about 30 g as a side if tolerated. Pair it with lightly seasoned vegetables or whole grains. Serve it chilled or add it after cooking to keep its crunch and limit heat exposure for any live cultures.
+- **Sodium.** A 30 g portion provides about 149 mg of sodium in the USDA cabbage-kimchi reference. Compare labels, as sodium varies by product.
+- **Ingredients.** If you avoid fish or shellfish, check the label for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
+
+</NutritionalGuidanceAndSafety>
 
 ## Other Nutritional Highlights
 
 - As cabbage kimchi matured in a fermentation study, free sugars declined and lactate, acetate and mannitol accumulated. Fermentation maturity can therefore change the mix of compounds in a serving [[1]](#food-source-1).
-
-- A 30 g portion contains about 149 mg of sodium in the USDA cabbage-kimchi reference record. Sodium varies by product.
-
-## Food Context
-
-### Sourcing
-
-- Compare sodium across products. If you avoid fish or shellfish, check the ingredient list for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
 
 ## Recipes
 
@@ -143,4 +143,4 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 
 <span id="food-source-4" />
 
-[4] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). Studied a mixed fermented-food pattern. The primary cytokine outcome was null and selected exploratory markers changed. The study did not isolate kimchi.
+[4] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). In a mixed fermented-food pattern, gut microbial diversity increased. The primary cytokine outcome was null and selected exploratory markers changed. The study did not isolate kimchi.

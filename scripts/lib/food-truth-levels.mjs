@@ -338,7 +338,7 @@ export function isFoodIdentityTag(tag, fm) {
   return (
     normalized === title ||
     normalized === sidebar ||
-    normalized.toLowerCase() === id.toLowerCase()
+    normalized.toLowerCase().replace(/\s+/g, "-") === id.toLowerCase()
   )
 }
 

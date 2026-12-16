@@ -110,7 +110,7 @@ export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactEleme
 
   return (
     <div className="bok-tag-list">
-      <details>
+      <details open>
         <summary
           style={{
             cursor: "pointer",

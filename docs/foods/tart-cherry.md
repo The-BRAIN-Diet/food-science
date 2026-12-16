@@ -1,8 +1,9 @@
 ---
 id: tart-cherry
-title: Tart Cherry
-sidebar_label: Tart Cherry
-description: Natural melatonin source for sleep support
+food_page_layout: integrated
+title: Sour Cherries (Tart Cherries)
+sidebar_label: Sour Cherries (Tart Cherries)
+description: Sour cherries that provide vitamin C and contain anthocyanin pigments.
 tags:
   - Food
   - Tart Cherry
@@ -132,40 +133,110 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
 ---
-## Overview
+import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-Tart cherry (and tart cherry juice) provides natural melatonin and anthocyanin polyphenols—principally [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) and [Peonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/peonidin)—that support sleep duration and quality, relevant for ADHD sleep dysregulation.
+<span id="overview" />
 
-Within the BRAIN Diet framework, tart cherry juice is naturally rich in melatonin and shown to improve sleep duration [1].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries. Their red colour comes from anthocyanin pigments, part of the range of polyphenols they contain. The whole fruit also provides vitamin C and fibre. Sour cherry juice and concentrates have attracted scientific interest for their potential effects on sleep, inflammation and exercise recovery, although findings vary according to the preparation, dose and population studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
 
-- Tart cherry (and tart cherry juice) provides natural melatonin and polyphenols that support sleep duration and quality, relevant for ADHD sleep dysregulation. [1]
-- Tart cherry juice is naturally rich in melatonin and shown to improve sleep duration.
-- Tart cherry (and tart cherry juice) provides natural melatonin and polyphenols that support sleep duration and quality, relevant for ADHD sleep dysregulation.
+</FoodOverview>
+
+<NutritionalGuidanceAndSafety>
+
+- **Whole fruit, juice and concentrate.** The composition table describes raw whole sour cherries. Juice and concentrate are separate preparations, and the reported effects apply to the particular products and amounts studied.
+
+</NutritionalGuidanceAndSafety>
+
+<span id="key-nutritional-highlights" />
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of sleep-supportive evening nutrition strategy
-
 ### Preparation
 
-- Tart cherry juice can be consumed in evening
-- Whole fruit provides fiber benefits
-- Natural alternative to melatonin supplements
+- **Whole fruit.** Pit fresh sour cherries before cooking. Simmer the fruit until it softens to make a tangy compote for porridge or yoghurt.
+
+### Sourcing
+
+- **Frozen cherries.** Look for unsweetened, pitted sour cherries when fresh fruit is out of season. Check the ingredients, as some packs contain added sugar.
+
+</section>
 
 ## Recipes
 
 <FoodRecipes tag="Tart Cherry" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  rows={[{
+    id: 'tart-cherry-circadian-pm3',
+    brs: 'X',
+    accent: 'circadian',
+    heading: 'Circadian rhythm regulation',
+    preview: 'Circadian candidate for melatonin availability',
+    context: '',
+    kind: 'Food',
+    title: 'Tart cherry juice concentrate',
+    target: 'BRS-X Circadian–FM1–PM3',
+    proposedTarget: true,
+    url: '/docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability/#pm3-f3',
+    contribution: 'Melatonin helps signal biological night. The tested tart cherry concentrate increased the amount of a melatonin metabolite excreted in urine compared with placebo.',
+    status: 'Contextual food-level evidence · Dietary admission review pending',
+    detail: <dl>
+      <dt>Input</dt>
+      <dd>Montmorency tart cherry juice concentrate. Separate sleep studies tested a tart cherry juice and a proprietary juice blend.</dd>
+      <dt>Input type</dt>
+      <dd>Food-based drink studied against placebo.</dd>
+      <dt>Biological role</dt>
+      <dd>Melatonin helps signal biological night. The body breaks it down into metabolites, including 6-sulphatoxymelatonin, which can be measured in urine.</dd>
+      <dt>Evidence source</dt>
+      <dd>
+        <div><a href="#food-source-2">Howatson et al. (2012)</a>{' '}
+          <FoodStudyDetails>
+            <p>The concentrate increased urinary excretion of a melatonin metabolite. See the <a href="/docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability/#pm3-f3">PM3-F3 biomarker appraisal (4/8)</a>.</p>
+            <p>Separately, actigraphy estimated longer sleep after concentrate than placebo (419 versus 380 minutes). Sleep diaries showed no significant difference in total sleep time.</p>
+          </FoodStudyDetails>
+        </div>
+        <div><a href="#food-source-1">Losso et al. (2018)</a>{' '}
+          <FoodStudyDetails>
+            <p>In eight completers with insomnia, the tested juice increased sleep time by 84 minutes on polysomnography compared with placebo.</p>
+          </FoodStudyDetails>
+        </div>
+        <div><a href="#food-source-3">Pigeon et al. (2010)</a>{' '}
+          <FoodStudyDetails>
+            <p>The tested juice blend improved some self-reported sleep measures in older adults with insomnia. Total sleep time did not differ significantly from placebo.</p>
+          </FoodStudyDetails>
+        </div>
+      </dd>
+      <dt>Limitation</dt>
+      <dd>Endogenous melatonin synthesis, a shift in circadian phase and melatonin’s contribution to the sleep outcomes remain unresolved. The studies tested specific drinks. Their results cannot be transferred to whole cherries.</dd>
+      <dt>Dietary input</dt>
+      <dd>Proposed dietary relationship. Admission review pending.</dd>
+    </dl>,
+  }]}
+/>
+
+<FoodNutrition>
+
+The composition table describes raw sour cherries.
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Tart cherry juice: Naturally rich in melatonin and shown to improve sleep duration. Losso & Finley 2018. [Pilot Study of the Tart Cherry Juice for the Treatment of Insomnia and Investigation of Mechanisms](/docs/papers/BRAIN-Diet-References#losso_pilot_2018)
+[1] <span id="food-source-1" />Losso et al. (2018). [Tart cherry juice and sleep in an insomnia pilot](/docs/papers/BRAIN-Diet-References#losso_pilot_2018).
+
+[2] <span id="food-source-2" />Howatson et al. (2012). [Tart cherry concentrate, urinary melatonin metabolite and sleep](/docs/papers/BRAIN-Diet-References#howatson_tart_cherry_2012).
+
+[3] <span id="food-source-3" />Pigeon et al. (2010). [Tart cherry juice blend and sleep in older adults with insomnia](https://pubmed.ncbi.nlm.nih.gov/20438325/).
+
+[4] <span id="food-source-4" />Bell et al. (2016). [Montmorency tart cherry concentrate and recovery after prolonged intermittent exercise](https://pubmed.ncbi.nlm.nih.gov/27455316/). Tested concentrate in male footballers and measured recovery and inflammatory markers.

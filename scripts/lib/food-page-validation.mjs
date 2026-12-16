@@ -101,8 +101,13 @@ export function requiresEaaSection(slug, nutrition, frontMatter = {}) {
   return PROTEIN_SOURCE_SLUGS.has(slug)
 }
 
-export function hasEaaSection(content) {
+export function hasEaaSection(content, layout) {
   if (!content || typeof content !== "string") return false
+  if (layout === "integrated") {
+    const context = extractSection(content, /^##[ \t]+Food Context[ \t]*$/m, [/^##[ \t]+/m])
+    const synergies = context && extractSection(context, /^###[ \t]+Synergies[ \t]*$/m, [/^###[ \t]+/m])
+    return Boolean(synergies && /^<FoodAminoAcidProfile\b/m.test(synergies))
+  }
   return /^###\s+Essential\s+Amino\s+Acid\s+Profile\s*$/m.test(content)
 }
 
@@ -207,12 +212,24 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     const positions = {}
     for (const { id, re } of CANONICAL_SECTIONS) {
       positions[id] = sectionIndex(content, id === "overview" && fm.food_page_layout === "integrated" ? INTEGRATED_FOOD_OVERVIEW : re)
-      if (positions[id] === -1) {
+      if (positions[id] === -1 && !(id === "foodContext" && fm.food_page_layout === "integrated")) {
         issues.push(`Missing section: ## ${sectionLabels[id]}`)
       }
     }
 
     const highlightsPos = highlightsSectionIndex(content)
+    if (fm.food_page_layout === "integrated") {
+      const guidance = [...content.matchAll(/^<NutritionalGuidanceAndSafety\b[^>]*>/gm)]
+      if (guidance.length > 1) issues.push("Use one Nutritional Guidance & Safety section")
+      if (guidance.length) {
+        const pos = guidance[0].index
+        const overviewEnd = content.search(/^<\/FoodOverview>/m)
+        if (overviewEnd === -1 || pos <= overviewEnd ||
+          [highlightsPos, positions.foodContext, positions.recipes].some((next) => next !== -1 && pos >= next)) {
+          issues.push("Section order: Nutritional Guidance & Safety must follow FoodOverview and precede Highlights, Food Context and Recipes")
+        }
+      }
+    }
 
     const orderPairs = [
       ["overview", "foodContext"],
@@ -267,10 +284,12 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     }
 
     const eaaRequired = requiresEaaSection(slug, fm.nutrition_per_100g || {}, fm)
-    if (eaaRequired && !hasEaaSection(content)) {
-      issues.push("Missing ### Essential Amino Acid Profile (required for this food)")
+    if (eaaRequired && !hasEaaSection(content, fm.food_page_layout)) {
+      issues.push(fm.food_page_layout === "integrated"
+        ? "Missing FoodAminoAcidProfile under Food Context → Synergies (required for this food)"
+        : "Missing ### Essential Amino Acid Profile (required for this food)")
     }
-    if (fm.eaa_profile_applicable === false && hasEaaSection(content)) {
+    if (fm.eaa_profile_applicable === false && hasEaaSection(content, fm.food_page_layout)) {
       issues.push("Essential Amino Acid Profile is present despite eaa_profile_applicable: false")
     }
 
@@ -301,10 +320,10 @@ export function runValidation(foodsDir = FOODS_DIR_DEFAULT) {
     const tags = fm.tags || []
 
     const eaaRequired = requiresEaaSection(slug, nutrition, fm)
-    if (eaaRequired && !hasEaaSection(content)) {
+    if (eaaRequired && !hasEaaSection(content, fm.food_page_layout)) {
       missingEaa.push({ slug, protein_g: nutrition.protein_g })
     }
-    if (fm.eaa_profile_applicable === false && hasEaaSection(content)) {
+    if (fm.eaa_profile_applicable === false && hasEaaSection(content, fm.food_page_layout)) {
       inapplicableEaa.push({ slug, protein_g: nutrition.protein_g })
     }
     const bad = hasDownstreamMetaboliteTags(tags)
