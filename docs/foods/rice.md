@@ -1,5 +1,6 @@
 ---
 id: rice
+food_page_layout: integrated
 title: Rice
 sidebar_label: Rice
 description: >-
@@ -200,64 +201,103 @@ substance_relationships:
     presence_status: product_or_preparation_dependent
 substance_review_candidates: []
 ---
-## Overview
 
-Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white rice is milled to remove most of them. In the cooked basmati entries below, brown rice provides more fibre, manganese, magnesium, phosphorus and niacin. White rice can complement an otherwise fibre-rich, varied diet, for example alongside pulses and vegetables.
+import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-Rice protein is relatively low in lysine. Legumes complement its amino acid profile [1,2]. The standard composition panel uses **raw, unenriched long-grain white rice**. The comparison below uses **cooked brown and white basmati**.
+<FoodOverview hasScience>
 
-## Rice Variants and Biologically Relevant Characteristics
+Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white rice is milled to remove most of them. Cooked brown basmati provides more fibre and several minerals than the white basmati entry [[4]](#food-source-4).
 
-| Rice type or preparation | What to account for |
-| --- | --- |
-| Brown rice | Retains the bran and germ. The cooked basmati entry contains more fibre and several minerals than the white entry. |
-| White rice | Milling removes most bran and germ. Check the label for enrichment, which varies by market and product. |
-| Parboiled rice | Industrial heat treatment can precede milling. Milling degree and enrichment still matter. |
-| Red and black rice | Pigmented bran can contribute polyphenols. Concentrations depend on the cultivar and how much bran remains. |
-| Cooked, cooled and reheated rice | Resistant starch depends on the preparation. A measured result for white rice is described below [3]. |
-| Fermented preparations | Fermentation changes the food matrix. Interpret findings for the specific product and process studied. |
+</FoodOverview>
 
-## Key Biological Variables
+<NutritionalGuidanceAndSafety>
 
-- Degree of milling (white vs brown)
-- Pigmentation (white, red, black)
-- Cooking and cooling status
-- Fermentation status
-- Food matrix (whole grain vs flour)
-- Meal context (protein, fat, fibre, acidity)
+- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per 150 g cooked serving. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
+- **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
+- **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
+
+</NutritionalGuidanceAndSafety>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with legumes for complete amino acid profile; pair legumes with grains (e.g., beans + rice) to cover lysine and methionine gaps
-
 ### Preparation
 
-- In one small crossover study, white rice refrigerated at 4°C for 24 hours and reheated contained more resistant starch (1.65 vs 0.64 g per 100 g) and produced a lower post-meal glycaemic response than freshly cooked rice. The study did not measure fermentation, microbiota or barrier function [3].
-- For leftovers, cool rice quickly, ideally within one hour, refrigerate, use within 24 hours and reheat only once until steaming hot throughout [8].
+- **Parboiled rice.** Producers soak, heat and dry the grain before milling. This changes the starch and can make the cooked grains firmer and less sticky. You still cook the rice at home [[12]](#food-source-12).
+- **Parboiling and arsenic.** At 13 facilities in Bangladesh, removing the husk before parboiling produced polished rice with 25% less inorganic arsenic than parboiling with the husk on. The result applies to those processing methods. The label “parboiled” alone gives no indication of arsenic content [[13]](#food-source-13).
 
-### Essential Amino Acid Profile
+### Sourcing
 
-Rice contributes plant protein. Lysine is its limiting indispensable amino acid.
+- **Milling and enrichment.** Check the label for enrichment, which varies by product and market. Red and black rice can supply polyphenols from the pigmented bran. The amount depends on the variety and how much bran remains.
+- **Arsenic.** If choosing a lower-arsenic product, look for product-specific testing for inorganic arsenic. Variety and growing conditions both matter, so country of origin alone gives limited information [[11]](#food-source-11).
 
-Notable amino acids:
+### Synergies
 
-- Methionine (relatively higher than in legumes)
+<FoodAminoAcidProfile details={frontMatter}>
 
-Limiting amino acids:
+- **Rice and pulses.** Lysine is rice’s limiting indispensable amino acid. Pulses supply more lysine and complement rice’s amino-acid profile [[1]](#food-source-1) [[2]](#food-source-2).
 
-- Lysine (typical of grains)
+</FoodAminoAcidProfile>
 
-Protein pairing strategy:
-
-Grains such as rice are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
+</section>
 
 ## Recipes
 
 <FoodRecipes tag="Rice" />
 
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={[
+    'BRS5-FM2-PM5::PM5-DIT-1',
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM',
+    'BRS3-FM2-PM4::PM4-DIT-4',
+  ]}
+  publicContributions={{
+    'BRS5-FM2-PM5::PM5-DIT-1': 'Resistant starch feeds gut bacteria that turn it into short-chain fatty acids. These compounds help cells in the gut communicate.',
+    'BRS3-FM2-PM4::PM4-DIT-4': <>Manganese is part of an antioxidant enzyme that helps protect mitochondria from reactive oxygen by-products. This supports <a href="/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity">mitochondrial antioxidant defence</a> as cells produce energy.</>,
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': <>Magnesium helps an enzyme break down dopamine and <a href="/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation">noradrenaline</a>.</>,
+  }}
+  rows={[{
+    id: 'rice-cooling-glycaemia',
+    brs: '6',
+    heading: 'Adaptive energy regulation',
+    preview: 'candidate for cooling and postprandial glycaemia',
+    context: '',
+    kind: 'Food',
+    title: 'Cooked, cooled and reheated white rice',
+    target: 'BRS6–FM1–PM2',
+    proposedTarget: true,
+    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/',
+    contribution: 'Cooling changes the structure of rice starch. Some becomes harder to digest, which can help moderate the rise in blood glucose after a meal.',
+    status: 'Contextual food-level evidence · PM evidence review pending',
+    reference: 3,
+    detail: <dl>
+      <dt>Input</dt>
+      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
+      <dt>Input type</dt>
+      <dd>Food preparation comparison.</dd>
+      <dt>Biological role</dt>
+      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt>
+      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
+      <dt>Dietary input</dt>
+      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
+    </dl>,
+  }]}
+/>
+
+<FoodNutrition>
+
 <NutritionTable details={frontMatter} />
+
+The main table uses raw, unenriched long-grain white rice. The comparison below uses cooked basmati.
 
 ### Brown and white rice, cooked
 
@@ -276,14 +316,16 @@ CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in 
 | Vitamin B6 | 0.03 mg (0.045 mg) | 0.03 mg (0.045 mg) |
 | Pantothenic acid (B5) | 0.25 mg (0.38 mg) | 0.16 mg (0.24 mg) |
 
-These entries report total dietary fibre. They do not quantify how much will ferment or specify a resistant-starch dose. The white-rice resistant-starch observation comes from a separate preparation study [3].
+These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
+
+</FoodNutrition>
 
 <details className="scientific-lesson-question" id="rice-arsenic-and-manganese">
 <summary>Nutritional Science Insight — Arsenic and manganese in brown and white rice</summary>
 
 ### Inorganic arsenic
 
-Brown rice generally contains more inorganic arsenic than white rice because arsenic tends to accumulate in the bran. Removing the bran reduces arsenic concentrations but also removes some fibre, vitamins and minerals. Concentrations vary considerably depending on where and how rice is grown <a href="#food-source-5">[5]</a>.
+Inorganic arsenic tends to accumulate in the bran. Removing the bran reduces arsenic concentrations but also removes some fibre, vitamins and minerals. Concentrations vary considerably depending on where and how rice is grown <a href="#food-source-5">[5]</a>.
 
 <figure className="scientific-lesson-concept-chart">
   <figcaption>Mean inorganic arsenic in EFSA occurrence samples (µg/kg rice).</figcaption>
@@ -300,11 +342,9 @@ Brown rice generally contains more inorganic arsenic than white rice because ars
   </svg>
 </figure>
 
-**Cooking tip:** Cooking rice in plenty of low-arsenic water and draining it afterwards can reduce arsenic content, although some nutrients may also be lost. Another approach is to boil the rice for five minutes, discard the water and finish cooking in fresh water <a href="#food-source-6">[6]</a>, <a href="#food-source-7">[7]</a>.
-
 ### Manganese and the whole diet
 
-Brown rice is a richer source of manganese than white rice. Manganese is an essential mineral involved in energy metabolism and the body's antioxidant defence systems.
+Manganese is an essential mineral involved in energy metabolism and the body's antioxidant defence systems.
 
 <figure className="scientific-lesson-concept-chart">
   <figcaption>Manganese in cooked basmati (mg per 100 g edible portion).</figcaption>
@@ -318,14 +358,14 @@ Brown rice is a richer source of manganese than white rice. Manganese is an esse
   </svg>
 </figure>
 
-Manganese is also found in whole grains, nuts, seeds, legumes and tea. A diet rich in these foods can provide substantial quantities. EFSA has established a safe adult intake level of 8 mg per day, although exceeding this level does not necessarily indicate harm <a href="#food-source-10">[10]</a>.
-
-Whilst brown rice offers nutritional advantages, white rice can be a valuable alternative within a diverse diet that already provides plenty of fibre and micronutrients from other foods.
-
 <details>
 <summary>Scientific references and methods</summary>
 
 **Arsenic comparison.** Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Table 4. The reported means were 128–131 µg/kg for brown rice (382 samples), 98–102 for parboiled rice (131) and 74–79 for white rice (337). These are bounds from handling results below reporting limits. The figures describe the sampled grain categories and do not estimate individual cooked portions <a href="#food-source-5">[5]</a>.
+
+**Cultivar and growing site.** Six field trials in Bangladesh, China and the United States found that cultivar and growing conditions, including flooding, influenced **total** arsenic in brown rice grain. The researchers separately measured **inorganic** arsenic in a subset in Bangladesh and China. Among the 38 genotypes tested at both Asian sites, inorganic arsenic concentrations showed no correlation across those sites. The results support looking for lower-accumulating cultivars under specific growing conditions. They do not give a retail ranking by variety or country <a href="#food-source-11">[11]</a>.
+
+**Commercial parboiling.** In the Bangladesh study, parboiling with the husk on increased inorganic arsenic in polished rice compared with milling without parboiling. When the husk was removed before parboiling, the researchers did not find that increase <a href="#food-source-13">[13]</a>.
 
 **Cooking methods and trade-offs.** Boiling in 6–10 parts water to one part rice and draining can reduce inorganic arsenic. This method can also wash away added folate, iron, niacin and thiamine from enriched rice. Rinsing alone had little effect on cooked-rice arsenic in FDA testing and can remove enrichment nutrients <a href="#food-source-6">[6]</a>. In a study of selected brown and white rice samples, boiling for five minutes, discarding the water, then finishing by absorption in fresh water reduced inorganic arsenic and retained some nutrients better than reported for excess-water cooking. Results depend on the rice and cooking water <a href="#food-source-7">[7]</a>.
 
@@ -336,11 +376,6 @@ Whilst brown rice offers nutritional advantages, white rice can be a valuable al
 </details>
 
 </details>
-
-
-## Substances
-
-<FoodSubstancesFromTable details={frontMatter} />
 
 ## References
 
@@ -354,10 +389,16 @@ Whilst brown rice offers nutritional advantages, white rice can be a valuable al
 
 [5] <span id="food-source-5" />EFSA (2021). [Chronic dietary exposure to inorganic arsenic, Table 4](/docs/papers/BRAIN-Diet-References#efsa_arsenic_exposure_2021)
 
-[6] <span id="food-source-6" />FDA. [Rice preparation and arsenic exposure](https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic)
+[6] <span id="food-source-6" />FDA (2026). [Rice preparation and arsenic exposure](/docs/papers/BRAIN-Diet-References#fda_rice_arsenic_guidance). Undated guidance, accessed 15 December 2026.
 
 [7] <span id="food-source-7" />Menon et al. (2021). [Arsenic removal and nutrient retention in rice](/docs/papers/BRAIN-Diet-References#menon_rice_cooking_2021)
 
-[8] <span id="food-source-8" />UK Food Standards Agency. [Cooling and reheating rice](https://www.food.gov.uk/print/pdf/node/4286)
+[8] <span id="food-source-8" />UK Food Standards Agency (2026). [Cooling and reheating rice](/docs/papers/BRAIN-Diet-References#fsa_rice_cooling_reheating). Undated guidance, accessed 15 December 2026.
 
-[10] <span id="food-source-10" />EFSA (2023). [Adult manganese safe level](https://www.efsa.europa.eu/en/plain-language-summary/scientific-opinion-tolerable-upper-intake-level-manganese)
+[10] <span id="food-source-10" />EFSA (2023). [Adult manganese safe level](/docs/papers/BRAIN-Diet-References#efsa_manganese_safe_level_2023)
+
+[11] <span id="food-source-11" />Norton et al. (2012). [Variation in grain arsenic assessed in a diverse panel of rice grown in multiple sites](/docs/papers/BRAIN-Diet-References#norton_brown_rice_arsenic_sites_2012). Compared brown rice grain across six field trials and measured inorganic arsenic separately in a subset of cultivars at two sites.
+
+[12] <span id="food-source-12" />Zohoun et al. (2018). [Rice variety, parboiling and cooked texture](/docs/papers/BRAIN-Diet-References#zohoun_rice_parboiling_texture_2018). Tested how steaming time changed cooked texture across four rice varieties.
+
+[13] <span id="food-source-13" />Rahman et al. (2019). [How commercial parboiling changes inorganic arsenic](/docs/papers/BRAIN-Diet-References#rahman_rice_parboiling_arsenic_2019). Compared parboiling rice with and without the husk and measured inorganic arsenic in the polished grain.

@@ -125,7 +125,11 @@ These files define **writing** and **structure** rules and **automatic repairs**
 
 ---
 
-## 6. Section order (definitive current order)
+## 6. Food-page layouts
+
+**Integrated.** The `food_page_layout: integrated` flag opts a food into the shared hero, contribution matrix and nutrition disclosure. Author practical guidance after `FoodOverview` with `NutritionalGuidanceAndSafety`. Keep the existing components and source anchors. Use the shared `food-layout-context-panel` style for an existing Food Context section and keep the shared Recipes list open by default. The [food-page schema](food-page-schema.md#integrated-template-for-new-authoring-and-approved-migrations) controls the integrated section sequence and editorial responsibilities. Blueberries, Kimchi and Rice are the reference pages. The shared FoodAminoAcidProfile renders eligible explanation and existing composition data under Food Context → Synergies, retaining the profile and source-disclosure anchors. Legacy pages keep their existing heading and automatic page-end composition disclosure.
+
+### Legacy section order
 
 As implemented in the body of a standard food page (e.g. beef.md) and as specified in Foods-Pages.mdc and `system/food-page-model.md`:
 

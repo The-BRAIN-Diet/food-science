@@ -90,9 +90,35 @@ Do not yet formalise a Food BRS Matrix. Mechanistic content must not be deleted 
 
 ---
 
-## Body section order (canonical)
+## Body section order
 
-Order matches `dark-chocolate.md` — context before data, recipes before the nutrition block:
+### Integrated template for new authoring and approved migrations
+
+The integrated food-page layout is selected by `food_page_layout: integrated`. The three reference implementations are **Blueberries** for polyphenols and Biological Contributions, **Kimchi** for fermented foods and practical nutritional guidance, and **Rice** for nutritional trade-offs, preparation, safety and amino-acid complementarity. Keep the established shared `FoodOverview` hero, Recipes and Substances blocks, `BiologicalContributions` matrix, `FoodNutrition` composition disclosure, and any food-specific evidence disclosures and References. Preserve their order. Open the shared Recipes list by default so recipe cards are visible immediately. After the hero and optional Overview Continued, author `<NutritionalGuidanceAndSafety>` when there is practical food-specific content. Follow it with optional Other Nutritional Highlights and optional Food Context.
+
+- **Nutritional Guidance & Safety** incorporates Serving Suggestion. Select from serving and portion advice, frequency, adequacy, balance, trade-offs and relevant precautions. Include Preparation, Synergies or Sourcing here when they directly inform a dietary decision.
+- **Other Nutritional Highlights** holds additional scientifically interesting observations that lack an adequate home elsewhere.
+- **Food Context** uses a single panel with the hero’s background, spacing and rounded corners. Wrap the existing `## Food Context` heading and its subsections in `<section className="food-layout-context-panel" aria-labelledby="food-context">` and close the wrapper before the next top-level section. Keep the existing headings, links and disclosures. The panel may contain any combination of Preparation, Synergies and Sourcing. Place eligible amino-acid profile content and its composition disclosure under `### Synergies` using `<FoodAminoAcidProfile details={frontMatter}>`. The existing `#essential-amino-acid-profile` and applicable `#amino-acid-composition` anchors travel with the content. Omit an empty section. Give each point one home, including across the hero and Biological Contributions. A brief hero synthesis may introduce evidence whose details appear in their owning disclosure.
+
+Use verified serving calculations internally and present only useful values. Retain preparation and population qualifications and distinguish intake references from upper or safe intake levels. Keep sources traceable through the existing numbered references and disclosures. The canonical composition table remains the source for composition values.
+
+The integrated food template displays hero photos in a centred square frame by default. Check that the crop keeps the food recognisable. When a square crop would obscure important details, use `squarePhoto={false}` on `FoodOverview`. Uncropped landscape photos use the stacked layout at all widths and are centred at up to 560 px.
+
+**Food introduction editorial principle.** Write food-page copy in UK English. Scientific rigour grounds the content. Every food introduction communicates the insights gained through scientific investigation. Explain why the food is interesting, how it contributes to biological regulation and where it belongs within a balanced dietary pattern. Limit the hero introduction above the navigation links to 100 words. When more context is useful, add an optional Overview Continued below those links, with a separate 100-word limit. Omit Overview Continued when the hero covers the essentials. Place technical explanations of composition records in Nutritional Composition.
+
+**Biological Contributions editorial rule.** Keep the six-row presentation limit and select from verified relationships and scoped study rows. For composition-linked rows, use the optional `publicContributions` prop keyed by a selected canonical relationship ID. For authored evidence rows, use their existing `contribution` field. Explain what the substance does and why it matters in plain language. Format each relationship group heading as BRS identifier · biological system name · relationship count (for example, **BRS2 · Methylation · 2 relationships**). Use the singular for one relationship. Keep scientific propositions, evidence status, PM links and technical detail in their existing records and disclosures. A capacity row describes what the body uses a nutrient for. A principal study row explains the biological contribution in plain language and states any boundary essential to interpreting the claim. Place study design, comparator, measured results and detailed qualifications in the expandable evidence. Food composition alone does not demonstrate dietary modulation or clinical benefit. Historical therapeutic-area associations are outside this matrix.
+
+**BRS relationship disclosures.** Use the PM’s six atoms in shared Principal and Advanced food dropdowns: Input, Input type, Biological role, Evidence source, Limitation, and Dietary input. Project the governing PM record and link its specific Scientific Findings and citations where recorded. Where a food page needs a study summary, place a collapsed Study details disclosure styled as a plain inline link beside that study’s citation within Evidence source. Reveal the text inline using the shared `FoodStudyDetails` component. Use Biological role for the biological explanation. Link to the canonical PM appraisal for detailed methods, results and SEC already recorded there. Refer readers to the linked research for studied foods, supplement forms and protocols. Keep quantitative composition and raw or cooked observations in the designated nutritional composition disclosures. Reserve the Biological contribution field for a supported biological explanation. A grouped row without a shared explanation leaves that cell empty and presents each role in its own six-atom detail. Place disclosure instructions outside the matrix fields.
+
+**Editorial selection and complete coverage.** The public matrix shows at most six selected contributions. Its composition-linked selections reference canonical relationship IDs. Advanced Nutrition displays every verified composition-linked relationship generated from admitted PM dietary inputs, including the highlighted relationships, with technical wording, evidence and qualifications. The link below the public matrix counts the verified relationships absent from that selection. Contextual food and pattern study rows retain their existing evidence status and do not count as verified composition links. When a highlighted study points to a candidate PM addition, identify the connection as a candidate in its preview, put an uppercase, unlinked **PROPOSED** label before the PM link and state when evidence review is pending. A food can have contextual studies and zero verified composition-linked relationships.
+
+**Salmon pilot.** Select up to six principal contributions for nutritional significance, comparative ranking and biological relevance. With six selections, normally include at most one individual amino acid. Two or three can be appropriate when fewer distinctive contributions exist. Consolidate routine amino-acid provision and highlight individual amino acids when comparative evidence or distinct biological insight warrants it.
+
+Group additional contributions by canonical BRS and PM, with each substance and its evidence in the same mechanism row. Expand principal rows to show their scientific detail. Keep routine amino-acid mechanisms in a separate disclosure and preserve access to all qualified PM and substance records. Apply this presentation to Salmon pending pilot review.
+
+### Legacy template for pages outside the approved migration
+
+The legacy Markdown layout, exemplified by dark chocolate, retains its existing placement and validation rules. It places context before data and recipes before the nutrition block:
 
 | # | Section | Heading / component | Required |
 |---|---------|---------------------|----------|
@@ -110,11 +136,11 @@ Order matches `dark-chocolate.md` — context before data, recipes before the nu
 
 The canonical Highlights heading is **Other Nutritional Highlights**. The superseded headings `Key Nutritional Highlights` and `Nutritional Highlights` must not be used as the canonical heading. Existing food pages may still carry a superseded heading until that letter is rewritten; that is a migration state, not a second section.
 
-When Other Nutritional Highlights is present, it sits immediately after Overview and before Food Context. There is no minimum bullet count.
+In the legacy layout, Other Nutritional Highlights follows Overview and precedes Food Context. There is no minimum bullet count.
 
 **Food Context** uses only subsections with meaningful, food-specific content. Standard subsections (include only when relevant): `### Sourcing`, `### Synergies`, `### Preparation`. Additional food-specific subsections are allowed (e.g. `### Ripeness`) when evidence-backed. Research a plausible subsection before omitting it, but do not publish generic handling advice, obvious pairings, empty headings, “not applicable” prose, or other template filler. A page may have `## Food Context` with only one strong subsection.
 
-**Essential Amino Acid Profile** — include only after verifying that the food is a meaningful protein/EAA source in normal dietary use. Per-100 g protein is a research trigger, not sufficient evidence by itself; typical serving size, dietary role, protein quality and amount consumed determine applicability. Use `eaa_profile_applicable: true` for an explicit positive adjudication and `false` where a high per-100 g value is misleading (for example concentrated cocoa, dried herbs or spices). If not applicable, omit the subsection entirely—do not publish an explanation of why it is absent. Place an applicable subsection inside Food Context before Recipes. See EAA rules in `food-page-model.md`.
+**Essential Amino Acid Profile** — include only after verifying that the food is a meaningful protein/EAA source in normal dietary use. Per-100 g protein is a research trigger, not sufficient evidence by itself; typical serving size, dietary role, protein quality and amount consumed determine applicability. Use `eaa_profile_applicable: true` for an explicit positive adjudication and `false` where a high per-100 g value is misleading (for example concentrated cocoa, dried herbs or spices). If not applicable, omit the subsection entirely—do not publish an explanation of why it is absent. In integrated pages, place an applicable profile under Food Context → Synergies. Legacy pages retain their existing Food Context profile heading before Recipes. See EAA rules in `food-page-model.md`.
 
 ---
 
@@ -477,3 +503,14 @@ Generate PM-input substance–food lists only for `dietary_input === true`. Keep
 
 
 For an explicitly accepted temporary composition hold, preserve the source-specific observation in `nutrition_value_reviews[].original_observation`. Set its canonical `substance_id`, `nutrient_key`, pending correction status and `exclude_from_food_lists: true`. Mapping consumers must suppress that food–substance connection while retaining the review and other food inputs. Withhold dependent totals from active fields; do not turn held or unresolved amounts into zero. This requires an explicit review decision, not merely a missing citation.
+
+
+## Nutritional guidance and safety
+
+In the integrated layout, author **Nutritional Guidance & Safety** after the hero when food-specific advice earns a place. Use a short list and keep preparation, consumption frequency and population-specific warnings visible.
+
+Use the shared portion calculations internally. Include an illustrative quantity only when a realistic serving and preparation-matched measurements add practical context. Distinguish recommended or adequate intakes, upper intake levels and safe levels. When comparing with an upper level, identify its scope and account for the fact that foods and supplements can contribute to habitual intake. Use the measured chemical form and the applicable authority and population. Do not infer contaminant exposure from occurrence averages, package type or missing data.
+
+Keep sources and qualifications in a separate collapsed disclosure. Maintain the canonical per-100 g table as the single composition table. Food pages, pilot examples, substance links and recipe projections do not offer interactive portion calculators or repeat the canonical table.
+
+Owner EXEC — Simplify Nutritional Guidance & Safety, 15 December 2026. This supersedes the earlier requirement for a standard interactive portion calculator.

@@ -384,28 +384,28 @@ legacy_list_image: /img/foods/blueberries/blueberries_thumb.webp
 legacy_main_image: /img/foods/blueberries/blueberries_medium.webp
 substance_review_candidates: []
 ---
-import {FoodOverview, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 import EvidencePresentation from '@site/src/components/EvidencePresentation';
 
 <FoodOverview hasScience>
 
-Blueberries are rich in **anthocyanins**, the polyphenols that give the berries their blue-purple colour. After we eat them, these pigments are transformed into other compounds called metabolites. Those metabolites may contribute to the biological effects of the food.
+Blueberries are rich in **anthocyanins**, the polyphenols that give the berries their blue-purple colour.
 
 Human research with wild blueberry powder points to an effect on **endothelial function**, measured by how readily an artery widens as blood flow increases.
 
 </FoodOverview>
 
+<NutritionalGuidanceAndSafety>
+
+- **Fresh or frozen.** Both whole-fruit options retain the fruit’s fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+
 ## Other Nutritional Highlights
 
 - The pigment profiles of tested highbush varieties included anthocyanins derived from cyanidin, delphinidin and malvidin [[1]](#food-source-1).
 - Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
-- The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate and in what amounts [[9]](#food-source-9).
-
-## Food Context
-
-### Preparation
-
-- Fresh or frozen whole berries retain the fruit’s fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
+- The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate, in what amounts, or how they contribute to the effects of whole berries [[9]](#food-source-9).
 
 ## Recipes
 
@@ -427,32 +427,56 @@ Human research with wild blueberry powder points to an effect on **endothelial f
     kind: 'Food',
     title: 'Wild blueberry powder and cognitive tasks',
     target: 'BRS1',
-    contribution: 'Immediate verbal recall and corrected task-switching accuracy favoured blueberries. Delayed recall favoured placebo.',
+    contribution: 'Neural signalling supports memory and the ability to switch between tasks.',
+    detail: <dl>
+      <dt>Input</dt><dd>Wild blueberry powder</dd>
+      <dt>Input type</dt><dd>Food-level placebo comparison</dd>
+      <dt>Biological role</dt><dd>Task performance gives functional context for neural signalling.</dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Immediate recall favoured the blueberry group and delayed recall favoured placebo.</p></FoodStudyDetails></div><div><a href="#food-source-10">Wood et al. corrigendum</a>{' '}<FoodStudyDetails><p>Task-switching accuracy still favoured blueberries after the correction for a missed outlier.</p></FoodStudyDetails></div></dd>
+      <dt>Limitation</dt><dd>The neural mechanism behind the mixed results remains unresolved.</dd>
+      <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
+    </dl>,
     status: 'Contextual food-level evidence · Mixed results',
     evidence: <><a href="#food-source-6">[6]</a>{' '}<a href="#food-source-10">[10]</a></>,
   }, {
     id: 'blueberries-phenolic-exposure',
     brs: '5',
-    heading: 'Gut–brain regulation',
+    heading: 'Gut–brain axis',
     preview: 'Phenolic metabolite exposure',
     context: 'Phenolic metabolites help trace what happens to dietary polyphenols after ingestion. The role of gut microbes remains open.',
     kind: 'Food',
     title: 'Wild blueberry powder and phenolic metabolites',
     target: 'BRS5',
-    contribution: 'Urinary phenolic metabolite excretion increased. Total fasting plasma phenolic metabolites showed no detectable difference.',
+    contribution: 'Phenolic metabolites help trace how the body processes dietary polyphenols.',
+    detail: <dl>
+      <dt>Input</dt><dd>Wild blueberry powder</dd>
+      <dt>Input type</dt><dd>Food-level placebo comparison</dd>
+      <dt>Biological role</dt><dd>Phenolic metabolites reflect processing and elimination of dietary compounds.</dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Urinary phenolic metabolites increased by 1,235 µmol over 24 hours (95% CI 600 to 1,870). Total fasting plasma metabolites and faecal microbial composition showed no detectable change.</p></FoodStudyDetails></div></dd>
+      <dt>Limitation</dt><dd>The contribution of gut microbes remains unresolved. The 4/8 proposal applies to urinary excretion.</dd>
+      <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
+    </dl>,
     status: 'Contextual food-level evidence · 4/8 proposed (urinary excretion only)',
     reference: 6,
   }, {
     id: 'blueberries-insulin-sensitivity',
     brs: '6',
-    heading: 'Adaptive energy regulation',
+    heading: 'Metabolic regulation',
     preview: 'Whole-blueberry protocol and insulin sensitivity',
     context: 'Insulin sensitivity describes how readily the body responds to insulin.',
     kind: 'Food',
     title: 'Freeze-dried whole-blueberry powder',
     target: 'BRS6–FM1–PM3',
     url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1',
-    contribution: 'In adults with obesity and insulin resistance, the tested six-week protocol improved measured insulin sensitivity. A separate trial in a different population found no improvement.',
+    contribution: 'Insulin helps tissues take up glucose from the blood.',
+    detail: <dl>
+      <dt>Input</dt><dd>Freeze-dried whole-blueberry powder</dd>
+      <dt>Input type</dt><dd>Dietary protocol</dd>
+      <dt>Biological role</dt><dd>Insulin-sensitive tissues respond to insulin by taking up glucose.</dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-3">Stull et al. (2010)</a>{' '}<FoodStudyDetails><p>After six weeks, insulin sensitivity improved in adults with obesity and insulin resistance who received the tested blueberry powder.</p></FoodStudyDetails></div><div><a href="#food-source-4">Curtis et al. (2019)</a>{' '}<FoodStudyDetails><p>A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance with the preparations tested.</p></FoodStudyDetails></div></dd>
+      <dt>Limitation</dt><dd>The result applies to the tested formulation, study duration and population.</dd>
+      <dt>Dietary input</dt><dd>Admitted tested protocol. 4/8 provisional.</dd>
+    </dl>,
     status: '4/8 provisional · Admitted tested protocol',
     evidence: <><a href="#food-source-3">[3]</a>{' '}<a href="#food-source-4">[4]</a></>,
   }]}

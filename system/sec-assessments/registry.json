@@ -22520,6 +22520,79 @@
         "assessmentGaps": [],
         "stoppingRationale": "The exact measured outcomes are appraised. Broader claims remain unresolved."
       }
+    },
+    {
+      "sha256": "9cd8d3d122cf394e3a60dc535ae468d7017ee4a69213eb53614af67e7c6a2c8e",
+      "record": {
+        "id": "brs-x-circadian-fm1-pm3-f3-assessment",
+        "recordVersion": 1,
+        "pmId": "BRS-X(Circadian-FM1-PM3)",
+        "findingId": "PM3-F3",
+        "title": "The tested tart cherry concentrate increased urinary excretion of a melatonin metabolite",
+        "proposition": "In a seven-day randomised crossover trial in 20 healthy adults, Montmorency tart cherry concentrate increased mean 24-hour urinary 6-sulphatoxymelatonin excretion relative to placebo. The source of the increase remains unresolved. The fitted urinary rhythm showed no significant phase shift.",
+        "assessmentStatus": "codex-provisional",
+        "assessmentComplete": true,
+        "factors": {
+          "D": 2,
+          "B": 1,
+          "P": 1,
+          "R": 0
+        },
+        "factorStates": {
+          "D": "established",
+          "B": "established",
+          "P": "established",
+          "R": "established"
+        },
+        "rawScore": 4,
+        "adjustedScore": 4,
+        "capRationale": "No existing SEC ceiling applies.",
+        "unscoredReason": null,
+        "lastEvidenceAssessmentDate": "2026-12-16",
+        "humanReview": null,
+        "rationale": {
+          "D": "The controlled human comparison directly measured urinary aMT6s under the exact concentrate regimen. Circulating melatonin and endogenous synthesis were not measured directly.",
+          "B": "Randomised double-blind placebo crossover with 14-day washout. Diet was self-reported and partially characterised, and success of blinding was unclear.",
+          "P": "The reported 95% confidence interval for the placebo contrast (2.52–5.45 µg per 24 hours) supports direction but spans more than a twofold range in plausible effects.",
+          "R": "One exact study. No independent confirmation of the concentrate–urinary aMT6s contrast was established in the scoped review."
+        },
+        "sources": {
+          "supporting": [
+            "howatson_tart_cherry_2012"
+          ],
+          "contextual": [],
+          "targetedChecks": [
+            {
+              "doi": "10.1007/s00394-011-0263-7",
+              "role": "Direct experimental evidence",
+              "access": "Full primary paper, Methods, Figure 2 and Table 1.",
+              "assessment": "Twenty healthy adults, 30 mL concentrate twice daily for seven days, with urine collected over the final 48 hours and a 14-day washout."
+            }
+          ],
+          "retrievalLimited": [],
+          "contradictoryAssessment": "No significant change in fitted urinary rhythm phase, amplitude or mesor. The fitted rhythm and total excretion assess different propositions."
+        },
+        "limitations": [
+          "One concentrate regimen in healthy adults. The urinary marker does not distinguish dietary from endogenous sources.",
+          "Sleep was measured separately and mediation was not established."
+        ],
+        "methodology": {
+          "name": "Scientific Evidence Confidence: Directness + Bias Protection + Precision + Replication",
+          "version": "Existing D/B/P/R rubric with approved completeness extension",
+          "source": "system/reviews/sec-calibration/SEC-calibration-rubric-proposal.html"
+        },
+        "process": "Codex-assisted appraisal of the full human crossover report for the measured urinary biomarker. Owner approved integration of the proposed 4/8 Finding.",
+        "history": [
+          {
+            "date": "2026-12-16",
+            "decision": "Record the scoped urinary-marker Finding at 4/8."
+          }
+        ],
+        "previousAssessments": [],
+        "completenessVersion": 1,
+        "assessmentGaps": [],
+        "stoppingRationale": "The product-specific urinary contrast is appraised. Endogenous synthesis and sleep effects require separate propositions."
+      }
     }
   ]
 }

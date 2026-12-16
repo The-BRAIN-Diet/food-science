@@ -1,5 +1,6 @@
 ---
 id: liver
+food_page_layout: integrated
 title: Liver (beef)
 sidebar_label: Liver (beef)
 description: Nutrient-dense organ meat with bioavailable B12, retinol, iron, and CoQ10
@@ -64,7 +65,7 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 protein_profile_note: Complete essential amino acid profile.
-main_image: /img/foods/liver/liver_medium.webp
+main_image: /img/foods/chicken-liver/chicken-liver_medium.webp
 legacy_list_image: /img/foods/liver/liver_thumb.webp
 legacy_main_image: /img/foods/liver/liver_medium.webp
 nutrition_supplementary_sources:
@@ -151,6 +152,18 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
+  - substance: Copper
+    substance_id: copper
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA SR Legacy April 2018
+    evidence_material: "Beef, variety meats and by-products, liver, raw"
+    preparation_state: raw
+    source_url: https://fdc.nal.usda.gov/food-details/169451/nutrients
+    source_reference: "#food-source-4"
+    description: "USDA reports 9.755 mg copper per 100 g edible portion of raw beef liver."
+    material_limitations: "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -277,41 +290,86 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
+import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 
-Beef liver provides vitamin B12, folate, preformed vitamin A, iron and choline. The main nutrient tables describe raw beef liver. The comparison below uses separate records for the cooked preparations. [[4]](#food-source-4) [[5]](#food-source-5)
+<FoodOverview hasScience>
 
-## Health Notice
+Beef liver is one of nature’s most concentrated nutritional resources. As an organ responsible for many of the body's metabolic processes, it brings together an unusually rich combination of nutrients that support our own biological regulation.
 
-- **Purines.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats. Higher short-term purine intake was associated with more flares in people with gout. [[8]](#food-source-8) [[11]](#food-source-11)
-- **Copper.** Beef liver is especially concentrated. The 150 g braised example contains about **21.4 mg**, compared with EFSA’s habitual-intake reference of **4.9 mg/day for a 70 kg adult**. That daily reference does not predict toxicity from one meal. [[7]](#food-source-7)
-- **Retinol.** Preformed vitamin A can accumulate with repeated high intake. Both cooked examples exceed the **3,000 µg/day** adult upper level for habitual preformed vitamin A intake. Consider portion size, frequency, and vitamin A from other foods and supplements. Avoid liver and liver products during pregnancy or when planning pregnancy. [[6]](#food-source-6)
+Rather than an everyday food, liver is best understood as a concentrated, complementary nutritional resource within a diverse and balanced diet.
 
-## Key Nutritional Highlights
+Folate, vitamin B12 and choline contribute to the interconnected pathways of one-carbon metabolism. Choline also provides a building block for acetylcholine, a neurotransmitter involved in attention and memory, whilst iron and riboflavin support mitochondrial energy production.
 
-- Raw beef liver provides **59.3 µg vitamin B12**, **290 µg folate** and **333 mg choline** per 100 g. [[4]](#food-source-4)
-- It provides **20.4 g protein** per 100 g and contains all nine essential amino acids. [[4]](#food-source-4)
-- Fresh beef liver measured **3.92 mg CoQ10** per 100 g in one study. [[15]](#food-source-15)
+</FoodOverview>
 
-<AdvancedNutrition tabOnly>
+## Overview Continued
 
-<h2 id="advanced-nutrition">Advanced Nutrition</h2>
+Including liver occasionally, alongside fish, eggs, legumes and other protein sources, enriches dietary diversity whilst making better use of a highly nutritious but often overlooked animal co-product.
 
-<h3 id="amino-acids">Amino acids</h3>
+However, liver illustrates why more is not necessarily better. Its exceptionally high concentrations of preformed vitamin A and copper make portion size and frequency particularly important, and liver should be avoided during pregnancy.
 
-Liver supplies cystine, which contributes to cysteine availability. This raw beef liver contains **376 mg per 100 g**, about **425 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
+<span id="health-notice" />
 
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+<NutritionalGuidanceAndSafety>
 
-</AdvancedNutrition>
+- **Vitamin A and frequency.** The 150 g braised beef liver example provides about 14,140 µg of retinol. EFSA’s adult upper level is 3,000 µg/day for habitual intake of preformed vitamin A from all sources. The NHS advises eating liver at most once a week. Avoid liver and liver products during pregnancy or when planning pregnancy [[5]](#food-source-5) [[6]](#food-source-6).
+- **Copper.** The same braised portion provides about 21.4 mg of copper. EFSA’s habitual-intake reference is 4.9 mg/day for a 70 kg adult. That reference does not predict toxicity from one meal [[5]](#food-source-5) [[7]](#food-source-7).
+- **Gout.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats [[8]](#food-source-8) [[11]](#food-source-11).
+- **Cooking.** USDA recommends cooking beef liver to an internal temperature of 71 °C (160 °F), measured with a food thermometer [[14]](#food-source-14).
+
+</NutritionalGuidanceAndSafety>
+
+## Other Nutritional Highlights
+
+- One analysis measured 3.92 mg of CoQ10 per 100 g of fresh beef liver [[15]](#food-source-15).
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Preparation
+### Synergies
 
-- USDA recommends cooking beef liver to an internal temperature of **71 °C (160 °F)**, measured with a food thermometer. [[14]](#food-source-14)
+<FoodAminoAcidProfile details={frontMatter}>
 
-**How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level. [[10]](#food-source-10)
+- **Protein and amino acids.** Raw beef liver supplies about 20.4 g of protein per 100 g and contains all nine indispensable amino acids [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+
+</section>
+
+## Recipes
+
+<FoodRecipes tag="Liver" />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  publicContributions={{
+    'BRS1-FM2-PM6::PM6-DIT-1': 'Choline is a building block for acetylcholine, a brain messenger involved in attention, learning and memory.',
+    'BRS2-FM1-PM1::PM1-DIT-2': 'Folate works with vitamin B12 to recycle homocysteine into methionine. This helps keep methylation, a basic process cells use to modify molecules, running.',
+    'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 helps cells recycle homocysteine into methionine, supporting the methylation reactions that cells, including nerve cells, rely on.',
+    'BRS3-FM2-PM4::PM4-DIT-3': 'Copper is needed by an antioxidant enzyme that helps protect cells from oxidative damage.',
+    'BRS4-FM1-PM1::PM1-DIT-1': 'Iron helps mitochondria turn energy from food into ATP, the form of energy cells use to do their work.',
+    'BRS5-FM1-PM1::PM1-DIT-4': 'Vitamin A supports the renewal and maintenance of the cells that form the protective lining of the intestine.',
+  }}
+  principalRelationshipIds={[
+    'BRS1-FM2-PM6::PM6-DIT-1',
+    'BRS2-FM1-PM1::PM1-DIT-2',
+    'BRS2-FM1-PM1::PM1-DIT-4',
+    'BRS3-FM2-PM4::PM4-DIT-3',
+    'BRS4-FM1-PM1::PM1-DIT-1',
+    'BRS5-FM1-PM1::PM1-DIT-4',
+  ]}
+/>
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+**How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level [[6]](#food-source-6) [[7]](#food-source-7) [[10]](#food-source-10).
 
 ### Cooked liver: a 150 g comparison
 
@@ -325,69 +383,73 @@ The raw and cooked figures come from separate samples and use different weights.
 
 Kaneko et al. (2014) measured the purine values shown for raw liver. USDA and NIH also report **211.3 mg per 100 g** in a separate cooked beef liver sample. That sample does not establish a purine value for the braised beef entry above. [[9]](#food-source-9) [[13]](#food-source-13)
 
-## Recipes
+<AdvancedNutrition tabOnly>
 
-<FoodRecipes tag="Liver" />
+<h2 id="advanced-nutrition">Advanced Nutrition</h2>
 
-<NutritionTable details={frontMatter} />
+<h3 id="amino-acids">Amino acids</h3>
 
-## Substances
+Liver supplies cystine, which contributes to cysteine availability. This raw beef liver contains **376 mg per 100 g**, about **425 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
 
-<FoodSubstancesFromTable details={frontMatter} />
+Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+
+</AdvancedNutrition>
+
+</FoodNutrition>
 
 ## References
 
-[1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients (review)](/docs/papers/BRAIN-Diet-References#latoch_edible_2024).
+[1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients](/docs/papers/BRAIN-Diet-References#latoch_edible_2024). Review of edible offal composition.
 
 [2] Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
 
 <span id="food-source-3" />
 
-[3] [Kulczynski et al. (2019), Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99)
+[3] Kulczynski et al. (2019). [Antioxidative and bioactive compounds in meat and animal products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99). Table 7 lists a separate liver creatine value.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169451/nutrients)
+[4] USDA (2018). [Raw beef liver, FDC 169451](/docs/papers/BRAIN-Diet-References#usda_beef_liver_raw_169451). SR Legacy composition values per 100 g edible raw food.
 
 <span id="food-source-5" />
 
-[5] USDA (2015). Standard Reference Release 28: [Poultry Products, NDB 05661, chicken liver, pan-fried](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg05.pdf); [Beef Products, NDB 13326, beef liver, braised](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg13.pdf). Values per 100 g edible cooked food; 150 g amounts calculated above.
+[5] USDA (2015). [SR28 beef liver, braised (NDB 13326)](/docs/papers/BRAIN-Diet-References#usda_liver_cooked_sr28). The separate [SR28 pan-fried chicken liver record (NDB 05661)](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg05.pdf) supplies the chicken comparator. Both sources report values per 100 g of edible cooked food.
 
 <span id="food-source-6" />
 
-[6] EFSA (2024). [Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8814), conclusions and section 3.8.1. Compare [NHS vitamin A guidance](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020).
+[6] EFSA (2024). [Upper intake level for preformed vitamin A and beta-carotene](/docs/papers/BRAIN-Diet-References#efsa_preformed_vitamin_a_2024). See conclusions and section 3.8.1. Compare [NHS vitamin A guidance](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020) for consumption frequency and pregnancy advice.
 
 <span id="food-source-7" />
 
-[7] EFSA (2023). [Re-evaluation of the existing health-based guidance values for copper and exposure assessment from all sources](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7728).
+[7] EFSA (2023). [Copper health-based guidance and exposure from all sources](/docs/papers/BRAIN-Diet-References#efsa_copper_guidance_2023). Habitual intake reference for copper from all sources.
 
 <span id="food-source-8" />
 
-[8] West Suffolk NHS Foundation Trust. [Gout and diet](https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/6753-1-Gout-and-diet.pdf). Organ-meat advice concerns gout; it is not a universal purine safe-intake limit.
+[8] West Suffolk NHS Foundation Trust (2026). [Gout and diet](/docs/papers/BRAIN-Diet-References#wsh_nhs_gout_diet). Undated guidance accessed in 2026. Organ-meat advice applies to gout.
 
 <span id="food-source-9" />
 
-[9] Kaneko et al. (2014). [Total Purine and Purine Base Content of Common Foodstuffs for Facilitating Nutritional Therapy for Gout and Hyperuricemia](https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html), Table 4.
+[9] Kaneko et al. (2014). [Purines in common foods](/docs/papers/BRAIN-Diet-References#kaneko_purines_food_2014). Table 4 provides the raw liver values.
 
 <span id="food-source-10" />
 
-[10] NIH Office of Dietary Supplements. [Vitamin B12: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/).
+[10] NIH Office of Dietary Supplements (2026). [Vitamin B12 health professional fact sheet](/docs/papers/BRAIN-Diet-References#nih_ods_b12_reference). Reference consulted in 2026.
 
 <span id="food-source-11" />
 
-[11] Zhang et al. (2012, online publication). [Purine-rich foods intake and recurrent gout attacks](https://pmc.ncbi.nlm.nih.gov/articles/PMC3889483/).
+[11] Zhang et al. (2012). [Purine-rich foods and recurrent gout attacks](/docs/papers/BRAIN-Diet-References#zhang_purines_gout_2012). Online publication in 2012.
 
 <span id="food-source-12" />
 
-[12] USDA FoodData Central, SR Legacy. [Raw chicken liver (171060)](https://fdc.nal.usda.gov/food-details/171060/nutrients) and [raw beef liver (169451)](https://fdc.nal.usda.gov/food-details/169451/nutrients).
+[12] USDA (2018). [Raw chicken liver, FDC 171060](/docs/papers/BRAIN-Diet-References#usda_chicken_liver_raw_171060). The raw beef comparator uses the separate [USDA beef liver record](#food-source-4).
 
 <span id="food-source-13" />
 
-[13] USDA and NIH Office of Dietary Supplements (2026). [Database for the Purine Content of Foods, release 3.0](https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/purine-content-of-foods), Tables 1 and 2.
+[13] USDA and NIH Office of Dietary Supplements (2026). [Database for the Purine Content of Foods, release 3.0](/docs/papers/BRAIN-Diet-References#usda_nih_purine_foods_release3). Tables 1 and 2. The cooked beef liver result is from a separate sample.
 
 <span id="food-source-14" />
 
-[14] USDA Food Safety and Inspection Service. [To what temperature should I cook beef?](https://ask.fsis.usda.gov/article/To-what-temperature-should-I-cook-beef)
+[14] USDA Food Safety and Inspection Service (2026). [To what temperature should I cook beef?](/docs/papers/BRAIN-Diet-References#usda_fsis_beef_cooking_temperature). Guidance consulted in 2026. The 71 °C recommendation applies to organ meats.
 
 <span id="food-source-15" />
 
@@ -395,4 +457,4 @@ Kaneko et al. (2014) measured the purine values shown for raw liver. USDA and NI
 
 <span id="food-source-16" />
 
-[16] Harris et al. (1997). [The concentration of creatine in meat, offal and commercial dog food](https://pubmed.ncbi.nlm.nih.gov/9160426/). Uncooked ox liver result. The separate review in [reference 3](#food-source-3), Table 7, lists 16 mg per 100 g for beef liver. The table above uses the Harris measurement alone.
+[16] Harris et al. (1997). [Creatine in meat and offal](/docs/papers/BRAIN-Diet-References#harris_creatine_meat_offal_1997). Uncooked ox liver result. The separate review in [reference 3](#food-source-3), Table 7, lists 16 mg per 100 g for beef liver. The table uses the Harris measurement alone.
