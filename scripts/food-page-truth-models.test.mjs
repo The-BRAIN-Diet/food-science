@@ -379,8 +379,8 @@ test("aubergine Delphinidin card is qualified as parent aglycone glycosides", ()
   assert.equal(row.notes, "Parent aglycone; present principally as glycosides including nasunin.")
   assert.ok(rowEvidencesCompound(row, "nasunin"))
   const substances = readDoc("src/theme/FoodSubstancesFromTable/index.tsx")
-  assert.match(substances, /substance_card_captions/)
-  assert.match(substances, /caption \|\|/)
+  assert.match(substances, /const description = doc.description/)
+  assert.doesNotMatch(substances, /substance_card_captions/)
 })
 
 test("aubergine nasunin is not an Overview → table gap once the glycoside row exists", () => {
