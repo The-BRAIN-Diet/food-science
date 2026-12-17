@@ -384,39 +384,53 @@ legacy_list_image: /img/foods/blueberries/blueberries_thumb.webp
 legacy_main_image: /img/foods/blueberries/blueberries_medium.webp
 substance_review_candidates: []
 ---
-import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 import EvidencePresentation from '@site/src/components/EvidencePresentation';
 
 <FoodOverview hasScience>
 
-Blueberries are rich in **anthocyanins**, the polyphenols that give the berries their blue-purple colour.
+Blueberries are rich in **anthocyanins**, a family of polyphenols responsible for their distinctive blue-purple colour [[1]](#food-source-1). They also provide dietary fibre, vitamin C and manganese.
 
-Human research with wild blueberry powder points to an effect on **endothelial function**, measured by how readily an artery widens as blood flow increases.
+During digestion and metabolism, anthocyanins are transformed into a range of bioactive metabolites, partly through the activity of the gut microbiota [[9]](#food-source-9). Human research suggests that blueberry consumption may support vascular health, particularly the ability of blood vessels to dilate in response to increased blood flow [[6]](#food-source-6).
 
 </FoodOverview>
 
-<NutritionalGuidanceAndSafety>
+export const benefitServing = {grams: 80, preparation: 'whole blueberries', observations: {}}
 
-- **Portions & frequency.** A portion of about 80 g of whole blueberries provides fibre.
+<FoodPageLeadSections>
 
-</NutritionalGuidanceAndSafety>
-
-<span id="other-nutritional-highlights" />
-
-## Key Nutritional Highlights
+<FoodKeyNutritionalHighlights>
 
 - **A mix of blue-purple pigments.** Blueberries contain several anthocyanins. Tested highbush varieties included pigments derived from cyanidin, delphinidin and malvidin, so the colour represents a mixture of compounds [[1]](#food-source-1).
 - **Beyond the original pigments.** During digestion and metabolism, anthocyanins are transformed into other compounds. Researchers are still investigating the range of metabolites produced after eating whole blueberries [[9]](#food-source-9). <FoodStudyDetails><p>The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate, in what amounts, or how they contribute to the effects of whole berries</p></FoodStudyDetails>
 
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A portion of about {benefitServing.grams} g of whole blueberries provides fibre.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
+
+### Sourcing
+
+- **Cultivar and variety.** Anthocyanin and other polyphenol concentrations can vary substantially between blueberry species and cultivars. In one comparison, wild blueberries and commercial lowbush mixtures contained more anthocyanins than the three cultivated highbush varieties tested. Growing conditions, ripeness and storage can also influence composition [[1]](#food-source-1) [[5]](#food-source-5) [[11]](#food-source-11) [[12]](#food-source-12).
+- **Choosing between brands.** Polyphenol content can vary with cultivar, origin and processing. If the pack gives no anthocyanin measurement, brand and price alone give no reliable indication of how much the berries contain [[5]](#food-source-5) [[11]](#food-source-11) [[12]](#food-source-12).
+- **Fresh or frozen.** Both whole-fruit options retain dietary fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
 
 ### Serving suggestions
 
 - Scatter blueberries over porridge or try a [ginger yoghurt and blueberry bowl](/docs/recipes/breakfast/ginger-yogurt-blueberry-bowl/).
 
 </section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
@@ -426,9 +440,47 @@ Human research with wild blueberry powder points to an effect on **endothelial f
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+<FoodNutrition>
+  <NutritionTable details={frontMatter} />
+</FoodNutrition>
+
+## Research Spotlights & Evidence Checks
+
+<EvidencePresentation
+  kind="spotlight"
+  title="What did the wild blueberry trial measure?"
+  exposureContext="Freeze-dried whole wild blueberry powder"
+  summary={<>The trial found a stronger artery-widening response, mixed results on cognitive tasks and greater urinary excretion of phenolic metabolites <a href="#food-source-6">[6]</a> <a href="#food-source-10">[10]</a>.</>}
+>
+
+Healthy adults aged 65–80 received 26 g of freeze-dried wild blueberry powder daily or a matched placebo for 12 weeks. Of 66 randomised participants, 54 contributed to the per-protocol analysis [[6]](#food-source-6).
+
+- **Vascular function.** Brachial flow-mediated dilation was 0.86 percentage points higher with blueberry powder (95% CI 0.56 to 1.17). Average 24-hour systolic blood pressure, a secondary outcome, was 3.59 mmHg lower (95% CI 0.23 to 6.95 lower). Cerebral blood-flow velocity showed no detectable difference [[6]](#food-source-6).
+- **Cognitive tasks.** Immediate recall was 0.85 words higher (95% CI 0.03 to 1.68), while delayed recall was 1.51 words lower (95% CI 0.16 to 2.86 lower). After correction for a missed outlier, task-switching accuracy still favoured blueberries (F(1,45) = 4.08, p = .049). The corrigendum does not give a revised effect size or confidence interval. These are individual results from a battery of tests and leave overall cognitive benefit unresolved [[6]](#food-source-6) [[10]](#food-source-10).
+- **Phenolic metabolite exposure.** Urinary excretion rose by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma phenolic metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor and the microbial contribution unresolved [[6]](#food-source-6).
+
+The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
+
+</EvidencePresentation>
+
+<EvidencePresentation
+  kind="spotlight"
+  title="Brain blood flow and antioxidant defences"
+  summary={<>Brain blood-flow velocity and regional brain perfusion measure different things <a href="#food-source-7">[7]</a>.</>}
+>
+
+Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
+
+</EvidencePresentation>
+
 <BiologicalContributions
   foodId={frontMatter.id}
   principalRelationshipIds={[]}
+  studySummaries={{
+    'blueberries-task-performance': 'In older adults taking wild blueberry powder, immediate recall improved and delayed recall worsened compared with placebo. Task-switching accuracy still favoured blueberries after correction. The overall cognitive effect remains unclear.',
+    'blueberries-phenolic-exposure': 'More phenolic metabolites were excreted in urine after wild blueberry powder. Fasting plasma metabolites and stool microbial composition showed no detectable change.',
+    'blueberries-insulin-sensitivity': 'Insulin sensitivity improved after six weeks of the tested blueberry powder in insulin-resistant adults. A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance.',
+  }}
   rows={[{
     id: 'blueberries-task-performance',
     brs: '1',
@@ -484,7 +536,7 @@ Human research with wild blueberry powder points to an effect on **endothelial f
       <dt>Input</dt><dd>Freeze-dried whole-blueberry powder</dd>
       <dt>Input type</dt><dd>Dietary protocol</dd>
       <dt>Biological role</dt><dd>Insulin-sensitive tissues respond to insulin by taking up glucose.</dd>
-      <dt>Evidence source</dt><dd><div><a href="#food-source-3">Stull et al. (2010)</a>{' '}<FoodStudyDetails><p>After six weeks, insulin sensitivity improved in adults with obesity and insulin resistance who received the tested blueberry powder.</p></FoodStudyDetails></div><div><a href="#food-source-4">Curtis et al. (2019)</a>{' '}<FoodStudyDetails><p>A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance with the preparations tested.</p></FoodStudyDetails></div></dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-3">Stull et al. (2010)</a>{' '}<FoodStudyDetails><p>After six weeks, insulin sensitivity improved in adults with obesity and insulin resistance who received the tested blueberry powder. See the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1-evidence">PM protocol and evidence breakdown</a>.</p></FoodStudyDetails></div><div><a href="#food-source-4">Curtis et al. (2019)</a>{' '}<FoodStudyDetails><p>A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance with the preparations tested. See the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-f6">PM3-F6 study comparison</a>.</p></FoodStudyDetails></div></dd>
       <dt>Limitation</dt><dd>The result applies to the tested formulation, study duration and population.</dd>
       <dt>Dietary input</dt><dd>Admitted tested protocol. 4/8 provisional.</dd>
     </dl>,
@@ -492,39 +544,6 @@ Human research with wild blueberry powder points to an effect on **endothelial f
     evidence: <><a href="#food-source-3">[3]</a>{' '}<a href="#food-source-4">[4]</a></>,
   }]}
 />
-
-<FoodNutrition>
-  <NutritionTable details={frontMatter} />
-</FoodNutrition>
-
-## Research Spotlights & Evidence Checks
-
-<EvidencePresentation
-  kind="spotlight"
-  title="What did the wild blueberry trial measure?"
-  exposureContext="Freeze-dried whole wild blueberry powder"
-  summary={<>The trial found a stronger artery-widening response, mixed results on cognitive tasks and greater urinary excretion of phenolic metabolites <a href="#food-source-6">[6]</a> <a href="#food-source-10">[10]</a>.</>}
->
-
-Healthy adults aged 65–80 received 26 g of freeze-dried wild blueberry powder daily or a matched placebo for 12 weeks. Of 66 randomised participants, 54 contributed to the per-protocol analysis [[6]](#food-source-6).
-
-- **Vascular function.** Brachial flow-mediated dilation was 0.86 percentage points higher with blueberry powder (95% CI 0.56 to 1.17). Average 24-hour systolic blood pressure, a secondary outcome, was 3.59 mmHg lower (95% CI 0.23 to 6.95 lower). Cerebral blood-flow velocity showed no detectable difference [[6]](#food-source-6).
-- **Cognitive tasks.** Immediate recall was 0.85 words higher (95% CI 0.03 to 1.68), while delayed recall was 1.51 words lower (95% CI 0.16 to 2.86 lower). After correction for a missed outlier, task-switching accuracy still favoured blueberries (F(1,45) = 4.08, p = .049). The corrigendum does not give a revised effect size or confidence interval. These are individual results from a battery of tests and leave overall cognitive benefit unresolved [[6]](#food-source-6) [[10]](#food-source-10).
-- **Phenolic metabolite exposure.** Urinary excretion rose by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma phenolic metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor and the microbial contribution unresolved [[6]](#food-source-6).
-
-The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
-
-</EvidencePresentation>
-
-<EvidencePresentation
-  kind="spotlight"
-  title="Brain blood flow and antioxidant defences"
-  summary={<>Brain blood-flow velocity and regional brain perfusion measure different things <a href="#food-source-7">[7]</a>.</>}
->
-
-Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
-
-</EvidencePresentation>
 
 ## References
 
@@ -568,3 +587,11 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
 <span id="food-source-10" />
 
 [10] Wood et al. (2025). [Corrigendum to the wild blueberry vascular and cognitive trial](/docs/papers/BRAIN-Diet-References#wood_wild_blueberry_corrigendum_2025). Corrects baseline characteristics, the model description and the task-switching analysis.
+
+<span id="food-source-11" />
+
+[11] Kalt et al. (1999). [Anthocyanin content and profile within and among blueberry species](https://doi.org/10.4141/P99-009). Compared ripe samples from four Vaccinium species and found variation both within and between species.
+
+<span id="food-source-12" />
+
+[12] Grace et al. (2019). [Simultaneous LC–MS quantification of blueberry anthocyanins and other phenolics](https://pubmed.ncbi.nlm.nih.gov/30502155/). Compared anthocyanins and other phenolic compounds in selected blueberry genotypes.

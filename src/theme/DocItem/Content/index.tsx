@@ -1,4 +1,5 @@
 import {FoodHeroMedia} from '@site/src/components/FoodPagePresentation';
+import {IconPageScope} from '@site/src/components/PlatformIcons';
 import FoodDietaryRelationships from '@site/src/components/FoodDietaryRelationships';
 import AminoAcidComposition from '@site/src/components/AminoAcidComposition';
 import React, {useLayoutEffect, useRef, type ReactNode} from "react"
@@ -172,6 +173,11 @@ export default function DocItemContent({children}: Props): ReactNode {
         : null
 
   const integratedFood = isFoodDoc && frontMatter.food_page_layout === "integrated"
+  const integratedRecipe = metadata.permalink.includes("/docs/recipes/")
+    && frontMatter.recipe_page_layout === "integrated"
+  const iconPageScope = integratedFood ? "food"
+    : isFoodDoc ? "legacy-food"
+    : integratedRecipe ? "recipe" : null
   const heroPhoto = (
     resolvedMainImage && (
       <div className="food-page-hero-wrap">
@@ -215,7 +221,7 @@ export default function DocItemContent({children}: Props): ReactNode {
     <div ref={markdownRef} className={clsx(ThemeClassNames.docs.docMarkdown, "markdown")}>
       <AdvancedNutritionProvider>
       <DocUtilityBar>
-        {syntheticTitle && !integratedFood && (
+        {syntheticTitle && !integratedFood && !integratedRecipe && (
           <header>
             <Heading as="h1">{syntheticTitle}</Heading>
           </header>
@@ -256,7 +262,9 @@ export default function DocItemContent({children}: Props): ReactNode {
       )}
 
         <FoodHeroMedia.Provider value={integratedFood ? heroPhoto : null}>
-          <MDXContent>{children}</MDXContent>
+            <IconPageScope.Provider value={iconPageScope}>
+              <MDXContent>{children}</MDXContent>
+            </IconPageScope.Provider>
         </FoodHeroMedia.Provider>
         {!integratedFood && <AminoAcidComposition frontMatter={frontMatter} />}
         {!integratedFood && metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} />}

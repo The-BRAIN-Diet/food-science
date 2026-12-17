@@ -1,4 +1,5 @@
 import React from "react"
+import {PlatformIcon} from "@site/src/components/PlatformIcons"
 import {canonicalContainsRelationships, pendingFoodRelationship} from "@site/src/data/foodSubstanceRelationships.mjs"
 import {relatedSubstancesForFood, relatedViaLabel} from "@site/src/data/relatedSubstanceRelationships.mjs"
 import {usePluginData} from "@docusaurus/useGlobalData"
@@ -55,7 +56,7 @@ interface FoodSubstancesFromTableProps {
   details: Record<string, unknown>
 }
 
-function DocItemImage({doc, caption, sourceUrl}: {doc: Document; caption?: string; sourceUrl?: string}) {
+function DocItemImage({doc}: {doc: Document}) {
   const isSubstance = doc.permalink.includes("/substances/")
   const inchikey = doc.frontMatter.inchikey as string | undefined
   const inchiImage = doc.frontMatter.inchi_image as string | undefined
@@ -64,7 +65,7 @@ function DocItemImage({doc, caption, sourceUrl}: {doc: Document; caption?: strin
   const ionMatch = ionNotation?.match(/^([A-Za-z]+)(\d*[+-])$/)
   const ionBase = ionMatch?.[1] ?? ionNotation
   const ionCharge = ionMatch?.[2] ?? null
-  const body = caption || (typeof doc.description === "string" ? doc.description : undefined)
+  const description = doc.description
 
   return (
     <article key={doc.title} className="margin-vert--lg">
@@ -87,8 +88,7 @@ function DocItemImage({doc, caption, sourceUrl}: {doc: Document; caption?: strin
           <Link to={doc.permalink}>
             <h3>{doc.title}</h3>
           </Link>
-          {body && <p>{body}</p>}
-          {sourceUrl && <p><a href={sourceUrl}>Source</a></p>}
+          {description && <p>{description}</p>}
         </div>
       </div>
     </article>
@@ -155,24 +155,6 @@ const EXCLUDED_SUBSTANCE_KEYS = new Set([
   "fibre_g",
   "omega3_mg", // aggregate; only show component rows (EPA, DHA, etc.) as substances
 ])
-
-function substanceCardCaption(
-  details: Record<string, unknown>,
-  label: string,
-  doc: Document | null,
-): string | undefined {
-  const map = details.substance_card_captions
-  if (!map || typeof map !== "object" || Array.isArray(map)) return undefined
-  const captions = map as Record<string, unknown>
-  const candidates = [label, doc?.title, doc ? String(doc.title).split("(")[0].trim() : ""]
-  for (const [key, value] of Object.entries(captions)) {
-    if (typeof value !== "string" || !value.trim()) continue
-    if (candidates.some((candidate) => candidate && substanceLabelsOverlap(candidate, key))) {
-      return value.trim()
-    }
-  }
-  return undefined
-}
 
 /**
  * FoodSubstancesFromTable
@@ -388,7 +370,7 @@ export default function FoodSubstancesFromTable({
   const related = relatedSubstancesForFood(details)
   const relatedSection = related.length ? (
     <section className="related-substances" aria-label="Related substances">
-      <h3>Related Substances</h3>
+      <h3>{details.food_page_layout === "integrated" && <PlatformIcon name="substances" />}Related Substances</h3>
       <ul>
         {related.map((item) => (
           <li
@@ -402,9 +384,7 @@ export default function FoodSubstancesFromTable({
             {relatedViaLabel(item.intermediate_label)}
             {" · "}
             {item.relationship_label}
-            {item.contained_amount?.display
-              ? `. ${item.intermediate_label} ${item.contained_amount.display}.`
-              : "."}
+            {"."}
           </li>
         ))}
       </ul>
@@ -438,18 +418,11 @@ export default function FoodSubstancesFromTable({
           {merged.length} substance{merged.length !== 1 ? "s" : ""} in this food
         </summary>
         <div style={{marginTop: "1rem"}}>
-          {merged.map(({label, doc}) => {
-            const edge = directEdges.find((edge) => substanceLabelsOverlap(edge.substance, label))
-            const caption = edge?.recovery_origin ? edge.description : (substanceCardCaption(details, label, doc) || edge?.description)
-            return doc ? (
-              <DocItemImage key={doc.permalink} doc={doc} caption={caption} sourceUrl={edge?.source_reference} />
-            ) : (
-              <div key={label} style={{marginBottom: "0.75rem"}}>
-                <strong>{label}</strong>
-                {caption && <p style={{marginTop: "0.25rem"}}>{caption}</p>}
-              </div>
-            )
-          })}
+          {merged.map(({label, doc}) => doc ? (
+            <DocItemImage key={doc.permalink} doc={doc} />
+          ) : (
+            <div key={label} style={{marginBottom: "0.75rem"}}><strong>{label}</strong></div>
+          ))}
         </div>
       </details>
       {relatedSection}

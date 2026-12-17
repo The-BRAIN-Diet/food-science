@@ -61,11 +61,13 @@ test("B-food public editorial prose has no composition-administration language",
   assert.deepEqual(failures, [])
 })
 
-test("B-food pages omit Highlights or use the canonical Other Nutritional Highlights heading", () => {
+test("Reviewed B-food layouts use the shared Key Nutritional Highlights section", () => {
   const slugs = slugsForLetters(FOODS_DIR_DEFAULT, ["B"])
   for (const slug of slugs) {
     const body = readFood(slug).replace(/^---[\s\S]*?---\n/, "")
-    assert.doesNotMatch(body, /^##\s+Key Nutritional Highlights\s*$/m, slug)
     assert.doesNotMatch(body, /^##\s+Nutritional Highlights\s*$/m, slug)
+    if (!/^<FoodPageLeadSections>$/m.test(body)) continue
+    assert.doesNotMatch(body, /^##\s+(?:Other|Key) Nutritional Highlights\s*$/m, slug)
+    assert.match(body, /<FoodPageLeadSections>[\s\S]*?<FoodKeyNutritionalHighlights>[\s\S]*?<\/FoodKeyNutritionalHighlights>[\s\S]*?<\/FoodPageLeadSections>/, slug)
   }
 })

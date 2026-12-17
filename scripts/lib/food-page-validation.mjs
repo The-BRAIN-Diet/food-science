@@ -42,15 +42,16 @@ export const DOWNSTREAM_METABOLITE_TAGS = new Set([
   "Nitric Oxide",
 ])
 
-export const HIGHLIGHTS_HEADING_CANONICAL = "Other Nutritional Highlights"
+export const HIGHLIGHTS_HEADING_CANONICAL = "Key Nutritional Highlights"
 export const HIGHLIGHTS_HEADING_SUPERSEDED = Object.freeze([
-  "Key Nutritional Highlights",
+  "Other Nutritional Highlights",
   "Nutritional Highlights",
 ])
 
 const HIGHLIGHTS_HEADING_RES = [
   /^##\s+Other Nutritional Highlights\s*$/m,
   /^##\s+Key Nutritional Highlights\s*$/m,
+  /^<FoodKeyNutritionalHighlights\b/m,
   /^##\s+Nutritional Highlights\s*$/m,
 ]
 
@@ -106,7 +107,9 @@ export function hasEaaSection(content, layout) {
   if (layout === "integrated") {
     const context = extractSection(content, /^##[ \t]+Food Context[ \t]*$/m, [/^##[ \t]+/m])
     const synergies = context && extractSection(context, /^###[ \t]+Synergies[ \t]*$/m, [/^###[ \t]+/m])
-    return Boolean(synergies && /^<FoodAminoAcidProfile\b/m.test(synergies))
+    const highlights = extractSection(content, /^<FoodKeyNutritionalHighlights(?:\s[^>]*)?>$/m, [/^<\/FoodKeyNutritionalHighlights>/m])
+    return Boolean((synergies && /^<FoodAminoAcidProfile\b/m.test(synergies)) ||
+      (highlights && /^<FoodAminoAcidProfile\b/m.test(highlights)))
   }
   return /^###\s+Essential\s+Amino\s+Acid\s+Profile\s*$/m.test(content)
 }
@@ -218,6 +221,13 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     }
 
     const highlightsPos = highlightsSectionIndex(content)
+    const usesSharedOrder = /^<FoodPageLeadSections>/m.test(content)
+    if (fm.safety_priority !== undefined && typeof fm.safety_priority !== "boolean") {
+      issues.push("safety_priority must be a boolean")
+    }
+    if (fm.safety_priority === true && !usesSharedOrder) {
+      issues.push("safety_priority requires <FoodPageLeadSections>")
+    }
     if (fm.food_page_layout === "integrated") {
       const guidance = [...content.matchAll(/^<NutritionalGuidanceAndSafety\b[^>]*>/gm)]
       if (guidance.length > 1) issues.push("Use one Nutritional Guidance & Safety section")
@@ -225,8 +235,9 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
         const pos = guidance[0].index
         const overviewEnd = content.search(/^<\/FoodOverview>/m)
         if (overviewEnd === -1 || pos <= overviewEnd ||
-          [highlightsPos, positions.foodContext, positions.recipes].some((next) => next !== -1 && pos >= next)) {
-          issues.push("Section order: Nutritional Guidance & Safety must follow FoodOverview and precede Highlights, Food Context and Recipes")
+          (highlightsPos !== -1 && highlightsPos >= pos) ||
+          [positions.foodContext, positions.recipes].some((next) => next !== -1 && pos >= next)) {
+          issues.push("Author Key Nutritional Highlights before Nutritional Guidance & Safety and both before Food Context and Recipes")
         }
       }
     }
@@ -271,11 +282,23 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     if (recipesIdx !== -1 && nutritionIdx !== -1 && recipesIdx > nutritionIdx) {
       issues.push("Component order: <FoodRecipes /> block should appear before <NutritionTable />")
     }
-    if (fm.food_page_layout === "integrated" && nutritionIdx !== -1 && substancesIdx > nutritionIdx) {
+    if (usesSharedOrder && nutritionIdx !== -1 && substancesIdx > nutritionIdx) {
       issues.push("Component order: ## Substances should appear before <NutritionTable /> on integrated food pages")
     }
-    if (fm.food_page_layout !== "integrated" && nutritionIdx !== -1 && substancesIdx !== -1 && nutritionIdx > substancesIdx) {
+    if (!usesSharedOrder && fm.food_page_layout !== "integrated" && nutritionIdx !== -1 && substancesIdx !== -1 && nutritionIdx > substancesIdx) {
       issues.push("Component order: <NutritionTable /> should appear before ## Substances")
+    }
+
+    if (usesSharedOrder) {
+      const benefitsPos = content.search(/^<FoodBenefitSummarySlot\s*\//m)
+      const evidencePos = content.search(/^<BiologicalContributions\b/m)
+      if (benefitsPos !== -1 && (benefitsPos >= recipesIdx ||
+          (positions.foodContext !== -1 && benefitsPos <= positions.foodContext))) {
+        issues.push("Section order: Health Benefits follows Food Context and precedes Recipes")
+      }
+      if (evidencePos !== -1 && nutritionIdx !== -1 && evidencePos <= nutritionIdx) {
+        issues.push("Section order: Explore the Evidence follows Nutritional Composition")
+      }
     }
 
     const refsSection = extractSection(content, /^##\s+References\s*$/m, [])

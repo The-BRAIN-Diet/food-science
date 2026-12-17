@@ -22,6 +22,23 @@
   letter-spacing: -.06em;
   margin: 0 0 .85rem;
 }
+.food-layout-food-hero[data-recipe-hero] h1 {
+  font-size: clamp(2.15rem, 5.2cqi, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+.food-layout-food-hero h1.food-layout-qualified-title {
+  font-size: clamp(2.625rem, 8.3cqi, 5.625rem);
+}
+.food-layout-qualified-title > span {
+  white-space: nowrap;
+}
+.food-layout-qualified-title > small {
+  display: inline-block;
+  font-size: .56em;
+  letter-spacing: -.035em;
+}
 .food-layout-food-hero > :is(header, p, nav) {grid-column: 1}
 .food-layout-food-hero .food-page-hero-wrap {
   grid-column: 2;
@@ -58,6 +75,7 @@
   border-inline-start: 3px solid var(--ifm-color-primary);
   margin-bottom: 1.25rem;
 }
+[data-theme='dark'] .food-layout-practical {background: var(--ifm-background-color)}
 .food-layout-practical h2 {font-size: 1.15rem; margin: 0 0 .4rem; scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem)}
 .food-layout-practical p, .food-layout-practical ul {margin: 0}
 .food-layout-practical li + li {margin-top: .35rem}
@@ -110,14 +128,24 @@
 .markdown:has(.food-layout-food-hero) [id^="food-source-"] {
   scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
 }
-.food-layout-hero-links {
+.food-layout-food-hero > .food-layout-hero-links {
+  grid-column: 1 / -1;
   display: flex;
   flex-wrap: wrap;
   gap: .25rem .9rem;
   margin-top: .65rem;
   font-size: .9rem;
 }
-.food-layout-hero-links a {text-decoration: underline; text-underline-offset: .15em}
+.food-layout-hero-links a {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.markdown:has(.food-layout-food-hero) :is(#food-benefit-summary, #recipes) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem);
+}
 .food-layout-page-disclosure {
   border: 1px solid var(--ifm-color-emphasis-300);
   border-radius: .6rem;
@@ -146,7 +174,7 @@
   scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem);
 }
 @media (max-width: 996px) {
-  .food-layout-hero-links a {min-height: 36px; display: inline-flex; align-items: center}
+  .food-layout-hero-links a {min-height: 36px}
 }
 @media (max-width: 430px) {
   .food-layout-hero-links {font-size: .82rem; column-gap: .6rem}
@@ -186,3 +214,117 @@
 }
 .food-layout-study-details > summary::-webkit-details-marker {display: none}
 .food-layout-study-details > summary:hover {color: var(--ifm-link-hover-color)}
+
+.food-benefit-preview {
+  margin-block: 1.25rem 1.75rem;
+  --food-benefit-separator: color-mix(in srgb, currentColor 14%, transparent);
+  --food-benefit-muted: var(--ifm-color-emphasis-700);
+}
+
+.food-benefit-preview > .food-layout-context-panel {
+  margin-bottom: 0;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+  border-block-end: 1px solid var(--ifm-color-emphasis-500);
+}
+
+.food-benefit-preview table {
+  display: table;
+  margin-block-start: 0;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border: 0;
+  color: var(--ifm-font-color-base);
+}
+
+.food-benefit-preview table tr,
+.food-benefit-preview table th,
+.food-benefit-preview table td {
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.food-benefit-preview table tr {
+  border-bottom: 1px solid var(--food-benefit-separator);
+}
+
+.food-benefit-preview table tbody tr:last-child {border-bottom: 0}
+.food-benefit-preview table th,
+.food-benefit-preview table td {
+  padding: .9rem .65rem;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.food-benefit-preview table th {font-weight: 500}
+.food-benefit-preview th:first-child {width: 29%}
+.food-benefit-preview th:last-child {width: 22%}
+.food-benefit-preview table :is(th, td):last-child {text-align: right}
+.food-benefit-preview td:first-child {position: relative; padding-inline-start: .8rem}
+.food-benefit-preview td:first-child::before {
+  content: '';
+  position: absolute;
+  inset-block: .95rem;
+  inset-inline-start: 0;
+  width: 3px;
+  background: var(--brs-accent-identity, transparent);
+}
+.food-benefit-preview td:first-child strong {font-weight: 500}
+.food-benefit-preview td:first-child small {
+  display: block;
+  margin-top: .2rem;
+  font-size: .85rem;
+  line-height: 1.35;
+  color: var(--ifm-link-color);
+}
+.food-benefit-preview td:nth-child(2) {font-size: 1rem; font-weight: 400; line-height: 1.6}
+.food-benefit-preview td:last-child strong {font-size: 1.3125rem; font-weight: 400; line-height: 1.2}
+.food-benefit-preview td:last-child small {display: block; color: var(--food-benefit-muted)}
+.food-benefit-preview a {color: inherit; text-decoration: none}
+.food-benefit-preview a:hover,
+.food-benefit-preview a:focus-visible {text-decoration: underline; text-underline-offset: .18em}
+.food-benefit-preview .food-benefit-link {display: block}
+.food-benefit-preview .food-benefit-link span {color: var(--food-benefit-muted); white-space: nowrap}
+
+@media (max-width: 600px) {
+  .food-benefit-preview table th,
+  .food-benefit-preview table td {padding-inline: .4rem}
+  .food-benefit-preview th:first-child {width: 30%}
+  .food-benefit-preview th:last-child {width: 24%}
+  .food-benefit-preview td:first-child {padding-inline-start: .65rem}
+}
+
+.food-benefit-preview h2 {margin-top: 0; font-size: clamp(1.65rem, 3cqi, 2rem)}
+#food-benefit-summary > .platform-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -.125em;
+}
+.food-benefit-serving strong {font-size: 1.125rem; font-weight: 500}
+.food-benefit-serving b {font-size: 1.375rem; font-weight: 500; white-space: nowrap}
+
+.markdown:has(.food-layout-food-hero) #amino-acid-composition {
+  margin-block-end: 1.25rem;
+}
+
+.recipe-provision-sources {
+  background: none;
+  border: 0;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+.recipe-provision-sources > summary {
+  cursor: pointer;
+  padding: .2rem 0;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.recipe-provision-sources ul {
+  margin: .5rem 0 0;
+  padding-inline-start: 1.15rem;
+  text-align: start;
+}
+.recipe-provision-sources li + li {margin-top: .55rem}

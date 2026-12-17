@@ -128,12 +128,18 @@ nutrition_default_combination: >-
 nutrition_assumptions:
   - Sodium excludes salt added to taste.
   - Spinach and cooked quinoa are the calculated defaults where the recipe offers a choice.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/savoury-greens-egg-skillet.jpg" alt="Savoury Greens & Egg Breakfast Skillet" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Savoury Greens & Egg Breakfast Skillet">
 
 A warm, savoury breakfast built around eggs, greens, and whole-food carbohydrates. This skillet provides a balanced combination of protein, fibre, and healthy fats to support steady morning energy and satiety.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (1 serving)
 

@@ -133,15 +133,25 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
 ---
-import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <span id="overview" />
 
-<FoodOverview hasScience>
+<FoodOverview hasScience deemphasizeTitleQualifier>
 
-Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries. Their red colour comes from anthocyanin pigments, part of the range of polyphenols they contain. The whole fruit also provides vitamin C and fibre. Sour cherry juice and concentrates have attracted scientific interest for their potential effects on sleep, inflammation and exercise recovery, although findings vary according to the preparation, dose and population studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries. Their red colour comes from anthocyanin pigments, part of the range of polyphenols they contain. Sour cherry juice and concentrates have attracted scientific interest for their potential effects on sleep, inflammation and exercise recovery, although findings vary according to the preparation, dose and population studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
 
 </FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Polyphenol diversity.** Anthocyanins give sour cherries their red colour. The fruit also contains other polyphenols, including flavonols, and the mix varies with the variety and product [[5]](#food-source-5).
+- **Naturally occurring melatonin.** Melatonin helps signal biological night in humans and has been measured in Montmorency and Balaton cherries. Its presence in the fruit leaves open whether eating whole cherries affects sleep [[6]](#food-source-6).
+- **Fibre and vitamin C.** Whole sour cherries provide both, whilst juice and concentrate can have different nutritional profiles.
+
+</FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
@@ -150,7 +160,7 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 </NutritionalGuidanceAndSafety>
 
-<span id="key-nutritional-highlights" />
+</FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
@@ -158,7 +168,7 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 ### Preparation
 
-- **Whole fruit.** Pit fresh sour cherries before cooking. Simmer the fruit gently until it softens.
+- **Whole fruit.** Pit fresh sour cherries before cooking.
 
 ### Sourcing
 
@@ -166,9 +176,11 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 ### Serving suggestions
 
-- Spoon sour cherry compote over porridge or plain yoghurt.
+- Spoon [sour cherry and chia compote](/docs/recipes/breakfast/sour-cherry-compote/) over porridge, or try it in the [evening bowl with yoghurt, oats and walnuts](/docs/recipes/breakfast/sour-cherry-chia-yoghurt-evening-bowl/).
 
 </section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
@@ -178,14 +190,26 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+<FoodNutrition>
+
+The composition table describes raw sour cherries.
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
 <BiologicalContributions
   foodId={frontMatter.id}
+  studySummaries={{
+    'tart-cherry-circadian-pm3': 'The tested tart cherry juice concentrate increased urinary excretion of a melatonin metabolite. Effects on melatonin synthesis or circadian timing remain unresolved. The result applies to the tested concentrate.',
+  }}
   rows={[{
     id: 'tart-cherry-circadian-pm3',
     brs: 'X',
     accent: 'circadian',
     heading: 'Circadian rhythm regulation',
     preview: 'Circadian candidate for melatonin availability',
+    reference: 2,
     context: '',
     kind: 'Food',
     title: 'Tart cherry juice concentrate',
@@ -228,14 +252,6 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
   }]}
 />
 
-<FoodNutrition>
-
-The composition table describes raw sour cherries.
-
-<NutritionTable details={frontMatter} />
-
-</FoodNutrition>
-
 ## References
 
 [1] <span id="food-source-1" />Losso et al. (2018). [Tart cherry juice and sleep in an insomnia pilot](/docs/papers/BRAIN-Diet-References#losso_pilot_2018).
@@ -245,3 +261,7 @@ The composition table describes raw sour cherries.
 [3] <span id="food-source-3" />Pigeon et al. (2010). [Tart cherry juice blend and sleep in older adults with insomnia](https://pubmed.ncbi.nlm.nih.gov/20438325/).
 
 [4] <span id="food-source-4" />Bell et al. (2016). [Montmorency tart cherry concentrate and recovery after prolonged intermittent exercise](https://pubmed.ncbi.nlm.nih.gov/27455316/). Tested concentrate in male footballers and measured recovery and inflammatory markers.
+
+[5] <span id="food-source-5" />Kirakosyan et al. (2009). [Polyphenol profiles of sour cherry varieties and products](/docs/papers/BRAIN-Diet-References#kirakosyan_tart_cherry_profiles_2009).
+
+[6] <span id="food-source-6" />Burkhardt et al. (2001). [Melatonin measured in Montmorency and Balaton sour cherries](/docs/papers/BRAIN-Diet-References#burkhardt_tart_cherry_melatonin_2001).

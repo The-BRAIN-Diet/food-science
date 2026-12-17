@@ -109,7 +109,7 @@ export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactEleme
   }
 
   return (
-    <div className="bok-tag-list">
+    <div className="bok-tag-list" data-food-recipes="">
       <details open>
         <summary
           style={{

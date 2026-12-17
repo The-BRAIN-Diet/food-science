@@ -379,8 +379,8 @@ test("aubergine Delphinidin card is qualified as parent aglycone glycosides", ()
   assert.equal(row.notes, "Parent aglycone; present principally as glycosides including nasunin.")
   assert.ok(rowEvidencesCompound(row, "nasunin"))
   const substances = readDoc("src/theme/FoodSubstancesFromTable/index.tsx")
-  assert.match(substances, /substance_card_captions/)
-  assert.match(substances, /caption \|\|/)
+  assert.match(substances, /const description = doc.description/)
+  assert.doesNotMatch(substances, /substance_card_captions/)
 })
 
 test("aubergine nasunin is not an Overview → table gap once the glycoside row exists", () => {
@@ -863,8 +863,8 @@ test("food-page editorial guidance and letter-audit schema are documented withou
   assert.match(schema, /not a fourth Source of Truth/)
   assert.match(schema, /Every substantive detail must have \*\*one primary home\*\*/)
   assert.match(schema, /summary-to-detail progression/)
-  assert.match(schema, /The canonical Highlights heading is \*\*Other Nutritional Highlights\*\*/)
-  assert.match(schema, /superseded headings `Key Nutritional Highlights` and `Nutritional Highlights`/)
+  assert.match(schema, /The canonical section name is \*\*Key Nutritional Highlights\*\*/)
+  assert.match(schema, /shared heading renderer displays that name for older Markdown headings/)
   assert.match(schema, /Do not require a minimum number of bullets/)
   assert.match(schema, /typical portion, serving weight, or 100 g table-interpretation notes/)
   assert.match(schema, /Dietary-pattern or frequency advice is not Preparation/)
@@ -913,7 +913,7 @@ test("food-page editorial guidance and letter-audit schema are documented withou
   assert.ok(records.records.every((row) => FOOD_PAGE_ROLES.includes(row.role)))
 })
 
-test("canonical Highlights heading is Other Nutritional Highlights and superseded names stay non-canonical", async () => {
+test("canonical Key Nutritional Highlights heading keeps legacy names compatible", async () => {
   const { HIGHLIGHTS_HEADING_CANONICAL, HIGHLIGHTS_HEADING_SUPERSEDED, runCanonicalValidation } = await import(
     "./lib/food-page-validation.mjs"
   )
@@ -921,13 +921,13 @@ test("canonical Highlights heading is Other Nutritional Highlights and supersede
   const validation = readDoc("scripts/lib/food-page-validation.mjs")
   const architecture = readDoc("system/food-page-build-architecture.md")
 
-  assert.equal(HIGHLIGHTS_HEADING_CANONICAL, "Other Nutritional Highlights")
-  assert.deepEqual([...HIGHLIGHTS_HEADING_SUPERSEDED], ["Key Nutritional Highlights", "Nutritional Highlights"])
-  assert.match(schema, /## Other Nutritional Highlights/)
-  assert.match(architecture, /## Other Nutritional Highlights/)
+  assert.equal(HIGHLIGHTS_HEADING_CANONICAL, "Key Nutritional Highlights")
+  assert.deepEqual([...HIGHLIGHTS_HEADING_SUPERSEDED], ["Other Nutritional Highlights", "Nutritional Highlights"])
+  assert.match(schema, /\*\*Key Nutritional Highlights\*\*/)
+  assert.match(architecture, /## Key Nutritional Highlights/)
   assert.doesNotMatch(validation, /expected 3–6 bullets/)
   assert.doesNotMatch(validation, /Missing section: ## Other Nutritional Highlights/)
-  assert.match(validation, /HIGHLIGHTS_HEADING_CANONICAL = "Other Nutritional Highlights"/)
+  assert.match(validation, /HIGHLIGHTS_HEADING_CANONICAL = "Key Nutritional Highlights"/)
   const almonds = runCanonicalValidation("docs/foods", "almonds")
   const knhBulletFail = almonds.some((row) => row.issues.some((issue) => /3–6 bullets/.test(issue)))
   const missingOther = almonds.some((row) =>

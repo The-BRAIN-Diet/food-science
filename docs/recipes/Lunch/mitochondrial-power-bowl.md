@@ -134,12 +134,16 @@ nutrition_assumptions:
   - >-
     The recipe declares no serving count; the quantities describe a single bowl,
     so one serving is used. See the editorial list.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/mitochondrial-power-bowl.jpg" alt="Mitochondrial Power Bowl" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Mitochondrial Power Bowl">
 
 A vibrant, nutrient-dense bowl combining nitrate-rich leafy greens and beets with polyphenol-packed berries, nuts, and seeds. This Mediterranean-inspired meal provides magnesium, B vitamins, polyphenols, and fibre — nutrients studied for their roles in energy metabolism and antioxidant defence.
+
+</RecipeOverview>
 
 ## Ingredients
 

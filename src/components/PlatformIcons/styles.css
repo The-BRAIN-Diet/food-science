@@ -1,0 +1,19 @@
+.platform-icon {
+  display: inline-block;
+  flex: none;
+  width: 1.375rem;
+  height: 1.375rem;
+  margin-inline-end: .4rem;
+  vertical-align: -.2em;
+  color: inherit;
+}
+
+.platform-icon--inline {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+/* Keep icon-bearing headings visible below the sticky navigation on deep links. */
+:is(h2, h3):has(> .platform-icon) {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 3.5rem);
+}

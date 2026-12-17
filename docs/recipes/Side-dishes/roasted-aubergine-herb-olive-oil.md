@@ -86,16 +86,22 @@ nutrition_assumptions:
   - >-
     Aubergine is calculated at its raw weight; roasting removes water but does not
     add or remove nutrients.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/Roasted-eggplant.webp" alt="Roasted aubergine with herb olive oil and balsamic drizzle" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Roasted aubergine with herb olive oil and balsamic drizzle">
 
 This aubergine dish is built around a two-stage roasting method: first to soften and caramelise the flesh, then to absorb a late-added herb oil that carries garlic, thyme, rosemary, and chilli. Adding the oil toward the end prevents scorching while allowing the aubergine to soak up flavour and develop a glossy finish.
 
 A small drizzle of balsamic vinegar at serving sharpens the dish and balances the richness of the olive oil.
 
 ---
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (serves 4)
 

@@ -11,8 +11,8 @@ tags:
   - Polyphenol
   - Thymol
   - Carvacrol
-list_image: /img/icons/ingredients.svg
-main_image: /img/icons/ingredients.svg
+list_image: /img/foods/thyme/thyme_thumb.webp
+main_image: /img/foods/thyme/thyme_medium.webp
 nutrition_per_100g:
   fat_g: 7.43
   carbs_g: 63.94

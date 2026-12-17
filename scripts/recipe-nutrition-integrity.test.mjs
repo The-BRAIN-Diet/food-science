@@ -467,7 +467,7 @@ test("each recipe publishes its per-serving figures in exactly one place", () =>
   for (const {file, raw} of recipePages()) {
     const calls = raw.match(/<RecipeNutrition\b/g) || []
     assert.equal(calls.length, 1, `${file} should call RecipeNutrition exactly once`)
-    const section = raw.split(/^## /m).find((part) => part.startsWith("Nutrition"))
+    const section = raw.split(/^## /m).find((part) => /^Nutrition\s*$/m.test(part.split("\n", 1)[0]))
     assert.ok(section, `${file} needs a "## Nutrition" heading`)
     assert.match(section, /<RecipeNutrition details=\{frontMatter\} \/>/, file)
   }
@@ -969,7 +969,8 @@ test("recipes cannot consume a withdrawn record", () => {
   // Recipes may retain an ingredient with withdrawn composition; they cannot calculate its totals.
   for (const file of walkMd(RECIPES_DIR)) {
     const data = matter(fs.readFileSync(file, "utf8")).data
-    if ((data.recipe_ingredients || []).some((ing) => slugs.has(String(ing.food_slug || ing.food)))) {
+    const {ingredients} = normalizeRecipeIngredients(data)
+    if (ingredients.some((ing) => isDefaultIncluded(ing) && slugs.has(String(ing.food_slug || ing.food)))) {
       const result = calculateRecipeNutrition(data, foodDocs)
       assert.equal(result.status, "pending", path.basename(file))
       assert.ok(result.blockers.length > 0)

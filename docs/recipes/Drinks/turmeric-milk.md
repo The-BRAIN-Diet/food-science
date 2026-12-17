@@ -74,12 +74,16 @@ nutrition_assumptions:
   - >-
     Black pepper is listed as optional in the recipe, so the default total is milk
     plus turmeric. Adding ½ tsp black pepper contributes about 3 kcal.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/Turmeric_Milk.jpg" alt="Turmeric Milk" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Turmeric Milk">
 
 Turmeric milk combines turmeric (curcumin) with milk or plant-based milk. Curcumin is fat-soluble, so the fat in milk can improve its absorption; black pepper (piperine) is also associated with enhanced curcumin absorption. This warming drink is ideal for evening consumption.
+
+</RecipeOverview>
 
 ## Ingredients
 

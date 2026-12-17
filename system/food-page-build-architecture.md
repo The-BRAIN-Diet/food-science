@@ -55,7 +55,7 @@ These influence **how** content is written or repaired; they do not generate the
 | Section | What creates it | Type |
 |--------|------------------|------|
 | **Overview** | Markdown body: `## Overview` + concise paragraphs. Rendered as MDX. Editorial responsibilities: `system/food-page-schema.md`. | Handwritten in the page. |
-| **Other Nutritional Highlights** | Markdown body: `## Other Nutritional Highlights` when residual interpretation has no better home. Optional. Canonical heading, residual-section rules, and public/internal prose split: `system/food-page-schema.md`. Existing pages may still use the superseded `Key Nutritional Highlights` heading. | Handwritten in the page. |
+| **Key Nutritional Highlights** | Use the shared component when reviewing a page, or `## Key Nutritional Highlights` in legacy Markdown. Keep existing heading anchors. Omit when no distinctive content is available. See `system/food-page-schema.md`. | Handwritten in the page. |
 | **Essential Amino Acid Profile** | Markdown body: `### Essential Amino Acid Profile` + researched food-specific prose, only when the food is a meaningful protein/EAA source in normal use. Per-100 g protein is a review trigger, not an automatic gate. | Handwritten after editorial verification; historical template text may remain pending review. |
 | **Nutritional Table (per 100 g)** | Body contains `<NutritionTable details={frontMatter} />`. **Component:** `src/components/NutritionTable.tsx`. Reads `nutrition_per_100g`, `nutrition_source`, `nutrition_supplementary_sources`, optional `nutrition_functional_metrics`; splits the panel into **Core nutrients**, **Key vitamins and minerals** (composition + ≥15% adult RI; tags are not a whitelist), collapsed **Advanced Nutrition** (other quantitative micros; not a fourth `<h3>`), **Bioactive compounds** (publicly admitted individual fatty acids such as linoleic / ALA / EPA / DHA from `nutrition_per_100g` + supplementary rows, including qualitative `Present — quantity not established`), and optional **Functional metrics**; uses `src/data/nutritionTableMapping.ts` for keys and labels; renders provenance and supplementary source notes. If no nutrition data, returns `null`. | Rendered by component from front matter; block placement in body by one-time script (and/or handwritten). |
 | **Recipes** | Body: `## Recipes` + `<FoodRecipes tag="Beef" />`. **Component:** `src/theme/FoodRecipes/index.tsx`. Uses plugin data `category-listing`; finds docs tagged with the given tag (e.g. "Beef"); renders list. | Handwritten heading + component; component renders from tag index. |
@@ -64,7 +64,7 @@ These influence **how** content is written or repaired; they do not generate the
 | **Biological Target Matrix** | Body: `## Biological Target Matrix` + `<FoodMatrix tag="Beef" />`. **Component:** `src/theme/FoodMatrix/index.tsx`. Uses tag to find food’s substance tags, then builds Food → Substances → Biological Targets → Therapeutic Areas table from plugin data. | Handwritten heading + component; component renders from tags and plugin data. |
 | **References** | Body: `## References` + bullet list. Links point to `docs/papers/BRAIN-Diet-References#citationKey`. Entries must exist in `static/bibtex/BRAIN-diet.bib` and survive page deduplication (by DOI/URL) to appear; see Foods-Pages.mdc “References and connection to BibTeX”. | Handwritten in the page. |
 
-So: **Overview, Other Nutritional Highlights (optional), Food Context, References** = handwritten. **EAA** = script-inserted (repair) or handwritten. **Nutrition table** = component from front matter. **Substances** = component from front matter (table-driven). **Recipes** and **Biological Target Matrix** = components from tag/doc index.
+So: **Overview, Key Nutritional Highlights (optional), Food Context, References** = handwritten. **EAA** = script-inserted (repair) or handwritten. **Nutrition table** = component from front matter. **Substances** = component from front matter (table-driven). **Recipes** and **Biological Target Matrix** = components from tag/doc index.
 
 ---
 
@@ -127,14 +127,14 @@ These files define **writing** and **structure** rules and **automatic repairs**
 
 ## 6. Food-page layouts
 
-**Integrated.** The `food_page_layout: integrated` flag opts a food into the shared hero, contribution matrix and nutrition disclosure. Author practical guidance after `FoodOverview` with `NutritionalGuidanceAndSafety`. Keep the existing components and source anchors. Use the shared `food-layout-context-panel` style for an existing Food Context section and keep the shared Recipes list open by default. The [food-page schema](food-page-schema.md#integrated-template-for-new-authoring-and-approved-migrations) controls the integrated section sequence and editorial responsibilities. Blueberries, Kimchi and Rice are the reference pages. The shared FoodAminoAcidProfile renders eligible explanation and existing composition data under Food Context → Synergies, retaining the profile and source-disclosure anchors. Legacy pages keep their existing heading and automatic page-end composition disclosure.
+**Integrated.** The `food_page_layout: integrated` flag opts a food into the shared hero, contribution matrix and nutrition disclosure. Follow the integrated reading order in the schema. Place `FoodBenefitSummarySlot` before Recipes where the summary is eligible and `BiologicalContributions` after `FoodNutrition`. Keep the existing components and source anchors. Use the shared `food-layout-context-panel` style for an existing Food Context section and keep the shared Recipes list open by default. The [food-page schema](food-page-schema.md#integrated-template-for-new-authoring-and-approved-migrations) controls the integrated section sequence and editorial responsibilities. Blueberries, Kimchi and Rice are the reference pages. The shared FoodAminoAcidProfile renders the explanation and existing composition data under Key Nutritional Highlights or, where the profile explains meaningful complementarity, Food Context → Synergies, retaining the profile and source-disclosure anchors. Legacy pages keep their existing heading and automatic page-end composition disclosure.
 
 ### Legacy section order
 
 As implemented in the body of a standard food page (e.g. beef.md) and as specified in Foods-Pages.mdc and `system/food-page-model.md`:
 
 1. **Overview** (`## Overview` + prose)
-2. **Other Nutritional Highlights** (`## Other Nutritional Highlights` when present; optional residual section — `system/food-page-schema.md`)
+2. **Key Nutritional Highlights** (`## Key Nutritional Highlights` when present; optional residual section — `system/food-page-schema.md`)
 3. **Food Context** (`## Food Context` + optional `### Sourcing`, `### Synergies`, `### Preparation`; framework/practical context)
 4. **Essential Amino Acid Profile** (`### Essential Amino Acid Profile` + prose; only when verified as meaningful in normal dietary use; omitted otherwise)
 5. **Nutrition (per 100 g)** (`<NutritionTable details={frontMatter} />`)
@@ -172,3 +172,7 @@ This order is **not** generated by a single template; it is the order of heading
   - **Biological Target Matrix:** Rendered by FoodMatrix from the food’s **tags** (e.g. Creatine, CoQ10, Iron, Zinc, …) and the tag→doc map; not from the nutrition table.
 
 This is the definitive current page-build architecture for food pages as implemented in the codebase today.
+
+### Shared food-page lead sections
+
+Use `FoodPageLeadSections` for the highlights and guidance in both reviewed layouts. Author highlights before guidance. The renderer reverses them in DOM order for an explicitly reviewed `safety_priority: true`. Use `FoodKeyNutritionalHighlights` to render the heading, Lightbulb icon and compatibility anchor. Legacy Markdown headings keep their anchors and display the canonical label through the shared heading mapping.

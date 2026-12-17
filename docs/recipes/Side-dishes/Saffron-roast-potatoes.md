@@ -72,16 +72,20 @@ nutrition_assumptions:
     Olive oil is the calculated roasting fat. Potatoes absorb only part of the
     roasting fat in practice; the full stated amount is counted, which overstates
     fat and energy somewhat.
+recipe_page_layout: integrated
 ---
-# Saffron Roast Potatoes
 
-<img src="/img/recipes/htc-crunchy-roast-potatoes-with-saffron.webp" alt="Saffron roast potatoes" width="480" />
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-## Overview
+<RegisteredAnchor as="span" id="saffron-roast-potatoes" />
+
+<RecipeOverview imageAlt="Saffron roast potatoes">
 
 These roast potatoes are designed to deliver crisp edges, soft centres, and a warm saffron aroma without overpowering the dishes they accompany. The method separates the structural roasting fat from the aromatic finishing oil, allowing the potatoes to develop a proper crust while preserving the colour and fragrance of the saffron. 
 
 Keeping the saffron oil simple helps maintain a clear golden tone, allowing the potatoes to contribute both texture and visual contrast to the plate.
+
+</RecipeOverview>
 
 ## Proviso
 
@@ -94,6 +98,8 @@ The herb oil used alongside the roasted aubergine side dish also contains roughl
 Together, these elements illustrate how even traditional starch-based sides can be paired with herbs, spices, and high-quality fats to increase flavour complexity and ingredient diversity.
 
 ---
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (serves 4)
 

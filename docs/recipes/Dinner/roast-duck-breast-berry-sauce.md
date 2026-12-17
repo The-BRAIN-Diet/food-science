@@ -119,18 +119,24 @@ recipe_ingredients:
     calculation_weight_g: null
     included_in_default: false
     excluded_reason: added to taste, so it is not part of an exact sodium total
+recipe_page_layout: integrated
 ---
-# Roast Duck Breast with Berry Sauce
 
-<img src="/img/recipes/duck%20with%20saffron%20potatoes%20and%20aubergine.jpeg" alt="Roast duck breast with berry sauce, saffron potatoes and aubergine" width="480" />
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-## Overview
+<RegisteredAnchor as="span" id="roast-duck-breast-with-berry-sauce" />
+
+<RecipeOverview imageAlt="Roast duck breast with berry sauce, saffron potatoes and aubergine">
 
 This recipe focuses on properly cooked duck breast paired with a bright berry sauce that balances richness with acidity and fruit depth. The method emphasises controlled fat rendering, clean slicing, and a lightly emulsified sauce rather than a heavy reduction. The result is a dish that feels indulgent yet structured, allowing the duck to remain the central element while the sauce provides contrast and lift.
 
 It works particularly well when served with simple roasted vegetables or potatoes that absorb the duck juices and complement the sauce's acidity.
 
 ---
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (serves 2)
 

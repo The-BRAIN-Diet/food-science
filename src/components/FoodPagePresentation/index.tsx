@@ -1,26 +1,76 @@
 import React, {Children, createContext, useContext, useEffect, useRef, useState, type ReactNode} from 'react';
+import {createPortal} from 'react-dom';
+import {isRecipeMatrixValidated} from '../../utils/recipeMatrixGate.mjs';
+import {usePluginData} from '@docusaurus/useGlobalData';
+import {calculateRecipeNutrition, scaleNutrient} from '../../utils/recipeNutritionCalculate.mjs';
 import AminoAcidComposition from '../AminoAcidComposition';
 import Heading from '@theme/Heading';
+import {BRAIN_SYSTEMS} from '../BrainSystemsExplorer/systems';
 import Link from '@docusaurus/Link';
 import {useLocation} from '@docusaurus/router';
 import AdvancedNutrition from '../AdvancedNutrition';
 import {ADVANCED_QUERY_PARAM, REVIEW_QUERY_PARAM, THERAPEUTIC_QUERY_PARAM} from '../../data/frameworkQcPublic';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import scopes from '../../data/inputMappingScopes.mjs';
 import {foodDietaryRelationships} from '../../lib/foodDietaryProjection.mjs';
 import './styles.css';
+import {PlatformIcon, type PlatformIconName} from '../PlatformIcons';
 
 export const FoodHeroMedia = createContext<ReactNode>(null);
 
-export function FoodOverview({children, hasScience, squarePhoto = true}: {
+const foodHeroLinks = [
+  {id: 'food-benefit-summary', label: 'Health Benefits', icon: 'healthBenefits'},
+  {id: 'recipes', label: 'Recipes', icon: 'recipes', content: '#recipes + [data-food-recipes]'},
+  {id: 'nutritional-composition', label: 'Nutritional Values', icon: 'nutrition'},
+  {id: 'biological-exploration', label: 'Explore the Evidence', icon: 'science'},
+] as const;
+
+const recipeHeroLinks = [
+  {id: 'food-benefit-summary', label: 'Nutritional & Biological Contributions', icon: 'healthBenefits'},
+  {id: 'brain-health-notes', label: 'Health Benefits', icon: 'healthBenefits'},
+  {id: 'ingredients', label: 'Ingredients', icon: 'ingredients'},
+  {id: 'nutrition', label: 'Nutritional Values', icon: 'nutrition'},
+  {id: 'biological-exploration', label: 'Explore the Evidence', icon: 'science'},
+  {id: 'references', label: 'Explore the Evidence', icon: 'science'},
+] as const;
+
+type FoodOverviewProps = {
   squarePhoto?: boolean;
+  deemphasizeTitleQualifier?: boolean;
   children?: ReactNode;
   hasScience?: boolean;
+};
+
+export function FoodOverview(props: FoodOverviewProps) {
+  return <OverviewHero {...props} />;
+}
+
+export function RecipeOverview({children, image, imageAlt}: {
+  children?: ReactNode;
+  image?: string;
+  imageAlt?: string;
 }) {
+  const {frontMatter, metadata} = useDoc();
+  const {collectAnchor} = useBrokenLinks();
+  collectAnchor('overview');
+  const src = image ?? (typeof frontMatter.list_image === 'string' ? frontMatter.list_image : undefined);
+  const photo = src && <div className="food-page-hero-wrap">
+    <img className="food-page-hero" src={src} alt={imageAlt ?? metadata.title} />
+  </div>;
+  return <OverviewHero recipePhoto={photo} recipe>{children}</OverviewHero>;
+}
+
+function OverviewHero({children, hasScience, squarePhoto = true, deemphasizeTitleQualifier, recipe, recipePhoto}:
+  FoodOverviewProps & {recipe?: boolean; recipePhoto?: ReactNode}) {
   const {metadata} = useDoc();
-  const photo = useContext(FoodHeroMedia);
+  const titleParts = deemphasizeTitleQualifier ? metadata.title.match(/^(.*?) (\([^()]+\))$/) : null;
+  const foodPhoto = useContext(FoodHeroMedia);
+  const photo = recipe ? recipePhoto : foodPhoto;
+  const links = recipe ? recipeHeroLinks : foodHeroLinks;
   const heroRef = useRef<HTMLElement>(null);
   const [landscape, setLandscape] = useState(false);
+  const [availableLinks, setAvailableLinks] = useState<readonly string[]>([]);
   const introduction = Children.toArray(children);
   const landscapeLayout = landscape && !squarePhoto;
   const splitAt = landscapeLayout && introduction.length > 2 ? 2 : 1;
@@ -35,10 +85,29 @@ export function FoodOverview({children, hasScience, squarePhoto = true}: {
   }, [photo]);
 
   useEffect(() => {
+    const article = heroRef.current?.closest('.markdown');
+    if (!article) return;
+
+    function updateLinks() {
+      const available = links.filter(link =>
+        (link.id !== 'biological-exploration' || recipe || hasScience) &&
+        article?.querySelector('content' in link ? link.content : '#' + link.id));
+      const ids = available.map(link => link.id);
+      setAvailableLinks(previous =>
+        previous.length === ids.length && previous.every((id, index) => id === ids[index]) ? previous : ids);
+    }
+
     function reveal(hash: string) {
-      const target = document.getElementById(hash.slice(1));
+      const id = hash.slice(1);
+      const target = document.getElementById(id);
       if (!target) return;
+      const recipes = id === 'recipes' && article?.querySelector<HTMLDetailsElement>(
+        '#recipes + [data-food-recipes] > details');
       let opened = false;
+      if (recipes && !recipes.open) {
+        recipes.open = true;
+        opened = true;
+      }
       for (let parent: HTMLElement | null = target; parent; parent = parent.parentElement) {
         if (parent instanceof HTMLDetailsElement && parent.matches('[data-food-disclosure]') && !parent.open) {
           parent.open = true;
@@ -54,64 +123,103 @@ export function FoodOverview({children, hasScience, squarePhoto = true}: {
     }
 
     const followHash = () => reveal(window.location.hash);
+    updateLinks();
     followHash();
+
+    // The benefit summary mounts into its slot after hydration.
+    const observer = new MutationObserver(updateLinks);
+    observer.observe(article, {childList: true, subtree: true});
     window.addEventListener('hashchange', followHash);
     document.addEventListener('click', followAnchor);
     return () => {
+      observer.disconnect();
       window.removeEventListener('hashchange', followHash);
       document.removeEventListener('click', followAnchor);
     };
-  }, []);
+  }, [hasScience, links, recipe]);
 
   return <section className="food-layout-food-hero" id="overview" ref={heroRef}
+    data-recipe-hero={recipe ? '' : undefined}
     data-landscape-photo={landscapeLayout ? '' : undefined}
     data-square-photo={squarePhoto ? '' : undefined}
     onLoadCapture={event => updatePhotoOrientation(event.currentTarget)}>
-    <header><h1>{metadata.title}</h1></header>
+    <header><h1 className={titleParts ? "food-layout-qualified-title" : undefined}>
+      {titleParts ? <><span>{titleParts[1]}</span>{' '}<small>{titleParts[2]}</small></> : metadata.title}
+    </h1></header>
     {introduction.slice(0, splitAt)}
     {photo}
     {introduction.slice(splitAt)}
-    <nav className="food-layout-hero-links" aria-label="Explore this food">
-      {hasScience && <a href="#biological-exploration">Explore the Science</a>}
-      <a href="#recipes">Recipes</a>
-      <a href="#substances">Substances</a>
-    </nav>
+    {availableLinks.length > 0 && <nav className="food-layout-hero-links" aria-label={recipe ? 'Explore this recipe' : 'Explore this food'}>
+      {links.filter(link => availableLinks.includes(link.id))
+        .filter(link => link.id !== 'brain-health-notes' || !availableLinks.includes('food-benefit-summary')).map(({id, icon, label}) =>
+        <a key={id} href={'#' + id}><PlatformIcon name={icon} inline />{label}</a>
+      )}
+    </nav>}
   </section>;
 }
 
-export function NutritionalGuidanceAndSafety({children}: {children: ReactNode}) {
-  return <section className="food-layout-practical" aria-labelledby="food-guidance-and-safety">
-    <h2 id="food-guidance-and-safety">Nutritional Guidance &amp; Safety</h2>
+type BenefitServing = {
+  grams: number;
+  preparation: string;
+  observations: Record<string, {value: number; unit: string}>;
+};
+
+export function FoodKeyNutritionalHighlights({children}: {children: ReactNode}) {
+  const {collectAnchor} = useBrokenLinks();
+  collectAnchor('other-nutritional-highlights');
+  return <section aria-labelledby="key-nutritional-highlights">
+    <span id="other-nutritional-highlights" />
+    <Heading as="h2" id="key-nutritional-highlights"><PlatformIcon name="highlights" />Key Nutritional Highlights</Heading>
     {children}
   </section>;
 }
 
-export function FoodAminoAcidProfile({children, details}: {
+export function FoodPageLeadSections({children}: {children: ReactNode}) {
+  const {frontMatter} = useDoc();
+  const sections = Children.toArray(children);
+  // Authored in default order. Switch these two sections in the DOM for safety-priority foods.
+  return <>{frontMatter.safety_priority === true ? sections.reverse() : sections}</>;
+}
+
+export function NutritionalGuidanceAndSafety({children}: {children: ReactNode}) {
+  return <section className="food-layout-practical" aria-labelledby="food-guidance-and-safety">
+    <h2 id="food-guidance-and-safety"><PlatformIcon name="guidance" />Nutritional Guidance &amp; Safety</h2>
+    {children}
+  </section>;
+}
+
+export function FoodBenefitSummarySlot() {
+  return <div id="food-benefit-summary-slot" />;
+}
+
+export function FoodAminoAcidProfile({children, details, headingLevel = "h4"}: {
+  headingLevel?: "h3" | "h4";
   children?: ReactNode;
   details: Record<string, unknown>;
 }) {
   return <>
-    <Heading as="h4" id="essential-amino-acid-profile">Essential Amino Acid Profile</Heading>
+    <Heading as={headingLevel} id="essential-amino-acid-profile">Essential Amino Acid Profile</Heading>
     {children}
     <AminoAcidComposition frontMatter={details} />
   </>;
 }
 
-function FoodDisclosure({id, title, preview, children, open}: {
+function FoodDisclosure({id, title, icon, preview, children, open}: {
   open?: boolean;
+  icon?: PlatformIconName;
   id: string;
   title: string;
   preview?: ReactNode;
   children: ReactNode;
 }) {
   return <details className="food-layout-page-disclosure" id={id} data-food-disclosure="" open={open}>
-    <summary><span className="food-layout-section-title">{title}</span>{preview && <> {preview}</>}</summary>
+    <summary><span className="food-layout-section-title">{icon && <PlatformIcon name={icon} />}{title}</span>{preview && <> {preview}</>}</summary>
     <div className="food-layout-disclosure-panel">{children}</div>
   </details>;
 }
 
 export function FoodNutrition({children}: {children: ReactNode}) {
-  return <FoodDisclosure id="nutritional-composition" title="Nutritional composition"
+  return <FoodDisclosure id="nutritional-composition" icon="nutrition" title="Nutritional composition"
     preview={<span>Nutrient amounts and reference intakes</span>}>{children}</FoodDisclosure>;
 }
 
@@ -150,9 +258,16 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
     const revealLinkedRow = () => {
       if (window.location.hash === '#' + row.id) setOpen(true);
     };
+    function followLink(event: MouseEvent) {
+      if (event.target instanceof Element && event.target.closest('a')?.getAttribute('href') === '#' + row.id) setOpen(true);
+    }
     revealLinkedRow();
     window.addEventListener('hashchange', revealLinkedRow);
-    return () => window.removeEventListener('hashchange', revealLinkedRow);
+    document.addEventListener('click', followLink);
+    return () => {
+      window.removeEventListener('hashchange', revealLinkedRow);
+      document.removeEventListener('click', followLink);
+    };
   }, [row.id]);
 
   return <div className="food-layout-matrix-row" id={row.id}>
@@ -203,9 +318,15 @@ const biologicalSystemNames: Readonly<Record<string, string>> = {
 
 type VerifiedFoodRelationship = ReturnType<typeof foodDietaryRelationships>[number];
 
+type PmStudies = Readonly<Record<string, Readonly<Record<string, readonly {findingId: string; label: string}[]>>>>;
+
+const FoodPmEvidence = createContext<PmStudies | undefined>(undefined);
+
 function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelationship}) {
   const findings = relationship.evidence?.finding_ids ?? [];
   const citations = relationship.evidence?.citation_keys ?? [];
+  const studyLinks = useContext(FoodPmEvidence)?.[relationship.id];
+
   return <dl>
     <dt>Input</dt>
     <dd>{relationship.substance_page ? <a href={relationship.substance_page}>{relationship.input}</a> : relationship.input}</dd>
@@ -218,9 +339,18 @@ function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelat
       {findings.length ? findings.map((id, index) => <React.Fragment key={id}>
         {index > 0 && ', '}<a href={`${relationship.pm_page}#${id.toLowerCase()}`}>{id}</a>
       </React.Fragment>) : <a href={relationship.pm_page}>PM evidence</a>}
-      {citations.map((key, index) => <React.Fragment key={key}>
-        {' · '}<a href={`/docs/papers/BRAIN-Diet-References#${encodeURIComponent(key)}`} aria-label={`Citation ${index + 1} (${key})`}>Citation {index + 1}</a>
-      </React.Fragment>)}
+      {citations.map((key, index) => {
+        const breakdowns = studyLinks?.[key] ?? [];
+        return <React.Fragment key={key}>
+          {' · '}<a href={`/docs/papers/BRAIN-Diet-References#${encodeURIComponent(key)}`} aria-label={`Citation ${index + 1} (${key})`}>{breakdowns[0]?.label || `Citation ${index + 1}`}</a>
+          {breakdowns.length > 0 && <>{' '}<FoodStudyDetails>
+            {breakdowns.map(({findingId, label}) => <p key={findingId}>
+              <a href={`${relationship.pm_page}#${findingId.toLowerCase()}`}>Read the PM evidence breakdown for {label} ({findingId})</a>.
+              {' '}Open Explore the evidence to find the study.
+            </p>)}
+          </FoodStudyDetails></>}
+        </React.Fragment>;
+      })}
     </dd>
     <dt>Limitation</dt>
     <dd>{relationship.limitation || 'See the linked mechanism for evidence limits.'}</dd>
@@ -292,7 +422,116 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
   </section>;
 }
 
-export function BiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms}: {
+// Adult references used in the existing EFSA dietary adequacy review.
+const benefitReferences: Readonly<Record<string, {basis: 'AI' | 'PRI'; targets: readonly number[]}>> = {
+  Choline: {basis: 'AI', targets: [400]},
+  'Vitamin B9 (folate)': {basis: 'PRI', targets: [330]},
+  'Vitamin B12 (cobalamin)': {basis: 'AI', targets: [4]},
+  Copper: {basis: 'AI', targets: [1.3, 1.6]},
+  Iron: {basis: 'PRI', targets: [11, 16]},
+  'Vitamin A': {basis: 'PRI', targets: [650, 750]},
+  Selenium: {basis: 'AI', targets: [70]},
+  Magnesium: {basis: 'AI', targets: [300, 350]},
+  Manganese: {basis: 'AI', targets: [3]},
+};
+
+function foodSupplyAnchor(id: string) {
+  return 'food-supply-' + id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
+}
+
+function QualifiedStudySummary({rows, summaries}: {
+  rows: readonly FoodEvidenceRow[];
+  summaries: Readonly<Record<string, ReactNode>>;
+}) {
+  const [slot, setSlot] = useState<HTMLElement | null>(null);
+  useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
+  const selected = rows.slice(0, 6).filter(row => summaries[row.id])
+    .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
+  if (!slot || !selected.length) return null;
+
+  return createPortal(<section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
+    <header className="food-layout-context-panel">
+      <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
+      <p>These findings apply to the foods or formulations, doses and populations studied.</p>
+    </header>
+    <table>
+      <thead><tr><th scope="col">Study focus</th><th scope="col">What researchers found</th><th scope="col">Evidence status</th></tr></thead>
+      <tbody>{selected.map(row => {
+        const system = BRAIN_SYSTEMS.find(system => system.id === 'BRS' + row.brs);
+        const evidenceHref = '#' + row.id;
+        const systemHref = row.accent === 'circadian'
+          ? '/docs/biological-targets/brs-x/circadian/brs-x-circadian'
+          : system?.href;
+        return <tr key={row.id} data-brs={row.accent ?? row.brs}>
+          <td><a href={evidenceHref}><strong>{row.preview}</strong></a>
+            <small>{systemHref ? <Link to={systemHref}>{row.heading}</Link> : row.heading}</small></td>
+          <td>
+            <a className="food-benefit-link" href={evidenceHref}>{summaries[row.id]} <span aria-hidden="true">›</span></a>
+            <small>{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</small>
+          </td>
+          <td>{row.proposedTarget && <><span className="food-layout-proposed-target">PROPOSED</span>{' '}</>}{row.status}</td>
+        </tr>;
+      })}</tbody>
+    </table>
+  </section>, slot);
+}
+
+function BenefitSummary({relationships, benefits, serving}: {
+  relationships: readonly VerifiedFoodRelationship[];
+  benefits?: Readonly<Record<string, ReactNode>>;
+  serving: BenefitServing;
+}) {
+  const [slot, setSlot] = useState<HTMLElement | null>(null);
+  useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
+  if (!slot) return null;
+  const rows = relationships.filter(relationship => benefits?.[relationship.id])
+    .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
+  if (!rows.length) return null;
+
+  return createPortal(<section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
+    <header className="food-layout-context-panel">
+      <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
+      <p className="food-benefit-serving"><strong>Serving suggestions &amp; portions:</strong>{' '}<b>{serving.grams} g</b>{' '}{serving.preparation}.</p>
+      <p><a href="https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf">EFSA adult references</a>. PRI means population reference intake. AI means adequate intake.</p>
+    </header>
+    <table>
+      <thead><tr><th scope="col">Substance</th><th scope="col">Health Benefit</th><th scope="col">Per serving</th></tr></thead>
+      <tbody>{rows.map(relationship => {
+        const name = relationship.input;
+        const brs = relationship.brs.replace(/^BRS-?/, '');
+        const observation = serving.observations[name];
+        const scaled = scaleNutrient(observation?.value, serving.grams);
+        const reference = benefitReferences[name];
+        const amounts = scaled.status === 'numeric' && reference
+          ? reference.targets.map(target => Math.round(scaled.value / target * 100)).sort((a, b) => a - b) : [];
+        const percent = amounts.length ? (amounts[0] === amounts.at(-1) ? amounts[0] : amounts.join('–')) : null;
+        const evidenceHref = '#' + foodSupplyAnchor(relationship.id);
+        const systemHref = BRAIN_SYSTEMS.find(system => system.id === 'BRS' + brs)?.href
+          ?? '/docs/biological-targets/cross-system-regulation';
+        return <tr key={relationship.id} data-brs={brs}>
+          <td><a href={evidenceHref}><strong>{name}</strong></a>
+            <small><Link to={systemHref}>{biologicalSystemNames[brs] ?? biologicalSystemNames.X}</Link></small></td>
+          <td><a className="food-benefit-link" href={evidenceHref}>{benefits?.[relationship.id]} <span aria-hidden="true">›</span></a></td>
+          <td>{percent !== null && reference ? <><strong>{percent}%</strong> <small>{reference.basis}</small></>
+            : scaled.status === 'numeric' && observation ? <strong>{Number(scaled.value.toPrecision(3))} {observation.unit}</strong> : '—'}</td>
+        </tr>;
+      })}</tbody>
+    </table>
+  </section>, slot);
+}
+
+export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof FoodBiologicalContributions>[0] & {
+  pmStudies?: PmStudies;
+}) {
+  return <FoodPmEvidence.Provider value={pmStudies}>
+    <FoodBiologicalContributions {...props} />
+  </FoodPmEvidence.Provider>;
+}
+
+function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms, serving, summaryBenefits, studySummaries}: {
+  serving?: BenefitServing;
+  summaryBenefits?: Readonly<Record<string, ReactNode>>;
+  studySummaries?: Readonly<Record<string, ReactNode>>;
   supportingPms?: Readonly<Record<string, readonly string[]>>;
   consolidateByPm?: boolean;
   publicContributions?: Readonly<Record<string, ReactNode>>;
@@ -323,7 +562,7 @@ export function BiologicalContributions({rows = [], foodId, children, principalR
       supportingLinks.push({
         brs: relationship.brs,
         input: relationship.input,
-        anchor: 'food-supply-' + relationship.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase(),
+        anchor: foodSupplyAnchor(relationship.id),
       });
     }
   }
@@ -340,6 +579,8 @@ export function BiologicalContributions({rows = [], foodId, children, principalR
   params.delete(THERAPEUTIC_QUERY_PARAM);
   params.set(ADVANCED_QUERY_PARAM, '1');
   return <>
+    {studySummaries ? <QualifiedStudySummary rows={rows} summaries={studySummaries} />
+      : serving && <BenefitSummary relationships={selected} benefits={summaryBenefits ?? publicContributions} serving={serving} />}
     <AdvancedNutrition tabOnly>
       <FoodDisclosure id="all-food-relationships" title={consolidateByPm ? "Additional biological mechanisms" : "Verified biological relationships"}
         open={location.hash === "#all-food-relationships"}>
@@ -355,10 +596,10 @@ export function BiologicalContributions({rows = [], foodId, children, principalR
           <CompositionEvidenceGroups relationships={routineAminoAcidRelationships}
             consolidatedRelationships={consolidatedRelationships} groupIdSuffix="-amino-acids" advanced />
         </FoodDisclosure>}
-        {rows.length > 0 && <p>Food and pattern study summaries are available under <Link to={location.pathname + '#biological-exploration'}>Biological contributions</Link>.</p>}
+        {rows.length > 0 && <p>Food and pattern study summaries are available under <Link to={location.pathname + '#biological-exploration'}>Explore the Evidence</Link>.</p>}
       </FoodDisclosure>
     </AdvancedNutrition>
-    <FoodDisclosure id="biological-exploration" title="Biological contributions" preview={
+    <FoodDisclosure id="biological-exploration" icon="science" title="Explore the Evidence" preview={
       rows.length > 0 && <span className="food-layout-brs-preview">{rows.slice(0, 6).map((row, index) =>
         <React.Fragment key={row.id}>
           {index > 0 && ' '}
@@ -381,6 +622,184 @@ export function BiologicalContributions({rows = [], foodId, children, principalR
             : 'Explore all relationships'}
         </Link>.
       </p>
+    </FoodDisclosure>
+  </>;
+}
+
+type RecipeEvidenceSelection = {
+  relationshipId: string;
+  nutrientKey: string;
+  ingredients: readonly string[];
+  explanation: string;
+};
+
+type RecipeEvidenceIngredient = {
+  food_slug?: string;
+  included_in_default?: boolean;
+  calculation_weight_g?: number;
+  composition_basis?: string;
+};
+
+type RecipeFoodDoc = {
+  title: string;
+  permalink: string;
+  frontMatter: Record<string, unknown>;
+};
+
+type RecipeIngredientContribution = {
+  food: string;
+  food_slug?: string | null;
+  weight_g: number;
+  composition_basis?: string;
+  contributions: Record<string, number>;
+};
+
+export function rankRecipeContributors(audit: readonly RecipeIngredientContribution[], nutrientKey: string) {
+  return [...audit].sort((a, b) =>
+    (b.contributions[nutrientKey] ?? -Infinity) - (a.contributions[nutrientKey] ?? -Infinity));
+}
+
+export function RecipeIngredientSources({label, breakdown, nutrientKey, unit, servings, foods, ingredientLabels, ingredientNotes}: {
+  label: string;
+  breakdown: readonly RecipeIngredientContribution[];
+  nutrientKey: string;
+  unit: 'mg' | 'g';
+  servings: number;
+  foods: ReadonlyMap<string, RecipeFoodDoc>;
+  ingredientLabels?: Readonly<Record<string, string>>;
+  ingredientNotes?: Readonly<Record<string, string>>;
+}) {
+  const format = new Intl.NumberFormat('en-GB', {maximumSignificantDigits: 4});
+  return <details className="recipe-provision-sources">
+    <summary>{label} · ingredient sources</summary>
+    <ul>{breakdown.map((ingredient, index) => {
+      const slug = ingredient.food_slug;
+      const food = slug ? foods.get(slug) : undefined;
+      const name = (slug && ingredientLabels?.[slug]) || ingredient.food;
+      const fdc = ingredient.composition_basis?.match(/^USDA FoodData Central (\d+)$/)?.[1];
+      const value = ingredient.contributions[nutrientKey];
+      return <li key={index}>
+        {food ? <a href={food.permalink}>{name}</a> : name}
+        {' · '}{ingredient.weight_g / servings} g · {typeof value === 'number' ? `${format.format(value / servings)} ${unit}` : 'not reported'}
+        {fdc && <>{' · '}<a href={`https://fdc.nal.usda.gov/food-details/${fdc}/nutrients`}>USDA FDC {fdc}</a></>}
+        {slug && ingredientNotes?.[slug] && <small>{ingredientNotes[slug]}</small>}
+      </li>;
+    })}</ul>
+  </details>;
+}
+
+export function RecipeEvidencePreview({selections, ingredientLabels, ingredientNotes, children}: {
+  selections: readonly RecipeEvidenceSelection[];
+  ingredientLabels?: Readonly<Record<string, string>>;
+  ingredientNotes?: Readonly<Record<string, string>>;
+  children?: ReactNode;
+}) {
+  const {frontMatter} = useDoc();
+  const {collectAnchor} = useBrokenLinks();
+  const allTags = usePluginData('category-listing') as Record<string, RecipeFoodDoc[]>;
+  const validated = isRecipeMatrixValidated(frontMatter);
+  if (!validated && process.env.NODE_ENV !== 'development') return null;
+
+  const ingredients = Array.isArray(frontMatter.recipe_ingredients)
+    ? frontMatter.recipe_ingredients as RecipeEvidenceIngredient[] : [];
+  const foodDocs = new Map(Object.values(allTags).flat()
+    .filter(doc => doc.permalink.includes('/foods/'))
+    .map(doc => [String(doc.frontMatter.id ?? ''), doc]));
+  const nutrition = calculateRecipeNutrition(frontMatter, [...foodDocs.values()]);
+  if (nutrition.status !== 'calculated') return null;
+  const servings = nutrition.servings;
+  const formatMg = (value: number) => new Intl.NumberFormat('en-GB', {
+    maximumSignificantDigits: 4,
+  }).format(value) + ' mg';
+
+  const roundEstimate = (value: number) => new Intl.NumberFormat('en-GB', {
+    maximumFractionDigits: value < 10 ? 2 : 0,
+  }).format(value) + ' mg';
+
+  const entries = selections.flatMap(({relationshipId, nutrientKey, ingredients: selected, explanation}) => {
+    const matches = ingredients.flatMap(ingredient => {
+      const slug = ingredient.food_slug;
+      const weight = ingredient.calculation_weight_g;
+      if (!slug || !selected.includes(slug) || ingredient.included_in_default !== true
+        || typeof weight !== 'number' || !Number.isFinite(weight) || weight <= 0) return [];
+      const relationship = foodDietaryRelationships(scopes, slug).find(row =>
+        row.id === relationshipId && row.type === 'A');
+      if (!relationship) return [];
+      const observations = relationship.foods.flatMap(food => (food.observations ?? []).flatMap(observation =>
+        observation.verified === true && observation.basis === 'per 100 g edible portion'
+          && observation.unit === 'mg' && typeof observation.value === 'number' && Number.isFinite(observation.value)
+          && ingredient.composition_basis === `USDA FoodData Central ${observation.nutrition_source?.fdc_id}`
+          && food.food_page
+          ? [{name: food.food_title, page: food.food_page, fdc: observation.nutrition_source.fdc_id,
+            weight: weight / servings, amount: observation.value * weight / 100 / servings}] : []));
+      return observations.length === 1 ? [{relationship, supply: observations[0]}] : [];
+    });
+    if (matches.length !== selected.length || !matches.length) return [];
+    const {relationship} = matches[0];
+    const brs = relationship.brs.replace(/^BRS-?/, '');
+    const id = 'recipe-evidence-' + relationship.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
+
+    const row: FoodEvidenceRow = {
+      id, brs, heading: biologicalSystemNames[brs], preview: '', context: '', kind: 'Substance',
+      title: relationship.input, target: relationship.pm, url: relationship.pm_page,
+      contribution: explanation,
+      status: 'Ingredient provision · Type A capacity',
+      evidence: <a href={relationship.pm_page}>PM evidence</a>,
+      detail: <>
+        <p>Ingredients mapped to this PM supply an estimated {formatMg(matches.reduce((sum, match) => sum + match.supply.amount, 0))} per serving. This is a subtotal of the recipe’s provision.</p>
+        <ul>{matches.map(({supply}) => <li key={supply.page}><a href={supply.page}>{supply.name}</a>
+          {' · '}{supply.weight} g · USDA FDC {supply.fdc}</li>)}</ul>
+        <FoodRelationshipDetail relationship={relationship} />
+      </>,
+    };
+    return [{row, nutrientKey}];
+  }).sort((a, b) => a.row.brs.localeCompare(b.row.brs));
+
+  if (!entries.length) return null;
+  collectAnchor('food-benefit-summary');
+  collectAnchor('biological-exploration');
+  for (const {row} of entries) collectAnchor(row.id);
+  const substances = new Map<string, typeof entries>();
+  for (const entry of entries) {
+    const group = substances.get(entry.nutrientKey) ?? [];
+    group.push(entry);
+    substances.set(entry.nutrientKey, group);
+  }
+
+  return <>
+    <section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
+      <header className="food-layout-context-panel">
+        <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Nutritional &amp; Biological Contributions</h2>
+        {!validated && <p><strong>Local review preview.</strong> Ingredient and PM checks complete. Publication approval pending.</p>}
+        <p>Estimated provision uses the included ingredients at their edible weights. The separate PM links describe normal biological functions. Effects of the combined meal remain untested.</p>
+      </header>
+      <table>
+        <thead><tr><th scope="col">Substance</th><th scope="col">Biological roles and evidence</th><th scope="col">Provision per serving</th></tr></thead>
+        <tbody>{[...substances].map(([key, group]) => {
+          const [{row: first}] = group;
+          const total = nutrition.perServing[key];
+          const breakdown = rankRecipeContributors(nutrition.audit, key);
+          const contributors = breakdown.filter(ingredient => ingredient.contributions[key] > 0);
+          const ingredientLabel = (ingredient: typeof breakdown[number]) =>
+            (ingredient.food_slug && ingredientLabels?.[ingredient.food_slug]) || ingredient.food;
+          const incomplete = breakdown.some(ingredient => typeof ingredient.contributions[key] !== 'number');
+          return <tr data-brs={first.brs} key={key}>
+            <td><strong>{first.title}</strong>{contributors.length > 0 &&
+              <> ({contributors.map(ingredientLabel).join(', ')})</>}</td>
+            <td>{group.map(({row}) => <p key={row.id}><small>{row.heading}</small>
+              <a className="food-benefit-link" href={'#' + row.id}>{row.contribution} <span aria-hidden="true">›</span></a>
+            </p>)}</td>
+            <td><RecipeIngredientSources
+              label={typeof total === 'number' ? `≈${roundEstimate(total)}${incomplete ? ' known' : ''}` : 'Not established'}
+              breakdown={breakdown} nutrientKey={key} unit="mg" servings={servings} foods={foodDocs}
+              ingredientLabels={ingredientLabels} ingredientNotes={ingredientNotes} /></td>
+          </tr>;
+        })}</tbody>
+      </table>
+    </section>
+    <FoodDisclosure id="biological-exploration" title="Explore the Evidence" icon="science">
+      {entries.map(({row}) => <EvidenceGroup key={row.id} row={row} />)}
+      {children}
     </FoodDisclosure>
   </>;
 }
