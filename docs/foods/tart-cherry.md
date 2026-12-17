@@ -145,7 +145,8 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 <NutritionalGuidanceAndSafety>
 
-- **Whole fruit, juice and concentrate.** The composition table describes raw whole sour cherries. Juice and concentrate are separate preparations, and the reported effects apply to the particular products and amounts studied.
+- **Portions & frequency.** A small handful of pitted sour cherries is a practical portion. The whole fruit provides fibre.
+- **Juice and concentrate.** Check the label for added sugar and follow the dilution instructions for concentrates. The sleep studies tested specific drinks and amounts, so they cannot tell us whether a serving of whole cherries has the same effects [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -157,11 +158,15 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 ### Preparation
 
-- **Whole fruit.** Pit fresh sour cherries before cooking. Simmer the fruit until it softens to make a tangy compote for porridge or yoghurt.
+- **Whole fruit.** Pit fresh sour cherries before cooking. Simmer the fruit gently until it softens.
 
 ### Sourcing
 
 - **Frozen cherries.** Look for unsweetened, pitted sour cherries when fresh fruit is out of season. Check the ingredients, as some packs contain added sugar.
+
+### Serving suggestions
+
+- Spoon sour cherry compote over porridge or plain yoghurt.
 
 </section>
 

@@ -312,8 +312,8 @@ However, liver illustrates why more is not necessarily better. Its exceptionally
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving suggestions & portions.** Serve a small, occasional portion, about 30 g weighed raw before cooking, with caramelised onions and vegetables. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A [[4]](#food-source-4).
-- **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Eat liver no more than once a week and consider your intake from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
+- **Portions & frequency.** Keep portions small, around 30 g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. NHS guidance advises eating liver no more than once a week [[4]](#food-source-4) [[6]](#food-source-6).
+- **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Consider your intake of both from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
 - **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
 - **Gout.** Limit or avoid liver if you have gout [[8]](#food-source-8).
 - **Cooking.** Cook thoroughly to an internal temperature of 71 °C [[14]](#food-source-14).
@@ -332,6 +332,16 @@ However, liver illustrates why more is not necessarily better. Its exceptionally
 
 </FoodAminoAcidProfile>
 
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Serving suggestions
+
+- Serve with caramelised onions and vegetables, or spread liver pâté with thyme on wholegrain toast.
+
+</section>
 
 ## Recipes
 

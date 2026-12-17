@@ -99,8 +99,8 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving suggestions & portions.** Serve about 30 g of chilled cabbage kimchi as a crunchy side with a grain bowl or lightly seasoned vegetables. Add it after cooking to keep its crunch and limit heat exposure for any live cultures.
-- **Sodium.** A 30 g portion provides about 149 mg of sodium in the USDA cabbage-kimchi reference. Compare labels, as sodium varies by product.
+- **Portions & frequency.** About 30 g of cabbage kimchi is a small portion. Compare sodium on labels if you eat it regularly.
+- **Sodium.** That serving provides about 149 mg of sodium in the USDA cabbage-kimchi reference. Sodium varies by product.
 - **Ingredients.** If you avoid fish or shellfish, check the label for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
@@ -111,6 +111,16 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 
 - **Fermentation changes the mix.** Young and more mature cabbage kimchi can differ in their balance of sugars, organic acids and mannitol. Mannitol is a sugar alcohol that can form during fermentation [[1]](#food-source-1).
 - **Plant fibre stays in the vegetables.** Kimchi is eaten with the cabbage, so the dish supplies plant fibre alongside compounds formed during fermentation [[1]](#food-source-1) [[5]](#food-source-5).
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Serving suggestions
+
+- Add chilled kimchi to a grain bowl or serve it with a [savoury greens and egg breakfast skillet](/docs/recipes/breakfast/savoury-greens-egg-breakfast-skillet/). Add it after cooking to keep its crunch and limit heat exposure for any live cultures.
+
+</section>
 
 ## Recipes
 

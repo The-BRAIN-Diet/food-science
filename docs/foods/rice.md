@@ -274,8 +274,8 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving suggestions & portions.** Serve about 150 g of cooked brown basmati as a side with vegetables and beans or fish. It adds fibre and magnesium to the meal [[4]](#food-source-4).
-- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per 150 g cooked serving. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
+- **Portions & frequency.** Allow about 150 g of cooked brown basmati per portion. It provides fibre and magnesium [[4]](#food-source-4).
+- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion above. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
 - **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
 - **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
 
@@ -302,6 +302,10 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 - **Rice and pulses.** Lysine is rice’s limiting indispensable amino acid. Pulses supply more lysine and complement rice’s amino-acid profile [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodAminoAcidProfile>
+
+### Serving suggestions
+
+- Serve brown rice with fish and vegetables, or alongside [black bean and sweet potato chilli](/docs/recipes/dinner/black-bean-sweet-potato-chilli/).
 
 </section>
 

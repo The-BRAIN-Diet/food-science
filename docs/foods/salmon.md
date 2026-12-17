@@ -522,7 +522,7 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving suggestions & portions.** Serve about 110 g of cooked salmon as the main protein in a meal with vegetables and whole grains. Bake fresh, uncured salmon or try it in [salmon, beetroot and lemon toast](/docs/recipes/lunch/salmon-beetroot-toast-lemon/). The cooked portion provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
+- **Portions & frequency.** About 110 g of cooked salmon provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
 - **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
@@ -549,6 +549,10 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 ### Sourcing
 
 - Both wild and farmed salmon are options. Look for the species and origin on the label when comparing products.
+
+### Serving suggestions
+
+- Serve salmon with vegetables and whole grains, or try [salmon, beetroot and lemon toast](/docs/recipes/lunch/salmon-beetroot-toast-lemon/).
 
 </section>
 

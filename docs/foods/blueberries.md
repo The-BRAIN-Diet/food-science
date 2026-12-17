@@ -397,8 +397,7 @@ Human research with wild blueberry powder points to an effect on **endothelial f
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving suggestions & portions.** Try 80 g of fresh or frozen whole blueberries in porridge or a [ginger yoghurt and blueberry bowl](/docs/recipes/breakfast/ginger-yogurt-blueberry-bowl/). They bring colour and fibre to breakfast and also work as a snack.
-- **Fresh or frozen.** Both whole-fruit options retain the fruit’s fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
+- **Portions & frequency.** A portion of about 80 g of whole blueberries provides fibre.
 
 </NutritionalGuidanceAndSafety>
 
@@ -408,6 +407,16 @@ Human research with wild blueberry powder points to an effect on **endothelial f
 
 - **A mix of blue-purple pigments.** Blueberries contain several anthocyanins. Tested highbush varieties included pigments derived from cyanidin, delphinidin and malvidin, so the colour represents a mixture of compounds [[1]](#food-source-1).
 - **Beyond the original pigments.** During digestion and metabolism, anthocyanins are transformed into other compounds. Researchers are still investigating the range of metabolites produced after eating whole blueberries [[9]](#food-source-9). <FoodStudyDetails><p>The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate, in what amounts, or how they contribute to the effects of whole berries</p></FoodStudyDetails>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Serving suggestions
+
+- Scatter blueberries over porridge or try a [ginger yoghurt and blueberry bowl](/docs/recipes/breakfast/ginger-yogurt-blueberry-bowl/).
+
+</section>
 
 ## Recipes
 
