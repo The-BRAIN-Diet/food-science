@@ -179,9 +179,9 @@ Lemon provides vitamin C that enhances non-heme iron absorption and can be used 
 
 ## Key Nutritional Highlights
 
-- Lemon is best understood as a **functional modifier** food: small amounts can meaningfully change flavour, acidity, and meal context.
-- **Fibre depends on form**: whole lemon (especially pith) contains fibre, but typical juice use contributes **negligible fibre**; whole blended lemon is a practical exception where fibre rises meaningfully.
-- Citrus flavanones (e.g. **eriocitrin**, **hesperidin**) are part of lemon’s bioactive identity; exposure depends strongly on whether peel/pith are included [2].
+- **Culinary contribution.** Small amounts of lemon can transform the flavour and acidity of a meal.
+- **Fibre depends on preparation.** Lemon contains fibre, particularly in the pith, but ordinary use of lemon juice contributes very little. Blending the whole fruit retains more of its fibre.
+- **Citrus flavanones.** Lemon juice contains eriocitrin and hesperidin. These polyphenols are of interest for their antioxidant activity in laboratory tests and for how the body absorbs and processes them [[1]](#food-source-1) [[2]](#food-source-2) [[5]](#food-source-5). Including the peel can add more hesperidin than using juice alone, depending on the variety [[5]](#food-source-5).
 
 ## Food Context
 
@@ -223,7 +223,7 @@ Whole blended lemon recipes can be surprisingly palatable and functionally usefu
 
 ## References
 
-[1] Gimenez-Bastida et al. (2021). [Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin](/docs/papers/BRAIN-Diet-References#gimenez-bastida_eriocitrin_hesperidin_pk_2021). Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin.
+[1] <span id="food-source-1" />Gimenez-Bastida et al. (2021). [Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin](/docs/papers/BRAIN-Diet-References#gimenez-bastida_eriocitrin_hesperidin_pk_2021). Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin.
 
 <span id="food-source-2" />
 
@@ -234,3 +234,5 @@ Whole blended lemon recipes can be surprisingly palatable and functionally usefu
 [3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/167746/nutrients)
 
 [4] Braddock, Crandall & Kesterson (1976). [Pectin content of Meyer lemon](/docs/papers/BRAIN-Diet-References#braddock_meyer_lemon_pectin_1976). Pectin was recovered from Meyer lemon flavedo, albedo, membrane and juice sacs after juice extraction. Yield changed with maturity and is not a per-100 g amount for lemons raw without peel.
+
+[5] <span id="food-source-5" />Xi et al. (2017). [Phenolic composition and laboratory antioxidant activity of lemon peel, pulp, juice and other fruit parts](/docs/papers/BRAIN-Diet-References#xi_lemon_phenolics_2017).

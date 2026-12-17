@@ -143,13 +143,17 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 </FoodOverview>
 
+## Key Nutritional Highlights
+
+- **Polyphenol diversity.** Anthocyanins give sour cherries their red colour. The fruit also contains other polyphenols, including flavonols, and the mix varies with the variety and product [[5]](#food-source-5).
+- **Naturally occurring melatonin.** Melatonin helps signal biological night in humans and has been measured in Montmorency and Balaton cherries. Its presence in the fruit leaves open whether eating whole cherries affects sleep [[6]](#food-source-6).
+- **Fibre and vitamin C.** Whole sour cherries provide both, whilst juice and concentrate can have different nutritional profiles.
+
 <NutritionalGuidanceAndSafety>
 
 - **Whole fruit, juice and concentrate.** The composition table describes raw whole sour cherries. Juice and concentrate are separate preparations, and the reported effects apply to the particular products and amounts studied.
 
 </NutritionalGuidanceAndSafety>
-
-<span id="key-nutritional-highlights" />
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
@@ -240,3 +244,7 @@ The composition table describes raw sour cherries.
 [3] <span id="food-source-3" />Pigeon et al. (2010). [Tart cherry juice blend and sleep in older adults with insomnia](https://pubmed.ncbi.nlm.nih.gov/20438325/).
 
 [4] <span id="food-source-4" />Bell et al. (2016). [Montmorency tart cherry concentrate and recovery after prolonged intermittent exercise](https://pubmed.ncbi.nlm.nih.gov/27455316/). Tested concentrate in male footballers and measured recovery and inflammatory markers.
+
+[5] <span id="food-source-5" />Kirakosyan et al. (2009). [Polyphenol profiles of sour cherry varieties and products](/docs/papers/BRAIN-Diet-References#kirakosyan_tart_cherry_profiles_2009).
+
+[6] <span id="food-source-6" />Burkhardt et al. (2001). [Melatonin measured in Montmorency and Balaton sour cherries](/docs/papers/BRAIN-Diet-References#burkhardt_tart_cherry_melatonin_2001).
