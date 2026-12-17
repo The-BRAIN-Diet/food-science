@@ -508,7 +508,7 @@ nutrition_amino_acid_profiles:
 ---
 
 import NutritionTable from '@site/src/components/NutritionTable';
-import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <span id="overview" />
 
@@ -522,17 +522,20 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 <NutritionalGuidanceAndSafety>
 
-- **Portion.** A 110 g portion weighed raw provides about 2.2 g of EPA and DHA combined in the USDA reference for farmed Atlantic salmon. Amounts vary with species and production [[4]](#food-source-4).
+- **Serving suggestions & portions.** Serve about 110 g of cooked salmon as the main protein in a meal with vegetables and whole grains. Bake fresh, uncured salmon or try it in [salmon, beetroot and lemon toast](/docs/recipes/lunch/salmon-beetroot-toast-lemon/). The cooked portion provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
+- **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
-<span id="key-nutritional-highlights" />
+<span id="other-nutritional-highlights" />
 
-## Other Nutritional Highlights
+## Key Nutritional Highlights
 
-- **Astaxanthin** is a carotenoid pigment that contributes to salmon’s orange-pink colour. In farmed salmon, the amount can vary with feed [[3]](#food-source-3).
+- **The pigment behind the colour.** Astaxanthin gives salmon its orange-pink colour, and its concentration in farmed salmon varies with feed [[3]](#food-source-3). Researchers have studied astaxanthin supplements in relation to oxidative damage. Whether eating salmon has the same effect remains unresolved [[7]](#food-source-7). <FoodStudyDetails><p>A small human trial of an astaxanthin supplement lowered one blood marker of oxidative damage to DNA, while a marker of fat oxidation was unchanged. Whether eating salmon produces the same effect remains unclear</p></FoodStudyDetails>
+
+<FoodAminoAcidProfile details={frontMatter} />
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
@@ -542,13 +545,6 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 - Bake gently or poach for a moist texture and to avoid heavy browning or charring.
 
-### Synergies
-
-<FoodAminoAcidProfile details={frontMatter}>
-
-- **Protein.** Salmon supplies all nine indispensable amino acids [[4]](#food-source-4).
-
-</FoodAminoAcidProfile>
 
 ### Sourcing
 
@@ -617,3 +613,7 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 <span id="food-source-6" />
 
 [6] USDA (2018). [Cooked farmed Atlantic salmon, FDC 175168](/docs/papers/BRAIN-Diet-References#usda_atlantic_farmed_salmon_cooked_175168). SR Legacy composition for the edible portion cooked by dry heat.
+
+<span id="food-source-7" />
+
+[7] Park et al. (2010). [Astaxanthin supplementation and markers of oxidative stress in healthy young women](https://pubmed.ncbi.nlm.nih.gov/20205737/). Randomised, double-blind, placebo-controlled trial with 42 participants.

@@ -290,7 +290,7 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -312,30 +312,26 @@ However, liver illustrates why more is not necessarily better. Its exceptionally
 
 <NutritionalGuidanceAndSafety>
 
-- **Vitamin A and frequency.** The 150 g braised beef liver example provides about 14,140 µg of retinol. EFSA’s adult upper level is 3,000 µg/day for habitual intake of preformed vitamin A from all sources. The NHS advises eating liver at most once a week. Avoid liver and liver products during pregnancy or when planning pregnancy [[5]](#food-source-5) [[6]](#food-source-6).
-- **Copper.** The same braised portion provides about 21.4 mg of copper. EFSA’s habitual-intake reference is 4.9 mg/day for a 70 kg adult. That reference does not predict toxicity from one meal [[5]](#food-source-5) [[7]](#food-source-7).
-- **Gout.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats [[8]](#food-source-8) [[11]](#food-source-11).
-- **Cooking.** USDA recommends cooking beef liver to an internal temperature of 71 °C (160 °F), measured with a food thermometer [[14]](#food-source-14).
+- **Serving suggestions & portions.** Serve a small, occasional portion, about 30 g weighed raw before cooking, with caramelised onions and vegetables. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A [[4]](#food-source-4).
+- **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Eat liver no more than once a week and consider your intake from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
+- **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
+- **Gout.** Limit or avoid liver if you have gout [[8]](#food-source-8).
+- **Cooking.** Cook thoroughly to an internal temperature of 71 °C [[14]](#food-source-14).
 
 </NutritionalGuidanceAndSafety>
 
-## Other Nutritional Highlights
+<span id="other-nutritional-highlights" />
 
-- One analysis measured 3.92 mg of CoQ10 per 100 g of fresh beef liver [[15]](#food-source-15).
+## Key Nutritional Highlights
 
-<section className="food-layout-context-panel" aria-labelledby="food-context">
-
-## Food Context
-
-### Synergies
+- **Coenzyme Q10.** Beef liver contains CoQ10, a compound involved in energy production in mitochondria [[2]](#food-source-2). One analysis measured 3.92 mg per 100 g of fresh beef liver [[15]](#food-source-15). <FoodStudyDetails><p>Mattila and Kumpulainen (2001) reported 3.92 mg of CoQ10 per 100 g of fresh beef liver.</p></FoodStudyDetails>
 
 <FoodAminoAcidProfile details={frontMatter}>
 
-- **Protein and amino acids.** Raw beef liver supplies about 20.4 g of protein per 100 g and contains all nine indispensable amino acids [[4]](#food-source-4).
+- Raw beef liver supplies about 20.4 g of protein per 100 g and contains all nine indispensable amino acids [[4]](#food-source-4).
 
 </FoodAminoAcidProfile>
 
-</section>
 
 ## Recipes
 
@@ -401,7 +397,7 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 [1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients](/docs/papers/BRAIN-Diet-References#latoch_edible_2024). Review of edible offal composition.
 
-[2] Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
+[2] <span id="food-source-2" />Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
 
 <span id="food-source-3" />
 

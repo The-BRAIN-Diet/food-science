@@ -99,15 +99,18 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 
 <NutritionalGuidanceAndSafety>
 
-- **Serving.** Try about 30 g as a side if tolerated. Pair it with lightly seasoned vegetables or whole grains. Serve it chilled or add it after cooking to keep its crunch and limit heat exposure for any live cultures.
+- **Serving suggestions & portions.** Serve about 30 g of chilled cabbage kimchi as a crunchy side with a grain bowl or lightly seasoned vegetables. Add it after cooking to keep its crunch and limit heat exposure for any live cultures.
 - **Sodium.** A 30 g portion provides about 149 mg of sodium in the USDA cabbage-kimchi reference. Compare labels, as sodium varies by product.
 - **Ingredients.** If you avoid fish or shellfish, check the label for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 
-## Other Nutritional Highlights
+<span id="other-nutritional-highlights" />
 
-- As cabbage kimchi matured in a fermentation study, free sugars declined and lactate, acetate and mannitol accumulated. Fermentation maturity can therefore change the mix of compounds in a serving [[1]](#food-source-1).
+## Key Nutritional Highlights
+
+- **Fermentation changes the mix.** Young and more mature cabbage kimchi can differ in their balance of sugars, organic acids and mannitol. Mannitol is a sugar alcohol that can form during fermentation [[1]](#food-source-1).
+- **Plant fibre stays in the vegetables.** Kimchi is eaten with the cabbage, so the dish supplies plant fibre alongside compounds formed during fermentation [[1]](#food-source-1) [[5]](#food-source-5).
 
 ## Recipes
 
@@ -144,3 +147,7 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 <span id="food-source-4" />
 
 [4] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). In a mixed fermented-food pattern, gut microbial diversity increased. The primary cytokine outcome was null and selected exploratory markers changed. The study did not isolate kimchi.
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central. [Cabbage, kimchi, FDC 170392](https://fdc.nal.usda.gov/food-details/170392/nutrients). SR Legacy composition for the edible food, including iron and folate DFE.

@@ -210,8 +210,71 @@ Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white
 
 </FoodOverview>
 
+## Key Nutritional Highlights
+
+- **What the bran adds.** Brown rice keeps the outer layers of the grain. In cooked basmati, retaining those layers goes with higher fibre and manganese content. Inorganic arsenic can also concentrate in the bran [[4]](#food-source-4) [[5]](#food-source-5).
+- **Pigmented varieties.** The coloured bran of red and black rice can supply polyphenols. The variety and the amount of bran left after milling affect how much the rice provides.
+
+<details className="scientific-lesson-question" id="rice-arsenic-and-manganese">
+<summary>Nutritional Science Insight — Arsenic and manganese in brown and white rice</summary>
+
+### Inorganic arsenic
+
+Inorganic arsenic tends to accumulate in the bran. Removing the bran reduces arsenic concentrations but also removes some fibre, vitamins and minerals. Concentrations vary considerably depending on where and how rice is grown <a href="#food-source-5">[5]</a>.
+
+<figure className="scientific-lesson-concept-chart">
+  <figcaption>Mean inorganic arsenic in EFSA occurrence samples (µg/kg rice).</figcaption>
+  <svg viewBox="0 0 320 98" role="img" aria-label="Brown approximately 130; parboiled 100; white 77 micrograms per kilogram." fontSize="12">
+    <text x="0" y="24" fill="currentColor">Brown</text>
+    <rect x="102" y="12" width="148.7" height="15" rx="2" fill="var(--ifm-color-primary)" />
+    <text x="265" y="24" fill="currentColor">≈130</text>
+    <text x="0" y="54" fill="currentColor">Parboiled</text>
+    <rect x="102" y="42" width="114.8" height="15" rx="2" fill="var(--ifm-color-primary)" />
+    <text x="265" y="54" fill="currentColor">≈100</text>
+    <text x="0" y="84" fill="currentColor">White</text>
+    <rect x="102" y="72" width="87.8" height="15" rx="2" fill="var(--ifm-color-primary)" />
+    <text x="265" y="84" fill="currentColor">≈77</text>
+  </svg>
+</figure>
+
+### Manganese and the whole diet
+
+Manganese is an essential mineral involved in energy metabolism and the body's antioxidant defence systems.
+
+<figure className="scientific-lesson-concept-chart">
+  <figcaption>Manganese in cooked basmati (mg per 100 g edible portion).</figcaption>
+  <svg viewBox="0 0 320 68" role="img" aria-label="Brown basmati 0.57 milligrams; white basmati 0.20 milligrams per 100 grams cooked." fontSize="12">
+    <text x="0" y="24" fill="currentColor">Brown basmati</text>
+    <rect x="102" y="12" width="147.2" height="15" rx="2" fill="var(--ifm-color-primary)" />
+    <text x="265" y="24" fill="currentColor">0.57</text>
+    <text x="0" y="54" fill="currentColor">White basmati</text>
+    <rect x="102" y="42" width="51.7" height="15" rx="2" fill="var(--ifm-color-primary)" />
+    <text x="265" y="54" fill="currentColor">0.20</text>
+  </svg>
+</figure>
+
+<details>
+<summary>Scientific references and methods</summary>
+
+**Arsenic comparison.** Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Table 4. The reported means were 128–131 µg/kg for brown rice (382 samples), 98–102 for parboiled rice (131) and 74–79 for white rice (337). These are bounds from handling results below reporting limits. The figures describe the sampled grain categories and do not estimate individual cooked portions <a href="#food-source-5">[5]</a>.
+
+**Cultivar and growing site.** Six field trials in Bangladesh, China and the United States found that cultivar and growing conditions, including flooding, influenced **total** arsenic in brown rice grain. The researchers separately measured **inorganic** arsenic in a subset in Bangladesh and China. Among the 38 genotypes tested at both Asian sites, inorganic arsenic concentrations showed no correlation across those sites. The results support looking for lower-accumulating cultivars under specific growing conditions. They do not give a retail ranking by variety or country <a href="#food-source-11">[11]</a>.
+
+**Commercial parboiling.** In the Bangladesh study, parboiling with the husk on increased inorganic arsenic in polished rice compared with milling without parboiling. When the husk was removed before parboiling, the researchers did not find that increase <a href="#food-source-13">[13]</a>.
+
+**Cooking methods and trade-offs.** Boiling in 6–10 parts water to one part rice and draining can reduce inorganic arsenic. This method can also wash away added folate, iron, niacin and thiamine from enriched rice. Rinsing alone had little effect on cooked-rice arsenic in FDA testing and can remove enrichment nutrients <a href="#food-source-6">[6]</a>. In a study of selected brown and white rice samples, boiling for five minutes, discarding the water, then finishing by absorption in fresh water reduced inorganic arsenic and retained some nutrients better than reported for excess-water cooking. Results depend on the rice and cooking water <a href="#food-source-7">[7]</a>.
+
+**Manganese comparison.** The chart compares CoFID entries 11-867 and 11-858, brown and white basmati boiled in unsalted water. Values are per 100 g of edible cooked rice. Concentrations can vary by variety and preparation <a href="#food-source-4">[4]</a>.
+
+**EFSA safe level.** EFSA found insufficient evidence to establish a tolerable upper intake level. The adult safe level of 8 mg/day identifies an intake at which EFSA could be confident of no adverse effects <a href="#food-source-10">[10]</a>.
+
+</details>
+
+</details>
+
 <NutritionalGuidanceAndSafety>
 
+- **Serving suggestions & portions.** Serve about 150 g of cooked brown basmati as a side with vegetables and beans or fish. It adds fibre and magnesium to the meal [[4]](#food-source-4).
 - **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per 150 g cooked serving. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
 - **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
 - **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
@@ -229,7 +292,7 @@ Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white
 
 ### Sourcing
 
-- **Milling and enrichment.** Check the label for enrichment, which varies by product and market. Red and black rice can supply polyphenols from the pigmented bran. The amount depends on the variety and how much bran remains.
+- **Milling and enrichment.** Check the label for enrichment, which varies by product and market.
 - **Arsenic.** If choosing a lower-arsenic product, look for product-specific testing for inorganic arsenic. Variety and growing conditions both matter, so country of origin alone gives limited information [[11]](#food-source-11).
 
 ### Synergies
@@ -319,63 +382,6 @@ CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in 
 These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
 
 </FoodNutrition>
-
-<details className="scientific-lesson-question" id="rice-arsenic-and-manganese">
-<summary>Nutritional Science Insight — Arsenic and manganese in brown and white rice</summary>
-
-### Inorganic arsenic
-
-Inorganic arsenic tends to accumulate in the bran. Removing the bran reduces arsenic concentrations but also removes some fibre, vitamins and minerals. Concentrations vary considerably depending on where and how rice is grown <a href="#food-source-5">[5]</a>.
-
-<figure className="scientific-lesson-concept-chart">
-  <figcaption>Mean inorganic arsenic in EFSA occurrence samples (µg/kg rice).</figcaption>
-  <svg viewBox="0 0 320 98" role="img" aria-label="Brown approximately 130; parboiled 100; white 77 micrograms per kilogram." fontSize="12">
-    <text x="0" y="24" fill="currentColor">Brown</text>
-    <rect x="102" y="12" width="148.7" height="15" rx="2" fill="var(--ifm-color-primary)" />
-    <text x="265" y="24" fill="currentColor">≈130</text>
-    <text x="0" y="54" fill="currentColor">Parboiled</text>
-    <rect x="102" y="42" width="114.8" height="15" rx="2" fill="var(--ifm-color-primary)" />
-    <text x="265" y="54" fill="currentColor">≈100</text>
-    <text x="0" y="84" fill="currentColor">White</text>
-    <rect x="102" y="72" width="87.8" height="15" rx="2" fill="var(--ifm-color-primary)" />
-    <text x="265" y="84" fill="currentColor">≈77</text>
-  </svg>
-</figure>
-
-### Manganese and the whole diet
-
-Manganese is an essential mineral involved in energy metabolism and the body's antioxidant defence systems.
-
-<figure className="scientific-lesson-concept-chart">
-  <figcaption>Manganese in cooked basmati (mg per 100 g edible portion).</figcaption>
-  <svg viewBox="0 0 320 68" role="img" aria-label="Brown basmati 0.57 milligrams; white basmati 0.20 milligrams per 100 grams cooked." fontSize="12">
-    <text x="0" y="24" fill="currentColor">Brown basmati</text>
-    <rect x="102" y="12" width="147.2" height="15" rx="2" fill="var(--ifm-color-primary)" />
-    <text x="265" y="24" fill="currentColor">0.57</text>
-    <text x="0" y="54" fill="currentColor">White basmati</text>
-    <rect x="102" y="42" width="51.7" height="15" rx="2" fill="var(--ifm-color-primary)" />
-    <text x="265" y="54" fill="currentColor">0.20</text>
-  </svg>
-</figure>
-
-<details>
-<summary>Scientific references and methods</summary>
-
-**Arsenic comparison.** Bars represent rounded midpoints of EFSA’s lower- and upper-bound means in Table 4. The reported means were 128–131 µg/kg for brown rice (382 samples), 98–102 for parboiled rice (131) and 74–79 for white rice (337). These are bounds from handling results below reporting limits. The figures describe the sampled grain categories and do not estimate individual cooked portions <a href="#food-source-5">[5]</a>.
-
-**Cultivar and growing site.** Six field trials in Bangladesh, China and the United States found that cultivar and growing conditions, including flooding, influenced **total** arsenic in brown rice grain. The researchers separately measured **inorganic** arsenic in a subset in Bangladesh and China. Among the 38 genotypes tested at both Asian sites, inorganic arsenic concentrations showed no correlation across those sites. The results support looking for lower-accumulating cultivars under specific growing conditions. They do not give a retail ranking by variety or country <a href="#food-source-11">[11]</a>.
-
-**Commercial parboiling.** In the Bangladesh study, parboiling with the husk on increased inorganic arsenic in polished rice compared with milling without parboiling. When the husk was removed before parboiling, the researchers did not find that increase <a href="#food-source-13">[13]</a>.
-
-**Cooking methods and trade-offs.** Boiling in 6–10 parts water to one part rice and draining can reduce inorganic arsenic. This method can also wash away added folate, iron, niacin and thiamine from enriched rice. Rinsing alone had little effect on cooked-rice arsenic in FDA testing and can remove enrichment nutrients <a href="#food-source-6">[6]</a>. In a study of selected brown and white rice samples, boiling for five minutes, discarding the water, then finishing by absorption in fresh water reduced inorganic arsenic and retained some nutrients better than reported for excess-water cooking. Results depend on the rice and cooking water <a href="#food-source-7">[7]</a>.
-
-**Manganese comparison.** The chart compares CoFID entries 11-867 and 11-858, brown and white basmati boiled in unsalted water. Values are per 100 g of edible cooked rice. Concentrations can vary by variety and preparation <a href="#food-source-4">[4]</a>.
-
-**EFSA safe level.** EFSA found insufficient evidence to establish a tolerable upper intake level. The adult safe level of 8 mg/day identifies an intake at which EFSA could be confident of no adverse effects <a href="#food-source-10">[10]</a>.
-
-</details>
-
-</details>
 
 ## References
 

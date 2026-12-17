@@ -397,15 +397,17 @@ Human research with wild blueberry powder points to an effect on **endothelial f
 
 <NutritionalGuidanceAndSafety>
 
+- **Serving suggestions & portions.** Try 80 g of fresh or frozen whole blueberries in porridge or a [ginger yoghurt and blueberry bowl](/docs/recipes/breakfast/ginger-yogurt-blueberry-bowl/). They bring colour and fibre to breakfast and also work as a snack.
 - **Fresh or frozen.** Both whole-fruit options retain the fruit’s fibre. In a storage study, the highbush blueberries tested showed no significant loss of total anthocyanins after three months at −20 °C [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
-## Other Nutritional Highlights
+<span id="other-nutritional-highlights" />
 
-- The pigment profiles of tested highbush varieties included anthocyanins derived from cyanidin, delphinidin and malvidin [[1]](#food-source-1).
-- Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
-- The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate, in what amounts, or how they contribute to the effects of whole berries [[9]](#food-source-9).
+## Key Nutritional Highlights
+
+- **A mix of blue-purple pigments.** Blueberries contain several anthocyanins. Tested highbush varieties included pigments derived from cyanidin, delphinidin and malvidin, so the colour represents a mixture of compounds [[1]](#food-source-1).
+- **Beyond the original pigments.** During digestion and metabolism, anthocyanins are transformed into other compounds. Researchers are still investigating the range of metabolites produced after eating whole blueberries [[9]](#food-source-9). <FoodStudyDetails><p>The body can transform anthocyanins after we eat them. In a human tracer study, researchers tracked a labelled form of cyanidin and detected products formed after ingestion. The study used an isolated pigment, so it leaves open which products a serving of blueberries would generate, in what amounts, or how they contribute to the effects of whole berries</p></FoodStudyDetails>
 
 ## Recipes
 
@@ -502,6 +504,16 @@ Healthy adults aged 65–80 received 26 g of freeze-dried wild blueberry powder 
 - **Phenolic metabolite exposure.** Urinary excretion rose by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma phenolic metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor and the microbial contribution unresolved [[6]](#food-source-6).
 
 The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
+
+</EvidencePresentation>
+
+<EvidencePresentation
+  kind="spotlight"
+  title="Brain blood flow and antioxidant defences"
+  summary={<>Brain blood-flow velocity and regional brain perfusion measure different things <a href="#food-source-7">[7]</a>.</>}
+>
+
+Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
 
 </EvidencePresentation>
 
