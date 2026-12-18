@@ -2,7 +2,7 @@
 id: chamomile-tea
 title: Chamomile Tea
 sidebar_label: Chamomile Tea
-description: Apigenin for sleep support via benzodiazepine receptor binding
+description: Caffeine-free floral infusion with variable plant-compound content
 tags:
   - Food
   - Chamomile Tea
@@ -40,42 +40,66 @@ nutrition_source:
 main_image: /img/foods/chamomile-tea/chamomile-tea_medium.webp
 legacy_list_image: /img/foods/chamomile-tea/chamomile-tea_thumb.webp
 legacy_main_image: /img/foods/chamomile-tea/chamomile-tea_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Chamomile tea provides **apigenin**, a flavone that binds benzodiazepine-site receptors and is studied for calm and sleep-supportive effects [1]. It is a caffeine-free herbal infusion used in evening wind-down patterns.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chamomile is a herbal polyphenol beverage used for relaxation context rather than micronutrient density
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Chamomile tea is a floral infusion. Its composition depends on the plant material, the amount used and the steeping time.
 
-- Apigenin-rich herbal infusion with GABAergic receptor-binding interest [1].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Chamomile contains plant compounds including apigenin, which is studied in relation to sleep. The cited review does not establish the effect of an ordinary cup [[1]](#food-source-1).
 - Caffeine-free evening beverage option.
 - Polyphenol yield varies with steep time and flower quality.
-- Culinary/tea doses differ from concentrated extract trials [1].
+- Culinary/tea doses differ from concentrated extract trials [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the pack directions for an ordinary brewed cup. Findings on concentrated extracts cannot establish what one cup supplies or does.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Best consumed as tea in evening
-- Part of sleep-supportive evening routine
-
 ### Preparation
 
-- Steep 5-10 minutes for optimal extraction
-- Can be combined with other calming herbs
+- Brew according to the pack instructions. Enjoy it alone or blended with other herbs for flavour.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Chamomile Tea" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chamomile Tea" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Culinary/tea doses differ from concentrated extract trials. Kramer & Johnson 2024. [Apigenin: a natural molecule at the intersection of sleep and aging](/docs/papers/BRAIN-Diet-References#kramer_apigenin_2024)

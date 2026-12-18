@@ -135,18 +135,38 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_02011"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cloves are the dried flower buds of *Syzygium aromaticum*, used as a spice in small amounts. Chromatography without hydrolysis reports one **quercetin** determination in a commercial dried bud: 28.4 mg per 100 g fresh weight [1] [2]. That figure is a single sample. It is not a range, and it is not a result from chromatography after hydrolysis.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cloves remain a seasoning. A per-100 g value is not a serving estimate.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Cloves are aromatic flower buds used as a spice. Their intense flavour comes in part from eugenol.
 
-- Quercetin 28.4 mg per 100 g fresh weight in dried clove bud (one determination; chromatography without hydrolysis) [1] [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Quercetin 28.4 mg per 100 g fresh weight in dried clove bud (one determination; chromatography without hydrolysis) [[1]](#food-source-1) [[2]](#food-source-2).
 - USDA ground cloves supply about 274 kcal per 100 g. Culinary use is a gram-scale portion.
 - The same USDA panel is high in manganese, about 60 mg per 100 g. That concentration is not a reason to eat cloves in quantity.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A pinch or a few whole cloves adds flavour. Per-100 g figures are not a culinary serving, and clove oil is a separate concentrated preparation.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -155,18 +175,30 @@ Within the BRAIN Diet framework, cloves remain a seasoning. A per-100 g value is
 - Use whole or ground cloves in culinary amounts.
 - The quercetin value is for dried bud, not an infusion or an extract.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cloves" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cloves" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Quercetin in dried clove bud, one determination of 28.40 mg per 100 g fresh weight. Shan et al. 2005. [Antioxidant capacity of 26 spice extracts and characterization of their phenolic constituents](/docs/papers/BRAIN-Diet-References#shan_antioxidant_2005)
+
+<span id="food-source-2" />
 
 [2] Phenol-Explorer compilation of that chromatography record. Neveu et al. 2010. [Phenol-Explorer: an online comprehensive database on polyphenol contents in foods](/docs/papers/BRAIN-Diet-References#neveu_phenol-explorer_2010)

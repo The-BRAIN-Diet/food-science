@@ -80,19 +80,46 @@ substance_relationships:
     source_url: https://fdc.nal.usda.gov/food-details/174202/nutrients
     source_reference: '#food-source-5'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Crab is a lean shellfish that provides **complete protein**, **zinc**, **selenium**, and **vitamin B12** with relatively low fat and energy per 100 g. Zinc supports enzymatic and neuromodulatory roles relevant to neurotransmitter biology [1,2]; selenium contributes to selenoprotein-based antioxidant defence [3]; and B12 supports one-carbon metabolism and neurological maintenance [4]. Within the BRAIN Diet framework, crab fits as a **lean seafood rotation** that adds shellfish micronutrients alongside fish and plant proteins rather than replacing them [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-The nutrition table below reflects **snow crab legs (frozen)** from USDA FoodData Central; species, edible portion, and preparation change mineral levels materially, so treat values as indicative for the listed FDC entry.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Crab is a lean shellfish with protein, vitamin B12 and minerals. Snow crab and king crab have separate composition records.
 
-- Complete, highly digestible protein at moderate energy density (~69 kcal per 100 g) [1].
-- Supplies meaningful **zinc**, **selenium**, and **vitamin B12** for lean shellfish [2,3,4].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The frozen snow-crab leg reference contains about 69 kcal and 15.5 g protein per 100 g edible meat [[1]](#food-source-1).
+- The snow-crab reference reports zinc, selenium and vitamin B12 [[1]](#food-source-1). Cooked king-crab nutrient records apply to a different material [[5]](#food-source-5).
 - Lower fat than many fatty red-meat patterns when minimally processed.
 - Mineral levels vary by species and preparation; table reflects snow crab legs (frozen).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+This food provides a complete essential amino acid profile typical of animal proteins.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use edible meat weight for comparisons. The main panel describes frozen snow crab legs, and the linked cooked king crab observations apply to a different material.
+- **Cooking safety.** Check whether the package is raw or precooked. Follow the package instructions; cook raw crab thoroughly until the flesh is opaque and white or pearly. Defrost and reheat precooked products according to their instructions. [FoodSafety.gov guidance](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -110,33 +137,56 @@ The U.S. FDA and EPA publish [joint advice on fish and shellfish mercury](https:
 
 ### Preparation
 
-- Steam, bake, or lightly sauté to preserve texture; avoid overcooking, which toughens the protein matrix.
-- Reheat frozen crab gently; added butter, cream, or salty sauces shift the meal pattern away from the lean profile described here.
+- Steam or bake according to the product's cooking instructions. Serve with vegetables or grains; added butter, cream or salty sauces change the nutritional profile of the meal.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Crab" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Crab" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Crab adds a lean shellfish option alongside fish and other seafood."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Crab adds a shellfish protein source to a varied rotation."
+  }
+]}
+/>
 
 ## References
 
-[1] Complete, highly digestible protein at moderate energy density (~69 kcal per 100 g). FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
+
+[1] USDA FoodData Central (2026). [Snow crab, legs only, frozen, FDC 2747670](/docs/papers/BRAIN-Diet-References#batchc_fdc_2747670). Undated composition record, accessed in 2026.
+
+<span id="food-source-2" />
 
 [2] Zinc as Allosteric Ion Channel Modulator: Ionotropic Receptors as Metalloproteins. Peralta & Huidobro-Toro 2016. [Zinc as Allosteric Ion Channel Modulator: Ionotropic Receptors as Metalloproteins](/docs/papers/BRAIN-Diet-References#peralta_zinc_2016)
 
+<span id="food-source-3" />
+
 [3] Selenium contributes to selenoprotein-based antioxidant defence. Mocchegiani & Malavolta 2019. [Role of Zinc and Selenium in Oxidative Stress and Immunosenescence: Implications for Healthy Aging and Longevity](/docs/papers/BRAIN-Diet-References#mocchegiani_role_2019)
+
+<span id="food-source-4" />
 
 [4] And B12 supports one-carbon metabolism and neurological maintenance. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
 
 <span id="food-source-5" />
 
-[5] [USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)](https://fdc.nal.usda.gov/food-details/174202/nutrients)
+[5] USDA FoodData Central (2026). [USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)](/docs/papers/BRAIN-Diet-References#batchc_crab_source_5). Undated source, accessed in 2026.

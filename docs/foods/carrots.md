@@ -144,46 +144,94 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Carrots provide **beta-carotene** and other carotenoids at low energy density; carotenoid bioaccessibility from raw vegetables is limited and improved by cooking and co-ingested fat [2]. Carotenoids such as lutein and zeaxanthin are discussed in visual and cognitive research at the constituent level rather than as carrot-feeding evidence [3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, carrots are a carotenoid vegetable best used with a small amount of unsaturated fat in mixed meals to support absorption.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carrots can contribute to vitamin A provision.
 
-- Beta-carotene-rich root vegetable; bioaccessibility increases with cooking and fat co-ingestion [2].
-- Lutein and zeaxanthin have constituent-level visual and cognitive literature; that is not a carrot trial [3].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Provitamin A.** An 80 g raw portion provides about 6.6 mg beta-carotene and 668 µg vitamin A expressed as retinol activity equivalents (RAE). The body can convert beta-carotene to vitamin A; the RAE value is not a measurement of preformed retinol [[4]](#food-source-4).
+- Lutein and zeaxanthin have been studied in relation to vision and cognition; the cited evidence does not establish a carrot-specific effect [[3]](#food-source-3).
 - Low energy density with meaningful fibre per 100 g.
-- Pair with olive oil, avocado, or other fats in salads and cooked dishes [1,2].
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 80 g raw portion provides about 2.2 g fibre. Use a matching cooked record for carrots weighed after cooking.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Cooking and fat pairing enhance beta-carotene absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging, increasing carotenoid and fat-soluble vitamin absorption
-- Pair with fat (tahini, olive oil, avocado) for optimal absorption; practical pairings: carrots + tahini
-- Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Try grated carrot with an oil-based dressing. In a human study, adding fat to mixed salad dressing increased carotenoid absorption [[2]](#food-source-2).
+- Add carrots alongside vegetables of different colours for variety.
 
 ### Preparation
 
-- Supports carotenoid diversity; carotenoids play a neuroprotective role through their antioxidant and anti-inflammatory properties
+- Carrots contribute beta-carotene alongside the different carotenoids found in other vegetables.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Carrots" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Carrots" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Carrots add root-vegetable fibre alongside the fibres of pulses and grain foods."
+  },
+  {
+    "pattern": "antioxidant-network-support",
+    "explanation": "Carrots contribute carotenoids alongside foods that supply antioxidant vitamins and minerals."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Kindel et al. (2010). [The mechanism of the formation and secretion of chylomicrons](/docs/papers/BRAIN-Diet-References#kindel_mechanism_2010). Mechanistic context for fat-stimulated chylomicron formation; not a carrot feeding trial.
+
+<span id="food-source-2" />
 
 [2] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Meal-pairing evidence: fat in salad dressings increased carotenoid bioavailability; not a carrot-only trial.
 
+<span id="food-source-3" />
+
 [3] Johnson et al. (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Constituent-level lutein and zeaxanthin review; not a carrot feeding trial.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2018). [Carrots, raw, FDC 170393](/docs/papers/BRAIN-Diet-References#batchc_carrots_fdc_170393). The serving calculation uses the raw edible weight.

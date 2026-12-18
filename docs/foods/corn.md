@@ -115,54 +115,102 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Corn provides **lutein** and **zeaxanthin** [7]. The 644 µg per 100 g on this page is USDA lutein plus zeaxanthin for raw sweet yellow corn, not a zeaxanthin amount. Carotenoid absorption improves with co-ingested dietary fat [3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, corn is a whole-grain/starchy vegetable contributing carotenoid diversity; sweet corn and maize products differ in sugar and processing [1,2,3].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow corn contains carotenoid pigments, and kernels, flour and refined starch differ in composition.
 
-- Lutein and zeaxanthin source; cognitive and visual dietary interest [1,2].
-- Carotenoid absorption improved with dietary fat at the same meal [3].
-- Whole kernel and polenta forms retain more fibre than refined corn products.
-- Choose minimally processed forms; pairing with beans completes amino-acid profile.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Yellow corn supplies lutein and zeaxanthin; a separate cooked-corn analysis is cited in the composition evidence [[7]](#food-source-7). Constituent-level visual and cognitive research does not establish a corn-specific effect [[1]](#food-source-1) [[2]](#food-source-2).
+- Whole kernels and wholegrain cornmeal retain grain fibre; polenta made from refined meal may contain less.
+- Corn and beans supply complementary plant proteins; they can be included alongside other protein foods.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use a cooked serving basis when weighing sweetcorn after cooking. The listed reference composition is for the raw yellow kernels.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with fat for carotenoid absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging, increasing carotenoid and fat-soluble vitamin absorption
-- Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Add corn to a mixed vegetable salad with an oil-based dressing. A human mixed-salad study found higher carotenoid absorption with added fat; it did not test corn alone [[6]](#food-source-6).
+- Serve corn alongside other vegetables and pulses to diversify plant foods.
 
 ### Preparation
 
-- Can be consumed fresh, cooked, or as whole grain; cooking may enhance some nutrient bioavailability
-- Supports carotenoid diversity; lutein and zeaxanthin have been associated with improved cognitive performance, especially in domains such as memory, processing speed, and visual-spatial function
+- Use sweetcorn kernels or wholegrain cornmeal according to the dish. Check the composition of the actual product and preparation.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Corn" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Corn" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Sweetcorn adds a starchy plant food alongside legumes and leafy vegetables."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Johnson et al. (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014)
+
+<span id="food-source-2" />
 
 [2] Yagi et al. (2021). [Lutein Has a Positive Impact on Brain Health in Healthy Older Adults: A Systematic Review of Randomized Controlled Trials and Cohort Studies](/docs/papers/BRAIN-Diet-References#yagi_lutein_2021)
 
-[3] Lieblein-Boff et al. (2015). [The effects of lutein and zeaxanthin on cognitive function: a systematic review](/docs/papers/BRAIN-Diet-References#lieblein-boff_cognitive_2015). Carotenoid absorption improves with co-ingested dietary fat.
+<span id="food-source-3" />
+
+[3] Lieblein-Boff et al. (2015). [The effects of lutein and zeaxanthin on cognitive function: a systematic review](/docs/papers/BRAIN-Diet-References#lieblein-boff_cognitive_2015). Constituent-level cognitive research, not evidence for a corn meal or a fat-pairing effect.
+
+<span id="food-source-4" />
 
 [4] Vishwanathan et al. (2014). [Lutein is the predominant carotenoid in infant brain](/docs/papers/BRAIN-Diet-References#vishwanathan_lutein_2014)
 
+<span id="food-source-5" />
+
 [5] Kindel et al. (2010). [The mechanism of the formation and secretion of chylomicrons](/docs/papers/BRAIN-Diet-References#kindel_mechanism_2010). The mechanism of the formation and secretion of chylomicrons.
 
+<span id="food-source-6" />
+
 [6] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection.
+
+<span id="food-source-7" />
 
 [7] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 202 µg trans-zeaxanthin and 202 µg trans-lutein per 100 g in the cooked corn measured by Perry et al. (2009).

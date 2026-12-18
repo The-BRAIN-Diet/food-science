@@ -113,19 +113,36 @@ composition_withdrawn:
   queue: system/specialist-composition-review-queue.md
 nutrition_unavailable: true
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Raw cacao nibs are minimally processed cacao pieces rich in **cocoa flavanols** (epicatechin, catechin) and fibre, used as a bitter garnish [1]. Flavanol retention is generally higher in minimally processed cacao than heavily alkalised cocoa powders [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, nibs are a polyphenol-dense ingredient in small portions; cocoa flavanols have vascular mechanistic interest [2], and heavy-metal variability across cacao products makes sourcing relevant for regular use
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Cacao nibs are pieces of cacao bean with a firm texture and bitter flavour. Origin and processing influence their flavanols.
 
-- Minimally processed cacao retains more native flavan-3-ols than alkalised cocoa [1].
-- Epicatechin-class flavanols with vascular mechanistic human data [2].
-- High fibre and mineral density per 100 g; typical use is garnish-scale portions.
-- Heavy-metal (Cd/Pb) sourcing matters for frequent cacao intake [3].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Composition gap.** The quantitative panel has been withdrawn. The qualitative evidence and its material-specific qualifications remain in the composition and references.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use a small sprinkling as a topping. The current record has no verified raw-nib nutrient panel, so a serving amount cannot be calculated from cocoa powder.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -139,28 +156,48 @@ Within the BRAIN Diet framework, nibs are a polyphenol-dense ingredient in small
 - Add **at the end** (just before serving) to preserve crunch and aromatic top-notes
 - Store airtight, cool, and dry to limit oxidation and flavour loss
 
-### Essential Amino Acid Profile
 
-Cacao Nibs (Raw) is not used as a primary protein food in this framework; typical servings are too small for essential amino-acid contribution to be the main reason to include it. Relevance here is polyphenol content and mineral density rather than protein quality.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cacao" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cacao" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Nibs add cocoa flavanols alongside the different polyphenols in fruit and tea."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Minimally processed cacao retains more native flavan-3-ols than alkalised cocoa. Payne & Hurst 2011. [Impact of fermentation, drying, roasting and Dutch processing on flavan-3-ol stereochemistry in cacao beans and cocoa ingredients](/docs/papers/BRAIN-Diet-References#paynter_flavan3ol_cocoa_processing_2011)
 
+<span id="food-source-2" />
+
 [2] Cocoa flavanols have vascular mechanistic interest. Schroeter & Heiss 2006. [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006)
+
+<span id="food-source-3" />
 
 [3] Heavy-metal (Cd/Pb) sourcing matters for frequent cacao intake. Hands & Anderson 2024. [A multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024)
 
 <span id="food-source-4" />
 
-[4] [Katz et al. (2011), Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab)
+[4] Katz et al. (2011). [Katz et al. (2011), Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab). Existing evidence source for the material described.

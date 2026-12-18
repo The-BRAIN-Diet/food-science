@@ -2,7 +2,7 @@
 id: cranberries
 title: Cranberries
 sidebar_label: Cranberries
-description: Polyphenols and resveratrol for microbiome and mitochondrial support
+description: Tart whole berries containing fibre and polyphenols
 tags:
   - Food
   - Cranberries
@@ -184,44 +184,85 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_09078"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cranberries provide **proanthocyanidins (PACs)** and anthocyanins—mainly [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) and [Peonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/peonidin) backbones—with urinary-tract and polyphenol interest [1]. Berry-class flavonoids have cognitive systematic-review support in aging populations [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cranberries are used fresh, frozen, or as low-sugar preparations; juice cocktails with added sugar reduce BRAIN Diet alignment.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Whole cranberries have a sharp flavour and provide fibre and polyphenols. Dried cranberries and cranberry drinks differ in fibre, concentration and added sugar.
 
-- PAC-rich berry with urinary-tract polyphenol interest [1].
-- Berry flavonoid cognitive evidence from systematic reviews [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The raw whole-fruit record reports fibre [[1]](#food-source-1). Anthocyanin pigments include cyanidin and peonidin derivatives [[2]](#food-source-2).
 - Very tart fresh — low-sugar preparations preferred.
-- Dried sweetened cranberries are dessert-tier, not polyphenol staples.
+- Dried cranberries and drinks can differ in fibre, concentration and added sugar; check the product label.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 80 g raw whole-fruit portion provides about 2.9 g fibre. Check whether dried or drink products contain added sugar and use their own serving sizes.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Part of diverse polyphenol intake
-- Pair with other resveratrol sources
+- Combine cranberries with other fruits or whole grains for variety.
 
 ### Preparation
 
-- Can be consumed fresh, dried, or as juice
-- Supports gut microbiome diversity
+- Use fresh, dried or juice forms according to the dish, while keeping their separate nutritional profiles in mind.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cranberries" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cranberries" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Whole cranberries add fruit fibre alongside whole grains and pulses."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Whole cranberries add anthocyanin pigments alongside other plant polyphenols."
+  }
+]}
+/>
 
 ## References
 
-[1] PAC-rich berry with urinary-tract polyphenol interest. Hein & Whyte 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+<span id="food-source-1" />
 
-[2] Berry flavonoid cognitive evidence from systematic reviews. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[1] USDA FoodData Central (2018). [Cranberries, raw, FDC 171722](/docs/papers/BRAIN-Diet-References#batchc_fdc_171722).
+
+<span id="food-source-2" />
+
+[2] Haytowitz, Wu and Bhagwat (2018). [USDA Database for the Flavonoid Content of Selected Foods, Release 3.3](/docs/papers/BRAIN-Diet-References#batchc_usda_flavonoids_2018). The named raw cranberry record documents anthocyanin derivatives; no free-aglycone quantity is inferred.

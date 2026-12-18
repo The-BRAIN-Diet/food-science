@@ -161,48 +161,94 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Cashews provide plant protein, **magnesium**, **zinc**, and unsaturated fats in a tree-nut matrix. Soaking and sprouting can reduce **phytates**, improving mineral bioavailability from nuts and seeds.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cashews are a lysine-limited plant protein source paired with legumes or grains for amino-acid complementarity.
+export const benefitServing = {grams: 28, preparation: "plain cashews", observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Magnesium and zinc in a tree-nut matrix; typical portions are 30–40 g, not 100 g.
-- Lysine-limited plant protein; pair with legumes for amino-acid balance.
-- Soaking/sprouting reduces phytates and can improve mineral bioavailability.
-- Unsaturated fat source; energy-dense — portion control matters.
+Cashews combine unsaturated fats and plant protein with useful amounts of magnesium, copper and manganese in a small handful.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Mineral provision.** A small handful provides magnesium, copper and manganese. Cashews also contain mostly unsaturated fat [[1]](#food-source-1).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Cashews contribute plant protein alongside other protein foods.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 28 g portion of plain cashews provides about 82 mg magnesium and 0.61 mg copper. Check the label on salted varieties.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Soak to reduce phytates and improve zinc bioavailability; soaking and sprouting reduces phytates in legumes/grains, improving non-heme iron and zinc bioavailability
-- Part of diverse nut/seed intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with animal proteins or vitamin C for better zinc absorption
+- Use cashews alongside pulses and grains to vary plant protein sources.
 
-### Preparation
+</section>
 
-- Supports zinc sufficiency; zinc is critical for neurotransmitter modulation, synaptic plasticity, and antioxidant enzyme function
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-Cashews provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
-
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Cashews" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cashews" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Cashews add a nut source of plant protein alongside pulses and grains."
+  },
+  {
+    "pattern": "mitochondrial-nutrient-complementarity",
+    "explanation": "Cashew magnesium and copper complement the nutrients in other foods."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM1-PM4::PM4-DIT-4", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
+  "BRS1-FM1-PM4::PM4-DIT-4": "Copper supports an enzyme involved in making noradrenaline.",
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+}}
+/>
 
 ## References
+
+<span id="food-source-1" />
+
+[1] USDA (2018). [Nuts, cashew nuts, raw, FDC 170162](/docs/papers/BRAIN-Diet-References#batchc_cashews_source_1). Raw cashew composition.

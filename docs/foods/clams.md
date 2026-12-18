@@ -134,12 +134,45 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2813349/
     source_reference: '#food-source-3'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Clams are bivalve shellfish providing complete protein together with notable amounts of **vitamin B12**, **iron**, **zinc**, and **taurine**. Among shellfish, clams and mussels are often highlighted for their taurine content, which contributes to bile acid conjugation, membrane stabilisation, and antioxidant defence in experimental and clinical contexts [1]. Their B12 and iron content support methylation pathways, homocysteine recycling, and oxygen transport, all of which are relevant to neurological and cardiovascular health [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, clams serve as an occasional **nutrient-dense shellfish** that complements both plant and animal sources of B12 and iron. Because portions are typically modest and eaten intermittently, clams are best viewed as a periodic micronutrient booster rather than a daily protein anchor [1,2]. As with other shellfish, water quality, harvesting practices, and preparation determine safety; sourcing from monitored waters and cooking thoroughly helps reduce microbiological and contaminant risk
+export const benefitServing = {grams: 85, preparation: "edible clam meat, weighed raw before cooking", observations: {
+  "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
+}}
+
+<FoodOverview hasScience>
+
+Clams are lean shellfish that supply protein and vitamin B12. Species, edible portion and preparation determine how much a serving provides.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Clams supply all nine indispensable amino acids.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** In the mixed-species record, 85 g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12. Use a matching cooked record for a portion weighed after cooking.
+- **Shellfish safety.** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -150,33 +183,57 @@ Within the BRAIN Diet framework, clams serve as an occasional **nutrient-dense s
 
 ### Preparation
 
-- Cook clams thoroughly—for example by steaming until all shells have opened and discarding any that remain closed—to reduce microbiological risk.
-- Incorporate clams into dishes that include vegetables and whole grains so their concentrated B12, iron, and taurine content sits within a balanced meal pattern.
+- Incorporate clams into dishes that include vegetables and whole grains for a meal that combines shellfish protein, vegetables and whole grains.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Clams" />
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Clams" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Clams add shellfish B12 and protein alongside fish and other marine foods."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Clams add a shellfish protein source to a varied rotation."
+  }
+]}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 helps the body recycle homocysteine."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Among shellfish, clams and mussels are often highlighted for their taurine content, which contributes to bile acid conjugation, membrane stabilisation, and antioxidant defence in experimental and clinical contexts. Wójcik & Koenig 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
 
-[2] Their B12 and iron content support methylation pathways, homocysteine recycling, and oxygen transport, all of which are relevant to neurological and cardiovascular health. Pawlak & Parrott 2013. [How prevalent is vitamin B $_\textrm{12}$ deficiency among vegetarians?](/docs/papers/BRAIN-Diet-References#pawlak_how_2013)
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2018). [Mollusks, clam, mixed species, raw, FDC 174214](/docs/papers/BRAIN-Diet-References#batchc_clams_source_4). This raw mixed-species record reports vitamin B12 and iron.
 
 <span id="food-source-3" />
 
-[3] [The potential protective effects of taurine on coronary heart disease (2009)](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16)
+[3] Cited study (2009). [The potential protective effects of taurine on coronary heart disease (2009)](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16). Existing evidence source for the material described.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174214/nutrients)
+[4] USDA FoodData Central (2018). [USDA SR Legacy April 2018](/docs/papers/BRAIN-Diet-References#batchc_clams_source_4). Source cited in the existing food record.

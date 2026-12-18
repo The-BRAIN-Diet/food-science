@@ -58,8 +58,8 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 amino_acid_strengths: Lysine-rich relative to grains.
-limiting_amino_acids: Lower in methionine and cysteine (DIAAS ~65–70).
-complementary_pairings: 'Rice, oats, barley, or other grains to complete essential amino acid profile.'
+limiting_amino_acids: Relatively lower in sulphur-containing amino acids.
+complementary_pairings: 'Rice, oats, barley or other grains provide complementary amino-acid proportions.'
 nutrition_supplementary_sources:
   - key: resistant_starch_qual
     label: Resistant starch
@@ -376,36 +376,34 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+food_page_layout: integrated
 ---
-## Overview
 
-Chickpeas provide **lysine-rich** plant protein, **fibre**, **folate**, and **iron** in a legume matrix. Soaking and cooking reduce **phytates**, improving mineral bioavailability.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chickpeas are methionine-limited and pair with grains for complete essential amino-acid coverage.
+export const benefitServing = {grams: 50, preparation: "chickpeas, weighed dry before cooking", observations: {
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Lysine-rich legume protein; methionine/cysteine limiting (DIAAS ~65–70).
+Chickpeas combine plant protein with fibre and folate. Dried chickpeas take up water during cooking, changing the nutrient concentration per 100 g.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Chickpeas are a lysine-rich legume protein with relatively lower proportions of sulphur-containing amino acids.
 - Fibre and folate at moderate energy density.
-- Soaking/cooking reduces phytates and improves iron/zinc bioavailability.
-- Pair with vitamin C-rich foods to enhance non-heme iron absorption.
+- **Resistant starch.** In the preparations studied, cooked chickpeas contained about 3–5 g resistant starch per 100 g of dry matter. Canned chickpeas contained 4.32 g per 100 g of the dried sample. These are dry-matter measurements, not amounts per 100 g cooked or drained chickpeas as served [[1]](#food-source-1).
 
-## Food Context
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-### Synergies
-
-- Soak and cook thoroughly to reduce phytates and improve mineral bioavailability; soaking and sprouting reduces phytates in legumes/grains, improving non-heme iron and zinc bioavailability
-- Pair with grains for complete amino acid profile; combine with grains like barley or oats for amino acid complementarity
-- Pair with vitamin C to enhance iron absorption, with studies showing up to a fourfold increase when consumed together
-- Part of grain-legume complementarity strategy
-
-### Preparation
-
-- Legumes such as lentils and chickpeas provide complex carbs and fiber
-
-### Essential Amino Acid Profile
-
-Chickpeas provide a strong plant protein source but are not a complete protein.
+Chickpeas provide plant protein, including indispensable amino acids; their relative proportions differ from those in grains.
 
 Notable amino acids:
 
@@ -413,22 +411,81 @@ Notable amino acids:
 
 Limiting amino acids:
 
-- Methionine and cysteine (DIAAS ~65–70)
+- Relatively lower sulphur-containing amino acids (methionine and cysteine).
 
 Protein pairing strategy:
 
-Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
+Chickpeas and grains such as rice, oats or barley have complementary amino-acid proportions. Include these alongside a variety of other protein foods.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Chickpeas" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 50 g dry ingredient contains about 10 g protein in the reference before soaking or cooking; the serving nutrient estimates describe that dry ingredient, not measured retention in the cooked portion. Use a cooked or drained canned record for a portion weighed as served.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+- Serve chickpeas with peppers or a lemon dressing. Vitamin C can improve non-haem iron absorption from a meal. The size of the effect depends on the meal. [See the supporting evidence on non-haem iron absorption](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/).
+
+### Preparation
+
+- Prepare dried chickpeas according to the pack instructions; use cooked or drained canned chickpeas in salads and stews.
+
+</section>
+
+<FoodBenefitSummarySlot />
+
+<FoodRecipes tag="Chickpeas" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Chickpeas contribute pulse protein to meals with grains and seeds."
+  },
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Chickpeas add pulse fibre alongside vegetables and whole grains."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Chickpea folate complements B12- and choline-containing foods."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM4::PM4-DIT-4", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM4::PM4-DIT-4": "Copper supports an enzyme involved in making noradrenaline.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine.",
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+}}
+/>
 
 ## References
 
-[1] <span id="food-source-1" />Fabbri, Schacht and Crosby (2016). [Evaluation of resistant starch content of cooked black beans, pinto beans, and chickpeas](https://doi.org/10.1016/j.nfs.2016.02.002). Cooked chickpeas stayed within about 3–5 g resistant starch per 100 g dry weight. Canned chickpeas were 4.32 g per 100 g of the dried sample.
+<span id="food-source-1" />
+
+[1] Fabbri, Schacht and Crosby (2016). [Evaluation of resistant starch content of cooked black beans, pinto beans, and chickpeas](/docs/papers/BRAIN-Diet-References#batchc_chickpeas_source_1). Cooked chickpeas stayed within about 3–5 g resistant starch per 100 g dry weight. Canned chickpeas were 4.32 g per 100 g of the dried sample.

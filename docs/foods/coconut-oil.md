@@ -56,10 +56,30 @@ substance_review_candidates:
   - Caproic Triglyceride
   - Caprylic Triglyceride
   - MCT
+food_page_layout: integrated
 ---
-## Overview
 
-Coconut oil is a culinary fat rich in saturated fatty acids, especially lauric acid. It contains a mixture of triglyceride molecules and differs from concentrated C8/C10 MCT oil. Fatty-acid composition should not be read as a measurement of individual triglycerides.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
+
+<FoodOverview hasScience>
+
+Coconut oil is a culinary fat rich in saturated fatty acids, including lauric and caprylic acids. The composition panel reports total fatty acids in the oil.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 5 g portion provides about 4.1 g saturated fat. Use a small amount where its flavour suits the dish, and consider unsaturated oils for other uses.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -68,18 +88,30 @@ Coconut oil is a culinary fat rich in saturated fatty acids, especially lauric a
 - Used in baking and other cooking.
 - Coconut oil and commercial MCT oil have different compositions.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Coconut Oil" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Coconut Oil" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Saturated fat intake should remain within dietary upper limits. Li & Hruby 2015. [Saturated Fats Compared With Unsaturated Fats and Sources of Carbohydrates in Relation to Risk of Coronary Heart Disease](/docs/papers/BRAIN-Diet-References#li_saturated_2015)
+
+<span id="food-source-2" />
 
 [2] Not a preferred default cooking fat vs olive/avocado oils for cardiometabolic patterns. Schwingshackl & Hoffmann 2014. [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014)

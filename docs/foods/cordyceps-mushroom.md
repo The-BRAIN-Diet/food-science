@@ -67,19 +67,36 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9193282/
     source_reference: '#food-source-2'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cordyceps mushrooms (including *Cordyceps militaris* cultivars) provide **polysaccharides** and **cordycepin** studied for energy-metabolism and immunomodulatory endpoints [1]. They are used as a functional mushroom in extract or culinary forms.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cordyceps is a medicinal-mushroom adjunct; evidence in humans is emerging and doses are often extract-based rather than whole-food 100 g portions
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Cordyceps products can contain different species, fungal materials and extracts. The composition and research findings for one preparation cannot be transferred to another by name alone.
 
-- Cordycepin and polysaccharide bioactives in functional mushroom matrices [1].
-- Traditional use for vitality/endurance; human RCT evidence still limited.
-- Extract vs whole-mushroom doses differ materially from USDA 100 g tables.
-- Source cultivation method (*militaris* vs *sinensis*) affects compound profile.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Composition gap.** The quantitative panel has been withdrawn. The qualitative evidence and its material-specific qualifications remain in the composition and references.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Check the species and preparation on the label. The withdrawn composition panel cannot support a serving estimate.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -94,20 +111,30 @@ Within the BRAIN Diet framework, cordyceps is a medicinal-mushroom adjunct; evid
 - Can be added to teas, smoothies, or other beverages
 - Quality and bioactive compound content can vary significantly between products
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cordyceps Mushroom" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cordyceps Mushroom" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Cordycepin and polysaccharide bioactives in functional mushroom matrices. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
 
 <span id="food-source-2" />
 
-[2] [Structural Elucidation and Activities of Cordyceps militaris-Derived Polysaccharides (2022)](/docs/papers/BRAIN-Diet-References#food_composition_fc8d90311518)
+[2] Cited study (2022). [Structural Elucidation and Activities of Cordyceps militaris-Derived Polysaccharides (2022)](/docs/papers/BRAIN-Diet-References#food_composition_fc8d90311518). Existing evidence source for the material described.

@@ -2,7 +2,7 @@
 id: cilantro
 title: Cilantro
 sidebar_label: Cilantro
-description: Herb with potential heavy metal chelation properties
+description: Fresh coriander leaf used as a culinary herb
 tags:
   - Food
   - Cilantro
@@ -52,19 +52,39 @@ nutrition_source:
 main_image: /img/foods/cilantro/cilantro_medium.webp
 legacy_list_image: /img/foods/cilantro/cilantro_thumb.webp
 legacy_main_image: /img/foods/cilantro/cilantro_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Cilantro (coriander leaves) provides **polyphenols** and culinary antioxidants in an herb matrix with very low energy density [1]. Food-derived phenolics from herbs and vegetables modulate gut microbiota and neurotransmitter-related pathways [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cilantro is a flavour and polyphenol herb used fresh as a garnish rather than for bulk nutrient intake [1,2].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Fresh cilantro, also called coriander leaf, is usually used for its citrus-like flavour. The leaves and dried seeds have different flavours and composition.
 
-- Fresh herb polyphenols at negligible calorie contribution [1].
-- Culinary garnish increasing phytochemical diversity [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The raw coriander-leaf record contains vitamin K and carotenoids [[1]](#food-source-1); a small garnish supplies far less than the 100 g reference.
+- Add fresh coriander for variety in flavour and plant ingredients.
 - Fat-soluble flavour compounds released in oily dressings.
 - Genetic taste variation (soapiness) affects palatability, not nutrient profile.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A few sprigs add flavour. Per-100 g figures describe the fresh leaves and overstate what a small garnish contributes.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -78,18 +98,30 @@ Within the BRAIN Diet framework, cilantro is a flavour and polyphenol herb used 
 - Similar uses to parsley
 - Supports diverse plant food strategy
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cilantro" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cilantro" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
-[1] Fresh herb polyphenols at negligible calorie contribution. de Oliveira & Chávez 2022. [Parsley (Petroselinum crispum Mill.): A source of bioactive compounds as a domestic strategy to minimize cholesterol oxidation during the thermal preparation of omelets](/docs/papers/BRAIN-Diet-References#de_oliveira_parsley_2022)
+<span id="food-source-1" />
 
-[2] Culinary garnish increasing phytochemical diversity. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[1] USDA FoodData Central (2018). [Coriander (cilantro) leaves, raw, FDC 169997](/docs/papers/BRAIN-Diet-References#batchc_fdc_169997).
+
+<span id="food-source-2" />
+
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). General background review, not evidence of a coriander-leaf intervention.
