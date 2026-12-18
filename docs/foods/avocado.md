@@ -247,7 +247,7 @@ Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed d
 
 <span id="food-source-2" />
 
-[2] Nutrients (2017). [Avocado consumption and macular pigment density](/docs/papers/BRAIN-Diet-References#food_composition_37a7e0259a1b). The study evaluated macular pigment in older adults.
+[2] Scott et al. (2017). [Avocado consumption and macular pigment density](/docs/papers/BRAIN-Diet-References#food_composition_37a7e0259a1b). The study evaluated macular pigment in older adults.
 
 <span id="food-source-3" />
 

@@ -225,4 +225,4 @@ Within the BRAIN Diet, aubergine adds fibre and polyphenol variety. Cultivar and
 
 <span id="food-source-4" />
 
-[4] Plant Foods for Human Nutrition (2022). [The Phenolics of Black and Purple versus White Eggplant Cultivars](/docs/papers/BRAIN-Diet-References#food_composition_deef1410143a). Supports the cultivar-specific phenolic composition note.
+[4] Colak et al. (2022). [The Phenolics of Black and Purple versus White Eggplant Cultivars](/docs/papers/BRAIN-Diet-References#food_composition_deef1410143a). Supports the cultivar-specific phenolic composition note.
