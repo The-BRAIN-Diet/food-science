@@ -10,13 +10,15 @@ The canonical title-based inventory returned 12 active pages. Olive Oil (Early H
 | Dark Chocolate | 15 g, 70–85% cocoa reference, batch contaminant qualification | Iron and magnesium below 15%. Product-specific epicatechin remains in Advanced |
 | Dark-Meat Poultry | 85 g cooked edible example, check cut and skin | Withdrawn group panel. No generalised taurine estimate |
 | Duck Fat | 5 g rendered fat | Composition and practical portion guidance |
-| Edamame | 80 g prepared shelled edamame | Folate, 73.45% PRI |
+| Edamame | 80 g shelled edamame weighed frozen before cooking; no cooked retention estimate | Folate, 73.45% PRI |
 | Egg Yolks | 17 g raw ingredient weight | Choline, 34.86% AI |
 | Eggs | 50 g raw edible ingredient weight | Choline, 36.73% AI, and selenium, 21.93% AI |
 | Extra Virgin Olive Oil | 10 g culinary portion, product-specific phenolics | Pattern-level contribution |
 | Fermented Hot Sauce | 5 g condiment example | Product-specific serving and salt. No inference from strain studies or a generic sauce record |
 | Fermented Vegetables | 30 g condiment-sized side, product label for salt | Withdrawn group panel and provisional fermented-food pattern |
-| Flax Seeds | 20 g seed reference | Magnesium, 22.40% AI, and manganese, 16.55% AI, using the lower applicable percentage |
+| Flax Seeds | 15 g seed reference weighed before milling or cooking | Magnesium, 16.80% AI at the lower applicable percentage. Manganese, 12.41% AI, remains Advanced |
 | Fortified Plant Milks | 200 ml label-based example | Withdrawn group panel. No inferred fortification |
 
-Targeted checks cover canonical and citation validation, MDX compilation, source-front-matter equality except editorial descriptions and layout, and six preparation-matched relationship IDs verified against the existing selector and unrounded EFSA thresholds. A deployment and responsive render acceptance remain pending consolidated source review.
+Targeted checks cover canonical and citation validation, MDX compilation, source-front-matter equality except editorial descriptions and layout, and five preparation-matched relationship IDs verified against the existing selector and unrounded EFSA thresholds. A deployment and responsive render acceptance remain pending consolidated source review.
+
+The first review identified an edamame preparation mismatch. The portion now uses the documented frozen unprepared ingredient weight and states the cooked-retention gap. The flax serving was set to 15 g with adult ground-linseed guidance from BfR. The serving change moved manganese to Advanced under the existing threshold.

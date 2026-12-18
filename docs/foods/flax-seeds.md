@@ -186,7 +186,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-export const benefitServing = {grams: 20, preparation: "flax seeds", observations: {
+export const benefitServing = {grams: 15, preparation: "flax seeds, weighed before milling or cooking", observations: {
   "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
 }}
@@ -207,7 +207,8 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Add around 20 g to porridge or yoghurt. The reference composition provides about 78 mg magnesium and 0.50 mg manganese at that weight [[3]](#food-source-3).
+- **Portions & frequency.** A 15 g adult portion contains about 59 mg magnesium and 0.37 mg manganese in the reference record [[3]](#food-source-3).
+- **Ground flax seeds.** Follow the package instructions, including any advice to cook or bake before eating. The German Federal Institute for Risk Assessment gives 15–20 g per day as the upper end of its adult ground-linseed consumption advice [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 
@@ -219,7 +220,7 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 
 ### Preparation
 
-- Use ground flax seeds in moist foods such as porridge or yoghurt. Keep ground seeds according to the pack instructions.
+- Use flax seeds in porridge or baking, following the preparation and storage directions for the product.
 
 </section>
 
@@ -245,11 +246,10 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
     "explanation": "Adds a seed with a different fibre profile alongside grains, fruit and pulses."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
   serving={benefitServing}
   summaryBenefits={{
-  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
-  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules."
 }}
 />
 
@@ -266,3 +266,7 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 <span id="food-source-3" />
 
 [3] USDA FoodData Central. [Seeds, flaxseed, FDC 169414](https://fdc.nal.usda.gov/food-details/169414/nutrients). Composition of the preparation listed.
+
+<span id="food-source-4" />
+
+[4] German Federal Institute for Risk Assessment. [Hydrocyanic acid and cadmium in linseeds](https://www.bfr.bund.de/en/notification/hydrocyanic-acid-and-cadmium-in-linseeds/). Adult consumption advice for ground linseed.

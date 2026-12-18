@@ -169,7 +169,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-export const benefitServing = {grams: 80, preparation: "prepared shelled edamame", observations: {
+export const benefitServing = {grams: 80, preparation: "shelled edamame, weighed frozen before cooking", observations: {
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
 }}
 
@@ -189,7 +189,7 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 80 g portion of prepared shelled edamame provides about 242 µg folate in the reference record [[4]](#food-source-4). Follow the pack instructions for cooking and discard the pods.
+- **Portions & frequency.** An 80 g portion of shelled beans weighed frozen before cooking contains about 242 µg folate in the unprepared reference record [[4]](#food-source-4). Folate retained after cooking was not measured in that record. Follow the pack instructions and discard the pods.
 - **Allergen.** Edamame is soy.
 
 </NutritionalGuidanceAndSafety>
@@ -229,7 +229,7 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
   },
   {
     "pattern": "one-carbon-and-phospholipid-support",
-    "explanation": "Prepared edamame contributes folate alongside foods providing vitamin B12 or choline."
+    "explanation": "Edamame contributes folate alongside foods providing vitamin B12 or choline."
   }
 ]}
   principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2"]}
