@@ -210,16 +210,14 @@
   status = 301
   force = true
 
-# Use the full production-mode build and prebuild checks for previews. Skip bundle
-# minification in this context because repeated preview builds hit the Node heap limit.
-[context.deploy-preview]
-  command = 'git fetch --no-tags origin "$SEC_BASE_REF" && npm run build -- --no-minify'
-
+# Minify in process to avoid serializing large JavaScript assets to a worker.
 [context.deploy-preview.environment]
-  NODE_OPTIONS = "--max-old-space-size=8192"
+  NODE_OPTIONS = "--max-old-space-size=6144"
+  TERSER_PARALLEL = "false"
 
 [context.production.environment]
   NODE_OPTIONS = "--max-old-space-size=6144"
+  TERSER_PARALLEL = "false"
 
 [[redirects]]
   from = "/docs/tags/beta-glucan"
