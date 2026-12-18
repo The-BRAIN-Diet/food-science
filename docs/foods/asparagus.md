@@ -175,41 +175,68 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_11011"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Asparagus is a low-calorie vegetable providing **folate** and fibre. The edible spear contains **inulin** at 1.30 g per 100 g dry matter. Short oligosaccharides measured as DP3 and DP4 were absent from that spear, and the much higher root figure is not the vegetable as eaten [1,2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
+
+Asparagus is a low-calorie vegetable providing **folate** and fibre. The edible spear contains **inulin** at 1.30 g per 100 g dry matter. Short oligosaccharides measured as DP3 and DP4 were absent from that spear, and the much higher root figure is not the vegetable as eaten [[1]](#food-source-1) [[2]](#food-source-2).
 
 Within the BRAIN Diet framework, asparagus contributes folate and fermentable plant fibre as part of varied vegetable intake.
 
-## Key Nutritional Highlights
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - **Folate**-rich low-energy vegetable.
-- Edible spears contain **inulin** at 1.30 g per 100 g dry matter. DP3 and DP4 oligosaccharides were absent from the spear. Root inulin is not this figure, and it is not converted to fresh weight [2].
+- Edible spears contain **inulin** at 1.30 g per 100 g dry matter. DP3 and DP4 oligosaccharides were absent from the spear. Root inulin is not this figure, and it is not converted to fresh weight [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Distinguish edible spears from root-derived fructan extracts and spear by-products. Root values must not be attributed to the spear [1,2].
+- Distinguish edible spears from root-derived fructan extracts and spear by-products. Root values must not be attributed to the spear [[1]](#food-source-1) [[2]](#food-source-2).
 
 ### Preparation
 
 - Trim woody stem bases. Steam, roast, or sauté rather than boiling when folate retention is a priority; the 52 µg per 100 g figure is for raw USDA spears.
 - Can be consumed lightly cooked or raw.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Asparagus" />
-
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2']}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Edible-spear inulin was about 1.48–1.52 g/100 g dry weight versus 14.92 g/100 g dry weight in root; DP3/DP4 oligosaccharides were quantified in root only.
+
+<span id="food-source-2" />
 
 [2] Redondo-Cuenca et al. (2023). [Nutritional composition of green asparagus (Asparagus officinalis L.), edible part and by-products, and assessment of their effect on the growth of human gut-associated bacteria](/docs/papers/BRAIN-Diet-References#redondo_cuenca_asparagus_2023). Confirms the same spear-versus-root pattern: inulin 1.30 g/100 g dry matter in edible spear versus 16.18 g/100 g in root, with DP3/DP4 oligosaccharides in root only.
