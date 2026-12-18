@@ -182,9 +182,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview hasScience>
 
-Asparagus is a low-calorie vegetable providing **folate** and fibre. The edible spear contains **inulin** at 1.30 g per 100 g dry matter. Short oligosaccharides measured as DP3 and DP4 were absent from that spear, and the much higher root figure is not the vegetable as eaten [[1]](#food-source-1) [[2]](#food-source-2).
-
-Within the BRAIN Diet framework, asparagus contributes folate and fermentable plant fibre as part of varied vegetable intake.
+Asparagus spears provide **folate**, fibre and modest amounts of **inulin-type fructans**. The plant’s root contains more inulin, but its concentration should not be treated as the composition of the vegetable as eaten. [[1]](#food-source-1) [[2]](#food-source-2)
 
 </FoodOverview>
 

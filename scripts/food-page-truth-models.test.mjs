@@ -14,6 +14,7 @@ import {
 import {
   authorisedSpecificationRows,
   editorialSubstanceTags,
+  extractOverviewSection,
   labelsOverlap,
   rowEvidencesCompound,
   tableBackedLabels,
@@ -190,7 +191,7 @@ test("the superseded extended-substances label is gone from code and canonical d
 test("almonds Overview is the A-food calibration example and does not recommend grains as a lysine complement", () => {
   const raw = readDoc("docs/foods/almonds.md")
   const {data: fm, content} = matter(raw)
-  const overview = content.split("## Overview")[1]?.split("## ")[0] ?? ""
+  const overview = extractOverviewSection(content)
   assert.match(overview, /nutrient-dense source of \*\*vitamin E\*\*/)
   assert.match(overview, /substituting almonds for refined snack foods/)
   assert.match(overview, /varied protein pattern rather than be treated as a complete protein source/)
@@ -209,8 +210,8 @@ test("almonds Overview is the A-food calibration example and does not recommend 
 test("almonds Highlights are takeaways and the SR Legacy table keeps the calibrated quantities", () => {
   const raw = readDoc("docs/foods/almonds.md")
   const {data: fm, content} = matter(raw)
-  const highlights = content.split("## Key Nutritional Highlights")[1]?.split("## ")[0] ?? ""
-  const overview = content.split("## Overview")[1]?.split("## ")[0] ?? ""
+  const highlights = content.match(/<FoodKeyNutritionalHighlights>\s*([\s\S]*?)<\/FoodKeyNutritionalHighlights>/)?.[1] ?? ""
+  const overview = extractOverviewSection(content)
   assert.match(highlights, /Rich in \*\*vitamin E\*\*, magnesium, fibre and unsaturated fats/)
   assert.match(highlights, /Substituting almonds for refined snacks/)
   assert.match(highlights, /practical whole-food snack that can support satiety/)
@@ -303,7 +304,7 @@ test("algal oil uses EU authorised specifications rather than a USDA substitute"
   assert.equal(rows[2].epa, "≥10 g/100 g oil")
   assert.deepEqual(rows[2].supports, ["DHA", "EPA"])
 
-  const overview = content.split("## Overview")[1]?.split("## ")[0] ?? ""
+  const overview = extractOverviewSection(content)
   assert.match(overview, /vegetarian source of the long-chain omega-3 DHA/)
   assert.match(overview, /EPA content is often absent or comparatively low/)
   assert.match(overview, /product label is needed/)
@@ -537,7 +538,8 @@ test("amaranth is lysine-rich relative to cereals and cites USDA for minerals", 
   const oxalate = (fm.nutrition_supplementary_sources || []).find((item) => item.label === "Oxalate")
   assert.ok(phytate)
   assert.ok(oxalate)
-  assert.match(phytate.amount_display, /Present — quantity not established/)
+  assert.equal(phytate.amount_display, "Present — value not known")
+  assert.equal(oxalate.amount_display, "Present — value not known")
   assert.equal(phytate.public_display, "table")
   assert.equal(oxalate.public_display, "table")
   assert.equal(
@@ -588,7 +590,7 @@ test("asparagus treats edible-spear inulin-type fructans as present, not USDA FO
   assert.doesNotMatch(content, /Human prebiotic trials report measurable effects/)
   assert.match(raw, /goni_asparagus_spear_2024/)
   assert.match(raw, /redondo_cuenca_asparagus_2023/)
-  const overview = content.split("## Overview")[1]?.split("## ")[0] ?? ""
+  const overview = extractOverviewSection(content)
   assert.match(overview, /modest amounts of \*\*inulin-type fructans\*\*/)
   assert.match(overview, /not be treated as the composition of the vegetable as eaten/)
   assert.doesNotMatch(overview, /Goñi et al/)
@@ -596,22 +598,22 @@ test("asparagus treats edible-spear inulin-type fructans as present, not USDA FO
   assert.doesNotMatch(overview, /DP3\/DP4/)
   assert.doesNotMatch(overview, /dry weight/)
   const row = (fm.nutrition_supplementary_sources || []).find(
-    (item) => item.label === "Inulin-type fructans",
+    (item) => item.label === "Inulin",
   )
   assert.ok(row)
-  assert.match(
-    row.amount_display,
-    /Present in edible spear; fresh-weight quantity not established for this page/,
-  )
+  assert.equal(row.value, 1.3)
+  assert.equal(row.unit, "g")
+  assert.equal(row.basis, "per 100 g dry matter")
   assert.equal(row.public_display, "table")
   assert.match(row.source_note, /root only/)
-  assert.match(row.source_note, /DP3\/DP4/)
-  assert.match(row.notes, /Do not use root concentrations as spear values/)
+  assert.match(row.source_note, /DP3\/DP4|DP4 and DP3/)
+  assert.match(row.notes, /Not converted to fresh weight/)
+  assert.match(row.notes, /Not oligofructose, FOS, or GOS/)
   assert.equal(
     editorialSubstanceTags(fm).some((tag) => /fructan|fos|inulin/i.test(tag)),
     false,
   )
-  const highlights = content.split("## Key Nutritional Highlights")[1]?.split("## ")[0] ?? ""
+  const highlights = content.match(/<FoodKeyNutritionalHighlights>\s*([\s\S]*?)<\/FoodKeyNutritionalHighlights>/)?.[1] ?? ""
   assert.doesNotMatch(highlights, /FOS\*\* prebiotic fibre occurs/)
   const queue = JSON.parse(readDoc("scripts/out/food-layer-a-research-queue.json"))
   const fructanQueue = queue.items.find((item) => item.food === "Asparagus")
