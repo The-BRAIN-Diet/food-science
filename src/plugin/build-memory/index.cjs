@@ -41,19 +41,24 @@ module.exports = function buildMemoryPlugin() {
       if (isServer || typeof generatedDir !== 'string') return common;
 
       const globalData = path.join(generatedDir, 'globalData.json');
+      const sharedData = new Map([
+        [globalData, 'globalData'],
+        [path.join(generatedDir, '../system/sec-assessments/registry.json'), 'secRegistry'],
+        [path.join(generatedDir, '../src/data/foodStrategyRollup.generated.json'), 'foodStrategyRollup'],
+        [path.join(generatedDir, '../src/data/frameworkQcPublic.ts'), 'frameworkQcPublic'],
+      ]);
+      for (const scope of ['brs1', 'brs2', 'brs3', 'brs4', 'brs5', 'brs6', 'brs-x', 'rankedFoodSources']) {
+        const name = scope === 'rankedFoodSources' ? scope : scope + 'InputMapping';
+        sharedData.set(path.join(generatedDir, '../src/data', name + '.generated.json'), name);
+      }
       return {
         ...common,
         optimization: {
           splitChunks: {
             cacheGroups: {
               brainGeneratedData: {
-                test: module => {
-                  const file = module.resource;
-                  return typeof file === 'string' && (file === globalData ||
-                    /[\\/]src[\\/]data[\\/](?:brs[1-6]|brs-x)InputMapping\.generated\.json$/.test(file) ||
-                    /[\\/]src[\\/]data[\\/]rankedFoodSources\.generated\.json$/.test(file));
-                },
-                name: module => 'brain-data-' + path.basename(module.resource, '.json').replace('.generated', ''),
+                test: module => sharedData.has(module.resource),
+                name: module => 'brain-data-' + sharedData.get(module.resource),
                 chunks: 'all',
                 enforce: true,
                 priority: 40,
