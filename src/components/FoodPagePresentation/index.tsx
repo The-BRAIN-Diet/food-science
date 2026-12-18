@@ -632,8 +632,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       : serving && <BenefitSummary relationships={selected} benefits={summaryBenefits ?? publicContributions} serving={serving} />}
     <AdvancedNutrition tabOnly>
       <p id="all-food-relationships">
-        <a href={wheelHref}>Explore {metadata.title} in the Food Wheel</a>
-        {' · '}<Link to={metadata.permalink + '#nutritional-composition'}>Nutritional Composition</Link>
+        <Link to={metadata.permalink + '#nutritional-composition'}>Nutritional Composition</Link>
         {' · '}<Link to={metadata.permalink + '#biological-exploration'}>Explore the Evidence</Link>
       </p>
     </AdvancedNutrition>

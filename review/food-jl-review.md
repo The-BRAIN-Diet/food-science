@@ -6,7 +6,7 @@ Start 2026-12-18T18:01:22Z. Measured through the final responsive checks and rev
 
 ## Shared food template
 
-The exhaustive matrix was removed from Advanced Nutrition. Existing composition, bioactive and preparation content remains available. Advanced links to the canonical Nutrition and Explore the Evidence disclosures and to the two-ring Food Wheel with the food ID. The Wheel uses the current dataset and preselects the exact food when present. Foods outside its snapshot get a clear fallback. Explore the Evidence retains the principal scientific rows and a compact list of other verified PM records. The legacy food evidence disclosure and recipe renderer remain in place.
+The exhaustive matrix was removed from Advanced Nutrition. Existing composition, bioactive and preparation content remains available. Advanced links to the canonical Nutrition and Explore the Evidence disclosures. The Food Wheel link has been removed from Advanced pending the rest of the EXEC. Explore the Evidence retains the principal scientific rows and a compact list of other verified PM records. The legacy food evidence disclosure and recipe renderer remain in place.
 
 ## Page review
 
@@ -32,7 +32,7 @@ The exhaustive matrix was removed from Advanced Nutrition. Existing composition,
 ## Verification and release limits
 
 - All 16 passed scoped canonical and citation validation, MDX compilation and the omission gate against the shared verified mapping artifact. The new ledger has 140 J–L dispositions and 20 principal rows. Kimchi’s static study IDs are verified from its existing canonical module. The validated upper limit remains six.
-- All 16 rendered at 1,280 and 390 pixels with the guidance and evidence sections and no page-level horizontal overflow. Lentils retained the cooked-cystine evidence in Advanced, with the old matrix absent. Following its Wheel URL selected Lentils and showed existing ranked and unranked links.
+- All 16 rendered at 1,280 and 390 pixels with the guidance and evidence sections and no page-level horizontal overflow. Lentils retained the cooked-cystine evidence in Advanced, with the old matrix absent.
 - The 995-connection release artifact, scientific records, rankings and evidence pins were not changed. The earlier A–I ledger is preserved. The current uncommitted mapping artifact has 70 earlier disposition mismatches across 24 A–I foods. Running the previous and current validators against that same artifact returned identical mismatches for the earlier foods. Full catalogue validation requires reconciliation to a common approved mapping artifact before publication.
 - Nine focused relationship and Wheel template tests passed. Four original Wheel navigation tests fail against existing ranking-count expectations or a missing historical fixture. This change touches neither the original Wheel navigation implementation nor its datasets.
-- No push, full build or production deployment. Independent source verdict and owner approval remain pending.
+- No push, full build or production deployment. The consolidated package is held locally until the rest of the EXEC arrives.

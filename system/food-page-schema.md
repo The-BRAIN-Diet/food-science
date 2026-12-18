@@ -574,9 +574,9 @@ Use the same realistic portion and preparation as **Portions & frequency**. Pass
 For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation by default. For the approved Apples and Blueberries display, use `studyDetailsInEvidence` and place that material at the linked evidence disclosure. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
 
 
-### Advanced Nutrition and the Food Wheel
+### Advanced Nutrition
 
-Use Advanced Nutrition for detailed composition, bioactive compounds, preparation-specific comparisons and scientific qualifications. Keep the principal scientific disclosures under Explore the Evidence. Link to the existing Food Wheel with the canonical food ID in `?food=...` and provide links to additional verified PM records under Explore the Evidence. The Wheel uses the existing published network and shows a fallback message if a food is outside that snapshot. Publication holds, scientific traceability and the omission gate apply independently of what the shared template displays.
+Use Advanced Nutrition for detailed composition, bioactive compounds, preparation-specific comparisons and scientific qualifications. Keep the principal scientific disclosures under Explore the Evidence. Advanced Nutrition omits the exhaustive biological relationship matrix and the Food Wheel link. Keep links to additional verified PM records under Explore the Evidence. Publication holds, scientific traceability and the omission gate apply independently of what the shared template displays.
 
 ### Health Benefits completeness
 
