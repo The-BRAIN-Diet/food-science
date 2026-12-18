@@ -1,3 +1,4 @@
+import {reuseInputMappingArtifact} from './input-mapping-artifact.mjs';
 import {resolveAminoAcidProfileSources} from '../../src/lib/aminoAcidProfileSources.mjs';
 import {resolveAggregateFoodSources} from '../../src/lib/aggregateFoodComposition.mjs';
 import {projectFoodTargets} from '../../src/lib/foodTargetTraceability.mjs';
@@ -19,6 +20,14 @@ const walk = dir => fs.existsSync(dir) ? fs.readdirSync(dir, { withFileTypes: tr
 const unique = a => [...new Set(a)];
 export function amountDisplay(o) { return o?.value != null ? `${o.value} ${o.unit}` : o?.range ? `${o.range[0]}–${o.range[1]} ${o.unit}` : 'value not known'; }
 export function buildInputSubstanceFood(root, { brs = 'BRS1', additionalSubstanceIds = [], includeProfileConstituents = false, analysisCompositionOnly = false } = {}) {
+    const options = {brs, additionalSubstanceIds, includeProfileConstituents, analysisCompositionOnly};
+    const generate = () => computeInputSubstanceFood(root, options);
+    return process.env.BRAIN_REUSE_INPUT_MAPPING_ARTIFACTS === '1'
+        ? reuseInputMappingArtifact(root, options, generate)
+        : generate();
+}
+
+function computeInputSubstanceFood(root, {brs, additionalSubstanceIds, includeProfileConstituents, analysisCompositionOnly}) {
     if (analysisCompositionOnly && !['BRS1', 'BRS2', 'BRS4', 'BRS5'].includes(brs)) throw new Error('Composition-only analytical pilot is restricted to BRS1/BRS2/BRS4/BRS5');
     if (!/^(BRS[1-6]|BRS-X)$/.test(brs)) throw new Error('Mapping scope must be BRS1–6 or BRS-X');
     const scope = brs.toLowerCase();

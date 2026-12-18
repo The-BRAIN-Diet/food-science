@@ -1,7 +1,8 @@
+import {loadFoodIntelligenceData} from './load-data.mjs';
 import {prepare,servingContribution} from './model.mjs';
 import {addViewControls} from '../view-theme.mjs?v=1';
 const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const data=await fetch('data.json',{cache:'no-store'}).then(r=>r.json());
+const data=await loadFoodIntelligenceData();
 const pm=new Map(data.pms.map(p=>[p.id,p])),subs=new Map(data.substances.map(s=>[s.id,s])),systems=new Map(data.systems.map(s=>[s.id,s]));
 const name=id=>subs.get(id)?.name||id,color=id=>systems.get(id)?.color||'#a7bacd',group=id=>pm.get(id)?.group;
 const q=new URL(location.href).searchParams;let threshold=[10,25,50].includes(+q.get('threshold'))?+q.get('threshold'):25,expanded=false,system=q.get('brs')||'',selected=null,view;

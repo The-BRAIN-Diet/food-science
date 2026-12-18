@@ -1,10 +1,11 @@
 import {preparation, synergy as synergyNotes} from './dahl-notes.mjs';
 import {ingredientSources} from './dahl-sources.mjs';
+import {loadFoodIntelligenceData} from './load-data.mjs';
 import {loadViewerData} from '../pm-explorer/load-data.mjs';
 
 const node = (tag, text) => Object.assign(document.createElement(tag), {textContent: text});
 async function render() {
-  const [data, recipe, observations] = await Promise.all([loadViewerData('data.json','records'), loadViewerData('dahl.json'), loadViewerData('dahl-composition.json')]);
+  const [data, recipe, observations] = await Promise.all([loadFoodIntelligenceData(), loadViewerData('dahl.json'), loadViewerData('dahl-composition.json')]);
   data.recipeObservations=observations;
   const names = new Map(data.substances.map(s => [s.id, s.name]));
   const mechanisms = new Map(data.pms.map(p => [p.id,p]));
