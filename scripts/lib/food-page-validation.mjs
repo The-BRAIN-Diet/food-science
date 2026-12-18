@@ -215,7 +215,8 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     const positions = {}
     for (const { id, re } of CANONICAL_SECTIONS) {
       positions[id] = sectionIndex(content, id === "overview" && fm.food_page_layout === "integrated" ? INTEGRATED_FOOD_OVERVIEW : re)
-      if (positions[id] === -1 && !(id === "foodContext" && fm.food_page_layout === "integrated")) {
+      const optionalIntegratedSection = fm.food_page_layout === "integrated" && (id === "foodContext" || id === "recipes")
+      if (positions[id] === -1 && !optionalIntegratedSection) {
         issues.push(`Missing section: ## ${sectionLabels[id]}`)
       }
     }
@@ -263,7 +264,7 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
       }
     }
 
-    if (!/<FoodRecipes\s/.test(content)) {
+    if ((fm.food_page_layout !== "integrated" || positions.recipes !== -1) && !/<FoodRecipes\s/.test(content)) {
       issues.push("Missing component: <FoodRecipes />")
     }
 
@@ -292,7 +293,7 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     if (usesSharedOrder) {
       const benefitsPos = content.search(/^<FoodBenefitSummarySlot\s*\//m)
       const evidencePos = content.search(/^<BiologicalContributions\b/m)
-      if (benefitsPos !== -1 && (benefitsPos >= recipesIdx ||
+      if (benefitsPos !== -1 && ((recipesIdx !== -1 && benefitsPos >= recipesIdx) ||
           (positions.foodContext !== -1 && benefitsPos <= positions.foodContext))) {
         issues.push("Section order: Health Benefits follows Food Context and precedes Recipes")
       }

@@ -14,6 +14,7 @@ import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import scopes from '../../data/inputMappingScopes.mjs';
 import {foodDietaryRelationships} from '../../lib/foodDietaryProjection.mjs';
+import {constituentPattern, type PatternContribution} from '../../data/constituentPatternHealth';
 import './styles.css';
 import {PlatformIcon, type PlatformIconName} from '../PlatformIcons';
 
@@ -433,6 +434,9 @@ const benefitReferences: Readonly<Record<string, {basis: 'AI' | 'PRI'; targets: 
   Selenium: {basis: 'AI', targets: [70]},
   Magnesium: {basis: 'AI', targets: [300, 350]},
   Manganese: {basis: 'AI', targets: [3]},
+  'Vitamin B6': {basis: 'PRI', targets: [1.6, 1.7]},
+  'Vitamin C': {basis: 'PRI', targets: [95, 110]},
+  'Vitamin E': {basis: 'AI', targets: [11, 13]},
 };
 
 function foodSupplyAnchor(id: string) {
@@ -464,19 +468,57 @@ function ServingBenefitRow({relationship, serving, benefit}: {
   </tr>;
 }
 
-function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits}: {
+const patternSystemLabels: Readonly<Record<string, string>> = {
+  BRS1: 'Neurotransmitters',
+  BRS2: 'Methylation',
+  BRS3: 'Inflammation',
+  BRS4: 'Mitochondria',
+  BRS5: 'Gut–brain',
+  BRS6: 'Metabolism',
+};
+
+function PatternBenefitRow({contribution}: {contribution: PatternContribution}) {
+  const {name, connections, href} = constituentPattern(contribution.pattern);
+  return <tr>
+    <td>
+      <strong><a href={href}>{name}</a></strong>
+      <small>{contribution.alternativeDhaProvision ? 'Alternative DHA provision' : 'Pattern contribution'}</small>
+    </td>
+    <td>
+      {contribution.explanation}
+      {contribution.qualification && <small>{contribution.qualification}</small>}
+      <small className="food-benefit-pattern-systems">
+        <span>Pattern relevance</span>
+        {connections.map(({brs, relevance}) => {
+          const system = BRAIN_SYSTEMS.find(candidate => candidate.id === brs);
+          const label = `${system.title} · ${relevance === 'principal' ? 'Principal' : 'Wider potential'} relevance`;
+          return <a key={brs} data-brs={brs.slice(3)} href={system.href} aria-label={label} title={label}>{patternSystemLabels[brs]}</a>;
+        })}
+      </small>
+    </td>
+    <td />
+  </tr>;
+}
+
+export function FoodPatternSummary({contributions}: {contributions: readonly PatternContribution[]}) {
+  return <QualifiedStudySummary rows={[]} relationships={[]} summaries={{}} patternContributions={contributions} />;
+}
+
+function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits, patternContributions = [], studyDetailsInEvidence}: {
   rows: readonly FoodEvidenceRow[];
   topics?: Readonly<Record<string, string>>;
   relationships: readonly VerifiedFoodRelationship[];
   serving?: BenefitServing;
   benefits?: Readonly<Record<string, ReactNode>>;
   summaries: Readonly<Record<string, ReactNode>>;
+  patternContributions?: readonly PatternContribution[];
+  studyDetailsInEvidence?: boolean;
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null);
   useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
   const selected = rows.slice(0, 6).filter(row => summaries[row.id])
     .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
-  if (!slot || !selected.length) return null;
+  if (!slot || (!selected.length && !patternContributions.length)) return null;
   const servingRows = serving ? relationships.filter(relationship => benefits?.[relationship.id]) : [];
   const visibleRows = [
     ...selected.map(row => ({brs: row.brs, study: row})),
@@ -486,13 +528,14 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
   return createPortal(<section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
     <header className="food-layout-context-panel">
       <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
-      <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
-        : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>
+      {patternContributions.length > 0 && <p>Pattern rows explain how this food fits into a wider diet. The BRS links describe relevance for the pattern as a whole.</p>}
+      {selected.length > 0 && <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
+        : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>}
       {serving && servingRows.length > 0 && <p><strong>{serving.grams} g</strong> {serving.preparation}.{' '}
         <a href="https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf">EFSA adult references</a>. AI means adequate intake.</p>}
     </header>
     <table>
-      <thead><tr><th scope="col">{topics ? 'Biological focus' : 'Study focus'}</th><th scope="col">{topics ? 'Why it matters' : 'What researchers found'}</th><th scope="col">Per serving</th></tr></thead>
+      <thead><tr><th scope="col">{patternContributions.length ? 'Biological or dietary focus' : topics ? 'Biological focus' : 'Study focus'}</th><th scope="col">{topics || patternContributions.length ? 'Why it matters' : 'What researchers found'}</th><th scope="col">Per serving</th></tr></thead>
       <tbody>{visibleRows.map(entry => {
         if ('relationship' in entry && serving) {
           const {relationship} = entry;
@@ -511,12 +554,14 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
             <small>{systemHref ? <Link to={systemHref}>{row.heading}</Link> : row.heading}</small></td>
           <td>
             <a className="food-benefit-link" href={evidenceHref}>{summaries[row.id]} <span aria-hidden="true">›</span></a>
+            {!studyDetailsInEvidence && <>
             <small>{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</small>
             <small>{row.proposedTarget && <><span className="food-layout-proposed-target">PROPOSED</span>{' '}</>}{row.status}</small>
+            </>}
           </td>
           <td />
         </tr>;
-      })}</tbody>
+      })}{patternContributions.map(contribution => <PatternBenefitRow key={contribution.pattern} contribution={contribution} />)}</tbody>
     </table>
   </section>, slot);
 }
@@ -555,11 +600,13 @@ export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof
   </FoodPmEvidence.Provider>;
 }
 
-function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms, serving, summaryBenefits, studySummaries, studyTopics}: {
+function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, studyDetailsInEvidence}: {
   serving?: BenefitServing;
   summaryBenefits?: Readonly<Record<string, ReactNode>>;
   studySummaries?: Readonly<Record<string, ReactNode>>;
   studyTopics?: Readonly<Record<string, string>>;
+  studyDetailsInEvidence?: boolean;
+  patternContributions?: readonly PatternContribution[];
   supportingPms?: Readonly<Record<string, readonly string[]>>;
   consolidateByPm?: boolean;
   publicContributions?: Readonly<Record<string, ReactNode>>;
@@ -607,7 +654,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   params.delete(THERAPEUTIC_QUERY_PARAM);
   params.set(ADVANCED_QUERY_PARAM, '1');
   return <>
-    {studySummaries ? <QualifiedStudySummary rows={rows} summaries={studySummaries} topics={studyTopics}
+    {(studySummaries || patternContributions?.length) ? <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions} studyDetailsInEvidence={studyDetailsInEvidence}
         relationships={selected} serving={serving} benefits={summaryBenefits ?? publicContributions} />
       : serving && <BenefitSummary relationships={selected} benefits={summaryBenefits ?? publicContributions} serving={serving} />}
     <AdvancedNutrition tabOnly>

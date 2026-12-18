@@ -328,3 +328,17 @@
   text-align: start;
 }
 .recipe-provision-sources li + li {margin-top: .55rem}
+
+.food-benefit-preview .food-benefit-pattern-systems {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .35rem .65rem;
+}
+
+.food-benefit-pattern-systems a {
+  border-inline-start: 3px solid var(--brs-accent-identity);
+  color: inherit;
+  padding-inline-start: .25rem;
+  white-space: nowrap;
+}

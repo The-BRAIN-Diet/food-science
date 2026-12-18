@@ -451,55 +451,121 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_11090"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Broccoli is a cruciferous vegetable providing **glucoraphanin**, the precursor of [sulforaphane](/docs/substances/bioactive-compounds/organosulfur/sulforaphane), together with **folate** and **vitamin C** at low energy density. Sulforaphane forms when myrosinase meets that precursor. Heating can stop the enzyme while glucoraphanin remains [1,4].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-The nutrient table does not give a sulforaphane amount per 100 g. In one UK lot, sous-vide cooking at 100 °C for 20 minutes left 1.06 µmol sulforaphane per g dry weight. The same cooked broccoli plus 1 g brown mustard powder formed 8.58 µmol/g dry weight. Twelve adults who ate 200 g excreted 9.8 µmol of the urinary metabolite per g creatinine in 24 hours, and 44.7 µmol/g creatinine when the mustard was added [4].
+<FoodOverview hasScience>
+
+Broccoli provides vitamin C and folate alongside glucoraphanin, a precursor of sulforaphane. Chopping or chewing brings the precursor into contact with myrosinase, and heating can alter how much active enzyme remains [[1]](#food-source-1) [[4]](#food-source-4).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 80, preparation: 'raw broccoli', observations: {
+  'Vitamin B9 (folate)': {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg DFE'},
+  'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Sulforaphane formation.** Raw composition, cooked formation and urinary exposure are distinct measurements. The table gives no standard sulforaphane amount for a serving [[4]](#food-source-4).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** The folate and vitamin C figures use an 80 g portion of raw florets. Cooking changes the composition, so these figures apply to the raw portion.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Include broccoli with a varied meal rather than treating it as a sulforaphane dose.
+- Pair cooked broccoli with mustard powder in preparations where sulforaphane formation is the objective [[4]](#food-source-4).
 
 ### Preparation
 
-- Chopping or chewing lets broccoli myrosinase meet glucoraphanin and form sulforaphane [1].
-- In the Okunade sous-vide series at 100 °C, myrosinase activity fell by 40% after 2 minutes and by 90% after 6 minutes. None was measurable after 8 minutes. The feeding meal was cooked for 20 minutes [4].
-- After that long cook, urinary sulforaphane-NAC was still detected. The authors read that remainder as conversion by gut microbes, and it varied between the 12 adults [4].
-- Adding 1 g brown mustard powder after cooking supplied active myrosinase. In the florets, 8.58 / 1.06 = 8.1, reported as an 8-fold rise. In urine, 44.7 / 9.8 = 4.6 from the published means. The average of each person's increase was 4.7-fold, from 1.7-fold to 10-fold [4].
+- Chopping or chewing lets broccoli myrosinase meet glucoraphanin and form sulforaphane [[1]](#food-source-1).
+- In the Okunade sous-vide series at 100 °C, myrosinase activity fell by 40% after 2 minutes and by 90% after 6 minutes. None was measurable after 8 minutes. The feeding meal was cooked for 20 minutes [[4]](#food-source-4).
+- After that long cook, urinary sulforaphane-NAC was still detected. The authors read that remainder as conversion by gut microbes, and it varied between the 12 adults [[4]](#food-source-4).
+- Adding 1 g brown mustard powder after cooking supplied active myrosinase. In the florets, 8.58 / 1.06 = 8.1, reported as an 8-fold rise. In urine, 44.7 / 9.8 = 4.6 from the published means. The average of each person's increase was 4.7-fold, from 1.7-fold to 10-fold [[4]](#food-source-4).
 
-### Mustard powder and sulforaphane formation
+</section>
 
-Adding active mustard seed powder after cooking increased measured sulforaphane formation in separate broccoli preparations. One cooked comparison rose from 1.06 to 8.58 µmol/g dry weight, while a separate experiment using 2% mustard powder rose from 0.58 to 10.90 µmol/g dry weight. The amounts apply to the respective preparations. Food sulforaphane formation and urinary metabolite exposure are assessed separately. [Okunade et al.](https://pubmed.ncbi.nlm.nih.gov/29806738/) · [Abukhabta et al.](https://link.springer.com/article/10.1007/s00394-020-02322-0)
-
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
 <FoodRecipes tag="Broccoli" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Broccoli adds a cruciferous vegetable with fibre and glucoraphanin to the plant-food mix."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Broccoli supplies vitamin C alongside foods that provide vitamin E and minerals used in antioxidant defence."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Broccoli contributes folate alongside foods that supply choline and vitamin B12."
+    }
+  ]}
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in one-carbon metabolism.",
+    "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps maintain the body\u2019s antioxidant defences."
+  }}
+>
+
+### Mustard powder and sulforaphane formation
+
+
+Adding active mustard seed powder after cooking increased measured sulforaphane formation in separate broccoli preparations. One cooked comparison rose from 1.06 to 8.58 µmol/g dry weight, while a separate experiment using 2% mustard powder rose from 0.58 to 10.90 µmol/g dry weight. The amounts apply to the respective preparations. Food sulforaphane formation and urinary metabolite exposure are assessed separately. [Okunade et al.](https://pubmed.ncbi.nlm.nih.gov/29806738/) · [Abukhabta et al.](#food-source-6)
+
+</BiologicalContributions>
 
 ## References
+<span id="food-source-1" />
 
 [1] Houghton et al. (2016). [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016). Constituent-level review of broccoli-derived sulforaphane and glucoraphanin–myrosinase conversion; not a broccoli feeding trial.
 
 <span id="food-source-2" />
 
-[2] [Broccoli sprouts: An exceptionally rich source of inducers (1997)](/docs/papers/BRAIN-Diet-References#food_composition_8733e3bce0a9)
+[2] Fahey et al. (1997). [Broccoli sprouts as a source of enzyme inducers](/docs/papers/BRAIN-Diet-References#food_composition_8733e3bce0a9). Characterises sprout composition and experimental enzyme induction.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170379/nutrients)
+[3] USDA (2018). [FoodData Central SR Legacy 170379](/docs/papers/BRAIN-Diet-References#usda_broccoli_raw_170379). Composition for raw broccoli.
 
 <span id="food-source-4" />
 
 [4] Okunade et al. (2018). [Supplementation of the diet by exogenous myrosinase via mustard seeds to increase the bioavailability of sulforaphane in healthy human subjects after the consumption of cooked broccoli](/docs/papers/BRAIN-Diet-References#okunade_sulforaphane_2018). Twelve adults ate 200 g sous-vide broccoli, with and without 1 g brown mustard powder. Sulforaphane in the florets is reported per g dry weight, and the urinary metabolite per g creatinine. Neither figure is a sulforaphane amount for every 100 g of broccoli.
 
 [5] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.5 mg coenzyme Q10 per 1/2 cup chopped, boiled broccoli. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a boiled serving, not the raw broccoli panel on this page. <span id="food-source-5"></span>
+
+<span id="food-source-6" />
+
+[6] Abukhabta et al. (2021). [Sulforaphane formation and bioavailability from broccoli with mustard seed](/docs/papers/BRAIN-Diet-References#abukhabta_broccoli_mustard_2021). Compared sulforaphane formation in defined broccoli preparations.

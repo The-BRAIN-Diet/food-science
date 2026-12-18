@@ -325,59 +325,126 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Almonds are a nutrient-dense source of **vitamin E**, magnesium, fibre, unsaturated fats and plant protein. Human feeding studies suggest that substituting almonds for refined snack foods can improve blood-lipid and post-meal glucose responses while supporting satiety [1–3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern, almonds are a practical whole-food snack or meal component. Their protein is relatively low in lysine, so almonds should contribute to a varied protein pattern rather than be treated as a complete protein source [4].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Almonds are a nutrient-dense source of **vitamin E**, magnesium, fibre, unsaturated fats and plant protein. Human feeding studies suggest that substituting almonds for refined snack foods can improve blood-lipid and post-meal glucose responses while supporting satiety [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+
+Within a BRAIN-aligned pattern, almonds are a practical whole-food snack or meal component. Their protein is relatively low in lysine, so almonds should contribute to a varied protein pattern rather than be treated as a complete protein source [[4]](#food-source-4).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 28, preparation: 'plain almonds', observations: {
+  'Magnesium': {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  'Manganese': {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+  'Vitamin E': {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - Rich in **vitamin E**, magnesium, fibre and unsaturated fats.
-- Substituting almonds for refined snacks may support healthier blood-lipid and post-meal glucose responses [1–3].
-- A practical whole-food snack that can support satiety [3].
-- Almond protein is relatively low in lysine; include varied protein sources, particularly legumes [4].
+- Substituting almonds for refined snacks may support healthier blood-lipid and post-meal glucose responses [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+- A practical whole-food snack that can support satiety [[3]](#food-source-3).
+- Almond protein is relatively low in lysine; include varied protein sources, particularly legumes [[4]](#food-source-4).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Almond protein is relatively low in lysine. See the pairing guidance in [Food Context](#synergies).
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A small handful of plain almonds, about {benefitServing.grams} g, provides unsaturated fats, fibre and vitamin E.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with legumes for lysine complementarity; grains are typically lysine-limited and are not a lysine rescue for almonds [4].
+- Pair with legumes for lysine complementarity; grains are typically lysine-limited and are not a lysine rescue for almonds [[4]](#food-source-4).
 
 ### Preparation
 
 - Prefer plain whole or slivered almonds over heavily salted or sugar-coated products.
-- Soaking can remain an optional texture or tolerability preference. Direct almond research does not support soaking as a mineral-bioavailability strategy: phytate changes were small (−12% to +10%) and mineral concentrations often fell, especially in chopped nuts [5]. Soaking also did not improve gastrointestinal tolerance [6].
+- Soaking can remain an optional texture or tolerability preference. Direct almond research does not support soaking as a mineral-bioavailability strategy: phytate changes were small (−12% to +10%) and mineral concentrations often fell, especially in chopped nuts [[5]](#food-source-5). Soaking also did not improve gastrointestinal tolerance [[6]](#food-source-6).
 
-### Essential Amino Acid Profile
+</section>
 
-Almonds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+<FoodBenefitSummarySlot />
 
-Protein pairing strategy:
-
-Pair with legumes to improve lysine coverage. Grains are typically lysine-limited as well and should not be treated as the lysine complement to almonds.
-
-## Recipes
-
-<FoodRecipes tag="Almonds" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Almonds" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Almonds add nut protein alongside other sources such as pulses, which contribute lysine."
+    },
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole almonds add nut fibre and unsaturated fats alongside grains, pulses and vegetables."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Almonds provide vitamin E alongside foods that provide vitamin C and other nutrients involved in antioxidant defence."
+    }
+  ]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS3-FM2-PM4::PM4-DIT-4', 'BRS3-FM2-PM5::PM5-DIT-1']}
+  publicContributions={{
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.',
+    'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps protect mitochondria from reactive by-products as cells produce energy.',
+    'BRS3-FM2-PM5::PM5-DIT-1': 'Vitamin E helps protect fats in cell membranes against oxidation.',
+  }}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Jung et al. (2018). [The effect of almonds on vitamin E status and cardiovascular risk factors in Korean adults: a randomized clinical trial](/docs/papers/BRAIN-Diet-References#jung_almonds_vitamin_e_2018). Randomized trial in overweight/obese Korean adults: 56 g almonds/day increased plasma α-tocopherol and lowered total, LDL and non-HDL cholesterol versus an isocaloric cookie.
+
+<span id="food-source-2" />
 
 [2] Berryman et al. (2015). [Effects of Daily Almond Consumption on Cardiometabolic Risk and Abdominal Adiposity in Healthy Adults With Elevated LDL-Cholesterol: A Randomized Controlled Trial](/docs/papers/BRAIN-Diet-References#berryman_almonds_2015). Controlled-feeding crossover in adults with elevated LDL-C: 1.5 oz almonds/day substituted for an isocaloric muffin lowered LDL-C, non-HDL-C and abdominal fat.
 
+<span id="food-source-3" />
+
 [3] Tan & Mattes (2013). [Appetitive, dietary and health effects of almonds consumed with meals or as snacks: a randomized, controlled trial](/docs/papers/BRAIN-Diet-References#tan_almonds_2013). Randomized trial: 43 g almonds/day with meals or as snacks lowered post-meal glucose; snack intake reduced hunger, and body weight did not increase over four weeks.
+
+<span id="food-source-4" />
 
 [4] Mariotti & Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Review of vegetarian protein and amino acids: nut and seed proteins are typically lysine-limited, as are cereal proteins; legumes are the lysine-rich plant complement.
 
+<span id="food-source-5" />
+
 [5] Kumari et al. (2020). [Does ‘activating’ nuts affect nutrient bioavailability?](/docs/papers/BRAIN-Diet-References#kumari_activating_nuts_2020). Soaking whole and chopped almonds changed phytate by only −12% to +10%, lowered mineral concentrations especially in chopped nuts, and did not improve phytate:mineral molar ratios.
+
+<span id="food-source-6" />
 
 [6] Taylor et al. (2018). [The effects of ‘activating’ almonds on consumer acceptance and gastrointestinal tolerance](/docs/papers/BRAIN-Diet-References#taylor_activating_almonds_2018). 30 g/day soaked almonds did not improve gastrointestinal tolerance or acceptance; whole soaked almonds had higher phytate than unsoaked (563 vs 531 mg/100 g).

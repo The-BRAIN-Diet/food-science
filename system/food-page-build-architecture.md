@@ -127,6 +127,8 @@ These files define **writing** and **structure** rules and **automatic repairs**
 
 ## 6. Food-page layouts
 
+**Serving-based editorial verification.** Apply the canonical [serving-based editorial significance policy](food-page-schema.md#serving-based-editorial-significance) to the realistic preparation-matched portion used in guidance and Health Benefits. Verify the unrounded applicable EFSA comparison, record borderline cases and exceptions, reconcile principal selections with their Health Benefits row and evidence anchor, and retain complete verified coverage in Advanced. Review dietary-pattern and food-study rows through their own criteria.
+
 **Integrated.** The `food_page_layout: integrated` flag opts a food into the shared hero, contribution matrix and nutrition disclosure. Follow the integrated reading order in the schema. Place `FoodBenefitSummarySlot` before Recipes where the summary is eligible and `BiologicalContributions` after `FoodNutrition`. Keep the existing components and source anchors. Use the shared `food-layout-context-panel` style for an existing Food Context section and keep the shared Recipes list open by default. The [food-page schema](food-page-schema.md#integrated-template-for-new-authoring-and-approved-migrations) controls the integrated section sequence and editorial responsibilities. Blueberries, Kimchi and Rice are the reference pages. The shared FoodAminoAcidProfile renders the explanation and existing composition data under Key Nutritional Highlights or, where the profile explains meaningful complementarity, Food Context → Synergies, retaining the profile and source-disclosure anchors. Legacy pages keep their existing heading and automatic page-end composition disclosure.
 
 ### Legacy section order

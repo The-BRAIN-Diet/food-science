@@ -585,48 +585,111 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+food_page_layout: integrated
 ---
-## Overview
 
-Beef is a red meat providing **creatine**, **CoQ10**, **vitamin B12**, **zinc** and iron. Direct food-composition analysis confirms that CoQ10 content varies by tissue and cut [3]. The table describes the composition of the representative cut.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern, beef can be used selectively within the overall balance of plant and animal foods.
+<FoodOverview hasScience>
+
+A serving of beef combines protein with vitamin B12, iron and zinc. Beef also contains creatine and CoQ10, whose amounts vary with the cut and tissue. The composition table uses a representative cut [[3]](#food-source-3).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 100, preparation: 'ground beef, weighed raw before cooking', observations: {
+  'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+  'Iron': {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **CoQ10 varies by cut.** Measurements from a particular tissue or cut cannot be applied to all beef [[3]](#food-source-3).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Beef provides the essential amino acids expected from an animal muscle protein.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g raw-weight portion of the representative ground beef provides protein, iron and B12. Cook it thoroughly before eating.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
 - Prefer **minimally processed cuts of beef** over processed meat products such as cured or smoked meats.
-- **Grass-fed beef** may provide modestly higher omega-3 fatty acids and some antioxidant compounds than grain-fed beef, although the magnitude varies [1].
+- **Grass-fed beef** may provide modestly higher omega-3 fatty acids and some antioxidant compounds than grain-fed beef, although the magnitude varies [[1]](#food-source-1).
 
 ### Synergies
 
-- Combine ground beef with suitable herb or plant extracts where flavour permits; direct cooked-beef experiments show that some extracts can reduce lipid oxidation, but results are formulation-specific [2].
+- Combine ground beef with suitable herb or plant extracts where flavour permits; direct cooked-beef experiments show that some extracts can reduce lipid oxidation, but results are formulation-specific [[2]](#food-source-2).
 - Serve beef alongside **fibrous plant foods** such as legumes, greens, or whole grains to increase meal variety.
 
 ### Preparation
 
 - Cook to a safe internal temperature and avoid unnecessary burning or heavy charring.
 
-### Essential Amino Acid Profile
+</section>
 
-Beef provides the essential amino acids expected from an animal muscle protein.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Beef" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Beef" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4']}
+  patternContributions={[
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Beef muscle supplies indispensable amino acids alongside fish, eggs and legumes."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Beef contributes vitamin B12 alongside folate-rich vegetables and pulses."
+    },
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Beef supplies iron and creatine as complementary dietary resources."
+    }
+  ]}
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate in the body\u2019s one-carbon metabolism.",
+  }}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Daley et al. (2010). [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010). Review of measured compositional differences between grass-fed and grain-fed beef.
 
+<span id="food-source-2" />
+
 [2] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Direct cooked-ground-beef experiment; effects depended on the plant extract and formulation tested.
+
+<span id="food-source-3" />
 
 [3] Mattila & Kumpulainen (2001). [Coenzymes Q9 and Q10: Contents in Foods and Dietary Intake](/docs/papers/BRAIN-Diet-References#mattila_coq_foods_2001). HPLC food-composition analysis measured CoQ10 in beef and other foods; beef values varied by tissue and cut.
 
@@ -640,6 +703,6 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <span id="food-source-6" />
 
-[6] USDA (2018). [FoodData Central: Beef, ground, 85% lean meat / 15% fat, raw (FDC 171796)](https://fdc.nal.usda.gov/food-details/171796/nutrients). Composition baseline for raw ground beef containing 15% fat; the bioactive estimates use separate sources.
+[6] USDA (2018). [FoodData Central: Beef, ground, 85% lean meat / 15% fat, raw (FDC 171796)](/docs/papers/BRAIN-Diet-References#usda_beef_ground_raw_171796). Composition baseline for raw ground beef containing 15% fat; the bioactive estimates use separate sources.
 
 [7] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.6 mg coenzyme Q10 per 3 oz fried beef. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a fried serving, not the raw ground-beef panel on this page. <span id="food-source-7"></span>

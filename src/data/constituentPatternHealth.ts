@@ -1,0 +1,18 @@
+import blueprint from '../../static/explore/food-wheel/two-ring/constituent-patterns.json';
+
+export type PatternContribution = {
+  pattern: string;
+  explanation: string;
+  qualification?: string;
+  alternativeDhaProvision?: boolean;
+};
+
+export function constituentPattern(id: PatternContribution['pattern']) {
+  const entry = blueprint.find(pattern => pattern.id === id);
+  if (!entry) throw new Error(`Unknown constituent dietary pattern: ${id}`);
+  return {
+    name: entry.name,
+    connections: entry.connections,
+    href: '/dietary-pattern-blueprint#' + entry.id,
+  };
+}

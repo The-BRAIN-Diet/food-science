@@ -175,41 +175,100 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_11011"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Asparagus is a low-calorie vegetable providing **folate** and fibre. The edible spear contains **inulin** at 1.30 g per 100 g dry matter. Short oligosaccharides measured as DP3 and DP4 were absent from that spear, and the much higher root figure is not the vegetable as eaten [1,2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, asparagus contributes folate and fermentable plant fibre as part of varied vegetable intake.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Asparagus spears provide **folate**, fibre and modest amounts of **inulin-type fructans**. The plant’s root contains more inulin, but its concentration should not be treated as the composition of the vegetable as eaten. [[1]](#food-source-1) [[2]](#food-source-2)
 
-- **Folate**-rich low-energy vegetable.
-- Edible spears contain **inulin** at 1.30 g per 100 g dry matter. DP3 and DP4 oligosaccharides were absent from the spear. Root inulin is not this figure, and it is not converted to fresh weight [2].
+</FoodOverview>
+
+export const cookedFolate = {value: 149, unit: 'µg DFE'}
+export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagus', observations: {
+  'Vitamin B9 (folate)': cookedFolate,
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Edible spears contain **inulin** at 1.30 g per 100 g dry matter. DP3 and DP4 oligosaccharides were absent from the spear. Root inulin is not this figure, and it is not converted to fresh weight [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** About {benefitServing.grams} g of boiled, drained asparagus (roughly four spears) provides about {Math.round(cookedFolate.value * benefitServing.grams / 100)} µg of dietary folate equivalents [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Distinguish edible spears from root-derived fructan extracts and spear by-products. Root values must not be attributed to the spear [1,2].
+- Distinguish edible spears from root-derived fructan extracts and spear by-products. Root values must not be attributed to the spear [[1]](#food-source-1) [[2]](#food-source-2).
 
 ### Preparation
 
-- Trim woody stem bases. Steam, roast, or sauté rather than boiling when folate retention is a priority; the 52 µg per 100 g figure is for raw USDA spears.
+- Trim woody stem bases before cooking.
 - Can be consumed lightly cooked or raw.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Asparagus" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Asparagus" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+### Cooked asparagus: folate
+
+USDA reports {cookedFolate.value} {cookedFolate.unit} per 100 g of boiled, drained asparagus [[3]](#food-source-3). The main table describes raw spears. The two records represent different samples and cannot establish the effect of boiling on folate retention.
+
+</FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "The fibre in asparagus complements well with different fibres such as those in whole grains and pulses."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Boiled asparagus adds folate alongside foods that supply other one-carbon nutrients, such as choline from eggs or soy."
+    }
+  ]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2']}
+  summaryBenefits={{
+    'BRS2-FM1-PM1::PM1-DIT-2': 'Folate works with vitamin B12 in the recycling of homocysteine, a step in the body’s one-carbon metabolism.',
+  }}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Edible-spear inulin was about 1.48–1.52 g/100 g dry weight versus 14.92 g/100 g dry weight in root; DP3/DP4 oligosaccharides were quantified in root only.
 
+<span id="food-source-2" />
+
 [2] Redondo-Cuenca et al. (2023). [Nutritional composition of green asparagus (Asparagus officinalis L.), edible part and by-products, and assessment of their effect on the growth of human gut-associated bacteria](/docs/papers/BRAIN-Diet-References#redondo_cuenca_asparagus_2023). Confirms the same spear-versus-root pattern: inulin 1.30 g/100 g dry matter in edible spear versus 16.18 g/100 g in root, with DP3/DP4 oligosaccharides in root only.
+
+<span id="food-source-3" />
+
+[3] USDA (2018). [FoodData Central SR Legacy 168390](/docs/papers/BRAIN-Diet-References#usda_asparagus_cooked_168390). Boiled, drained asparagus (NDB 11012).

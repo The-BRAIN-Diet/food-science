@@ -214,65 +214,96 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6085252/
     source_reference: '#food-source-3'
 substance_review_candidates: []
+food_page_layout: integrated
+safety_priority: true
 ---
-## Overview
 
-Broccoli sprouts are concentrated sources of **glucoraphanin** and active **myrosinase**, delivering higher sulforaphane potential per gram than mature broccoli when handled appropriately [1]. They are used as a functional crucifer garnish or short-grown sprout food.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, sprouts are a sulforaphane-focused ingredient with meaningful food-safety considerations; typical portions are small. A quantified broccoli-sprout beverage increased urinary mercapturic-acid biomarkers for benzene and acrolein, but not crotonaldehyde [2]. That finding does not show reduced pollutant accumulation, prevention of pollution-related disease, or a substitute for lowering exposure.
+<FoodOverview hasScience>
 
-## Other Nutritional Highlights
+Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act together to form sulforaphane. Handling and preparation influence that reaction. Sprouts also warrant particular care because the conditions that support germination can support bacterial growth [[1]](#food-source-1) [[5]](#food-source-5).
 
-- The human evidence used a manufactured, dose-quantified sprout beverage, not kitchen-prepared fresh sprouts [2].
-- Broccoli sprouts are not a general detox treatment [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Preparation matters.** The human study used a manufactured, dose-quantified sprout beverage. Fresh sprouts, cooked sprouts and extracts are separate preparations [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Raw sprout safety.** Cooking sprouts until steaming hot throughout is the safest option. If serving them raw, choose sprouts specifically labelled ready to eat and follow storage and use-by instructions. Pregnant people, young children, older adults and people with weakened immune systems should avoid raw sprouts. Rinsing alone cannot reliably remove pathogens [[5]](#food-source-5) [[6]](#food-source-6).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Fits well within a broader cruciferous rotation including broccoli, cabbage, kale, cauliflower, and radish
-- Works best in minimally heated meals where active myrosinase is preserved
-- Pairs well with salads, bowls, eggs, wraps, sandwiches, and fermented-food meals where a small amount adds a high-value phytochemical signal
-
 ### Sourcing
 
-- Buy very fresh refrigerated sprouts from reputable suppliers, or use seeds specifically labelled for sprouting
-- Freshness matters more than for mature broccoli because sprout quality and food-safety margin decline quickly
-- If growing at home, use sprouting-specific seeds, clean equipment carefully, and refrigerate promptly once the sprouts are ready
+- Choose refrigerated sprouts from a reputable supplier and follow the storage and use-by instructions.
 
 ### Preparation
 
-- Best eaten raw or only very lightly heated if the goal is sulforaphane formation
-- Chopping and chewing help activate myrosinase, which converts glucoraphanin into sulforaphane
-- Prolonged heat reduces myrosinase activity and lowers conversion potential
-- Because raw sprouts carry higher microbial risk than mature broccoli, higher-risk groups should avoid raw sprouts or cook them thoroughly
+- Chopping brings glucoraphanin into contact with myrosinase. Heating can reduce the enzyme’s activity. Follow the cooking guidance above [[1]](#food-source-1) [[5]](#food-source-5).
 
-### Safety
+</section>
 
-- Raw sprouts are a higher-risk food because warm, humid sprouting conditions also favour growth of pathogens such as Salmonella, E. coli, and Listeria
-- Pregnant people, immunocompromised people, older adults, and very young children should avoid raw sprouts
-- Rinsing helps with surface debris, but does not reliably eliminate pathogen risk if seeds were contaminated upstream
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
 <FoodRecipes tag="Broccoli Sprouts" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Broccoli sprouts add variety to cruciferous vegetables in the diet.",
+      "qualification": "The preparation and safety guidance still applies."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Houghton et al. (2016). [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016). Constituent-level review of glucoraphanin, myrosinase and sulforaphane formation; not a fresh-sprout feeding trial.
+
+<span id="food-source-2" />
 
 [2] Egner et al. (2014). [Rapid and Sustainable Detoxication of Airborne Pollutants by Broccoli Sprout Beverage: Results of a Randomized Clinical Trial in China](/docs/papers/BRAIN-Diet-References#egner_broccoli_sprout_beverage_2014). Twelve-week randomised trial of a quantified broccoli-sprout beverage (600 µmol glucoraphanin and 40 µmol sulforaphane daily): urinary mercapturic-acid markers rose for benzene and acrolein, not crotonaldehyde. Manufactured beverage, not blended fresh sprouts.
 
 <span id="food-source-3" />
 
-[3] [Intensifying sulforaphane formation in broccoli sprouts (2018)](/docs/papers/BRAIN-Diet-References#food_composition_756c933c559c)
+[3] Food Science and Biotechnology (2018). [Intensifying sulforaphane formation in broccoli sprouts](/docs/papers/BRAIN-Diet-References#food_composition_756c933c559c). Compared laboratory preparations combining different cruciferous sprouts.
 
 <span id="food-source-4" />
 
-[4] [Norwegian Food Composition Table](https://www.matvaretabellen.no/en/broccoli-sprouts-raw/)
+[4] Norwegian Food Composition Table (2026). [Broccoli sprouts, raw](/docs/papers/BRAIN-Diet-References#matvaretabellen_broccoli_sprouts_raw). Composition for raw sprouts, accessed in 2026.
+
+<span id="food-source-5" />
+
+[5] CDC (2023). [Raw sprout safety advice for people at increased risk of foodborne illness](/docs/papers/BRAIN-Diet-References#cdc_raw_sprouts_safety). Identifies population groups that should avoid raw sprouts and advises thorough cooking.
+
+<span id="food-source-6" />
+
+[6] Advisory Committee on the Microbiological Safety of Food (2012). [Sprouted seeds and food safety](/docs/papers/BRAIN-Diet-References#acmsf_sprouted_seeds_acm1051). Summarises UK advice on ready-to-eat labelling. The [Food Safety Authority of Ireland](https://www.fsai.ie/business-advice/running-a-food-business/food-safety-and-hygiene/microbiological-hazards/bean-sprouts) also advises people at higher risk to avoid raw sprouts.

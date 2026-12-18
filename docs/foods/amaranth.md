@@ -214,34 +214,31 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170682/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Amaranth is a gluten-free pseudograin with comparatively lysine-rich protein and substantial **magnesium** and **iron**. [Phytate](/docs/substances/bioactive-compounds/phytate) and [oxalate](/docs/substances/bioactive-compounds/oxalate) occur in the studied grain. Their mineral-binding properties do not quantify human absorption of iron or magnesium from amaranth [2,3].
+import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Unlike ordinary cereals, amaranth does not need lysine rescue from legumes [1]. Processing changes both protein quality and mineral accessibility, so preparation matters [1,3]. In the BRAIN Diet, it is a rotating whole-grain option rather than a processed-grain staple.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Amaranth is a gluten-free grain with comparatively lysine-rich protein. The uncooked grain provides magnesium and iron. Preparation matters because it can change protein digestibility and mineral accessibility. [[1]](#food-source-1) [[3]](#food-source-3)
 
-- Gluten-free pseudograin with comparatively lysine-rich protein and substantial magnesium and iron [1].
-- Phytate and oxalate mean table mineral totals are not absorbed amounts [2,3].
-- Processing is a trade-off: popping or fermentation can reduce lysine, while germination can improve mineral accessibility [1,3].
+</FoodOverview>
+
+export const benefitServing = {grams: 45, preparation: 'amaranth, weighed dry before cooking', observations: {
+  Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Gluten-free pseudograin with comparatively lysine-rich protein and substantial magnesium and iron [[1]](#food-source-1).
+- Phytate and oxalate mean table mineral totals are not absorbed amounts [[2]](#food-source-2) [[3]](#food-source-3).
+- Processing is a trade-off: popping or fermentation can reduce lysine, while germination can improve mineral accessibility [[1]](#food-source-1) [[3]](#food-source-3).
 - Useful for rotating whole-grain diversity in plant-forward patterns.
 
-## Food Context
-
-### Synergies
-
-- Pair with legumes and other grains for dietary variety; this is not lysine complementarity of the wheat–legume type [1].
-
-### Preparation
-
-- Rinse before cooking to reduce the small saponin amounts reported in amaranth grain [2].
-- Germination has been reported to reduce phytic acid by about 30% and oxalate by about 38% and to improve in-vitro protein digestibility [3].
-- Fermentation can improve digestibility while still reducing some lysine; popping can reduce lysine and digestibility, so processing choice is not simply “reduces antinutrients” [1].
-- Can be used in porridge, baked goods, or fermented breads. Nitrate data from amaranth leaves should not be applied to this grain page [2].
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Amaranth provides a useful plant protein source with a relatively balanced indispensable amino-acid profile compared with conventional cereals.
 
@@ -250,26 +247,89 @@ Notable amino acids:
 - Lysine (comparatively rich versus wheat, rice, maize and similar cereals)
 - Methionine and cysteine (also relatively well represented in analysed samples)
 
-No universal limiting amino acid is assigned here. Some genotypes and scoring methods have implicated tryptophan, leucine or other residues; those findings are sample-specific and are not treated as a property of all amaranth [1].
+No universal limiting amino acid is assigned here. Some genotypes and scoring methods have implicated tryptophan, leucine or other residues; those findings are sample-specific and are not treated as a property of all amaranth [[1]](#food-source-1).
 
 Protein pairing strategy:
 
 Amaranth does not need legumes as a lysine rescue in the way ordinary cereal proteins do. Combining it with legumes or other grains remains a practical way to diversify plant-protein intake across a day.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Amaranth" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 112 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+
+- **Preparation and mineral provision.** Grain preparation changes protein digestibility and mineral accessibility. The composition table describes uncooked grain. [[1]](#food-source-1) [[3]](#food-source-3)
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+- Pair amaranth with legumes and other grains for dietary variety [[1]](#food-source-1).
+
+### Preparation
+
+- Rinse before cooking to reduce the small saponin amounts reported in amaranth grain [[2]](#food-source-2).
+- Germination has been reported to reduce phytic acid by about 30% and oxalate by about 38% and to improve in-vitro protein digestibility [[3]](#food-source-3).
+- Fermentation can improve digestibility while still reducing some lysine; popping can reduce lysine and digestibility, so processing choice is not simply “reduces antinutrients” [[1]](#food-source-1).
+- Can be used in porridge, baked goods, or fermented breads. Nitrate data from amaranth leaves should not be applied to this grain page [[2]](#food-source-2).
+
+</section>
+
+<FoodBenefitSummarySlot />
+
+<FoodRecipes tag="Amaranth" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Amaranth adds a grain with comparatively lysine-rich protein to a varied mix of plant foods."
+    },
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Amaranth adds a whole pseudograin alongside pulses and other grains."
+    },
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Amaranth grain contains magnesium and iron alongside the different nutrients supplied by other foods.",
+      "qualification": "The composition record describes uncooked grain."
+    }
+  ]}
+  foodId={frontMatter.id}
+  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM']}
+  serving={benefitServing}
+  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Amare et al. (2015). [Protein Quality of Amaranth Grains Cultivated in Ethiopia as Affected by Popping and Fermentation](/docs/papers/BRAIN-Diet-References#amare_amaranth_2015). Three Ethiopian amaranth grain varieties had lysine 65–74 mg/g protein, close to legumes and about twice that of common cereals; popping reduced total lysine by about 36% and in-vitro protein digestibility by 8.3–17.1%, while fermentation reduced lysine by about 20% and increased digestibility by 4.8–7.5%.
 
+<span id="food-source-2" />
+
 [2] Jan et al. (2023). [Amaranth and quinoa as potential nutraceuticals: A review of anti-nutritional factors, health benefits and their applications in food, medicinal and cosmetic sectors](/docs/papers/BRAIN-Diet-References#jan_amaranth_quinoa_2023). Review of amaranth-grain antinutritional factors, including seed phytic acid of 2.9–7.9 g/kg; germination, fermentation and cooking can reduce some antinutrients, and nitrate findings for leaves are not grain composition.
+
+<span id="food-source-3" />
 
 [3] Hejazi et al. (2016). [Improvement of the in vitro protein digestibility of amaranth grain through optimization of the malting process](/docs/papers/BRAIN-Diet-References#hejazi_amaranth_malting_2016). Optimized germination reduced phytic acid by about 30% and oxalate by about 38% in amaranth grain and improved in-vitro protein digestibility; tannin increased, so processing is not uniformly beneficial.

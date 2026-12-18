@@ -139,12 +139,34 @@ substance_relationships:
     source_url: https://pubmed.ncbi.nlm.nih.gov/11356998/
     source_reference: '#food-source-2'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Butter is a saturated-fat-rich dairy fat used in small amounts for flavour. The representative composition table includes **vitamin A**, and food-composition analyses also report menaquinones in butter [1]. It is energy-dense, so portions stay small.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is a culinary fat, not a staple.
+<FoodOverview hasScience>
+
+Butter is a concentrated dairy fat used in small quantities for flavour and texture. It contains mostly saturated fat and also provides some vitamin A. Food composition studies have reported menaquinones in butter [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Food form.** The composition table describes unsalted butter. Grass-fed butter has its own record.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 10 g portion of unsalted butter provides about 5 g of saturated fat and 68 µg of vitamin A [[3]](#food-source-3). Use a little for flavour and consider how often you use it alongside other sources of saturated fat. Olive oil is an option for everyday cooking when you want more unsaturated fat.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -158,24 +180,35 @@ Within a BRAIN-aligned pattern it is a culinary fat, not a staple.
 - Use small amounts for cooking, baking, or finishing.
 - It carries fat-soluble vitamins in a dairy-fat matrix; it is not a vitamin supplement.
 
+</section>
+
 ## Recipes
 
 <FoodRecipes tag="Butter" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Schurgers & Vermeer (2000). [Determination of Phylloquinone and Menaquinones in Food](/docs/papers/BRAIN-Diet-References#schurgers_phylloquinone_menaquinones_2000). Food-composition analysis reporting vitamin K forms, including menaquinones, in butter and other foods.
 
 <span id="food-source-2" />
 
-[2] [Schurgers and Vermeer (2000), Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#food_composition_a955736e9d48)
+[2] Schurgers and Vermeer (2000). [Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#food_composition_a955736e9d48). Reports composition and variation in the food material.
 
 <span id="food-source-3" />
 
-[3] [USDA FoodData Central, Butter, without salt (FDC 173430)](https://fdc.nal.usda.gov/food-details/173430/nutrients)
+[3] USDA (2018). [FoodData Central SR Legacy 173430](/docs/papers/BRAIN-Diet-References#usda_butter_unsalted_173430). Composition for unsalted butter.

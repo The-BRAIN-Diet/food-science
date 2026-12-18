@@ -88,12 +88,44 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Buckwheat is a gluten-free pseudograin that provides carbohydrates, fibre and plant protein, together with minerals such as magnesium and iron. Compared with refined grain products, it can broaden pseudograin variety.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-In the BRAIN Diet framework, buckwheat can be combined with varied plant-protein sources across meals. The generic protein-quality sources previously attached to this page did not establish a buckwheat-specific limiting amino acid.
+<FoodOverview hasScience>
+
+Buckwheat is a naturally gluten-free pseudograin. Its groats bring plant protein, fibre and minerals such as magnesium to dishes commonly made with cereal grains.
+
+</FoodOverview>
+
+export const benefitServing = {grams: 45, preparation: 'buckwheat, weighed dry before cooking', observations: {
+  Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Protein composition.** Generic grain evidence does not establish a limiting amino acid for buckwheat [[1]](#food-source-1).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is required before naming a limiting amino acid or assigning a protein-quality score; generic grain guidance is not sufficient.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 104 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -106,20 +138,42 @@ In the BRAIN Diet framework, buckwheat can be combined with varied plant-protein
 - Rinse before cooking to remove any debris
 - Use gentle simmering and avoid overcooking to preserve texture and practical meal quality.
 
-### Essential Amino Acid Profile
+</section>
 
-Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is required before naming a limiting amino acid or assigning a protein-quality score; generic grain guidance is not sufficient.
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
 <FoodRecipes tag="Buckwheat" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  serving={benefitServing}
+  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Buckwheat adds a whole pseudograin alongside cereal grains, pulses and other plant foods."
+    },
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Buckwheat adds another source of plant protein alongside pulses and grains."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Mariotti & Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Dietary-pattern context for varied plant-protein intake; not a buckwheat composition or digestibility study.

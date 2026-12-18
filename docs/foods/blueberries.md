@@ -416,6 +416,7 @@ export const benefitServing = {grams: 80, preparation: 'whole blueberries', obse
 
 </FoodPageLeadSections>
 
+
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
@@ -477,20 +478,33 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  serving={benefitServing}
-  principalRelationshipIds={['BRS3-FM2-PM4::PM4-DIT-4']}
-  summaryBenefits={{
-    'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps an antioxidant enzyme protect mitochondria as cells produce energy.',
-  }}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Blueberries add berry fibre and diversify the plant substrates available to gut microbes.",
+      "qualification": "Whole berries are the basis for this contribution."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Blueberries provide vitamin C and manganese, complementing foods that supply vitamin E and other nutrients involved in antioxidant defence.",
+      "qualification": "This is a contribution to nutrient intake within the wider diet."
+    },
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Blueberries provide a range of anthocyanins that complement the different polyphenols in other plant foods.",
+      "qualification": "Whole berries are the food basis. Results from powders and isolated pigments apply to the tested preparations."
+    }
+  ]}
+  studyDetailsInEvidence
   studyTopics={{
-    'blueberries-task-performance': 'Memory and attention',
-    'blueberries-phenolic-exposure': 'Polyphenol metabolism',
-    'blueberries-insulin-sensitivity': 'Insulin sensitivity',
+    'blueberries-task-performance': 'Blueberry powder and cognitive tasks',
+    'blueberries-phenolic-exposure': 'Blueberry powder and polyphenol metabolism',
+    'blueberries-insulin-sensitivity': 'Whole-blueberry powder and insulin sensitivity',
   }}
   studySummaries={{
-    'blueberries-task-performance': 'Neural signalling supports memory and helps us shift our attention between tasks.',
-    'blueberries-phenolic-exposure': 'During digestion and metabolism, blueberry polyphenols are transformed into compounds that the body can absorb or excrete.',
-    'blueberries-insulin-sensitivity': 'Insulin helps tissues take up glucose from the blood. How readily tissues respond to insulin influences how the body manages blood glucose.',
+    'blueberries-task-performance': 'Memory and attention matter for everyday tasks. The human study found mixed results across the tasks it tested.',
+    'blueberries-phenolic-exposure': 'The body transforms blueberry polyphenols during digestion and metabolism. The study tracked compounds in urine, which shows exposure to metabolites.',
+    'blueberries-insulin-sensitivity': 'The admitted six-week blueberry powder protocol improved insulin sensitivity in adults with obesity and insulin resistance. The evidence applies to the tested preparation and population.',
   }}
   rows={[{
     id: 'blueberries-task-performance',
@@ -551,7 +565,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       <dt>Limitation</dt><dd>The result applies to the tested formulation, study duration and population.</dd>
       <dt>Dietary input</dt><dd>Admitted tested protocol. 4/8 provisional.</dd>
     </dl>,
-    status: '4/8 provisional · Admitted tested protocol',
+    status: 'Admitted tested protocol · BRS6–FM1–PM3 · SEC 4/8 (provisional)',
     evidence: <><a href="#food-source-3">[3]</a>{' '}<a href="#food-source-4">[4]</a></>,
   }]}
 />
@@ -601,8 +615,8 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
 
 <span id="food-source-11" />
 
-[11] Kalt et al. (1999). [Anthocyanin content and profile within and among blueberry species](https://doi.org/10.4141/P99-009). Compared ripe samples from four Vaccinium species and found variation both within and between species.
+[11] Kalt et al. (1999). [Anthocyanin content and profile within and among blueberry species](/docs/papers/BRAIN-Diet-References#kalt_blueberry_species_1999). Compared ripe samples from four Vaccinium species and found variation both within and between species.
 
 <span id="food-source-12" />
 
-[12] Grace et al. (2019). [Simultaneous LC–MS quantification of blueberry anthocyanins and other phenolics](https://pubmed.ncbi.nlm.nih.gov/30502155/). Compared anthocyanins and other phenolic compounds in selected blueberry genotypes.
+[12] Grace et al. (2019). [Simultaneous LC–MS quantification of blueberry anthocyanins and other phenolics](/docs/papers/BRAIN-Diet-References#grace_blueberry_phenolics_2019). Compared anthocyanins and other phenolic compounds in selected blueberry genotypes.

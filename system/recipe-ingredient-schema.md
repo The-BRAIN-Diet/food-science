@@ -224,3 +224,7 @@ The shared recipe table defaults to the existing US adult profile. An explicitly
 ### Recipe section icons
 
 The Beef Liver Pâté reference uses the shared [platform icon registry and UX conventions](presentation-change-control.md#canonical-platform-iconography). Ingredients use shopping-basket, Method uses list-checks, Serving suggestions & portions uses utensils, Nutrition uses chart-no-axes-column and Nutritional Guidance & Safety uses shield-check. Food and substance links use flask-conical, and References use book-open where present. Keep the existing headings, section order and anchors.
+
+### Conditional food safety in recipes
+
+Use the [food-page guidance contract](food-page-schema.md#nutritional-guidance-and-safety) for food safety flags. At the relevant ingredient or method step, describe the safer preparation, any label and storage conditions, and restrictions that apply to specific populations. Keep the related food page consistent and avoid repeating the same warning elsewhere in the recipe. Preserve preparation-specific scientific qualifications and the default calculation inputs. The broccoli, potato and onion soup is the reference: mustard powder remains the default garnish and the optional sprouts carry the safety flag at the choice point.
