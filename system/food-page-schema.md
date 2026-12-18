@@ -549,4 +549,12 @@ Keep public Health Benefits rows from the same BRS together in BRS order, retain
 
 Leave a visible gap below the indispensable amino-acid composition disclosure on integrated food pages.
 
-For the approved Kimchi, Blueberries and Sour Cherries references, the Health Benefits section may instead summarise the three selected study rows from Explore the Evidence. Reuse their statuses, including any PROPOSED label, in a visible Evidence status column, carry forward the material limits beside each result, and display its citation links and link the finding text to its existing disclosure. Omit serving-based reference comparisons in this study view. This is a presentation choice with no effect on scientific admission.
+The shared Health Benefits grid can combine qualified study rows and verified nutrient provision. Use Per serving for applicable preparation-matched nutrient amounts and label EFSA AI or PRI comparisons. For study rows, retain the evidence status, PROPOSED label where applicable, citations and links to the detailed disclosure. Leave Per serving blank for study rows and keep their evidence status beside the finding. Keep existing editorial exclusions and scientific admission decisions.
+
+### Authoring Health Benefits
+
+Place `FoodBenefitSummarySlot` after Food Context and configure it through `BiologicalContributions`. Select up to six meaningful contributions across both nutrient and study rows. For nutrient rows, select existing canonical PM-input relationships with `principalRelationshipIds` and write the reader-facing biological explanation in `summaryBenefits` or `publicContributions`. Link each summary to its evidence disclosure.
+
+Use the same realistic portion and preparation as **Portions & frequency**. Pass the serving weight and verified preparation-matched per-100 g observations through `serving`. The shared renderer scales the observations and displays the percentage of the applicable EFSA adult AI or PRI in **Per serving**. Use the measured amount when an applicable reference is unavailable. Leave study rows blank in this column.
+
+For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.

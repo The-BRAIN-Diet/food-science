@@ -395,7 +395,9 @@ During digestion and metabolism, anthocyanins are transformed into a range of bi
 
 </FoodOverview>
 
-export const benefitServing = {grams: 80, preparation: 'whole blueberries', observations: {}}
+export const benefitServing = {grams: 80, preparation: 'whole blueberries', observations: {
+  Manganese: {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+}}
 
 <FoodPageLeadSections>
 
@@ -475,11 +477,20 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={[]}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS3-FM2-PM4::PM4-DIT-4']}
+  summaryBenefits={{
+    'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps an antioxidant enzyme protect mitochondria as cells produce energy.',
+  }}
+  studyTopics={{
+    'blueberries-task-performance': 'Memory and attention',
+    'blueberries-phenolic-exposure': 'Polyphenol metabolism',
+    'blueberries-insulin-sensitivity': 'Insulin sensitivity',
+  }}
   studySummaries={{
-    'blueberries-task-performance': 'In older adults taking wild blueberry powder, immediate recall improved and delayed recall worsened compared with placebo. Task-switching accuracy still favoured blueberries after correction. The overall cognitive effect remains unclear.',
-    'blueberries-phenolic-exposure': 'More phenolic metabolites were excreted in urine after wild blueberry powder. Fasting plasma metabolites and stool microbial composition showed no detectable change.',
-    'blueberries-insulin-sensitivity': 'Insulin sensitivity improved after six weeks of the tested blueberry powder in insulin-resistant adults. A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance.',
+    'blueberries-task-performance': 'Neural signalling supports memory and helps us shift our attention between tasks.',
+    'blueberries-phenolic-exposure': 'During digestion and metabolism, blueberry polyphenols are transformed into compounds that the body can absorb or excrete.',
+    'blueberries-insulin-sensitivity': 'Insulin helps tissues take up glucose from the blood. How readily tissues respond to insulin influences how the body manages blood glucose.',
   }}
   rows={[{
     id: 'blueberries-task-performance',

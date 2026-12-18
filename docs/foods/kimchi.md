@@ -144,10 +144,15 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 <BiologicalContributions
   rows={kimchiEvidence}
+  studyTopics={{
+    'immune-mixed': 'Immune signalling',
+    'whole-ecology': 'Gut microbial ecology',
+    'fasting-dose': 'Blood glucose between meals',
+  }}
   studySummaries={{
-    'immune-mixed': 'A mixed fermented-food diet changed some exploratory immune markers. The primary cytokine outcome showed no detectable change, and the trial could not isolate kimchi’s contribution.',
-    'whole-ecology': 'Stool microbial profiles differed after fresh and fermented kimchi in a small study. What those differences mean for health remains unclear.',
-    'fasting-dose': 'Fasting glucose fell more at 210 g than at 15 g daily over seven days. Both groups ate kimchi, and the study leaves longer-term effects unresolved.',
+    'immune-mixed': 'Immune cells use chemical signals to coordinate inflammation and wind it down once it is no longer needed.',
+    'whole-ecology': 'Gut microbes help break down food components and produce compounds that interact with the cells lining the gut.',
+    'fasting-dose': 'Between meals, the liver releases glucose while tissues use it for energy. The balance helps keep blood glucose steady.',
   }}
   foodId={frontMatter.id}
   pmStudies={{

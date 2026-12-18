@@ -200,8 +200,11 @@ The composition table describes raw sour cherries.
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{
+    'tart-cherry-circadian-pm3': 'Melatonin and the body clock',
+  }}
   studySummaries={{
-    'tart-cherry-circadian-pm3': 'The tested tart cherry juice concentrate increased urinary excretion of a melatonin metabolite. Effects on melatonin synthesis or circadian timing remain unresolved. The result applies to the tested concentrate.',
+    'tart-cherry-circadian-pm3': 'Melatonin helps signal biological night and prepares the body for sleep. A breakdown product in urine can be used as an indirect marker of melatonin.',
   }}
   rows={[{
     id: 'tart-cherry-circadian-pm3',
@@ -216,7 +219,7 @@ The composition table describes raw sour cherries.
     target: 'BRS-X Circadian–FM1–PM3',
     proposedTarget: true,
     url: '/docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability/#pm3-f3',
-    contribution: 'Melatonin helps signal biological night. The tested tart cherry concentrate increased the amount of a melatonin metabolite excreted in urine compared with placebo.',
+    contribution: 'Melatonin helps signal biological night. Its breakdown products can be measured in urine.',
     status: 'Contextual food-level evidence · Dietary admission review pending',
     detail: <dl>
       <dt>Input</dt>
