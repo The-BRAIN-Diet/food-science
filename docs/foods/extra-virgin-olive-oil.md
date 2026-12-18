@@ -2,7 +2,7 @@
 id: extra-virgin-olive-oil
 title: Extra Virgin Olive Oil
 sidebar_label: Extra Virgin Olive Oil
-description: Polyphenol-rich oil with hydroxytyrosol and anti-inflammatory properties
+description: Oil from olives containing oleic acid and variable phenolics.
 tags:
 - Food
 - Extra Virgin Olive Oil
@@ -272,34 +272,78 @@ nutrition_value_reviews:
     mg/100 g); some oils can be much higher.'
   decision: Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence
     citations do not independently verify this amount.
+food_page_layout: integrated
 ---
-## Overview
 
-Extra virgin olive oil is a culinary oil rich in oleic acid. It contains phenolics including oleocanthal, oleacein, hydroxytyrosol and tyrosol. Amounts vary with the olives, harvest, processing and storage. Oleuropein-related derivatives in oil should be distinguished from intact oleuropein.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
+
+<FoodOverview hasScience>
+
+Extra virgin olive oil is rich in oleic acid and contains phenolic compounds including oleocanthal and oleacein. Their concentrations vary with the olives, extraction and storage [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Phenolic and coenzyme Q10 measurements vary by cultivar and product. The cited CoQ10 analysis cannot assign a concentration to an individual bottle [[3]](#food-source-3) [[5]](#food-source-5).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Around 10 g is a practical measured portion for a dressing or drizzle. Product phenolic concentrations vary [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Use for dressings, drizzling and cooking.
-- Store away from heat and light.
-- Harvest timing alone does not guarantee a particular phenolic or CoQ10 concentration.
+- Use in dressings or cook with tomatoes. The cited tomato-and-oil study measured plasma lycopene after the combined preparation [[2]](#food-source-2). Store away from heat and light.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Extra Virgin Olive Oil" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Extra Virgin Olive Oil" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Adds olive phenolics alongside the different polyphenols supplied by other plant foods."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Schwingshackl & Hoffmann 2014. [Monounsaturated fatty acids, olive oil and health status](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil in relation to cardiovascular and all-cause mortality; dietary-pattern evidence, not a trial of this specific oil.
 
+<span id="food-source-2" />
+
 [2] Fielding & Rowley 2005. [Increases in plasma lycopene after tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005). Tomato–olive-oil cooking increased plasma lycopene; pairing/matrix evidence, not an extra-virgin-olive-oil-only trial.
+
+<span id="food-source-3" />
 
 [3] [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f). Individual phenolics and related derivatives; composition varies.
 

@@ -2,7 +2,7 @@
 id: eggs
 title: Eggs
 sidebar_label: Eggs
-description: 'Complete protein with choline, B vitamins, and phospholipids'
+description: Whole eggs providing protein, choline and selenium.
 tags:
   - Food
   - Eggs
@@ -363,61 +363,111 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
+
 import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Eggs are a nutrient-dense source of complete protein, **choline**, B vitamins, and phospholipids. The yolk concentrates **lutein** and **zeaxanthin** [5]. The 503 µg per 100 g on this page is USDA lutein plus zeaxanthin, not a zeaxanthin amount. Pasture-raised eggs can provide more vitamin E and omega-3s. Eggs support neurotransmitter synthesis and membrane health.
+export const benefitServing = {grams: 50, preparation: "whole egg, weighed raw before cooking", observations: {
+  "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+}}
 
-**Protein profile:** Complete essential amino acid profile.
+<FoodOverview hasScience>
 
-## Advanced Nutrition
+Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the yolk, while a whole-egg serving combines the yolk and white [[5]](#food-source-5).
 
-### Amino acids
+</FoodOverview>
 
-Eggs supply cystine, which contributes to cysteine availability. This raw whole egg contains **272 mg per 100 g**, and **136 mg in one large egg (50 g)**. On that raw weight it is a relatively rich cystine source.
+<FoodPageLeadSections>
 
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+<FoodKeyNutritionalHighlights>
+
+- Egg yolk supplies carotenoids. Domestic cooking changes the amounts and forms measured in the yolk [[3]](#food-source-3) [[5]](#food-source-5).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** One large egg is about 50 g edible weight before cooking. The raw reference provides about 147 mg choline at that weight [[6]](#food-source-6); cooked weights and nutrient values can differ.
+- **Cooking safety.** Cook shell eggs until the whites and yolks are firm. [FoodSafety.gov minimum cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair cooked eggs with carotenoid-rich vegetables such as [spinach](/docs/foods/spinach), tomatoes and carrots; yolk phospholipids help absorb the vegetables’ carotenoids [4].
-
-### Sourcing
-
-- Consider pasture-raised for higher omega-3 and vitamin content
-
 ### Preparation
 
-- **Cook eggs for protein utilization.** True ileal digestion and amino-acid absorption of egg protein is about **51% when raw and about 91% when cooked** — cooking markedly improves how much of the protein is available [1]. Routine raw eggs also carry a salmonella risk.
-- After resistance exercise, boiled eggs raised peak essential amino-acid concentrations more than raw eggs (~30 g protein from five eggs), but myofibrillar protein synthesis rates did not differ between groups [2].
-- **Yolk xanthophylls and cooking.** Boiling, frying and microwaving reduce total yolk lutein and zeaxanthin by about **6–18%**, with the largest loss in all-E-lutein after boiling (~22.5%). Most xanthophylls remain after ordinary cooking; very high-heat or prolonged frying should be weighed against AGE formation and fat oxidation [3].
+- Serve cooked eggs with a mixed vegetable salad. A study found higher carotenoid absorption with scrambled whole eggs alongside the salad [[4]](#food-source-4).
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Eggs" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Eggs" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+### Amino acids
+
+The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g egg. Cystine is the reported analytical form.
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Adds a protein option alongside pulses, fish and other foods."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Whole eggs contribute choline alongside other foods supplying folate and vitamin B12."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM2-PM6::PM6-DIT-1": "Choline is used to make acetylcholine, a brain messenger involved in attention and memory.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Evenepoel et al. (1998). [Digestibility of cooked and raw egg protein in humans as assessed by stable isotope techniques](/docs/papers/BRAIN-Diet-References#evenepoel_digestibility_1998). Cooked egg protein showed ~91% true ileal digestion and amino-acid absorption versus ~51% for raw egg protein.
+
+<span id="food-source-2" />
 
 [2] Fuchs et al. (2022). [Raw vs boiled eggs after resistance exercise](/docs/papers/BRAIN-Diet-References#fuchs_raw_eggs_2022). Post-exercise trial (~30 g protein from five eggs): boiled eggs raised peak essential amino-acid concentrations more than raw eggs; myofibrillar protein synthesis rates did not differ.
 
+<span id="food-source-3" />
+
 [3] Nimalaratne et al. (2012). [Domestic cooking methods and egg yolk xanthophylls](/docs/papers/BRAIN-Diet-References#nimalaratne_cooking_2012). Boiling, frying and microwaving reduced total yolk xanthophylls by 6–18%, with higher Z-isomer content after cooking and the largest all-E-lutein loss after boiling.
+
+<span id="food-source-4" />
 
 [4] Kim et al. (2015). [Effects of egg consumption on carotenoid absorption from co-consumed, raw vegetables](/docs/papers/BRAIN-Diet-References#kim_egg_carotenoid_2015). Randomized crossover in 16 healthy young men: the same raw salad (100 g tomatoes, 62 g carrots, 70 g baby spinach, 25 g romaine, 5 g Chinese wolfberry; all with 3 g canola oil) plus 150 g scrambled whole eggs (~3 eggs) increased TRL carotenoid AUC versus no egg — lutein and zeaxanthin 4- to 5-fold; α-carotene, β-carotene and lycopene 3- to 8-fold. The ~1.5-egg meal did not significantly raise total carotenoid AUC versus control. The authors cite yolk phospholipids as well as total yolk lipid as promoters of intestinal micellarization; the trial did not isolate phospholipids from triglycerides, and arugula was not tested.
 
+<span id="food-source-5" />
+
 [5] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 279 µg trans-zeaxanthin and 288 µg trans-lutein per 100 g in the raw whole egg measured by Perry et al. (2009).
+
+<span id="food-source-6" />
+
+[6] USDA FoodData Central. [Egg, whole, raw, fresh, FDC 171287](https://fdc.nal.usda.gov/food-details/171287/nutrients). Composition of the preparation listed.

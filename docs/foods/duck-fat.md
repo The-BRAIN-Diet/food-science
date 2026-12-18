@@ -2,7 +2,7 @@
 id: duck-fat
 title: Duck Fat
 sidebar_label: Duck Fat
-description: Oleic acid, selenium, and palmitoleic acid for cooking
+description: Rendered culinary fat used for roasting and pan cooking.
 tags:
   - Food
   - Duck Fat
@@ -97,41 +97,66 @@ substance_relationships:
     source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg04.pdf"
 eaa_profile_applicable: false
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Duck fat is a culinary fat used for roasting vegetables and pan cooking. The nutrient table is rendered duck fat.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights} from "@site/src/components/FoodPagePresentation";
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Rendered duck fat supplies 99.8 g fat per 100 g, including 33.2 g saturated fat.
-- Vitamin D is 4.8 µg per 100 g.
+Rendered duck fat is used to roast vegetables and brown foods. The composition record reflects the rendered fat; it does not describe duck meat [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The reference for rendered duck fat gives 33.2 g saturated fat per 100 g [[3]](#food-source-3). A normal cooking portion is much smaller.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use around 5 g for flavour. That provides about 1.7 g saturated fat using the reference panel [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse fat strategy
-
 ### Preparation
 
-- Suitable for roasting vegetables and pan cooking
-- Supports MUFA intake
-- Heat-stable cooking fat
+- Toss a small amount with vegetables before roasting.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Duck Fat" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Duck Fat" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
-[1] Monounsaturated-rich animal fats such as duck fat fit within MUFA-forward dietary patterns. Schwingshackl & Hoffmann 2014. [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014)
+<span id="food-source-1" />
+
+[1] [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil; no duck-fat intervention effect.
+
+<span id="food-source-2" />
 
 [2] Dietary fat quality affects chylomicron formation and absorption of fat-soluble micronutrients. Kindel et al. 2010. [The mechanism of the formation and secretion of chylomicrons](/docs/papers/BRAIN-Diet-References#kindel_mechanism_2010)
 

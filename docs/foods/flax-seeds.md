@@ -4,7 +4,7 @@ fcir_cases:
   - FCIR-003
 title: Flax Seeds
 sidebar_label: Flax Seeds
-description: ALA omega-3 and soluble fiber source
+description: Seeds containing alpha-linolenic acid, fibre and lignans.
 tags:
   - Food
   - Flax Seeds
@@ -181,50 +181,88 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_12220"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Flax seeds provide ALA (plant omega-3), soluble fiber, and lignans, supporting gut health and providing plant-based omega-3. Soluble fibre (from apples, oats, flaxseeds) supports gut health and SCFA production. ALA is an essential omega-3 fatty acid with limited conversion to DHA/EPA in adults; food sources include flax, chia, and walnuts. Conversion from ALA is less than 5% in most adults; direct DHA/EPA strongly recommended for optimal brain health.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-## Key Nutritional Highlights
+export const benefitServing = {grams: 20, preparation: "flax seeds", observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
 
-- High ALA density among commonly used culinary seeds.
-- Rich in soluble/viscous fibre and lignan compounds compared with many other seeds.
-- Whole seeds often pass incompletely digested; grinding markedly improves practical nutrient access.
-- ALA is useful but not a direct DHA/EPA source because conversion in humans is limited.
+<FoodOverview hasScience>
+
+Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant omega-3 with limited conversion to long-chain omega-3s [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Flax seeds supply ALA rather than preformed EPA or DHA. Conversion of ALA to these longer-chain fats varies [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Add around 20 g to porridge or yoghurt. The reference composition provides about 78 mg magnesium and 0.50 mg manganese at that weight [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse seed intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Limited ALA-to-DHA conversion; consider algal DHA for direct omega-3 support; conversion from ALA is less than 5% in most adults
-
 ### Preparation
 
-- Grind for better ALA absorption (whole seeds may pass through undigested)
-- Store ground seeds in refrigerator to prevent oxidation of omega-3s
+- Use ground flax seeds in moist foods such as porridge or yoghurt. Keep ground seeds according to the pack instructions.
 
-### Essential Amino Acid Profile
+</section>
 
-Flax Seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+<FoodBenefitSummarySlot />
 
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Flax Seeds" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Flax Seeds" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Adds a seed with a different fibre profile alongside grains, fruit and pulses."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] NIH (2025). [Omega-3 Fatty Acids: Fact Sheet for Health Professionals](/docs/papers/BRAIN-Diet-References#nih_omega3_factsheet_2025). Constituent-level fact sheet on ALA conversion limits; not a flax-seed feeding trial.
 
+<span id="food-source-2" />
+
 [2] Mariotti & Gardner (2019). [Dietary protein and amino acids in vegetarian diets](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Plant-protein dietary-pattern evidence for limiting amino acids and complementarity; not a flax-seed trial.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central. [Seeds, flaxseed, FDC 169414](https://fdc.nal.usda.gov/food-details/169414/nutrients). Composition of the preparation listed.

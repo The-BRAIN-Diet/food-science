@@ -2,7 +2,7 @@
 id: dark-meat-poultry
 title: Dark-Meat Poultry
 sidebar_label: Dark-Meat Poultry
-description: Higher taurine content than white meat
+description: Poultry thighs and legs, with composition varying by cut and preparation.
 tags:
   - Food
   - Dark-Meat Poultry
@@ -66,42 +66,69 @@ composition_withdrawn:
   reason: The composition record does not identify the named food and preparation.
   queue: system/specialist-composition-review-queue.md
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Dark-meat poultry (thighs, legs) provides higher taurine content than white meat, supporting neurotransmission and calcium signaling.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, taurine food sources include scallops, clams, dark-meat poultry, and mackerel.
+<FoodOverview hasScience>
+
+Poultry thighs and legs provide another protein option alongside fish, eggs and pulses. Species, cut, skin and cooking method matter when comparing composition.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 85 g cooked edible portion is one practical comparison. The general dark-meat page has no active quantitative panel; use a record matched to the specific cut and preparation [[4]](#food-source-4).
+- **Cooking safety.** Cook poultry to an internal temperature of 74°C. [FoodSafety.gov minimum cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse protein strategy
-
 ### Preparation
 
-- Higher taurine than white meat
-- Best prepared with gentle cooking
-- Important for taurine intake
+- Roast or stew and serve alongside vegetables or grains.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Dark-Meat Poultry" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Dark-Meat Poultry" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Adds a poultry option alongside fish, eggs and plant proteins."
+  }
+]}
+/>
 
 ## References
 
-[1] Dark-meat poultry is a practical dietary source of taurine alongside seafood and other animal proteins. Wójcik et al. 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
+<span id="food-source-1" />
+
+[1] [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010). Taurine review. No serving estimate for a generic dark-meat cut is established.
+
+<span id="food-source-2" />
 
 [2] Poultry provides highly digestible complete protein with strong amino-acid bioavailability. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 

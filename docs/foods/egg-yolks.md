@@ -2,7 +2,7 @@
 id: egg-yolks
 title: Egg Yolks
 sidebar_label: Egg Yolks
-description: Nutrient-dense part of eggs with choline, lutein, and fat-soluble vitamins
+description: Egg yolks containing choline and carotenoid pigments.
 tags:
   - Food
   - Egg Yolks
@@ -254,47 +254,88 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_01125"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Egg yolks provide choline (acetylcholine precursor), lutein and zeaxanthin [3], and fat-soluble vitamins (A, D, E, K2), supporting neurotransmitter synthesis and brain health. The 1,094 µg per 100 g on this page is USDA lutein plus zeaxanthin, not a zeaxanthin amount.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, acetylcholine and choline food sources include egg yolks, fish roe, soy, wheat germ, and liver.
+export const benefitServing = {grams: 17, preparation: "one yolk, weighed raw before cooking", observations: {
+  "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
+}}
+
+<FoodOverview hasScience>
+
+The yolk concentrates much of an egg’s choline and supplies carotenoids such as lutein and zeaxanthin [[3]](#food-source-3) [[5]](#food-source-5).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The vitamin K and carotenoid records use different samples and methods [[3]](#food-source-3) [[4]](#food-source-4) [[6]](#food-source-6). Keep them separate from the primary raw yolk panel [[5]](#food-source-5).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** One yolk weighs about 17 g before cooking. The raw reference supplies about 139 mg choline at that weight [[5]](#food-source-5).
+- **Cooking safety.** Cook shell eggs until the whites and yolks are firm. [FoodSafety.gov minimum cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with carotenoid-rich vegetables; yolk phospholipids help absorb the vegetables’ carotenoids [2].
-
-### Sourcing
-
-- Choose pasture-raised for higher nutrient content
-
 ### Preparation
 
-- Yolk **lutein** and **zeaxanthin** are highly bioavailable xanthophylls. Boiling, frying, and microwaving change isomer profiles and reduce total yolk xanthophyll content by about **6–18%** (all-E-lutein most affected in boiled yolk); cooked yolks show more Z-isomers [1].
-- Gentle cooking preserves choline and limits excessive heat damage.
+- Use yolk in cooked dishes. The vegetable carotenoid pairing study tested whole scrambled eggs, so it does not quantify the effect of yolks alone [[2]](#food-source-2).
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Egg Yolks" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Egg Yolks" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Yolk contributes choline alongside foods providing folate and vitamin B12."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM2-PM6::PM6-DIT-1": "Choline is used to make acetylcholine, a brain messenger involved in attention and memory."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Yolk **lutein** and **zeaxanthin** are highly bioavailable xanthophylls. Boiling, frying, and microwaving change isomer profiles and reduce total yolk xanthophyll content by about **6–18%** (all-E-lutein most affected in boiled yolk); cooked yolks show more Z-isomers. Nimalaratne & Lopes-Lutz 2012. [Domestic cooking methods and egg yolk xanthophylls](/docs/papers/BRAIN-Diet-References#nimalaratne_cooking_2012)
 
+<span id="food-source-2" />
+
 [2] Kim et al. (2015). [Effects of egg consumption on carotenoid absorption from co-consumed, raw vegetables](/docs/papers/BRAIN-Diet-References#kim_egg_carotenoid_2015). Randomized crossover in 16 healthy young men: 150 g scrambled whole eggs (~3 eggs) with a raw mixed salad increased TRL carotenoid AUC versus no egg (lutein and zeaxanthin 4- to 5-fold; α-carotene, β-carotene and lycopene 3- to 8-fold). The authors discuss yolk phospholipids as well as total yolk lipid as promoters of micellarization; the trial used whole eggs and did not isolate phospholipids from triglycerides.
+
+<span id="food-source-3" />
 
 [3] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 762 µg trans-zeaxanthin and 787 µg trans-lutein per 100 g in the raw egg yolk measured by Perry et al. (2009).
 
