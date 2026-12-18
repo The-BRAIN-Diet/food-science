@@ -68,50 +68,83 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/169449/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Kidney is an organ meat that can contribute concentrated micronutrients (notably B vitamins and minerals), and is often used as part of a broader “offal rotation” rather than a daily staple. Reviews of edible offal highlight that different organs provide distinct nutrient profiles and can be used strategically in modest portions to support dietary adequacy [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, kidney is typically treated as an occasional nutrient-density food alongside other organ meats, paired with plant-forward meals to balance fibre and phytochemicals. Sourcing from reputable producers and using thorough cooking/handling practices are important for both quality and palatability
+export const benefitServing = {grams: 75, preparation: "beef kidney, weighed raw before cooking", observations: {
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Nutrient-dense source of complete protein plus highly bioavailable vitamins and minerals.
-- Typically richer than standard muscle meat in vitamin B12 and other micronutrients.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Nutrient concentrations can be very high, so portion size and frequency are useful practical levers.
-- Processing and cooking method still matter for overall dietary context.
+Beef kidney is an organ meat that supplies vitamin B12, selenium and iron. It has a stronger flavour than most muscle cuts and brings a different nutrient profile to the meal.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Concentrated minerals and vitamins.** The raw beef-kidney panel is particularly rich in B12, riboflavin and selenium.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An occasional 75 g portion weighed raw provides about 3.45 mg iron, 20.6 µg vitamin B12 and 106 µg selenium before cooking. Consider other concentrated selenium sources and supplements in the wider diet.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of nutrient-dense animal food strategy
-
-### Sourcing
-
-- Source from grass-fed/pasture-raised when possible
-
 ### Preparation
 
-- Best prepared with gentle cooking
-- Important for nutrient density
+Trim the central core and cook thoroughly before serving.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Kidney" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Kidney" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS4-FM1-PM10::PM10-DIT-4"]}
+  summaryBenefits={{"BRS4-FM1-PM10::PM10-DIT-4": "Iron helps cells release energy from food."}}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Beef kidney provides a different animal protein option alongside muscle meats, fish and plant proteins."
+  },
+  {
+    "pattern": "mitochondrial-nutrient-complementarity",
+    "explanation": "The raw kidney panel documents iron and riboflavin, which complement other nutrients involved in cellular energy metabolism."
+  }
+]}
+/>
 
 ## References
+
+
+<span id="food-source-1" />
 
 [1] Sourcing from reputable producers and using thorough cooking/handling practices are important for both quality and palatability. Latoch & Stasiak 2024. [Edible offal as a valuable source of nutrients (review)](/docs/papers/BRAIN-Diet-References#latoch_edible_2024)

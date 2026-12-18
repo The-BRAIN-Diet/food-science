@@ -2,7 +2,7 @@
 id: leeks
 title: Leeks
 sidebar_label: Leeks
-description: Allium vegetable with prebiotic fiber (FOS)
+description: "Mild allium vegetable providing fibre and folate."
 tags:
   - Food
   - Leeks
@@ -116,37 +116,75 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/169246/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Leeks are allium vegetables providing fructooligosaccharides (FOS) prebiotic fiber, supporting gut microbiome diversity.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, fructooligosaccharides (FOS) are found in onions, garlic, leeks, and asparagus, and are part of the allium family with prebiotic benefits.
+
+<FoodOverview hasScience>
+
+Leeks are allium vegetables with a mild onion flavour. The bulb and lower leaves provide fibre and folate, while composition depends on which part is used.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Use the measured form.** The table describes the raw bulb and lower leaf portion. It does not establish a separate serving amount for any one fermentable carbohydrate.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Around 80 g weighed raw can make a side dish or contribute vegetables to a soup.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse prebiotic fiber strategy
-- Pair with other allium vegetables
-
 ### Preparation
 
-- Can be consumed cooked or raw
-- Supports Bifidobacterium growth
+Slice and rinse between the layers to remove grit, then soften gently.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Leeks" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Leeks" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Leeks add an allium vegetable alongside the different fibres in pulses and whole grains."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Allium vegetables including leeks supply organosulfur compounds and prebiotic fructans. Nicastro et al. 2015. [Garlic and onions: their cancer prevention properties](/docs/papers/BRAIN-Diet-References#nicastro_garlic_onions_2015)
+
+<span id="food-source-2" />
 
 [2] Fermentable fibres from alliums support beneficial gut microbiota taxa. Pouille et al. 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)

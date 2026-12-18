@@ -210,7 +210,7 @@ export function matchesPatternTarget(pattern, pair) {
     (!pattern.targetFoods || pattern.targetFoods.includes(pair.food));
 }
 
-function draw(data, interventions, patterns, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented) {
+function draw(data, interventions, patterns, svg, readout, clear, selectAll, minimumPower, powerValue, showDocumented, initialFood) {
   const {foods, substances, pairs} = twoRingModel(data);
   // Composition-only targets get visual space in the pattern's principal sector.
   // Their chords have no BRS destination and cannot light a BRS on selection.
@@ -591,12 +591,17 @@ function draw(data, interventions, patterns, svg, readout, clear, selectAll, min
     update(null);
   });
   svg.addEventListener('keydown', event => {if (event.key === 'Escape') {selected = null; update(null);}});
-  update(null);
+  selected = nodes.find(node => node.kind === 'food' && node.item.id === initialFood) ?? null;
+  update(selected);
+  if (initialFood && !selected) {
+    readout.textContent = 'This food is outside the current Food Wheel snapshot. Select another food to explore its connections.';
+  }
 }
 
 if (typeof document !== 'undefined') {
   const readout = document.querySelector('#readout');
-  const view = new URLSearchParams(location.search).get('view');
+  const params = new URLSearchParams(location.search);
+  const view = params.get('view');
   const constituentView = view === 'constituent';
   const lifestyleView = view === 'lifestyle';
   const combinedView = view === 'combined';
@@ -633,7 +638,7 @@ if (typeof document !== 'undefined') {
       ? [...viewData.sop, ...viewData.lifestyle]
       : viewData[lifestyleView ? 'lifestyle' : 'sop'];
     draw(withCanonicalLinks(base, additions), interventions, constituentView ? viewData : null, document.querySelector('#wheel'), readout, document.querySelector('#clear'), document.querySelector('#select-all'),
-      document.querySelector('#minimum-power'), document.querySelector('#power-value'), document.querySelector('#show-documented'));
+      document.querySelector('#minimum-power'), document.querySelector('#power-value'), document.querySelector('#show-documented'), params.get('food'));
   } catch (error) {
     readout.textContent = 'Food Wheel data could not be loaded.';
     console.error(error);

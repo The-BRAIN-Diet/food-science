@@ -339,40 +339,92 @@ substance_relationships:
     source_url: 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296840'
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Kale is a leafy green providing vitamin C, vitamin K, calcium, folate, riboflavin and manganese. Its carotenoids include beta-carotene and lutein. Zeaxanthin has been separated in supermarket kale on a dry-matter basis [2]. The 6,261 µg per 100 g on this page is lutein plus zeaxanthin together, not that zeaxanthin value [3]. Quercetin and kaempferol are also recorded as present.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Use it raw, cooked or blended into meals, with preparation chosen for texture and taste.
+export const benefitServing = {grams: 50, preparation: "raw kale", observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "\u00b5g RAE"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
+
+<FoodOverview hasScience>
+
+Kale combines the fibre of a leafy vegetable with vitamin C, folate and carotenoids. Its sturdy leaves work in salads and cooked dishes.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Preparation matters.** The composition table describes raw kale. Cooking changes the weight and can change nutrient retention.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 50 g raw portion provides about 47 mg vitamin C and 31 µg folate in the reference panel.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Serving suggestions
 
-- Pair with fat (avocado, olive oil) for carotenoid absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging
-- Part of diverse leafy green strategy
-- Practical pairings: carrots + tahini, kale + avocado, berries + yogurt/nuts
+Shred raw leaves into a salad or cook them briefly for a side dish.
 
-### Preparation
+</section>
 
-- Boiling reduces oxalates and improves mineral bioavailability [Chai and Liebman 2005](/docs/papers/BRAIN-Diet-References#chai_effect_2005)
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Kale" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Kale" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS5-FM1-PM1::PM1-DIT-4", "BRS4-FM2-PM5::PM5-DIT-MN"]}
+  summaryBenefits={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.", "BRS5-FM1-PM1::PM1-DIT-4": "Provitamin A carotenoids can contribute to vitamin A, which helps maintain the intestinal lining.", "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese supports an antioxidant enzyme in mitochondria."}}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Kale adds leafy vegetable fibre and vitamin C alongside plant foods providing different fibres and antioxidant nutrients."
+  },
+  {
+    "pattern": "antioxidant-network-support",
+    "explanation": "Kale’s vitamin C complements foods that supply other antioxidant nutrients."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Boiling spinach, kale, and other greens can reduce oxalate load, improving mineral bioavailability. Chai & Liebman 2005. [Effect of Different Cooking Methods on Vegetable Oxalate Content](/docs/papers/BRAIN-Diet-References#chai_effect_2005)
 
+<span id="food-source-2" />
+
 [2] Sutharsan et al. (2026). [Quantification of Macular Carotenoids over a Wide Dynamic Range in Plant Matrices and Caco-2 Cells Using a Single Transferable Analytical Method](/docs/papers/BRAIN-Diet-References#sutharsan_macular_carotenoids_2026). Separated zeaxanthin in supermarket kale was 34.35 ± 2.08 µg per g dry matter.
+
+<span id="food-source-3" />
 
 [3] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports the separated trans-lutein and trans-zeaxanthin values measured by Perry et al. (2009).
 

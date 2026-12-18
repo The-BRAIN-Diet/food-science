@@ -2,7 +2,7 @@
 id: lemon-balm-tea
 title: Lemon Balm Tea
 sidebar_label: Lemon Balm Tea
-description: Herbal tea for sleep and calm support
+description: "Herbal infusion made with lemon balm leaves."
 tags:
   - Food
   - Lemon Balm Tea
@@ -24,37 +24,69 @@ composition_withdrawn:
   reason: The composition record does not identify the named food and preparation.
   queue: system/specialist-composition-review-queue.md
 substance_relationships: []
+food_page_layout: integrated
 ---
-## Overview
 
-Lemon balm tea is an herbal infusion that supports sleep and calm, often used in evening routines for ADHD sleep dysregulation.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, herbal teas such as chamomile for apigenin, lemon balm tea, and tart cherry juice are recommended for evening wind-down and sleep prep.
+
+<FoodOverview hasScience>
+
+Lemon balm makes a fragrant herbal infusion with a lemon-like aroma. The strength depends on how much leaf is used and how long it steeps.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Infusion and extract.** Research on specific preparations does not establish a sleep or cognition effect for an ordinary brewed cup.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 200 ml mug is a practical serving example. The page has no quantified, preparation-matched composition panel for the infusion.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Best consumed as tea in evening
-- Part of sleep-supportive evening routine
-
 ### Preparation
 
-- Can be combined with chamomile and tart cherry
-- Supports circadian alignment
+Steep the leaves to the strength you prefer.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Lemon Balm Tea" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Lemon Balm Tea" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Melissa officinalis (lemon balm) is studied for calm and cognitive effects in herbal trials. Perry et al. 2018. [A randomised double-blind placebo-controlled pilot trial of a combined extract of sage, rosemary and melissa, traditional herbal medicines, on the enhancement of memory in normal healthy subjects, including influence of age](/docs/papers/BRAIN-Diet-References#perry_sage_rosemary_melissa_2018)
+
+<span id="food-source-2" />
 
 [2] Herbal teas contribute polyphenol bioactives with neuromodulatory relevance. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)

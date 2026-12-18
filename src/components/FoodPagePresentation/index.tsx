@@ -11,9 +11,8 @@ import AminoAcidComposition from '../AminoAcidComposition';
 import Heading from '@theme/Heading';
 import {BRAIN_SYSTEMS} from '../BrainSystemsExplorer/systems';
 import Link from '@docusaurus/Link';
-import {useLocation} from '@docusaurus/router';
 import AdvancedNutrition from '../AdvancedNutrition';
-import {ADVANCED_QUERY_PARAM, REVIEW_QUERY_PARAM, THERAPEUTIC_QUERY_PARAM} from '../../data/frameworkQcPublic';
+import {ADVANCED_QUERY_PARAM} from '../../data/frameworkQcPublic';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import scopes from '../../data/inputMappingScopes.mjs';
@@ -374,19 +373,16 @@ function groupFoodRelationshipsByPm(relationships: readonly VerifiedFoodRelation
   return groups;
 }
 
-function CompositionEvidenceGroups({relationships, publicContributions, consolidatedRelationships, advanced = false, groupIdSuffix = ""}: {
+function CompositionEvidenceGroups({relationships, publicContributions, consolidatedRelationships}: {
   relationships: readonly VerifiedFoodRelationship[];
   publicContributions?: Readonly<Record<string, ReactNode>>;
-  advanced?: boolean;
-  groupIdSuffix?: string;
   consolidatedRelationships?: ReadonlyMap<string, readonly VerifiedFoodRelationship[]>;
 }) {
   const groups = new Map<string, FoodEvidenceRow[]>();
-  const prefix = advanced ? 'advanced-food-supply-' : 'food-supply-';
+  const prefix = 'food-supply-';
   for (const relationship of relationships) {
     const brs = relationship.brs.replace(/^BRS-?/, '');
     const evidence = <a href={relationship.pm_page}>PM evidence</a>;
-    const consolidated = advanced && consolidatedRelationships?.get(relationship.pm);
     const row: FoodEvidenceRow = {
       id: prefix + relationship.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase(),
       brs,
@@ -394,12 +390,12 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
       preview: '',
       context: '',
       kind: 'Substance',
-      title: consolidated ? consolidated.map(input => input.input).join(' · ') : relationship.input,
+      title: relationship.input,
       target: relationship.pm,
       url: relationship.pm_page,
       contribution: publicContributions?.[relationship.id] ||
-        (consolidated && consolidated.length > 1 ? '' : relationship.biological_role || ''),
-      status: consolidated && consolidated.length > 1 ? 'Admitted PM relationships' : relationship.type ? `Admitted PM relationship · Type ${relationship.type}` : 'Admitted PM relationship',
+        relationship.biological_role || '',
+      status: relationship.type ? `Admitted PM relationship · Type ${relationship.type}` : 'Admitted PM relationship',
       evidence,
       detail: consolidatedRelationships
         ? (consolidatedRelationships.get(relationship.pm) ?? [relationship]).map(input =>
@@ -415,11 +411,11 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
   }
 
   if (!groups.size) return <p>No admitted composition-linked dietary relationships are recorded for this food.</p>;
-  return <section id={advanced ? undefined : 'food-dietary-relationships'} aria-label="BRS dietary relationship matrix">
+  return <section id="food-dietary-relationships" aria-label="BRS dietary relationship matrix">
     {[...groups].sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
-      <details className="food-layout-science-group" key={brs} id={prefix + 'brs-' + brs.toLowerCase() + groupIdSuffix}
+      <details className="food-layout-science-group" key={brs} id={prefix + 'brs-' + brs.toLowerCase()}
         data-brs={brs} data-food-disclosure="" open>
-        <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {biologicalSystemNames[brs] ?? biologicalSystemNames.X} · {entries.length} {advanced && consolidatedRelationships ? (entries.length === 1 ? 'mechanism' : 'mechanisms') : (entries.length === 1 ? 'relationship' : 'relationships')}</summary>
+        <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {biologicalSystemNames[brs] ?? biologicalSystemNames.X} · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
         <EvidenceColumns />
         {entries.map(row => <EvidenceRow key={row.id} row={row} />)}
       </details>
@@ -607,7 +603,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   children?: ReactNode;
 }) {
   const {metadata} = useDoc();
-  const location = useLocation();
   const relationships = foodDietaryRelationships(scopes, foodId);
   const principalIds = new Set(principalRelationshipIds);
   const selected = relationships.filter(relationship => principalIds.has(relationship.id))
@@ -615,7 +610,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
     .slice(0, Math.max(0, 6 - rows.length));
   const consolidatedRelationships = consolidateByPm ? groupFoodRelationshipsByPm(relationships) : undefined;
   const principalPms = new Set(selected.map(relationship => relationship.pm));
-  const supportingLinks: {brs: string; input: string; anchor: string}[] = [];
   if (consolidatedRelationships && supportingPms) {
     for (const relationship of selected) {
       const group = consolidatedRelationships.get(relationship.pm);
@@ -625,46 +619,23 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       if (!group || !related.length) continue;
       group.push(...related);
       related.forEach(input => principalPms.add(input.pm));
-      supportingLinks.push({
-        brs: relationship.brs,
-        input: relationship.input,
-        anchor: foodSupplyAnchor(relationship.id),
-      });
+
     }
   }
-  const advancedRelationships = consolidatedRelationships
-    ? [...consolidatedRelationships.values()].filter(([relationship]) => !principalPms.has(relationship.pm))
-      .map(([relationship]) => relationship)
-    : relationships;
-  const routineAminoAcidRelationships = consolidateByPm ? advancedRelationships.filter(relationship =>
-    consolidatedRelationships?.get(relationship.pm)?.every(input => ['Methionine', 'Tyrosine'].includes(input.input))) : [];
-  const visibleAdvancedRelationships = advancedRelationships.filter(relationship => !routineAminoAcidRelationships.includes(relationship));
-  const additional = consolidatedRelationships ? advancedRelationships.length : relationships.length - selected.length;
-  const params = new URLSearchParams(location.search);
-  params.delete(REVIEW_QUERY_PARAM);
-  params.delete(THERAPEUTIC_QUERY_PARAM);
-  params.set(ADVANCED_QUERY_PARAM, '1');
+  const wheelHref = '/explore/food-wheel/two-ring/?food=' + encodeURIComponent(foodId);
+  const relatedPmLinks = new Map(relationships
+    .filter(relationship => !principalPms.has(relationship.pm))
+    .map(relationship => [relationship.pm, relationship.pm_page]));
   return <>
     {(studySummaries || patternContributions?.length) ? <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions} studyDetailsInEvidence={studyDetailsInEvidence}
         relationships={selected} serving={serving} benefits={summaryBenefits ?? publicContributions} />
       : serving && <BenefitSummary relationships={selected} benefits={summaryBenefits ?? publicContributions} serving={serving} />}
     <AdvancedNutrition tabOnly>
-      <FoodDisclosure id="all-food-relationships" title={consolidateByPm ? "Additional biological mechanisms" : "Verified biological relationships"}
-        open={location.hash === "#all-food-relationships"}>
-        {consolidateByPm && <p>Expand a mechanism’s inputs for the biological role, evidence and limitations.{' '}
-          <a href={location.pathname + '#biological-exploration'}>View the principal contributions and their scientific details</a>.
-        </p>}
-        <CompositionEvidenceGroups relationships={visibleAdvancedRelationships} consolidatedRelationships={consolidatedRelationships} advanced />
-        {supportingLinks.map(({brs, input, anchor}) => <p key={anchor}>
-          {brs} · <a href={location.pathname + '#' + anchor}>See the {input} evidence in the principal contributions</a>.
-        </p>)}
-        {routineAminoAcidRelationships.length > 0 && <FoodDisclosure
-          id="advanced-amino-acid-mechanisms" title="Protein and amino-acid detail">
-          <CompositionEvidenceGroups relationships={routineAminoAcidRelationships}
-            consolidatedRelationships={consolidatedRelationships} groupIdSuffix="-amino-acids" advanced />
-        </FoodDisclosure>}
-        {rows.length > 0 && <p>Food and pattern study summaries are available under <Link to={location.pathname + '#biological-exploration'}>Explore the Evidence</Link>.</p>}
-      </FoodDisclosure>
+      <p id="all-food-relationships">
+        <a href={wheelHref}>Explore {metadata.title} in the Food Wheel</a>
+        {' · '}<Link to={metadata.permalink + '#nutritional-composition'}>Nutritional Composition</Link>
+        {' · '}<Link to={metadata.permalink + '#biological-exploration'}>Explore the Evidence</Link>
+      </p>
     </AdvancedNutrition>
     <FoodDisclosure id="biological-exploration" icon="science" title="Explore the Evidence" preview={
       rows.length > 0 && <span className="food-layout-brs-preview">{rows.slice(0, 6).map((row, index) =>
@@ -678,17 +649,11 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       {children}
       {(selected.length > 0 || (!rows.length && !relationships.length)) && <CompositionEvidenceGroups relationships={selected}
         publicContributions={publicContributions} consolidatedRelationships={consolidatedRelationships} />}
-      <p>{additional === 0 && (relationships.length > 0
-        ? 'All verified biological relationships are shown above. '
-        : 'No verified composition-linked biological relationships are currently recorded. ')}
-        <Link to={location.pathname + '?' + params.toString() + '#all-food-relationships'}>
-          {additional > 0
-            ? consolidateByPm
-              ? `Explore ${additional} additional ${metadata.title} biological ${additional === 1 ? 'mechanism' : 'mechanisms'}`
-              : `See the additional ${additional} ${metadata.title} biological ${additional === 1 ? 'relationship' : 'relationships'}`
-            : 'Explore all relationships'}
-        </Link>.
-      </p>
+      <p><a href={wheelHref}>Explore {metadata.title} in the Food Wheel</a>.</p>
+      {relatedPmLinks.size > 0 && <details>
+        <summary>Related mechanism records</summary>
+        <ul>{[...relatedPmLinks].map(([pm, href]) => <li key={pm}><a href={href}>{pm}</a></li>)}</ul>
+      </details>}
     </FoodDisclosure>
   </>;
 }

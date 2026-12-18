@@ -574,6 +574,10 @@ Use the same realistic portion and preparation as **Portions & frequency**. Pass
 For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation by default. For the approved Apples and Blueberries display, use `studyDetailsInEvidence` and place that material at the linked evidence disclosure. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
 
 
+### Advanced Nutrition and the Food Wheel
+
+Use Advanced Nutrition for detailed composition, bioactive compounds, preparation-specific comparisons and scientific qualifications. Keep the principal scientific disclosures under Explore the Evidence. Link to the existing Food Wheel with the canonical food ID in `?food=...` and provide links to additional verified PM records under Explore the Evidence. The Wheel uses the existing published network and shows a fallback message if a food is outside that snapshot. Publication holds, scientific traceability and the omission gate apply independently of what the shared template displays.
+
 ### Health Benefits completeness
 
 Screen each verified food–PM relationship and assessed food-level finding before selecting the main rows. Compare preparation-matched nutrient amounts with the established adult references using the existing 15% and 5% guidance. For bioactives without a reference value, use existing RSP or comparative provision evidence where available, alongside food-specific scientific significance. A missing serving quantity does not disqualify a food-specific finding or a well-scoped provision relationship. Leave the serving cell blank where the premise is qualitative or belongs to the studied preparation.
@@ -596,7 +600,7 @@ Run `node scripts/validate-food-pages.mjs --health-benefits` for the scoped sour
 | Health Benefits | Account for every verified relationship and assessed food finding in the disposition record. Check the nutrient, bioactive and food-study routes separately. Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study serving cells blank. Verify study status and citations at the row or at the direct evidence destination for the approved Apples and Blueberries display. Omit the public grid if no row merits it. |
 | Recipes and Substances | Check the canonical links, expanded recipe list and food-card labels. Show hero links only for populated destinations. |
 | Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |
-| Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain complete eligible relationships in Advanced. Reuse existing qualified dietary-pattern and practice links. |
+| Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain canonical PM links for additional verified mechanisms. Reuse existing qualified dietary-pattern and practice links. |
 | Rendering and governance | Check desktop and mobile, anchors, disclosures and tabs. Preserve scientific records and ranked publication guards. Keep Proposed relationships outside verified grids, rankings and roll-ups until the PM review. |
 
 

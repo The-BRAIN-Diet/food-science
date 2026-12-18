@@ -256,20 +256,70 @@ nutrition_amino_acid_profiles:
       summary: >-
         Cooked-pulse protein-quality evidence uses rat digestibility and separate dry-matter
         samples; it is not a human ileal correction of this as-eaten database profile.
+food_page_layout: integrated
 ---
-## Overview
 
-Lentils provide plant protein, fibre, folate and non-haem iron, with very little fat. They are a versatile base for soups, salads and stews, and a useful part of meals containing little or no meat.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import AdvancedNutrition from '@site/src/components/AdvancedNutrition';
 
-Whole brown, green and black lentils retain their seed coat and generally hold their shape when cooked. Split red and yellow lentils are usually dehulled, cook faster and soften readily, making them well suited to soups and dahls.
+export const benefitServing = {grams: 50, preparation: "lentils, weighed dry before cooking", observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "\u00b5g DFE"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+}}
 
-## Other Nutritional Highlights
+<FoodOverview hasScience>
 
-- **Folate:** Lentils contribute to dietary folate intake, supporting normal one-carbon metabolism.
-- **Plant protein and fibre:** They contribute both within a varied dietary pattern.
-- **Non-haem iron:** Lentils supply iron, although phytate affects its absorption. Including vitamin C–rich foods in the meal can help improve non-haem iron absorption [3].
+Lentils provide plant protein, fibre, folate and non-haem iron. Whole lentils generally keep their shape when cooked. Split, dehulled lentils soften readily in soups and dahls.
 
-## Advanced Nutrition
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Seed coat.** Proanthocyanidins are concentrated in the seed coat in the studied lentils. Whole and dehulled lentils differ in their polyphenol provision [[4]](#food-source-4).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 50 g dry ingredient portion supplies about 240 µg folate and 3.26 mg iron on the dry panel. These figures do not represent measured retention after cooking.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+Serve with vitamin C–rich foods when improving non-haem iron absorption is the aim [[3]](#food-source-3).
+
+### Preparation
+
+Cook until soft. Soaking and germination affect phytate and oligosaccharides in the tested preparations. The cited processing studies did not measure iron absorption [[5]](#food-source-5) [[6]](#food-source-6).
+
+</section>
+
+<FoodBenefitSummarySlot />
+
+<FoodRecipes tag="Lentils" withHeading />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<AdvancedNutrition tabOnly>
 
 ### Amino acids
 
@@ -283,48 +333,48 @@ In the studied cooked whole green and split red lentils, **methionine plus cyste
 
 The study measured protein digestibility in rats, so its digestibility-adjusted scores are not direct measurements of adult-human dietary adequacy. A varied diet can provide complementary amino-acid profiles without requiring lentils and grains to be eaten in the same meal [1,2].
 
-## Food Context
+</AdvancedNutrition>
 
-### Sourcing
-
-- Whole brown, green and black lentils keep the seed coat. Red and yellow lentils are often split and dehulled, and they cook to a softer texture.
-- Lentil polyphenols sit mainly in the seed coat. Proanthocyanidins were characterised there, mostly as polymers. Dehulled split lentils should not be treated as the same polyphenol food as whole lentils [4].
-
-### Synergies
-
-- Include a vitamin C–rich food in the same meal if raising non-haem iron absorption is the aim [3].
-
-### Preparation
-
-- Cook lentils until soft. Cooking presoaked lentils removed trypsin-inhibitor activity and lowered phytic acid. Tannins and catechins increased, and the size of the change depended on the variety [5].
-- A 9-hour soak cut α-galactosides by 45–100%. Little of that loss was found in the soak water, and cooking afterwards changed those sugars only slightly [6].
-- Split lentils soften without a long soak. Soak whole lentils when the aim is fewer of these oligosaccharides [6]. The lentil processing studies did not measure iron absorption, so a soak is not evidence that more iron will be absorbed [5,6].
-- Sprouting for several days is not the same as an overnight soak. After 6 days of germination, trypsin-inhibitor activity and phytic acid fell, while tannins and catechins rose [5].
-
-### Essential Amino Acid Profile
-
-Lentils contribute plant protein, with lysine relatively abundant compared with grains. The methionine-plus-cysteine score, and the cystine amount in a serving, are set out under Advanced Nutrition [1,2].
-
-## Recipes
-
-<FoodRecipes tag="Lentils" />
-
-<NutritionTable details={frontMatter} />
-
-## Substances
-
-<FoodSubstancesFromTable details={frontMatter} />
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4"]}
+  summaryBenefits={{"BRS2-FM1-PM4::PM4-DIT-3": "Folate contributes to one-carbon metabolism.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron supports cellular energy production."}}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Whole lentils add plant protein and retain the seed coat. Their amino-acid profile complements grains."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Whole lentils retain seed-coat polyphenols. Dehulling changes this contribution."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Nosworthy et al. (2017). [Determination of the protein quality of cooked Canadian pulses](/docs/papers/BRAIN-Diet-References#nosworthy_cooked_pulses_2017). Cooked Canadian whole green and split red lentils, cooked without soaking, then analysed on a dry-matter basis. Table 3 cysteine is from performic-acid oxidation (whole green 0.26 g cysteine and 0.21 g methionine per 100 g dry matter; split red 0.22 g and 0.22 g), not the as-eaten cystine row. On the 1991 FAO pattern, methionine plus cysteine was the lowest ratio: amino-acid score 0.714, true protein digestibility 87.89% and PDCAAS 0.628 for whole green lentils; amino-acid score 0.594, true protein digestibility 90.60% and PDCAAS 0.538 for split red lentils. DIAAS used fecal protein digestibility rather than ileal amino-acid digestibility: 0.58 and 0.50. No cooked pulse in the set reached 0.75. Rat assay, not an adult-human adequacy measurement. Green-lentil PDCAAS was 0.63, against 0.51 cited for an average lentil.
+
+<span id="food-source-2" />
 
 [2] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Lysine is proportionally low in grains, and methionine plus cysteine are proportionally slightly low in legumes. The review treats “complete” and “incomplete” as misleading and finds no requirement to combine complementary proteins in the same meal when intake is varied across the day. Not a lentil digestibility trial.
 
+<span id="food-source-3" />
+
 [3] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human iron-absorption series: phytate inhibits non-haem iron absorption in a dose-dependent way; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a lentil trial.
+
+<span id="food-source-4" />
 
 [4] Dueñas et al. (2003). [Proanthocyanidin Composition in the Seed Coat of Lentils (Lens culinaris L.)](/docs/papers/BRAIN-Diet-References#duenas_lentil_seed_coat_2003). Lentil polyphenols are located essentially in the seed coat. In that coat, proanthocyanidin polymers were 65–75% (mean degree of polymerization 7–9) and oligomers 20–30%. Seed-coat composition, not a feeding trial and not a retail comparison of split versus whole lentils.
 
+<span id="food-source-5" />
+
 [5] Vidal-Valverde et al. (1994). [Effect of processing on some antinutritional factors of lentils](/docs/papers/BRAIN-Diet-References#vidal_valverde_lentils_antinutrients_1994). Soaking lowered phytic acid without changing trypsin-inhibitor activity, and tannins and catechins rose. Cooking presoaked seeds removed trypsin-inhibitor activity and reduced phytic acid further; tannins and catechins increased. Six-day germination greatly reduced trypsin inhibitor and phytic acid. Effects varied by variety. Iron absorption was not measured.
+
+<span id="food-source-6" />
 
 [6] Vidal-Valverde et al. (1992). [Effect of Processing on the Soluble Carbohydrate Content of Lentils](/docs/papers/BRAIN-Diet-References#vidal_valverde_lentils_carbohydrate_1992). A 9-hour soak reduced α-galactosides by 45–100%, and only 1–10% of those losses were recovered in the soak water. Cooking the soaked lentils changed α-galactoside content only slightly.

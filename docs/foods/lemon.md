@@ -2,7 +2,7 @@
 id: lemon
 title: Lemon
 sidebar_label: Lemon
-description: Vitamin C for iron absorption enhancement and pH adjustment
+description: "Citrus fruit with vitamin C, aromatic peel and citrus flavanones."
 tags:
   - Food
   - Lemon
@@ -172,12 +172,15 @@ substance_relationships:
       g pectin amount is established for lemons raw without peel. Juice alone
       is not this peel-and-residue record.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-import {FoodPageLeadSections, FoodKeyNutritionalHighlights, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodPageLeadSections, FoodKeyNutritionalHighlights, FoodNutrition, FoodOverview, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-## Overview
+<FoodOverview hasScience>
 
-Lemon provides vitamin C that enhances non-heme iron absorption and can be used to adjust pH in food preparation (e.g., bean soaking). Lemon also contains citrus flavanones, including eriocitrin (often misspelled in secondary sources) and hesperidin, which are studied for antioxidant and cardiometabolic relevance [1,2]. Meyer lemon peel and the tissues left after juice extraction contain pectin; this page does not give a per-100 g pectin amount for lemons raw without peel [4].
+Lemon brings acidity and aroma to meals. Juice, zest and whole lemon offer different contributions. Most of the fibre stays with the flesh and pith, while the peel supplies aromatic oils and a different mix of flavanones.
+
+</FoodOverview>
 
 <FoodPageLeadSections>
 
@@ -189,37 +192,27 @@ Lemon provides vitamin C that enhances non-heme iron absorption and can be used 
 
 </FoodKeyNutritionalHighlights>
 
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A tablespoon of juice, about 15 ml, can flavour a dressing. The nutrition table describes raw lemon without peel. Its fibre and vitamin C figures apply to that form.
+
+</NutritionalGuidanceAndSafety>
+
 </FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Food Matrix & Functional Properties
-
-#### Common Culinary Forms & Functional Impact
-
-**Lemon juice** is the dominant culinary form. It mainly contributes acidity, vitamin C, and flavour, but in normal culinary use it contributes negligible fibre.
-
-**Lemon zest / peel** is a concentrated source of aromatic oils and peel-associated compounds; small quantities can still add meaningful functional value (flavour intensity and a different bioactive profile than juice alone).
-
-**Whole blended lemon** (less common) retains pith and peel. This meaningfully increases fibre and exposure to peel/pith-associated bioactives compared with juice alone.
-
-**Peel / skin compounds:** Lemon is not “juice only” in many real-world uses. The skin/zest contains volatile compounds such as **limonene** and related citrus oils, and flavonoids that can be more concentrated in peel and pith than in juice. Treating lemon purely as juice can under-represent this peel-associated functional layer.
-
-### Synergies
-
-- Part of food synergy strategy
-
 ### Preparation
 
-- Add to iron-rich plant meals to enhance absorption
-- Use in bean soaking for pH optimization
-- Can be added to tea to reduce iron-binding effects
+Juice the fruit for acidity, grate the zest for aroma, or use flesh and pith when the recipe suits a whole-lemon preparation.
 
-## Recipes
+</section>
 
-Whole blended lemon recipes can be surprisingly palatable and functionally useful; they’re one of the few realistic culinary contexts where pith/peel fibre and peel-associated bioactives are actually retained (worth developing as a site recipe direction).
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Lemon" />
+<FoodRecipes tag="Lemon" withHeading />
 
 ## Substances
 
@@ -233,18 +226,27 @@ Whole blended lemon recipes can be surprisingly palatable and functionally usefu
 
 </FoodNutrition>
 
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[{pattern: 'polyphenol-rich-foods', explanation: 'Lemon brings citrus flavanones to the diet. The mix differs between juice and peel and complements polyphenols from other plant foods.'}]}
+>
+  <p>The recovered pectin observation applies to processed Meyer lemon tissues. A serving amount for raw lemon without peel or strained juice remains unknown <a href="#food-source-4">[4]</a>.</p>
+</BiologicalContributions>
+
 ## References
 
 [1] <span id="food-source-1" />Gimenez-Bastida et al. (2021). [Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin](/docs/papers/BRAIN-Diet-References#gimenez-bastida_eriocitrin_hesperidin_pk_2021). Comparative human pharmacokinetics of citrus flavanones eriocitrin and hesperidin.
 
 <span id="food-source-2" />
 
-[2] [Caristi et al. (2003), Flavonoids detection by HPLC-DAD-MS-MS in lemon juices](/docs/papers/BRAIN-Diet-References#food_composition_9a4748b52289)
+[2] Caristi et al. (2003). [Flavonoid detection in lemon juices](/docs/papers/BRAIN-Diet-References#food_composition_9a4748b52289). Identifies flavonoids in the tested juices.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/167746/nutrients)
+[3] USDA (2018). [FoodData Central 167746, raw lemons without peel](/docs/papers/BRAIN-Diet-References#usda_lemon_raw_167746). Reference for the raw edible portion shown in the table.
+
+<span id="food-source-4" />
 
 [4] Braddock, Crandall & Kesterson (1976). [Pectin content of Meyer lemon](/docs/papers/BRAIN-Diet-References#braddock_meyer_lemon_pectin_1976). Pectin was recovered from Meyer lemon flavedo, albedo, membrane and juice sacs after juice extraction. Yield changed with maturity and is not a per-100 g amount for lemons raw without peel.
 
-[5] <span id="food-source-5" />Xi et al. (2017). [Phenolic composition and laboratory antioxidant activity of lemon peel, pulp, juice and other fruit parts](/docs/papers/BRAIN-Diet-References#xi_lemon_phenolics_2017).
+[5] <span id="food-source-5" />Xi et al. (2017). [Phenolic composition and laboratory antioxidant activity of lemon peel, pulp, juice and other fruit parts](/docs/papers/BRAIN-Diet-References#xi_lemon_phenolics_2017). Compares phenolic composition and laboratory endpoints by fruit part.

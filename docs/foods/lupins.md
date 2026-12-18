@@ -127,74 +127,93 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
+safety_priority: true
 ---
-## Overview
 
-Lupins are legumes providing plant protein and fiber, part of diverse protein sources for vegan BRAIN Diet approaches.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, protein sources include legumes, fermented soy, lupins, Mankai, seeds, whole grains, and functional yeasts.
 
-Lupin beans are protein-dense legumes that provide substantial **arginine**, **lysine**, **folate**, **magnesium**, and **fibre**. Their amino-acid profile is useful in plant-forward dietary patterns where arginine and total protein density are priorities, and where lysine-rich legumes help balance grain-heavy meal patterns.
+export const benefitServing = {grams: 75, preparation: "ready-to-eat cooked lupins, drained"}
 
-Within the BRAIN Diet framework, lupin beans are a practical plant option for amino-acid coverage and mineral support, especially when rotated with soy foods, lentils, and seeds. As with many legumes, sulfur amino acids are relatively lower than lysine, so meal composition still matters for full essential-amino-acid balance.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Lupins are legumes rich in plant protein and fibre. They can be used as ready-to-eat beans or as an ingredient in flour. The main panel describes raw mature seeds.
 
-- High protein and fibre density for a legume ingredient.
-- Strong arginine contribution among realistic plant-food servings.
-- Lysine-rich profile complements grain-heavy meals.
-- Useful folate, magnesium, iron, and zinc support in plant-forward patterns.
-- Raw-seed values are concentration-heavy; cooked or brined servings are lower per 100 g.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Raw and ready-to-eat forms.** Dry-seed nutrient concentrations cannot be transferred to cooked or brined beans.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A small side portion, around 75 g drained, refers to ready-to-eat lupins. Check salt on the brine product label.
+- **Bitter lupins and allergies.** Choose ready-to-eat or commercially debittered food-grade products. Avoid untreated bitter seeds and check labels if you have a lupin allergy [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Use food-grade lupin products from reputable producers; bitter/alkaloid-rich traditional varieties require proper debittering before consumption.
-- Choose minimally processed forms (cooked beans, plain lupin flour) when possible.
-
 ### Synergies
 
-- Pair with whole grains to improve methionine/cysteine balance across meals.
-- Combine with vitamin-C-rich vegetables to support non-heme iron utilization.
+Combine lupins with whole grains for complementary amino-acid profiles.
 
-### Preparation
+</section>
 
-- Dry lupins require soaking and thorough cooking/debittering before use.
-- Brined ready-to-eat lupin beans are convenient but often higher in sodium; rinse when needed.
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-Lupin beans provide a strong plant protein source but are not sulfur-amino-acid complete in isolation.
-
-Lupins provide a strong plant protein source but are not a complete protein.
-
-Notable amino acids:
-
-- Lysine
-
-Limiting amino acids:
-
-- Methionine and cysteine (DIAAS ~65–70)
-
-Protein pairing strategy:
-
-Lupins are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Lupins" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Lupins" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Lupins broaden the range of pulses and plant proteins alongside beans, lentils and grains."
+  },
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Food-grade lupins add another type of pulse to the fibre and food diversity of a plant-rich meal."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-2" />
 
 [2] Legume-rich plant-forward patterns support nutrient density within Mediterranean-style diets. Satija et al. 2017. [Healthful and unhealthful plant-based diets and the risk of coronary heart disease in US adults](/docs/papers/BRAIN-Diet-References#satija_plantforward_2016)
 
+<span id="food-source-3" />
+
 [3] Mariotti & Gardner (2019). [Dietary protein and amino acids in vegetarian diets: a review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
+
+<span id="food-source-4" />
+
+[4] BfR (2025). [Alkaloids and allergies: health risks from lupin seeds in food](/docs/papers/BRAIN-Diet-References#bfr_lupin_alkaloids_2025). Review of quinolizidine alkaloids and allergen risks.

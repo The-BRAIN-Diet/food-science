@@ -93,36 +93,79 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/169236/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Jerusalem artichokes contain **fructans** at 8.99 ± 0.238 g per 100 g fresh weight. That figure is reported separately from fructooligosaccharides and is not a combined fructo-oligosaccharide and galacto-oligosaccharide amount [3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-The fructan figure is the food record. It is not an oligofructose amount, and it is not a butyrate yield from eating the tuber [3].
+
+<FoodOverview hasScience>
+
+Jerusalem artichokes are tubers with a nutty flavour. Their carbohydrate profile includes fructans, measured separately from the shorter fructooligosaccharides in the cited food analysis [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Fermentable carbohydrates.** The measured fructan amount applies to the analysed fresh tuber. It does not describe the defined FOS/GOS mixtures used in intervention studies.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a small cooked side portion, around 50 g. Fructan-rich foods can be uncomfortable for some people, so adjust the portion to tolerance.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Can be consumed raw or cooked
-- Fructans were 8.99 ± 0.238 g per 100 g fresh weight, reported separately from fructooligosaccharides [3]
-- Start with small amounts to avoid digestive discomfort
-- Supports gut microbiome diversity
+Roast the tubers as a side dish or blend them into soup.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Jerusalem Artichokes" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Jerusalem Artichokes" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Adds a fructan-containing tuber alongside other vegetables and pulses."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Jerusalem artichokes are among the richest dietary sources of inulin-type prebiotic fibre. Pouille et al. 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)
 
+<span id="food-source-2" />
+
 [2] Prebiotic fermentable fibre intake modulates gut microbiota and stress-related biomarkers. Schmidt et al. 2015. [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015)
+
+<span id="food-source-3" />
 
 [3] Jovanovic-Malinovska et al. (2014). [Oligosaccharide profile in fruits and vegetables as sources of prebiotics and functional foods](/docs/papers/BRAIN-Diet-References#jovanovic_malinovska_food_oligosaccharides_2014). Jerusalem-artichoke fructans were 8.99 ± 0.238 g per 100 g fresh weight, reported separately from fructooligosaccharides.

@@ -2,9 +2,7 @@
 id: lions-mane-mushroom
 title: Lion's Mane Mushroom
 sidebar_label: Lion's Mane Mushroom
-description: >-
-  Medicinal mushroom with bioactive compounds that may support nerve health and
-  neuroprotective pathways
+description: "Edible mushroom containing fungal polysaccharides."
 tags:
   - Food
   - Lion's Mane Mushroom
@@ -100,46 +98,77 @@ substance_relationships:
     description: Reported in Hericium erinaceus fruiting body.
     source_reference: '#food-source-4'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Lion's Mane mushroom (Hericium erinaceus) is a medicinal mushroom traditionally used in East Asian medicine. It contains bioactive compounds including hericenones and erinacines, which have been studied for their potential effects on nerve growth factor (NGF) pathways and neuroprotective mechanisms.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, while preclinical research suggests potential benefits for nerve health and neuroprotective pathways, clinical evidence for cognitive improvements in humans remains limited and requires further investigation. Lion's Mane is also valued for its culinary properties and contains polysaccharides that may support immune function.
+
+<FoodOverview hasScience>
+
+Lion’s mane is an edible mushroom with a shaggy fruiting body. It contributes fungal polysaccharides and has a different composition from concentrated or mycelial preparations.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Food form matters.** Experimental extracts, fruiting bodies and mycelium are distinct materials. The food panel does not establish a serving amount for particular extract constituents.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 75 g raw-weight portion is a practical example for a cooked side. Use the food panel for the mushroom itself.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Store fresh mushrooms in the refrigerator; dried mushrooms should be stored in a cool, dry place
-
 ### Preparation
 
-- Can be consumed fresh, dried, or as an extract
-- Fresh Lion's Mane has a seafood-like texture and mild flavor, suitable for cooking
-- Extracts may provide more concentrated bioactive compounds
-- Rehydrate dried mushrooms before cooking
+Slice and sauté as an ingredient in vegetable dishes.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Lion's Mane Mushroom" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Lion's Mane Mushroom" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Mushrooms including lion's mane supply beta-glucans and fungal polysaccharides studied for immune and gut effects. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+
+<span id="food-source-2" />
 
 [2] Dietary bioactives from fungi may interact with gut microbiota composition. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
 
 <span id="food-source-3" />
 
-[3] [Unveiling the Chemical Composition and Biofunctionality of Hericium spp. Fungi (2024)](/docs/papers/BRAIN-Diet-References#food_composition_0c4492e0f64c)
+[3] Review (2024). [Unveiling the Chemical Composition and Biofunctionality of Hericium spp. Fungi (2024)](/docs/papers/BRAIN-Diet-References#food_composition_0c4492e0f64c). Context for the tested Hericium materials and constituents.
 
 <span id="food-source-4" />
 
-[4] [Edible mushrooms for improved human health, food security and environmental sustainability: A critical review (2025)](/docs/papers/BRAIN-Diet-References#food_composition_6e9fdf0e9d35)
+[4] Review (2025). [Edible mushrooms for improved human health, food security and environmental sustainability: A critical review (2025)](/docs/papers/BRAIN-Diet-References#food_composition_6e9fdf0e9d35). Broad mushroom composition and food-context evidence.

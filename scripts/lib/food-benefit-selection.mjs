@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import matter from 'gray-matter';
+import ts from 'typescript';
 import {unified} from 'unified';
 import remarkParse from 'remark-parse';
 import remarkMdx from 'remark-mdx';
@@ -27,6 +28,7 @@ const establishedReference = /^(?:Vitamin |Zinc$|Calcium$|Sodium$|Folate$|Ribofl
 const distinctive = /fructan|malvidin|petunidin|egcg|theanine|gingerol|shogaol|allicin|sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
 const provisionRows = {
   'beef-creatine-energy-buffering': {substance: 'Creatine', compositionKey: 'creatine_polak_longissimus_24h'},
+  'lamb-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_qual'},
   'heart-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_harris_1997'},
   'herring-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_hughes_atlantic_flesh'},
   'chicken-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_raw_minced_leg_processes_2025'},
@@ -66,7 +68,40 @@ function property(object, name) {
   return object?.properties?.find(p => !p.computed && (p.key?.name ?? p.key?.value) === name)?.value;
 }
 
-function readPage(raw) {
+function importedStudyIds(root, nodes, localName) {
+  const declaration = nodes.find(node => node.type === 'ImportDeclaration' &&
+    node.specifiers.some(specifier => specifier.type === 'ImportDefaultSpecifier' && specifier.local.name === localName));
+  const moduleName = declaration?.source.value;
+  if (!/^@site\/src\/data\/foodPresentation\/[a-z-]+$/.test(moduleName ?? '')) return undefined;
+  const filename = path.join(root, moduleName.slice('@site/'.length) + '.tsx');
+  if (!fs.existsSync(filename)) return undefined;
+  const source = ts.createSourceFile(filename, fs.readFileSync(filename, 'utf8'), ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX);
+  const declarations = source.statements.filter(ts.isVariableStatement)
+    .flatMap(statement => [...statement.declarationList.declarations]);
+  const initOf = name => declarations.find(item => item.name.getText(source) === name)?.initializer;
+  const exported = source.statements.find(ts.isExportAssignment)?.expression;
+  let array = exported && ts.isIdentifier(exported) ? initOf(exported.text) : exported;
+  if (array && ts.isCallExpression(array) && ts.isPropertyAccessExpression(array.expression) &&
+      array.expression.name.text === 'map' && ts.isIdentifier(array.expression.expression)) {
+    const mapper = array.arguments[0];
+    const body = mapper && ts.isArrowFunction(mapper) && ts.isParenthesizedExpression(mapper.body)
+      ? mapper.body.expression : undefined;
+    if (!body || !ts.isObjectLiteralExpression(body) || mapper.parameters.length !== 1 ||
+        !body.properties.some(prop => ts.isSpreadAssignment(prop) &&
+          prop.expression.getText(source) === mapper.parameters[0].name.getText(source)) ||
+        body.properties.some(prop => prop.name?.getText(source) === 'id')) return undefined;
+    array = initOf(array.expression.expression.text);
+  }
+  if (array && ts.isAsExpression(array)) array = array.expression;
+  if (!array || !ts.isArrayLiteralExpression(array)) return undefined;
+  return array.elements.map(row => {
+    const id = ts.isObjectLiteralExpression(row) && row.properties.find(prop =>
+      ts.isPropertyAssignment(prop) && prop.name.getText(source) === 'id');
+    return id && ts.isStringLiteral(id.initializer) ? id.initializer.text : undefined;
+  });
+}
+
+function readPage(raw, root) {
   const {data, content} = matter(raw);
   const children = parser.parse(content).children;
   const block = children.find(node => node.name === 'BiologicalContributions');
@@ -75,7 +110,10 @@ function readPage(raw) {
   const studiesNode = attr('rows');
   const summariesNode = attr('studySummaries');
   const principals = (selectedNode?.elements ?? []).map(x => x?.value);
-  const studyIds = (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
+  const importedIds = studiesNode?.type === 'Identifier'
+    ? importedStudyIds(root, children.flatMap(n => n.data?.estree?.body ?? []), studiesNode.name)
+    : undefined;
+  const studyIds = importedIds ?? (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
   const summaryIds = (summariesNode?.properties ?? []).map(p => p.key?.value ?? p.key?.name);
   const declared = children.flatMap(n => n.data?.estree?.body ?? [])
     .flatMap(n => n.declaration?.declarations ?? []).find(n => n.id?.name === 'benefitServing')?.init;
@@ -85,7 +123,8 @@ function readPage(raw) {
   return {
     data, principals, studyIds, summaryIds, grams,
     preparation: property(declared, 'preparation')?.value ?? portion,
-    unsupported: [selectedNode, studiesNode].some(x => x && x.type !== 'ArrayExpression')
+    unsupported: (selectedNode && selectedNode.type !== 'ArrayExpression')
+      || (studiesNode && studiesNode.type !== 'ArrayExpression' && !importedIds)
       || (summariesNode && summariesNode.type !== 'ObjectExpression')
       || [...principals, ...studyIds, ...summaryIds].some(x => typeof x !== 'string'),
   };
@@ -134,7 +173,7 @@ export function selectionInventory(root, foodsDir, slugs) {
   const ranked = new Map(approved.targets.flatMap(r => (r.relationship_ids ?? []).map(id =>
     [id, new Map(r.selected.map(food => [food.food_id, food.relative_power]))])));
   return Object.fromEntries(slugs.map(slug => {
-    const page = readPage(fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8'));
+    const page = readPage(fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8'), root);
     const relationships = foodDietaryRelationships(scopes, page.data.id);
     const inputs = new Set(relationships.filter(r => page.principals.includes(r.id)).map(r => inputName(r.input)));
     for (const id of page.summaryIds) if (Object.hasOwn(evidenceCompanion, id)) inputs.add(evidenceCompanion[id]);
@@ -182,7 +221,10 @@ export function selectionInventory(root, foodsDir, slugs) {
       }
     }
 
+    // The owner retained liver iron for its educational role at the reviewed 30 g raw portion.
+    const retainedLiverIron = slug === 'liver' && page.grams === 30 && preparationClass(page.preparation) === 'uncooked';
     const belowPrincipalThreshold = relationships.filter(r => page.principals.includes(r.id) &&
+      !(retainedLiverIron && r.id === 'BRS4-FM1-PM1::PM1-DIT-1') &&
       ['below-five', 'below-fifteen'].includes(candidateReason(r, page, slug, ranked, new Set())));
     return [slug, {page, contributions, belowPrincipalThreshold, unverifiedProvision}];
   }));
@@ -202,7 +244,7 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
   const accepted = JSON.parse(fs.readFileSync(path.join(root, 'review/food-health-benefit-accepted-principals.json'), 'utf8'));
   const completed = fs.readdirSync(foodsDir).filter(file => file.endsWith('.md')).flatMap(file => {
     const {data} = matter(fs.readFileSync(path.join(foodsDir, file), 'utf8'));
-    return data.food_page_layout === 'integrated' && /^[A-I]/i.test(data.title ?? '')
+    return data.food_page_layout === 'integrated' && /^[A-L]/i.test(data.title ?? '')
       ? [file.slice(0, -3)] : [];
   });
   const scope = slug ? [slug] : [...new Set([...completed, ...Object.keys(ledger.foods), ...Object.keys(accepted.foods)])];

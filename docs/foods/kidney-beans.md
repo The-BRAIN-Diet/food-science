@@ -2,7 +2,7 @@
 id: kidney-beans
 title: Kidney Beans
 sidebar_label: Kidney Beans
-description: Polyphenol-rich legume supporting gut health
+description: "Legume providing plant protein, fibre, folate and non-haem iron."
 tags:
   - Food
   - Kidney Beans
@@ -201,51 +201,88 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
+safety_priority: true
 ---
-## Overview
 
-Kidney beans provide plant protein, polyphenols, and prebiotic fiber, supporting gut health and neurotransmitter synthesis. Kidney beans have a DIAAS score of 60-65, indicating they are methionine-limited and should be paired with grains for complete amino acid profile.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, kidney beans are polyphenol-rich and support gut health through prebiotic fiber and polyphenol effects on the microbiome .
+export const benefitServing = {grams: 50, preparation: "kidney beans, weighed dry before cooking", observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "\u00b5g DFE"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Kidney beans are polyphenol-rich and support gut health through prebiotic fiber and polyphenol effects on the microbiome.
+Kidney beans supply plant protein, fibre, folate and non-haem iron. Their firm texture makes them useful in stews and bean salads.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Dry and cooked values differ.** Water absorbed during cooking changes nutrient amounts per 100 g. The reference table describes dry beans.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use around 50 g weighed dry for a cooked serving, or choose ready-to-eat canned kidney beans.
+- **Cooking dried beans.** Soak for 6–12 hours until softened, discard the soaking water, then boil in fresh water at 100 °C for at least 30 minutes. Undercooked beans can cause acute illness [[1]](#food-source-1).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Soak and cook thoroughly to reduce phytates and improve mineral bioavailability; soaking and sprouting reduces phytates in legumes/grains, improving non-heme iron and zinc bioavailability
-- Pair with grains for complete amino acid profile; pair with whole grains or seeds for amino acid complementarity
-- Pair with vitamin C to enhance iron absorption, with studies showing up to a fourfold increase when consumed together
-- Part of grain-legume complementarity strategy; grain-legume complementarity improves essential amino-acid coverage
+Combine beans with grains for complementary amino-acid profiles. Serve with vitamin C–rich vegetables to complement non-haem iron provision.
 
-### Essential Amino Acid Profile
+</section>
 
-Kidney Beans provide a strong plant protein source but are not a complete protein.
+<FoodBenefitSummarySlot />
 
-Notable amino acids:
-
-- Lysine
-
-Limiting amino acids:
-
-- Methionine and cysteine (DIAAS ~65–70)
-
-Protein pairing strategy:
-
-Kidney Beans are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Kidney Beans" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Kidney Beans" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4", "BRS6-FM1-PM3::PM3-DIT-1"]}
+  summaryBenefits={{"BRS2-FM1-PM4::PM4-DIT-3": "Folate supports the transfer of one-carbon units used to make and recycle cellular compounds.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron helps cells release energy from food.", "BRS6-FM1-PM3::PM3-DIT-1": "Magnesium supports normal cellular signalling and enzyme function."}}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Kidney beans contribute plant protein and seed fibre alongside grains and other pulses."
+  },
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Kidney beans add whole-pulse fibre alongside vegetables and whole grains."
+  }
+]}
+/>
 
 ## References
 
+
+
+<span id="food-source-1" />
+
+[1] EFSA (2026). [Lectins in food: undercooked beans pose health risk](/docs/papers/BRAIN-Diet-References#efsa_food_lectins_2026). Guidance on soaking and boiling dried beans.

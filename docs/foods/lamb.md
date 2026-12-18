@@ -145,72 +145,128 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/
     source_reference: '#food-source-7'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Lamb is a nutrient-dense red meat providing highly bioavailable **heme iron**, **zinc**, creatine, and B vitamins. Heme iron from animal foods is absorbed more efficiently than non-heme iron from plant foods, helping support iron status where requirements are higher or intake is marginal [1]. Creatine contributes to ATP buffering and rapid energy availability in excitable tissues, with organ meats and red meats among the richer dietary sources [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, lamb is used strategically for its iron and zinc density rather than as an everyday centrepiece. It fits best when paired with vegetables, legumes, and whole grains to keep the overall pattern plant-forward, while choosing minimally processed cuts and gentler cooking methods to avoid excessive charring and heat-derived compounds [1,3].
+export const benefitServing = {grams: 100, preparation: "ground lamb, weighed raw before cooking", observations: {
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Provides a complete, highly digestible protein source.
-- Rich in bioavailable heme iron, zinc, and vitamin B12 compared with many plant foods.
-- Contributes creatine and related muscle-derived compounds relevant to cellular energy metabolism.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Processed versions (e.g. cured, smoked, deli-style) are associated with less favorable health outcomes.
+Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats it contains creatine, whose amount depends on cut and preparation.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Reference cut.** The main composition figures describe ground lamb weighed raw. They cannot be applied directly to a cooked cut or processed product.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g portion weighed raw provides around 3.4 mg zinc and 2.3 µg vitamin B12 in the reference panel.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Serving suggestions
 
-- Pair lamb with **allium vegetables** such as onions, garlic, or leeks in stews and roasts to add sulfur-containing compounds and polyphenols that complement its mineral-rich profile [4,5].
-- Use **herbs rich in polyphenols** (rosemary, thyme, oregano) in rubs and marinades; these traditional seasonings can help limit lipid oxidation during cooking while adding antioxidant compounds to the meal [6].
-- Combine lamb with **legumes** (lentils, chickpeas) in Mediterranean-style dishes so lamb supplies highly bioavailable iron, zinc, and B12 while legumes contribute fibre and plant polyphenols for cardiometabolic balance [7].
-- Include **acidic ingredients** such as tomatoes, lemon, or yogurt-based marinades to support tenderisation, improve palatability, and shift overall meal composition toward a more plant-forward pattern [8].
+Pair lamb with lentils, vegetables and whole grains for variety and fibre.
 
-### Sourcing
+</section>
 
-- Choose grass-fed when possible for better fatty acid profile
+<FoodBenefitSummarySlot />
 
-### Preparation
-
-- Gentle cooking preserves nutrients and prevents formation of advanced glycation end products (AGEs)
-- Important for creatine and heme iron intake
-- Supports neurotransmitter synthesis through tryptophan and tyrosine content
-
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-## Recipes
-
-<FoodRecipes tag="Lamb" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Lamb" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  studyTopics={{'lamb-creatine-provision': 'Creatine'}}
+  studySummaries={{'lamb-creatine-provision': 'Lamb muscle supplies creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
+  rows={[{
+    id: 'lamb-creatine-provision',
+    brs: '4',
+    heading: 'Mitochondrial function',
+    preview: 'Creatine provision',
+    context: 'Composition evidence and biological role',
+    kind: 'Substance',
+    title: 'Creatine in lamb muscle',
+    target: 'BRS4–FM1–PM3',
+    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
+    contribution: 'Lamb muscle supplies creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
+    status: 'Qualitative provision',
+    evidence: <><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6769838/">Kulczyński et al. (2019)</a>{' · '}<a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a></>,
+    detail: <p>The source documents presence in lamb muscle. It gives no matching amount for the ground-lamb serving, and the biological role does not establish a dietary effect.</p>,
+  }]}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS5-FM1-PM1::PM1-DIT-5"]}
+  summaryBenefits={{"BRS5-FM1-PM1::PM1-DIT-5": "Zinc helps maintain the intestinal barrier. The comparison uses the highest adult reference because zinc needs vary with dietary phytate."}}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Lamb supplies indispensable amino acids alongside fish, eggs and pulse proteins."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Lamb supplies vitamin B12 alongside folate-rich vegetables and pulses. The amount depends on cut and preparation."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Beard et al. (2003). [Iron deficiency and neural functioning](/docs/papers/BRAIN-Diet-References#beard_iron_2003). Heme iron from animal foods is absorbed more efficiently than non-heme iron from plant foods, helping support iron status where requirements are higher or intake is marginal.
+
+<span id="food-source-2" />
 
 [2] Avgerinos et al. (2018). [Creatine supplementation and cognitive performance](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018). Creatine contributes to ATP buffering and rapid energy availability in excitable tissues, with organ meats and red meats among the richer dietary sources.
 
+<span id="food-source-3" />
+
 [3] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-4" />
 
 [4] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Use **herbs rich in polyphenols** (rosemary, thyme, oregano) in rubs and marinades; these traditional seasonings can help limit lipid oxidation during cooking while adding antioxidant compounds to the meal.
 
+<span id="food-source-5" />
+
 [5] Gibson et al. (2006). [Improving the bioavailability of nutrients in plant foods at the household level](/docs/papers/BRAIN-Diet-References#gibson_improving_bioavailability_2006). Combine lamb with **legumes** (lentils, chickpeas) in Mediterranean-style dishes so lamb supplies highly bioavailable iron, zinc, and B12 while legumes contribute fibre and plant polyphenols for cardiometabolic balance.
+
+<span id="food-source-6" />
 
 [6] Toldrá et al. (2010). [Handbook of Meat Processing](/docs/papers/BRAIN-Diet-References#toldra_meat_processing_2010). Include **acidic ingredients** such as tomatoes, lemon, or yogurt-based marinades to support tenderisation, improve palatability, and shift overall meal composition toward a more plant-forward pattern.
 
 <span id="food-source-7" />
 
-[7] [Kulczynski et al. (2019), Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99)
+[7] Kulczyński et al. (2019). [Kulczynski et al. (2019), Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99). Table 7 documents creatine occurrence in lamb without establishing a ground-lamb serving amount.
 
 <span id="food-source-8" />
 
-[8] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174370/nutrients)
+[8] USDA (2018). [FoodData Central 174370, raw ground lamb](/docs/papers/BRAIN-Diet-References#usda_lamb_raw_174370). Preparation basis for the main composition panel.

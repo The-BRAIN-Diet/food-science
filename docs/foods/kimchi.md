@@ -183,4 +183,4 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 <span id="food-source-5" />
 
-[5] USDA FoodData Central. [Cabbage, kimchi, FDC 170392](https://fdc.nal.usda.gov/food-details/170392/nutrients). SR Legacy composition for the edible food, including iron and folate DFE.
+[5] USDA (2018). [Cabbage, kimchi, FDC 170392](/docs/papers/BRAIN-Diet-References#usda_kimchi_170392). SR Legacy composition for the edible food, including iron and folate DFE.

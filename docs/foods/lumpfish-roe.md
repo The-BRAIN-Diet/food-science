@@ -2,9 +2,7 @@
 id: lumpfish-roe
 title: Lumpfish Roe
 sidebar_label: Lumpfish Roe
-description: >-
-  Salted lumpfish caviar — budget-friendly; high salt; lower omega-3 than
-  salmonid roe
+description: "Lumpfish eggs commonly sold as a salted garnish."
 tags:
   - Food
   - Lumpfish Roe
@@ -112,55 +110,77 @@ composition_withdrawn:
   queue: system/specialist-composition-review-queue.md
 nutrition_unavailable: true
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Lumpfish roe is the egg mass of lumpfish (*Cyclopterus lumpus*), most often sold as **salted, dyed “caviar”** for canapés and garnishes. It can contribute **EPA**, **DHA**, and fish-egg nutrients, but retail products are **dominated by added salt** and colourings, and long-chain omega-3 levels per 100 g are typically **below fresh salmon or trout roe**. It fills a **budget / occasional garnish** niche rather than a high-omega-3 strategy on its own.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, lumpfish roe is **not interchangeable** with salmon or trout ikura for nutrient density: treat it as a **small-quantity condiment**, prioritise **label sodium**, and prefer **salmonid roe** when the goal is maximal phospholipid-associated EPA/DHA per gram with lower salt load.
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- **Lowest typical price point** among these three roe pages; widely sold as dyed caviar.
-- **Sodium is the main limitation** — many products are extremely salty per 100 g.
-- **EPA/DHA** are present but usually **modest versus salmon/trout roe** (estimates here; replace with lab data when available).
-- Useful as a **flavour accent**, not a primary omega-3 “dose food”.
-- **Ingredient lists** often include dyes and stabilisers — read labels if you avoid additives.
+Lumpfish roe is commonly sold salted and sometimes coloured. It is usually served as a small garnish. The salt content and omega-3 provision vary by product.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Product-specific amounts.** Existing omega-3 estimates do not establish amounts for a particular retail jar. Use the label for salt and serving information.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A teaspoon, around 5 g, is a practical garnish. Check the label for salt and follow the storage instructions after opening.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Serving suggestions
 
-- Pair with unsalted vegetables and whole foods so the meal’s total sodium stays controlled.
+Use a small spoonful over unsalted vegetables or toast.
 
-### Sourcing
+</section>
 
-- Choose reputable brands with transparent nutrition labels; sodium varies sharply.
-- Dyed vs natural appearance is a product-style choice, not a nutrient guarantee.
+<FoodBenefitSummarySlot />
 
-### Preparation
-
-- Use **small amounts**; rinse is **not** a reliable way to remove embedded salt from finished caviar.
-- Keep chilled; treat like a cured seafood product for food safety.
-
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-## Recipes
-
-<FoodRecipes tag="Lumpfish Roe" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Lumpfish Roe" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Lumpfish roe adds a marine food as a garnish. Its usual portion and product-specific composition differ from a serving of oily fish."
+  }
+]}
+/>
 
 ## References
+
+
+<span id="food-source-1" />
 
 [1] Sodium and formulation for lumpfish caviar are **label-dependent**; BRAIN Diet emphasis remains on **whole-food salmonid roe** when maximizing omega-3 quality per unit sodium. Patrick et al. 2019. [Role of phosphatidylcholine‐DHA in preventing APOE4‐associated Alzheimer's disease](/docs/papers/BRAIN-Diet-References#patrick_role_2019)
 
 <span id="food-source-2" />
 
-[2] [Comparison of Chemical Composition and Safety Issues in Fish Roe Products (2020)](/docs/papers/BRAIN-Diet-References#food_composition_5a40b36508dd)
+[2] Comparative analysis (2020). [Comparison of Chemical Composition and Safety Issues in Fish Roe Products (2020)](/docs/papers/BRAIN-Diet-References#food_composition_5a40b36508dd). Food-composition and safety context for the tested fish roe products.

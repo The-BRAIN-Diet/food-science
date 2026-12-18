@@ -2,7 +2,7 @@
 id: kefir
 title: Kefir
 sidebar_label: Kefir
-description: Fermented milk with diverse probiotics and GABA potential
+description: "Fermented milk drink providing protein and calcium."
 tags:
   - Food
   - Kefir
@@ -75,40 +75,77 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170904/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Kefir is fermented milk providing diverse probiotics, including potential GABA-producing strains, and postbiotic compounds. Fermented Foods: Sauerkraut, kimchi, kefir, miso, kombucha provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling. Kefir: Fermented milk drink, diverse probiotic strains.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, levilactobacillus brevis is active in L. brevis strains isolated from fermented foods, such as kimchi, kefir, and pickles, and can produce GABA.
+
+<FoodOverview hasScience>
+
+Kefir is a fermented milk drink with a tangy flavour. It retains milk nutrients such as calcium and protein, while the mixture of live cultures varies with the product.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Choose the matching product.** The composition panel describes one plain low-fat kefir. Culture content and added ingredients vary by brand.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 150 g glass of the plain reference kefir supplies about 5.7 g protein and 195 mg calcium.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of fermented foods rotation; fermented foods provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling
-- Supports gut microbiome diversity; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-
 ### Sourcing
 
-- Choose products with live active cultures for probiotic benefits
+Check the label for added sugars and live cultures if those matter to you.
 
-### Preparation
+</section>
 
-- Potential GABA production via specific strains; Levilactobacillus brevis strains isolated from fermented foods, such as kimchi, kefir, and pickles can produce GABA
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Kefir" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Kefir" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Kefir adds a fermented dairy drink alongside other fermented foods. Its composition and live cultures are product-specific."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Kefir provides live microbes and fermentation metabolites within diverse fermented-food strategies. Gao et al. 2025. [Fermented Dairy Products as Precision Modulators of Gut Microbiota and Host Health: Mechanistic Insights, Clinical Evidence, and Future Directions](/docs/papers/BRAIN-Diet-References#gao_fermented_2025)
+
+<span id="food-source-2" />
 
 [2] Fermented-food interventions increase microbiome diversity and immune-related outcomes in trials. Wastyk et al. 2021. [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021)
