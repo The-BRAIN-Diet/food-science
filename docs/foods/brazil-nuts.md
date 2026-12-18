@@ -96,7 +96,7 @@ safety_priority: true
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Brazil nuts are seeds of *Bertholletia excelsa* and a concentrated source of selenium. The amount can vary considerably, making serving size and frequency particularly important [[1]](#food-source-1) [[2]](#food-source-2).
 

@@ -256,7 +256,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Dark chocolate contributes cocoa flavanols, including epicatechin. Cocoa percentage gives the proportion of cocoa ingredients; processing also affects how much flavanol remains [[5]](#food-source-5).
 

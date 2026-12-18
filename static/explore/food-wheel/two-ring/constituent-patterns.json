@@ -198,7 +198,7 @@
     "id": "one-carbon-and-phospholipid-support",
     "name": "One-carbon and phospholipid support",
     "substances": "Folate, B12, riboflavin, B6, methionine, betaine, choline and phosphatidylcholine.",
-    "foods": "Egg yolks, soy and marine foods for complementary choline, phospholipid and B12 sources. Leafy greens and legumes for folate, wheat germ and beetroot for betaine. Liver is a documented source with existing intake cautions.",
+    "foods": "Prepared edamame for folate and choline. Boiled soybeans, tofu and tempeh contribute complementary amino acids and B vitamins. Egg yolks and marine foods contribute phospholipids or B12. Leafy greens and legumes also provide folate, and wheat germ and beetroot provide betaine. Liver is a documented source with existing intake cautions.",
     "targetSubstances": [
       "vitamin-b9",
       "vitamin-b12",

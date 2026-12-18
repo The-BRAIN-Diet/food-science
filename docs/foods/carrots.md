@@ -149,7 +149,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carrots can contribute to vitamin A provision.
 

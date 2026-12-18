@@ -30,7 +30,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Kombucha is a tangy drink made by fermenting sweetened tea. Residual sugar, acidity and alcohol can vary with the product and fermentation.
 

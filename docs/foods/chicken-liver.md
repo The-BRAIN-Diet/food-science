@@ -253,7 +253,7 @@ export const benefitServing = {grams: 44, preparation: "chicken liver, weighed r
   "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "µg RAE"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chicken liver packs folate, vitamin B12, choline and preformed vitamin A into a small portion. Its concentrated composition makes it a complement to a varied diet, with portion and frequency worth considering.
 

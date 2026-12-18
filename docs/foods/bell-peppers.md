@@ -127,7 +127,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Red bell peppers provide vitamin C and carotenoids, while yellow and orange varieties have different pigment profiles. Their crisp texture makes raw peppers useful in mixed meals with pulses or other vegetables.
 

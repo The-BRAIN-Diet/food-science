@@ -153,7 +153,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinnamon differ in their composition, including coumarin content.
 

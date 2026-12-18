@@ -93,7 +93,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Buckwheat is a naturally gluten-free pseudograin. Its groats bring plant protein, fibre and minerals such as magnesium to dishes commonly made with cereal grains.
 

@@ -135,7 +135,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Plant drinks made from soy, oats, nuts and other ingredients vary in protein and fortification. Calcium, vitamin D and vitamin B12 depend on what each manufacturer adds [[3]](#food-source-3).
 

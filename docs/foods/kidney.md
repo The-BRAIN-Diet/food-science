@@ -77,7 +77,7 @@ export const benefitServing = {grams: 75, preparation: "beef kidney, weighed raw
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Beef kidney is an organ meat that supplies vitamin B12, selenium and iron. It has a stronger flavour than most muscle cuts and brings a different nutrient profile to the meal.
 

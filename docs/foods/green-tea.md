@@ -274,7 +274,7 @@ export const benefitServing = {grams: 200, preparation: "brewed green tea", obse
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Green tea contains catechins, including EGCG, and the amino acid L-theanine. The amount extracted into a cup depends on the leaves and brewing conditions [[3]](#food-source-3) [[5]](#food-source-5).
 

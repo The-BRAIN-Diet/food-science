@@ -144,7 +144,7 @@ export const benefitServing = {grams: 80, preparation: "raw cabbage", observatio
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooked and fermented cabbage bring different qualities to a meal.
 

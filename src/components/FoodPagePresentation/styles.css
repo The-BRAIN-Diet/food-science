@@ -221,7 +221,7 @@
   --food-benefit-muted: var(--ifm-color-emphasis-700);
 }
 
-.food-benefit-preview > .food-layout-context-panel {
+:is(.food-benefit-preview, .food-benefit-card) > header.food-layout-context-panel {
   margin-bottom: 0;
   border-end-start-radius: 0;
   border-end-end-radius: 0;
@@ -296,8 +296,8 @@
   .food-benefit-preview td:first-child {padding-inline-start: .65rem}
 }
 
-.food-benefit-preview h2 {margin-top: 0; font-size: clamp(1.65rem, 3cqi, 2rem)}
-#food-benefit-summary > .platform-icon {
+.food-benefit-preview :is(h2, #dietary-pattern-contributions) {margin-top: 0; font-size: clamp(1.65rem, 3cqi, 2rem)}
+:is(#food-benefit-summary, #dietary-pattern-contributions) > .platform-icon {
   width: 1em;
   height: 1em;
   vertical-align: -.125em;
@@ -350,4 +350,75 @@
 }
 @media (min-width: 601px) {
   .food-layout-per-serving:empty {display: block}
+}
+
+.food-benefit-pattern-block {
+  --pattern-card-padding: clamp(1.2rem, 3vw, 2rem);
+  margin-block-start: 2.5rem;
+  padding-inline: var(--pattern-card-padding);
+}
+.food-benefit-pattern-block > h3 {display: flex; align-items: center; gap: .45rem; margin-bottom: .65rem}
+.food-benefit-pattern-block > ul {
+  list-style: none;
+  margin: .85rem calc(-1 * var(--pattern-card-padding)) 0;
+  padding: 0;
+}
+:is(.food-benefit-pattern-block > ul, .food-benefit-preview table.food-benefit-underlay) {
+  border-radius: .65rem;
+  background: color-mix(in srgb, black 10%, var(--ifm-background-color));
+}
+[data-theme='dark'] :is(.food-benefit-pattern-block > ul, .food-benefit-preview table.food-benefit-underlay) {
+  background: var(--ifm-background-color);
+}
+.food-benefit-preview table.food-benefit-underlay {
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+}
+.food-benefit-underlay tr:not(:last-child) > *,
+.food-benefit-underlay thead tr > * {box-shadow: inset 0 -1px var(--food-pilot-divider)}
+.food-benefit-pattern-block li {padding: .95rem var(--pattern-card-padding)}
+.food-benefit-pattern-block li + li {border-block-start: 1px solid var(--food-pilot-divider)}
+:is(.food-benefit-card, .food-benefit-pattern-block) {
+  --food-pilot-divider: color-mix(in srgb, black 28%, var(--ifm-background-color));
+  padding-block-end: 2.5rem;
+}
+.food-benefit-pattern-block p {font-size: 1rem; margin: .2rem 0 .35rem}
+
+.food-benefit-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--ifm-font-color-base) 5%, var(--ifm-background-color));
+}
+[data-theme='dark'] .food-benefit-card {
+  background: color-mix(in srgb, var(--ifm-background-color) 94%, white);
+}
+.food-benefit-card > header.food-layout-context-panel {border-block-end: 0; background: transparent}
+.food-benefit-card > table.food-benefit-underlay {
+  margin-block-end: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.food-benefit-card > table :is(th, td) {padding-block: 1rem}
+
+/* Extra spacing between the Brussels sprouts pilot's top-level blocks. */
+.markdown:has(#food-benefit-summary-slot .food-benefit-card)
+  > :is(.food-layout-food-hero, .food-layout-context-panel, .food-layout-practical, section[aria-labelledby="key-nutritional-highlights"]) {
+  margin-block-end: 2.5rem;
+}
+.markdown:has(#food-benefit-summary-slot .food-benefit-card) > .food-layout-page-disclosure {
+  margin-block-end: 2rem;
+}
+.food-benefit-preview:has(> .food-benefit-card) {margin-block: 2.5rem 3.5rem}
+
+[data-theme='light'] :is(.food-benefit-card > table.food-benefit-underlay, .food-benefit-pattern-block > ul) {
+  background: white;
+}
+
+.markdown:has(#food-benefit-summary-slot .food-benefit-card) .food-layout-practical {
+  background: color-mix(in srgb, var(--ifm-font-color-base) 5%, var(--ifm-background-color));
+}
+[data-theme='dark'] .markdown:has(#food-benefit-summary-slot .food-benefit-card) .food-layout-practical {
+  background: color-mix(in srgb, var(--ifm-background-color) 94%, white);
 }

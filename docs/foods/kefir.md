@@ -81,7 +81,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Kefir is a fermented milk drink with a tangy flavour. It retains milk nutrients such as calcium and protein, while the mixture of live cultures varies with the product.
 

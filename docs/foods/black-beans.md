@@ -239,7 +239,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Black beans combine plant protein with fibre and other carbohydrates. Soaking and cooking change their phytate and resistant-starch content, so preparation matters when interpreting the composition [[1]](#food-source-1) [[4]](#food-source-4).
 

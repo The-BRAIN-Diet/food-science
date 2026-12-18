@@ -4,6 +4,7 @@ title: Coconut Oil
 sidebar_label: Coconut Oil
 description: "Culinary oil rich in saturated fatty acids, including lauric and caprylic acids."
 tags:
+  - Caprylic Acid
   - Food
   - Coconut Oil
   - Vegan
@@ -40,6 +41,26 @@ main_image: /img/foods/coconut-oil/coconut-oil_medium.webp
 legacy_list_image: /img/foods/coconut-oil/coconut-oil_thumb.webp
 legacy_main_image: /img/foods/coconut-oil/coconut-oil_medium.webp
 substance_relationships:
+  - substance: Caprylic Acid
+    substance_id: caprylic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA FoodData Central SR Legacy, nutrient 1261 (SFA 8:0); amount in nutrition_per_100g.caprylic_g.
+    evidence_material: "Oil, coconut"
+    source_url: https://fdc.nal.usda.gov/food-details/171412/nutrients
+    chemical_form: Total C8 fatty-acid composition
+    material_limitations: Total C8 does not quantify the non-esterified fraction or intact trioctanoin.
+    food_delivery_notes: The composition table gives total C8 in this reference food. The assay does not specify how much is already free or present as intact trioctanoin.
+  - substance: Octanoate
+    substance_id: octanoate
+    relationship: dietary-precursor
+    input: Total C8 in coconut oil
+    process: Digestion releases esterified C8 fatty acid, represented as octanoate at physiological pH.
+    evidence_status: supported
+    evidence_source: USDA SR Legacy reports total C8 fatty acid in coconut oil.
+    source_url: https://fdc.nal.usda.gov/food-details/171412/nutrients
+    material_limitations: This upstream relationship does not quantify non-esterified octanoate or intact trioctanoin in the food.
   - substance: MCT
     relationship: contains
     recovery_origin: legacy-tag-migration
@@ -61,7 +82,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Coconut oil is a culinary fat rich in saturated fatty acids, including lauric and caprylic acids. The composition panel reports total fatty acids in the oil.
 

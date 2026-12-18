@@ -227,7 +227,7 @@ export const benefitServing = {grams: 100, preparation: "herring, weighed raw be
   "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and DHA alongside protein, vitamin B12 and selenium. Fresh, smoked and pickled herring have different nutritional profiles.
 

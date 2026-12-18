@@ -263,7 +263,7 @@ export const benefitServing = {grams: 17, preparation: "one yolk, weighed raw be
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 The yolk concentrates much of an egg’s choline and supplies carotenoids such as lutein and zeaxanthin [[3]](#food-source-3) [[5]](#food-source-5).
 

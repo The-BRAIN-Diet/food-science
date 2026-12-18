@@ -214,7 +214,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Ripeness changes what a banana provides. Greener fruit retains more resistant starch, while riper fruit is sweeter and softer. Bananas also provide vitamin B6 and potassium. Their enzymes can affect how much of certain polyphenols the body absorbs when bananas are blended with other ingredients [[1]](#food-source-1) [[2]](#food-source-2).
 

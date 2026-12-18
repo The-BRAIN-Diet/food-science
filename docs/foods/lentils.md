@@ -270,7 +270,7 @@ export const benefitServing = {grams: 50, preparation: "lentils, weighed dry bef
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lentils provide plant protein, fibre, folate and non-haem iron. Whole lentils generally keep their shape when cooked. Split, dehulled lentils soften readily in soups and dahls.
 
@@ -348,6 +348,7 @@ The study measured protein digestibility in rats, so its digestibility-adjusted 
   "BRS2-FM1-PM2::PM2-DIT-4": "Zinc helps an enzyme recycle homocysteine into methionine using betaine, a separate route within one-carbon metabolism.",
 }}
   patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Lentils add pulse fibre alongside the different fibres in vegetables, fruit and whole grains. Whole and dehulled lentils differ in their seed-coat constituents."},
   {
     "pattern": "protein-diversity",
     "complementaryWhenCovered": true,

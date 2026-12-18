@@ -376,7 +376,7 @@ export const benefitServing = {grams: 50, preparation: "whole egg, weighed raw b
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the yolk, while a whole-egg serving combines the yolk and white [[5]](#food-source-5).
 

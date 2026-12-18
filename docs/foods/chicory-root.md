@@ -174,7 +174,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chicory root contains fructans, fermentable carbohydrates that gut microbes can use. Fresh root, roasted chicory drinks and isolated inulin are distinct preparations.
 
@@ -215,6 +215,8 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 
 </section>
 
+<FoodBenefitSummarySlot />
+
 <FoodRecipes tag="Chicory Root" withHeading />
 
 ## Substances
@@ -229,6 +231,11 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  patternContributions={[{
+    pattern: 'plant-diversity',
+    explanation: 'Chicory root adds fermentable fructans alongside the different fibres in pulses, whole grains and other vegetables. Gut microbes can use these carbohydrates as a substrate.',
+    qualification: 'The study measured total fructans in fresh root. This figure is separate from the reported FOS values and does not quantify inulin or a serving of brewed chicory.',
+  }]}
 />
 
 ## References

@@ -293,7 +293,7 @@ substance_review_candidates: []
 ---
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 A little beef liver goes a long way. Even a small portion provides plenty of vitamin B12 and vitamin A. Its strong flavour pairs well with sweet, caramelised onions.
 
@@ -426,6 +426,9 @@ Kaneko et al. (2014) measured **219.8 mg of total purines per 100 g** in raw bee
     'BRS3-FM2-PM4::PM4-DIT-3',
     'BRS4-FM1-PM1::PM1-DIT-1',
     'BRS5-FM1-PM1::PM1-DIT-4',
+  ]}
+  patternContributions={[
+    {"pattern": "one-carbon-and-phospholipid-support", "explanation": "A small portion of beef liver brings folate, vitamin B12 and choline together. Folate-rich vegetables and pulses can contribute alongside it across the wider diet.", "qualification": "Liver is a concentrated food for occasional use. See the page’s portion, frequency and pregnancy guidance.", "complementaryWhenCovered": true}
   ]}
 />
 

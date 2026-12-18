@@ -590,7 +590,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 A serving of beef combines protein with vitamin B12, iron and zinc. Beef also contains creatine and CoQ10, whose amounts vary with the cut and tissue. The composition table uses a representative cut [[3]](#food-source-3).
 

@@ -164,7 +164,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This page describes whole sweet cherries. Sour cherry juice and concentrates have a separate evidence base.
 

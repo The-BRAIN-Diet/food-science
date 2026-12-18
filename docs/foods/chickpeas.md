@@ -393,7 +393,7 @@ export const benefitServing = {grams: 50, preparation: "chickpeas, weighed dry b
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chickpeas combine plant protein with fibre and folate. Dried chickpeas take up water during cooking, changing the nutrient concentration per 100 g.
 

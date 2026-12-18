@@ -116,7 +116,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lumpfish roe is commonly sold salted and sometimes coloured. It is usually served as a small garnish. The salt content and omega-3 provision vary by product.
 

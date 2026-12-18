@@ -90,7 +90,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 export const benefitServing = {grams: 5, preparation: "fresh ginger", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Ginger is a pungent rhizome used fresh, dried or infused. Its aroma and warmth make it useful in both savoury dishes and drinks.
 

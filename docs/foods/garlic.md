@@ -178,7 +178,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 export const benefitServing = {grams: 3, preparation: "raw garlic", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Garlic gets its sharp aroma when chopping or crushing brings its sulphur compounds into contact with enzymes. It also contains fructans, a type of fermentable carbohydrate [[2]](#food-source-2) [[5]](#food-source-5).
 

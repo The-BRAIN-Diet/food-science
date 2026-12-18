@@ -489,7 +489,7 @@ export const benefitServing = {grams: 100, preparation: "chicken meat and skin, 
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chicken supplies protein and nutrients including vitamin B6 and selenium. Cut, skin and cooking method affect the composition.
 

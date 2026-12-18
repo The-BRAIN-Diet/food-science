@@ -136,7 +136,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 export const benefitServing = {grams: 75, preparation: "ready-to-eat cooked lupins, drained"}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lupins are legumes rich in plant protein and fibre. They can be used as ready-to-eat beans or as an ingredient in flour. The main panel describes raw mature seeds.
 

@@ -131,7 +131,7 @@ export const benefitServing = {grams: 100, preparation: "beef heart, weighed raw
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Beef heart is an organ meat with a firm, muscular texture. It supplies protein, iron and vitamin B12. The page also records separate evidence on creatine and CoQ10 in defined materials [[1]](#food-source-1) [[2]](#food-source-2).
 

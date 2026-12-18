@@ -53,7 +53,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Fermented chilli sauces bring heat and acidity to a meal. Ingredients and processing vary, and some sauces are pasteurised.
 

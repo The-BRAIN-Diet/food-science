@@ -100,7 +100,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Black tea develops much of its colour and flavour as the leaves oxidise, producing theaflavins while leaving some catechins. How the tea is brewed affects what reaches the cup [[1]](#food-source-1).
 

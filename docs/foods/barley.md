@@ -112,7 +112,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Hulled barley is a whole grain with soluble beta-glucan fibre. It adds a chewy texture to soups and grain dishes, alongside plant protein that complements the amino acids in pulses.
 

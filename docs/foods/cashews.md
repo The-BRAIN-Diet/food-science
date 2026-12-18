@@ -174,7 +174,7 @@ export const benefitServing = {grams: 28, preparation: "plain cashews", observat
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Cashews combine unsaturated fats and plant protein with useful amounts of magnesium, copper and manganese in a small handful.
 
@@ -231,6 +231,7 @@ Cashews contribute plant protein alongside other protein foods.
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[
+  {"pattern": "plant-diversity", "explanation": "Whole cashews add the fibre and food matrix of a tree nut alongside the different plant foods in grains, pulses and vegetables."},
   {
     "pattern": "protein-diversity",
     "explanation": "Cashews add a nut source of plant protein alongside pulses and grains."

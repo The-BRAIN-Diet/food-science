@@ -26,7 +26,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Fermented vegetables, such as sauerkraut and kimchi, vary by ingredients, microbes and processing. The results for one recipe or product cannot describe every fermented vegetable.
 
@@ -69,6 +69,7 @@ Fermented vegetables, such as sauerkraut and kimchi, vary by ingredients, microb
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[
+  {"pattern": "plant-diversity", "explanation": "Fermented vegetables add the plant fibre of the vegetables themselves alongside whole grains, pulses and fresh vegetables. The mix depends on the product."},
   {
     "pattern": "fermented-foods--provisional",
     "explanation": "Adds fermented vegetable variety. Products differ in processing and whether live microorganisms remain."

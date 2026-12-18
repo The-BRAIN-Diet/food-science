@@ -118,7 +118,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPa
 export const benefitServing = {grams: 150, preparation: "plain Greek yoghurt", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Plain Greek yoghurt combines fermented milk with a thick texture and relatively concentrated protein. The reference product provides protein, calcium and vitamin B12. Live cultures depend on the product.
 

@@ -71,7 +71,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Dandelion greens are bitter leaves that can add variety to salads and cooked greens. The raw leaf record contains fibre, carotenoids and vitamin K [[3]](#food-source-3).
 
