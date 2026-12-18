@@ -2,7 +2,7 @@
 id: greek-yogurt
 title: Greek Yogurt
 sidebar_label: Greek Yogurt
-description: Fermented dairy providing probiotics and complete protein
+description: "Thick fermented dairy providing milk protein and calcium. Live cultures vary by product."
 tags:
   - Food
   - Greek Yogurt
@@ -136,7 +136,7 @@ Plain Greek yoghurt combines fermented milk with a thick texture and relatively 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 150 g bowl of plain yoghurt provides around 13.5 g protein and 150 mg calcium using the reference panel. Choose unsweetened yoghurt when you want to control added sugar.
+- **Portions & frequency.** A 150 g bowl of the plain reference yoghurt provides about 13.5 g protein, 150 mg calcium, 1.13 µg vitamin B12 and 0.42 mg riboflavin. Choose unsweetened yoghurt when you want to control added sugar.
 
 </NutritionalGuidanceAndSafety>
 

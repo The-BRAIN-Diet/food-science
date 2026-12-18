@@ -2,7 +2,7 @@
 id: grass-fed-butter
 title: Grass-Fed Butter
 sidebar_label: Grass-Fed Butter
-description: Butyrate, CLA, vitamins A/D/K2, selenium, and C15:0
+description: "Butter made from milk from grass-fed cows, with a product-dependent nutrient profile."
 tags:
   - Food
   - Grass-Fed Butter
@@ -107,7 +107,7 @@ export const benefitServing = {grams: 5, preparation: "grass-fed butter", observ
 
 <FoodOverview hasScience>
 
-Grass-fed butter is a concentrated dairy fat. Feeding practices can influence the fatty-acid and vitamin profile, but measurements from one herd or butter do not establish the composition of another [[1]](#food-source-1) [[2]](#food-source-2).
+Grass-fed butter is a concentrated dairy fat. Feeding practices can influence the fatty-acid and vitamin profile, but measurements from one herd or butter do not establish the composition of another [[2]](#food-source-2).
 
 </FoodOverview>
 
@@ -160,7 +160,7 @@ Add it near the end of cooking to bring out its flavour.
 
 <span id="food-source-1" />
 
-[1] Pasture- versus grain-fed ruminant fats differ in fatty-acid and CLA profile. Daley et al. 2010. [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010)
+[1] Daley et al. (2010). [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010). This review concerns beef. The butter-specific comparison is reference [2].
 
 <span id="food-source-2" />
 

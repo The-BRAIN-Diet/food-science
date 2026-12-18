@@ -4,7 +4,7 @@ fcir_cases:
   - FCIR-006
 title: Ghee
 sidebar_label: Ghee
-description: Heat-stable clarified butter with butyrate and fat-soluble vitamins
+description: "Clarified butter, a concentrated milk fat."
 tags:
   - Food
   - Ghee
@@ -136,7 +136,7 @@ Ghee is clarified butter. Removing most of the water and milk solids leaves a co
 
 <FoodKeyNutritionalHighlights>
 
-- **Milk fat.** The reference panel is almost entirely fat and contains about 62 g saturated fat per 100 g.
+- **Milk fat.** The USDA anhydrous butter oil reference is almost entirely fat and contains about 62 g saturated fat per 100 g [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
 
@@ -181,8 +181,12 @@ Use a little to sauté spices or vegetables.
 
 <span id="food-source-1" />
 
-[1] Grass-fed dairy fats differ in fatty-acid profile from conventional dairy, including CLA content. Daley et al. 2010. [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010)
+[1] Daley et al. (2010). [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010). Comparison of grass-fed and grain-fed beef.
 
 <span id="food-source-2" />
 
-[2] Short-chain fatty acids from saturated fats and fermentation support colonic and metabolic health context. Rose et al. 2018. [Butyrate enhances mitochondrial function during oxidative stress in cell lines from boys with autism](/docs/papers/BRAIN-Diet-References#rose_butyrate_2018)
+[2] Rose et al. (2018). [Butyrate enhances mitochondrial function during oxidative stress in cell lines from boys with autism](/docs/papers/BRAIN-Diet-References#rose_butyrate_2018). Cell-line experiment with isolated butyrate.
+
+<span id="food-source-3" />
+
+[3] USDA (2018). [FoodData Central 173412, anhydrous butter oil](/docs/papers/BRAIN-Diet-References#usda_butter_oil_173412). Reference composition for the ghee panel.

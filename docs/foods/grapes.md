@@ -2,7 +2,7 @@
 id: grapes
 title: Grapes
 sidebar_label: Grapes
-description: Resveratrol source for SIRT1 activation and NAD+ support
+description: "Juicy fruit containing natural sugars and variety-dependent skin pigments."
 tags:
   - Food
   - Grapes
@@ -291,7 +291,7 @@ export const benefitServing = {grams: 80, preparation: "raw grapes", observation
 
 <FoodOverview hasScience>
 
-Grapes provide a juicy source of fruit carbohydrate. Red and purple varieties also supply anthocyanin pigments, while resveratrol is among the grape polyphenols researchers have studied [[2]](#food-source-2).
+Grapes provide a juicy source of fruit carbohydrate. Red varieties can supply anthocyanins in the skins [[2]](#food-source-2).
 
 </FoodOverview>
 
@@ -299,7 +299,7 @@ Grapes provide a juicy source of fruit carbohydrate. Red and purple varieties al
 
 <FoodKeyNutritionalHighlights>
 
-- **Whole fruit and juice.** Whole grapes retain their skins and fruit structure. The polyphenol profile varies with variety and processing [[2]](#food-source-2).
+- **Whole fruit and juice.** Whole grapes retain their skins and fruit structure. The USDA red-grape record identifies compounds derived from cyanidin, delphinidin, malvidin, peonidin and petunidin [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
@@ -354,4 +354,4 @@ Add whole grapes to a fruit salad or eat them with plain yoghurt.
 
 <span id="food-source-2" />
 
-[2] Grape polyphenols such as resveratrol are studied for antioxidant and nutraceutical mechanisms. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+[2] USDA (2018). [USDA Flavonoid Database, Release 3.3](/docs/papers/BRAIN-Diet-References#batchc_usda_flavonoids_2018). The red, raw grape entry (NDB 97074) documents glycoside-derived anthocyanin constituents. The entry does not establish free-aglycone content.

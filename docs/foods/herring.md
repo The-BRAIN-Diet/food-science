@@ -2,7 +2,7 @@
 id: herring
 title: Herring
 sidebar_label: Herring
-description: Oily fish rich in EPA/DHA omega-3s
+description: "Small oily fish providing EPA, DHA, vitamin B12 and selenium."
 tags:
   - Food
   - Herring
@@ -245,7 +245,7 @@ Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and D
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g fillet weighed raw contains approximately 709 mg EPA and 862 mg DHA in the reference record. Check salt on the label when choosing cured or pickled herring.
+- **Portions & frequency.** A 100 g fillet weighed raw provides about 709 mg EPA, 862 mg DHA, 13.7 µg vitamin B12, 36.5 µg selenium and 4.2 µg vitamin D in the reference panel. Check salt on the label when choosing cured or pickled herring.
 
 </NutritionalGuidanceAndSafety>
 
@@ -281,6 +281,23 @@ Bake fresh herring and serve it with vegetables and whole grains.
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'herring-creatine-provision': 'Creatine'}}
+  studySummaries={{'herring-creatine-provision': 'Raw Atlantic herring flesh contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
+  rows={[{
+    id: 'herring-creatine-provision',
+    brs: '4',
+    heading: 'Mitochondrial function',
+    preview: 'Creatine',
+    context: 'Sample-specific composition and biological role',
+    kind: 'Substance',
+    title: 'Creatine in raw Atlantic herring flesh',
+    target: 'BRS4–FM1–PM3',
+    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
+    contribution: 'Raw Atlantic herring flesh contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
+    status: 'Composition evidence · Biological role',
+    evidence: <><a href="https://doi.org/10.1002/jsfa.2740111204">Hughes (1960)</a>{' · '}<a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a></>,
+    detail: <p>Hughes reported a measured range of 350–420 mg per 100 g of fresh British Atlantic herring flesh. The range remains unranked and is not assigned to a serving. The observation does not establish that eating the food changes tissue creatine or clinical outcomes.</p>,
+  }]}
   serving={benefitServing}
   principalRelationshipIds={["BRS1-FM3-PM7::PM7-DIT-1", "BRS3-FM3-PM8::PM8-DIT-1"]}
   summaryBenefits={{"BRS1-FM3-PM7::PM7-DIT-1": "DHA is a structural fat in nerve-cell membranes.", "BRS3-FM3-PM8::PM8-DIT-1": "Cells can use EPA to make signals involved in regulating inflammation."}}

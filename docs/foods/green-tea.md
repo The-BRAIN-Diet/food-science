@@ -2,9 +2,7 @@
 id: green-tea
 title: Green Tea
 sidebar_label: Green Tea
-description: >-
-  Source of EGCG, L-theanine, and polyphenols for cognitive and metabolic
-  support
+description: "Brewed tea containing catechins, including EGCG, and L-theanine."
 tags:
   - Food
   - Green Tea
@@ -284,7 +282,7 @@ Green tea contains catechins, including EGCG, and the amino acid L-theanine. The
 
 <FoodKeyNutritionalHighlights>
 
-- **Brew strength changes provision.** One green-tea study measured 0.371–0.560 mg manganese per 100 ml across its tested brew times. Another reported 0.175–0.667 mg per 100 ml under different conditions [[7]](#food-source-7) [[8]](#food-source-8).
+- **Brew strength changes provision.** Using 2 g leaves per 100 ml of boiling water at addition, one study measured 0.371–0.560 mg manganese per 100 ml across 6–30-minute steeps. Another reported 0.175–0.667 mg per 100 ml under different conditions [[7]](#food-source-7) [[8]](#food-source-8).
 
 </FoodKeyNutritionalHighlights>
 
@@ -335,7 +333,7 @@ Adjust steeping time to taste. Trials combining green tea with other dietary cha
 
 <span id="food-source-1" />
 
-[1] In Green Mediterranean Diet trials, added green-tea polyphenols contributed to greater visceral adiposity reduction than a standard Mediterranean diet alone. Zelicha et al. 2022. [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022)
+[1] The combined Green Mediterranean dietary intervention resulted in greater visceral-fat reduction than the comparison Mediterranean intervention. The design did not isolate the effect of green tea. Zelicha et al. 2022. [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022)
 
 <span id="food-source-2" />
 

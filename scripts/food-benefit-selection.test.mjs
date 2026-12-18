@@ -14,6 +14,8 @@ test('accepted sulforaphane, creatine, epicatechin and zinc retain their scope a
     broccoli: ['study:broccoli-mustard-sulforaphane', 'selected-study'],
     beef: ['study:beef-creatine-energy-buffering', 'selected-study'],
     chicken: ['study:chicken-creatine-provision', 'selected-study'],
+    heart: ['study:heart-creatine-provision', 'selected-study'],
+    herring: ['study:herring-creatine-provision', 'selected-study'],
     cocoa: ['study:cocoa-epicatechin-provision', 'selected-study'],
     'cacao-powder': ['study:cacao-powder-epicatechin-provision', 'selected-study'],
     'cacao-nibs-raw': ['study:cacao-nibs-raw-epicatechin-provision', 'selected-study'],
@@ -37,4 +39,18 @@ test('regenerating a ledger cannot silently demote an accepted principal row', (
     reason: 'Example approved correction', approvalReference: 'reviewed owner decision',
   }}}};
   assert.deepEqual(acceptedPrincipalIssues(food, regeneratedSelection, approved), []);
+});
+
+test('distinctive composition and evidence gaps receive dispositions', () => {
+  const cases = {
+    garlic: [['composition:fructans', 'composition-no-pm']],
+    ginger: [['candidate:gingerols', 'distinctive-evidence-gap']],
+    grapes: [['composition:malvidin', 'composition-quantity-gap'], ['composition:petunidin', 'composition-quantity-gap']],
+    herring: [['composition:creatine', 'same-substance']],
+  };
+  const inventory = selectionInventory(root.pathname, foodsDir, Object.keys(cases));
+  for (const [food, pairs] of Object.entries(cases)) {
+    const actual = new Map(inventory[food].contributions);
+    for (const [id, reason] of pairs) assert.equal(actual.get(id), reason, food + ': ' + id);
+  }
 });

@@ -2,7 +2,7 @@
 id: garlic
 title: Garlic
 sidebar_label: Garlic
-description: Allicin, sulfur compounds, and prebiotic fiber for gut and antioxidant support
+description: "Allium bulb containing sulphur compounds and fructans."
 tags:
   - Food
   - Garlic
@@ -194,7 +194,7 @@ Garlic gets its sharp aroma when chopping or crushing brings its sulphur compoun
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use a clove or two to season a shared dish. At culinary portions, garlic mainly contributes flavour and small amounts of fermentable carbohydrate.
+- **Portions & frequency.** Use a clove or two to season a shared dish. One 3 g clove would provide roughly 0.23 g of total fructans at the concentration measured in the cited fresh garlic sample [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 

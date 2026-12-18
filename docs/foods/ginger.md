@@ -2,7 +2,7 @@
 id: ginger
 title: Ginger
 sidebar_label: Ginger
-description: Gut-brain axis support and anti-inflammatory; prokinetic for SIBO
+description: "Aromatic rhizome used fresh or dried as a spice."
 tags:
   - Food
   - Ginger
@@ -80,6 +80,8 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+substance_review_candidates:
+  - Gingerols
 food_page_layout: integrated
 ---
 
@@ -98,7 +100,7 @@ Ginger is a pungent rhizome used fresh, dried or infused. Its aroma and warmth m
 
 <FoodKeyNutritionalHighlights>
 
-- **Gingerols and related compounds.** Ginger contains plant bioactives studied in broader research on culinary spices [[1]](#food-source-1). The cited evidence does not establish a treatment effect from cooking with ginger.
+- **Gingerols and related compounds.** Ginger contains plant bioactives studied in broader research on culinary spices [[1]](#food-source-1). A form-specific gingerol measurement remains undocumented in the page’s composition records. The cited review does not establish a therapeutic effect from culinary use.
 
 </FoodKeyNutritionalHighlights>
 

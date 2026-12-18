@@ -2,7 +2,7 @@
 id: heart
 title: Heart
 sidebar_label: Heart
-description: Highest CoQ10 source among organ meats
+description: "Beef heart provides iron, vitamin B12 and protein."
 tags:
   - Food
   - Heart
@@ -141,7 +141,7 @@ Beef heart is an organ meat with a firm, muscular texture. It supplies protein, 
 
 <FoodKeyNutritionalHighlights>
 
-- **Composition depends on the sample.** Harris et al. measured creatine in uncooked ox heart. The observation remains available in the composition table while analytical comparability is under review.
+- **Composition depends on the sample.** Heart also contains creatine. The Harris observation applies to uncooked ox heart and remains outside the published rankings pending analytical comparability review.
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
 
@@ -149,7 +149,7 @@ Beef heart is an organ meat with a firm, muscular texture. It supplies protein, 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g portion weighed raw provides around 4.3 mg iron on the beef-heart panel. Cook before serving and pair with vegetables or pulses to add fibre.
+- **Portions & frequency.** A 100 g portion weighed raw provides about 4.3 mg iron, 8.55 µg vitamin B12 and 0.91 mg riboflavin on the beef-heart panel. Cook before serving and pair with vegetables or pulses to add fibre.
 
 </NutritionalGuidanceAndSafety>
 
@@ -181,6 +181,23 @@ Trim tough connective tissue before cooking.
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'heart-creatine-provision': 'Creatine'}}
+  studySummaries={{'heart-creatine-provision': 'Uncooked ox heart contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
+  rows={[{
+    id: 'heart-creatine-provision',
+    brs: '4',
+    heading: 'Mitochondrial function',
+    preview: 'Creatine',
+    context: 'Sample-specific composition and biological role',
+    kind: 'Substance',
+    title: 'Creatine in uncooked ox heart',
+    target: 'BRS4–FM1–PM3',
+    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
+    contribution: 'Uncooked ox heart contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
+    status: 'Composition evidence · Biological role',
+    evidence: <><a href="https://pubmed.ncbi.nlm.nih.gov/9160426/">Harris et al. (1997)</a>{' · '}<a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a></>,
+    detail: <p>Harris et al. reported 22.5 mmol/kg, approximately 295 mg per 100 g. The published ranking hold remains in place. The observation does not establish that eating the food changes tissue creatine or clinical outcomes.</p>,
+  }]}
   serving={benefitServing}
   principalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-1"]}
   summaryBenefits={{"BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria release energy from food."}}
@@ -188,6 +205,10 @@ Trim tough connective tissue before cooking.
   {
     "pattern": "protein-diversity",
     "explanation": "Heart adds another animal protein option within a varied diet that also includes plant protein sources."
+  },
+  {
+    "pattern": "mitochondrial-nutrient-complementarity",
+    "explanation": "Heart provides iron and riboflavin for cellular energy metabolism alongside complementary nutrients from other foods."
   }
 ]}
 />

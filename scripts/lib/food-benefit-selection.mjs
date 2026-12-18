@@ -24,9 +24,11 @@ const referenceKeys = {
   Phosphorus: 'phosphorus_mg', Zinc: 'zinc_mg',
 };
 const establishedReference = /^(?:Vitamin |Zinc$|Calcium$|Sodium$|Folate$|Riboflavin$|Thiamine$|Niacin$|Pantothenic acid$|Protein$|Indispensable amino-acid supply$)/i;
-const distinctive = /egcg|theanine|gingerol|shogaol|allicin|sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
+const distinctive = /fructan|malvidin|petunidin|egcg|theanine|gingerol|shogaol|allicin|sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
 const provisionRows = {
   'beef-creatine-energy-buffering': {substance: 'Creatine', compositionKey: 'creatine_polak_longissimus_24h'},
+  'heart-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_harris_1997'},
+  'herring-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_hughes_atlantic_flesh'},
   'chicken-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_raw_minced_leg_processes_2025'},
 };
 const evidenceCompanion = {
@@ -55,6 +57,7 @@ export const dispositionReasons = {
   'ranked-bioactive-review': ['Advanced', 'The approved ranking includes the food. Review the dose, specific evidence and relevance before promoting a food-level claim.'],
   'specific-bioactive-evidence': ['Advanced', 'Distinctive bioactive to review. Verify form, serving or studied preparation and endpoint before promotion.'],
   'composition-no-pm': ['Composition only', 'Canonical food composition documents the substance. This page has no verified food–PM relationship or assessed food finding for it.'],
+  'distinctive-evidence-gap': ['Composition only', 'A distinctive constituent is flagged for review. Its food-specific evidence record is incomplete.'],
   'composition-quantity-gap': ['Composition only', 'Canonical records identify a constituent or precursor. A comparable food quantity is missing or still under review, and no scoped food outcome is established.'],
   'other-evidence': ['Advanced', 'Keep the substance relationship accessible. Current evidence does not establish a distinctive contribution at the stated serving.'],
 };
@@ -161,12 +164,22 @@ export function selectionInventory(root, foodsDir, slugs) {
       const label = entry.substance_id ?? entry.substance ?? entry.label;
       const key = normalise(label);
       if (!key || !distinctive.test(label) || mapped.has(key)) continue;
-      const quantified = typeof entry.value === 'number' && entry.evidence_status === 'supported'
+      const hasRange = Array.isArray(entry.range) && entry.range.length === 2
+        && entry.range.every(Number.isFinite) && entry.range[0] <= entry.range[1];
+      const quantified = (Number.isFinite(entry.value) || hasRange) && entry.evidence_status === 'supported'
         && !entry.quantity_citation_pending && !entry.pending;
       composition.set(key, quantified || composition.get(key) === true);
     }
     for (const [key, quantified] of composition) {
       contributions.push([`composition:${key}`, inputs.has('Creatine') && key === 'creatine' ? 'same-substance' : quantified ? 'composition-no-pm' : 'composition-quantity-gap']);
+    }
+
+    for (const label of page.data.substance_review_candidates ?? []) {
+      if (typeof label !== 'string' || !distinctive.test(label)) continue;
+      const key = normalise(label);
+      if (!composition.has(key) && !mapped.has(key)) {
+        contributions.push([`candidate:${key}`, 'distinctive-evidence-gap']);
+      }
     }
 
     const belowPrincipalThreshold = relationships.filter(r => page.principals.includes(r.id) &&
