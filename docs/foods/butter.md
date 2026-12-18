@@ -160,7 +160,7 @@ Butter is a concentrated dairy fat used in small quantities for flavour and text
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use a small amount for flavour, taking account of the other sources of saturated fat in the meal.
+- **Portions & frequency.** A 10 g portion of unsalted butter provides about 5 g of saturated fat and 68 µg of vitamin A [[3]](#food-source-3). Use a little for flavour and consider how often you use it alongside other sources of saturated fat. Olive oil is an option for everyday cooking when you want more unsaturated fat.
 
 </NutritionalGuidanceAndSafety>
 
@@ -198,7 +198,6 @@ Butter is a concentrated dairy fat used in small quantities for flavour and text
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS5-FM1-PM1::PM1-DIT-4"]}
 />
 
 ## References
