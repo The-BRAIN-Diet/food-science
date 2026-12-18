@@ -17,7 +17,11 @@ function inventory(root) {
     return fs.readdirSync(dir, {withFileTypes: true}).flatMap(entry => {
       const file = path.join(dir, entry.name);
       if (entry.isDirectory()) return walk(file);
-      if (!entry.isFile()) throw new Error('Unsupported website artifact entry: ' + file);
+      if (!entry.isFile()) {
+        const error = new Error('Unsupported website artifact entry: ' + file);
+        error.code = 'BRAIN_WEBSITE_ENTRY';
+        throw error;
+      }
       return [[path.relative(root, file), hash(fs.readFileSync(file))]];
     });
   }
@@ -53,10 +57,12 @@ if ((args.length !== 0 && !customOutput) ||
   let contentHash;
   try {
     const saved = JSON.parse(fs.readFileSync(manifest, 'utf8'));
-    contentHash = saved.content;
-    hit = saved.key === key && contentHash === hash(JSON.stringify(inventory(artifact)));
+    contentHash = saved?.content;
+    hit = saved?.key === key && typeof contentHash === 'string' &&
+      contentHash === hash(JSON.stringify(inventory(artifact)));
   } catch (error) {
-    if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) throw error;
+    if (!['ENOENT', 'ENOTDIR', 'EISDIR', 'BRAIN_WEBSITE_ENTRY'].includes(error.code) &&
+        !(error instanceof SyntaxError)) throw error;
   }
 
   if (hit && output !== cache && !output.startsWith(cache + path.sep)) {
@@ -83,7 +89,7 @@ if ((args.length !== 0 && !customOutput) ||
     try {
       fs.cpSync(output, temp, {recursive: true});
       const content = hash(JSON.stringify(inventory(temp)));
-      fs.rmSync(manifest, {force: true});
+      fs.rmSync(manifest, {force: true, recursive: true});
       fs.rmSync(artifact, {recursive: true, force: true});
       fs.renameSync(temp, artifact);
       fs.writeFileSync(manifest, JSON.stringify({key, content}));

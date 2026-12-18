@@ -70,7 +70,7 @@ function readArtifact(file, expected) {
     if (headerEnd < 0) return null;
     const manifest = JSON.parse(blob.subarray(0, headerEnd).toString('utf8'));
     const bytes = blob.subarray(headerEnd + 1);
-    if (manifest.version !== format || manifest.dependencies !== expected ||
+    if (manifest?.version !== format || manifest.dependencies !== expected ||
         manifest.content !== sha256(bytes)) return null;
     return deserialize(bytes);
   } catch (error) {

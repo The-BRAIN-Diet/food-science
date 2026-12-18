@@ -36,7 +36,7 @@ export function projectRecipePresentation(root, docs, foods) {
     if (error.code !== 'ENOENT' && !(error instanceof SyntaxError)) throw error;
   }
   if (previous?.version === version && previous.dependencies === dependencies &&
-      previous.content === hash(JSON.stringify(previous.recipes))) {
+      previous.recipes && previous.content === hash(JSON.stringify(previous.recipes))) {
     console.log('[presentation artifact] recipes reused');
     return previous.recipes;
   }

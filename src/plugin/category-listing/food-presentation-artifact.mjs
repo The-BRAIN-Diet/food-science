@@ -70,7 +70,7 @@ export function projectFoodPresentation(root, docs) {
   const file = path.join(dir, 'foods.json');
   try {
     const saved = JSON.parse(fs.readFileSync(file, 'utf8'));
-    if (saved.dependencies === dependencies && saved.content === hash(JSON.stringify(saved.rows))) {
+    if (saved?.dependencies === dependencies && saved.rows && saved.content === hash(JSON.stringify(saved.rows))) {
       console.log('[presentation artifact] food servings reused');
       return saved.rows;
     }

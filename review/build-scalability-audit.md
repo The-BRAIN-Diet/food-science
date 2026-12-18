@@ -70,3 +70,37 @@ The minified build at `0f82c33d4dbc3030f4f7cb366111123a0d4f9108` passed in 203.0
 The local sitemap contains the same 978 URLs and the distribution has the same 1,177 HTML routes as the preceding local build. Salmon's Advanced evidence target, Blueberries' summary, Beef Liver Pâté nutrition and the BRS1 PM3 food disclosures passed hydrated checks with their canonical URLs intact. The same 30 anchor warnings remain. The Netlify candidate uses minification and the same 6 GiB heap. No production deployment has been retried.
 
 The remaining dependency work includes separating timestamp and whole-file provenance diagnostics from deterministic scientific artifact identity, producing a separately invalidated presentation artifact for serving and Health Benefits selections, and verifying exact clean versus reused builds. Until then, the prototype cache stays opt-in and release builds retain the established validation path.
+
+## Production artifact contract for PR #279
+
+| Layer | Canonical dependencies | Reuse and invalidation |
+| --- | --- | --- |
+| Scientific | Structured food composition, substance and PM records, scientific body anchors, ontology and admission registries, historical dietary-input baseline and identity reconciliations, ranking policy and approvals, generation code and runtime version | Reuses the verified food–input scope joins and ranked candidate selection when dependency and content hashes match. Checks current SEC, dietary-input and ranked publication rules on every prebuild. Whole-file provenance diagnostics are refreshed independently of the semantic ranking snapshot. |
+| Presentation | Scientific composition and mappings used by a view, food serving and selection metadata, the canonical pattern registry, recipe ingredients and quantities, calculation logic and reference values | Reuses independent food-serving and recipe-nutrition artifacts. A food serving edit invalidates the food artifact. A recipe quantity edit invalidates the recipe artifact. Calculated expressions that cannot be read statically use the existing render-time projection. |
+| Website | Validated generated inputs, Docusaurus and environment configuration, content, shared components, navigation, search and static assets | A matching output manifest reuses the full minified distribution after file-by-file checksum verification. A change to website inputs recompiles the website. |
+
+The local Netlify plugin restores `.brain-build-cache` before the build and saves it after a successful build through the build-plugin cache API. Each layer checks its own keys and checksums after restoration. Missing files, invalid JSON and checksum mismatches fall back to regeneration. A clean checkout is sufficient to produce every artifact. Treat the cache as disposable. Debug or nonstandard website builds can bypass the full-site cache with `BRAIN_DISABLE_WEBSITE_CACHE=1`.
+
+PR #279 includes the exact compiler changes from PR #278 so the incremental candidate can be tested at the verified 6 GiB heap before #278 is merged. PR #278 itself remains frozen. The incremental implementation adds no scientific admission or ranking changes.
+
+**Current granularity.** PM and substance document bodies are fingerprinted conservatively to protect registered scientific anchors. Some prose-only edits in those documents can therefore invalidate scientific joins. Food-introduction prose is excluded. Production validators, small rollups and provenance exports still run on cache hits, and a website miss still builds the full site. The cache keeps the latest artifact per scope, so alternating branches can trigger safe regeneration. The same full-site page and client bundle inputs remain in use.
+### Local production-equivalent benchmark
+
+The 6 GiB Node heap and minification settings matched PR #278. RSS is the maximum reported by the host timing command, in decimal GB. Each run executed the scientific validation chain, including the 67-PM dietary-input check, 188 SEC snapshots and equivalence of 995 approved ranked relationships. The temporary source edits were restored and are absent from the PR.
+
+| Case | Scientific calculations | Presentation regenerated | Website | Time | Max RSS |
+| --- | --- | --- | --- | ---: | ---: |
+| Clean cache | All | Food and recipe | Rebuilt | 215.62 s | 5.49 GB |
+| Unchanged | Reused | Reused with full website | Restored | 12.89 s | 0.32 GB |
+| Almonds introduction | Reused | Reused | Rebuilt | 213.59 s | 5.46 GB |
+| Almonds serving 28 → 29 g | Reused | Food | Rebuilt | 211.66 s | 5.63 GB |
+| Pâté calculation weight 300 → 301 g | Reused | Recipe (see below) | Rebuilt | 211.29 s | 5.48 GB |
+| Cucumber energy 15 → 16 kcal per 100 g | All | Recipe | Rebuilt | 210.56 s | 5.50 GB |
+
+The unchanged warm distribution matched the cold distribution by SHA-256 over every output path and file byte. The food and recipe presentation artifacts also matched byte for byte. The introduction retained both presentation checksums. The serving edit changed Almonds' calculated magnesium from 75.6 to 78.3 mg and retained the recipe artifact. The Pâté test changed calculated protein from 10.8695 to 10.9034 g per portion. That timed run also restored the food-serving artifact after the preceding 29 g synthetic scenario. A separate run against the original food-cache artifact confirmed that the recipe-only change reuses it exactly. The composition edit invalidated scientific selection and recipe calculations while leaving the approved rank selection and food-serving projection intact.
+
+Comparison with the heap candidate retained the same 1,177 HTML routes, 978 sitemap URLs, ranked selections and holds. All seven scientific scope outputs matched except for the deliberately normalised source revision field. Hydrated samples checked Salmon's Advanced evidence target, the Blueberries summary, Beef Liver Pâté nutrition and the BRS1 PM3 food-source disclosure. Minification passed and the same 30 historical anchor warnings remain.
+
+Targeted local tests covered invalidation by the two governance files and moved scientific body anchors, recovery from missing or damaged artifacts, ranked viewer equivalence and fail-closed production baseline checks. The optional SEC integration test still fails to import the existing pmStudyReferences module, and the optional recipe suite still has four failing assertions on both this PR and the unchanged #278 input. The production SEC and ranked publication gates pass.
+
+The website cache occupied about 306 MiB locally. A miss still requires full webpack compilation, which dominates the edited build timings. Netlify cache reuse between two remote builds is outside this single-preview acceptance run.

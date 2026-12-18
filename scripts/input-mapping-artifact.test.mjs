@@ -35,15 +35,17 @@ test('an editorial edit reuses a complete scientific projection but composition 
         const [artifact] = fs.readdirSync(cache);
         fs.appendFileSync(path.join(cache, artifact), 'corrupt');
         assert.equal(build().count, 3);
-        fs.writeFileSync(path.join(dir, 'system/dietary-input-historical-baseline.json'), '{}');
+        fs.writeFileSync(path.join(cache, artifact), 'null\n');
         assert.equal(build().count, 4);
-        fs.writeFileSync(path.join(dir, 'system/dietary-input-identity-reconciliations.json'), '{}');
+        fs.writeFileSync(path.join(dir, 'system/dietary-input-historical-baseline.json'), '{}');
         assert.equal(build().count, 5);
+        fs.writeFileSync(path.join(dir, 'system/dietary-input-identity-reconciliations.json'), '{}');
+        assert.equal(build().count, 6);
         const form = path.join(dir, 'docs/substances/example.md');
         fs.writeFileSync(form, '## Free form {#free-form}');
-        assert.equal(build().count, 6);
-        fs.writeFileSync(form, '## Bound form {#bound-form}');
         assert.equal(build().count, 7);
+        fs.writeFileSync(form, '## Bound form {#bound-form}');
+        assert.equal(build().count, 8);
     } finally {
         fs.rmSync(dir, {recursive: true, force: true});
     }
