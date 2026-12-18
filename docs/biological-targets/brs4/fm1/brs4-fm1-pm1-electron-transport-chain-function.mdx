@@ -118,6 +118,47 @@ dietary_input_assessments:
     provenance:
       - docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx
       - docs/papers/BRAIN-Diet-References#curtabbi_complex_i_fmn_2022
+  - atom_id: PM1-DIT-6
+    status: admitted
+    type: A
+    classification: direct
+    operation: Sustain efficient electron transport so mitochondria generate ATP without excessive electron leakage.
+    canonical_substance_id: phosphorus
+    functional_dependency:
+      status: established
+      statement: >-
+        ATP synthase uses inorganic phosphate (Pi) and ADP to form ATP. Pi is a direct substrate at ATP
+        synthase, the terminal ATP-producing step of oxidative phosphorylation.
+      sources:
+        - docs/papers/BRAIN-Diet-References#vercellino_respiratory_chain_2022
+    dietary_supply:
+      status: established
+      statement: >-
+        Absorbed dietary phosphate contributes to the regulated phosphate pool that supplies cells.
+        Gut absorption, kidney handling and exchange with bone influence the pool. The capacity claim
+        applies to absorbable phosphate provision. Total phosphorus in a food is reported on an elemental
+        basis and does not specify how much inorganic phosphate enters mitochondria.
+      sources:
+        - docs/papers/BRAIN-Diet-References#rroji_phosphate_2022
+        - docs/substances/nutrients/micronutrients/minerals/macro/phosphorus.md
+    assessment_limitations: >-
+      Scoped to normal ATP-synthesis capacity. This establishes neither a PM-specific dietary dose nor
+      increased mitochondrial or brain ATP production from additional phosphorus when status is adequate.
+      The dietary input does not imply a separate effect on electron leak or phosphocreatine buffering.
+    food_target_research:
+      completed: true
+      sources_examined:
+        - registry/substances.json
+        - docs/substances/nutrients/micronutrients/minerals/macro/phosphorus.md
+        - docs/foods/beef.md
+        - docs/foods/chickpeas.md
+        - docs/papers/BRAIN-Diet-References#rroji_phosphate_2022
+      sufficient_coverage_rationale: >-
+        Existing records establish dietary occurrence across animal and plant foods and the literature
+        describes absorption into the regulated phosphate pool. Food observations quantify total elemental
+        phosphorus. They do not quantify the absorbed fraction, mitochondrial delivery or ATP response.
+        The canonical food-target join reuses verified plant and animal phosphorus records for dietary provision.
+        Records with provisional status remain separate, and the joined foods are unranked.
 references:
   - >-
     [Vercellino and Sazanov (2022) — Assembly and function of the mitochondrial respiratory
@@ -141,6 +182,9 @@ references:
     [Öğütlü et al. (2022) — Mitochondrial Dysfunction in Attention Deficit Hyperactivity
     Disorder](/docs/papers/BRAIN-Diet-References#ogutlu_mitochondrial_2023)
   - "[8] [Zhu et al. (2016) — Structure of mammalian respiratory complex I.](/docs/papers/BRAIN-Diet-References#pm_source_10_1038_nature19095)"
+  - >-
+    [Rroji et al. (2022) — Phosphate homeostasis and neurological disorders in chronic kidney
+    disease](/docs/papers/BRAIN-Diet-References#rroji_phosphate_2022)
 hide_title: true
 pm_kc_relationships:
   - relationship_id: PM1-KC2-SUPPLY
@@ -392,6 +436,27 @@ dietary_input_traceability:
       cardiac protein/activity effects are not a human optimisation dose, a universal tissue response or proof
       that extra copper improves electron transport when status is adequate.
     substance_id: copper
+  - atom_id: PM1-DIT-6
+    dietary_input: true
+    dietary_input_note: >-
+      Type A capacity through dietary provision of absorbable phosphate. Direct refers to the role of
+      inorganic phosphate at ATP synthase, not to the total phosphorus concentration reported in foods.
+    input: Phosphorus
+    input_type: substrate provision
+    biological_role: >-
+      Inorganic phosphate combines with ADP at ATP synthase to form ATP. Absorbed phosphate from the diet
+      contributes to the regulated phosphate supply used by cells.
+    evidence_source:
+      finding_ids:
+        - PM1-F1
+      citation_keys:
+        - vercellino_respiratory_chain_2022
+        - rroji_phosphate_2022
+    evidence_limitation: >-
+      This establishes the substrate requirement and the dietary supply route. Food phosphorus values do
+      not measure mitochondrial phosphate delivery. The sources do not show increased ATP production
+      or cognitive benefit from extra dietary phosphorus when status is adequate.
+    substance_id: phosphorus
 dietary_lever_atoms:
   - atom_id: PM1-DIT-1
     requirement_classification: direct
@@ -453,6 +518,17 @@ dietary_lever_atoms:
     requirement_classification: direct
     relationship_mode: capacity-requirement
     dietary_addressability: direct
+  - atom_id: PM1-DIT-6
+    requirement_classification: direct
+    relationship_mode: capacity-requirement
+    relationship_layer: dietary-requirement
+    dietary_addressability: direct
+    claim_ceiling: biological-dependency
+    permitted_wording: >-
+      Dietary phosphorus helps maintain the phosphate supply that ATP synthase uses to make ATP.
+    evidence_limitation: >-
+      Total phosphorus in food does not quantify the absorbable form, mitochondrial delivery or an
+      increase in ATP production.
 dietary_lever_presentations:
   - atom_id: PM1-DIT-1
     label: Iron
@@ -478,6 +554,11 @@ dietary_lever_presentations:
     label: Copper
     presentation_section: 3.1.1
     reader_description: Complex IV uses two copper centres as it passes electrons to oxygen.
+    description_finding_id: PM1-F1
+  - atom_id: PM1-DIT-6
+    label: Phosphorus (dietary provision of inorganic phosphate)
+    presentation_section: 3.1.1
+    reader_description: Dietary phosphorus helps maintain the supply of inorganic phosphate that ATP synthase uses to make ATP.
     description_finding_id: PM1-F1
 scientific_findings_intro: >-
   Electron transport is the transfer of electrons from NADH and succinate to oxygen, coupled to ATP synthesis.
@@ -778,6 +859,7 @@ Sustain efficient electron transport so mitochondria generate ATP without excess
 - Vitamin B2 (riboflavin)
 
 - Copper
+- Phosphorus (dietary provision of inorganic phosphate)
 
 </div>
 </div>
@@ -1023,4 +1105,5 @@ Each Phenome relationship has <strong>two independent ratings</strong>. They are
 - <span id="pm-ref-6">[6]</span> [Tardy et al. (2020) — A Narrative Review of the Biochemical and Clinical Evidence](/docs/papers/BRAIN-Diet-References#tardy_vitamins_2020)
 - <span id="pm-ref-7">[7]</span> [Öğütlü et al. (2022) — Mitochondrial Dysfunction in Attention Deficit Hyperactivity Disorder](/docs/papers/BRAIN-Diet-References#ogutlu_mitochondrial_2023)
 - <span id="pm-ref-8">[8]</span> [Zhu et al. (2016) — Structure of mammalian respiratory complex I.](/docs/papers/BRAIN-Diet-References#pm_source_10_1038_nature19095)
+- <span id="pm-ref-9">[9]</span> [Rroji et al. (2022) — Phosphate homeostasis and neurological disorders in chronic kidney disease](/docs/papers/BRAIN-Diet-References#rroji_phosphate_2022)
 

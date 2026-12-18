@@ -47,6 +47,14 @@
     "flags": []
   },
   {
+    "relationship_id": "BRS4-FM1-PM1::PM1-DIT-6",
+    "source_record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx#dietary_input_traceability/PM1-DIT-6",
+    "input": "Phosphorus",
+    "dietary_input": true,
+    "note": "Type A capacity through dietary provision of absorbable phosphate. Direct refers to the role of inorganic phosphate at ATP synthase, not to the total phosphorus concentration reported in foods.",
+    "flags": []
+  },
+  {
     "relationship_id": "BRS4-FM1-PM10::PM10-KC2-SUPPLY",
     "source_record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm10-coenzyme-q-biosynthesis-and-pool-availability.mdx#pm_kc_relationships/PM10-KC2-SUPPLY",
     "input": "Mitochondrial Cofactor Sufficiency",

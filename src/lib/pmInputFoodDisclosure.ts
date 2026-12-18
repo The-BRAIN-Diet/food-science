@@ -241,7 +241,7 @@ function createFoodSourceDetails(kind: string, sources: any[], preselected = fal
     attachFoodDisclosureBehaviour(box);
     return box;
 }
-export function renderDocumentedFoodSources(sources: any[]): string {
+export function renderDocumentedFoodSources(sources: any[], label = "Documented, unranked sources"): string {
     if (!sources.length) return '';
     const items = sources.map(source => {
         const observation = source.observations?.[0];
@@ -253,7 +253,7 @@ export function renderDocumentedFoodSources(sources: any[]): string {
         const refs = [...source.presence_records, ...(source.observations || [])].map((p:any) => sourceReference(source,p)).join('');
         return `<li data-food-id="${esc(source.food_id)}" data-substance-id="${esc(source.substance_id)}"><a href="${esc(source.food_page)}">${esc(source.food_title)}</a> — ${measuredLabel ? esc(measuredLabel) : source.presence_records.some((p:any) => p.presence_status === 'product_or_preparation_dependent') ? 'Preparation-dependent — not ranked' : 'Quantity not established — not ranked'} · ${observation?.range && observation.notes ? esc(observation.notes) : formatFoodPrep(source)}<details class="pm-input-food-analytical-detail"><summary>Source qualifications</summary><p>${notes.map(esc).join(' ')}${refs}</p><a href="${esc(source.food_page)}">Canonical food record and references</a></details></li>`;
     }).join('');
-    return `<details class="pm-input-food-sources pm-input-food-documented"><summary>Documented, unranked sources (${sources.length})</summary><ul>${items}</ul></details>`;
+    return `<details class="pm-input-food-sources pm-input-food-documented"><summary>${esc(label)} (${sources.length})</summary><ul>${items}</ul></details>`;
 }
 function attachDocumentedFoodSources(li: HTMLElement, data: MappingData, relationships: any[]) {
     li.insertAdjacentHTML('beforeend', renderRelatedFoodSources(scfaRelatedSources(relationships, data.food_sources)));
@@ -320,6 +320,20 @@ export function attachInputFoodDisclosure(li: HTMLLIElement, data: MappingData, 
             related_via: relatedViaLabel(row.intermediate_label),
             id: [row.food_id, row.intermediate_id].join(':'),
         }])).values()];
+        if (!targets.length && !relatedOntology.length) {
+            const documented = [...new Map(relationships.flatMap(r =>
+                (r.food_targets || []).filter((target: any) =>
+                    target.mapping_status === 'verified' && target.delivery === 'direct-input-source')
+            ).map((target: any) => [target.id, target])).values()];
+            if (documented.length) {
+                li.insertAdjacentHTML('beforeend', renderDocumentedFoodSources(
+                    documented.filter(source => !isProbablyAnimalSource(source)), 'Plant-based · verified, unranked'));
+                li.insertAdjacentHTML('beforeend', renderDocumentedFoodSources(
+                    documented.filter(isProbablyAnimalSource), 'Animal-based · verified, unranked'));
+                attachDocumentedFoodSources(li, scoped, relationships);
+                return;
+            }
+        }
         for (const [kind, group] of [
             ['Plant-based', targets.filter(t => !isProbablyAnimalSource(t))],
             ['Animal-based', targets.filter(t => isProbablyAnimalSource(t))],

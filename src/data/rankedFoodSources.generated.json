@@ -3,38 +3,17 @@
     "policyChanged": false,
     "material": [],
     "diagnostic": [
-      "BRS1-FM1-PM3|choline",
-      "BRS1-FM1-PM3|vitamin-b2",
-      "BRS1-FM1-PM3|vitamin-b6",
-      "BRS1-FM1-PM4|choline",
-      "BRS1-FM1-PM4|vitamin-b2",
-      "BRS1-FM1-PM4|vitamin-b6",
-      "BRS1-FM1-PM5|vitamin-b2",
-      "BRS1-FM1-PM5|vitamin-b6",
-      "BRS1-FM2-PM6|choline",
-      "BRS1-FM3-PM7|choline",
-      "BRS1-FM4-PM9|vitamin-b6",
-      "BRS1-FM5-PM12|choline",
-      "BRS2-FM1-PM1|vitamin-b2",
-      "BRS2-FM1-PM2|choline",
-      "BRS2-FM1-PM3|choline",
-      "BRS2-FM1-PM3|methionine",
-      "BRS2-FM1-PM4|choline",
-      "BRS2-FM1-PM4|methionine",
-      "BRS2-FM1-PM4|vitamin-b2",
-      "BRS2-FM1-PM4|vitamin-b6",
-      "BRS2-FM2-PM5|methionine",
-      "BRS2-FM2-PM5|vitamin-b6",
-      "BRS2-FM2-PM6|methionine",
+      "BRS1-FM1-PM3|vitamin-b9",
+      "BRS1-FM1-PM4|vitamin-b9",
+      "BRS1-FM2-PM6|vitamin-b9",
+      "BRS1-FM3-PM7|vitamin-b9",
+      "BRS2-FM1-PM1|vitamin-b9",
+      "BRS2-FM1-PM3|vitamin-b9",
+      "BRS2-FM1-PM4|vitamin-b9",
       "BRS2-FM2-PM6|n-acetylcysteine",
-      "BRS2-FM3-PM7|choline",
-      "BRS2-FM3-PM7|methionine",
-      "BRS3-FM2-PM6|vitamin-b2",
-      "BRS4-FM1-PM10|methionine",
-      "BRS4-FM1-PM10|vitamin-b2",
-      "BRS4-FM1-PM1|vitamin-b2",
+      "BRS2-FM3-PM7|vitamin-b9",
+      "BRS4-FM1-PM1|phosphorus",
       "BRS4-FM1-PM3|creatine",
-      "BRS4-FM1-PM3|methionine",
       "BRS4-FM3-PM7|caprylic-triglyceride",
       "BRS5-FM1-PM2|oligofructose",
       "BRS5-FM1-PM2|resistant-starch-type-2-zhang-2020",
@@ -48,7 +27,7 @@
     ]
   },
   "publication_exclusions": [],
-  "snapshot_id": "c22652a8fd32e1d06f46f2422043189729c2992e88223dd1bb3b1c9035e45b22",
+  "snapshot_id": "eb9b5241c6ea5cd04c623ed82c94685bce975c3f969b78501a75779e2a3a407d",
   "policy": {
     "version": "2026-11-11-reference-pool-v1",
     "maximum": 10,
@@ -61,7 +40,7 @@
     "docs/biological-targets/brs-x/circadian/circadian-rhythm-regulation.md": "df1af0050554548831ac6ac0a4a767d8b35f3efbdf7ce5b4a5fff4985e9165b6",
     "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx": "ecb8b6c70875ae315157b94b67be2abf5632a6871f7999398062e3055f0dce11",
     "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm2-feeding-time-circadian-synchronisation.mdx": "e57813b9daeea384c10d947f6aecdcf812ce97ca1a2c1f7089e2e4f8e19655bc",
-    "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability.mdx": "6d300c05c9c9ea7cad22f537bd7b2599d266a644c7f793ed77ad331c45176964",
+    "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm3-melatonin-biosynthesis-and-availability.mdx": "352115ac6d32d811536edc221c032ec4313861f0fcae0c48079189c9d6a52125",
     "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-zeitgeber-entrainment.mdx": "3af46ab7c7491d3bae41ea3728353915f9e3f57778fcb67b0316a420d7444b29",
     "docs/biological-targets/brs-x/ecs/endocannabinoid-system.md": "da5cd93cb7841953cac34a7a57ebd9be54c751fda87bdddaeb53ac7979ec80fd",
     "docs/biological-targets/brs-x/ecs/fm1/brs-x-ecs-fm1-endocannabinoidome-signalling-capacity-and-neuromodulatory-regulation.mdx": "175a1a22b2a9025a47f1717f7030b0fc8df1cb1a658c9e704552a21200465bce",
@@ -81,7 +60,7 @@
     "docs/biological-targets/brs-x/hormones/fm1/brs-x-hormones-pm7-circulating-sex-hormone-availability.mdx": "b8e9932acd881144de779d3479360cc4f45f86d8fd604424583b37dd605e3c1a",
     "docs/biological-targets/brs-x/hormones/hormone-signalling-regulation.md": "22f3a05d5441863b270755b748510db6c4bb4b5ac65f7f33d90e8f77ebf28ef2",
     "docs/biological-targets/brs1/fm1/brs1-fm1-monoaminergic-function.mdx": "35a3bd200290ab2899736f3144dab1dfaea2f79202d00a6a912c8ccc97c70b0c",
-    "docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation.mdx": "51388d833501eb9ced767cb1e53193d96633e67d064f0605b2ca6dc103ee9069",
+    "docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation.mdx": "dbf7c1f388c4d77b495ec6bc36d75cf4b82ee091467f4ee5a1488ee21b9442d0",
     "docs/biological-targets/brs1/fm1/brs1-fm1-pm2-lat1-competitive-transport-modulation.mdx": "a77d1b3aa227895e9077d0c98bdb2bcffeba2bdf35d6c7bd79958479020c43d2",
     "docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation.mdx": "63f1e92b48d06560949b2f812618c3c73134d3729a28799074782109146f1a07",
     "docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation.mdx": "878c153bf9030c8923323ca7f980ac727109cb84286fa7b3a2afa63f8ed071a8",
@@ -126,7 +105,7 @@
     "docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance.mdx": "ddae6cdf2a5a60f49919280eee86ef76e63c92a1a614e2e7f010ae08bb8a2f92",
     "docs/biological-targets/brs3/kc/brs3-kc1-antioxidant-substrate-availability.mdx": "0a4ff8102cabd9650dc178d18bbeea20dbef44fffe17828c22c4c0ac8ff8d98d",
     "docs/biological-targets/brs4/fm1/brs4-fm1-cellular-bioenergetics.mdx": "6174b03f677c682be5d828bf6ef101f1ac138f0405a0454e684cfdccfe1b1f3f",
-    "docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx": "f7d67a23d21b1584259b6972fccb86ce61db5ba99a00fcb481b597d3cfc28b45",
+    "docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx": "5939c7ecd14b78425914d3146727b831fd135467b9e7f5b5080c473bee94c1a3",
     "docs/biological-targets/brs4/fm1/brs4-fm1-pm10-coenzyme-q-biosynthesis-and-pool-availability.mdx": "1f924904a56992a34f10211c6be1b51214cef96ccb23cd0a4d00eef3fec4bced",
     "docs/biological-targets/brs4/fm1/brs4-fm1-pm2-nad-metabolism.mdx": "e4cceb901b80e6a3a76b9da2448f25ad23b7f23dc1165a3ee74ce6b4c53f9359",
     "docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer.mdx": "c606626f89be9fbd9b5b2d6d01ce3877d13e84539c0f6e8e5c630fc7a52e63bb",
@@ -169,101 +148,101 @@
     "docs/biological-targets/brs6/fm4/brs6-fm4-stress-inflammation-metabolic-load-allocation.mdx": "f06df2c6093bad013e12b04e4cedb6405f31917487dfa360e040f6f0371f3d6d",
     "docs/biological-targets/brs6/kc/brs6-kc1-glucose-energy-substrate-availability.mdx": "39a8eba3970ff17eb7b66557635867291a05f4afffe6ac419055dafbb266547d",
     "docs/biological-targets/brs6/kc/brs6-kc2-stress-response-micronutrient-and-lipid-sufficiency.mdx": "7a9b71216e7c88c641265da80022c74521a6c4738e6582469b396680b886ec1c",
-    "docs/foods/algal-oil.md": "3318c1ba9a54f014cf34180ffb547a147765e3ff6d81b28e6c4bbd98fb67483c",
-    "docs/foods/almonds.md": "b3309c1378904195c69650d091df096c11440b3e0ec74020ac35eae3f75d4fe3",
-    "docs/foods/amaranth.md": "c0f7b305e6e9760832551c65e6494d4def0ca041c2ebb90f2f8fb0090f4b0550",
-    "docs/foods/anchovies.md": "2c8856f2e1ec6f5d4da1a43f196a80033b7b5c62ed6aab55f92dcabc4d61366c",
-    "docs/foods/apples.md": "05123cab2c65786a7853a10ae4817dcb9ae9c00e71e18de8239b83748e3b3935",
-    "docs/foods/asparagus.md": "aa71641667715ee2def067e27075e679bb9922facb6d8c59f2dba86d79c66d30",
-    "docs/foods/aubergine.md": "af8bba6c4f7900d75e7a30c6a9155e1c8fa6d9198f77beaa915a7df4b9a4c350",
-    "docs/foods/avocado-oil.md": "e3202a6210f18acdabeab30d23fdbf445c94e36ecc23375085a01b654c70ce9f",
-    "docs/foods/avocado.md": "f00ef7b80c4df9bc58f7e61b70bbb598259fe7749f257e0e0686d6dd0b212be5",
-    "docs/foods/bananas.md": "c3b7e214b27d0f2c108670ad0346c5123be65bf49dda70e1f4fc969b74ba410a",
-    "docs/foods/barley.md": "6114c83bad54cf05ff34e0fc7b274afcd1c13ce0fb15519a31483a7f26a8c17a",
-    "docs/foods/beef.md": "a75aef120540f73fd6289129dc24e1381ad47475dbbf4a5ed291b2558b7673b9",
-    "docs/foods/beetroot.md": "0482da92d50aa051ad92b7f468682eaef4f87a24ad96f361842355101c340f58",
-    "docs/foods/bell-peppers.md": "1403ad0b317c803e2a2ccbe9fec785bbc2da2862191812614e2d47e9f955e081",
-    "docs/foods/black-beans.md": "f2db64d1efd57826933a0bfc539a5d2fae21569a2148f0354bea5fc468c5c28c",
-    "docs/foods/black-goji.md": "767f7c888074c1e2fa849356179867387a8aba085be736b660f576516a6f732a",
-    "docs/foods/black-pepper.md": "51d930b568cee8048d4ab0a99bcf90402159ca61faaa59e058002122ced840b7",
-    "docs/foods/black-tea.md": "f0efc2544bbce945c92df925f936e295a1832844f74e2056f007bf5528eb3c41",
-    "docs/foods/blueberries.md": "154546e4fdbd0a390681bfa8adc56bbe9be907d221398a08d0af1e8add56311a",
-    "docs/foods/brazil-nuts.md": "0181c2dd4d8ad95be88fd959ca0380e0946be3e7ce7e3a2a4c67da482c99a707",
-    "docs/foods/broccoli-sprouts.md": "2e2575f2b7160978d3b047940573c38d679ea5ead352331b102f698edf24b2f4",
-    "docs/foods/broccoli.md": "22cb31493139c7c16e6238f4a8790b44a575b1216e8073c35e5e8416718387b1",
-    "docs/foods/brussels-sprouts.md": "eaa7f074579dd0d6c1a4dc825f3d433fe7f2a6b529b33400ca4642a3d273763b",
-    "docs/foods/buckwheat.md": "ec041d7f0fdea091260f3e7d41a2e728ca5ae8af48d567460d215696070e5386",
-    "docs/foods/butter.md": "13fb29ce5671d83e2673098ea1d0875ba0a719b83fd6581ad88794522c74b675",
-    "docs/foods/cabbage.md": "7e17db12d008c19925345e819ba88c7464a8d094f2f67cfefa84419069263afe",
-    "docs/foods/cacao-nibs-raw.md": "2e9d24ca0d336da4826cbe38f2f99146b37317be6704fcd6575bcc713961c3ac",
-    "docs/foods/cacao-powder.md": "20a37af34f24cd3267c86bd256e563532c3243cadb9e410fbee1f2c9e79f1a0e",
-    "docs/foods/capers.md": "639f000cd17f707d647dd3ee4d55ee943ab62093d732a652dc5446ff2c7b74d7",
-    "docs/foods/carrots.md": "1e17efa0b3f149a9f26e9ffe07447e6d5f7a7fd3bd116171ac691629782cb4b4",
-    "docs/foods/cashews.md": "f3395eb413a1f726a6b02a7d5448c543d20b527f74e98d34e52a0359ecca3131",
-    "docs/foods/cauliflower.md": "1fe4744ea640b659117b3b3bf4aea6bce8bc049983753e173163a1165d4925e5",
-    "docs/foods/chamomile-tea.md": "9c1be858d41c447d5129ef6878d688acfd7075af2a9c5dd4276be61899cfacae",
-    "docs/foods/cheddar-cheese.md": "31b07c5c78a5060086c05e0e85e9e9b38a6438ffd25ac80589c2c92ca5b996de",
-    "docs/foods/cherries.md": "f53ede66e5321087731a3765fecb855e11f665d437f7d269c796a4cbefccb586",
-    "docs/foods/chia-seeds.md": "e2d8932999d15f652947fc152b9ccdd25e96ba1caefedf1fd0b6aac56503e406",
-    "docs/foods/chicken-liver.md": "59a68ad192e0386ad6b97eebaaa234b7866d1328823673b08ebf5d9826e1c52f",
-    "docs/foods/chicken.md": "e5d6179a8252583bbf8d5cf809c1f88dce2355d94e5da6cf124041b66e0a6d5e",
-    "docs/foods/chickpeas.md": "578b8ae734707c3bab55f257869ef4e78bc79dca323aaf0b562b4f1d6c0f4f7a",
-    "docs/foods/chicory-root.md": "4c4b88d0231be7c240b71b7df2175d8d13b8c6e7efa7dcc3f8f546c6d2dc23ed",
-    "docs/foods/chlorella.md": "0e27e81f9a64687ee3c8f8c060313250d48740722e2e5658f122d50e3d830dcc",
-    "docs/foods/cilantro.md": "d96d55de325a507037d537f303ee7e351da3d51a89502ea62cc0aa0e37fe8085",
-    "docs/foods/cinnamon.md": "3632cac6b45ef6a2a18400073ac5b72f0188fb537c8805e78200563570ee6136",
-    "docs/foods/clams.md": "66fd6e8cca6f8a553a3a34311e060365d8e5002d309addd4e353584dfc702155",
-    "docs/foods/cloves.md": "b7c25d2c3ab9a13af1b1dcd9916ae8aaba3f3ce6d5fec062dbe0a37b71dd1380",
-    "docs/foods/cockles.md": "6c32d85b9659d8744b42bb16ab8491a7341845af74989fc6446a4d1ed3a4e9a2",
-    "docs/foods/cocoa.md": "2ecbf2977f0aa2fe70a42dc471e41707e482d0aadbf2c5774cf84032e5c0f4c9",
-    "docs/foods/coconut-oil.md": "b9bf481e8f5f65c9a689b2ea11c0e003ed5bd8488d921a85706115eee30e729d",
-    "docs/foods/cod.md": "e97424557e174a15230c8a539f832f1489f36be4d9cd6977008b4c1c45dff5e2",
-    "docs/foods/coffee.md": "bacca8d0f1df11676a77846788ab1144c6531945947be6185d35baf00bf6ee32",
-    "docs/foods/cordyceps-mushroom.md": "77398f035ad8ed712a5c81486dcd9b65704265b4410e11cb4a19c2ea18ac3e32",
-    "docs/foods/corn.md": "9572df709606d71a30683e605ca196741925603beb54303d135858a075a3c743",
-    "docs/foods/crab.md": "32265a7842824c202fad4207408c64bb51c54bd276b5bf49f8201cfe68a2afdd",
-    "docs/foods/cranberries.md": "8ca37f25e95199d95b4775c94aff4d65974ac64921a7dc5b5be403762fa5d15e",
-    "docs/foods/cucumber.md": "fd7ebd32a02d83223b383e8a513dc7bbeb05a9e652176e41a4bbcdcb4534dba1",
-    "docs/foods/dandelion-greens.md": "16861fcd649869bf05606a3972bb218b31ff0c5b8f8b095b1e39b7439e48ee01",
-    "docs/foods/dark-chocolate.md": "5a4ac7f0ca9076ea3ecba1b70ae40fda30c496ba77c9e14bfec45e31eec95578",
-    "docs/foods/dark-meat-poultry.md": "d43434504fb316dd4cf8931718049f180ccc4bb2ff3975de715b096d03b81d54",
-    "docs/foods/duck-fat.md": "26c00308ff645de7898171e6968aeda6a8be6afc063309e7004932bf6ef4f0da",
+    "docs/foods/algal-oil.md": "f255695d1cdf58cb48d5c3778b365da5a946fce1a748d65bea6f232f089e74f1",
+    "docs/foods/almonds.md": "7b81a4807f71d26c8e035fcb7999b60ae68c4fd091723611123e18aaca62f4b0",
+    "docs/foods/amaranth.md": "098338cc18fd08b314163f7d45c6a68fe02da8812893337f2c8e78429a6e1da4",
+    "docs/foods/anchovies.md": "9d24ceda6d2f11eb1fb72501fbf47d0215326bf2f618086ab32f139b293454a5",
+    "docs/foods/apples.md": "42130e76744ebc8326857df3972f7c8c74ca389769900f584bbd740c81574b14",
+    "docs/foods/asparagus.md": "bf877413f1b6213baf435e4bb01e237c0704b02228cb8ce1533616fd3acc4b85",
+    "docs/foods/aubergine.md": "9ade9c911f4671e35826f9b8e6f1ac3bdbae5fd1a71cf2ae15c4631a2dcfc779",
+    "docs/foods/avocado-oil.md": "844c5add337e6e663dd3b360686e0146794bff8eab5cc8d7b2b54a2bd9866906",
+    "docs/foods/avocado.md": "b084541ed36c9f7b7eec9fa85c1643088e25585a215a9ead34409a84a0768e1d",
+    "docs/foods/bananas.md": "e011e41b10ce14bd57c919599c2cc850f34f70a3ed98a4d41d3d2d8e60de87f9",
+    "docs/foods/barley.md": "2c4366850148d17e0605a350e7abbc829c8f355aa586dc5ceb7424f00d65f0b9",
+    "docs/foods/beef.md": "c26b4a4a3845c0cf9eed9a8c4a44bf55a16f678d948fc1632157b25044cb178e",
+    "docs/foods/beetroot.md": "7752ec20bac17df6044629ddf9bc068b4a99bac92ab340d55edfbd1a2f37ab1f",
+    "docs/foods/bell-peppers.md": "79b4d3c136e12655f28dc7272c3590e95cbdc215da01bcc15df0f48dfcf840df",
+    "docs/foods/black-beans.md": "b1566f4c9c7f569e7617b8fe4f4e0625de0caf8ff9076c43c692ce539abf90de",
+    "docs/foods/black-goji.md": "7eb988fcb96d705c3eb8eb7db9abebd238e7fe06d1b80d8e7322f8174b740a93",
+    "docs/foods/black-pepper.md": "eda277d42beb37def8490f33fc68a529227651c97d805f48530e6eab1c7ae84e",
+    "docs/foods/black-tea.md": "1b69044df73f5349c6ded23cd2f988c2f83efe0d168d0035e3848ac205c7608c",
+    "docs/foods/blueberries.md": "0bf20367d471a80873c737da9238849d562af8eaebc6e34351b8343c9054aa7b",
+    "docs/foods/brazil-nuts.md": "a49587ffc729bbf149d8dcc354ffa1c79df12706c7def4b19ec39bfac46eef36",
+    "docs/foods/broccoli-sprouts.md": "d2a8c916b3a5a73c5839fed8d52fe5a25c102a27a0b5825de3f73d6eddaecf36",
+    "docs/foods/broccoli.md": "c6a197ad59e3b18aa5829051c18a5f3d71a4dff27fbe00d8e09f196d7052b2f4",
+    "docs/foods/brussels-sprouts.md": "eb1a9dc4f7ea86ae94c91f88f5bc965ac5613fad50bfed7a3e609a6958f602cf",
+    "docs/foods/buckwheat.md": "e199ae7c9b6d77efd0f969ac22a0aefc513ab6050a3801701310b8dcd47269ca",
+    "docs/foods/butter.md": "32b5e2f9e2eb1b29f85218205541dfdb58ebed8a24d6593ebf262a67dae48b9b",
+    "docs/foods/cabbage.md": "296893bcd49ab2e93dee7f7e9c76a4a46bfa62c251eb4b7cde02f97f0212e7eb",
+    "docs/foods/cacao-nibs-raw.md": "022d93c89c1877bb40cc8976dba4a2b43fc46522cdb63921231802b1d9179eee",
+    "docs/foods/cacao-powder.md": "bfb8c6ac1afc4fd7574333f2d6e2ba04d4561a26403586ec9f333aec8213dd48",
+    "docs/foods/capers.md": "41f62a435eb513d9f511ace64f912b5679f14994a03b8bec95da05547966a85e",
+    "docs/foods/carrots.md": "a5ddce0fd728b8b78bed536ac1a3fe32ecc21837b19025cc7b031fe71cf7c1fe",
+    "docs/foods/cashews.md": "1f4e96a17694d43b8f984bafc362a382b636ca5dc2ef6ff91c2484035ee4f989",
+    "docs/foods/cauliflower.md": "09744fdf5ba1b5b2f86fcb4244d533ff46410207312986021fc5203019a6c76b",
+    "docs/foods/chamomile-tea.md": "3751f76cc68492cb95e66ec19a113b06b27590d762021be45126a015d2f5ed81",
+    "docs/foods/cheddar-cheese.md": "7d81d6bd0367abf39f8ca033e1405cf5c367b451c8b0cdb205b66f4e6b6b9d73",
+    "docs/foods/cherries.md": "f804e7fa32b944c0080d21ecc70ca989bc363e4a9b44f118d54a76352b8fc167",
+    "docs/foods/chia-seeds.md": "8ed825d6c108a9d3dd570fa09cbfb5f08b275c824b13f81e474a83a3653cf000",
+    "docs/foods/chicken-liver.md": "b8c2d0bb983276ae1cca3e9d1f2aea6c44b2bf36373013459d8021279017cd88",
+    "docs/foods/chicken.md": "6805e12aa0671ae0464deaa85d1abdcabe635afed33fcd27e5e5d2b567f91bd1",
+    "docs/foods/chickpeas.md": "04f20350fa4bfcafc15894f191371796931f163f6165840857f459197c29cb54",
+    "docs/foods/chicory-root.md": "ff6c31416cc344ab32678f94dd1d753acae5a9fb9c5fd8ee8a7787780a466683",
+    "docs/foods/chlorella.md": "4ae829e936f8bac441b2e543ec6a6a784dd95d83e8ce9821872e91dadf2309b7",
+    "docs/foods/cilantro.md": "3b0fb7a49332b9a419b48b084d443ecaa2407c2b1a5dae85f397875208585ea9",
+    "docs/foods/cinnamon.md": "795b6bb43fae9ad7f264f2abbdfea84f57b4b6c0e1356c3da7eec3674c5fd530",
+    "docs/foods/clams.md": "4d22fe2a77c55ca3e5b618d27fa36a09f31dac4db5640ae08d23cad6da170c92",
+    "docs/foods/cloves.md": "bc5f541ff037b370388cee00be8d6012cfe4908ee87029301624f03fc3edaa11",
+    "docs/foods/cockles.md": "929174a7f8781c6ead734efee988033885904dabea8bb142fe9ba347b3059cb2",
+    "docs/foods/cocoa.md": "4d8372e4236909796749e3aebdef0eb0e4fb79e6fbb8167cd79f076594155df8",
+    "docs/foods/coconut-oil.md": "8f6abf5eae55dd195e1bd603ff16e4298235afeea8230d7f29d9fe1a98574782",
+    "docs/foods/cod.md": "1a9ea3d05add509a6c2641ee29e6e7ac3a0398e283c96a4733030daf49333a03",
+    "docs/foods/coffee.md": "eefb93d65edbd3e4bfa7a898497be4610523cd242c8d9e58cd9f372d864aae8f",
+    "docs/foods/cordyceps-mushroom.md": "3ca3554ed4baaf22ea50022007d3c8b0bfe44012955ea7ad815e05e9dbef9620",
+    "docs/foods/corn.md": "5ea844dde0292fa0f42313ce82a94e7b56576f1e042b54b7f90db5d0cd713be6",
+    "docs/foods/crab.md": "494293bd30ef7dbc9f7473762d5c29841b574cb70c01d7069a652e417838ec57",
+    "docs/foods/cranberries.md": "301d7d8ea9a0e82b264431c33671cc803da722aa497a729e2f7cf97c21f7aa8b",
+    "docs/foods/cucumber.md": "e1a237f8067289087b2e4bfce42501e211aee2357d670a98e87ce091ecb7b509",
+    "docs/foods/dandelion-greens.md": "406d770d9700754c41bf9b0c5164211c220d38093bb2fa5200111bcefc94ae4b",
+    "docs/foods/dark-chocolate.md": "1ea6d6f8608509081144e7c3951acaebb4e2b0eeefbb7ffe86c4ad6dfc1f8173",
+    "docs/foods/dark-meat-poultry.md": "12fafcc9126413b08d3df3434cf517c0d186e3ed25c07c2856b8016ed0337543",
+    "docs/foods/duck-fat.md": "3de6ce22e073d42d4aeb457bbf4691f820fdb26b680ef77537f37a4a302639d3",
     "docs/foods/early-harvest-olive-oil.md": "6b06182c35a84473668140db9ee50bb5bc1858e251ddeac027709f074c087597",
-    "docs/foods/edamame.md": "e3fac3fadf4d17f759b92232bd6a532f1dc8c448af4b1a6d49f6a28e837cfedd",
-    "docs/foods/egg-yolks.md": "0d3776041762714fe5f470ea4562369439c71678ab501fb410e89203785af851",
-    "docs/foods/eggs.md": "fe04e4ba3f79607d7d3fcf64d7bc6bdcbb223c165e6eff5b8d40c6e6fb0c3887",
-    "docs/foods/extra-virgin-olive-oil.md": "0f05400899313beca9796f6b0a2ee041784696122d72e607c4128e5446876b06",
-    "docs/foods/fermented-hot-sauce.md": "4cc6a62f63930618518d959611d6df5b5088e1555c50d3e263a2c9782781188d",
-    "docs/foods/fermented-vegetables.md": "9c99ed4a9259bc2765b400972e29b5b25268463e45d2f0ee90f7857f6003bf6d",
-    "docs/foods/flax-seeds.md": "3814aec59fbcf7738b6b19078fd9b5ff3a0b2f1a00566a6b596c4c7ff4b5461f",
-    "docs/foods/fortified-plant-milks.md": "caee1fbeb6ef0ec1cb0c10056d1a7f5159bebacdf58a12b8d42cb328da976d88",
-    "docs/foods/garlic.md": "7aeb85ec05117e2c6473f259649b4cbddb4236ee2873932b760a01db91cc6970",
-    "docs/foods/ghee.md": "cd7643bd11f3fb7cc5e64753322ce08a3b32e177988d65b50b67dc8bbe05d2d6",
-    "docs/foods/ginger.md": "ec914c6a4e37fec471dc8416b85cb64b74de605ed243e009464f0f724ceaf4da",
-    "docs/foods/grapes.md": "15690a0b3f325eb55e358d900f2f8c620bf4c1e4fe22639971f5e990bc7b5896",
-    "docs/foods/grass-fed-butter.md": "519aba2c98d45877ab5091d2430690e5d331c412881a79bb8a9836e1e7b618a4",
-    "docs/foods/greek-yogurt.md": "fd21a7b3b4c53889580eca75c7a3ef8700747fe51e9172d9a235aaabf7582093",
-    "docs/foods/green-tea.md": "b65ae05972153262539424d87e4ab0c9594e6a202d95fc940b1c9384b90c3e96",
-    "docs/foods/heart.md": "67e48a1ab52115bc5ac64480188cd21d5747f213e591f7d9565cdee738ff9cd2",
-    "docs/foods/herring.md": "8fb69a9d5f3a466ca53142607f6c0bf214a94ff5a4d4cd82c664f7678d3b4dbf",
+    "docs/foods/edamame.md": "e2611991b347148cc1cdc2359435cdcc8c74318a6bb54d51b58bddcafa9d4bc0",
+    "docs/foods/egg-yolks.md": "8540f2ba0fa317adc930ef711b94f47fdee58146e713958586cda5cb3d7c5f71",
+    "docs/foods/eggs.md": "def145b7349d65c806d65b4ce9db5241aef6f6a7e6038056d8ad4edd860e5d6f",
+    "docs/foods/extra-virgin-olive-oil.md": "1d22ce73bcbf5a9e421abd57d60a11b69688c43f0a788d7b04ef4e887a6445b9",
+    "docs/foods/fermented-hot-sauce.md": "ed2af21c08ec4bd30cf2a375b7236c8d245ce460d01bd333c573080293eb0f6c",
+    "docs/foods/fermented-vegetables.md": "278c4402423c9c3083a1b5a79cd99adaa8b01a1a79778b46619eea62282c6f7b",
+    "docs/foods/flax-seeds.md": "adbbdfdfceef73ee61dc627933784dc7b6f58e8779f2261c34af5da6142d1d00",
+    "docs/foods/fortified-plant-milks.md": "2c73dca5ecd8040e25afdd130d6e1e0d2d9958d6c93f3e142c701557ad1c5ab5",
+    "docs/foods/garlic.md": "cd40985bfde9349dcb116d8750a60c2cf1ae7bc49609230009f0bc56c9379ecf",
+    "docs/foods/ghee.md": "d445dd844d27bde068e66be2920b392f5bd442c786d2fbccc729dc8c18cb6c70",
+    "docs/foods/ginger.md": "b64b7f5b15cdda1438c94cb3c44eae2e2db8711e4f723bebf3a7b806a5a0fabe",
+    "docs/foods/grapes.md": "285cc63e31aadc71ea5242872a01b6563af45c6e276215495a28bcb59fbbf8be",
+    "docs/foods/grass-fed-butter.md": "02f8538a8b087dd4a145eb02a86ec7af15ef87d083232c544bb7e653a9dffb9a",
+    "docs/foods/greek-yogurt.md": "f84881f44a9cc735b26a11b1078cec94e9be2968d04c7e525520482348b41c25",
+    "docs/foods/green-tea.md": "979b1226fc181e77980e470a5cce03bdc0d89e351ba38318600ac2af78d8f447",
+    "docs/foods/heart.md": "f6889d968443da7deda7b92488b574020a880f1e5e3bfb2ea02f2a85165d068a",
+    "docs/foods/herring.md": "12cc6ca61d04894cbc87029721368a26057d6bb1c70fd8d2a885b384494b11c1",
     "docs/foods/index.md": "f25e7b6bf0770a31e4cdb0df8f6125222bed58476fff60ea878e94d043f5d83c",
-    "docs/foods/jerusalem-artichokes.md": "4498edf9546759b9299fe1e474f6df919d174f53bbb7eaa822d333489b3c45c3",
-    "docs/foods/kale.md": "5493e042c45e75faaba9b8e2d39f84f0e5e67a4ec883a0ded73a7f8de697dc93",
-    "docs/foods/kefir.md": "ecde6507eb4b1890f37d175e3bb634c936d187e3d4f782b01510aee7fb04c263",
-    "docs/foods/kidney-beans.md": "d3896222859a45d77ec180e7fc12429a7376bd7b11a4ec01619f8ae121680cf1",
-    "docs/foods/kidney.md": "ad24df7be96d6ffa577a54d7759b47010dd96e6bb1b9c3bfcc10975b9175980a",
-    "docs/foods/kimchi.md": "aa906dc45553d1c64b55986ec5832b733aab7723b398161e9d5e04d1b17d33d7",
-    "docs/foods/kombucha.md": "bc3901965e923a4cfba551791f5a849c3b898d0fb0905f7049efaa993e55d2c6",
-    "docs/foods/lamb.md": "68610d87ad338a9182c87b9350a45d85fec1d7034e80c590667025f0d96b4703",
-    "docs/foods/leeks.md": "a126253eba5ce6bbf0d88a0f54c54ea21a75d1a2575be0b424697a25f6f31421",
-    "docs/foods/lemon-balm-tea.md": "d78e9f8004e2f1f780b7c9e756864ab2284e11de3025cd4a12c3b9e3dd9b23d2",
-    "docs/foods/lemon.md": "096e6ad6129c062830b19a1429f5f83ce83797f31242489722c4644a4908a27d",
-    "docs/foods/lentils.md": "63820cc8a042f659d03f7a341fa96c0d57f6cd0e1256b470216a39564f1a5fc1",
-    "docs/foods/lions-mane-mushroom.md": "2a3d6af3ec44f377b11c5262c6c43a4cf038d6e5e1f264e2af63d94ba67b2b61",
-    "docs/foods/liver.md": "6492f9c23b39b1bec5e6ed7b02072ae08926a3466229dfa1d59f75427b452b31",
-    "docs/foods/lumpfish-roe.md": "9bf44a1a087694635931f893ff72515ed4a40a21794b99d05775402e36e1ebf0",
+    "docs/foods/jerusalem-artichokes.md": "192c4aaa211a77ecc2e9ddbfd5899abb0763bf3726a2069ef1c774987dac88e8",
+    "docs/foods/kale.md": "d20ee1c97bb4145f87ad5fdc502d9b1dfaade22aa326559109d9f1271230c214",
+    "docs/foods/kefir.md": "f1aaae694bdcd768cdc4a8b6c3e92ba4150f3b5063f21d887eb3fb0855771ef0",
+    "docs/foods/kidney-beans.md": "1446d9ecce745135ff3436921c6bf9ef3e9c92e1276825b361b4d467dca20204",
+    "docs/foods/kidney.md": "59f65caa3aef60a29aff681316c9a213bd72753828ca9fd980bf8cd58358709e",
+    "docs/foods/kimchi.md": "49e0e0f8e6d6be9f40f7a37612e68af2e63f17cd3b7042e32c6260c66b2aadca",
+    "docs/foods/kombucha.md": "84d3094778f9031ab1b128c0b3e5e86303041549046006faf9867fdb07e59447",
+    "docs/foods/lamb.md": "18e4d7478109d5c8606cc166e265477821498df4574432ea3f5a325af103b2ee",
+    "docs/foods/leeks.md": "f619d3dc8b9a7513ce8dcdd0863c69ff73e49fa2c59dcf695eddcf0d6d9f4591",
+    "docs/foods/lemon-balm-tea.md": "62ebfa8f9f09420db1bbe400d61c9f4c1aeb4ae3c1da849b7b923b1128dc9b53",
+    "docs/foods/lemon.md": "385b06573c305388ab512e3ecbd6287106fea0c1ffde24166bceb6f0a374f2cb",
+    "docs/foods/lentils.md": "999471444a453fe973d008b8ee4f8536847a1fb141f41a86d9e1271ce711f569",
+    "docs/foods/lions-mane-mushroom.md": "eca86238e26ce0e7a1d44e8412430ecf39c653aa9cfc915ec74bb5f290b80939",
+    "docs/foods/liver.md": "79bf6228fd61630f1053b895450faf513ed7b53bce68a6b88478e549f9fb935d",
+    "docs/foods/lumpfish-roe.md": "bab6f326d68118af09eed97fd62e3219be65e1ff1e69a49a1e2896a29e348763",
     "docs/foods/lupin-beans.md": "44913bb16c4df9aba87ad101857e0445d50755bad359c2ba9d0a0886d943f879",
-    "docs/foods/lupins.md": "5b725684a021fa985bece5277e30d4166e242c175c69426bf53614cea8869074",
+    "docs/foods/lupins.md": "662df9329bf36a2885fad6cce4a51d6f95c6683eda4b67263b09545037badf74",
     "docs/foods/mackerel.md": "dce4bd00cd3dcccf1755e45c413e6de23deb01b1e1c0e46a6f5daaf5dcf850b9",
     "docs/foods/maitake-mushroom.md": "860980081dd2625b8222225f38f43a08eda984a2e85ce392f7fa73bc495a26e7",
     "docs/foods/mankai.md": "2101065eade4f3db4d74a078cdaaa8c662eca81bf2fff3fb7d87b1bcdf3c05e9",
@@ -300,13 +279,13 @@
     "docs/foods/radicchio.md": "5085cf3c51c4d2972463d992d1a9a601620060f79927da95609ecd3095016651",
     "docs/foods/raspberries.md": "9fbd0001bd3491d8f8feb74d49572290b783480cc56910ae9b2eab7755a986ab",
     "docs/foods/reishi-mushroom.md": "a9d4a2d5c088cc3b66fcf31b16f47cf2af586543ca82134277d2262e70fbc6e5",
-    "docs/foods/rice.md": "7eed881e4d6e6e3646b1ad57eb5ef34972dfacdc418806b765ea6deee7fba497",
+    "docs/foods/rice.md": "b1e565dfd294d230008555bf216ae4108451382162f4b721039e2100a7957400",
     "docs/foods/romaine-lettuce.md": "3fb0364f2a4842c96cdacc5febc61d90250a90a3aaabbb1d9a9f78ef3fab1f71",
     "docs/foods/rosemary.md": "f6204a897f72ebf72a0ba626fbb6259fa0793ecf05aeb612522d4b8995b028da",
     "docs/foods/saffron.md": "665c1a16cbf5be94e0ae0020d17a1755c71063859f8151c15ff06b94bdd3fb1c",
     "docs/foods/sage.md": "140691b61b0ade545768b91595ebf2108597b1286b1e8ff75ce1a4569a2cf665",
     "docs/foods/salmon-roe.md": "2c1a43fd566ebe9ff0b8448319aada37ec1ecf129e0b2c905e236e582cc85971",
-    "docs/foods/salmon.md": "8988e0988a82149823482821c46fed621432bacdee84779d71aedcb5a904b027",
+    "docs/foods/salmon.md": "26f6767235313045c506ea047bf8e94a25204c1fecd91a1650ffbb6ac5a842be",
     "docs/foods/sardines.md": "c5a04d62a9aa54a21a6a939d29eb1aaa273ec62fb3adf81f668ad287155dae58",
     "docs/foods/sauerkraut.md": "f441f252dc310b653eef1d07b9a504285107e771d03d6908cb5240ef80e426c4",
     "docs/foods/scallops.md": "e079585058798488cdec136d07c8a28ac820d3d4bf693483a2c7fda74015b3c2",
@@ -317,7 +296,7 @@
     "docs/foods/shrimp.md": "aad6d71d67587900b1c3a55d963c71bcbf86b1eac622f75914541d88021fedf1",
     "docs/foods/sourdough-bread.md": "ca714976119ecd4652af37c84fcbf4c320abfc5076687a06994e8cf1aa5c20ba",
     "docs/foods/soy-lecithin.md": "5b092e9bff67479fd845dd861ce7025653fff8fa01fa93c52cc86c09954a443e",
-    "docs/foods/soy.md": "c7634fa8ccc013ff2fd9a371bae58a67f84e5650e31218dfaaee96257032b200",
+    "docs/foods/soy.md": "ca7f1e6405a9da2bcd9ba37241e1f5c69984eda44689606a6345fb9e86783438",
     "docs/foods/spelt.md": "c1bb605a5a9a094ba25920d57df19aea05e0b7ffc1c6ede4851d12ce003a7de6",
     "docs/foods/spinach.md": "3d9ede7f8b6ea057c4ebcef56258d645d9b2b43633aafa336542ad49f4d24fa4",
     "docs/foods/spirulina.md": "8a5a933f15d406a7dac69d36b8d616e38794ac62f76dc2457e153ffc80a629f5",
@@ -327,10 +306,10 @@
     "docs/foods/sweet-potatoes.md": "9899243237a57aa81a43a1e6321e7d50a56f50591b343ba657c3181dac5f9e44",
     "docs/foods/swiss-chard.md": "389f7501b4dd1702b3cca50a914bda2aa58fdf2dd8f8bfae9142b34be1397b49",
     "docs/foods/tahini.md": "17e4198c1c33c7411c9a1417a8a86f0b1224927ca1152566eefbe53e8680671d",
-    "docs/foods/tart-cherry.md": "fbfb3449c91cf99a1a909c231aa45497720bd17c205afc55181f4f227b02ecad",
-    "docs/foods/tempeh.md": "5305c2adce5ffbbdf2b65fb197c45486b339ff9ec03f09a52887f23cd456b471",
-    "docs/foods/thyme.md": "4455f995e781ac1aba2f1ee07705fa6ffba9d56ddb6d9853bc06c4831806b2dd",
-    "docs/foods/tofu.md": "9bd519c77cb11aaf8620b1b16e42c8847ea609ca691fd3a886779f2ca89dbc1a",
+    "docs/foods/tart-cherry.md": "fe6adc488507e9294458de54ee486021c2c54ea7d975aceec6d6eff278ba5ffd",
+    "docs/foods/tempeh.md": "193f94b4c424712fc44f3c08badb075a6c97128cd876c73d3700230a2f089010",
+    "docs/foods/thyme.md": "41a7cd9ca531c1dd9af8138d09324929d97f04a1f45cfeafcf90d856fd747b80",
+    "docs/foods/tofu.md": "943623efc1541844ce8bac7e37b9e0243b4eccfbe86de44d663e092b23e0d4fe",
     "docs/foods/tomatoes.md": "6ab646000a449038c37819204f752742658c5a6c66672cacdb416961a701e865",
     "docs/foods/trout-roe.md": "22bb64753491e51aed933640b6866e90f0be9b9f6fb81977324efbdf8a3e67b4",
     "docs/foods/tuna.md": "5d242ccbf3d193d3b73f5caadaa70eac767cd1d5d29be16fc12a99326e6c0e00",
@@ -491,19 +470,21 @@
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-e.md": "e2a5d5ebb6d43fc9051798b17e3db49f936bdc5c7fe8e1ea4363d6491e0fdcf7",
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-k2.md": "a28876abfac9fe7dd1bb4f0fdc67cee1754987f29f3c06dcc50e7f933c329c05",
     "registry/substances.json": "fcff582a5da7859fc9480d3b0215f5a6ffaa0c12612fade12c671ed1dce79b07",
-    "scripts/generate-ranked-food-sources.mjs": "30a4e7ffa38dbba2dc5dfe773aaa5d6d87ade70cad1b23b6a489f597c18a2602",
-    "scripts/lib/input-substance-food.mjs": "4b6398b0a7a225f349ca6138ed83b47f696cc0d6437d5199d8206ff8ae3e7d92",
+    "scripts/generate-ranked-food-sources.mjs": "f0681467189dbaf4bb9082ecf1ff8f7c4be0cd2b650c3c48165deea2f3b818e2",
+    "scripts/lib/input-substance-food.mjs": "75e516c21a9d1e5d710f2fb657cc9852e04c3e968e20a3033fd000cc4e2c7f15",
     "scripts/lib/ranked-publication-sources.mjs": "4b6826bf930e6d64bf9659522aa54a37bdcd28200e74e76816fcec3fdb8bde5c",
     "scripts/lib/shared-reference-attribution.mjs": "8aad3982993fa02a68711d80139be0770b95d58f9ee44b49436241f1ff7d5b11",
     "src/data/nutritionTableMapping.ts": "64533382ab26b8a958b0ab4e1b10d0861615baa5f38be5ff7493ebee72dc0ff1",
     "src/data/rankedFoodSources.mjs": "b4d6c3bbb16e933b00f1be1414a70c7caf10f8ab5b73ebfdf1895c56ba826d56",
     "src/data/relatedSubstanceRelationships.mjs": "e376a72f73bfba545c883b948dfc2003764d16babd1b43579da8d7ab764c0f8b",
+    "src/lib/aggregateFoodComposition.mjs": "04498017c55965fc4964adc0bf8440f5b9ad74de145b4f1d96935578fa6ffdbc",
+    "src/lib/aminoAcidProfileSources.mjs": "0f640bfeb3139eb44406ff3aaaf4811bd106b2fd5711a22e08a5acbb3af10811",
     "system/food-target-research.json": "78e4429dce5634a15c672e9aba66ffe9cc9599261f6efd924364ad127e39e971",
-    "system/ranked-food-publication-sources.json": "8023fc73741828d94e1f09e27bf6a44622870ba37f46da06d7dedeedd2d68d59",
-    "system/ranked-food-source-policy.json": "40a97b7d24a4b797963a20d4c98fecf82e16d69cc64c5d87bb31778857f83b84"
+    "system/ranked-food-publication-sources.json": "3993d60705cbc904486026317c6ed56d8bc0caa23090bd07dc5969a103cf11f0",
+    "system/ranked-food-source-policy.json": "bc2a3466c488f0ed9ff185e14b60d7f52f8ac44e55d46c1672919170568c0483"
   },
   "counts": {
-    "targets": 147,
+    "targets": 148,
     "covered_targets": 112,
     "connections": 995,
     "foods": 79
@@ -2805,6 +2786,11 @@
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "trout-roe",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "trout-roe::dha-docosahexaenoic-acid::commercial salmon trout or lumpfish roe::unspecified"
@@ -3505,6 +3491,11 @@
         {
           "food_id": "oysters",
           "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -10897,7 +10888,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -10951,7 +10941,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -10961,7 +10950,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -11251,12 +11239,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -11555,12 +11537,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -11611,12 +11587,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -17134,7 +17104,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -17196,7 +17165,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -17207,9 +17175,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -17478,12 +17444,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -17812,12 +17772,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -17861,19 +17815,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -18677,7 +18619,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -18745,7 +18686,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -18756,9 +18696,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -18996,12 +18934,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -19270,12 +19202,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -19319,19 +19245,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -20375,7 +20289,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -20386,9 +20299,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -20426,6 +20337,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -20899,12 +20815,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -20936,19 +20846,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -22219,7 +22117,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -22273,7 +22170,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -22283,7 +22179,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -22573,12 +22468,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -22877,12 +22766,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -22933,12 +22816,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -30015,7 +29892,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -30077,7 +29953,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -30088,9 +29963,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -30359,12 +30232,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -30693,12 +30560,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -30742,19 +30603,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -31558,7 +31407,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -31626,7 +31474,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -31637,9 +31484,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -31877,12 +31722,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -32151,12 +31990,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -32200,19 +32033,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -33256,7 +33077,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -33267,9 +33087,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -33307,6 +33125,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -33780,12 +33603,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -33817,19 +33634,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -34846,6 +34651,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-c::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "amaranth",
@@ -38371,7 +38181,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -38433,7 +38242,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -38444,9 +38252,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -38715,12 +38521,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -39049,12 +38849,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -39098,19 +38892,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -39914,7 +39696,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -39982,7 +39763,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -39993,9 +39773,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -40233,12 +40011,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -40507,12 +40279,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -40556,19 +40322,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -41396,7 +41150,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -41450,7 +41203,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -41460,7 +41212,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -41750,12 +41501,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -42054,12 +41799,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -42110,12 +41849,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -42265,11 +41998,6 @@
         },
         {
           "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/pc_choline_moiety_usda_11212",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
-        {
-          "food_id": "edamame",
           "record": "docs/foods/edamame.md#nutrition_supplementary_sources/pc_choline_moiety_usda_11211",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
@@ -42366,11 +42094,6 @@
         {
           "food_id": "sunflower-seeds",
           "record": "docs/foods/sunflower-seeds.md#nutrition_supplementary_sources/pc_choline_moiety_usda_12036",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/pc_choline_moiety_usda_16126",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -46225,7 +45948,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -46236,9 +45958,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -46276,6 +45996,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -46749,12 +46474,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -46786,19 +46505,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -48069,7 +47776,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -48123,7 +47829,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -48133,7 +47838,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -48423,12 +48127,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -48727,12 +48425,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -48783,12 +48475,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -49410,6 +49096,11 @@
         {
           "food_id": "oysters",
           "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -51817,7 +51508,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -51828,9 +51518,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -51868,6 +51556,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -52341,12 +52034,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -52378,19 +52065,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -58152,7 +57827,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -58220,7 +57894,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -58231,9 +57904,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -58471,12 +58142,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -58745,12 +58410,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -58794,19 +58453,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -59634,7 +59281,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -59688,7 +59334,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -59698,7 +59343,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -59988,12 +59632,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -60292,12 +59930,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -60348,12 +59980,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -60975,6 +60601,11 @@
         {
           "food_id": "oysters",
           "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -61863,6 +61494,11 @@
           "source_id": "nutritional-yeast::vitamin-b12::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b12_ug",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -62717,7 +62353,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -62779,7 +62414,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -62790,9 +62424,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -63061,12 +62693,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -63395,12 +63021,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -63444,19 +63064,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -64350,7 +63958,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -64361,9 +63968,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -64401,6 +64006,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -64874,12 +64484,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -64911,19 +64515,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -66194,7 +65786,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -66248,7 +65839,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -66258,7 +65848,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -66548,12 +66137,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -66852,12 +66435,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -66908,12 +66485,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -69648,7 +69219,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -69702,7 +69272,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -69712,7 +69281,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -70002,12 +69570,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -70306,12 +69868,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -70362,12 +69918,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -72715,7 +72265,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -72730,10 +72279,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -72741,15 +72287,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -72812,33 +72353,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -72852,11 +72375,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -75264,7 +74782,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -75275,9 +74792,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -75315,6 +74830,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -75788,12 +75308,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -75825,19 +75339,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -77108,7 +76610,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -77162,7 +76663,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -77172,7 +76672,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -77462,12 +76961,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -77766,12 +77259,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -77822,12 +77309,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -79101,7 +78582,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -79116,10 +78596,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -79127,15 +78604,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -79198,33 +78670,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -79238,11 +78692,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -79971,6 +79420,11 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b12::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -80827,7 +80281,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -80889,7 +80342,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -80900,9 +80352,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -81171,12 +80621,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -81505,12 +80949,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -81554,19 +80992,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -82370,7 +81796,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -82438,7 +81863,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -82449,9 +81873,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -82689,12 +82111,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -82963,12 +82379,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -83012,19 +82422,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -84068,7 +83466,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -84079,9 +83476,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -84119,6 +83514,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -84592,12 +83992,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -84629,19 +84023,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -85559,7 +84941,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -85574,10 +84955,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -85585,15 +84963,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -85656,33 +85029,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -85696,11 +85051,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -87667,7 +87017,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -87735,7 +87084,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -87746,9 +87094,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -87986,12 +87332,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -88260,12 +87600,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b6_mg",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
@@ -88309,19 +87643,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b6",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b6_mg",
-          "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b6",
           "comparison_group": "edible-mass|vitamin-b6|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -91533,7 +90855,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -91548,10 +90869,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -91559,15 +90877,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -91630,33 +90943,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -91670,11 +90965,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -92686,7 +91976,6 @@
             "cucumber",
             "dandelion-greens",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "flax-seeds",
@@ -92740,7 +92029,6 @@
             "sesame-seeds",
             "shrimp",
             "soy",
-            "soy",
             "spinach",
             "spirulina",
             "strawberries",
@@ -92750,7 +92038,6 @@
             "tahini",
             "tart-cherry",
             "thyme",
-            "tofu",
             "tomatoes",
             "tuna",
             "turkey",
@@ -93040,12 +92327,6 @@
         {
           "food_id": "dandelion-greens",
           "record": "docs/foods/dandelion-greens.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -93344,12 +92625,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_choline",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spinach",
           "record": "docs/foods/spinach.md#nutrition_per_100g/choline_mg",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
@@ -93400,12 +92675,6 @@
         {
           "food_id": "thyme",
           "record": "docs/foods/thyme.md#nutrition_per_100g/choline_mg",
-          "comparison_group": "edible-mass|choline|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_choline",
           "comparison_group": "edible-mass|choline|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -94120,7 +93389,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -94135,10 +93403,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -94146,15 +93411,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -94217,33 +93477,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -94257,11 +93499,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -94351,11 +93588,6 @@
         {
           "food_id": "cucumber",
           "record": "docs/foods/cucumber.md#nutrition_supplementary_sources/pc_choline_moiety_usda_11205",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/pc_choline_moiety_usda_11212",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -94456,11 +93688,6 @@
         {
           "food_id": "sunflower-seeds",
           "record": "docs/foods/sunflower-seeds.md#nutrition_supplementary_sources/pc_choline_moiety_usda_12036",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/pc_choline_moiety_usda_16126",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -95294,7 +94521,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -95305,9 +94531,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -95345,6 +94569,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "reason": "Unsupported unit conversion"
         },
         {
           "food_id": "cacao-powder",
@@ -95818,12 +95047,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/folate_ug",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
@@ -95855,19 +95078,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b9",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/folate_ug",
-          "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b9",
           "comparison_group": "edible-mass|vitamin-b9|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -102092,6 +101303,11 @@
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/selenium_ug",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -104756,6 +103972,11 @@
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/selenium_ug",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -107197,6 +106418,11 @@
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/selenium_ug",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -108615,7 +107841,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -108677,7 +107902,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -108688,9 +107912,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -108959,12 +108181,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -109293,12 +108509,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -109342,19 +108552,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -110228,6 +109426,11 @@
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-c::broccoli sprouts raw sprout material not mature broccoli::raw"
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "amaranth",
@@ -112720,6 +111923,11 @@
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "trout-roe",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "trout-roe::dha-docosahexaenoic-acid::commercial salmon trout or lumpfish roe::unspecified"
@@ -113420,6 +112628,11 @@
         {
           "food_id": "oysters",
           "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -115742,7 +114955,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -115757,10 +114969,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -115768,15 +114977,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -115839,33 +115043,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -115879,11 +115065,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -117368,7 +116549,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -117430,7 +116610,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -117441,9 +116620,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -117712,12 +116889,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -118046,12 +117217,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -118095,19 +117260,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -121416,6 +120569,562 @@
       ]
     },
     {
+      "target_id": "BRS4-FM1-PM1|phosphorus",
+      "pm_id": "BRS4-FM1-PM1",
+      "pm_page": "/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function",
+      "substance_id": "phosphorus",
+      "brs": "BRS4",
+      "relationship_ids": [
+        "BRS4-FM1-PM1::PM1-DIT-6"
+      ],
+      "limitations": [
+        "This establishes the substrate requirement and the dietary supply route. Food phosphorus values do not measure mitochondrial phosphate delivery. The sources do not show increased ATP production or cognitive benefit from extra dietary phosphorus when status is adequate."
+      ],
+      "status": "admitted",
+      "ranking_status": "held",
+      "hold": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked.",
+      "selected": [],
+      "comparisons": [],
+      "excluded": [
+        {
+          "food_id": "almonds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "amaranth",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "anchovies",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "apples",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "asparagus",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "aubergine",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "avocado",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "bananas",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "barley",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "beef",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "beetroot",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "bell-peppers",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "black-beans",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "black-tea",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "blueberries",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "brazil-nuts",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "broccoli",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "brussels-sprouts",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "buckwheat",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "butter",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cabbage",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cacao-powder",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "capers",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "carrots",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cashews",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cauliflower",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cheddar-cheese",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cherries",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "chia-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "chicken-liver",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "chicken",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "chickpeas",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "chicory-root",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cilantro",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cinnamon",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "clams",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cloves",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cocoa",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cod",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "coffee",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "corn",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cranberries",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "cucumber",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "dandelion-greens",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "dark-chocolate",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "edamame",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "egg-yolks",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "eggs",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "fermented-hot-sauce",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "flax-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "garlic",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "ghee",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "ginger",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "grapes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "greek-yogurt",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "heart",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "herring",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "kale",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "kefir",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "kidney-beans",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "kidney",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "kimchi",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "lamb",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "leeks",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "lemon",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "lentils",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "liver",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "lupins",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "mackerel",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "maitake-mushroom",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "milk",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "miso",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "mushrooms",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "mussels",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "natto",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "nori",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "oats",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "olives",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "onions",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "oranges",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "oyster-mushroom",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "oysters",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "parsley",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "peanuts",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "pears",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "peas",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "peppermint",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "pistachios",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "pomegranates",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "pork",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "potatoes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "pumpkin-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "quinoa",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "radicchio",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "raspberries",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "rice",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "rice",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "romaine-lettuce",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "rosemary",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "salmon-roe",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "salmon",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "sardines",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "sauerkraut",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "scallops",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "sesame-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "shiitake-mushroom",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "shrimp",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "soy",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "spelt",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "spinach",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "spirulina",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "strawberries",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "sunflower-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "sweet-potatoes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "swiss-chard",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tahini",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tart-cherry",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tempeh",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "thyme",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tofu",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tomatoes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "tuna",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "turkey",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "turmeric",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "vinegar-pickles",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "vinegar",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "walnuts",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "wasabi",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "watercress",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "watermelon",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "wheat-germ",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "wheat",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        }
+      ]
+    },
+    {
       "target_id": "BRS4-FM1-PM1|vitamin-b2",
       "pm_id": "BRS4-FM1-PM1",
       "pm_page": "/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function",
@@ -122101,7 +121810,6 @@
             "dandelion-greens",
             "dark-chocolate",
             "edamame",
-            "edamame",
             "egg-yolks",
             "eggs",
             "fermented-hot-sauce",
@@ -122163,7 +121871,6 @@
             "shiitake-mushroom",
             "shrimp",
             "soy",
-            "soy",
             "spelt",
             "spinach",
             "spirulina",
@@ -122174,9 +121881,7 @@
             "tahini",
             "tart-cherry",
             "tempeh",
-            "tempeh",
             "thyme",
-            "tofu",
             "tofu",
             "tomatoes",
             "tuna",
@@ -122445,12 +122150,6 @@
         {
           "food_id": "dark-chocolate",
           "record": "docs/foods/dark-chocolate.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -122779,12 +122478,6 @@
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
           "food_id": "spelt",
           "record": "docs/foods/spelt.md#nutrition_per_100g/vitamin_b2_mg",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
@@ -122828,19 +122521,7 @@
         },
         {
           "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_172467_vitamin_b2",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tempeh",
           "record": "docs/foods/tempeh.md#nutrition_per_100g/vitamin_b2_mg",
-          "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
-          "reason": "Below the provisional one-tenth threshold inside this basis."
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_vitamin_b2",
           "comparison_group": "edible-mass|vitamin-b2|per 100 g edible portion",
           "reason": "Below the provisional one-tenth threshold inside this basis."
         },
@@ -126370,7 +126051,6 @@
             "chicken",
             "chicken",
             "chickpeas",
-            "edamame",
             "eggs",
             "eggs",
             "kidney-beans",
@@ -126385,10 +126065,7 @@
             "salmon",
             "sardines",
             "sardines",
-            "soy",
             "sunflower-seeds",
-            "tempeh",
-            "tofu",
             "tofu",
             "tuna",
             "tuna",
@@ -126396,15 +126073,10 @@
           ],
           "threshold": 10,
           "threshold_status": "provisional",
-          "ranked": 25
+          "ranked": 21
         }
       ],
       "excluded": [
-        {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174270_methionine",
-          "reason": "No authorised compatible comparison pool for this measurement basis"
-        },
         {
           "food_id": "lentils",
           "record": "docs/foods/lentils.md#nutrition_amino_acid_profiles/usda-sr-172421/amino_acids/methionine",
@@ -126467,33 +126139,15 @@
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "soy",
-          "record": "docs/foods/soy.md#nutrition_supplementary_sources/usda_174271_methionine",
-          "relative_power": 20.626151012891345,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "tofu",
           "record": "docs/foods/tofu.md#nutrition_amino_acid_profiles/usda-sr-172475/amino_acids/methionine",
           "relative_power": 19.429097605893187,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
-          "food_id": "tempeh",
-          "record": "docs/foods/tempeh.md#nutrition_supplementary_sources/usda_174272_methionine",
-          "relative_power": 16.114180478821364,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
           "food_id": "almonds",
           "record": "docs/foods/almonds.md#nutrition_amino_acid_profiles/usda-sr-170567/amino_acids/methionine",
           "relative_power": 14.456721915285451,
-          "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "edamame",
-          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_methionine",
-          "relative_power": 12.98342541436464,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
         },
         {
@@ -126507,11 +126161,6 @@
           "record": "docs/foods/chickpeas.md#nutrition_amino_acid_profiles/usda-sr-173757/amino_acids/methionine",
           "relative_power": 10.681399631675875,
           "reason": "Qualifies but outside maximum 10; equal-power ties use canonical food ID"
-        },
-        {
-          "food_id": "tofu",
-          "record": "docs/foods/tofu.md#nutrition_supplementary_sources/usda_172448_methionine",
-          "reason": "Duplicate food identity in another qualifying comparison group"
         }
       ]
     },
@@ -137015,6 +136664,11 @@
         {
           "food_id": "oysters",
           "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "salmon",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {

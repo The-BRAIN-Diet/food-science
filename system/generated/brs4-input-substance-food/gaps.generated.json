@@ -149,8 +149,8 @@
     {
       "pm_id": "BRS4-FM1-PM1",
       "record": "docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function.mdx",
-      "accepted_relationships": 6,
-      "structured_atoms": 5
+      "accepted_relationships": 7,
+      "structured_atoms": 6
     },
     {
       "pm_id": "BRS4-FM1-PM10",
