@@ -148,7 +148,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 100, preparation: "ground lamb, weighed raw before cooking", observations: {
   "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
@@ -165,8 +165,6 @@ Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats i
 <FoodKeyNutritionalHighlights>
 
 - **Reference cut.** The main composition figures describe ground lamb weighed raw. They cannot be applied directly to a cooked cut or processed product.
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
 
 </FoodKeyNutritionalHighlights>
 
@@ -241,11 +239,11 @@ Pair lamb with lentils, vegetables and whole grains for variety and fibre.
 
 <span id="food-source-1" />
 
-[1] Beard et al. (2003). [Iron deficiency and neural functioning](/docs/papers/BRAIN-Diet-References#beard_iron_2003). Heme iron from animal foods is absorbed more efficiently than non-heme iron from plant foods, helping support iron status where requirements are higher or intake is marginal.
+[1] Beard et al. (2003). [Iron deficiency and neural functioning](/docs/papers/BRAIN-Diet-References#beard_iron_2003). Reviews iron deficiency and nervous system function.
 
 <span id="food-source-2" />
 
-[2] Avgerinos et al. (2018). [Creatine supplementation and cognitive performance](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018). Creatine contributes to ATP buffering and rapid energy availability in excitable tissues, with organ meats and red meats among the richer dietary sources.
+[2] Avgerinos et al. (2018). [Creatine supplementation and cognitive performance](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018). Reviews creatine supplementation and cognitive outcomes. The lamb composition reference is [7].
 
 <span id="food-source-3" />
 
@@ -253,15 +251,15 @@ Pair lamb with lentils, vegetables and whole grains for variety and fibre.
 
 <span id="food-source-4" />
 
-[4] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Use **herbs rich in polyphenols** (rosemary, thyme, oregano) in rubs and marinades; these traditional seasonings can help limit lipid oxidation during cooking while adding antioxidant compounds to the meal.
+[4] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Measured lipid oxidation and colour after adding plant extracts to cooked ground beef.
 
 <span id="food-source-5" />
 
-[5] Gibson et al. (2006). [Improving the bioavailability of nutrients in plant foods at the household level](/docs/papers/BRAIN-Diet-References#gibson_improving_bioavailability_2006). Combine lamb with **legumes** (lentils, chickpeas) in Mediterranean-style dishes so lamb supplies highly bioavailable iron, zinc, and B12 while legumes contribute fibre and plant polyphenols for cardiometabolic balance.
+[5] Gibson et al. (2006). [Improving the bioavailability of nutrients in plant foods at the household level](/docs/papers/BRAIN-Diet-References#gibson_improving_bioavailability_2006). Reviews household methods for improving nutrient bioavailability in plant foods.
 
 <span id="food-source-6" />
 
-[6] Toldrá et al. (2010). [Handbook of Meat Processing](/docs/papers/BRAIN-Diet-References#toldra_meat_processing_2010). Include **acidic ingredients** such as tomatoes, lemon, or yogurt-based marinades to support tenderisation, improve palatability, and shift overall meal composition toward a more plant-forward pattern.
+[6] Toldrá et al. (2010). [Handbook of Meat Processing](/docs/papers/BRAIN-Diet-References#toldra_meat_processing_2010). General reference on meat processing.
 
 <span id="food-source-7" />
 

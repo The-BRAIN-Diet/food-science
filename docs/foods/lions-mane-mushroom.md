@@ -159,11 +159,11 @@ Slice and sauté as an ingredient in vegetable dishes.
 
 <span id="food-source-1" />
 
-[1] Mushrooms including lion's mane supply beta-glucans and fungal polysaccharides studied for immune and gut effects. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+[1] Starck et al. (2024). [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024). Reviews mushrooms as dietary vitamin D sources.
 
 <span id="food-source-2" />
 
-[2] Dietary bioactives from fungi may interact with gut microbiota composition. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). Reviews food bioactives and microbial metabolites. It does not provide a lion’s mane fruiting-body assay.
 
 <span id="food-source-3" />
 

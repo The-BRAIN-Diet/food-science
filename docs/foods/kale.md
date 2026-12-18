@@ -361,6 +361,7 @@ Kale combines the fibre of a leafy vegetable with vitamin C, folate and caroteno
 <FoodKeyNutritionalHighlights>
 
 - **Preparation matters.** The composition table describes raw kale. Cooking changes the weight and can change nutrient retention.
+- **Lutein and zeaxanthin.** The raw USDA panel reports the two pigments together. The separate zeaxanthin result comes from a different kale sample and uses a dry-matter basis [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
 
@@ -418,7 +419,7 @@ Shred raw leaves into a salad or cook them briefly for a side dish.
 
 <span id="food-source-1" />
 
-[1] Boiling spinach, kale, and other greens can reduce oxalate load, improving mineral bioavailability. Chai & Liebman 2005. [Effect of Different Cooking Methods on Vegetable Oxalate Content](/docs/papers/BRAIN-Diet-References#chai_effect_2005)
+[1] Chai & Liebman (2005). [Effect of Different Cooking Methods on Vegetable Oxalate Content](/docs/papers/BRAIN-Diet-References#chai_effect_2005). Compared vegetable oxalate after different cooking methods. The study measured oxalate content.
 
 <span id="food-source-2" />
 

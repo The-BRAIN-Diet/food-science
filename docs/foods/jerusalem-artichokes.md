@@ -160,11 +160,11 @@ Roast the tubers as a side dish or blend them into soup.
 
 <span id="food-source-1" />
 
-[1] Jerusalem artichokes are among the richest dietary sources of inulin-type prebiotic fibre. Pouille et al. 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)
+[1] Pouille et al. (2022). [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022). A review of chicory and its constituents. The Jerusalem-artichoke food measurement is in reference [3].
 
 <span id="food-source-2" />
 
-[2] Prebiotic fermentable fibre intake modulates gut microbiota and stress-related biomarkers. Schmidt et al. 2015. [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015)
+[2] Schmidt et al. (2015). [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015). Assessed stress-related endpoints in volunteers given defined prebiotic formulations.
 
 <span id="food-source-3" />
 

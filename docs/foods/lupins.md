@@ -62,8 +62,8 @@ nutrition_source:
       basis: per 100 g edible portion
       last_checked: '2026-08-15'
 amino_acid_strengths: Lysine-rich relative to grains.
-limiting_amino_acids: Lower in methionine and cysteine (DIAAS ~65–70).
-complementary_pairings: Rice, oats, barley, or other grains to complete essential amino acid profile.
+limiting_amino_acids: Sulphur-containing amino acids are comparatively less abundant.
+complementary_pairings: Grains and pulses can contribute complementary amino-acid profiles across a varied diet.
 main_image: /img/foods/lupins/lupins_medium.webp
 legacy_list_image: /img/foods/lupins/lupins_thumb.webp
 legacy_main_image: /img/foods/lupins/lupins_medium.webp
@@ -131,7 +131,7 @@ food_page_layout: integrated
 safety_priority: true
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
 export const benefitServing = {grams: 75, preparation: "ready-to-eat cooked lupins, drained"}
@@ -148,14 +148,13 @@ Lupins are legumes rich in plant protein and fibre. They can be used as ready-to
 
 - **Raw and ready-to-eat forms.** Dry-seed nutrient concentrations cannot be transferred to cooked or brined beans.
 
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
-
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** A small side portion, around 75 g drained, refers to ready-to-eat lupins. Check salt on the brine product label.
-- **Bitter lupins and allergies.** Choose ready-to-eat or commercially debittered food-grade products. Avoid untreated bitter seeds and check labels if you have a lupin allergy [[4]](#food-source-4).
+- **Bitter lupins.** Choose ready-to-eat or commercially debittered food-grade products. Avoid untreated bitter seeds [[4]](#food-source-4).
+- **Allergy.** People with lupin allergy should avoid lupin. Some people with peanut allergy can also react to lupin, so check food labels [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 

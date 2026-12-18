@@ -113,7 +113,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
 <FoodOverview hasScience>
@@ -127,8 +127,6 @@ Lumpfish roe is commonly sold salted and sometimes coloured. It is usually serve
 <FoodKeyNutritionalHighlights>
 
 - **Product-specific amounts.** Existing omega-3 estimates do not establish amounts for a particular retail jar. Use the label for salt and serving information.
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
 
 </FoodKeyNutritionalHighlights>
 
@@ -179,7 +177,7 @@ Use a small spoonful over unsalted vegetables or toast.
 
 <span id="food-source-1" />
 
-[1] Sodium and formulation for lumpfish caviar are **label-dependent**; BRAIN Diet emphasis remains on **whole-food salmonid roe** when maximizing omega-3 quality per unit sodium. Patrick et al. 2019. [Role of phosphatidylcholine‐DHA in preventing APOE4‐associated Alzheimer's disease](/docs/papers/BRAIN-Diet-References#patrick_role_2019)
+[1] Patrick et al. (2019). [Role of phosphatidylcholine‐DHA in preventing APOE4‐associated Alzheimer's disease](/docs/papers/BRAIN-Diet-References#patrick_role_2019). Discusses phosphatidylcholine-DHA and APOE4. The fish roe composition comparison is reference [2].
 
 <span id="food-source-2" />
 

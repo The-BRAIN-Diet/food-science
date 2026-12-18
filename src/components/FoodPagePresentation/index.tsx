@@ -622,7 +622,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
 
     }
   }
-  const wheelHref = '/explore/food-wheel/two-ring/?food=' + encodeURIComponent(foodId);
   const relatedPmLinks = new Map(relationships
     .filter(relationship => !principalPms.has(relationship.pm))
     .map(relationship => [relationship.pm, relationship.pm_page]));
@@ -648,7 +647,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       {children}
       {(selected.length > 0 || (!rows.length && !relationships.length)) && <CompositionEvidenceGroups relationships={selected}
         publicContributions={publicContributions} consolidatedRelationships={consolidatedRelationships} />}
-      <p><a href={wheelHref}>Explore {metadata.title} in the Food Wheel</a>.</p>
       {relatedPmLinks.size > 0 && <details>
         <summary>Related mechanism records</summary>
         <ul>{[...relatedPmLinks].map(([pm, href]) => <li key={pm}><a href={href}>{pm}</a></li>)}</ul>

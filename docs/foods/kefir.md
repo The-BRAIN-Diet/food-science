@@ -78,7 +78,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
 <FoodOverview hasScience>
@@ -92,8 +92,6 @@ Kefir is a fermented milk drink with a tangy flavour. It retains milk nutrients 
 <FoodKeyNutritionalHighlights>
 
 - **Choose the matching product.** The composition panel describes one plain low-fat kefir. Culture content and added ingredients vary by brand.
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
 
 </FoodKeyNutritionalHighlights>
 

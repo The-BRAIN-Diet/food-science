@@ -183,8 +183,8 @@ Slice and rinse between the layers to remove grit, then soften gently.
 
 <span id="food-source-1" />
 
-[1] Allium vegetables including leeks supply organosulfur compounds and prebiotic fructans. Nicastro et al. 2015. [Garlic and onions: their cancer prevention properties](/docs/papers/BRAIN-Diet-References#nicastro_garlic_onions_2015)
+[1] Nicastro et al. (2015). [Garlic and onions: their cancer prevention properties](/docs/papers/BRAIN-Diet-References#nicastro_garlic_onions_2015). A review centred on garlic and onions.
 
 <span id="food-source-2" />
 
-[2] Fermentable fibres from alliums support beneficial gut microbiota taxa. Pouille et al. 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)
+[2] Pouille et al. (2022). [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022). A review of chicory and its constituents.

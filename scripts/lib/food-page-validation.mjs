@@ -1,3 +1,4 @@
+import {validateAminoAcidProfile} from '../../src/lib/aggregateFoodComposition.mjs';
 import {INTEGRATED_FOOD_OVERVIEW} from "./food-overview-section.mjs"
 /**
  * Shared validation logic for food pages.
@@ -96,6 +97,9 @@ export function getFoodSlugs(foodsDir) {
 }
 
 export function requiresEaaSection(slug, nutrition, frontMatter = {}) {
+  // Integrated pages show the profile only when the table has validated observations.
+  if (frontMatter.food_page_layout === 'integrated' &&
+      !(frontMatter.nutrition_amino_acid_profiles ?? []).some(profile => !validateAminoAcidProfile(profile).length)) return false
   if (frontMatter?.eaa_profile_applicable === true) return true
   if (frontMatter?.eaa_profile_applicable === false) return false
   if (EAA_EXCLUDE_SLUGS.has(slug)) return false

@@ -91,8 +91,8 @@ Use the label to compare plain and flavoured products and follow storage instruc
 
 <span id="food-source-1" />
 
-[1] Kombucha fermentation produces organic acids and polyphenols in a tea-based matrix. Checa-Ros et al. 2021. [Current Evidence on the Role of the Gut Microbiome in ADHD Pathophysiology and Therapeutic Implications](/docs/papers/BRAIN-Diet-References#checa-ros_current_2021)
+[1] Checa-Ros et al. (2021). [Current Evidence on the Role of the Gut Microbiome in ADHD Pathophysiology and Therapeutic Implications](/docs/papers/BRAIN-Diet-References#checa-ros_current_2021). Reviews the gut microbiome in ADHD. This is general research context.
 
 <span id="food-source-2" />
 
-[2] Tea polyphenols combined with fermentation metabolites may influence gut microbiota composition. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). Reviews food bioactives, gut microbes and their metabolites.

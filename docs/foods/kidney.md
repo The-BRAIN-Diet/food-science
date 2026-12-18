@@ -71,7 +71,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 75, preparation: "beef kidney, weighed raw before cooking", observations: {
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
@@ -88,8 +88,6 @@ Beef kidney is an organ meat that supplies vitamin B12, selenium and iron. It ha
 <FoodKeyNutritionalHighlights>
 
 - **Concentrated minerals and vitamins.** The raw beef-kidney panel is particularly rich in B12, riboflavin and selenium.
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
 
 </FoodKeyNutritionalHighlights>
 

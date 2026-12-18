@@ -85,8 +85,8 @@ Steep the leaves to the strength you prefer.
 
 <span id="food-source-1" />
 
-[1] Melissa officinalis (lemon balm) is studied for calm and cognitive effects in herbal trials. Perry et al. 2018. [A randomised double-blind placebo-controlled pilot trial of a combined extract of sage, rosemary and melissa, traditional herbal medicines, on the enhancement of memory in normal healthy subjects, including influence of age](/docs/papers/BRAIN-Diet-References#perry_sage_rosemary_melissa_2018)
+[1] Perry et al. (2018). [A randomised double-blind placebo-controlled pilot trial of a combined extract of sage, rosemary and melissa, traditional herbal medicines, on the enhancement of memory in normal healthy subjects, including influence of age](/docs/papers/BRAIN-Diet-References#perry_sage_rosemary_melissa_2018). A pilot trial of a combined sage, rosemary and lemon balm extract in healthy participants. The findings apply to that extract.
 
 <span id="food-source-2" />
 
-[2] Herbal teas contribute polyphenol bioactives with neuromodulatory relevance. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)
+[2] Bruni et al. (2021). [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021). Reviews herbal preparations studied in relation to GABA and sleep.

@@ -50,8 +50,8 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 amino_acid_strengths: Lysine-rich relative to grains.
-limiting_amino_acids: Lower in methionine and cysteine (DIAAS ~65–70).
-complementary_pairings: 'Rice, oats, barley, or other grains to complete essential amino acid profile.'
+limiting_amino_acids: Sulphur-containing amino acids are comparatively less abundant.
+complementary_pairings: Grains and pulses can contribute complementary amino-acid profiles across a varied diet.
 main_image: /img/foods/kidney-beans/kidney-beans_medium.webp
 legacy_list_image: /img/foods/kidney-beans/kidney-beans_thumb.webp
 legacy_main_image: /img/foods/kidney-beans/kidney-beans_medium.webp
