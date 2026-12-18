@@ -159,10 +159,9 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 
 <FoodKeyNutritionalHighlights>
 
-- **Provitamin A.** The recorded 80 g raw portion provides about 6.6 mg beta-carotene, which the body can convert to vitamin A [[4]](#food-source-4).
-- Lutein and zeaxanthin have constituent-level visual and cognitive literature; that is not a carrot trial [[3]](#food-source-3).
+- **Provitamin A.** An 80 g raw portion provides about 6.6 mg beta-carotene and 668 µg vitamin A expressed as retinol activity equivalents (RAE). The body can convert beta-carotene to vitamin A; the RAE value is not a measurement of preformed retinol [[4]](#food-source-4).
+- Lutein and zeaxanthin have been studied in relation to vision and cognition; the cited evidence does not establish a carrot-specific effect [[3]](#food-source-3).
 - Low energy density with meaningful fibre per 100 g.
-- Pair with olive oil, avocado, or other fats in salads and cooked dishes [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
@@ -183,7 +182,7 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 ### Synergies
 
 - Try grated carrot with an oil-based dressing. In a human study, adding fat to mixed salad dressing increased carotenoid absorption [[2]](#food-source-2).
-- Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Add carrots alongside vegetables of different colours for variety.
 
 ### Preparation
 

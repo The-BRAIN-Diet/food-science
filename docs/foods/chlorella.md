@@ -2,7 +2,7 @@
 id: chlorella
 title: Chlorella
 sidebar_label: Chlorella
-description: Algae with bioavailable true vitamin B12 and antioxidant support
+description: Algal powder with product-specific vitamin B12 composition
 tags:
   - Food
   - Chlorella

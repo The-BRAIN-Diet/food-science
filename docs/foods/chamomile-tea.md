@@ -2,7 +2,7 @@
 id: chamomile-tea
 title: Chamomile Tea
 sidebar_label: Chamomile Tea
-description: Apigenin for sleep support via benzodiazepine receptor binding
+description: Caffeine-free floral infusion with variable plant-compound content
 tags:
   - Food
   - Chamomile Tea
@@ -55,7 +55,7 @@ Chamomile tea is a floral infusion. Its composition depends on the plant materia
 
 <FoodKeyNutritionalHighlights>
 
-- Apigenin-rich herbal infusion with GABAergic receptor-binding interest [[1]](#food-source-1).
+- Chamomile contains plant compounds including apigenin, which is studied in relation to sleep. The cited review does not establish the effect of an ordinary cup [[1]](#food-source-1).
 - Caffeine-free evening beverage option.
 - Polyphenol yield varies with steep time and flower quality.
 - Culinary/tea doses differ from concentrated extract trials [[1]](#food-source-1).
@@ -76,15 +76,9 @@ Chamomile tea is a floral infusion. Its composition depends on the plant materia
 
 ## Food Context
 
-### Synergies
-
-- Best consumed as tea in evening
-- Part of sleep-supportive evening routine
-
 ### Preparation
 
-- Steep 5-10 minutes for optimal extraction
-- Can be combined with other calming herbs
+- Brew according to the pack instructions. Enjoy it alone or blended with other herbs for flavour.
 
 </section>
 

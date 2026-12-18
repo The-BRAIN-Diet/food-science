@@ -2,9 +2,7 @@
 id: cocoa
 title: Cocoa
 sidebar_label: Cocoa
-description: >-
-  Processed cocoa products — flavanol-rich when unsweetened; see cacao powder
-  and dark chocolate for sourcing.
+description: Unsweetened cocoa powder with processing-dependent flavanol content
 tags:
   - Food
   - Vegan
@@ -289,6 +287,7 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 <FoodKeyNutritionalHighlights>
 
 - **Processing and flavanols.** Alkalisation can lower flavanol concentrations. The generic unsweetened powder panel shared by both pages does not resolve mineral or fibre differences between products [[1]](#food-source-1).
+- **Epicatechin.** This cocoa flavanol is documented in cocoa products, but its amount varies with processing; the existing estimates do not establish a product-specific serving dose [[7]](#food-source-7).
 - **Product-specific evidence.** Cocoa flavanol studies used particular preparations. The cited outcomes do not establish the response to a spoonful of generic powder [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
@@ -311,7 +310,7 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 
 - Prefer **unsweetened** cocoa powder with no added sugars, syrups, or fillers — avoid drinking-chocolate mixes and sweetened instant cocoa where sugar is the primary ingredient.
 - When choosing cocoa-based drinks or products, select **low-sugar** or unsweetened formats and sweeten lightly only if needed; for bar chocolate, follow the [`Dark Chocolate`](/docs/foods/dark-chocolate) page guidance (typically ≥70% cocoa, minimal added sugar).
-- For minimally processed, higher-flavanol powder, use [`Cacao Powder`](/docs/foods/cacao-powder) instead of heavily alkalised cocoa.
+- Natural and alkalised powders may differ in flavanol content. The [Cacao Powder](/docs/foods/cacao-powder/) page uses the same generic nutrient panel; actual product data are needed to compare concentrations.
 - If contaminant testing is available, look for results for cadmium and lead on the product or batch. Origin can inform sourcing but cannot establish a particular batch’s concentrations [[5]](#food-source-5).
 
 ### Synergies
@@ -322,7 +321,7 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 
 ### Preparation
 
-- Favour no-heat or low-heat applications when aiming to preserve remaining flavanol content.
+- Stir into oats, yoghurt or smoothies, or use in baking.
 - Store airtight in a cool, dry place away from light.
 - If using in heated recipes, expect further flavour and bioactive shifts with temperature and process [[1]](#food-source-1).
 

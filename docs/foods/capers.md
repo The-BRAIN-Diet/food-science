@@ -142,8 +142,6 @@ Capers are flower buds usually preserved in salt or brine. A few buds add sharpn
 - Quercetin mean 32.82 mg per 100 g fresh weight in commercial capers (chromatography without hydrolysis; n=17) [[1]](#food-source-1) [[2]](#food-source-2).
 - This value is not the USDA canned-capers flavonoid panel and not quercetin 3-O-rutinoside.
 - Low energy density (23 kcal per 100 g); practical intake is seasoning-scale.
-- Flavonoid-rich dietary patterns link to cognitive improvements in human trials [[3]](#food-source-3).
-- Rinse high-sodium pickled capers; buying jars preserved in extra virgin olive oil is an even better strategy; use as a polyphenol booster in Mediterranean-style dishes.
 
 </FoodKeyNutritionalHighlights>
 
@@ -169,7 +167,7 @@ Capers are flower buds usually preserved in salt or brine. A few buds add sharpn
 ### Preparation
 
 - Can be used as seasoning or condiment
-- Rinse if high-sodium pickled variety
+- Rinse brined capers if desired and compare salt or sodium on the label. Oil preservation alone does not establish a lower sodium content.
 
 </section>
 
@@ -201,4 +199,4 @@ Capers are flower buds usually preserved in salt or brine. A few buds add sharpn
 
 <span id="food-source-3" />
 
-[3] Flavonoid-rich dietary patterns link to cognitive improvements in human trials. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[3] Neshatdoust et al. (2016). [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016). Dietary-pattern research, not a caper feeding trial or evidence of cognitive effects from capers.

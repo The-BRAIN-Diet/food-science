@@ -2,7 +2,7 @@
 id: cilantro
 title: Cilantro
 sidebar_label: Cilantro
-description: Herb with potential heavy metal chelation properties
+description: Fresh coriander leaf used as a culinary herb
 tags:
   - Food
   - Cilantro
@@ -67,8 +67,8 @@ Fresh cilantro, also called coriander leaf, is usually used for its citrus-like 
 
 <FoodKeyNutritionalHighlights>
 
-- Fresh herb polyphenols at negligible calorie contribution [[1]](#food-source-1).
-- Culinary garnish increasing phytochemical diversity [[2]](#food-source-2).
+- The raw coriander-leaf record contains vitamin K and carotenoids [[1]](#food-source-1); a small garnish supplies far less than the 100 g reference.
+- Add fresh coriander for variety in flavour and plant ingredients.
 - Fat-soluble flavour compounds released in oily dressings.
 - Genetic taste variation (soapiness) affects palatability, not nutrient profile.
 
@@ -120,8 +120,8 @@ Fresh cilantro, also called coriander leaf, is usually used for its citrus-like 
 
 <span id="food-source-1" />
 
-[1] Fresh herb polyphenols at negligible calorie contribution. de Oliveira & Chávez 2022. [Parsley (Petroselinum crispum Mill.): A source of bioactive compounds as a domestic strategy to minimize cholesterol oxidation during the thermal preparation of omelets](/docs/papers/BRAIN-Diet-References#de_oliveira_parsley_2022)
+[1] USDA FoodData Central (2018). [Coriander (cilantro) leaves, raw, FDC 169997](/docs/papers/BRAIN-Diet-References#batchc_fdc_169997).
 
 <span id="food-source-2" />
 
-[2] Culinary garnish increasing phytochemical diversity. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). General background review, not evidence of a coriander-leaf intervention.

@@ -95,8 +95,8 @@ Crab is a lean shellfish with protein, vitamin B12 and minerals. Snow crab and k
 
 <FoodKeyNutritionalHighlights>
 
-- Complete, highly digestible protein at moderate energy density (~69 kcal per 100 g) [[1]](#food-source-1).
-- Supplies meaningful **zinc**, **selenium**, and **vitamin B12** for lean shellfish [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+- The frozen snow-crab leg reference contains about 69 kcal and 15.5 g protein per 100 g edible meat [[1]](#food-source-1).
+- The snow-crab reference reports zinc, selenium and vitamin B12 [[1]](#food-source-1). Cooked king-crab nutrient records apply to a different material [[5]](#food-source-5).
 - Lower fat than many fatty red-meat patterns when minimally processed.
 - Mineral levels vary by species and preparation; table reflects snow crab legs (frozen).
 
@@ -113,6 +113,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Use edible meat weight for comparisons. The main panel describes frozen snow crab legs, and the linked cooked king crab observations apply to a different material.
+- **Cooking safety.** Check whether the package is raw or precooked. Follow the package instructions; cook raw crab thoroughly until the flesh is opaque and white or pearly. Defrost and reheat precooked products according to their instructions. [FoodSafety.gov guidance](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
 </NutritionalGuidanceAndSafety>
 
@@ -136,8 +137,7 @@ The U.S. FDA and EPA publish [joint advice on fish and shellfish mercury](https:
 
 ### Preparation
 
-- Steam, bake, or lightly sauté to preserve texture; avoid overcooking, which toughens the protein matrix.
-- Reheat frozen crab gently; added butter, cream, or salty sauces shift the meal pattern away from the lean profile described here.
+- Steam or bake according to the product's cooking instructions. Serve with vegetables or grains; added butter, cream or salty sauces change the nutritional profile of the meal.
 
 </section>
 
@@ -173,7 +173,7 @@ The U.S. FDA and EPA publish [joint advice on fish and shellfish mercury](https:
 
 <span id="food-source-1" />
 
-[1] Complete, highly digestible protein at moderate energy density (~69 kcal per 100 g). FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+[1] USDA FoodData Central (2026). [Snow crab, legs only, frozen, FDC 2747670](/docs/papers/BRAIN-Diet-References#batchc_fdc_2747670). Undated composition record, accessed in 2026.
 
 <span id="food-source-2" />
 

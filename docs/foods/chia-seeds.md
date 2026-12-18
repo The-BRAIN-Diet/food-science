@@ -205,13 +205,12 @@ Use chia alongside a variety of protein foods.
 
 ### Synergies
 
-- Part of diverse seed intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Limited ALA-to-DHA conversion; consider algal DHA for direct omega-3 support; conversion from ALA is less than 5% in most adults
+- Add chia to meals alongside a variety of other seeds, grains and fruit.
+- The conversion of ALA to DHA is limited and varies between people. Chia supplies ALA, not preformed EPA or DHA.
 
 ### Preparation
 
-- Can be consumed raw, soaked, or in recipes; soaking creates gel-like consistency
-- Supports gut health via soluble fiber; prebiotic fibres support Bifidobacterium, Akkermansia; ↑ butyrate production; improved gut barrier
+- Stir chia into yoghurt, oats or other moist foods; soaking produces a gel-like consistency.
 
 </section>
 
@@ -253,4 +252,4 @@ Use chia alongside a variety of protein foods.
 
 <span id="food-source-2" />
 
-[2] Foods (2023). [Physico-Chemical and Nutritional Properties of Chia Seeds from Latin American Countries](/docs/papers/BRAIN-Diet-References#batchc_chia_amino_acids_2023). The amino-acid profile and limiting amino acid depend on the material analysed and the comparison used.
+[2] Vera-Cespedes et al. (2023). [Physico-Chemical and Nutritional Properties of Chia Seeds from Latin American Countries](/docs/papers/BRAIN-Diet-References#batchc_chia_amino_acids_2023). The amino-acid profile and limiting amino acid depend on the material analysed and the comparison used.

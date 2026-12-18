@@ -2,9 +2,7 @@
 id: cacao-powder
 title: Cacao Powder
 sidebar_label: Cacao Powder
-description: >-
-  Minimally processed cacao powder with higher native flavanol retention
-  relative to more processed cocoa products.
+description: Unsweetened cacao powder with processing-dependent flavanol content
 tags:
   - Food
   - Cacao Powder
@@ -267,6 +265,7 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 <FoodKeyNutritionalHighlights>
 
 - **Processing and flavanols.** Alkalisation can lower flavanol concentrations. The generic unsweetened powder panel shared by both pages does not resolve mineral or fibre differences between products [[1]](#food-source-1).
+- **Epicatechin.** This cocoa flavanol is documented in cocoa products, but its amount varies with processing; the existing estimates do not establish a product-specific serving dose [[7]](#food-source-7).
 - **Product-specific evidence.** Cocoa flavanol studies used particular preparations. The cited outcomes do not establish the response to a spoonful of generic powder [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
@@ -288,7 +287,7 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 ### Sourcing
 
 - Prefer unsweetened, non-alkalised (non-Dutch) cacao powder with no added sugars or fillers.
-- Minimally processed products processed below roasting temperatures used for conventional cocoa retain more native flavanols [[1]](#food-source-1).
+- Processing such as roasting and alkalisation can alter flavanol content. A label such as cacao or raw does not establish a measured flavanol concentration [[1]](#food-source-1).
 - If contaminant testing is available, look for results for cadmium and lead on the product or batch. Origin can inform sourcing but cannot establish a particular batch’s concentrations [[5]](#food-source-5).
 
 
@@ -299,7 +298,7 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 
 ### Preparation
 
-- Favour no-heat or low-heat applications (smoothies, overnight oats, raw desserts) when aiming to preserve native flavanol content.
+- Stir into oats, yoghurt or smoothies; it can also be used in baking.
 - Store airtight in a cool, dry place away from light to limit oxidation.
 - If used in baked or heated recipes, expect flavour and bioactive profile to shift with temperature and process [[1]](#food-source-1).
 

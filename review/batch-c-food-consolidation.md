@@ -55,3 +55,38 @@ During source review Netlify automatic previews are suppressed. Approval of the 
 | Carrots and Chickpeas | Explained raw carrot beta-carotene provision and the limits of the mixed-salad fat study. Added the measured resistant starch context and retained scoped meal-level iron absorption guidance. |
 
 All 30 pages passed scoped canonical and citation checks, and all 60 local renders passed at 1280 and 390 px with no page overflow or missing numbered citation anchors. The 19 serving selections are unchanged. The production preview remains suppressed for independent source recheck.
+
+## Final editorial correction pass — source checks
+
+This pass reconciles all 24 original independent source-review findings against the revised candidate. The earlier per-food and local-render results above apply to their earlier revision. This pass is source-only; canonical validator, SEC/dietary prebuild, and local desktop/mobile rendering must be rerun against the final commit before acceptance. No Netlify build or merge is requested.
+
+| Food | Source correction or prior resolution retained |
+| --- | --- |
+| Cabbage | Distinguished fermentation and possible live microorganisms from demonstrated probiotic or gut effects. |
+| Cacao Powder | Retained the shared generic composition panel and existing product-testing guidance; qualified processing and added product-specific epicatechin scope. |
+| Capers | Removed attribution of cognition effects to capers and the unsupported claim that oil-preserved capers necessarily reduce sodium. |
+| Carrots | Removed the duplicate optimal-absorption claim; retained the mixed-salad comparator and quantified beta-carotene and RAE for the raw serving without assigning a new PM row. |
+| Cauliflower | Removed unsupported food-specific taxa, butyrate and gut-barrier claims; clarified Nrf2 context and linked the exact raw composition record. |
+| Chamomile Tea | Removed implied ordinary-cup sleep effects and unsupported optimal extraction advice, including the metadata description. |
+| Cheddar | Qualified microbial viability and probiotic inference; corrected the composition citation. |
+| Cherries | Replaced the unrelated blueberry citation with the existing raw sweet-cherry composition and flavonoid sources; kept sour-cherry drinks separate. |
+| Chia Seeds | Reconciled the complementary-pairings field and public copy; removed unqualified ALA conversion percentages and food-specific microbiome outcomes. |
+| Chicken | Removed the unsupported breakfast/DMN claim; used scoped cooking advice rather than AGE-prevention claims. |
+| Chickpeas | Removed unsupported DIAAS precision and incomplete-protein wording; clarified dry-ingredient serving estimates and dry-matter resistant-starch measurements, retaining scoped meal-level iron guidance. |
+| Chicory Root | Distinguished isolated B-GOS/FOS trial outcomes from chicory root and roasted drinks; removed unqualified specific microbiome effects. |
+| Chlorella | Retained the product-specific B12 source correction and aligned the public metadata description. |
+| Cilantro | Replaced the parsley-study attribution and historical heavy-metal-chelation description with the existing raw coriander-leaf record. |
+| Cinnamon | Removed the contradictory duplicate table, including the erroneous tenfold coumarin conversion (1.7–9.3 mg/g would equal 170–930 mg/100 g if the underlying range were valid). Preserved the BfR-qualified safety text and canonical composition table. |
+| Clams | Retained the corrected CDC cooking instruction and raw mixed-species B12 attribution from the preceding revision. |
+| Cockles | Retained the corrected CDC cooking instruction, raw Alaska Native iron attribution and qualitative taurine scope. |
+| Cocoa | Retained product-level contaminant-testing advice; clarified flavanol variability and shared generic-panel limitations and added product-specific epicatechin scope. |
+| Cod | Retained 82 kcal per 100 g and exact raw Atlantic cod source attribution from the preceding revision. |
+| Coffee | Retained the scoped PET study description, removed unsupported fixed timing and lemon-based iron advice and personalised ADHD claims. |
+| Corn | Distinguished wholegrain from refined products, complementary amino-acid proportions, mixed-salad fat study and constituent-level carotenoid research. |
+| Crab | Corrected the frozen snow-crab composition citation and distinguished raw cooking from precooked-product reheating; kept cooked king crab separate. |
+| Cranberries | Replaced mismatched blueberry citations with existing raw cranberry and flavonoid sources, removed judgemental wording and unsupported microbiome claims; retained pattern IDs with the documented pigment example. |
+| Cucumber | Removed the unsupported NAD+ and NMN public claims; linked the preparation-matched composition source. |
+
+The cocoa epicatechin opportunity remains qualitative and in Advanced rather than a new principal selection: product-specific concentrations and effective serving doses are not established by the generic powder panel or the existing estimates. This is a separate no-DRV evidence-route decision, not a 15% exclusion. The cooked/canned chickpea resistant-starch relationship is retained in Advanced and the measured dry-matter context is now prominent in highlights; a normal cooked-serving quantity or corresponding regulatory outcome cannot be inferred. No additional principal relationships were selected. Carrots retain the existing provitamin A context without transferring the USDA RAE estimate into an admitted PM relationship or EFSA serving percentage.
+
+Source-only checks for this correction pass covered all 30 Batch C pages: 19 principal selections, no page exceeding six, every numbered citation link resolving to a page anchor, and the original principal relationship IDs, serving definitions, pattern IDs and canonical composition/relationship front matter unchanged. Newly linked bibliography keys are registered, and changed component wrapper tags balance. The only food front-matter changes are descriptions and amino-acid presentation notes. No scientific admission, ranking, or build configuration file has been changed. Earlier six passed pages remain unchanged; this pass closes the outstanding source findings for independent review, not final deploy acceptance.

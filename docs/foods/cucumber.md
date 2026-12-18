@@ -2,7 +2,7 @@
 id: cucumber
 title: Cucumber
 sidebar_label: Cucumber
-description: NMN source and hydrating vegetable
+description: Water-rich vegetable with crisp texture
 tags:
   - Food
   - Cucumber
@@ -139,8 +139,7 @@ Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matche
 <FoodKeyNutritionalHighlights>
 
 - Very high water content; low energy (~15 kcal per 100 g).
-- Vitamin K in whole-cucumber preparations with peel [[1]](#food-source-1).
-- Supports meal volume and hydration in plant-forward patterns [[2]](#food-source-2).
+- The raw, peel-on composition record reports vitamin K and low energy content [[1]](#food-source-1).
 - Pair with fat-containing dressings when co-ingesting fat-soluble nutrients from salads.
 
 </FoodKeyNutritionalHighlights>
@@ -165,9 +164,7 @@ Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matche
 
 ### Preparation
 
-- Can be consumed raw or lightly prepared
-- Supports mitochondrial NAD+ availability
-- Hydrating and low-calorie
+- Serve raw in salads or as a crisp side. The peel-on record matches this preparation.
 
 </section>
 
@@ -199,8 +196,8 @@ Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matche
 
 <span id="food-source-1" />
 
-[1] Vitamin K in whole-cucumber preparations with peel. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+[1] USDA FoodData Central (2018). [Cucumber, with peel, raw, FDC 168409](/docs/papers/BRAIN-Diet-References#batchc_fdc_168409).
 
 <span id="food-source-2" />
 
-[2] Supports meal volume and hydration in plant-forward patterns. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). General review; it does not establish a cucumber-specific metabolic effect.

@@ -80,7 +80,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 - **Caffeine.** The amount in a cup varies with the brew. A human PET study examined dopamine receptor availability after a fixed caffeine dose [[1]](#food-source-1).
 - Chlorogenic acid content varies with the coffee and brewing method [[2]](#food-source-2).
 - Timing matters for sleep; individual caffeine metabolism varies.
-- Unsweetened brews only; polyphenol–iron absorption competition with meals.
+- Brewed coffee can be enjoyed unsweetened; added sugar and milk change the composition.
 
 </FoodKeyNutritionalHighlights>
 
@@ -100,8 +100,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 
 ### Preparation
 
-- Stop 8+ hours before bed (variable half-life)
-- Space ≥1 hour from iron-rich meals or add lemon
+- If caffeine affects sleep, choose a smaller or earlier caffeinated drink, or a decaffeinated option later in the day.
 
 </section>
 

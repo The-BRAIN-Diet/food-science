@@ -58,8 +58,8 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 amino_acid_strengths: Lysine-rich relative to grains.
-limiting_amino_acids: Lower in methionine and cysteine (DIAAS ~65–70).
-complementary_pairings: 'Rice, oats, barley, or other grains to complete essential amino acid profile.'
+limiting_amino_acids: Relatively lower in sulphur-containing amino acids.
+complementary_pairings: 'Rice, oats, barley or other grains provide complementary amino-acid proportions.'
 nutrition_supplementary_sources:
   - key: resistant_starch_qual
     label: Resistant starch
@@ -397,13 +397,13 @@ Chickpeas combine plant protein with fibre and folate. Dried chickpeas take up w
 
 <FoodKeyNutritionalHighlights>
 
-- Lysine-rich legume protein; methionine/cysteine limiting (DIAAS ~65–70).
+- Chickpeas are a lysine-rich legume protein with relatively lower proportions of sulphur-containing amino acids.
 - Fibre and folate at moderate energy density.
-- **Resistant starch.** Cooked and canned chickpeas contained resistant starch in the preparations tested. The study reported results on a dry-weight basis [[1]](#food-source-1).
+- **Resistant starch.** In the preparations studied, cooked chickpeas contained about 3–5 g resistant starch per 100 g of dry matter. Canned chickpeas contained 4.32 g per 100 g of the dried sample. These are dry-matter measurements, not amounts per 100 g cooked or drained chickpeas as served [[1]](#food-source-1).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Chickpeas provide a strong plant protein source but are not a complete protein.
+Chickpeas provide plant protein, including indispensable amino acids; their relative proportions differ from those in grains.
 
 Notable amino acids:
 
@@ -411,11 +411,11 @@ Notable amino acids:
 
 Limiting amino acids:
 
-- Methionine and cysteine (DIAAS ~65–70)
+- Relatively lower sulphur-containing amino acids (methionine and cysteine).
 
 Protein pairing strategy:
 
-Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
+Chickpeas and grains such as rice, oats or barley have complementary amino-acid proportions. Include these alongside a variety of other protein foods.
 
 </FoodAminoAcidProfile>
 
@@ -425,7 +425,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 50 g dry ingredient portion supplies about 10 g protein before cooking. Use a cooked or drained canned record for a portion weighed as served.
+- **Portions & frequency.** A 50 g dry ingredient contains about 10 g protein in the reference before soaking or cooking; the serving nutrient estimates describe that dry ingredient, not measured retention in the cooked portion. Use a cooked or drained canned record for a portion weighed as served.
 
 </NutritionalGuidanceAndSafety>
 
@@ -441,7 +441,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 
 ### Preparation
 
-- Legumes such as lentils and chickpeas provide complex carbs and fiber
+- Prepare dried chickpeas according to the pack instructions; use cooked or drained canned chickpeas in salads and stews.
 
 </section>
 

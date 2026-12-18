@@ -235,8 +235,8 @@ Cheddar concentrates milk protein and calcium into a small portion. Mature varie
 
 <FoodKeyNutritionalHighlights>
 
-- Complete animal protein with calcium and vitamin B12 [[1]](#food-source-1).
-- Fermented dairy matrix with microbiota-modulating interest [[2]](#food-source-2).
+- Supplies all nine indispensable amino acids, calcium and vitamin B12 in the reference composition record [[1]](#food-source-1).
+- Fermented cheeses can contain live microorganisms; viability varies with the product and storage [[2]](#food-source-2).
 - Energy-dense; typical portions are 30–40 g, not 100 g.
 - Aged varieties are lower lactose; sodium varies by product.
 
@@ -266,7 +266,7 @@ Animal cheese provides a **complete** essential amino acid profile with high dig
 
 - Pairs with **whole grains or beans** for varied amino acid patterns and sustained meals.
 - With **vegetables or salad**, adds protein and fat that can support satisfaction and micronutrient absorption from mixed meals.
-- As a fermented matrix, aged cheddar may deliver viable microbial populations more effectively than low-buffer liquid matrices in some conditions ([Leeuwendaal et al., 2021](/docs/papers/BRAIN-Diet-References#leeuwendaal_potential_2021); [Karimi et al., 2011](/docs/papers/BRAIN-Diet-References#karimi_viability_2011)).
+- Cheese fermentation and microbial survival are product-specific; an aged cheddar is not automatically a probiotic food.
 
 ### Sourcing
 
@@ -308,8 +308,8 @@ Animal cheese provides a **complete** essential amino acid profile with high dig
 
 <span id="food-source-1" />
 
-[1] Complete animal protein with calcium and vitamin B12. Leeuwendaal & Stanton 2021. [The potential of non-starter lactic acid bacteria from Cheddar cheese to colonise the gut](/docs/papers/BRAIN-Diet-References#leeuwendaal_potential_2021)
+[1] USDA FoodData Central (2018). [Cheese, cheddar (Includes foods for USDA's Food Distribution Program), FDC 173414](/docs/papers/BRAIN-Diet-References#batchc_fdc_173414).
 
 <span id="food-source-2" />
 
-[2] Fermented dairy matrix with microbiota-modulating interest. Karimi & Mortazavian 2011. [Viability of probiotic microorganisms in cheese during production and storage: a review](/docs/papers/BRAIN-Diet-References#karimi_viability_2011)
+[2] Karimi et al. (2011). [Viability of probiotic microorganisms in cheese during production and storage: a review](/docs/papers/BRAIN-Diet-References#karimi_viability_2011). [Leeuwendaal et al. (2021)](/docs/papers/BRAIN-Diet-References#leeuwendaal_potential_2021) investigated the potential for particular non-starter lactic acid bacteria from cheddar to colonise the gut. These sources do not establish that an ordinary serving of cheddar produces a probiotic effect.

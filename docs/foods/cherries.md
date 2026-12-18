@@ -2,7 +2,7 @@
 id: cherries
 title: Cherries
 sidebar_label: Cherries
-description: General cherry information; see tart cherry for sleep support
+description: Whole sweet cherries with fibre and anthocyanin pigments
 tags:
   - Food
   - Cherries
@@ -174,7 +174,7 @@ Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This 
 
 <FoodKeyNutritionalHighlights>
 
-- **Sweet and sour cherries.** The composition table covers raw sweet cherries. See [Sour Cherries](/docs/foods/tart-cherry/) for the evidence on specific tart cherry juices and concentrates.
+- **Sweet and sour cherries.** The composition table covers raw sweet cherries [[1]](#food-source-1). Dark-skinned cherries contain anthocyanin pigments, including cyanidin derivatives [[2]](#food-source-2). See [Sour Cherries](/docs/foods/tart-cherry/) for the separate evidence on tart cherry juices and concentrates.
 
 </FoodKeyNutritionalHighlights>
 
@@ -198,7 +198,7 @@ Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This 
 
 ### Preparation
 
-- See [Tart Cherry](./tart-cherry.md) for detailed sleep support information
+- Serve whole cherries fresh. See [Sour Cherries](/docs/foods/tart-cherry/) for research on particular sour-cherry drinks.
 
 </section>
 
@@ -234,8 +234,8 @@ Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This 
 
 <span id="food-source-1" />
 
-[1] Anthocyanin-rich stone fruit; tart varieties noted for melatonin interest. Hein & Whyte 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+[1] USDA FoodData Central (2018). [Cherries, sweet, raw, FDC 171719](/docs/papers/BRAIN-Diet-References#batchc_fdc_171719).
 
 <span id="food-source-2" />
 
-[2] Berry polyphenol cognitive evidence from systematic reviews. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[2] Haytowitz, Wu and Bhagwat (2018). [USDA Database for the Flavonoid Content of Selected Foods, Release 3.3](/docs/papers/BRAIN-Diet-References#batchc_usda_flavonoids_2018). The sweet-cherry row records anthocyanins; the existing qualitative record does not establish free-aglycone quantities.

@@ -528,13 +528,11 @@ This food provides a complete essential amino acid profile typical of animal pro
 ### Synergies
 
 - Part of diverse protein strategy
-- Protein-rich breakfasts support dopamine synthesis; pair with anti-inflammatory nutrients to protect DMN switching
+- Pair chicken with vegetables and whole grains to complement its protein contribution.
 
 ### Preparation
 
-- Best prepared with gentle cooking to preserve nutrients and prevent formation of advanced glycation end products (AGEs)
-- Dark meat provides more taurine, which regulates calcium signaling, antioxidant defense, and neurotransmission
-- Supports NAD+ and neurotransmitter synthesis
+- Roast, poach or stew chicken, avoiding heavy charring. Cooking method affects food composition. [Cook poultry thoroughly to 74°C (165°F) using a food thermometer](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
 
 </section>
 

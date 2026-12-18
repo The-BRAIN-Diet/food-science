@@ -130,10 +130,9 @@ Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow 
 
 <FoodKeyNutritionalHighlights>
 
-- Lutein and zeaxanthin source; cognitive and visual dietary interest [[1]](#food-source-1) [[2]](#food-source-2).
-- Carotenoid absorption improved with dietary fat at the same meal [[3]](#food-source-3).
-- Whole kernel and polenta forms retain more fibre than refined corn products.
-- Choose minimally processed forms; pairing with beans completes amino-acid profile.
+- Yellow corn supplies lutein and zeaxanthin; a separate cooked-corn analysis is cited in the composition evidence [[7]](#food-source-7). Constituent-level visual and cognitive research does not establish a corn-specific effect [[1]](#food-source-1) [[2]](#food-source-2).
+- Whole kernels and wholegrain cornmeal retain grain fibre; polenta made from refined meal may contain less.
+- Corn and beans supply complementary plant proteins; they can be included alongside other protein foods.
 
 </FoodKeyNutritionalHighlights>
 
@@ -153,13 +152,12 @@ Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow 
 
 ### Synergies
 
-- Pair with fat for carotenoid absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging, increasing carotenoid and fat-soluble vitamin absorption
-- Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Add corn to a mixed vegetable salad with an oil-based dressing. A human mixed-salad study found higher carotenoid absorption with added fat; it did not test corn alone [[6]](#food-source-6).
+- Serve corn alongside other vegetables and pulses to diversify plant foods.
 
 ### Preparation
 
-- Can be consumed fresh, cooked, or as whole grain; cooking may enhance some nutrient bioavailability
-- Supports carotenoid diversity; lutein and zeaxanthin have been associated with improved cognitive performance, especially in domains such as memory, processing speed, and visual-spatial function
+- Use sweetcorn kernels or wholegrain cornmeal according to the dish. Check the composition of the actual product and preparation.
 
 </section>
 
@@ -199,7 +197,7 @@ Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow 
 
 <span id="food-source-3" />
 
-[3] Lieblein-Boff et al. (2015). [The effects of lutein and zeaxanthin on cognitive function: a systematic review](/docs/papers/BRAIN-Diet-References#lieblein-boff_cognitive_2015). Carotenoid absorption improves with co-ingested dietary fat.
+[3] Lieblein-Boff et al. (2015). [The effects of lutein and zeaxanthin on cognitive function: a systematic review](/docs/papers/BRAIN-Diet-References#lieblein-boff_cognitive_2015). Constituent-level cognitive research, not evidence for a corn meal or a fat-pairing effect.
 
 <span id="food-source-4" />
 

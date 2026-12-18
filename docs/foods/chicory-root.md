@@ -185,7 +185,7 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 <FoodKeyNutritionalHighlights>
 
 - Fructans, 8.40 ± 0.186 g per 100 g fresh weight, reported separately from fructooligosaccharides [[4]](#food-source-4). The table’s 1.5 g fibre is dietary fibre and does not include this fructan figure.
-- Prebiotic intake studied for cortisol and emotional-bias endpoints [[2]](#food-source-2).
+- A three-week study of isolated prebiotics found changes in cortisol and emotional-processing measures with B-GOS but not FOS. It did not test chicory root or a chicory drink [[2]](#food-source-2).
 - Roasted chicory beverage is caffeine-free coffee substitute.
 - Introduce gradually to limit fermentative GI discomfort.
 
@@ -207,13 +207,11 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 
 ### Synergies
 
-- Part of diverse prebiotic fiber strategy
+- Chicory contributes fermentable fructans alongside other dietary fibres.
 
 ### Preparation
 
-- Can be consumed as root vegetable or coffee substitute
-- High inulin content
-- Supports Bifidobacterium and Akkermansia
+- Use the root as a vegetable, or roasted chicory as a coffee substitute. Fresh-root fructan values do not quantify a brewed drink.
 
 </section>
 
@@ -241,7 +239,7 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 
 <span id="food-source-2" />
 
-[2] Prebiotic intake studied for cortisol and emotional-bias endpoints. Schmidt & Cowen 2015. [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015)
+[2] Schmidt et al. (2015). [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015). Isolated B-GOS, FOS and placebo were compared; the reported effects were observed with B-GOS, not FOS. This was not a trial of chicory.
 
 <span id="food-source-3" />
 

@@ -154,7 +154,7 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
 
 - Crucifer glucosinolate/isothiocyanate pathways linked to Nrf2 biology [[1]](#food-source-1).
 - Very low energy density (~25 kcal per 100 g) with vitamin C and fibre.
-- Fermented forms (sauerkraut) support fermented-vegetable diversity for gut microbiota modulation [[2]](#food-source-2).
+- Fermentation changes the composition of cabbage; sauerkraut is a different preparation from the raw reference.
 - Raw, lightly cooked, or fermented preparations preserve different bioactive fractions.
 
 </FoodKeyNutritionalHighlights>
@@ -179,9 +179,7 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
 
 ### Preparation
 
-- Can be consumed fresh or fermented
-- Fermentation (sauerkraut) provides probiotics
-- Supports gut health
+- Serve fresh or cooked cabbage, or use sauerkraut as a fermented side. Unpasteurised sauerkraut can contain live microorganisms; this does not establish a probiotic effect.
 
 </section>
 
@@ -226,4 +224,4 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
 
 <span id="food-source-2" />
 
-[2] Fermented forms (sauerkraut) support fermented-vegetable diversity for gut microbiota modulation. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[2] Yeo et al. (2023). [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023). Background review, not a demonstration of a cabbage-specific microbiome effect.

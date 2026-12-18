@@ -214,9 +214,8 @@ Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can
 
 <FoodKeyNutritionalHighlights>
 
-- Crucifer isothiocyanate / Nrf2 interest at very low energy density [[1]](#food-source-1).
-- Vitamin C and folate per 100 g; useful in low-carb vegetable diversity [[2]](#food-source-2).
-- Milder flavour than broccoli; still requires glucosinolate → ITC conversion for sulforaphane-class effects [[1]](#food-source-1).
+- Cruciferous vegetables contain glucosinolates, compounds of interest in research on isothiocyanates and cellular defence pathways [[1]](#food-source-1).
+- The raw composition record contains vitamin C and folate [[2]](#food-source-2).
 - Roasting acceptable; avoid heavy charring of any crucifer.
 
 </FoodKeyNutritionalHighlights>
@@ -237,13 +236,12 @@ Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can
 
 ### Synergies
 
-- Part of diverse cruciferous intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Add cauliflower alongside beans, grains and other vegetables for a variety of plant fibres.
 - Pair with fat for fat-soluble vitamin absorption; dietary fat enhances the absorption of fat-soluble vitamins
 
 ### Preparation
 
 - Can be consumed raw, roasted, or steamed; light cooking may preserve some compounds
-- Supports gut health via fiber; prebiotic fiber supports Bifidobacterium, Akkermansia; ↑ butyrate production; improved gut barrier
 
 </section>
 
@@ -284,10 +282,10 @@ Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can
 
 <span id="food-source-1" />
 
-[1] Crucifer isothiocyanate / Nrf2 interest at very low energy density. Houghton & Fassett 2016. [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016)
+[1] Houghton et al. (2016). [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016). Mechanistic context, not a demonstration of Nrf2 activation after eating cauliflower.
 
 <span id="food-source-2" />
 
-[2] Vitamin C and folate per 100 g; useful in low-carb vegetable diversity. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+[2] USDA FoodData Central (2018). [Cauliflower, raw, FDC 169986](/docs/papers/BRAIN-Diet-References#batchc_fdc_169986). The food composition record is preparation-specific.
 
 [3] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.4 mg coenzyme Q10 per 1/2 cup boiled cauliflower. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a boiled serving, not the raw cauliflower panel on this page. <span id="food-source-3"></span>
