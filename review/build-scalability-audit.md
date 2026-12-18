@@ -62,3 +62,11 @@ All four runs used the same opt-in cache implementation and reproduced 995 appro
 | Composition | 14 | 15 | 19.08 s | 371 MB |
 
 Each run still executes the scientific and ranking validators and refreshes the normal reports. The reuse experiment isolates scientific join invalidation. It does not show that the full site or every presentation calculation is independently invalidated across deployments. The cache and shared static explorer prototype remain separate from the production repair.
+
+## Local release candidate at the original 6 GiB heap
+
+The minified build at `0f82c33d4dbc3030f4f7cb366111123a0d4f9108` passed in 203.06 seconds. Client compilation took 107 seconds, including 54 seconds of minification. Server compilation took 49 seconds. The client peak was 4,855 MiB and the full process maximum RSS was 5.62 GB. Emitted JavaScript fell from 135.43 MB to 94.34 MB after sharing the SEC, intervention roll-up and public review modules.
+
+The local sitemap contains the same 978 URLs and the distribution has the same 1,177 HTML routes as the preceding local build. Salmon's Advanced evidence target, Blueberries' summary, Beef Liver Pâté nutrition and the BRS1 PM3 food disclosures passed hydrated checks with their canonical URLs intact. The same 30 anchor warnings remain. The Netlify candidate uses minification and the same 6 GiB heap. No production deployment has been retried.
+
+The remaining dependency work includes separating timestamp and whole-file provenance diagnostics from deterministic scientific artifact identity, producing a separately invalidated presentation artifact for serving and Health Benefits selections, and verifying exact clean versus reused builds. Until then, the prototype cache stays opt-in and release builds retain the established validation path.
