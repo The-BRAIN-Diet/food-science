@@ -132,12 +132,16 @@ nutrition_assumptions:
   - >-
     "Mixed seeds" is calculated as the recipe's own stated 9 g split equally
     between chia, flax and pumpkin, not as one tablespoon of each seed.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/blueberry%20and%20yogurt%20bowl.jpg" alt="Ginger yogurt bowl" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Ginger yogurt bowl">
 
 This polyphenol-rich breakfast bowl combines ginger, blueberry polyphenols, omega-3 rich seeds and nuts, and probiotic yogurt. Ginger contains gingerols, blueberries contain anthocyanins, and seeds provide ALA omega-3 — all compounds studied for various health effects. Yogurt provides probiotics associated with gut health.
+
+</RecipeOverview>
 
 ## Ingredients
 

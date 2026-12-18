@@ -10,6 +10,7 @@ import {resolveCompositionSnapshot} from "../data/recipeCompositionSnapshots.mjs
 import {displayPercent} from "./nutrientDisplay.mjs"
 import {
   ADULT_REFERENCE_INTAKE,
+  efsaAdultComparison,
   percentOfReference,
   referenceBasis,
 } from "./nutrientReference.mjs"
@@ -553,6 +554,7 @@ export function isKeyMicronutrient(key, perServingAmount) {
  * @returns {{key: string, amount: number, pct: number, basis: string, promoted?: string}[]}
  */
 export function selectKeyMicronutrients(result, frontMatter) {
+  const profile = frontMatter?.nutrition_reference_profile
   if (!result || result.status !== "calculated") return []
   const unresolved = result.unresolved || {}
   const promotions = new Map()
@@ -571,11 +573,19 @@ export function selectKeyMicronutrients(result, frontMatter) {
     if (unresolved[key]) continue
     const amount = result.perServing[key]
     if (!isNumericNutrient(amount) || amount <= 0) continue
-    const pct = percentOfReference(key, amount)
+    // A mixed-food US RAE total cannot be compared directly with EFSA retinol equivalents.
+    const efsa = profile === "efsa-adult" && key !== "vitamin_a_rae_ug"
+      ? efsaAdultComparison(key, amount)
+      : null
+    const pct = profile === "efsa-adult" ? efsa?.percentages[0] ?? null : percentOfReference(key, amount)
     if (pct == null && !promotions.has(key)) continue
     const promoted = promotions.get(key)
     if (!promoted && !meetsKeyMicronutrientThreshold(pct)) continue
-    candidates.push({key, amount, pct, basis: referenceBasis(key), promoted})
+    candidates.push({
+      key, amount, pct, promoted,
+      basis: profile === "efsa-adult" ? efsa?.basis : referenceBasis(key),
+      percentages: efsa?.percentages,
+    })
   }
 
   candidates.sort((a, b) => {

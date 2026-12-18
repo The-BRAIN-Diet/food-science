@@ -86,12 +86,18 @@ recipe_ingredients:
     excluded_reason: optional upgrades
 nutrition_assumptions:
   - Sodium excludes salt added to taste. Most of it comes from the bread.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/beetroot%20n%20salmon.jpg" alt="Salmon & Grated Beetroot Toast with Lemon" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Salmon & Grated Beetroot Toast with Lemon">
 
 A fast, brain-forward open sandwich: **omega-3 rich salmon + nitrate/polyphenol beetroot + lemon acidity** for a sharp, savoury bite. Ideal for lunch when you need high protein without a long prep. [Salmon sources](/docs/recipes/lunch/salmon-beetroot-toast-lemon#salmon-sourcing), like all seafood, are important to research.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (1 serving)
 

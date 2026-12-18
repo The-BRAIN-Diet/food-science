@@ -82,7 +82,7 @@ substance_relationships:
 substance_review_candidates:
   - Vitamin K2
 ---
-import {FoodOverview, NutritionalGuidanceAndSafety, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 import kimchiEvidence from '@site/src/data/foodPresentation/kimchi';
 
 <FoodOverview hasScience>
@@ -91,23 +91,42 @@ Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the bio
 
 </FoodOverview>
 
-## Overview Continued
-
-As part of a diverse fermented-food pattern, kimchi complements foods such as kefir, yoghurt and sauerkraut, broadening the range of microbial and fermentation-derived exposures in our diet. The Biological Contributions section brings together evidence on microbial profiles and immune markers.
+<span id="overview-continued" />
 
 <span id="serving-and-preparation" />
 
+export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Fermentation changes the mix.** Young and more mature cabbage kimchi can differ in their balance of sugars, organic acids and mannitol. Mannitol is a sugar alcohol that can form during fermentation [[1]](#food-source-1).
+- **Plant fibre stays in the vegetables.** Kimchi is eaten with the cabbage, so the dish supplies plant fibre alongside compounds formed during fermentation [[1]](#food-source-1) [[5]](#food-source-5).
+
+</FoodKeyNutritionalHighlights>
+
 <NutritionalGuidanceAndSafety>
 
-- **Serving.** Try about 30 g as a side if tolerated. Pair it with lightly seasoned vegetables or whole grains. Serve it chilled or add it after cooking to keep its crunch and limit heat exposure for any live cultures.
-- **Sodium.** A 30 g portion provides about 149 mg of sodium in the USDA cabbage-kimchi reference. Compare labels, as sodium varies by product.
+- **Portions & frequency.** About {benefitServing.grams} g of cabbage kimchi is a small portion. Compare sodium on labels if you eat it regularly.
+- **Sodium.** That serving provides about {Math.round(frontMatter.nutrition_per_100g.sodium_mg * benefitServing.grams / 100)} mg of sodium in the USDA cabbage-kimchi reference. Sodium varies by product.
 - **Ingredients.** If you avoid fish or shellfish, check the label for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 
-## Other Nutritional Highlights
+</FoodPageLeadSections>
 
-- As cabbage kimchi matured in a fermentation study, free sugars declined and lactate, acetate and mannitol accumulated. Fermentation maturity can therefore change the mix of compounds in a serving [[1]](#food-source-1).
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Serving suggestions
+
+- Add chilled kimchi to a grain bowl or serve it with a [savoury greens and egg breakfast skillet](/docs/recipes/breakfast/savoury-greens-egg-breakfast-skillet/). Add it after cooking to keep its crunch and limit heat exposure for any live cultures.
+
+</section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
@@ -117,15 +136,32 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
-<BiologicalContributions rows={kimchiEvidence} foodId={frontMatter.id}>
-  <p>The whole-kimchi studies have yet to establish an effective serving or frequency <a href="#food-source-2">[2]</a> <a href="#food-source-3">[3]</a>.</p>
-</BiologicalContributions>
-
 <FoodNutrition>
 
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  rows={kimchiEvidence}
+  studyTopics={{
+    'immune-mixed': 'Immune signalling',
+    'whole-ecology': 'Gut microbial ecology',
+    'fasting-dose': 'Blood glucose between meals',
+  }}
+  studySummaries={{
+    'immune-mixed': 'Immune cells use chemical signals to coordinate inflammation and wind it down once it is no longer needed.',
+    'whole-ecology': 'Gut microbes help break down food components and produce compounds that interact with the cells lining the gut.',
+    'fasting-dose': 'Between meals, the liver releases glucose while tissues use it for energy. The balance helps keep blood glucose steady.',
+  }}
+  foodId={frontMatter.id}
+  pmStudies={{
+    'BRS2-FM1-PM1::PM1-DIT-2': {froese_vitamin_2019: [{findingId: 'PM1-F1', label: 'Froese et al. (2019)'}]},
+    'BRS4-FM1-PM1::PM1-DIT-1': {vercellino_respiratory_chain_2022: [{findingId: 'PM1-F1', label: 'Vercellino and Sazanov (2022)'}]},
+  }}
+>
+  <p>The whole-kimchi studies have yet to establish an effective serving or frequency <a href="#food-source-2">[2]</a> <a href="#food-source-3">[3]</a>.</p>
+</BiologicalContributions>
 
 ## References
 
@@ -144,3 +180,7 @@ As part of a diverse fermented-food pattern, kimchi complements foods such as ke
 <span id="food-source-4" />
 
 [4] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). In a mixed fermented-food pattern, gut microbial diversity increased. The primary cytokine outcome was null and selected exploratory markers changed. The study did not isolate kimchi.
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central. [Cabbage, kimchi, FDC 170392](https://fdc.nal.usda.gov/food-details/170392/nutrients). SR Legacy composition for the edible food, including iron and folate DFE.

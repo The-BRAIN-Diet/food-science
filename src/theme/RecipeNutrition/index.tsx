@@ -1,5 +1,8 @@
 import React from "react"
 import {usePluginData} from "@docusaurus/useGlobalData"
+import {rankRecipeContributors, RecipeIngredientSources} from "@site/src/components/FoodPagePresentation"
+import AdvancedNutrition from "@site/src/components/AdvancedNutrition"
+import {isRecipeMatrixValidated} from "@site/src/utils/recipeMatrixGate.mjs"
 import {NUTRIENT_LABELS} from "@site/src/data/nutritionTableMapping"
 import {
   PENDING_NUTRITION_MESSAGE,
@@ -7,7 +10,7 @@ import {
   materialContributors,
   selectPublicRows,
 } from "@site/src/utils/recipeNutritionCalculate.mjs"
-import {exceedsUpperLimit, referenceFor} from "@site/src/utils/nutrientReference.mjs"
+import {EFSA_ADULT_REFERENCE_SOURCE, exceedsUpperLimit, referenceFor} from "@site/src/utils/nutrientReference.mjs"
 import {
   conciseCompositionRecord,
   formatAmount,
@@ -47,7 +50,7 @@ interface CalculatedNutrition {
   per100g: Record<string, number>
   preparedWeightG: number
   byFood: Record<string, Record<string, number>>
-  audit: {food: string; food_slug?: string | null; display?: string; weight_g: number; composition_basis?: string; conversion_source?: string}[]
+  audit: {food: string; food_slug?: string | null; display?: string; weight_g: number; contributions: Record<string, number>; composition_basis?: string; conversion_source?: string; supplementaryNumeric?: {key: string; label: string}[]}[]
   exclusions?: {display: string; reason: string}[]
   assumptions?: string[]
 }
@@ -59,6 +62,7 @@ interface PublicRow {
   label?: string
   unresolvedReason?: string
   pct?: number
+  percentages?: number[]
   basis?: string
   promoted?: string
   amountDisplay?: string
@@ -76,7 +80,7 @@ const NUTRIENT_UNIT: Record<string, string> = {
   sodium_mg: "mg",
 }
 
-const BASIS_SUFFIX: Record<string, string> = {rda: "RDA", ai: "AI"}
+const BASIS_SUFFIX: Record<string, string> = {rda: "RDA", ai: "AI", pri: "PRI"}
 
 const TABLE: React.CSSProperties = {width: "100%", borderCollapse: "collapse"}
 const TH_LEFT: React.CSSProperties = {textAlign: "left", padding: "8px", borderBottom: "2px solid #ccc"}
@@ -156,10 +160,24 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
     )
   }
 
+  const breakdownKeys = Array.isArray(details.nutrition_ingredient_breakdown)
+    ? details.nutrition_ingredient_breakdown : []
+  const foodById = new Map(foods.map(food => [String(food.frontMatter.id ?? ""), food]))
+  const ingredientLabels = details.ingredient_display_labels as Readonly<Record<string, string>> | undefined
+  const ingredientNotes = details.ingredient_preparation_notes as Readonly<Record<string, string>> | undefined
+
+  const referenceProfile = details.nutrition_reference_profile
   const publicRows = selectPublicRows(nutrition, details) as PublicRow[]
-  const summaryRows = publicRows.filter((row) => row.group === "core")
-  const micronutrientRows = publicRows.filter((row) => row.group === "micronutrient")
-  const bioactiveRows = publicRows.filter((row) => row.group === "brain")
+  const featuredKeys = Array.isArray(details.nutrition_featured_composition)
+    ? details.nutrition_featured_composition : []
+  const summaryRows = publicRows.filter(row => row.group === "core" || featuredKeys.includes(row.key))
+  const advancedDetails = details.nutrition_advanced_details === true
+  const previewProvisionKeys = Array.isArray(details.recipe_evidence_selections)
+    ? details.recipe_evidence_selections.map(row => row.nutrientKey) : []
+  const previewProvision = process.env.NODE_ENV === "development" || isRecipeMatrixValidated(details)
+  const micronutrientRows = publicRows.filter((row) => row.group === "micronutrient"
+    && !(previewProvision && previewProvisionKeys.includes(row.key)))
+  const bioactiveRows = publicRows.filter(row => row.group === "brain" && !featuredKeys.includes(row.key))
   const unresolvedNotes = summaryRows
     .filter((row) => row.amount == null && row.unresolvedReason)
     .map((row) => ({key: row.key, reason: row.unresolvedReason as string}))
@@ -171,7 +189,7 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
   const deferredAssumptions = assumptions.filter((item) => !summaryCaveats.includes(item))
 
   const cautions = micronutrientRows
-    .filter((row) => exceedsUpperLimit(row.key, row.amount))
+    .filter((row) => referenceProfile !== "efsa-adult" && exceedsUpperLimit(row.key, row.amount))
     .map((row) => ({
       key: row.key,
       ul: referenceFor(row.key)?.ul as number,
@@ -197,53 +215,19 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
     .filter((row) => row.note)
     .map((row) => `${row.display}: ${row.note}`)
 
-  return (
-    <div className="recipe-nutrition-block" id="recipe-nutrition">
-      <p style={{fontSize: "0.9em", color: "var(--ifm-color-content-secondary)", marginTop: 0}}>
-        Per serving{nutrition.servings > 1 ? `, recipe serves ${nutrition.servings}` : ""}. Each
-        included ingredient is scaled from a named per-100 g composition record by edible grams.
-        Optional ingredients are excluded. Missing analytical values are not treated as zero.
-      </p>
+  const displayedKeys = new Set([
+    ...summaryRows.map(row => row.key),
+    ...micronutrientRows.map(row => row.key),
+    ...bioactiveRows.map(row => row.key),
+    ...(previewProvision ? previewProvisionKeys : []),
+  ])
+  const supplementaryLabels = new Map(nutrition.audit.flatMap(ingredient =>
+    (ingredient.supplementaryNumeric ?? []).map(row => [row.key, row.label] as const)))
+  const showsOmega3Components = ["ala_mg", "epa_mg", "dha_mg"].some(key => key in nutrition.perServing)
+  const otherCalculated = Object.entries(nutrition.perServing).filter(([key]) =>
+    !displayedKeys.has(key) && !(showsOmega3Components && key === "omega3_mg"))
 
-      <table style={TABLE}>
-        <thead>
-          <tr>
-            <th style={TH_LEFT}>Nutrient</th>
-            <th style={TH_RIGHT}>Per serving</th>
-          </tr>
-        </thead>
-        <tbody>
-          {summaryRows.map((row) => (
-            <tr key={row.key} id={`nutrition-row-${row.key}`} className="nutrition-row-target">
-              <td style={TD_LEFT}>{labelFor(row.key, row.label)}</td>
-              <td style={TD_RIGHT}>
-                {row.amount == null ? "Not established" : formatAmount(row.amount, unitFor(row.key))}
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-
-      {summaryCaveats.length > 0 && (
-        <p style={{...NOTE, marginTop: "0.4rem", marginBottom: 0}}>
-          {summaryCaveats.map((item) => (
-            <span key={item} style={{display: "block"}}>
-              {item}
-            </span>
-          ))}
-        </p>
-      )}
-
-      {unresolvedNotes.length > 0 && (
-        <p style={{fontSize: "0.8em", color: "var(--ifm-color-content-secondary)", marginTop: "0.4rem"}}>
-          {unresolvedNotes.map((note) => (
-            <span key={note.key} style={{display: "block"}}>
-              {labelFor(note.key)}: {note.reason}
-            </span>
-          ))}
-        </p>
-      )}
-
+  const nutritionDetails = <>
       <details style={DETAILS}>
         <summary style={SUMMARY}>Key vitamins and minerals</summary>
         {micronutrientRows.length === 0 ? (
@@ -258,7 +242,7 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
                 <tr>
                   <th style={TH_LEFT}>Nutrient</th>
                   <th style={TH_RIGHT}>Per serving</th>
-                  <th style={TH_RIGHT}>Reference intake</th>
+                  <th style={TH_RIGHT}>{referenceProfile === "efsa-adult" ? "EFSA adult reference" : "Reference intake"}</th>
                 </tr>
               </thead>
               <tbody>
@@ -268,13 +252,13 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
                       {labelFor(row.key)}
                       {row.promoted ? (
                         <span style={{...NOTE, display: "block"}}>
-                          Featured below the general 15% threshold: {row.promoted}
+                          {row.pct != null ? "Featured below the general 15% threshold: " : ""}{row.promoted}
                         </span>
                       ) : null}
                     </td>
                     <td style={TD_RIGHT}>{formatAmount(row.amount, unitFor(row.key))}</td>
                     <td style={TD_RIGHT}>
-                      {formatPercent(row.pct)}
+                      {row.percentages?.map(formatPercent).join("–") ?? formatPercent(row.pct)}
                       {BASIS_SUFFIX[row.basis] ? ` ${BASIS_SUFFIX[row.basis]}` : ""}
                     </td>
                   </tr>
@@ -283,9 +267,12 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
             </table>
             <p style={{...NOTE, marginTop: "0.5rem", marginBottom: 0}}>
               Vitamins and minerals supplying at least 15% of an adult reference intake, plus
-              explicitly featured design-relevant nutrients, up to eight. RDA is a recommended
-              dietary allowance; AI is an adequate intake, used where the evidence does not support
-              an RDA. Nutrients below the threshold are still calculated and still count towards a
+              explicitly featured design-relevant nutrients, up to eight.{" "}
+              {referenceProfile === "efsa-adult" ? (
+                <>Values use <a href={EFSA_ADULT_REFERENCE_SOURCE}>EFSA adult references</a>. PRI means population reference intake and AI means adequate intake. Ranges reflect differing adult targets.</>
+              ) : (
+                <>RDA is a recommended dietary allowance and AI is an adequate intake.</>
+              )} Nutrients below the threshold are still calculated and still count towards a
               daily total; a featured row is not a claim that the serving supplies a complete daily
               dose.
             </p>
@@ -345,6 +332,22 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
           </>
         )}
       </details>
+
+      {advancedDetails && otherCalculated.length > 0 && (
+        <details style={DETAILS}>
+          <summary style={SUMMARY}>Other calculated nutrients and compounds</summary>
+          <p style={NOTE}>Values sum reported ingredient amounts. Unreported amounts remain unknown. Source-specific measures retain their own keys and measurement bases.</p>
+          <table style={TABLE}>
+            <thead><tr><th style={TH_LEFT}>Nutrient or compound</th><th style={TH_RIGHT}>Reported contribution per serving</th></tr></thead>
+            <tbody>{otherCalculated.map(([key, amount]) => (
+              <tr key={key}>
+                <td style={TD_LEFT}>{NUTRIENT_LABELS[key]?.label || supplementaryLabels.get(key) || key.replace(/_(mg|ug|g)$/, "").replaceAll("_", " ")}</td>
+                <td style={TD_RIGHT}>{formatAmount(amount, key.endsWith("_g") ? "g" : unitFor(key))}</td>
+              </tr>
+            ))}</tbody>
+          </table>
+        </details>
+      )}
 
       <details style={DETAILS}>
         <summary style={SUMMARY}>Calculation details</summary>
@@ -416,6 +419,69 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
           </>
         )}
       </details>
+  </>
+
+  return (
+    <div className="recipe-nutrition-block" id="recipe-nutrition">
+      <p style={{fontSize: "0.9em", color: "var(--ifm-color-content-secondary)", marginTop: 0}}>
+        Per serving{nutrition.servings > 1 ? `, recipe serves ${nutrition.servings}` : ""}. Each
+        included ingredient is scaled from a named per-100 g composition record by edible grams.
+        Optional ingredients are excluded. Missing analytical values are not treated as zero.
+      </p>
+
+      <table style={TABLE}>
+        <thead>
+          <tr>
+            <th style={TH_LEFT}>Nutrient</th>
+            <th style={TH_RIGHT}>Per serving</th>
+          </tr>
+        </thead>
+        <tbody>
+          {summaryRows.map((row) => (
+            <tr key={row.key} id={`nutrition-row-${row.key}`} className="nutrition-row-target">
+              <td style={TD_LEFT}>{labelFor(row.key, row.label)}</td>
+              <td style={TD_RIGHT}>
+                {breakdownKeys.includes(row.key) && row.amount != null
+                  ? <RecipeIngredientSources
+                      label={row.key === "ala_mg" ? `≈${(row.amount / 1000).toFixed(2)} g reported` : formatAmount(row.amount, unitFor(row.key))}
+                      breakdown={rankRecipeContributors(nutrition.audit, row.key)}
+                      nutrientKey={row.key} unit={row.key.endsWith("_g") ? "g" : "mg"} servings={nutrition.servings} foods={foodById}
+                      ingredientLabels={ingredientLabels} ingredientNotes={ingredientNotes} />
+                  : row.amount == null ? "Not established" : formatAmount(row.amount, unitFor(row.key))}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+
+      {summaryCaveats.length > 0 && (
+        <p style={{...NOTE, marginTop: "0.4rem", marginBottom: 0}}>
+          {summaryCaveats.map((item) => (
+            <span key={item} style={{display: "block"}}>
+              {item}
+            </span>
+          ))}
+        </p>
+      )}
+
+      {unresolvedNotes.length > 0 && (
+        <p style={{fontSize: "0.8em", color: "var(--ifm-color-content-secondary)", marginTop: "0.4rem"}}>
+          {unresolvedNotes.map((note) => (
+            <span key={note.key} style={{display: "block"}}>
+              {labelFor(note.key)}: {note.reason}
+            </span>
+          ))}
+        </p>
+      )}
+
+      {advancedDetails ? (
+        <AdvancedNutrition tabOnly>
+          <h2>Recipe nutritional details</h2>
+          {previewProvision && previewProvisionKeys.length > 0 &&
+            <p>See Nutritional &amp; Biological Contributions for the featured totals and their ingredient sources.</p>}
+          {nutritionDetails}
+        </AdvancedNutrition>
+      ) : nutritionDetails}
     </div>
   )
 }

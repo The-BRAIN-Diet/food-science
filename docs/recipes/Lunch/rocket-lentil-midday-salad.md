@@ -117,12 +117,16 @@ nutrition_assumptions:
   - >-
     The recipe declares no serving count; the quantities describe a single salad,
     so one serving is used. See the editorial list.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/rocket-lentil-midday-salad.jpg" alt="Rocket lentil midday salad" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Rocket lentil midday salad">
 
 This polyphenol-rich midday salad combines quinoa or lentils with vegetables, healthy fats from avocado and early harvest olive oil, and omega-3 from walnuts. Lentils and quinoa provide fibre that feeds gut bacteria; walnuts provide omega-3 and polyphenols; olive oil contributes phenolic compounds.
+
+</RecipeOverview>
 
 ## Ingredients
 

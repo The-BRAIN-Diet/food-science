@@ -112,12 +112,16 @@ nutrition_assumptions:
     the only records available are brewed tea beverages and label panels rounded
     to zero, so it is left out rather than counted as zero. The catechins and
     caffeine it contributes are therefore not represented in this table.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/matcha-mito-smoothie.jpg" alt="Matcha mitochondria smoothie" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Matcha mitochondria smoothie">
 
 This energising smoothie combines matcha catechins with magnesium-rich pumpkin seeds and spinach, omega-3 from chia seeds, and probiotics from kefir or yogurt. Matcha contains catechins studied for antioxidant effects; pumpkin seeds and spinach provide magnesium; chia provides ALA omega-3.
+
+</RecipeOverview>
 
 ## Ingredients
 

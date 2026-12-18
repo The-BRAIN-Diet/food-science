@@ -19,8 +19,7 @@ alwaysApply: false
 
 The Format of the page should have this structure:
 
-- Image of the recipe.
-- Overview: A single paragraph description describing the recipe, what it is, where it comes from, why it's delicious and good for you. Keep it brief.
+- Shared recipe hero with the title, square photo, overview of up to 100 words and links to available sections. Use Ingredients in place of Recipes. See `system/recipe-ingredient-schema.md`.
 - Ingredients: a list of ingredients and amounts.
 - Method: a numbered list of steps.
 - Extra Guidance (optional): Any other notes for how or when to take it.
@@ -106,15 +105,18 @@ tags:
   - <Food tags (must match food page titles)>
   - <Main biological target tags>
 list_image: /img/recipes/<image-file>.jpg
+recipe_page_layout: integrated
 ---
 
-<img src="/img/recipes/<image-file>.jpg" alt="<Alt text>" width="480" />
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-## Overview
+<RecipeOverview imageAlt="<Alt text>">
 
-_Replace with a single paragraph describing what the recipe is and why it is delicious and good for you._
+_Replace with a short paragraph describing the dish._
 
-## Ingredients (servings)
+</RecipeOverview>
+
+## Ingredients
 
 - _metric_ (_cooking equivalent_) _ingredient_
 - _metric_ (_cooking equivalent_) _ingredient_

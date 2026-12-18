@@ -190,12 +190,18 @@ nutrition_assumptions:
   - >-
     Four servings is used because the page's original nutrition note stated "based
     on 4 servings"; the ingredient heading says 4–6.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/black-bean-sweet-potato-chilli.jpg" alt="Black Bean & Sweet Potato Vegetable Chilli" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Black Bean & Sweet Potato Vegetable Chilli">
 
 A hearty bean and vegetable chilli built around black beans, sweet potato, and mixed vegetables. This dish combines fibre, plant protein, and warming spices to support steady energy and satiety. Ideal for batch cooking and adaptable to different dietary preferences.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (4–6 servings)
 

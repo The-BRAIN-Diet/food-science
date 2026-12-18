@@ -202,7 +202,7 @@ substance_relationships:
 substance_review_candidates: []
 ---
 
-import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -210,115 +210,17 @@ Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white
 
 </FoodOverview>
 
-<NutritionalGuidanceAndSafety>
+export const benefitServing = {grams: 150, preparation: 'cooked brown basmati rice', observations: {
+  Manganese: {value: 0.57, unit: 'mg'},
+  Magnesium: {value: 44, unit: 'mg'},
+}}
 
-- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per 150 g cooked serving. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
-- **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
-- **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
+<FoodPageLeadSections>
 
-</NutritionalGuidanceAndSafety>
+<FoodKeyNutritionalHighlights>
 
-<section className="food-layout-context-panel" aria-labelledby="food-context">
-
-## Food Context
-
-### Preparation
-
-- **Parboiled rice.** Producers soak, heat and dry the grain before milling. This changes the starch and can make the cooked grains firmer and less sticky. You still cook the rice at home [[12]](#food-source-12).
-- **Parboiling and arsenic.** At 13 facilities in Bangladesh, removing the husk before parboiling produced polished rice with 25% less inorganic arsenic than parboiling with the husk on. The result applies to those processing methods. The label “parboiled” alone gives no indication of arsenic content [[13]](#food-source-13).
-
-### Sourcing
-
-- **Milling and enrichment.** Check the label for enrichment, which varies by product and market. Red and black rice can supply polyphenols from the pigmented bran. The amount depends on the variety and how much bran remains.
-- **Arsenic.** If choosing a lower-arsenic product, look for product-specific testing for inorganic arsenic. Variety and growing conditions both matter, so country of origin alone gives limited information [[11]](#food-source-11).
-
-### Synergies
-
-<FoodAminoAcidProfile details={frontMatter}>
-
-- **Rice and pulses.** Lysine is rice’s limiting indispensable amino acid. Pulses supply more lysine and complement rice’s amino-acid profile [[1]](#food-source-1) [[2]](#food-source-2).
-
-</FoodAminoAcidProfile>
-
-</section>
-
-## Recipes
-
-<FoodRecipes tag="Rice" />
-
-## Substances
-
-<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
-
-<BiologicalContributions
-  foodId={frontMatter.id}
-  principalRelationshipIds={[
-    'BRS5-FM2-PM5::PM5-DIT-1',
-    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM',
-    'BRS3-FM2-PM4::PM4-DIT-4',
-  ]}
-  publicContributions={{
-    'BRS5-FM2-PM5::PM5-DIT-1': 'Resistant starch feeds gut bacteria that turn it into short-chain fatty acids. These compounds help cells in the gut communicate.',
-    'BRS3-FM2-PM4::PM4-DIT-4': <>Manganese is part of an antioxidant enzyme that helps protect mitochondria from reactive oxygen by-products. This supports <a href="/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity">mitochondrial antioxidant defence</a> as cells produce energy.</>,
-    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': <>Magnesium helps an enzyme break down dopamine and <a href="/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation">noradrenaline</a>.</>,
-  }}
-  rows={[{
-    id: 'rice-cooling-glycaemia',
-    brs: '6',
-    heading: 'Adaptive energy regulation',
-    preview: 'candidate for cooling and postprandial glycaemia',
-    context: '',
-    kind: 'Food',
-    title: 'Cooked, cooled and reheated white rice',
-    target: 'BRS6–FM1–PM2',
-    proposedTarget: true,
-    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/',
-    contribution: 'Cooling changes the structure of rice starch. Some becomes harder to digest, which can help moderate the rise in blood glucose after a meal.',
-    status: 'Contextual food-level evidence · PM evidence review pending',
-    reference: 3,
-    detail: <dl>
-      <dt>Input</dt>
-      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
-      <dt>Input type</dt>
-      <dd>Food preparation comparison.</dd>
-      <dt>Biological role</dt>
-      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
-      <dt>Evidence source</dt>
-      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
-      <dt>Limitation</dt>
-      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
-      <dt>Dietary input</dt>
-      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
-    </dl>,
-  }]}
-/>
-
-<FoodNutrition>
-
-<NutritionTable details={frontMatter} />
-
-The main table uses raw, unenriched long-grain white rice. The comparison below uses cooked basmati.
-
-### Brown and white rice, cooked
-
-CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in unsalted water. Values are per **100 g cooked**, with an illustrative **150 g serving** in parentheses. These entries do not model added enrichment [4].
-
-| Nutrient | Brown basmati | White basmati |
-| --- | ---: | ---: |
-| Energy | 131 kcal (197 kcal) | 117 kcal (176 kcal) |
-| Fibre, AOAC | 1.2 g (1.8 g) | 0.6 g (0.9 g) |
-| Manganese | 0.57 mg (0.86 mg) | 0.20 mg (0.30 mg) |
-| Magnesium | 44 mg (66 mg) | 6 mg (9 mg) |
-| Phosphorus | 114 mg (171 mg) | 30 mg (45 mg) |
-| Selenium | 6 µg (9 µg) | 5 µg (7.5 µg) |
-| Thiamine (B1) | 0.08 mg (0.12 mg) | 0.03 mg (0.045 mg) |
-| Niacin (B3), measured | 1.5 mg (2.25 mg) | 0.2 mg (0.30 mg) |
-| Vitamin B6 | 0.03 mg (0.045 mg) | 0.03 mg (0.045 mg) |
-| Pantothenic acid (B5) | 0.25 mg (0.38 mg) | 0.16 mg (0.24 mg) |
-
-These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
-
-</FoodNutrition>
+- **What the bran adds.** Brown rice keeps the outer layers of the grain. In cooked basmati, retaining those layers goes with higher fibre and manganese content. Inorganic arsenic can also concentrate in the bran [[4]](#food-source-4) [[5]](#food-source-5).
+- **Pigmented varieties.** The coloured bran of red and black rice can supply polyphenols. The variety and the amount of bran left after milling affect how much the rice provides.
 
 <details className="scientific-lesson-question" id="rice-arsenic-and-manganese">
 <summary>Nutritional Science Insight — Arsenic and manganese in brown and white rice</summary>
@@ -376,6 +278,148 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 </details>
 
 </details>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. It provides fibre and magnesium [[4]](#food-source-4).
+- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion above. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
+- **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
+- **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+- **Parboiled rice.** Producers soak, heat and dry the grain before milling. This changes the starch and can make the cooked grains firmer and less sticky. You still cook the rice at home [[12]](#food-source-12).
+- **Parboiling and arsenic.** At 13 facilities in Bangladesh, removing the husk before parboiling produced polished rice with 25% less inorganic arsenic than parboiling with the husk on. The result applies to those processing methods. The label “parboiled” alone gives no indication of arsenic content [[13]](#food-source-13).
+
+### Sourcing
+
+- **Milling and enrichment.** Check the label for enrichment, which varies by product and market.
+- **Arsenic.** If choosing a lower-arsenic product, look for product-specific testing for inorganic arsenic. Variety and growing conditions both matter, so country of origin alone gives limited information [[11]](#food-source-11).
+
+### Synergies
+
+<FoodAminoAcidProfile details={frontMatter}>
+
+- **Rice and pulses.** Lysine is rice’s limiting indispensable amino acid. Pulses supply more lysine and complement rice’s amino-acid profile [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodAminoAcidProfile>
+
+### Serving suggestions
+
+- Serve brown rice with fish and vegetables, or alongside [black bean and sweet potato chilli](/docs/recipes/dinner/black-bean-sweet-potato-chilli/).
+
+</section>
+
+<FoodBenefitSummarySlot />
+
+## Recipes
+
+<FoodRecipes tag="Rice" />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+The main table uses raw, unenriched long-grain white rice. The comparison below uses cooked basmati.
+
+### Brown and white rice, cooked
+
+CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in unsalted water. Values are per **100 g cooked**, with an illustrative **150 g serving** in parentheses. These entries do not model added enrichment [4].
+
+| Nutrient | Brown basmati | White basmati |
+| --- | ---: | ---: |
+| Energy | 131 kcal (197 kcal) | 117 kcal (176 kcal) |
+| Fibre, AOAC | 1.2 g (1.8 g) | 0.6 g (0.9 g) |
+| Manganese | {benefitServing.observations.Manganese.value} mg ({(benefitServing.observations.Manganese.value * benefitServing.grams / 100).toFixed(2)} mg) | 0.20 mg (0.30 mg) |
+| Magnesium | {benefitServing.observations.Magnesium.value} mg ({(benefitServing.observations.Magnesium.value * benefitServing.grams / 100).toFixed(0)} mg) | 6 mg (9 mg) |
+| Phosphorus | 114 mg (171 mg) | 30 mg (45 mg) |
+| Selenium | 6 µg (9 µg) | 5 µg (7.5 µg) |
+| Thiamine (B1) | 0.08 mg (0.12 mg) | 0.03 mg (0.045 mg) |
+| Niacin (B3), measured | 1.5 mg (2.25 mg) | 0.2 mg (0.30 mg) |
+| Vitamin B6 | 0.03 mg (0.045 mg) | 0.03 mg (0.045 mg) |
+| Pantothenic acid (B5) | 0.25 mg (0.38 mg) | 0.16 mg (0.24 mg) |
+
+These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
+
+</FoodNutrition>
+
+<BiologicalContributions
+  pmStudies={{
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": {"lotta_human_comt_1995":[{"findingId":"PM3-F12","label":"Lotta et al. (1995)"}]},
+    "BRS1-FM1-PM4::PM4-DIT-RECOVERY-MAGNESIUM": {"lotta_human_comt_1995":[{"findingId":"PM4-F8","label":"Lotta et al. (1995)"}]},
+    "BRS1-FM4-PM11::PM11-DIT-RECOVERY-MAGNESIUM": {"nowak_magnesium_nmda_1984":[{"findingId":"PM11-F1","label":"Nowak et al. (1984)"}]},
+    "BRS2-FM1-PM3::PM3-DIT-3": {"murray_crystallography_2016":[{"findingId":"PM3-F1","label":"Murray et al. (2016)"}]},
+    "BRS2-FM2-PM6::PM6-DIT-5": {"polekhina_gss_1999":[{"findingId":"PM6-F1","label":"Polekhina et al. (1999)"}]},
+    "BRS3-FM2-PM4::PM4-DIT-1": {"xia_selenoprotein_2010":[{"findingId":"PM4-F3","label":"Xia et al. (2010)"}]},
+    "BRS3-FM2-PM4::PM4-DIT-4": {"weydert_measurement_2010":[{"findingId":"PM4-F1","label":"Weydert and Cullen (2010)"}],"paynter_manganese_sod_1980":[{"findingId":"PM4-F5","label":"Paynter (1980)"}]},
+    "BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM": {"weitzel_selenium_phgpx_1990":[{"findingId":"PM5-F3","label":"Weitzel et al. (1990)"}]},
+    "BRS3-FM2-PM6::PM6-DIT-RECOVERY-SELENIUM": {"marcocci_selenium_thioredoxin_1997":[{"findingId":"PM6-F4","label":"Marcocci et al. (1997)"}]},
+    "BRS4-FM2-PM5::PM5-DIT-MN": {"brs4_ganini2018_20261023":[{"findingId":"PM5-F4","label":"Ganini et al. (2018)"}]},
+    "BRS5-FM2-PM4::PM4-DIT-3": {"ze_resistant_starch_2012":[{"findingId":"PM4-F3","label":"Ze et al. (2012)"}]},
+    "BRS5-FM2-PM5::PM5-DIT-1": {"baxter_fermentable_fibers_2019":[{"findingId":"PM5-F1","label":"Baxter et al. (2019)"}],"ze_resistant_starch_2012":[{"findingId":"PM5-F1","label":"Ze et al. (2012)"}],"fassler_resistant_starch_2006":[{"findingId":"PM5-F1","label":"Fässler et al. (2006)"}]},
+    "BRS6-FM1-PM3::PM3-DIT-1": {"suarez_magnesium_insulin_1995":[{"findingId":"PM3-F2","label":"Suárez et al. (1995)"}]},
+    "BRS6-FM1-PM3::PM3-DIT-RECOVERY-RESISTANT-STARCH": {"robertson_resistant_starch_clamp_2005":[{"findingId":"PM3-F5","label":"Robertson et al. (2005)"}],"bodinham_resistant_starch_diabetes_2014":[{"findingId":"PM3-F5","label":"Bodinham et al. (2014)"}]},
+  }}
+  serving={benefitServing}
+  foodId={frontMatter.id}
+  summaryBenefits={{
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and noradrenaline.',
+    'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps protect mitochondria from reactive by-products as cells produce energy.',
+  }}
+  principalRelationshipIds={[
+    'BRS5-FM2-PM5::PM5-DIT-1',
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM',
+    'BRS3-FM2-PM4::PM4-DIT-4',
+  ]}
+  publicContributions={{
+    'BRS5-FM2-PM5::PM5-DIT-1': 'Resistant starch feeds gut bacteria that turn it into short-chain fatty acids. These compounds help cells in the gut communicate.',
+    'BRS3-FM2-PM4::PM4-DIT-4': <>Manganese is part of an antioxidant enzyme that helps protect mitochondria from reactive oxygen by-products. This supports <a href="/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity">mitochondrial antioxidant defence</a> as cells produce energy.</>,
+    'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': <>Magnesium helps an enzyme break down dopamine and <a href="/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation">noradrenaline</a>.</>,
+  }}
+  rows={[{
+    id: 'rice-cooling-glycaemia',
+    brs: '6',
+    heading: 'Adaptive energy regulation',
+    preview: 'candidate for cooling and postprandial glycaemia',
+    context: '',
+    kind: 'Food',
+    title: 'Cooked, cooled and reheated white rice',
+    target: 'BRS6–FM1–PM2',
+    proposedTarget: true,
+    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/',
+    contribution: 'Cooling changes the structure of rice starch. Some becomes harder to digest, which can help moderate the rise in blood glucose after a meal.',
+    status: 'Contextual food-level evidence · PM evidence review pending',
+    reference: 3,
+    detail: <dl>
+      <dt>Input</dt>
+      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
+      <dt>Input type</dt>
+      <dd>Food preparation comparison.</dd>
+      <dt>Biological role</dt>
+      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt>
+      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
+      <dt>Dietary input</dt>
+      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
+    </dl>,
+  }]}
+/>
 
 ## References
 

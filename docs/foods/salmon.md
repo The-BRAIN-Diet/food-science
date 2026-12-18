@@ -508,7 +508,7 @@ nutrition_amino_acid_profiles:
 ---
 
 import NutritionTable from '@site/src/components/NutritionTable';
-import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <span id="overview" />
 
@@ -516,23 +516,36 @@ import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, Biolog
 
 Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
 
-DHA is part of the membranes that surround nerve cells. EPA is one of the fats the body can use to make signals involved in winding down inflammation. The Biological Contributions section links these roles to the underlying mechanisms.
+DHA is part of the membranes that surround nerve cells. EPA is one of the fats the body can use to make signals involved in winding down inflammation. The Health Benefits section links these roles to the underlying mechanisms.
 
 </FoodOverview>
 
+export const benefitServing = {grams: 110, preparation: 'dry-heat cooked farmed Atlantic salmon', observations: Object.fromEntries(
+  [['DHA', 'dha'], ['EPA', 'epa'], ['Vitamin B12 (cobalamin)', 'vitamin_b12'], ['Selenium', 'selenium']].map(([label, key]) => [
+    label, frontMatter.nutrition_supplementary_sources.find(source => source.key === key + '_cooked_usda_175168'),
+  ]),
+)}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **The pigment behind the colour.** Astaxanthin gives salmon its orange-pink colour, and its concentration in farmed salmon varies with feed [[3]](#food-source-3). Researchers have studied astaxanthin supplements in relation to oxidative damage. Whether eating salmon has the same effect remains unresolved [[7]](#food-source-7). <FoodStudyDetails><p>A small human trial of an astaxanthin supplement lowered one blood marker of oxidative damage to DNA, while a marker of fat oxidation was unchanged. Whether eating salmon produces the same effect remains unclear</p></FoodStudyDetails>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
 <NutritionalGuidanceAndSafety>
 
-- **Portion.** A 110 g portion weighed raw provides about 2.2 g of EPA and DHA combined in the USDA reference for farmed Atlantic salmon. Amounts vary with species and production [[4]](#food-source-4).
+- **Portions & frequency.** About {benefitServing.grams} g of cooked salmon provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
+- **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
-<span id="key-nutritional-highlights" />
-
-## Other Nutritional Highlights
-
-- **Astaxanthin** is a carotenoid pigment that contributes to salmon’s orange-pink colour. In farmed salmon, the amount can vary with feed [[3]](#food-source-3).
+</FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
@@ -542,19 +555,17 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 - Bake gently or poach for a moist texture and to avoid heavy browning or charring.
 
-### Synergies
-
-<FoodAminoAcidProfile details={frontMatter}>
-
-- **Protein.** Salmon supplies all nine indispensable amino acids [[4]](#food-source-4).
-
-</FoodAminoAcidProfile>
-
 ### Sourcing
 
 - Both wild and farmed salmon are options. Look for the species and origin on the label when comparing products.
 
+### Serving suggestions
+
+- Serve salmon with vegetables and whole grains, or try [salmon, beetroot and lemon toast](/docs/recipes/lunch/salmon-beetroot-toast-lemon/).
+
 </section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
@@ -564,7 +575,39 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
 <BiologicalContributions
+  pmStudies={{
+    "BRS-X(ECS-PM2)::PM2-DIT-1": {"kevala_synaptamide_precursors_2020":[{"findingId":"PM2-F1","label":"Kevala et al. (2020)"}]},
+    "BRS-X(ECS-PM2)::PM2-DIT-2": {"pu_fatty_acid_ethanolamides_2016":[{"findingId":"PM2-F2","label":"Pu et al. (2016)"}],"yang_omega3_endocannabinoids_2019":[{"findingId":"PM2-F2","label":"Yang et al. (2019)"}]},
+    "BRS1-FM1-PM1::PM1-DIT-1": {"mariotti_dietary_2019":[{"findingId":"PM1-F2","label":"Mariotti and Gardner (2019)"}],"moughan_diaas_2024":[{"findingId":"PM1-F2","label":"Moughan and Lim (2024)"}]},
+    "BRS1-FM1-PM1::PM1-DIT-4": {"matthews_phenylalanine_2007":[{"findingId":"PM1-F3","label":"Matthews (2007)"}],"stage2-ref-pm1-extrusion2024":[{"findingId":"PM1-F5","label":"High-moisture extrusion crossover (2024)"}]},
+    "BRS1-FM1-PM3::PM3-DIT-5": {"fanet_tetrahydrobioterin_2021":[{"findingId":"PM3-F1","label":"Fanet et al. (2021)"}],"fernstrom_lnna_2013":[{"findingId":"PM3-F13","label":"Fernstrom (2013)"}]},
+    "BRS1-FM2-PM6::PM6-DIT-2": {"bockmann_choline_supplements_2023":[{"findingId":"PM6-F4","label":"Böckmann et al. (2023)"}]},
+    "BRS1-FM3-PM7::PM7-DIT-1": {"mcnamara_role_2006":[{"findingId":"PM7-F1","label":"McNamara and Carlson (2006)"}],"patrick_role_2019":[{"findingId":"PM7-F2","label":"Patrick (2019)"}],"liu_higher_2014":[{"findingId":"PM7-F3","label":"Liu et al. (2014)"}]},
+    "BRS1-FM5-PM12::PM12-DIT-3": {"sakamoto_dha_ump_spines_2007":[{"findingId":"PM12-F6","label":"Sakamoto et al. (2007)"}],"carbone_dha_cortical_connectivity_2020":[{"findingId":"PM12-F10","label":"Carbone et al. (2020)"}]},
+    "BRS2-FM1-PM1::PM1-DIT-4": {"froese_vitamin_2019":[{"findingId":"PM1-F1","label":"Froese et al. (2019)"}]},
+    "BRS2-FM1-PM3::PM3-DIT-1": {"bailey_human_mat2a_2021":[{"findingId":"PM3-F1","label":"Bailey et al. (2021)"}],"murray_crystallography_2016":[{"findingId":"PM3-F1","label":"Murray et al. (2016)"}]},
+    "BRS2-FM1-PM4::PM4-DIT-1": {"chiang_s-adenosylmethionine_1996":[{"findingId":"PM4-F1","label":"Chiang et al. (1996)"}],"finkelstein_homocysteine_1998":[{"findingId":"PM4-F1","label":"Finkelstein (1998)"}]},
+    "BRS2-FM2-PM6::PM6-DIT-9": {"lyons_glutathione_2000":[{"findingId":"PM6-F2","label":"Lyons et al. (2000)"}],"courtney_martin_cysteine_2008":[{"findingId":"PM6-F2","label":"Courtney-Martin et al. (2008)"}]},
+    "BRS2-FM3-PM7::PM7-DIT-4": {"bockmann_choline_supplements_2023":[{"findingId":"PM7-F7","label":"Böckmann et al. (2023)"}]},
+    "BRS2-FM3-PM7::PM7-DIT-RECOVERY-METHIONINE": {"asiriwardhana_methionine_transmethylation_2025":[{"findingId":"PM7-F6","label":"Asiriwardhana et al. (2025)"}]},
+    "BRS3-FM2-PM4::PM4-DIT-1": {"xia_selenoprotein_2010":[{"findingId":"PM4-F3","label":"Xia et al. (2010)"}]},
+    "BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM": {"weitzel_selenium_phgpx_1990":[{"findingId":"PM5-F3","label":"Weitzel et al. (1990)"}]},
+    "BRS3-FM2-PM6::PM6-DIT-RECOVERY-SELENIUM": {"marcocci_selenium_thioredoxin_1997":[{"findingId":"PM6-F4","label":"Marcocci et al. (1997)"}]},
+    "BRS3-FM3-PM8::PM8-DIT-1": {"serhan_resolvins_2011":[{"findingId":"PM8-F1","label":"Serhan and Petasis (2011)"}],"barden_short-term_2014":[{"findingId":"PM8-F2","label":"Barden et al. (2014)"}]},
+    "BRS3-FM3-PM8::PM8-DIT-2": {"serhan_resolvins_2011":[{"findingId":"PM8-F1","label":"Serhan and Petasis (2011)"}],"barden_short-term_2014":[{"findingId":"PM8-F2","label":"Barden et al. (2014)"}]},
+    "BRS4-FM1-PM10::PM10-DIT-1": {"banh_coq_2021":[{"findingId":"PM10-F1","label":"Banh et al. (2021)"}]},
+    "BRS4-FM1-PM10::PM10-DIT-2": {"nicoll_coq_2024":[{"findingId":"PM10-F2","label":"Nicoll et al. (2024)"}]},
+    "BRS4-FM1-PM3::PM3-DIT-RECOVERY-METHIONINE": {"asiriwardhana_methionine_transmethylation_2025":[{"findingId":"PM3-F7","label":"Asiriwardhana et al. (2025)"}]},
+    "BRS6-FM4-PM8::PM8-DIT-12": {"allaire_compared_2016":[{"findingId":"PM8-F19","label":"Allaire et al. (2016)"}],"gammelmark_fish_oil_adiponectin_2012":[{"findingId":"PM8-F19","label":"Gammelmark et al. (2012)"}],"baril_gravel_dha_canola_2015":[{"findingId":"PM8-F19","label":"Baril-Gravel et al. (2015)"}],"rausch_omega3_adipokines_2021":[{"findingId":"PM8-F19","label":"Rausch et al. (2021)"}]},
+  }}
+  serving={benefitServing}
   foodId={frontMatter.id}
   consolidateByPm
   supportingPms={{
@@ -572,9 +615,9 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
   }}
   principalRelationshipIds={[
     'BRS1-FM3-PM7::PM7-DIT-1',
-    'BRS3-FM3-PM8::PM8-DIT-1',
     'BRS1-FM1-PM1::PM1-DIT-1',
     'BRS2-FM1-PM1::PM1-DIT-4',
+    'BRS3-FM3-PM8::PM8-DIT-1',
     'BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM',
   ]}
   publicContributions={{
@@ -585,12 +628,6 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
     'BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM': 'Selenium helps the body’s antioxidant enzymes clear peroxides, which can damage cell membranes, and keep other antioxidant defences working.',
   }}
 />
-
-<FoodNutrition>
-
-<NutritionTable details={frontMatter} />
-
-</FoodNutrition>
 
 ## References
 
@@ -617,3 +654,7 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 <span id="food-source-6" />
 
 [6] USDA (2018). [Cooked farmed Atlantic salmon, FDC 175168](/docs/papers/BRAIN-Diet-References#usda_atlantic_farmed_salmon_cooked_175168). SR Legacy composition for the edible portion cooked by dry heat.
+
+<span id="food-source-7" />
+
+[7] Park et al. (2010). [Astaxanthin supplementation and markers of oxidative stress in healthy young women](https://pubmed.ncbi.nlm.nih.gov/20205737/). Randomised, double-blind, placebo-controlled trial with 42 participants.

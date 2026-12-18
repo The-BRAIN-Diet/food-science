@@ -42,6 +42,7 @@ import FrameworkReviewRegister from '../../components/ReviewCorrections/PublicRe
 import AdvancedNutrition, {TherapeuticAreaResearch} from '../../components/AdvancedNutrition';
 import AccessibleMermaid from '../../components/AccessibleMermaid';
 import Mermaid from '@theme/Mermaid';
+import {IconPageScope, pageHeadingIcons, PlatformIcon} from '../../components/PlatformIcons';
 
 function RegisteredAnchor({as: Element, id, ...props}) {
   useBrokenLinks().collectAnchor(id);
@@ -52,10 +53,24 @@ function EvidenceAuditLink({fragment, children}) {
   return <a href={`?review=1#${fragment}`}>{children}</a>;
 }
 
+function withSectionIcon(Heading) {
+  return function SectionHeading({children, ...props}) {
+    const scope = React.useContext(IconPageScope);
+    const icon = scope && Object.hasOwn(pageHeadingIcons[scope], props.id)
+      ? pageHeadingIcons[scope][props.id]
+      : null;
+    const isLegacyHighlight = (scope === 'food' || scope === 'legacy-food')
+      && (props.id === 'other-nutritional-highlights' || props.id === 'nutritional-highlights');
+    return <Heading {...props}>{icon && <PlatformIcon name={icon} />}{isLegacyHighlight ? 'Key Nutritional Highlights' : children}</Heading>;
+  };
+}
+
 export default {
   RegisteredAnchor,
   EvidenceAuditLink,
   ...MDXComponents,
+  h2: withSectionIcon(MDXComponents.h2),
+  h3: withSectionIcon(MDXComponents.h3),
   Stage2Review,
   EvidenceGaps,
   Collapse,

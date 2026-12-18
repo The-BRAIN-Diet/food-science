@@ -137,12 +137,18 @@ nutrition_assumptions:
   - >-
     Clams are the calculated shellfish. Cockles and mussels differ; mussels in
     particular are lower in sodium than clams.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/pasta_colour_contrast_only.jpg" alt="Linguine con le Cozze Mantecate" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-This dish applies a classic Italian emulsification technique to shellfish pasta, producing a glossy, integrated sauce without the use of cream. Cockles are briefly steamed to preserve their natural liquor, which contains amino acids, minerals, and marine peptides contributing to both flavour and nutritional value. The dish works equally well with [mussels](/docs/foods/mussels) or [clams](/docs/foods/clams), which have similar nutritional profiles; clams and mussels are even higher in taurine [Wójcik et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2813349/). Whole-wheat linguine provides a fibre-rich carbohydrate base, while onion, garlic, olive oil, and parsley create a balanced aromatic structure. The sauce is finished with egg yolk and cheese off heat, forming a stable emulsion that increases nutrient density while maintaining a light texture.
+<RecipeOverview imageAlt="Linguine con le Cozze Mantecate">
+
+This dish applies a classic Italian emulsification technique to shellfish pasta, producing a glossy, integrated sauce without the use of cream.
+
+</RecipeOverview>
+
+Cockles are briefly steamed to preserve their natural liquor, which contains amino acids, minerals, and marine peptides contributing to both flavour and nutritional value. The dish works equally well with [mussels](/docs/foods/mussels) or [clams](/docs/foods/clams), which have similar nutritional profiles; clams and mussels are even higher in taurine [Wójcik et al. 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2813349/). Whole-wheat linguine provides a fibre-rich carbohydrate base, while onion, garlic, olive oil, and parsley create a balanced aromatic structure. The sauce is finished with egg yolk and cheese off heat, forming a stable emulsion that increases nutrient density while maintaining a light texture.
 
 ## Rationale (BRAIN Diet Context)
 
@@ -155,6 +161,8 @@ This recipe supports several core BRAIN Diet principles:
 - Egg yolk contributes phospholipids, choline, and cholesterol, supporting membrane structure, acetylcholine pathways, and lipid-mediated nutrient absorption.
 
 The result is a meal combining stable energy supply, micronutrient density, and flavour integrity.
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (2 servings)
 

@@ -145,12 +145,16 @@ nutrition_assumptions:
   - >-
     Optional leafy greens and fermented vegetables served alongside are excluded,
     as is salt added to taste.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/turkey-wing-stew.jpg" alt="Turkey wing stew in a bowl" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Turkey wing stew in a bowl">
 
 This deeply nourishing stew is made from **slow-cooked turkey wings**, releasing gelatin and **glycine-rich collagen** into the broth. It's a **budget-friendly** meal. Turkey wings provide **tryptophan** (an amino acid precursor to serotonin), **selenium**, and **B vitamins** — nutrients involved in various body processes including mood regulation.
+
+</RecipeOverview>
 
 ## Ingredients
 

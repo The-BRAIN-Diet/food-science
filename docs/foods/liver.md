@@ -1,6 +1,7 @@
 ---
 id: liver
 food_page_layout: integrated
+safety_priority: true
 title: Liver (beef)
 sidebar_label: Liver (beef)
 description: Nutrient-dense organ meat with bioavailable B12, retinol, iron, and CoQ10
@@ -290,52 +291,70 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-import {FoodOverview, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
-Beef liver is one of nature’s most concentrated nutritional resources. As an organ responsible for many of the body's metabolic processes, it brings together an unusually rich combination of nutrients that support our own biological regulation.
+A little beef liver goes a long way. Even a small portion provides plenty of vitamin B12 and vitamin A. Its strong flavour pairs well with sweet, caramelised onions.
 
-Rather than an everyday food, liver is best understood as a concentrated, complementary nutritional resource within a diverse and balanced diet.
-
-Folate, vitamin B12 and choline contribute to the interconnected pathways of one-carbon metabolism. Choline also provides a building block for acetylcholine, a neurotransmitter involved in attention and memory, whilst iron and riboflavin support mitochondrial energy production.
+Liver fits best as an occasional addition to a varied diet. Serve a small portion alongside vegetables and whole grains.
 
 </FoodOverview>
 
-## Overview Continued
+export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw before cooking', observations: {
+  Choline: {value: frontMatter.nutrition_per_100g.choline_mg, unit: 'mg'},
+  'Vitamin B9 (folate)': {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg'},
+  'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+  Copper: {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+  'Vitamin A': {value: 4948, unit: 'µg'}, // Measured retinol in the raw USDA comparator below.
+}}
 
-Including liver occasionally, alongside fish, eggs, legumes and other protein sources, enriches dietary diversity whilst making better use of a highly nutritious but often overlooked animal co-product.
-
-However, liver illustrates why more is not necessarily better. Its exceptionally high concentrations of preformed vitamin A and copper make portion size and frequency particularly important, and liver should be avoided during pregnancy.
+<span id="overview-continued" />
 
 <span id="health-notice" />
 
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Coenzyme Q10.** Beef liver contains CoQ10, a compound involved in energy production in mitochondria [[2]](#food-source-2). One analysis measured 3.92 mg per 100 g of fresh beef liver [[15]](#food-source-15). <FoodStudyDetails><p>Mattila and Kumpulainen (2001) reported 3.92 mg of CoQ10 per 100 g of fresh beef liver.</p></FoodStudyDetails>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+- Raw beef liver supplies about 20.4 g of protein per 100 g and contains all nine indispensable amino acids [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
 <NutritionalGuidanceAndSafety>
 
-- **Vitamin A and frequency.** The 150 g braised beef liver example provides about 14,140 µg of retinol. EFSA’s adult upper level is 3,000 µg/day for habitual intake of preformed vitamin A from all sources. The NHS advises eating liver at most once a week. Avoid liver and liver products during pregnancy or when planning pregnancy [[5]](#food-source-5) [[6]](#food-source-6).
-- **Copper.** The same braised portion provides about 21.4 mg of copper. EFSA’s habitual-intake reference is 4.9 mg/day for a 70 kg adult. That reference does not predict toxicity from one meal [[5]](#food-source-5) [[7]](#food-source-7).
-- **Gout.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats [[8]](#food-source-8) [[11]](#food-source-11).
-- **Cooking.** USDA recommends cooking beef liver to an internal temperature of 71 °C (160 °F), measured with a food thermometer [[14]](#food-source-14).
+- **Portions & frequency.** Keep portions small, around {benefitServing.grams} g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. NHS guidance advises eating liver no more than once a week [[4]](#food-source-4) [[6]](#food-source-6).
+- **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Consider your intake of both from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
+- **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
+- **Gout.** Limit or avoid liver if you have gout [[8]](#food-source-8).
+- **Cooking.** Cook thoroughly to an internal temperature of 71 °C [[14]](#food-source-14).
 
 </NutritionalGuidanceAndSafety>
 
-## Other Nutritional Highlights
-
-- One analysis measured 3.92 mg of CoQ10 per 100 g of fresh beef liver [[15]](#food-source-15).
+</FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Preparation
 
-<FoodAminoAcidProfile details={frontMatter}>
+- Garlic and thyme complement liver’s strong flavour.
 
-- **Protein and amino acids.** Raw beef liver supplies about 20.4 g of protein per 100 g and contains all nine indispensable amino acids [[4]](#food-source-4).
+### Serving suggestions
 
-</FoodAminoAcidProfile>
+- Serve with caramelised onions and vegetables, or spread [beef liver pâté with caramelised onions and thyme](/docs/recipes/lunch/beef-liver-pate/) on wholegrain toast.
 
 </section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
@@ -345,7 +364,52 @@ However, liver illustrates why more is not necessarily better. Its exceptionally
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+**How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level [[6]](#food-source-6) [[7]](#food-source-7) [[10]](#food-source-10).
+
+<span id="cooked-liver-a-150-g-comparison" />
+
+### Portion and preparation notes
+
+The {benefitServing.grams} g beef liver portion weighed raw provides about {Math.round(benefitServing.observations['Vitamin A'].value * benefitServing.grams / 100).toLocaleString('en-GB')} µg of retinol and {(benefitServing.observations.Copper.value * benefitServing.grams / 100).toFixed(2)} mg of copper before cooking. EFSA’s adult upper level for preformed vitamin A is 3,000 µg per day. Its safe level for copper corresponds to 4.9 mg per day for a 70 kg adult. Both concern habitual intake from all sources [[4]](#food-source-4) [[6]](#food-source-6) [[7]](#food-source-7).
+
+USDA values for braised beef liver and pan-fried chicken liver come from separate samples. A portion weighed after cooking needs a preparation-matched record [[5]](#food-source-5) [[12]](#food-source-12).
+
+Kaneko et al. (2014) measured **219.8 mg of total purines per 100 g** in raw beef liver. A separate USDA and NIH cooked sample contained **211.3 mg per 100 g**. These measurements do not establish the purine content of braised liver [[9]](#food-source-9) [[13]](#food-source-13).
+
+
+</FoodNutrition>
+
 <BiologicalContributions
+  pmStudies={{
+    "BRS1-FM1-PM1::PM1-DIT-4": {"matthews_phenylalanine_2007":[{"findingId":"PM1-F3","label":"Matthews (2007)"}],"stage2-ref-pm1-extrusion2024":[{"findingId":"PM1-F5","label":"High-moisture extrusion crossover (2024)"}]},
+    "BRS1-FM1-PM3::PM3-DIT-1": {"erikson_iron_2000":[{"findingId":"PM3-F1","label":"Erikson et al. (2000)"}]},
+    "BRS1-FM1-PM3::PM3-DIT-5": {"fanet_tetrahydrobioterin_2021":[{"findingId":"PM3-F1","label":"Fanet et al. (2021)"}],"fernstrom_lnna_2013":[{"findingId":"PM3-F13","label":"Fernstrom (2013)"}]},
+    "BRS1-FM1-PM4::PM4-DIT-1": {"beard_iron_2003":[{"findingId":"PM4-F2","label":"Beard et al. (2003)"}]},
+    "BRS1-FM1-PM4::PM4-DIT-4": {"goldstein_catecholamine_2026":[{"findingId":"PM4-F4","label":"Goldstein and Eisenhofer (2026)"}],"vendelboe_dbh_2016":[{"findingId":"PM4-F4","label":"Vendelboe et al. (2016)"}]},
+    "BRS1-FM1-PM5::PM5-DIT-5": {"fitzpatrick_aromatic_1999":[{"findingId":"PM5-F2","label":"Fitzpatrick (1999)"}],"fanet_tetrahydrobioterin_2021":[{"findingId":"PM5-F2","label":"Fanet et al. (2021)"}]},
+    "BRS1-FM2-PM6::PM6-DIT-1": {"oda_choline_1999":[{"findingId":"PM6-F2","label":"Oda (1999)"}],"ojiakor_choline_transporter_2020":[{"findingId":"PM6-F2","label":"Ojiakor and Rylett (2020)"}]},
+    "BRS1-FM2-PM6::PM6-DIT-2": {"bockmann_choline_supplements_2023":[{"findingId":"PM6-F4","label":"Böckmann et al. (2023)"}]},
+    "BRS1-FM5-PM12::PM12-DIT-1": {"ulus_uridine_cdp_choline_2006":[{"findingId":"PM12-F6","label":"Ulus et al. (2006)"}],"wurtman_uridine_dha_phospholipids_2006":[{"findingId":"PM12-F6","label":"Wurtman et al. (2006)"}]},
+    "BRS2-FM1-PM1::PM1-DIT-2": {"froese_vitamin_2019":[{"findingId":"PM1-F1","label":"Froese et al. (2019)"}]},
+    "BRS2-FM1-PM1::PM1-DIT-4": {"froese_vitamin_2019":[{"findingId":"PM1-F1","label":"Froese et al. (2019)"}]},
+    "BRS2-FM1-PM2::PM2-DIT-2": {"evans_betaine_2002":[{"findingId":"PM2-F1","label":"Evans et al. (2002)"}],"obeid_metabolic_2013":[{"findingId":"PM2-F1","label":"Obeid (2013)"},{"findingId":"PM2-F2","label":"Obeid (2013)"}],"salvi_choline_2013":[{"findingId":"PM2-F2","label":"Salvi and Gadda (2013)"}]},
+    "BRS2-FM1-PM4::PM4-DIT-3": {"finkelstein_homocysteine_1998":[{"findingId":"PM4-F1","label":"Finkelstein (1998)"}]},
+    "BRS2-FM3-PM7::PM7-DIT-3": {"bockmann_choline_supplements_2023":[{"findingId":"PM7-F7","label":"Böckmann et al. (2023)"}]},
+    "BRS2-FM3-PM7::PM7-DIT-4": {"bockmann_choline_supplements_2023":[{"findingId":"PM7-F7","label":"Böckmann et al. (2023)"}]},
+    "BRS3-FM2-PM4::PM4-DIT-3": {"uauy_superoxide_1985":[{"findingId":"PM4-F4","label":"Uauy et al. (1985)"}]},
+    "BRS3-FM2-PM4::PM4-DIT-RECOVERY-IRON": {"stangl_iron_enzyme_capacity_1998":[{"findingId":"PM4-F6","label":"Stangl & Kirchgessner (1998)"}]},
+    "BRS4-FM1-PM1::PM1-DIT-1": {"vercellino_respiratory_chain_2022":[{"findingId":"PM1-F1","label":"Vercellino and Sazanov (2022)"}]},
+    "BRS4-FM1-PM1::PM1-DIT-5": {"vercellino_respiratory_chain_2022":[{"findingId":"PM1-F1","label":"Vercellino and Sazanov (2022)"}]},
+    "BRS4-FM1-PM10::PM10-DIT-1": {"banh_coq_2021":[{"findingId":"PM10-F1","label":"Banh et al. (2021)"}]},
+    "BRS4-FM1-PM10::PM10-DIT-4": {"wang_coq7_2022":[{"findingId":"PM10-F2","label":"Wang and Hekimi (2022)"}]},
+    "BRS4-FM1-PM3::PM3-DIT-1": {"beard_creatine_cns_2010":[{"findingId":"PM3-F1","label":"Béard & Braissant (2010)"}],"dolan_beyond_muscle_2019":[{"findingId":"PM3-F3","label":"Dolan et al. (2019)"}]},
+    "BRS5-FM1-PM1::PM1-DIT-4": {"cantorna_vitamin_2019":[{"findingId":"PM1-F5","label":"Cantorna et al. (2019)"}],"li_retinoid_junction_2017":[{"findingId":"PM1-F5","label":"Li et al. (2017)"}]},
+  }}
+  serving={benefitServing}
   foodId={frontMatter.id}
   publicContributions={{
     'BRS1-FM2-PM6::PM6-DIT-1': 'Choline is a building block for acetylcholine, a brain messenger involved in attention, learning and memory.',
@@ -365,43 +429,11 @@ However, liver illustrates why more is not necessarily better. Its exceptionally
   ]}
 />
 
-<FoodNutrition>
-
-<NutritionTable details={frontMatter} />
-
-**How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level [[6]](#food-source-6) [[7]](#food-source-7) [[10]](#food-source-10).
-
-### Cooked liver: a 150 g comparison
-
-| Nutrient | Raw chicken, per 100 g | Raw beef, per 100 g | Pan-fried chicken, 150 g | Braised beef, 150 g |
-| --- | ---: | ---: | ---: | ---: |
-| Retinol | 3,290 µg | 4,948 µg | 6,440 µg | 14,140 µg |
-| Copper | 0.49 mg | 9.76 mg | 0.80 mg | 21.4 mg |
-| Total purines | 312.2 mg | 219.8 mg | No matched measurement | No matched measurement |
-
-The raw and cooked figures come from separate samples and use different weights. Retinol and copper are from USDA records. The cooked values are rounded calculations from the named preparations. [[12]](#food-source-12) [[5]](#food-source-5)
-
-Kaneko et al. (2014) measured the purine values shown for raw liver. USDA and NIH also report **211.3 mg per 100 g** in a separate cooked beef liver sample. That sample does not establish a purine value for the braised beef entry above. [[9]](#food-source-9) [[13]](#food-source-13)
-
-<AdvancedNutrition tabOnly>
-
-<h2 id="advanced-nutrition">Advanced Nutrition</h2>
-
-<h3 id="amino-acids">Amino acids</h3>
-
-Liver supplies cystine, which contributes to cysteine availability. This raw beef liver contains **376 mg per 100 g**, about **425 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
-
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
-
-</AdvancedNutrition>
-
-</FoodNutrition>
-
 ## References
 
 [1] Latoch et al. (2024). [Edible offal as a valuable source of nutrients](/docs/papers/BRAIN-Diet-References#latoch_edible_2024). Review of edible offal composition.
 
-[2] Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
+[2] <span id="food-source-2" />Crane et al. (2001). [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
 
 <span id="food-source-3" />
 

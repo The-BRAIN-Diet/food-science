@@ -105,12 +105,16 @@ nutrition_assumptions:
     The recipe declares no serving count. Two servings is used because the page's
     original nutrition line of ~400 kcal per serving matches the calculated whole
     recipe halved.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/turmeric-lentil-dahl.jpg" alt="Turmeric lentil dahl in a bowl" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Turmeric lentil dahl in a bowl">
 
 This warming dahl combines turmeric (curcumin), ginger, high-fibre lentils, and folate-rich spinach. Lentils provide fibre that feeds gut bacteria; turmeric and ginger contain compounds studied for anti-inflammatory effects; spinach provides folate, a B vitamin involved in one-carbon metabolism.
+
+</RecipeOverview>
 
 ## Ingredients
 

@@ -2,6 +2,18 @@
 
 Canonical structured ingredients live in recipe front matter as `recipe_ingredients`. The prose `## Ingredients` list must repeat each unique `display` line. Do not maintain a second independent ingredient truth.
 
+## Shared recipe hero
+
+Use the same opening hero as the integrated food template. Set `recipe_page_layout: integrated` and wrap the opening overview in `RecipeOverview`. The hero takes the title and default image from front matter and supports an explicit image and alternative text when needed. Use a short introduction of up to 100 words. Keep cooking times with the recipe and link only to sections that exist. **Ingredients** replaces the food hero’s **Recipes** link. Preserve existing ingredient anchors and include an `ingredients` alias if the heading includes a serving qualifier.
+
+The hero is a presentation layer. Ingredient records, nutrition calculations and evidence admission continue to use their existing contracts.
+
+## Ingredient provision and biological evidence
+
+Calculate each substance once across all included ingredients with known, compatible composition values, scaled to their edible weights. Retain the food, measured form, composition record and preparation qualification for each contribution. Mark missing values as unknown. Do not combine incompatible forms or count a substance again for each PM.
+
+Nutritional & Biological Contributions can feature selected substances and their qualified roles. Show the full recipe estimate once with expandable ingredient sources. Keep any PM-mapped subtotal labelled separately in Explore the Evidence. Advanced Nutrition retains the broader composition inventory, including contributions without a verified PM relationship. The public recipe BRS gate applies to biological presentation independently of nutritional calculation.
+
 ## Immediate rule
 
 Never render a quantitative recipe nutrition table unless **every default-included ingredient** has:
@@ -204,3 +216,11 @@ Linked foods and Substance cards are a separate representation from the gram-sca
 No recipe has passed canonical BRS validation, so no recipe page carries a matrix section. An empty or unvalidated matrix is worse than none, and a heading with a pending message under it is still an exposed section.
 
 `<RecipeMatrix />` and its `recipe_matrix_validated` gate remain in the codebase for when validation happens; add the section back to a page only once that recipe's mapping is validated. Proposal for the schema: `system/recipe-matrix-schema-proposal.md`. Do not treat a tag-walked table as canonical BRS mapping.
+
+### Adult intake comparisons
+
+The shared recipe table defaults to the existing US adult profile. An explicitly reviewed recipe can set `nutrition_reference_profile: efsa-adult` to use EFSA adult AI and PRI comparisons. Any ingredient-only comparison on that page uses the same profile. Show an amount without a percentage where the composition unit or form does not match the applicable reference.
+
+### Recipe section icons
+
+The Beef Liver Pâté reference uses the shared [platform icon registry and UX conventions](presentation-change-control.md#canonical-platform-iconography). Ingredients use shopping-basket, Method uses list-checks, Serving suggestions & portions uses utensils, Nutrition uses chart-no-axes-column and Nutritional Guidance & Safety uses shield-check. Food and substance links use flask-conical, and References use book-open where present. Keep the existing headings, section order and anchors.

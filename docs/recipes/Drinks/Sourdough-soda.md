@@ -24,12 +24,18 @@ nutrition_pending_reason: >-
   are strained out and discarded, most of the added sugar is consumed during
   fermentation, and the finished yield varies between 1.5 and 2 litres. Publishing
   an ingredient sum would overstate energy and carbohydrate several-fold.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/sourdough drink.jpg" alt="Sourdough soda drink" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="Sourdough soda drink">
 
 A refreshing, lightly sparkling kvass-style drink made from toasted stale sourdough, cinnamon, and raisins. Low sugar, gut-supportive, hydrating — and completely natural.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (1.5–2 L)
 

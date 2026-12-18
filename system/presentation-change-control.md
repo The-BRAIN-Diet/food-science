@@ -96,3 +96,13 @@ The canonical BRS5–FM1–PM1 / PM1-H1 disclosure sits in Section 4 before Scie
 ## Shared Contact / Enquiries page
 
 The owner requested one Contact page, linked from the footer, About Us and Advisory Board. The page reuses the existing form layout and presents name, email, optional organisation, enquiry category, message and an enquiry-specific privacy notice. Netlify stores enquiries in their own form. Submitting an enquiry does not confer marketing consent. Both forms and the footer link to one Privacy Policy page. The policy offers an email reveal and a Contact form route for privacy requests. The forms do not display an email address.
+
+## Canonical platform iconography
+
+Use Lucide React through the shared [PlatformIcons registry](../src/components/PlatformIcons/index.tsx). Reuse a semantic icon across food pages, recipes, dietary programmes, scientific exploration and controls when the meaning is the same. Add icons where they aid recognition or navigation. Use outline strokes at 1.75, 18–20 px for inline navigation and 22–24 px for headings, with consistent spacing, alignment and the surrounding text colour. Reserve BRS colour for biological system identification.
+
+Keep visible labels on navigation and heading icons. Treat those icons as decorative for assistive technology. Give an icon-only control an accessible name on the button or link and expose state on the control where relevant. Keep native keyboard and disclosure behaviour. Use Beef Liver and Beef Liver Pâté as the paired references before migrating further surfaces.
+
+### Food safety-priority placement
+
+The food-page schema defines the default reading sequence and the explicit `safety_priority` exception. Move existing guidance ahead of Key Nutritional Highlights only for a documented food-specific decision. Preserve heading anchors, logical reading order and normal keyboard navigation on desktop and mobile. The override applies only to food presentation.

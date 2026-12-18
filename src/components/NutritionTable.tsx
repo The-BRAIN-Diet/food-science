@@ -1,5 +1,4 @@
 import React, {useMemo} from "react"
-import {useLocation} from "@docusaurus/router"
 import AdvancedNutrition from "@site/src/components/AdvancedNutrition"
 import substanceRegistry from "../../registry/substances.json"
 import substanceInputPages from "../data/substance-input-pages.json"
@@ -170,7 +169,6 @@ function isValidFunctionalMetric(s: unknown): s is FunctionalMetric {
 }
 
 export default function NutritionTable({details, view = "highlights"}: NutritionTableProps): React.ReactElement {
-  const location = useLocation()
   const advancedContent = useMemo(() => <NutritionTable details={details} view="advanced" />, [details])
   const formProjection = useMemo(() => projectFoodNutrientForms(details, substanceRegistry, substanceInputPages), [details])
   const formObservations = formProjection.observations
@@ -206,7 +204,7 @@ export default function NutritionTable({details, view = "highlights"}: Nutrition
     hasAuthorisedSpecs || formObservations.length > 0
 
   if (!hasAnyNutrition) {
-    return nutritionUnavailable ? <section id="nutritional-highlights"><h2>Nutrition</h2><p>Reliable composition data for this preparation are not yet available.</p></section> : null
+    return nutritionUnavailable && view === "highlights" ? <section id="nutritional-highlights"><h2>Nutrition</h2><p>Reliable composition data for this preparation are not yet available.</p></section> : null
   }
 
   const noteGroups = new Map<string, {number: number; rows: SupplementarySource[]}>()

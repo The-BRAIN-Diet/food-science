@@ -165,13 +165,18 @@ recipe_ingredients:
     composition_basis: named food-page record
     excluded_reason: >-
       alternative garnish; the default calculation uses 3 g mustard seed powder
+recipe_page_layout: integrated
 ---
 
-<img src="/img/recipes/broccoli-potato-onion-soup/broccoli-potato-onion-soup_medium.webp" alt="Bowl of broccoli, potato and onion soup with sprouts, lemon and mustard powder" width="480" />
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-## Overview
+<RecipeOverview image="/img/recipes/broccoli-potato-onion-soup/broccoli-potato-onion-soup_medium.webp" imageAlt="Bowl of broccoli, potato and onion soup with sprouts, lemon and mustard powder">
 
 A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of preparation, a 30-minute rest, and 20–25 minutes of cooking. The broccoli is chopped, finely blended, and left to stand before a short simmer, so myrosinase can meet glucoraphanin. Once the soup has cooled, mustard seed powder or broccoli sprouts can be stirred in.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (4 servings)
 

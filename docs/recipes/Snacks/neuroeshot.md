@@ -60,14 +60,20 @@ nutrition_unresolved:
       Fermented hot sauce sodium varies by brand, so no sodium total is
       published for this recipe. Roe sodium is the salted chum-salmon ikura
       figure on the salmon roe page.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/neuroeshot/neuroeshot_medium.webp" alt="Neuroeshot with roe and lemon" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview image="/img/recipes/neuroeshot/neuroeshot_medium.webp" imageAlt="Neuroeshot with roe and lemon">
 
 Neuroeshot is a one- or two-mouthful appetiser that makes a small serving of salmon roe feel distinctive rather than dutiful. Chilled roe pearls bring salinity, umami and a delicate pop; bright lemon acidity follows, with a brief fermented-chilli finish.
 
 This recipe uses a small portion of cured salmon roe. The nutrition panel uses salted chum-salmon ikura. No sodium total is published, because the hot sauce varies by brand.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (1 serving)
 

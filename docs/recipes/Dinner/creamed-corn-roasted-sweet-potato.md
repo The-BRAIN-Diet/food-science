@@ -124,12 +124,20 @@ nutrition_assumptions:
   - >-
     The recipe declares one serving. At the calculated energy this is a very large
     single plate; see the editorial note below.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/sweet%20potatoe%20and%20curry%20n%20coconut%20creamed%20corn.png" alt="Creamed Corn on Roasted Sweet Potato" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
-This dish illustrates a core BRAIN Diet principle: preparation and food structure influence nutrient availability and metabolic response as much as ingredient selection. Roasting the sweet potato softens plant cell walls and enhances carotenoid accessibility while providing a fibre-rich carbohydrate base with a relatively gradual glucose release. The corn is gently heated and partially blended to disrupt plant cell matrices, improving the release of lutein and zeaxanthin. Butter, curried coconut milk, olive oil, and parmesan create a mixed lipid phase that facilitates absorption of these fat-soluble compounds while also moderating gastric emptying and stabilising the post-prandial glucose response. Served with broccoli, the meal also provides additional fibre, micronutrients, and glucosinolate-derived compounds formed through myrosinase activation when the broccoli is chopped before cooking.
+<RecipeOverview imageAlt="Creamed Corn on Roasted Sweet Potato">
+
+This dish illustrates a core BRAIN Diet principle: preparation and food structure influence nutrient availability and metabolic response as much as ingredient selection.
+
+</RecipeOverview>
+
+Roasting the sweet potato softens plant cell walls and enhances carotenoid accessibility while providing a fibre-rich carbohydrate base with a relatively gradual glucose release. The corn is gently heated and partially blended to disrupt plant cell matrices, improving the release of lutein and zeaxanthin. Butter, curried coconut milk, olive oil, and parmesan create a mixed lipid phase that facilitates absorption of these fat-soluble compounds while also moderating gastric emptying and stabilising the post-prandial glucose response. Served with broccoli, the meal also provides additional fibre, micronutrients, and glucosinolate-derived compounds formed through myrosinase activation when the broccoli is chopped before cooking.
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (1 serving)
 

@@ -140,3 +140,30 @@ export const ADULT_REFERENCE_INTAKE = Object.fromEntries(
     .filter(([, ref]) => typeof ref.target === "number")
     .map(([key, ref]) => [key, ref.target]),
 )
+
+// EFSA Dietary Reference Values summary, non-pregnant adults.
+// Where adult targets differ, list the higher target first.
+export const EFSA_ADULT_REFERENCE_SOURCE = "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
+
+const EFSA_ADULT_REFERENCES = {
+  vitamin_b12_ug: {targets: [4], basis: "ai"},
+  folate_ug: {targets: [330], basis: "pri"},
+  choline_mg: {targets: [400], basis: "ai"},
+  iron_mg: {targets: [16, 11], basis: "pri"},
+  vitamin_a_rae_ug: {targets: [750, 650], basis: "pri"},
+  copper_mg: {targets: [1.6, 1.3], basis: "ai"},
+  selenium_ug: {targets: [70], basis: "ai"},
+  magnesium_mg: {targets: [350, 300], basis: "ai"},
+  manganese_mg: {targets: [3], basis: "ai"},
+  phosphorus_mg: {targets: [550], basis: "ai"},
+  potassium_mg: {targets: [3500], basis: "ai"},
+  vitamin_b2_mg: {targets: [1.6], basis: "pri"},
+  vitamin_b5_mg: {targets: [5], basis: "ai"},
+  vitamin_b6_mg: {targets: [1.7, 1.6], basis: "pri"},
+}
+
+export function efsaAdultComparison(key, amount) {
+  const ref = EFSA_ADULT_REFERENCES[key]
+  if (!ref || typeof amount !== "number" || !Number.isFinite(amount)) return null
+  return {basis: ref.basis, percentages: ref.targets.map((target) => (amount / target) * 100)}
+}

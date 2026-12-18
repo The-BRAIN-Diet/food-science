@@ -293,14 +293,20 @@ internal_product_placeholders:
       Commercial production must use an appropriately validated curing,
       acidification, packing and shelf-life process developed with a qualified
       food manufacturer.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/mixed-leaf-tahini-caesar-salad/mixed-leaf-tahini-caesar-salad_medium.webp" alt="Mixed-Leaf Tahini Caesar Salad" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview image="/img/recipes/mixed-leaf-tahini-caesar-salad/mixed-leaf-tahini-caesar-salad_medium.webp" imageAlt="Mixed-Leaf Tahini Caesar Salad">
 
 A Caesar-style salad built around romaine lettuce, watercress, baby spinach and radicchio, with a creamy dressing made from extra virgin olive oil, tahini, anchovies, capers preserved in EVOO, Parmesan, garlic, lemon and balsamic vinegars.
 
 The mixed leaves provide contrasting textures and flavours: crisp romaine, peppery watercress, tender spinach and slightly bitter radicchio. The dressing balances savoury, salty, acidic and sweet elements while supplying enough dietary fat to support the absorption of fat-soluble compounds from the vegetables.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (4 servings)
 

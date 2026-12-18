@@ -212,7 +212,7 @@
 
 # Validate the reconciled candidate on Netlify's deploy-preview workers.
 [context.deploy-preview.environment]
-  NODE_OPTIONS = "--max-old-space-size=6144"
+  NODE_OPTIONS = "--max-old-space-size=8192"
 
 [context.production.environment]
   NODE_OPTIONS = "--max-old-space-size=6144"

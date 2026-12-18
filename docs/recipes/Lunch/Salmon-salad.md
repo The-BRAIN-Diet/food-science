@@ -137,12 +137,18 @@ nutrition_assumptions:
   - >-
     The ingredient list states 1 tbsp cacao nibs while the method states
     0.5–1 tsp per bowl. The ingredient list is used; the two need reconciling.
+recipe_page_layout: integrated
 ---
-<img src="/img/recipes/Salmon-pistachio-cacoa-nibs.jpg" alt="ECS-Tone Salmon Bowl" width="480" />
 
-## Overview
+import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
+
+<RecipeOverview imageAlt="ECS-Tone Salmon Bowl">
 
 A Mediterranean-style bowl combining salmon, avocado, pistachio, raw cacao nibs, and pomegranates. These ingredients provide omega-3 fats, polyphenols, fibre, and a favourable omega-6:omega-3 ratio. Lemon and fresh greens add brightness, fibre, and micronutrients.
+
+</RecipeOverview>
+
+<RegisteredAnchor as="span" id="ingredients" />
 
 ## Ingredients (2 servings)
 
