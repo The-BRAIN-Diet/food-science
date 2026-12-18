@@ -210,11 +210,14 @@
   status = 301
   force = true
 
+# Minify in process to avoid serializing large JavaScript assets to a worker.
 [context.deploy-preview.environment]
   NODE_OPTIONS = "--max-old-space-size=8192"
+  TERSER_PARALLEL = "false"
 
 [context.production.environment]
-  NODE_OPTIONS = "--max-old-space-size=6144"
+  NODE_OPTIONS = "--max-old-space-size=8192"
+  TERSER_PARALLEL = "false"
 
 [[redirects]]
   from = "/docs/tags/beta-glucan"
