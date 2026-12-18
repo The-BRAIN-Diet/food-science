@@ -183,7 +183,6 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 ### Synergies
 
 - Try grated carrot with an oil-based dressing. In a human study, adding fat to mixed salad dressing increased carotenoid absorption [[2]](#food-source-2).
-- Pair with fat (tahini, olive oil, avocado) for optimal absorption; practical pairings: carrots + tahini
 - Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
 
 ### Preparation

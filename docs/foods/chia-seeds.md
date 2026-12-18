@@ -55,7 +55,7 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 limiting_amino_acids: Varies with the sample and reference pattern.
-complementary_pairings: Legumes or grains for complete essential amino acid profile.
+complementary_pairings: Use chia alongside a variety of protein foods.
 main_image: /img/foods/chia-seeds/chia-seeds_medium.webp
 legacy_list_image: /img/foods/chia-seeds/chia-seeds_thumb.webp
 legacy_main_image: /img/foods/chia-seeds/chia-seeds_medium.webp
