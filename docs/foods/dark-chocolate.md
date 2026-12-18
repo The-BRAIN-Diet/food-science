@@ -2,7 +2,7 @@
 id: dark-chocolate
 title: Dark Chocolate
 sidebar_label: Dark Chocolate
-description: Cocoa flavanols for cognitive support; heavy metal considerations
+description: Cocoa-rich chocolate with processing-dependent flavanol content.
 eaa_profile_applicable: false
 tags:
   - Food
@@ -138,7 +138,6 @@ nutrition_functional_metrics:
     notes: >-
       Strongly influenced by cocoa percentage, fermentation, roasting, and
       alkalisation.
-complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/dark-chocolate/dark-chocolate_medium.webp
 legacy_list_image: /img/foods/dark-chocolate/dark-chocolate_thumb.webp
 legacy_main_image: /img/foods/dark-chocolate/dark-chocolate_medium.webp
@@ -252,39 +251,103 @@ nutrition_value_reviews:
       Retain the estimate while attaching its quantitative source and verifying
       preparation and denominator. Presence citations do not independently
       verify this amount.
+food_page_layout: integrated
 ---
-## Overview
 
-Dark chocolate (typically >=70% cocoa) is a concentrated source of cocoa polyphenols, particularly flavanols, including epicatechin, catechin, and oligomeric procyanidins. Human and mechanistic studies have examined flavonoid-related cognitive and vascular endpoints [1,2].
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, dark chocolate is best positioned as a functional ingredient rather than a daily staple. Polyphenol and heavy-metal content vary among products and origins, making product selection more informative than generic cocoa-percentage rules alone [3,4].
+<FoodOverview hasScience>
+
+Dark chocolate contributes cocoa flavanols, including epicatechin. Cocoa percentage gives the proportion of cocoa ingredients; processing also affects how much flavanol remains [[5]](#food-source-5).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- The 70–85% cocoa reference provides iron and magnesium per 100 g [[6]](#food-source-6). A 15 g portion supplies about 1.8 mg iron and 34 mg magnesium. The clinical cocoa preparations in the cited studies do not establish outcomes for this serving [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 15 g piece is a practical small serving. Use the product label for sugars and saturated fat. If eating dark chocolate regularly, look for product or batch testing for cadmium and lead [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
+### Preparation
 
-- Prefer products with credible batch or brand testing for cadmium and lead; cocoa percentage alone does not establish contaminant content [3].
-- Cacao from many Latin American origins (e.g. Peru/Ecuador, parts of Central/South America) tends to show higher cadmium concentrations than West African origins (e.g. Ghana/Ivory Coast), and this pattern is mainly geogenic (soil geology background) rather than a simple marker of farm quality [4].
+- Shave a little over fruit or porridge. Use batch test results when available; cocoa percentage and origin alone cannot establish contaminant concentrations [[3]](#food-source-3).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Dark Chocolate" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Dark Chocolate" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+The indicative epicatechin, catechin and procyanidin amounts have pending source verification. They cannot establish a measured concentration or serving amount for a particular bar.
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  studyTopics={{'dark-chocolate-epicatechin-provision': 'Epicatechin'}}
+  studySummaries={{'dark-chocolate-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}
+  rows={[{
+    id: 'dark-chocolate-epicatechin-provision',
+    brs: '5',
+    heading: 'Gut–brain axis',
+    preview: 'Epicatechin',
+    context: 'Qualitative substrate provision',
+    kind: 'Substance',
+    title: 'Epicatechin provision',
+    target: 'BRS5–FM2–PM6',
+    url: '/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3',
+    contribution: 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.',
+    status: 'Qualitative substrate provision',
+    evidence: <><a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3">Read the PM evidence</a></>,
+    detail: <p>Donor cultures showed variable conversion. The food record supports presence, with no established amount per serving or predictable metabolite yield, mitochondrial response or clinical effect.</p>,
+  }]}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Adds cocoa flavanols in a small serving, and amounts vary by product."
+  }
+]}
+/>
 
 ## References
 
-[1] Concentrated cocoa flavanols, with evidence linking high flavonoid intake to cognitive improvements. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+<span id="food-source-1" />
 
-[2] Mechanistic endpoints in vascular biology implicate endothelial nitric-oxide related pathways as part of flavonoid-associated vascular regulation. Schroeter & Heiss 2006. [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006)
+[1] [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016). High-flavonoid diet trials. These results do not isolate dark chocolate.
 
-[3] Heavy-metal variability across products means sourcing and cocoa % selection matter for regular intake. Hands & Anderson 2024. [Multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024)
+<span id="food-source-2" />
 
-[4] Cacao from many Latin American origins (e.g. Peru/Ecuador, parts of Central/South America) tends to show higher cadmium concentrations than West African origins (e.g. Ghana/Ivory Coast), and this pattern is mainly geogenic (soil geology background) rather than a simple marker of farm quality. Godebo & Stoner 2024. [Occurrence of heavy metals in chocolates and health risk assessment (origin and geogenic context)](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024)
+[2] [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006). Study of a flavanol-rich cocoa preparation and vascular endpoints.
+
+<span id="food-source-3" />
+
+[3] Hands et al. (2024). [Multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024). The study found variation across tested products. Cocoa percentage alone does not establish a product’s contaminant level.
+
+<span id="food-source-4" />
+
+[4] [Occurrence of heavy metals in chocolates and health risk assessment (origin and geogenic context)](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). Review of geographical variation in cadmium. Origin cannot establish the concentration of a finished bar.
 
 <span id="food-source-5" />
 

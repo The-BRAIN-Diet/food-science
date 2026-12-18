@@ -2,7 +2,7 @@
 id: dandelion-greens
 title: Dandelion Greens
 sidebar_label: Dandelion Greens
-description: Bitter greens with prebiotic fiber
+description: Bitter leafy greens with fibre and carotenoids.
 tags:
   - Food
   - Dandelion Greens
@@ -66,37 +66,78 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/169226/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Dandelion greens are bitter leafy greens providing prebiotic fiber and supporting gut health.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, they are part of a diverse leafy green intake strategy that supports gut microbiome diversity.
+<FoodOverview hasScience>
+
+Dandelion greens are bitter leaves that can add variety to salads and cooked greens. The raw leaf record contains fibre, carotenoids and vitamin K [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Vitamin K.** A 30 g portion of raw dandelion greens provides about 234 µg of vitamin K in the USDA reference [[3]](#food-source-3).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use around 30 g raw as part of a mixed salad, or cook the leaves and weigh the cooked portion separately.
+- **Warfarin.** If you take warfarin, keep your vitamin K intake consistent and discuss significant dietary changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse prebiotic fiber strategy
-
 ### Preparation
 
-- Can be consumed raw or cooked
-- Bitter taste may be an acquired preference
-- Supports gut microbiome diversity
+- Toss tender leaves with other greens, or sauté them and serve alongside pulses.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Dandelion Greens" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Dandelion Greens" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Adds a bitter leafy vegetable alongside other greens and pulses."
+  }
+]}
+/>
 
 ## References
 
-[1] Bitter greens and chicory-family plants supply fermentable fibre that supports gut microbiota composition. Pouille et al. 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)
+<span id="food-source-1" />
 
-[2] Leafy plant foods contribute carotenoids and antioxidant phytonutrients relevant to neuroprotection. Johnson et al. 2014. [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014)
+[1] [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022). Review of chicory; context on chicory-family plants rather than a dandelion feeding trial.
+
+<span id="food-source-2" />
+
+[2] [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Constituent-level evidence on lutein and zeaxanthin.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central. [Dandelion greens, raw, FDC 169226](https://fdc.nal.usda.gov/food-details/169226/nutrients). Composition of the preparation listed.

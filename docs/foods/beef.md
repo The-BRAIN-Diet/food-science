@@ -597,6 +597,9 @@ A serving of beef combines protein with vitamin B12, iron and zinc. Beef also co
 </FoodOverview>
 
 export const benefitServing = {grams: 100, preparation: 'ground beef, weighed raw before cooking', observations: {
+  'Zinc': {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+  'Selenium': {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+  'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
   'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
   'Iron': {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
 }}
@@ -659,7 +662,24 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4']}
+  studyTopics={{'beef-creatine-energy-buffering': 'Creatine'}}
+  studySummaries={{'beef-creatine-energy-buffering': 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
+  rows={[{
+    id: 'beef-creatine-energy-buffering',
+    brs: '4',
+    heading: 'Mitochondrial function',
+    preview: 'Creatine',
+    context: 'Verified composition · Biological role',
+    kind: 'Substance',
+    title: 'Creatine in beef muscle',
+    target: 'BRS4–FM1–PM3',
+    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
+    contribution: 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
+    status: 'Verified composition · Biological role',
+    evidence: <><a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a>{' · '}<a href="https://doi.org/10.1007/s00217-006-0491-x">Polak et al. (2007)</a></>,
+    detail: <p>The measured raw muscle sample is separate from the ground-beef panel. The amount varies by cut and preparation. The evidence does not establish that eating beef increases brain creatine.</p>,
+  }]}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4', 'BRS1-FM1-PM3::PM3-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-1', 'BRS5-FM1-PM1::PM1-DIT-5']}
   patternContributions={[
     {
       "pattern": "protein-diversity",
@@ -676,6 +696,9 @@ Beef provides the essential amino acids expected from an animal muscle protein.
   ]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS5-FM1-PM1::PM1-DIT-5": "Zinc supports maintenance of the intestinal barrier. The percentage uses the highest adult EFSA reference, which varies with dietary phytate.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium is part of enzymes that help protect cells from oxidative damage.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body use amino acids to make neurotransmitters.",
     "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate in the body\u2019s one-carbon metabolism.",
   }}
 />

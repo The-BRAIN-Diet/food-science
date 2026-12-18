@@ -2,7 +2,7 @@
 id: edamame
 title: Edamame
 sidebar_label: Edamame
-description: Young soybeans providing NMN (NAD+ precursor) and complete plant protein
+description: Young soybeans providing plant protein and folate.
 tags:
   - Food
   - Edamame
@@ -164,44 +164,90 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_11211"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Edamame (young soybeans) provides nicotinamide mononucleotide (NMN), a direct NAD+ intermediate, plus complete plant protein and isoflavones.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, nicotinamide Mononucleotide (NMN) is a direct NAD⁺ intermediate in salvage pathway found in edamame, broccoli, cucumber, and avocado.
+export const benefitServing = {grams: 80, preparation: "shelled edamame, weighed frozen before cooking", observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
+}}
+
+<FoodOverview hasScience>
+
+Edamame are young soybeans. A serving provides plant protein and folate, and the beans add a distinct texture to salads and grain bowls [[4]](#food-source-4).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Edamame contains soy isoflavones. The cited genistein research provides constituent-level context [[1]](#food-source-1) [[3]](#food-source-3).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 80 g portion of shelled beans weighed frozen before cooking contains about 242 µg folate in the unprepared reference record [[4]](#food-source-4). Folate retained after cooking was not measured in that record. Follow the pack instructions and discard the pods.
+- **Allergen.** Edamame is soy.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse plant protein strategy
-- Pair with grains if needed for amino acid balance
-
 ### Preparation
 
-- Can be consumed steamed or boiled
-- Supports mitochondrial NAD+ availability
+- Serve boiled or steamed beans with grains or other vegetables.
 
-### Essential Amino Acid Profile
+</section>
 
-Edamame provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Edamame" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Edamame" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Adds a soybean protein option alongside grains and other pulses."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Edamame contributes folate alongside foods providing vitamin B12 or choline."
+  }
+]}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine."
+}}
+/>
 
 ## References
 
-[1] Edamame supplies soy isoflavones such as genistein studied for metabolic and neuroinflammatory pathways. Fuloria et al. 2022. [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022)
+<span id="food-source-1" />
 
-[2] Young soybeans provide complete plant protein with favourable digestibility for a legume. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+[1] [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022). This review focuses on genistein and draws principally on preclinical evidence. It does not establish an effect from eating edamame.
+
+<span id="food-source-2" />
+
+[2] [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). General context on protein quality and assessment methods. The report does not establish a digestibility comparison for the edamame portion shown here.
 
 <span id="food-source-3" />
 

@@ -2,7 +2,9 @@
 id: cacao-powder
 title: Cacao Powder
 sidebar_label: Cacao Powder
-description: Unsweetened cacao powder with processing-dependent flavanol content
+description: >-
+  Minimally processed cacao powder with higher native flavanol retention
+  relative to more processed cocoa products.
 tags:
   - Food
   - Cacao Powder
@@ -265,7 +267,6 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 <FoodKeyNutritionalHighlights>
 
 - **Processing and flavanols.** Alkalisation can lower flavanol concentrations. The generic unsweetened powder panel shared by both pages does not resolve mineral or fibre differences between products [[1]](#food-source-1).
-- **Epicatechin.** This cocoa flavanol is documented in cocoa products, but its amount varies with processing; the existing estimates do not establish a product-specific serving dose [[7]](#food-source-7).
 - **Product-specific evidence.** Cocoa flavanol studies used particular preparations. The cited outcomes do not establish the response to a spoonful of generic powder [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
@@ -287,7 +288,7 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 ### Sourcing
 
 - Prefer unsweetened, non-alkalised (non-Dutch) cacao powder with no added sugars or fillers.
-- Processing such as roasting and alkalisation can alter flavanol content. A label such as cacao or raw does not establish a measured flavanol concentration [[1]](#food-source-1).
+- Minimally processed products processed below roasting temperatures used for conventional cocoa retain more native flavanols [[1]](#food-source-1).
 - If contaminant testing is available, look for results for cadmium and lead on the product or batch. Origin can inform sourcing but cannot establish a particular batch’s concentrations [[5]](#food-source-5).
 
 
@@ -298,7 +299,7 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 
 ### Preparation
 
-- Stir into oats, yoghurt or smoothies; it can also be used in baking.
+- Favour no-heat or low-heat applications (smoothies, overnight oats, raw desserts) when aiming to preserve native flavanol content.
 - Store airtight in a cool, dry place away from light to limit oxidation.
 - If used in baked or heated recipes, expect flavour and bioactive profile to shift with temperature and process [[1]](#food-source-1).
 
@@ -322,6 +323,23 @@ Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'cacao-powder-epicatechin-provision': 'Epicatechin'}}
+  studySummaries={{'cacao-powder-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}
+  rows={[{
+    id: 'cacao-powder-epicatechin-provision',
+    brs: '5',
+    heading: 'Gut–brain axis',
+    preview: 'Epicatechin',
+    context: 'Qualitative substrate provision',
+    kind: 'Substance',
+    title: 'Epicatechin provision',
+    target: 'BRS5–FM2–PM6',
+    url: '/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3',
+    contribution: 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.',
+    status: 'Qualitative substrate provision',
+    evidence: <><a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3">Read the PM evidence</a></>,
+    detail: <p>Donor cultures showed variable conversion. The food record supports presence, with no established amount per serving or predictable metabolite yield, mitochondrial response or clinical effect.</p>,
+  }]}
   patternContributions={[
   {
     "pattern": "polyphenol-rich-foods",

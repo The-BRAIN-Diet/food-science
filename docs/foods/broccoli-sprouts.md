@@ -274,6 +274,25 @@ Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act 
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'broccoli-sprouts-sulforaphane-airway': 'Sulforaphane — cellular antioxidant defence'}}
+  studySummaries={{
+    'broccoli-sprouts-sulforaphane-airway': 'A broccoli sprout blend prepared with added myrosinase increased expression of defence-related genes in nasal cells in healthy adults.',
+  }}
+  rows={[{
+    id: 'broccoli-sprouts-sulforaphane-airway',
+    brs: '3',
+    heading: 'Inflammation & oxidative stress',
+    preview: 'Defence-gene response in nasal cells',
+    context: 'Human evidence for a defined broccoli sprout homogenate.',
+    kind: 'Food',
+    title: 'Broccoli sprout homogenate prepared with added myrosinase',
+    target: 'BRS3–FM2–PM3',
+    url: '/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#pm3-f2',
+    contribution: 'The tested preparation increased phase II enzyme RNA in nasal cells.',
+    status: 'Human mechanistic finding · Tested preparation only',
+    evidence: <a href="/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#pm3-f2">Read the PM finding</a>,
+    detail: <p>The study used a broccoli sprout homogenate finished with daikon myrosinase for three days. It measured gene expression in nasal cells. The study did not establish the response to a serving of fresh or cooked sprouts, brain target engagement or a clinical benefit.</p>,
+  }]}
   patternContributions={[
     {
       "pattern": "plant-diversity",

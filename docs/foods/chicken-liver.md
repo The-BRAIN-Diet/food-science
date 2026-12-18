@@ -245,6 +245,7 @@ export const safetyServing = {grams: 44, preparation: "chicken liver, weighed ra
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 44, preparation: "chicken liver, weighed raw before cooking", observations: {
+  'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
@@ -328,9 +329,10 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
     "explanation": "An occasional small portion adds an organ-meat option alongside other proteins."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM1::PM1-DIT-4", "BRS5-FM1-PM1::PM1-DIT-4"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM1::PM1-DIT-4", "BRS5-FM1-PM1::PM1-DIT-4", 'BRS4-FM1-PM10::PM10-DIT-3']}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS4-FM1-PM10::PM10-DIT-3": "Riboflavin helps cells release energy from food.",
   "BRS1-FM1-PM3::PM3-DIT-1": "Iron supports an enzyme used in the production of dopamine.",
   "BRS1-FM2-PM6::PM6-DIT-1": "Choline provides a building block for acetylcholine, a brain messenger involved in attention and memory.",
   "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine.",

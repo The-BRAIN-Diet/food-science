@@ -2,7 +2,7 @@
 id: fortified-plant-milks
 title: Fortified Plant Milks
 sidebar_label: Fortified Plant Milks
-description: Plant-based milks fortified with B12, D, and sometimes iodine
+description: Plant drinks with product-specific protein and added nutrients.
 tags:
   - Food
   - Fortified Plant Milks
@@ -130,43 +130,62 @@ composition_withdrawn:
   reason: The composition record does not identify the named food and preparation.
   queue: system/specialist-composition-review-queue.md
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Fortified plant milks (soy, almond, oat, etc.) provide essential nutrients like B12, vitamin D, and sometimes iodine, helping close vegan nutrient gaps.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, targets foods providing essential brain supporting vitamins: D (UV-exposed mushrooms; fortified plant milks/yogurts), B12 (fortified plant milks, nutritional yeast).
+<FoodOverview hasScience>
+
+Plant drinks made from soy, oats, nuts and other ingredients vary in protein and fortification. Calcium, vitamin D and vitamin B12 depend on what each manufacturer adds [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the product label to estimate nutrients in a 200 ml glass. Compare protein and look for the specific nutrients you want, including iodine where relevant [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of functional food strategy
-
-### Sourcing
-
-- Choose fortified varieties for B12 and D
-
 ### Preparation
 
-- Check fortification levels and forms (methylcobalamin for B12)
-- Important for vegan/vegetarian nutrient sufficiency
+- Shake the carton as directed. For cooking or drinks, choose a product whose ingredients and fortification suit the meal.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Fortified Plant Milks" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Fortified Plant Milks" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
-[1] Fortified plant milks can help close calcium and iron gaps when paired appropriately within mixed meals. Hallberg et al. 1989. [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989)
+<span id="food-source-1" />
 
-[2] B-vitamin fortification in plant beverages supports one-carbon and neurochemical pathways in vegan patterns. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+[1] [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Controlled study of ascorbic acid and phytate effects on iron absorption; it does not quantify fortification in plant drinks.
+
+<span id="food-source-2" />
+
+[2] [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016). Review of B-vitamin biology, separate from the composition of retail drinks.
 
 <span id="food-source-3" />
 

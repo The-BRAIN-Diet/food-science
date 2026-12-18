@@ -518,6 +518,23 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'broccoli-mustard-sulforaphane': 'Sulforaphane formation with mustard'}}
+  studySummaries={{'broccoli-mustard-sulforaphane': 'In the tested preparations, adding active mustard powder to cooked broccoli increased sulforaphane formation in the food.'}}
+  rows={[{
+    id: 'broccoli-mustard-sulforaphane',
+    brs: '3',
+    heading: 'Inflammation & oxidative stress',
+    preview: 'Sulforaphane formation with mustard',
+    context: 'Admitted preparation practice · Food formation',
+    kind: 'Food',
+    title: 'Cooked broccoli with active mustard powder',
+    target: 'BRS3–FM2–PM3',
+    url: '/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#mustard-with-cooked-broccoli',
+    contribution: 'In the tested preparations, adding active mustard powder to cooked broccoli increased sulforaphane formation in the food.',
+    status: 'Admitted preparation practice · Food formation',
+    evidence: <><a href="/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#mustard-with-cooked-broccoli">Read the PM evidence</a>{' · '}<a href="#food-source-4">Food source</a></>,
+    detail: <p>This finding concerns sulforaphane formed in the tested broccoli. Urinary metabolite exposure is assessed separately. The study does not establish a health outcome or a typical serving amount.</p>,
+  }]}
   principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}
   patternContributions={[
     {

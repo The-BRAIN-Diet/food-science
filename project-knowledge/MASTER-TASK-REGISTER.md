@@ -6,6 +6,7 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 
 | Task | Status | Complete instructions and evidence |
 |---|---|---|
+| FOOD-SELECTION-GATE | Independent source PASS, 18 December 2026. | GPT accepted 67 A–F foods and 748 dispositions, with 47 of 47 flagged relationships resolved. Reviewed principal rows now form the omission baseline. See the [audit](../review/food-health-benefit-a-f-audit.md). |
 | SELENIUM-LEITER · Selenium research insight | Implemented locally, 14 December 2026. | Preserve Leiter et al. (2022) on the selenium substance page as emerging mechanistic evidence. Keep food and recipe relationships and admissions intact. |
 | RANKED-SEMANTIC · Ranked-food publication guard | Implemented locally for review. | Replay approved PR #270 baseline; protect semantic ranking and evidence changes. Review serine, arginine and creatine candidates separately. |
 | WHEEL-COMBINED · Combined Wheel intervention view | Implemented locally. | Add a view for SOP and lifestyle placements together using the existing intervention data. |

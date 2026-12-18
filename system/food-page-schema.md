@@ -574,6 +574,16 @@ Use the same realistic portion and preparation as **Portions & frequency**. Pass
 For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation by default. For the approved Apples and Blueberries display, use `studyDetailsInEvidence` and place that material at the linked evidence disclosure. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
 
 
+### Health Benefits completeness
+
+Screen each verified food–PM relationship and assessed food-level finding before selecting the main rows. Compare preparation-matched nutrient amounts with the established adult references using the existing 15% and 5% guidance. For bioactives without a reference value, use existing RSP or comparative provision evidence where available, alongside food-specific scientific significance. A missing serving quantity does not disqualify a food-specific finding or a well-scoped provision relationship. Leave the serving cell blank where the premise is qualitative or belongs to the studied preparation.
+
+Record Principal, Advanced or composition only in the [disposition record](../review/food-health-benefit-dispositions.json), with a reason for each relationship and study. Record missing composition, unsupported transfer from a tested formulation, unresolved admission and consolidation under a principal substance separately. Keep every verified technical relationship accessible. Count at most six scientific rows and prioritise distinct biological contributions; pattern rows use their existing separate rules. Flag threshold-eligible or strongly distinctive Advanced candidates for independent prioritisation review.
+
+Retain the independently reviewed principal selections in the [accepted baseline](../review/food-health-benefit-accepted-principals.json). Regenerating dispositions does not amend that baseline. For a demotion, preserve the original baseline entry and record the reason and explicit owner approval reference in `approvedDemotions` for the food and relationship. Add later batches to the baseline when independently accepted.
+
+Run `node scripts/validate-food-pages.mjs --health-benefits` for the scoped source check, or add `--slug FOOD` for one page. Canonical validation also checks the dispositions. When evaluating a completed draft batch, run the validator on that exact source and its matching scientific snapshot.
+
 ### Food-page build checklist
 
 | Check | What to verify |
@@ -583,7 +593,7 @@ For study rows, use `studyTopics` for the plain-language topic and `studySummari
 | Key Nutritional Highlights | Explain nutritional identity, meaningful provision or variability. Place detailed composition and study results in their supporting disclosures. |
 | Nutritional Guidance & Safety | Use Portions & frequency when supported. Keep essential precautions prominent and preserve the serving preparation and basis. |
 | Food Context | Put preparation, sourcing, complementarity and culinary serving suggestions here. Avoid repetition with guidance. |
-| Health Benefits | Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study serving cells blank. Verify study status and citations at the row or at the direct evidence destination for the approved Apples and Blueberries display. Omit the public grid if no row merits it. |
+| Health Benefits | Account for every verified relationship and assessed food finding in the disposition record. Check the nutrient, bioactive and food-study routes separately. Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study serving cells blank. Verify study status and citations at the row or at the direct evidence destination for the approved Apples and Blueberries display. Omit the public grid if no row merits it. |
 | Recipes and Substances | Check the canonical links, expanded recipe list and food-card labels. Show hero links only for populated destinations. |
 | Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |
 | Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain complete eligible relationships in Advanced. Reuse existing qualified dietary-pattern and practice links. |

@@ -176,6 +176,23 @@ Cacao nibs are pieces of cacao bean with a firm texture and bitter flavour. Orig
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'cacao-nibs-raw-epicatechin-provision': 'Epicatechin'}}
+  studySummaries={{'cacao-nibs-raw-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}
+  rows={[{
+    id: 'cacao-nibs-raw-epicatechin-provision',
+    brs: '5',
+    heading: 'Gut–brain axis',
+    preview: 'Epicatechin',
+    context: 'Qualitative substrate provision',
+    kind: 'Substance',
+    title: 'Epicatechin provision',
+    target: 'BRS5–FM2–PM6',
+    url: '/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3',
+    contribution: 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.',
+    status: 'Qualitative substrate provision',
+    evidence: <><a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f3">Read the PM evidence</a></>,
+    detail: <p>Donor cultures showed variable conversion. The food record supports presence, with no established amount per serving or predictable metabolite yield, mitochondrial response or clinical effect.</p>,
+  }]}
   patternContributions={[
   {
     "pattern": "polyphenol-rich-foods",

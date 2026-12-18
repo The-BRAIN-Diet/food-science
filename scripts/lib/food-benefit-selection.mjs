@@ -1,0 +1,223 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import matter from 'gray-matter';
+import {unified} from 'unified';
+import remarkParse from 'remark-parse';
+import remarkMdx from 'remark-mdx';
+import {foodDietaryRelationships} from '../../src/lib/foodDietaryProjection.mjs';
+import {efsaAdultComparison} from '../../src/utils/nutrientReference.mjs';
+import {benefitReferences} from '../../src/utils/foodServingProjection.mjs';
+
+const rootDefault = fileURLToPath(new URL('../..', import.meta.url));
+const parser = unified().use(remarkParse).use(remarkMdx);
+const nutrientNames = {
+  'Vitamin C (ascorbate)': 'Vitamin C', Riboflavin: 'Vitamin B2',
+  'Vitamin B5 (pantothenic acid)': 'Vitamin B5',
+};
+const referenceKeys = {
+  'Vitamin C': 'vitamin_c_mg', 'Vitamin E': 'vitamin_e_mg', 'Vitamin A': 'vitamin_a_rae_ug',
+  'Vitamin B2': 'vitamin_b2_mg', 'Vitamin B5': 'vitamin_b5_mg', 'Vitamin B6': 'vitamin_b6_mg',
+  'Vitamin B9 (folate)': 'folate_ug', 'Vitamin B12 (cobalamin)': 'vitamin_b12_ug',
+  Choline: 'choline_mg', Copper: 'copper_mg', Iron: 'iron_mg', Magnesium: 'magnesium_mg',
+  Manganese: 'manganese_mg', Potassium: 'potassium_mg', Selenium: 'selenium_ug',
+  Phosphorus: 'phosphorus_mg', Zinc: 'zinc_mg',
+};
+const establishedReference = /^(?:Vitamin |Zinc$|Calcium$|Sodium$|Folate$|Riboflavin$|Thiamine$|Niacin$|Pantothenic acid$|Protein$|Indispensable amino-acid supply$)/i;
+const distinctive = /sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
+const provisionRows = {
+  'beef-creatine-energy-buffering': {substance: 'Creatine', compositionKey: 'creatine_polak_longissimus_24h'},
+  'chicken-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_raw_minced_leg_processes_2025'},
+};
+const evidenceCompanion = {
+  'broccoli-sprouts-sulforaphane-airway': 'Sulforaphane',
+  'broccoli-mustard-sulforaphane': 'Sulforaphane',
+};
+const preparationClass = text => {
+  const value = (text ?? '').toLowerCase();
+  if (/before (?:cooking|milling)|\bunprepared\b|\braw\b/.test(value)) return 'uncooked';
+  if (/boiled|braised|cooked|steamed|roasted|fried/.test(value)) return 'cooked';
+  if (/dried|weighed dry|\bdry\b/.test(value)) return 'dry';
+  return undefined;
+};
+
+export const dispositionReasons = {
+  'selected-nutrient': ['Principal', 'Existing authored nutrient selection under the serving or verified provision route.'],
+  'selected-study': ['Principal', 'Existing scoped study or composition-linked biological explanation, with an empty serving cell.'],
+  'study-detail': ['Advanced', 'The authored finding remains in Explore the Evidence at its stated evidence status.'],
+  'same-substance': ['Advanced', 'A principal row already explains this substance or the tested preparation. The additional mechanism remains accessible.'],
+  'below-five': ['Composition only', 'The comparable serving supplies less than 5% of the applicable EFSA reference.'],
+  'below-fifteen': ['Advanced', 'The comparable serving supplies at least 5% and less than 15% of the applicable EFSA reference.'],
+  'threshold-review': ['Advanced', 'The comparable serving reaches 15%. Review distinctiveness and prioritisation before changing the main table.'],
+  'assay-or-serving-gap': ['Advanced', 'The available record lacks a verified, preparation-matched observation and serving for a reference comparison.'],
+  'reference-context': ['Advanced', 'A reference route applies, but this audit lacks the reference context needed for a comparable percentage.'],
+  'ranked-routine-advanced': ['Advanced', 'Approved ranked provision adds no distinct food-specific explanation at this serving. Retain the technical mechanisms.'],
+  'ranked-bioactive-review': ['Advanced', 'The approved ranking includes the food. Review the dose, specific evidence and relevance before promoting a food-level claim.'],
+  'specific-bioactive-evidence': ['Advanced', 'Distinctive bioactive to review. Verify form, serving or studied preparation and endpoint before promotion.'],
+  'composition-no-pm': ['Composition only', 'Canonical food composition documents the substance. This page has no verified food–PM relationship or assessed food finding for it.'],
+  'composition-quantity-gap': ['Composition only', 'Canonical records identify a constituent or precursor. A comparable food quantity is missing or still under review, and no scoped food outcome is established.'],
+  'other-evidence': ['Advanced', 'Keep the substance relationship accessible. Current evidence does not establish a distinctive contribution at the stated serving.'],
+};
+
+function property(object, name) {
+  return object?.properties?.find(p => !p.computed && (p.key?.name ?? p.key?.value) === name)?.value;
+}
+
+function readPage(raw) {
+  const {data, content} = matter(raw);
+  const children = parser.parse(content).children;
+  const block = children.find(node => node.name === 'BiologicalContributions');
+  const attr = name => block?.attributes?.find(a => a.name === name)?.value?.data?.estree?.body?.[0]?.expression;
+  const selectedNode = attr('principalRelationshipIds');
+  const studiesNode = attr('rows');
+  const summariesNode = attr('studySummaries');
+  const principals = (selectedNode?.elements ?? []).map(x => x?.value);
+  const studyIds = (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
+  const summaryIds = (summariesNode?.properties ?? []).map(p => p.key?.value ?? p.key?.name);
+  const declared = children.flatMap(n => n.data?.estree?.body ?? [])
+    .flatMap(n => n.declaration?.declarations ?? []).find(n => n.id?.name === 'benefitServing')?.init;
+  const portion = content.match(/^\s*- \*\*Portions & frequency\.\*\*([^\n]+)/m)?.[1];
+  const grams = property(declared, 'grams')?.value ??
+    Number(portion?.match(/\b(\d+(?:\.\d+)?)\s*g\b/)?.[1]);
+  return {
+    data, principals, studyIds, summaryIds, grams,
+    preparation: property(declared, 'preparation')?.value ?? portion,
+    unsupported: [selectedNode, studiesNode].some(x => x && x.type !== 'ArrayExpression')
+      || (summariesNode && summariesNode.type !== 'ObjectExpression')
+      || [...principals, ...studyIds, ...summaryIds].some(x => typeof x !== 'string'),
+  };
+}
+
+function inputName(input) {
+  if (/^(?:DHA|docosahexaenoic acid)\b/i.test(input)) return 'DHA';
+  if (/^(?:EPA|eicosapentaenoic acid)\b/i.test(input)) return 'EPA';
+  return nutrientNames[input] ?? input;
+}
+
+function candidateReason(r, page, slug, ranked, selectedInputs) {
+  const name = inputName(r.input);
+  if (selectedInputs.has(name)) return 'same-substance';
+  const key = referenceKeys[name];
+  const reference = key && (efsaAdultComparison(key, 1) ?? benefitReferences[name]);
+  if (reference) {
+    const prep = preparationClass(page.preparation);
+    const matches = r.foods.flatMap(f => f.observations ?? []).filter(o => o.verified &&
+      Number.isFinite(o.value) && o.record === `docs/foods/${slug}.md#nutrition_per_100g/${key}` &&
+      o.basis === 'per 100 g edible portion' &&
+      (!prep || preparationClass(o.preparation ?? o.material) === prep ||
+        (prep === 'dry' && preparationClass(o.preparation ?? o.material) === 'uncooked')));
+    if (!page.grams || !page.preparation || !matches.length) return 'assay-or-serving-gap';
+    const amount = Math.min(...matches.map(o => o.value)) * page.grams / 100;
+    const comparison = efsaAdultComparison(key, amount);
+    const low = Math.min(...(comparison?.percentages ??
+      benefitReferences[name].targets.map(target => amount / target * 100)));
+    return low < 5 ? 'below-five' : low < 15 ? 'below-fifteen' : 'threshold-review';
+  }
+  if (establishedReference.test(name)) return 'reference-context';
+  if (ranked.get(r.id)?.has(slug)) {
+    const reviewed = (slug === 'almonds' && name === 'Linoleic acid')
+      || (['anchovies', 'cheddar-cheese'].includes(slug) && name === 'Tyrosine')
+      || (slug === 'chicken' && name === 'Methionine');
+    return reviewed ? 'ranked-routine-advanced' : 'ranked-bioactive-review';
+  }
+  return distinctive.test(name) ? 'specific-bioactive-evidence' : 'other-evidence';
+}
+
+export function selectionInventory(root, foodsDir, slugs) {
+  const read = name => JSON.parse(fs.readFileSync(path.join(root, name), 'utf8'));
+  const scopes = Object.fromEntries([1, 2, 3, 4, 5, 6, '-x'].map(n =>
+    [n, read(`src/data/brs${n}InputMapping.generated.json`)]));
+  const approved = read('src/data/rankedFoodSources.generated.json');
+  const ranked = new Map(approved.targets.flatMap(r => (r.relationship_ids ?? []).map(id =>
+    [id, new Map(r.selected.map(food => [food.food_id, food.relative_power]))])));
+  return Object.fromEntries(slugs.map(slug => {
+    const page = readPage(fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8'));
+    const relationships = foodDietaryRelationships(scopes, page.data.id);
+    const inputs = new Set(relationships.filter(r => page.principals.includes(r.id)).map(r => inputName(r.input)));
+    for (const id of page.summaryIds) if (Object.hasOwn(evidenceCompanion, id)) inputs.add(evidenceCompanion[id]);
+    const unverifiedProvision = [];
+    for (const id of page.summaryIds) {
+      const expected = provisionRows[id];
+      if (expected) {
+        const supported = page.data.nutrition_supplementary_sources?.some(record =>
+          record.key === expected.compositionKey && record.evidence_status === 'supported');
+        if (supported) inputs.add(expected.substance);
+        else unverifiedProvision.push(id);
+      }
+      if (id === `${slug}-epicatechin-provision`) {
+        if (relationships.some(r => r.input === 'Epicatechin')) inputs.add('Epicatechin');
+        else unverifiedProvision.push(id);
+      }
+    }
+    const contributions = relationships.map(r => [r.id, page.principals.includes(r.id) ? 'selected-nutrient' :
+      candidateReason(r, page, slug, ranked, inputs)]);
+    for (const id of page.studyIds) contributions.push([`study:${id}`, page.summaryIds.includes(id) ? 'selected-study' : 'study-detail']);
+    const normalise = value => String(value ?? '').toLowerCase().replace(/[^a-z0-9]/g, '')
+      .replace(/^coenzymeq10$|^ubiquinone$/, 'coq10');
+    const mapped = new Set(relationships.map(r => normalise(r.input)));
+    const composition = new Map();
+    for (const entry of [...(page.data.nutrition_supplementary_sources ?? []),
+      ...(page.data.substance_relationships ?? [])]) {
+      const label = entry.substance_id ?? entry.substance ?? entry.label;
+      const key = normalise(label);
+      if (!key || !distinctive.test(label) || mapped.has(key)) continue;
+      const quantified = typeof entry.value === 'number' && entry.evidence_status === 'supported'
+        && !entry.quantity_citation_pending && !entry.pending;
+      composition.set(key, quantified || composition.get(key) === true);
+    }
+    for (const [key, quantified] of composition) {
+      contributions.push([`composition:${key}`, inputs.has('Creatine') && key === 'creatine' ? 'same-substance' : quantified ? 'composition-no-pm' : 'composition-quantity-gap']);
+    }
+
+    const belowPrincipalThreshold = relationships.filter(r => page.principals.includes(r.id) &&
+      ['below-five', 'below-fifteen'].includes(candidateReason(r, page, slug, ranked, new Set())));
+    return [slug, {page, contributions, belowPrincipalThreshold, unverifiedProvision}];
+  }));
+}
+
+export function acceptedPrincipalIssues(food, actual, baseline) {
+  const present = new Set(actual);
+  return (baseline.foods[food] ?? []).flatMap(id => {
+    const approval = baseline.approvedDemotions?.[food]?.[id];
+    if (present.has(id) || (approval?.approvalReference?.trim() && approval?.reason?.trim())) return [];
+    return [`Accepted principal contribution removed without recorded owner approval: ${id}.`];
+  });
+}
+
+export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slug = null, root = rootDefault) {
+  const ledger = JSON.parse(fs.readFileSync(path.join(root, 'review/food-health-benefit-dispositions.json'), 'utf8'));
+  const accepted = JSON.parse(fs.readFileSync(path.join(root, 'review/food-health-benefit-accepted-principals.json'), 'utf8'));
+  const completed = fs.readdirSync(foodsDir).filter(file => file.endsWith('.md')).flatMap(file => {
+    const {data} = matter(fs.readFileSync(path.join(foodsDir, file), 'utf8'));
+    return data.food_page_layout === 'integrated' && /^[A-I]/i.test(data.title ?? '')
+      ? [file.slice(0, -3)] : [];
+  });
+  const scope = slug ? [slug] : [...new Set([...completed, ...Object.keys(ledger.foods), ...Object.keys(accepted.foods)])];
+  const inventory = selectionInventory(root, foodsDir, scope);
+  return Object.entries(inventory).flatMap(([name, {page, contributions, belowPrincipalThreshold, unverifiedProvision}]) => {
+    if (page.data.food_page_layout !== 'integrated' && !ledger.foods[name]) return [];
+    const issues = unverifiedProvision.map(id => `Qualitative provision row lacks its supporting source relationship or composition record: ${id}.`);
+    if (!ledger.foods[name]) return [{slug: name, issues: ['Health Benefits dispositions are missing.']}];
+    const currentPrincipals = contributions.filter(([, reason]) =>
+      reason === 'selected-nutrient' || reason === 'selected-study').map(([id]) => id);
+    issues.push(...acceptedPrincipalIssues(name, currentPrincipals, accepted));
+    const expected = new Map(contributions);
+    const seen = new Set();
+    if (page.unsupported) issues.push('Principal relationships and study rows require traceable source identifiers.');
+    if (page.principals.length + Math.max(page.studyIds.length, page.summaryIds.length) > 6) issues.push('More than six biological contributions are configured.');
+    for (const r of belowPrincipalThreshold) issues.push(`Principal selection below the 15% threshold: ${r.id}.`);
+    for (const id of page.principals) if (!expected.has(id)) issues.push(`Principal relationship is not verified: ${id}.`);
+    for (const id of page.summaryIds) if (!expected.has(`study:${id}`)) issues.push(`Summary has no assessed study row: ${id}.`);
+    for (const [reason, ids] of Object.entries(ledger.foods[name])) {
+      if (!Object.hasOwn(dispositionReasons, reason)) issues.push(`Unknown disposition reason: ${reason}.`);
+      for (const id of ids) {
+        if (seen.has(id)) issues.push(`Duplicate disposition: ${id}.`);
+        seen.add(id);
+        if (!expected.has(id)) issues.push(`Disposition has no active relationship or study: ${id}.`);
+        else if (reason !== expected.get(id)) issues.push(`Review disposition for ${id}: recorded ${reason}, current source suggests ${expected.get(id)}.`);
+      }
+    }
+    for (const id of expected.keys()) if (!seen.has(id)) issues.push(`Missing Health Benefits disposition: ${id}.`);
+    return issues.length ? [{slug: name, issues}] : [];
+  });
+}

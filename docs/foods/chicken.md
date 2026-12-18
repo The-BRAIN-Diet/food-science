@@ -528,11 +528,13 @@ This food provides a complete essential amino acid profile typical of animal pro
 ### Synergies
 
 - Part of diverse protein strategy
-- Pair chicken with vegetables and whole grains to complement its protein contribution.
+- Protein-rich breakfasts support dopamine synthesis; pair with anti-inflammatory nutrients to protect DMN switching
 
 ### Preparation
 
-- Roast, poach or stew chicken, avoiding heavy charring. Cooking method affects food composition. [Cook poultry thoroughly to 74°C (165°F) using a food thermometer](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+- Best prepared with gentle cooking to preserve nutrients and prevent formation of advanced glycation end products (AGEs)
+- Dark meat provides more taurine, which regulates calcium signaling, antioxidant defense, and neurotransmission
+- Supports NAD+ and neurotransmitter synthesis
 
 </section>
 
@@ -560,6 +562,23 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  studyTopics={{'chicken-creatine-provision': 'Creatine'}}
+  studySummaries={{'chicken-creatine-provision': 'Chicken muscle contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
+  rows={[{
+    id: 'chicken-creatine-provision',
+    brs: '4',
+    heading: 'Mitochondrial function',
+    preview: 'Creatine',
+    context: 'Composition evidence · Biological role',
+    kind: 'Substance',
+    title: 'Creatine provision',
+    target: 'BRS4–FM1–PM3',
+    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
+    contribution: 'Chicken muscle contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
+    status: 'Composition evidence · Biological role',
+    evidence: <><a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a>{' · '}<a href="https://doi.org/10.3390/pr13010153">Chicken leg composition study</a></>,
+    detail: <p>The study measured creatine in raw minced leg muscle. The concentration does not apply to the mixed meat-and-skin serving. The observation remains unranked and does not establish a cerebral effect.</p>,
+  }]}
   patternContributions={[
   {
     "pattern": "protein-diversity",

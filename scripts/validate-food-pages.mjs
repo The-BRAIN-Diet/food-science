@@ -4,6 +4,7 @@
  * and optionally system/food-page-schema.md (--canonical).
  */
 import { runValidation, runCanonicalValidation, runCitationIntegrityValidation, FOODS_DIR_DEFAULT } from "./lib/food-page-validation.mjs"
+import { runHealthBenefitSelectionValidation } from "./lib/food-benefit-selection.mjs"
 import {
   printTruthLevelReport,
   runTruthLevelValidation,
@@ -16,16 +17,26 @@ import {
 
 function parseArgs(argv) {
   const canonical = argv.includes("--canonical")
+  const healthBenefits = argv.includes("--health-benefits")
   const foodsDirIdx = argv.indexOf("--foods-dir")
   const foodsDir =
     foodsDirIdx !== -1 && argv[foodsDirIdx + 1] ? argv[foodsDirIdx + 1] : FOODS_DIR_DEFAULT
   const slugIdx = argv.indexOf("--slug")
   const slug = slugIdx !== -1 && argv[slugIdx + 1] ? argv[slugIdx + 1] : null
-  return { canonical, foodsDir, slug }
+  return { canonical, healthBenefits, foodsDir, slug }
 }
 
 function main() {
-  const { canonical, foodsDir, slug } = parseArgs(process.argv.slice(2))
+  const { canonical, healthBenefits, foodsDir, slug } = parseArgs(process.argv.slice(2))
+  if (healthBenefits) {
+    const failures = runHealthBenefitSelectionValidation(foodsDir, slug)
+    for (const {slug: food, issues} of failures) {
+      for (const issue of issues) console.error(`${food}: ${issue}`)
+    }
+    if (!failures.length) console.log("Health Benefits dispositions passed.")
+    process.exitCode = failures.length ? 1 : 0
+    return
+  }
   const { missingEaa, inapplicableEaa, downstreamInTags } = runValidation(foodsDir)
 
   let exitCode = 0
@@ -74,6 +85,14 @@ function main() {
     } else {
       console.log(`OK: All checked pages match canonical structure${slug ? ` (${slug})` : ""}.\n`)
     }
+  }
+
+  if (canonical) {
+    const selectionFailures = runHealthBenefitSelectionValidation(foodsDir, slug)
+    for (const {slug: food, issues} of selectionFailures) {
+      for (const issue of issues) console.error(`${food}: ${issue}`)
+    }
+    if (selectionFailures.length) exitCode = 1
   }
 
   const provenanceFailures = runProvenanceValidation(foodsDir, slug)
