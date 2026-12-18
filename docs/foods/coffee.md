@@ -2,7 +2,7 @@
 id: coffee
 title: Coffee
 sidebar_label: Coffee
-description: Dopamine stimulation with circadian considerations
+description: Brewed coffee contains caffeine and chlorogenic acids.
 tags:
   - Food
   - Coffee
@@ -77,7 +77,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 
 <FoodKeyNutritionalHighlights>
 
-- Caffeine modulates dopamine receptor availability and alertness [[1]](#food-source-1).
+- **Caffeine.** The amount in a cup varies with the brew. A human PET study examined dopamine receptor availability after a fixed caffeine dose [[1]](#food-source-1).
 - Chlorogenic acid content varies with the coffee and brewing method [[2]](#food-source-2).
 - Timing matters for sleep; individual caffeine metabolism varies.
 - Unsweetened brews only; polyphenol–iron absorption competition with meals.
@@ -101,9 +101,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 ### Preparation
 
 - Stop 8+ hours before bed (variable half-life)
-- Can stimulate dopamine but may cause fatigue rebound
 - Space ≥1 hour from iron-rich meals or add lemon
-- Strategic, sparing use may be most effective for ADHD
 
 </section>
 
@@ -135,7 +133,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 
 <span id="food-source-1" />
 
-[1] Caffeine modulates dopamine receptor availability and alertness. Volkow & Wang 2015. [Caffeine increases striatal dopamine D2/D3 receptor availability in the human brain](/docs/papers/BRAIN-Diet-References#volkow_caffeine_2015)
+[1] Volkow et al. (2015). [Caffeine increases striatal dopamine D2/D3 receptor availability in the human brain](/docs/papers/BRAIN-Diet-References#volkow_caffeine_2015). In healthy adults, PET detected higher receptor availability after 300 mg of caffeine. The study did not demonstrate increased striatal dopamine or an ADHD benefit.
 
 <span id="food-source-2" />
 

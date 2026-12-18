@@ -135,7 +135,7 @@ Cod is a lean fish with mild flavour and a flaky texture. It adds protein and so
 - Provides complete, highly digestible protein with excellent DIAAS coverage [[2]](#food-source-2).
 - Modest EPA/DHA relative to oily fish; still contributes marine omega-3s at low energy cost [[1]](#food-source-1).
 - Selenium and vitamin B12 vary by species; see nutrition table for this FDC entry.
-- Lean marine protein (~61 kcal per 100 g) for meals already containing other fat sources [[1]](#food-source-1).
+- **Lean protein.** Raw Atlantic cod provides about 82 kcal and 18 g protein per 100 g [[1]](#food-source-1).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -198,7 +198,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <span id="food-source-1" />
 
-[1] Lean marine protein (~61 kcal per 100 g) for meals already containing other fat sources. McNamara & Carlson 2006. [Role of omega-3 fatty acids in brain development and function: Potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+[1] USDA FoodData Central (2018). [Fish, cod, Atlantic, raw, FDC 171955](/docs/papers/BRAIN-Diet-References#batchc_cod_fdc_171955). The values are for raw edible fish.
 
 <span id="food-source-2" />
 

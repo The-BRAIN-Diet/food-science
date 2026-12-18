@@ -159,7 +159,7 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 
 <FoodKeyNutritionalHighlights>
 
-- Beta-carotene-rich root vegetable; bioaccessibility increases with cooking and fat co-ingestion [[2]](#food-source-2).
+- **Provitamin A.** The recorded 80 g raw portion provides about 6.6 mg beta-carotene, which the body can convert to vitamin A [[4]](#food-source-4).
 - Lutein and zeaxanthin have constituent-level visual and cognitive literature; that is not a carrot trial [[3]](#food-source-3).
 - Low energy density with meaningful fibre per 100 g.
 - Pair with olive oil, avocado, or other fats in salads and cooked dishes [[1]](#food-source-1) [[2]](#food-source-2).
@@ -182,13 +182,13 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 
 ### Synergies
 
-- Cooking and fat pairing enhance beta-carotene absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging, increasing carotenoid and fat-soluble vitamin absorption
+- Try grated carrot with an oil-based dressing. In a human study, adding fat to mixed salad dressing increased carotenoid absorption [[2]](#food-source-2).
 - Pair with fat (tahini, olive oil, avocado) for optimal absorption; practical pairings: carrots + tahini
 - Part of diverse vegetable intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
 
 ### Preparation
 
-- Supports carotenoid diversity; carotenoids play a neuroprotective role through their antioxidant and anti-inflammatory properties
+- Carrots contribute beta-carotene alongside the different carotenoids found in other vegetables.
 
 </section>
 
@@ -233,3 +233,7 @@ Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carr
 <span id="food-source-3" />
 
 [3] Johnson et al. (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Constituent-level lutein and zeaxanthin review; not a carrot feeding trial.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2018). [Carrots, raw, FDC 170393](/docs/papers/BRAIN-Diet-References#batchc_carrots_fdc_170393). The serving calculation uses the raw edible weight.

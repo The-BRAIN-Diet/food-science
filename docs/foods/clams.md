@@ -166,6 +166,7 @@ Clams supply all nine indispensable amino acids.
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** In the mixed-species record, 85 g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12. Use a matching cooked record for a portion weighed after cooking.
+- **Shellfish safety.** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
 
@@ -182,8 +183,7 @@ Clams supply all nine indispensable amino acids.
 
 ### Preparation
 
-- Cook clams thoroughly—for example by steaming until all shells have opened and discarding any that remain closed—to reduce microbiological risk.
-- Incorporate clams into dishes that include vegetables and whole grains so their concentrated B12, iron, and taurine content sits within a balanced meal pattern.
+- Incorporate clams into dishes that include vegetables and whole grains for a meal that combines shellfish protein, vegetables and whole grains.
 
 </section>
 
@@ -228,7 +228,7 @@ Clams supply all nine indispensable amino acids.
 
 <span id="food-source-2" />
 
-[2] Their B12 and iron content support methylation pathways, homocysteine recycling, and oxygen transport, all of which are relevant to neurological and cardiovascular health. Pawlak & Parrott 2013. [How prevalent is vitamin B $_\textrm{12}$ deficiency among vegetarians?](/docs/papers/BRAIN-Diet-References#pawlak_how_2013)
+[2] USDA FoodData Central (2018). [Mollusks, clam, mixed species, raw, FDC 174214](/docs/papers/BRAIN-Diet-References#batchc_clams_source_4). This raw mixed-species record reports vitamin B12 and iron.
 
 <span id="food-source-3" />
 

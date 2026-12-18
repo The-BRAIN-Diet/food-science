@@ -114,7 +114,7 @@ Chlorella contribute plant protein. Pair with complementary protein sources (e.g
 ### Preparation
 
 - Available as powder, tablets, or capsules
-- Important for vegan B12 intake
+- Active vitamin B12 and inactive analogues vary between products. Generic chlorella is unsuitable as a reliable replacement for established vitamin B12 sources [[4]](#food-source-4).
 
 </section>
 
@@ -147,3 +147,7 @@ Chlorella contribute plant protein. Pair with complementary protein sources (e.g
 <span id="food-source-3" />
 
 [3] Cited study (2018). [Vitamin B12 sources and microbial interaction (2018)](/docs/papers/BRAIN-Diet-References#food_composition_c033cc5196a3). Existing evidence source for the material described.
+
+<span id="food-source-4" />
+
+[4] Bito et al. (2016). [Characterization and Quantitation of Vitamin B12 Compounds in Various Chlorella Supplements](/docs/papers/BRAIN-Diet-References#bito_chlorella_b12_2016). Findings are specific to the products analysed.

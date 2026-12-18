@@ -399,8 +399,7 @@ Chickpeas combine plant protein with fibre and folate. Dried chickpeas take up w
 
 - Lysine-rich legume protein; methionine/cysteine limiting (DIAAS ~65–70).
 - Fibre and folate at moderate energy density.
-- Soaking/cooking reduces phytates and improves iron/zinc bioavailability.
-- Pair with vitamin C-rich foods to enhance non-heme iron absorption.
+- **Resistant starch.** Cooked and canned chickpeas contained resistant starch in the preparations tested. The study reported results on a dry-weight basis [[1]](#food-source-1).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -438,10 +437,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 
 ### Synergies
 
-- Soak and cook thoroughly to reduce phytates and improve mineral bioavailability; soaking and sprouting reduces phytates in legumes/grains, improving non-heme iron and zinc bioavailability
-- Pair with grains for complete amino acid profile; combine with grains like barley or oats for amino acid complementarity
-- Pair with vitamin C to enhance iron absorption, with studies showing up to a fourfold increase when consumed together
-- Part of grain-legume complementarity strategy
+- Serve chickpeas with peppers or a lemon dressing. Vitamin C can improve non-haem iron absorption from a meal. The size of the effect depends on the meal. [See the supporting evidence on non-haem iron absorption](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation/).
 
 ### Preparation
 

@@ -312,7 +312,7 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 - Prefer **unsweetened** cocoa powder with no added sugars, syrups, or fillers — avoid drinking-chocolate mixes and sweetened instant cocoa where sugar is the primary ingredient.
 - When choosing cocoa-based drinks or products, select **low-sugar** or unsweetened formats and sweeten lightly only if needed; for bar chocolate, follow the [`Dark Chocolate`](/docs/foods/dark-chocolate) page guidance (typically ≥70% cocoa, minimal added sugar).
 - For minimally processed, higher-flavanol powder, use [`Cacao Powder`](/docs/foods/cacao-powder) instead of heavily alkalised cocoa.
-- Pair with calcium- and zinc-containing foods as part of a broader strategy that may help reduce cadmium uptake over time [[6]](#food-source-6).
+- If contaminant testing is available, look for results for cadmium and lead on the product or batch. Origin can inform sourcing but cannot establish a particular batch’s concentrations [[5]](#food-source-5).
 
 ### Synergies
 
@@ -374,11 +374,11 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 
 <span id="food-source-5" />
 
-[5] Godebo et al. (2024). [Occurrence of heavy metals coupled with elevated levels of essential elements in chocolates: Health risk assessment](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). **Heavy metals:** apply the same sourcing principles as [`Dark Chocolate`](/docs/foods/dark-chocolate) — choose low-Cd/Pb origins with strong post-harvest controls, and note that Latin American origins often show higher cadmium than West African beans, mainly reflecting soil geology.
+[5] Godebo et al. (2024). [Occurrence of heavy metals coupled with elevated levels of essential elements in chocolates: Health risk assessment](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). Measurements varied across the chocolate products tested. A country of origin alone cannot establish levels in a powder or batch.
 
 <span id="food-source-6" />
 
-[6] Zhai et al. (2015). [Dietary Strategies for the Treatment of Cadmium and Lead Toxicity](/docs/papers/BRAIN-Diet-References#zhai_dietary_2015). Pair with calcium- and zinc-containing foods as part of a broader strategy that may help reduce cadmium uptake over time.
+[6] Zhai et al. (2015). [Dietary Strategies for the Treatment of Cadmium and Lead Toxicity](/docs/papers/BRAIN-Diet-References#zhai_dietary_2015). Background review of dietary factors and metal toxicity. It did not test a cocoa food pairing.
 
 <span id="food-source-7" />
 

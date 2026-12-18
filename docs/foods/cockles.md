@@ -269,10 +269,9 @@ Cockles are small shellfish that supply protein and iron. Composition depends on
 
 <FoodKeyNutritionalHighlights>
 
-- Very high vitamin B12 and iron per 100 g; bivalve nutrient density [[1]](#food-source-1).
-- Marine taurine source; phospholipid-bound omega-3 in shellfish matrices [[2]](#food-source-2).
+- **Iron.** The Alaska Native raw edible-meat record reports about 16 mg per 100 g [[1]](#food-source-1).
+- **Taurine.** Documented in cockle tissue. A matching amount per cooked serving is unavailable.
 - Complete animal protein (DIAAS context) [[3]](#food-source-3).
-- Low mercury compared with many large predatory fish; purge and steam briefly.
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -286,7 +285,8 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 75 g portion of the reference raw edible meat contains about 12 mg iron before cooking. Use a matching record for a cooked serving weighed after preparation.
+- **Portions & frequency.** A 75 g portion of edible cockle meat weighed raw provides about 12 mg iron in the Alaska Native composition record [[1]](#food-source-1). Use a matching record for a serving weighed after cooking.
+- **Shellfish safety.** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
 
@@ -307,8 +307,6 @@ This food provides a complete essential amino acid profile typical of animal pro
 ### Preparation
 
 - Purge in salted water before cooking; discard any that remain open when tapped
-- Brief steaming preserves the natural liquor, which contains minerals and peptides
-- Marine taurine intake estimated 300–450 mg per serving when cooked with liquor
 
 </section>
 
@@ -349,7 +347,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <span id="food-source-1" />
 
-[1] Very high vitamin B12 and iron per 100 g; bivalve nutrient density. Pawlak & Parrott 2013. [How prevalent is vitamin B $_\textrm{12}$ deficiency among vegetarians?](/docs/papers/BRAIN-Diet-References#pawlak_how_2013)
+[1] USDA FoodData Central (2018). [Cockles, raw (Alaska Native), FDC 169803](/docs/papers/BRAIN-Diet-References#batchc_cockles_source_8). The iron value applies to raw edible meat in this record.
 
 <span id="food-source-2" />
 

@@ -54,7 +54,7 @@ nutrition_source:
   retrieval_method: SR Legacy bulk (April 2018)
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
-limiting_amino_acids: Lysine (typical of nuts and seeds).
+limiting_amino_acids: Varies with the sample and reference pattern.
 complementary_pairings: Legumes or grains for complete essential amino acid profile.
 main_image: /img/foods/chia-seeds/chia-seeds_medium.webp
 legacy_list_image: /img/foods/chia-seeds/chia-seeds_thumb.webp
@@ -173,17 +173,17 @@ Chia seeds absorb water and thicken when hydrated. They provide alpha-linolenic 
 <FoodKeyNutritionalHighlights>
 
 - ALA omega-3 and very high fibre per 100 g; typical portions are 1–2 tablespoons [[1]](#food-source-1).
-- Lysine-limited plant protein; pair with legumes [[2]](#food-source-2).
+- Plant protein with an amino-acid profile that varies between samples [[2]](#food-source-2).
 - Gel formation when soaked; useful soluble-fibre addition.
 - Energy-dense; 100 g table values exceed normal serving sizes.
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Chia Seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+Chia seeds supply all nine indispensable amino acids. Whether lysine is limiting depends on the sample and the reference pattern [[2]](#food-source-2).
 
 Protein pairing strategy:
 
-Pair with legumes or grains to complete essential amino acid coverage.
+Use chia alongside a variety of protein foods.
 
 </FoodAminoAcidProfile>
 
@@ -253,4 +253,4 @@ Pair with legumes or grains to complete essential amino acid coverage.
 
 <span id="food-source-2" />
 
-[2] Lysine-limited plant protein; pair with legumes. Mariotti & Gardner 2019. [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
+[2] Foods (2023). [Physico-Chemical and Nutritional Properties of Chia Seeds from Latin American Countries](/docs/papers/BRAIN-Diet-References#batchc_chia_amino_acids_2023). The amino-acid profile and limiting amino acid depend on the material analysed and the comparison used.

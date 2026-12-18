@@ -2,7 +2,7 @@
 id: cinnamon
 title: Cinnamon
 sidebar_label: Cinnamon
-description: Glycemic control, insulin sensitivity, and cognitive support
+description: "Aromatic bark spice containing polyphenols."
 tags:
   - Food
   - Cinnamon
@@ -163,10 +163,7 @@ Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinna
 
 <FoodKeyNutritionalHighlights>
 
-- Polyphenol-rich spice with glycaemic-control research interest [[1]](#food-source-1).
-- Typical doses are 1–3 g/day; not 100 g USDA portions.
-- Cassia vs Ceylon matters for coumarin exposure with frequent use.
-- Pair with carbohydrate-containing meals in glycaemic-management patterns [[1]](#food-source-1).
+- **Cinnamon varieties.** The two commonly sold types differ in flavour and coumarin content.
 
 </FoodKeyNutritionalHighlights>
 
@@ -174,7 +171,7 @@ Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinna
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use cinnamon in culinary quantities. Check the variety if using it regularly, as cassia generally contains more coumarin than Ceylon cinnamon.
+- **Portions & frequency.** Use cinnamon in culinary quantities. For regular use, choose Ceylon cinnamon, which is usually lower in coumarin. About 2 g of cassia of average coumarin content reaches the tolerable daily intake for an adult weighing 60 kg [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 
@@ -184,15 +181,9 @@ Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinna
 
 ## Food Context
 
-### Synergies
-
-- Part of glucose regulation strategy
-
 ### Preparation
 
-- Can be used in culinary amounts or therapeutic doses
-- Ceylon cinnamon preferred over cassia for lower coumarin
-- Supports insulin sensitivity
+- Stir a little into porridge or add it to stewed fruit.
 
 
 
@@ -243,7 +234,7 @@ Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinna
 
 <span id="food-source-1" />
 
-[1] Polyphenol-rich spice with glycaemic-control research interest. Boots & Haenen 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+[1] German Federal Institute for Risk Assessment (2012). [FAQ on coumarin in cinnamon and other foods](/docs/papers/BRAIN-Diet-References#batchc_bfr_coumarin)
 
 <span id="food-source-2" />
 

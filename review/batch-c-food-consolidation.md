@@ -40,3 +40,18 @@ Batch A/B independent acceptance passed at `7d1fffbc`. This draft extends that t
 All eight Blueprint patterns were considered for each food. Published pattern rows require a food-specific rationale and use canonical pattern IDs. Absent pattern rows were not inferred from tags, presence, culinary use or PM links. Verified PM relationships remain in Advanced regardless of summary selection. No new research, food–PM admissions or ranked publication updates were introduced.
 
 During source review Netlify automatic previews are suppressed. Approval of the exact source and local render checks precedes one final Deploy Preview, followed by deployed independent review and owner approval. Do not merge or commence Batch D at this stage.
+
+## Independent source-review corrections
+
+| Pages | Resolution |
+| --- | --- |
+| Cockles and Clams | Moved thorough shellfish cooking into visible safety guidance and added timings supported by the CDC. Replaced the composition attribution with the applicable raw edible-meat records. Cockle taurine remains a presence observation. |
+| Coffee | Removed the ADHD advice and dopamine stimulation claim. The study record describes the 300 mg exposure, healthy adults and PET receptor-availability endpoint. |
+| Cinnamon | Removed therapeutic dose wording and unsupported glycaemic claims. Linked the cassia and Ceylon guidance and the 60 kg adult example to BfR. |
+| Chlorella | Qualified B12 by product and chemical form using the existing source-review lead. |
+| Cod | Corrected the energy figure to 82 kcal per 100 g raw Atlantic cod and linked the exact composition record. |
+| Chia Seeds | Qualified lysine against sample and reference pattern. Removed the unsupported complementary pairing claim. |
+| Cocoa and Cacao Powder | Prioritised finished-product or batch contaminant testing. Removed the food-pairing claim and clarified what the shared powder panel can establish. |
+| Carrots and Chickpeas | Explained raw carrot beta-carotene provision and the limits of the mixed-salad fat study. Added the measured resistant starch context and retained scoped meal-level iron absorption guidance. |
+
+All 30 pages passed scoped canonical and citation checks, and all 60 local renders passed at 1280 and 390 px with no page overflow or missing numbered citation anchors. The 19 serving selections are unchanged. The production preview remains suppressed for independent source recheck.
