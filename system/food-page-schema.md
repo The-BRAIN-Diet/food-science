@@ -515,6 +515,8 @@ For an explicitly accepted temporary composition hold, preserve the source-speci
 
 ## Nutritional guidance and safety
 
+Retain culinary options when the relevant risks can be communicated with clear preparation, storage, labelling or population-specific precautions. Place essential safety advice where readers make the choice and keep it consistent between the food and recipe pages. Distinguish the effects shown for each preparation. A food safety flag alone does not justify removing a culinary option.
+
 In the integrated layout, author **Nutritional Guidance & Safety** after the hero when food-specific advice earns a place. Use a short list and keep preparation, consumption frequency and population-specific warnings visible.
 
 Use the shared portion calculations internally. Include an illustrative quantity only when a realistic serving and preparation-matched measurements add practical context. Distinguish recommended or adequate intakes, upper intake levels and safe levels. When comparing with an upper level, identify its scope and account for the fact that foods and supplements can contribute to habitual intake. Use the measured chemical form and the applicable authority and population. Do not infer contaminant exposure from occurrence averages, package type or missing data.

@@ -172,7 +172,7 @@ import {RecipeOverview} from '@site/src/components/FoodPagePresentation';
 
 <RecipeOverview image="/img/recipes/broccoli-potato-onion-soup/broccoli-potato-onion-soup_medium.webp" imageAlt="Bowl of broccoli, potato and onion soup with sprouts, lemon and mustard powder">
 
-A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of preparation, a 30-minute rest, and 20–25 minutes of cooking. The broccoli is chopped, finely blended, and left to stand before a short simmer, so myrosinase can meet glucoraphanin. Once the soup has cooled, mustard seed powder or broccoli sprouts can be stirred in.
+A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of preparation, a 30-minute rest, and 20–25 minutes of cooking. The broccoli is chopped, finely blended, and left to stand before a short simmer, so myrosinase can meet glucoraphanin. Mustard seed powder is the default garnish. Broccoli sprouts are an optional alternative.
 
 </RecipeOverview>
 
@@ -192,7 +192,7 @@ A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of pre
 - ¼ tsp (0.575 g) black pepper
 - Salt, to taste
 - 1 tsp (3 g) mustard seed powder
-- 40 g fresh broccoli sprouts
+- 40 g broccoli sprouts, optional alternative to the mustard seed powder
 
 <RecipeCalculationDefault details={frontMatter} />
 
@@ -223,8 +223,12 @@ A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of pre
 7. **Season and finish**  
    Stir in the lemon juice, black pepper and salt to taste. Allow the soup to cool to a comfortable serving temperature.
 
-8. **Add the myrosinase-rich garnish**  
-   Once the soup has cooled below approximately 50°C, stir in 1 tsp mustard seed powder or top with 40 g fresh broccoli sprouts. Use one garnish, not both. This may promote additional conversion of remaining glucoraphanin into sulforaphane. Use sprouts from a reputable supplier and handle them carefully, as raw sprouts carry a food-safety risk.
+8. **Add the garnish**
+   Once the soup has cooled below approximately 50°C, stir in the mustard seed powder.
+
+   **Optional garnish.** Broccoli sprouts add texture and contain glucoraphanin and myrosinase. Use them in place of the mustard powder if you prefer.
+
+   **Food safety.** Cooking sprouts until steaming hot throughout is the safest option. If serving them raw, choose sprouts specifically labelled ready to eat and follow storage and use-by instructions. Pregnant people, young children, older adults and people with weakened immune systems should avoid raw sprouts. Warming sprouts in the finished soup does not cook them thoroughly. See [Broccoli Sprouts safety guidance](/docs/foods/broccoli-sprouts/#food-guidance-and-safety).
 
 ## Nutrition
 
@@ -234,7 +238,7 @@ A smooth soup of broccoli, potato and onion for 4. Allow about 15 minutes of pre
 
 - Chopping the broccoli, and leaving it at room temperature, lets myrosinase meet glucoraphanin before the pot is heated. [Sulforaphane](/docs/substances/bioactive-compounds/organosulfur/sulforaphane) is the compound formed by that meeting.
 - The broccoli then cooks for only 4–5 minutes. A long boil leaves glucoraphanin in the pot while the plant enzyme is no longer active.
-- Mustard seed powder or raw broccoli sprouts go in after the soup is below about 50°C, so the added enzyme is not heated through.
+- Mustard seed powder adds myrosinase. Thorough cooking can reduce myrosinase activity in sprouts, so cooked and raw garnishes may differ in how much sulforaphane forms.
 - The finished bowl is ordinary soup. Its sulforaphane depends on this preparation, the broccoli used, and the garnish. See [broccoli](/docs/foods/broccoli) for the cooked-broccoli comparison that guided the method.
 
 ## Explore the foods and substances

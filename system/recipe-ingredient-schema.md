@@ -224,3 +224,7 @@ The shared recipe table defaults to the existing US adult profile. An explicitly
 ### Recipe section icons
 
 The Beef Liver Pâté reference uses the shared [platform icon registry and UX conventions](presentation-change-control.md#canonical-platform-iconography). Ingredients use shopping-basket, Method uses list-checks, Serving suggestions & portions uses utensils, Nutrition uses chart-no-axes-column and Nutritional Guidance & Safety uses shield-check. Food and substance links use flask-conical, and References use book-open where present. Keep the existing headings, section order and anchors.
+
+### Conditional food safety in recipes
+
+Retain culinary options when the relevant risks can be communicated with clear preparation, storage, labelling or population-specific precautions. Place essential safety advice where readers make the choice and keep it consistent between the food and recipe pages. Distinguish the effects shown for each preparation. A food safety flag alone does not justify removing a culinary option. See the [food-page guidance contract](food-page-schema.md#nutritional-guidance-and-safety).
