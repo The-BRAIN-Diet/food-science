@@ -268,6 +268,20 @@ This food provides a complete essential amino acid profile typical of animal pro
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "marine-foods",
+      "explanation": "Drained canned anchovies contribute EPA and DHA in a small portion alongside other fish and seafood."
+    },
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Anchovies add fish protein alongside other protein sources such as eggs and pulses."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Anchovies contribute selenium, complementing foods that provide vitamin C and vitamin E."
+    }
+  ]}
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={[

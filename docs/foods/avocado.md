@@ -182,7 +182,7 @@ nutrition_supplementary_sources:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -220,6 +220,8 @@ Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed d
 
 </section>
 
+<FoodBenefitSummarySlot />
+
 ## Recipes
 
 <FoodRecipes tag="Avocado" />
@@ -235,6 +237,12 @@ Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed d
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."
+    }
+  ]}
   foodId={frontMatter.id}
   principalRelationshipIds={['BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM']}
 />

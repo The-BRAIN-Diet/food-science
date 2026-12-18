@@ -89,13 +89,13 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
 Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [[1]](#food-source-1) [[3]](#food-source-3).
 
-Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern. Algal-oil DHA is absorbed similarly to DHA from cooked salmon [[2]](#food-source-2).
+Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern.
 
 </FoodOverview>
 
@@ -116,6 +116,7 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 </FoodPageLeadSections>
 
+
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
@@ -130,6 +131,8 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 - Store away from heat and light and respect shelf-life guidance.
 
 </section>
+
+<FoodBenefitSummarySlot />
 
 <span id="recipes" />
 
@@ -147,6 +150,14 @@ DHA is the principal identity constituent of typical authorised algal oils and i
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  patternContributions={[
+    {
+      "pattern": "marine-foods",
+      "alternativeDhaProvision": true,
+      "explanation": "Algal oil supplies preformed DHA in diets that exclude fish. DHA is a structural fat in the nervous system.",
+      "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. EPA depends on formulation. Protein and micronutrients come from other foods."
+    }
+  ]}
   principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1']}
 />
 

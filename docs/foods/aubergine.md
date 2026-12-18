@@ -157,7 +157,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodBenefitSummarySlot, FoodPatternSummary, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -194,6 +194,20 @@ Within the BRAIN Diet, aubergine adds fibre and polyphenol variety. Cultivar and
 - Nutrient panels here are for raw flesh as in USDA reference data.
 
 </section>
+
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Aubergine adds a vegetable with a distinctive mix of peel and flesh polyphenols."
+    },
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Aubergine adds chlorogenic acid from the flesh and, in purple varieties, anthocyanins from the peel.",
+      "qualification": "Variety and preparation affect the compounds provided."
+    }
+  ]} />
 
 ## Recipes
 

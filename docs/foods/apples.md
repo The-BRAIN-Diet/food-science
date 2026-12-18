@@ -198,11 +198,11 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodStudyDetails, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
-Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure. Whole fruit is more filling and produces a smaller post-meal insulin response than apple juice [[1]](#food-source-1).
+Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure.
 
 Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [[3]](#food-source-3).
 
@@ -212,7 +212,6 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
 
 <FoodKeyNutritionalHighlights>
 
-- Whole fruit is more filling and blunts the post-meal insulin response compared with juice [[1]](#food-source-1).
 - **Pectin** is present; USDA reports total fibre and does not quantify pectin [[5]](#food-source-5).
 - **Quercetin** and related flavonols are concentrated in the peel [[3]](#food-source-3).
 - Best eaten as whole fruit with the skin when tolerated.
@@ -221,7 +220,7 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Choose whole apples where practical. In the comparison described below, whole fruit was more filling than juice. [[1]](#food-source-1)
+- **Portions & frequency.** Choose whole apples where practical.
 
 </NutritionalGuidanceAndSafety>
 
@@ -233,11 +232,12 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
 
 ### Preparation
 
-- Prefer whole fresh apples to preserve food-matrix benefits and blunt glycemic response [[1]](#food-source-1).
 - Avoid juicing or heavy processing that removes fibre and disrupts cell-wall structure [[1]](#food-source-1).
 - Leave skin on when tolerated; much of the flavonol content concentrates in peel tissue [[3]](#food-source-3).
 
 </section>
+
+<FoodBenefitSummarySlot />
 
 <span id="recipes" />
 
@@ -252,15 +252,50 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole apples add fruit fibre and pectin alongside the different fibres in oats and pulses.",
+      "qualification": "Pectin is documented qualitatively."
+    },
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Apple peel contributes flavonols that complement the anthocyanins in berries.",
+      "qualification": "The amount depends on the apple and whether the peel is eaten."
+    }
+  ]}
   foodId={frontMatter.id}
   principalRelationshipIds={['BRS5-FM2-PM5::PM5-DIT-3']}
+  studyDetailsInEvidence
+  studyTopics={{'apple-whole-fruit-fibre': 'Whole-fruit fibre'}}
+  studySummaries={{'apple-whole-fruit-fibre': 'The structure of whole fruit influences how filling it is and how the body responds after eating.'}}
+  rows={[{
+    id: 'apple-whole-fruit-fibre',
+    brs: '6',
+    heading: 'Metabolic regulation',
+    preview: 'Whole apple, purée and juice',
+    kind: 'Food',
+    title: 'Whole-fruit fibre and the apple food matrix',
+    target: 'BRS6',
+    contribution: 'The structure of whole fruit influences fullness and post-meal responses.',
+    detail: <dl>
+      <dt>Input</dt><dd>Whole apple, apple purée and apple juice</dd>
+      <dt>Input type</dt><dd>Human food-form comparison</dd>
+      <dt>Biological role</dt><dd>Food structure influences fullness and post-meal responses.</dd>
+      <dt>Evidence source</dt><dd><a href="#food-source-1">Haber et al. (1977)</a>{' '}<FoodStudyDetails><p>In healthy adults, whole apple was more filling and produced a smaller insulin response than juice. Purée was intermediate.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt><dd>The comparison changed the form of the whole food and did not isolate pectin or establish a long-term effect.</dd>
+      <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
+    </dl>,
+    status: 'Contextual human evidence · Food-form comparison',
+    evidence: <a href="#food-source-1">[1]</a>,
+  }]}
 />
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Haber & Heaton (1977). [DEPLETION AND DISRUPTION OF DIETARY FIBRE](/docs/papers/BRAIN-Diet-References#haber_depletion_1977). In healthy adults, intact apple produced greater satiety and a smaller insulin response than apple juice; puree was intermediate.
+[1] Haber et al. (1977). [Depletion and disruption of dietary fibre](/docs/papers/BRAIN-Diet-References#haber_depletion_1977). Human comparison of three apple preparations.
 
 <span id="food-source-3" />
 

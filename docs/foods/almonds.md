@@ -399,6 +399,20 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Almonds add nut protein alongside other sources such as pulses, which contribute lysine."
+    },
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole almonds add nut fibre and unsaturated fats alongside grains, pulses and vegetables."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Almonds provide vitamin E alongside foods that provide vitamin C and other nutrients involved in antioxidant defence."
+    }
+  ]}
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS3-FM2-PM4::PM4-DIT-4', 'BRS3-FM2-PM5::PM5-DIT-1']}

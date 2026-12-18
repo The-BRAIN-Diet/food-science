@@ -574,3 +574,18 @@ For study rows, use `studyTopics` for the plain-language topic and `studySummari
 | Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |
 | Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain complete eligible relationships in Advanced. Reuse existing qualified dietary-pattern and practice links. |
 | Rendering and governance | Check desktop and mobile, anchors, disclosures and tabs. Preserve scientific records and ranked publication guards. Keep Proposed relationships outside verified grids, rankings and roll-ups until the PM review. |
+
+
+### Pattern contributions in Health Benefits — reference pilot
+
+Use the existing Health Benefits table for a short food-specific Pattern row. Use a canonical pattern identifier and explain the food's composition, matrix or preparation, its complementarity with other foods, and the qualified nutritional relevance. Use the existing study and substance rows for their assessed evidence. Pattern rows leave Per serving blank and do not count as selected biological mechanism rows.
+
+The shared renderer derives BRS indicators from the central pattern mapping and links to BRS hubs. It never uses pattern membership as a food–PM admission, a ranked relationship or a measured individual food benefit. Link pattern names to the educational Blueprint or its canonical educational page. Keep review and supporting-register links out of the public grid.
+
+Before reboot sign-off, check the eight pattern IDs and relevant food forms, remove duplicated mechanism and study text, confirm the status and reference boundaries, and verify links and accessible BRS labels at desktop and mobile widths. Blueberries, Kimchi and Algal Oil are the pilot. Owner approval is required before extending the pilot.
+
+Use the pattern names and BRS relationships from the canonical Blueprint projection. Its eight patterns include Polyphenol-rich foods. Intact food matrices is a food-form consideration from the earlier owner review and is not one of the canonical eight. Flag any discrepancy with a review proposal and follow the system record.
+
+The Blueberries reference shows the selected food and substance entries from Explore the Evidence alongside clearly labelled Pattern contributions in the Health Benefits grid. Keep study methods and detailed results in Explore the Evidence. State the exact scope of an admitted food protocol and retain the separate SEC qualification.
+
+Use the public Dietary Pattern Blueprint route and its canonical pattern anchors for named pattern links. Derive pattern relevance from the same existing Blueprint projection. Omit a pattern entry when the record supports a food practice or constituent observation but does not support a contribution to one of the eight patterns.

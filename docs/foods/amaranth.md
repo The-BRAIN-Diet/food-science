@@ -217,7 +217,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -274,6 +274,8 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 </section>
 
+<FoodBenefitSummarySlot />
+
 <span id="recipes" />
 
 ## Substances
@@ -287,6 +289,21 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Amaranth adds a grain with comparatively lysine-rich protein to a varied mix of plant foods."
+    },
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Amaranth adds a whole pseudograin alongside pulses and other grains."
+    },
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Amaranth grain contains magnesium and iron alongside the different nutrients supplied by other foods.",
+      "qualification": "The composition record describes uncooked grain."
+    }
+  ]}
   foodId={frontMatter.id}
   principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM']}
 />
