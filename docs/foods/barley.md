@@ -110,13 +110,17 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
 Hulled barley is a whole grain with soluble beta-glucan fibre. It adds a chewy texture to soups and grain dishes, alongside plant protein that complements the amino acids in pulses.
 
 </FoodOverview>
+
+export const benefitServing = {grams: 45, preparation: 'hulled barley, weighed dry before cooking', observations: {
+  Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+}}
 
 <FoodPageLeadSections>
 
@@ -131,6 +135,12 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 60 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 
@@ -161,6 +171,8 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
 <BiologicalContributions
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  serving={benefitServing}
+  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
   patternContributions={[
     {
       "pattern": "plant-diversity",

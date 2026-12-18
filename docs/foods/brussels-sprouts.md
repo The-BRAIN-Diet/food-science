@@ -112,7 +112,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -127,6 +127,12 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 - **Crucifer chemistry.** Myrosinase can convert glucosinolates into isothiocyanates. The amount produced depends on the food and preparation [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Serve a portion of cooked sprouts as one of several vegetables. The listed folate and vitamin C values are for raw sprouts and should not be used to calculate a cooked serving.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 
@@ -160,7 +166,6 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM6::PM6-DIT-1"]}
   patternContributions={[
     {
       "pattern": "plant-diversity",

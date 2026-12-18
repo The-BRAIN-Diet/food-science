@@ -94,7 +94,7 @@ Do not yet formalise a Food BRS Matrix. Mechanistic content must not be deleted 
 
 ### Integrated template for new authoring and approved migrations
 
-The integrated food-page layout is selected by `food_page_layout: integrated`. The three reference implementations are **Blueberries** for polyphenols and biological contributions, **Kimchi** for fermented foods and practical nutritional guidance, and **Rice** for nutritional trade-offs, preparation, safety and amino-acid complementarity. Use this reading order: Overview / Hero; Key Nutritional Highlights; Nutritional Guidance & Safety; Food Context; Biological Contributions (shown as Health Benefits); Recipes; Substances and Related Substances; Nutritional Composition; Biological Exploration (shown as Explore the Evidence). Keep References at the end and omit optional sections without qualified content. Open Recipes by default. Use `FoodBenefitSummarySlot` at the summary position and `BiologicalContributions` for the detailed matrix. Preserve existing source anchors and keep food-specific evidence disclosures with the science they support.
+The integrated food-page layout is selected by `food_page_layout: integrated`. Use **Blueberries** as the primary integrated reference. **Kimchi** governs the fermented-food example and **Rice** demonstrates nutritional trade-offs, preparation and amino-acid complementarity. Apply the specialist composition and evidence requirements for each food type, including formulation-specific authorised specifications for algal oils. Use this reading order: Overview / Hero; Key Nutritional Highlights; Nutritional Guidance & Safety; Food Context; Biological Contributions (shown as Health Benefits); Recipes; Substances and Related Substances; Nutritional Composition; Biological Exploration (shown as Explore the Evidence). Keep References at the end and omit optional sections without qualified content. Open Recipes by default. Use `FoodBenefitSummarySlot` at the summary position and `BiologicalContributions` for the detailed matrix. Preserve existing source anchors and keep food-specific evidence disclosures with the science they support.
 
 - **Nutritional Guidance & Safety** covers portion, frequency, nutritional adequacy, balance, trade-offs and relevant precautions. Use **Portions & frequency** as the first bullet when a realistic portion or relevant frequency adds value. Keep general selection, preparation, pairing and serving ideas in Food Context. Keep essential preparation precautions visible in Nutritional Guidance & Safety.
 - **Key Nutritional Highlights** uses the shared Lightbulb icon and appears expanded. Explain what makes the food nutritionally distinctive. Preserve useful educational findings that lack a better home and avoid repeating the hero, practical guidance or contribution matrix. Omit the section when there is no meaningful content.
@@ -551,10 +551,53 @@ Leave a visible gap below the indispensable amino-acid composition disclosure on
 
 The shared Health Benefits grid can combine qualified study rows and verified nutrient provision. Use Per serving for applicable preparation-matched nutrient amounts and label EFSA AI or PRI comparisons. For study rows, retain the evidence status, PROPOSED label where applicable, citations and links to the detailed disclosure. Leave Per serving blank for study rows and keep their evidence status beside the finding. Keep existing editorial exclusions and scientific admission decisions.
 
+## Serving-based editorial significance
+
+Classify nutritional provision from a realistic serving using preparation-matched composition and the applicable EFSA adult reference. Calculate before rounding. Where applicable adult references differ, show the range. For a general adult principal selection use the lower percentage, and record any population-specific exception with its justification.
+
+| Unrounded share of the applicable EFSA reference | Editorial placement |
+| --- | --- |
+| At least 15% | Principal eligible, subject to scientific traceability, editorial relevance and the six-row limit |
+| At least 5% and below 15% | Advanced eligible |
+| Below 5% | Ordinarily composition only |
+
+These thresholds govern editorial prominence. Scientific admission, SEC, RSP, ranking and nutritional adequacy retain their existing rules. Advanced Nutrition preserves access to every verified relationship, including those ordinarily covered by the composition table in the public reading flow. Keep the existing separate RSP and evidence-based route for substances without an established reference. An unknown amount for a substance with an EFSA reference is a composition gap and cannot substantiate the threshold. Document borderline cases and justified exceptions in the review record. Pattern membership and qualified whole-food evidence retain their own criteria.
+
 ### Authoring Health Benefits
 
-Place `FoodBenefitSummarySlot` after Food Context and configure it through `BiologicalContributions`. Select up to six meaningful contributions across both nutrient and study rows. For nutrient rows, select existing canonical PM-input relationships with `principalRelationshipIds` and write the reader-facing biological explanation in `summaryBenefits` or `publicContributions`. Link each summary to its evidence disclosure.
+Place `FoodBenefitSummarySlot` after Food Context and configure it through `BiologicalContributions`. Select up to six meaningful contributions across nutrient and study rows. Apply the serving-based editorial gate before selecting nutrient rows, and reconcile each principal nutrient row with its corresponding public benefit and evidence anchor. For nutrient rows, select existing canonical PM-input relationships with `principalRelationshipIds` and write the reader-facing biological explanation in `summaryBenefits` or `publicContributions`. Link each summary to its evidence disclosure.
 
 Use the same realistic portion and preparation as **Portions & frequency**. Pass the serving weight and verified preparation-matched per-100 g observations through `serving`. The shared renderer scales the observations and displays the percentage of the applicable EFSA adult AI or PRI in **Per serving**. Use the measured amount when an applicable reference is unavailable. Leave study rows blank in this column.
 
 For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
+
+
+### Food-page build checklist
+
+| Check | What to verify |
+| --- | --- |
+| Identity and front matter | Confirm canonical ID, route, tags, description, image and applicable food-type schema. Check for aliases before migrating. |
+| Overview | Use a food-specific, accessible introduction in UK English, within 100 words. Check the square hero crop and applicable links. |
+| Key Nutritional Highlights | Explain nutritional identity, meaningful provision or variability. Place detailed composition and study results in their supporting disclosures. |
+| Nutritional Guidance & Safety | Use Portions & frequency when supported. Keep essential precautions prominent and preserve the serving preparation and basis. |
+| Food Context | Put preparation, sourcing, complementarity and culinary serving suggestions here. Avoid repetition with guidance. |
+| Health Benefits | Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study status with the row and its serving cell blank. Omit the public grid if no row merits it. |
+| Recipes and Substances | Check the canonical links, expanded recipe list and food-card labels. Show hero links only for populated destinations. |
+| Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |
+| Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain complete eligible relationships in Advanced. Reuse existing qualified dietary-pattern and practice links. |
+| Rendering and governance | Check desktop and mobile, anchors, disclosures and tabs. Preserve scientific records and ranked publication guards. Keep Proposed relationships outside verified grids, rankings and roll-ups until the PM review. |
+
+
+### Pattern contributions in Health Benefits — reference pilot
+
+Use the existing Health Benefits table for a short food-specific Pattern row. Use a canonical pattern identifier and explain the food's composition, matrix or preparation, its complementarity with other foods, and the qualified nutritional relevance. Use the existing study and substance rows for their assessed evidence. Pattern rows leave Per serving blank and do not count as selected biological mechanism rows.
+
+The shared renderer derives BRS indicators from the central pattern mapping and links to BRS hubs. It never uses pattern membership as a food–PM admission, a ranked relationship or a measured individual food benefit. Link pattern names to the educational Blueprint or its canonical educational page. Keep review and supporting-register links out of the public grid.
+
+Before reboot sign-off, check the eight pattern IDs and relevant food forms, remove duplicated mechanism and study text, confirm the status and reference boundaries, and verify links and accessible BRS labels at desktop and mobile widths. Blueberries, Kimchi and Algal Oil are the pilot. Owner approval is required before extending the pilot.
+
+Use the pattern names and BRS relationships from the canonical Blueprint projection. Its eight patterns include Polyphenol-rich foods. Intact food matrices is a food-form consideration from the earlier owner review and is not one of the canonical eight. Flag any discrepancy with a review proposal and follow the system record.
+
+The Blueberries reference shows the selected food and substance entries from Explore the Evidence alongside clearly labelled Pattern contributions in the Health Benefits grid. Keep study methods and detailed results in Explore the Evidence. State the exact scope of an admitted food protocol and retain the separate SEC qualification.
+
+Use the public Dietary Pattern Blueprint route and its canonical pattern anchors for named pattern links. Derive pattern relevance from the same existing Blueprint projection. Omit a pattern entry when the record supports a food practice or constituent observation but does not support a contribution to one of the eight patterns.

@@ -495,11 +495,6 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       "qualification": "Whole berries are the food basis. Results from powders and isolated pigments apply to the tested preparations."
     }
   ]}
-  serving={benefitServing}
-  principalRelationshipIds={['BRS3-FM2-PM4::PM4-DIT-4']}
-  summaryBenefits={{
-    'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps an antioxidant enzyme protect mitochondria as cells produce energy.',
-  }}
   studyDetailsInEvidence
   studyTopics={{
     'blueberries-task-performance': 'Blueberry powder and cognitive tasks',

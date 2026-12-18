@@ -98,7 +98,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -113,6 +113,12 @@ Black tea develops much of its colour and flavour as the leaves oxidise, produci
 - **Tea processing.** Oxidation distinguishes black tea from less oxidised teas and changes the polyphenols available in the brew [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 200 g cup of the reference brewed black tea contains about 0.44 mg of manganese. Brew strength varies and changes the amount supplied.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 
@@ -143,7 +149,6 @@ Black tea develops much of its colour and flavour as the leaves oxidise, produci
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-4"]}
   patternContributions={[
     {
       "pattern": "polyphenol-rich-foods",

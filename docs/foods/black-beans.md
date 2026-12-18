@@ -237,7 +237,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -270,6 +270,12 @@ Black Beans are rich in lysine but relatively low in sulfur-containing amino aci
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use cooked beans as part of a meal. The main composition figures are for dry beans before cooking, so they cannot be read as amounts per cooked serving.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 
@@ -307,7 +313,6 @@ Black Beans are rich in lysine but relatively low in sulfur-containing amino aci
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS5-FM2-PM5::PM5-DIT-1"]}
   patternContributions={[
     {
       "pattern": "plant-diversity",

@@ -86,55 +86,98 @@ substance_relationships:
     description: Present in EPA-containing algal oils; DHA-only products may differ.
     source_reference: '#food-source-5'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [1,3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern. Algal-oil DHA is absorbed similarly to DHA from cooked salmon [2].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [[1]](#food-source-1) [[3]](#food-source-3).
 
-- **DHA** is the principal long-chain omega-3 in typical authorised algal oils [1].
-- **EPA** is formulation-specific and is not assumed to be present in DHA-focused oils [1].
-- Read the product label for actual DHA and EPA; use as a measured supplement, not a high-heat cooking oil [1,3].
+Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **DHA** is the principal long-chain omega-3 in typical authorised algal oils [[1]](#food-source-1).
+- **EPA** is formulation-specific and is not assumed to be present in DHA-focused oils [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Product serving.** Use the product’s measured serving and check its declared DHA and EPA amounts. Algal omega-3 products are sold as capsules or measured liquids.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Distinguish **DHA-rich** oils from **combined EPA/DHA** oils; read DHA and EPA milligrams on the label [1,3].
-- Algal oil is a vegetarian omega-3 supplement source; available products cover a wide range of doses and forms [3].
+- Distinguish **DHA-rich** oils from **combined EPA/DHA** oils; read DHA and EPA milligrams on the label [[1]](#food-source-1) [[3]](#food-source-3).
+- Algal oil is a vegetarian omega-3 supplement source; available products cover a wide range of doses and forms [[3]](#food-source-3).
 
 ### Preparation
 
-- Use algal oil in **capsule or measured liquid supplement forms** as directed; these products are not intended for high-heat culinary use.
 - Store away from heat and light and respect shelf-life guidance.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Algal Oil" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
 DHA is the principal identity constituent of typical authorised algal oils and is supported by the DHA-rich specification rows. EPA is shown only as a formulation-specific substance, supported by the combined EPA/DHA row; it is not assumed to be present in meaningful amounts in DHA-focused oils.
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+    {
+      "pattern": "marine-foods",
+      "alternativeDhaProvision": true,
+      "explanation": "Algal oil supplies preformed DHA in diets that exclude fish. DHA is a structural fat in the nervous system.",
+      "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. EPA depends on formulation. Protein and micronutrients come from other foods."
+    }
+  ]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] European Commission (2024). [Commission Implementing Regulation (EU) 2017/2470 establishing the Union list of novel foods](/docs/papers/BRAIN-Diet-References#eu_2017_2470_union_list). Authorised algal-oil specifications distinguish DHA-rich Schizochytrium oils from a separate combined EPA/DHA formulation; the listed figures are regulatory minima, not product averages.
 
+<span id="food-source-2" />
+
 [2] Arterburn et al. (2008). [Algal-oil capsules and cooked salmon: nutritionally equivalent sources of docosahexaenoic acid](/docs/papers/BRAIN-Diet-References#arterburn_algal_2008). Randomized comparison of algal-oil capsules with cooked salmon found similar DHA bioavailability; the intervention was capsules, not culinary oil.
+
+<span id="food-source-3" />
 
 [3] NIH (2022). [Omega-3 Fatty Acids: Fact Sheet for Consumers](/docs/papers/BRAIN-Diet-References#nih_omega3_factsheet_consumer). Consumer fact sheet listing algal oil as a vegetarian omega-3 source; commercial products vary in dose and form.
 
 <span id="food-source-4" />
 
-[4] [EU authorised algal oil specifications](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2470)
+[4] European Commission (2024). [EU authorised algal oil specifications](/docs/papers/BRAIN-Diet-References#eu_2017_2470_union_list). Composition limits apply to the individual authorised formulations.
 
 <span id="food-source-5" />
 
-[5] [EFSA (2014), Extension of use for DHA and EPA-rich algal oil from Schizochytrium sp.](/docs/papers/BRAIN-Diet-References#food_composition_981932cb4ec6)
+[5] EFSA (2014). [Extension of use for DHA and EPA-rich algal oil from Schizochytrium sp.](/docs/papers/BRAIN-Diet-References#food_composition_981932cb4ec6). Documents the distinct DHA- and EPA-rich formulation.

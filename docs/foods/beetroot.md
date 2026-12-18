@@ -293,6 +293,7 @@ Beetroot gets its red-violet colour from betalain pigments. It also provides fol
 
 export const benefitServing = {grams: 80, preparation: 'raw beetroot', observations: {
   'Vitamin B9 (folate)': {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg DFE'},
+  Betaine: {value: 128.63, unit: 'mg'},
 }}
 
 <FoodPageLeadSections>
@@ -355,6 +356,7 @@ Use beetroot as a whole vegetable rather than treating it as equivalent to a con
   ]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS2-FM1-PM2::PM2-DIT-1": "Betaine supplies methyl groups used in one-carbon metabolism.",
     "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine."
   }}
 />

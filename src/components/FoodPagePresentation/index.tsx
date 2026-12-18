@@ -434,6 +434,9 @@ const benefitReferences: Readonly<Record<string, {basis: 'AI' | 'PRI'; targets: 
   Selenium: {basis: 'AI', targets: [70]},
   Magnesium: {basis: 'AI', targets: [300, 350]},
   Manganese: {basis: 'AI', targets: [3]},
+  'Vitamin B6': {basis: 'PRI', targets: [1.6, 1.7]},
+  'Vitamin C': {basis: 'PRI', targets: [95, 110]},
+  'Vitamin E': {basis: 'AI', targets: [11, 13]},
 };
 
 function foodSupplyAnchor(id: string) {

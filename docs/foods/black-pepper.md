@@ -116,7 +116,7 @@ substance_relationships:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
@@ -131,6 +131,12 @@ Black pepper is a seasoning whose pungency comes in part from piperine. Ordinary
 - **Piperine.** The amount used in the isolated-constituent study cannot be inferred from a pinch of pepper [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use a pinch to season a dish. Concentrated piperine preparations used in research are a different exposure from culinary amounts of pepper.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 

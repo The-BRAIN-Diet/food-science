@@ -195,42 +195,111 @@ substance_relationships:
       Qualitative presence in apple cell walls. No per-100 g pectin amount is
       established. This is not a standardised pectin dose.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure. Whole fruit is more filling and produces a smaller post-meal insulin response than apple juice [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodStudyDetails, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [3].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure.
 
-- Whole fruit is more filling and blunts the post-meal insulin response compared with juice [1].
-- **Pectin** is present; USDA reports total fibre and does not quantify pectin [5].
-- **Quercetin** and related flavonols are concentrated in the peel [3].
+Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Pectin** is present; USDA reports total fibre and does not quantify pectin [[5]](#food-source-5).
+- **Quercetin** and related flavonols are concentrated in the peel [[3]](#food-source-3).
 - Best eaten as whole fruit with the skin when tolerated.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A whole apple with skin, about 150 g of edible fruit, provides about 3.6 g of fibre. Keeping the peel also retains its polyphenols [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Prefer whole fresh apples to preserve food-matrix benefits and blunt glycemic response [1].
-- Avoid juicing or heavy processing that removes fibre and disrupts cell-wall structure [1].
-- Leave skin on when tolerated; much of the flavonol content concentrates in peel tissue [3].
+- Avoid juicing or heavy processing that removes fibre and disrupts cell-wall structure [[1]](#food-source-1).
+- Leave skin on when tolerated; much of the flavonol content concentrates in peel tissue [[3]](#food-source-3).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Apples" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole apples add fruit fibre and pectin alongside the different fibres in oats and pulses.",
+      "qualification": "Pectin is documented qualitatively."
+    },
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Apple peel contributes flavonols that complement the anthocyanins in berries.",
+      "qualification": "The amount depends on the apple and whether the peel is eaten."
+    }
+  ]}
+  foodId={frontMatter.id}
+  studyDetailsInEvidence
+  studyTopics={{'apple-whole-fruit-fibre': 'Whole-fruit fibre'}}
+  studySummaries={{'apple-whole-fruit-fibre': 'The structure of whole fruit influences how filling it is and how the body responds after eating.'}}
+  rows={[{
+    id: 'apple-whole-fruit-fibre',
+    brs: '6',
+    heading: 'Metabolic regulation',
+    preview: 'Whole apple, purée and juice',
+    kind: 'Food',
+    title: 'Whole-fruit fibre and the apple food matrix',
+    target: 'BRS6',
+    contribution: 'The structure of whole fruit influences fullness and post-meal responses.',
+    detail: <dl>
+      <dt>Input</dt><dd>Whole apple, apple purée and apple juice</dd>
+      <dt>Input type</dt><dd>Human food-form comparison</dd>
+      <dt>Biological role</dt><dd>Food structure influences fullness and post-meal responses.</dd>
+      <dt>Evidence source</dt><dd><a href="#food-source-1">Haber et al. (1977)</a>{' '}<FoodStudyDetails><p>In healthy adults, whole apple was more filling and produced a smaller insulin response than juice. Purée was intermediate.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt><dd>The comparison changed the form of the whole food and did not isolate pectin or establish a long-term effect.</dd>
+      <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
+    </dl>,
+    status: 'Contextual human evidence · Food-form comparison',
+    evidence: <a href="#food-source-1">[1]</a>,
+  }]}
+/>
 
 ## References
 
-[1] Haber & Heaton (1977). [DEPLETION AND DISRUPTION OF DIETARY FIBRE](/docs/papers/BRAIN-Diet-References#haber_depletion_1977). In healthy adults, intact apple produced greater satiety and a smaller insulin response than apple juice; puree was intermediate.
+<span id="food-source-1" />
+
+[1] Haber et al. (1977). [Depletion and disruption of dietary fibre](/docs/papers/BRAIN-Diet-References#haber_depletion_1977). Human comparison of three apple preparations.
+
+<span id="food-source-3" />
 
 [3] Neveu & Perez-Jimenez (2010). [Phenol-Explorer: an online comprehensive database on polyphenol contents in foods](/docs/papers/BRAIN-Diet-References#neveu_phenol-explorer_2010). Phenol-Explorer reports quercetin and related flavonols in apples, with higher values in peel than in flesh.
+
+<span id="food-source-5" />
 
 [5] Liu et al. (2023). [A wide diversity exists in pectin structure from thirteen apple cultivars](/docs/papers/BRAIN-Diet-References#liu_apple_pectin_2023). Isolated pectin from 13 apple cultivars as alcohol-insoluble, water-soluble and chelating-soluble fractions; yields varied by cultivar and are not a USDA per-100 g pectin quantity, nor the 2.4 g total fibre on this page.

@@ -179,49 +179,89 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [1].
+import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed dishes, contributing fibre and potassium at moderate energy density.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [[1]](#food-source-1).
+
+Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed dishes, contributing fibre and potassium alongside its unsaturated fats.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - **Oleic acid** is the main fat in the edible flesh.
-- Adding avocado to salad or salsa helps the body absorb carotenoids from those vegetables [1].
-- Also contributes fibre and potassium at moderate energy density.
+- Adding avocado to salad or salsa helps the body absorb carotenoids from those vegetables [[1]](#food-source-1).
+- Also contributes fibre and potassium.
 - Typical portions are much smaller than 100 g; nutrient totals scale with serving size.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Half a medium avocado, about 75 g of edible flesh, provides about 5 g of fibre and 364 mg of potassium. Pair it with other fibre-rich foods across the day.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with carotenoid-rich vegetables: avocado fruit (and avocado oil in the companion trial) enhanced carotenoid absorption from salsa and salad [1].
+- Pair with carotenoid-rich vegetables: avocado fruit (and avocado oil in the companion trial) enhanced carotenoid absorption from salsa and salad [[1]](#food-source-1).
 
 ### Preparation
 
 - Use as **whole fruit**: sliced or cubed in salads and bowls, mashed as a spread or dip, or blended into smoothies — the edible flesh is not a cooking oil.
 - **Avocado oil** (pressed/extracted fat) is a **different product** with a different nutrition profile and uses; see [Avocado Oil](/docs/foods/avocado-oil).
 
+</section>
+
+<FoodBenefitSummarySlot />
+
 ## Recipes
 
 <FoodRecipes tag="Avocado" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."
+    }
+  ]}
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Unlu et al. (2005). [Carotenoid Absorption from Salad and Salsa by Humans Is Enhanced by the Addition of Avocado or Avocado Oil](/docs/papers/BRAIN-Diet-References#unlu_carotenoid_2005). Adding avocado fruit or avocado oil to salsa or salad increased human absorption of lycopene, α-carotene, β-carotene and lutein versus the same meals without avocado lipid.
 
 <span id="food-source-2" />
 
-[2] [Avocado Consumption Increases Macular Pigment Density in Older Adults (2017)](/docs/papers/BRAIN-Diet-References#food_composition_37a7e0259a1b)
+[2] Scott et al. (2017). [Avocado consumption and macular pigment density](/docs/papers/BRAIN-Diet-References#food_composition_37a7e0259a1b). The study evaluated macular pigment in older adults.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/171705/nutrients)
+[3] USDA (2018). [FoodData Central SR Legacy 171705](/docs/papers/BRAIN-Diet-References#usda_avocado_raw_171705). Composition for raw avocado flesh.

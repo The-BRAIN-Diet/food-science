@@ -91,13 +91,17 @@ nutrition_supplementary_sources:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview hasScience>
 
 Buckwheat is a naturally gluten-free pseudograin. Its groats bring plant protein, fibre and minerals such as magnesium to dishes commonly made with cereal grains.
 
 </FoodOverview>
+
+export const benefitServing = {grams: 45, preparation: 'buckwheat, weighed dry before cooking', observations: {
+  Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+}}
 
 <FoodPageLeadSections>
 
@@ -112,6 +116,12 @@ Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 104 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+
+</NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
 
@@ -149,6 +159,8 @@ Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is
 <BiologicalContributions
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  serving={benefitServing}
+  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
   patternContributions={[
     {
       "pattern": "plant-diversity",

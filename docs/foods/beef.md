@@ -659,7 +659,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4", "BRS4-FM1-PM1::PM1-DIT-1"]}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4']}
   patternContributions={[
     {
       "pattern": "protein-diversity",
@@ -677,7 +677,6 @@ Beef provides the essential amino acids expected from an animal muscle protein.
   serving={benefitServing}
   summaryBenefits={{
     "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate in the body\u2019s one-carbon metabolism.",
-    "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria produce the energy cells use."
   }}
 />
 

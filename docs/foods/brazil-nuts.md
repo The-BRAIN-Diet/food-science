@@ -102,6 +102,10 @@ Brazil nuts are seeds of *Bertholletia excelsa* and a concentrated source of sel
 
 </FoodOverview>
 
+export const benefitServing = {grams: 5, preparation: 'Brazil nut, illustrative edible weight', observations: {
+  Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+}}
+
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
@@ -112,7 +116,7 @@ Brazil nuts are seeds of *Bertholletia excelsa* and a concentrated source of sel
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Keep Brazil nuts occasional and portions small. Selenium varies substantially, and regular consumption can bring total intake above EFSA’s adult upper level of 255 µg/day [[1]](#food-source-1) [[2]](#food-source-2).
+- **Portions & frequency.** A 5 g portion (about one nut) gives about 96 µg of selenium on the reference composition basis. Keep portions small and occasional. Selenium varies substantially, and regular consumption can bring total intake above EFSA’s adult upper level of 255 µg/day [[1]](#food-source-1) [[2]](#food-source-2).
 
 </NutritionalGuidanceAndSafety>
 
@@ -145,6 +149,8 @@ Brazil nuts are seeds of *Bertholletia excelsa* and a concentrated source of sel
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  serving={benefitServing}
+  summaryBenefits={{"BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides. The amount varies considerably between nuts."}}
   principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-1"]}
   patternContributions={[
     {

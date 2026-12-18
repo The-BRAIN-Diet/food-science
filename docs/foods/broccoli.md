@@ -518,7 +518,7 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM3::PM3-DIT-1"]}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}
   patternContributions={[
     {
       "pattern": "plant-diversity",

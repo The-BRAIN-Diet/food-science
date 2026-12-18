@@ -246,21 +246,13 @@ Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act 
 
 ## Food Context
 
-### Synergies
-
-- Fits well within a broader cruciferous rotation including broccoli, cabbage, kale, cauliflower, and radish
-- Works best in minimally heated meals where active myrosinase is preserved
-- Pairs well with salads, bowls, eggs, wraps, sandwiches, and fermented-food meals where a small amount adds a high-value phytochemical signal
-
 ### Sourcing
 
-- Buy very fresh refrigerated sprouts from reputable suppliers, or use seeds specifically labelled for sprouting
-- Freshness matters more than for mature broccoli because sprout quality and food-safety margin decline quickly
+- Choose refrigerated sprouts from a reputable supplier and follow the storage and use-by instructions.
 
 ### Preparation
 
-- Chopping and chewing help activate myrosinase, which converts glucoraphanin into sulforaphane
-- Prolonged heat reduces myrosinase activity and lowers conversion potential
+- Chopping brings glucoraphanin into contact with myrosinase. Heating can reduce the enzyme’s activity. Follow the cooking guidance above [[1]](#food-source-1) [[5]](#food-source-5).
 
 </section>
 
@@ -282,7 +274,6 @@ Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act 
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS3-FM2-PM3::PM3-DIT-1"]}
   patternContributions={[
     {
       "pattern": "plant-diversity",
