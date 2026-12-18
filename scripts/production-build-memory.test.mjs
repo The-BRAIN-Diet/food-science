@@ -71,9 +71,10 @@ test('large global data stays minified and round-trips with bounded string liter
             mode: 'production',
             target: 'node',
             context: dir,
-            entry: './entry.js',
-            output: {path: path.join(dir, 'out'), filename: 'bundle.cjs', library: {type: 'commonjs2'}},
+            entry: {bundle: './entry.js'},
+            output: {path: path.join(dir, 'out'), filename: '[name].cjs', library: {type: 'commonjs2'}},
             optimization: {
+                ...config.optimization,
                 minimize: true,
                 minimizer: [new TerserPlugin({parallel: false, terserOptions: {output: {ascii_only: true}}})],
             },
@@ -88,7 +89,9 @@ test('large global data stays minified and round-trips with bounded string liter
         assert.equal(asset.info.minimized, true);
         const bundle = path.join(dir, 'out', 'bundle.cjs');
         assert.deepEqual(require(bundle), input);
-        const generated = fs.readFileSync(bundle, 'utf8');
+        const dataAsset = stats.compilation.getAssets().find(asset => asset.name.startsWith('brain-data-globalData'));
+        assert.ok(dataAsset?.info.minimized, 'The independently emitted data chunk is minified');
+        const generated = fs.readFileSync(path.join(dir, 'out', dataAsset.name), 'utf8');
         assert.equal(generated.split('/docs/foods/example').length, 2, 'The same tag document is emitted only once');
         assert.match(generated, /for\(const /, 'Terser must retain the runtime assembly of the bounded parts');
     } finally {
