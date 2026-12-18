@@ -1,6 +1,5 @@
 // Keep the generated dataset in bounded literals. The category index stores
-// the same document under many tags. Related mapping scopes also repeat food
-// records. Serialize each distinct entry once.
+// the same document under many tags. Serialize each distinct entry once.
 const chunkSize = 128 * 1024;
 
 module.exports = function globalDataLoader(source) {
@@ -23,13 +22,6 @@ module.exports = function globalDataLoader(source) {
     }
   }
 
-  const mapping = data['input-substance-food']?.default;
-  if (mapping) {
-    for (const scope of [mapping, ...Object.values(mapping.scopes || {})]) {
-      scope.food_sources = scope.food_sources.map(intern);
-    }
-  }
-
   const json = JSON.stringify([data, documents]);
   const chunks = [];
   for (let offset = 0; offset < json.length; offset += chunkSize) {
@@ -44,12 +36,6 @@ const categories = data["category-listing"]?.default;
 if (categories) {
   for (const [tag, indexes] of Object.entries(categories)) {
     categories[tag] = indexes.map(index => documents[index]);
-  }
-}
-const mapping = data["input-substance-food"]?.default;
-if (mapping) {
-  for (const scope of [mapping, ...Object.values(mapping.scopes || {})]) {
-    scope.food_sources = scope.food_sources.map(index => documents[index]);
   }
 }
 module.exports = data;
