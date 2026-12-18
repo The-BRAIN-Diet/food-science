@@ -217,53 +217,94 @@ substance_relationships:
     source_url: https://lpi.oregonstate.edu/mic/dietary-factors/coenzyme-Q10
     source_reference: '#food-source-4'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Herring is a small oily fish providing high levels of long-chain omega-3 fatty acids **EPA** and **DHA**, **vitamin D**, trace minerals such as **selenium**, and highly bioavailable protein. These intrinsic nutrients contribute to neuronal membrane phospholipid composition, mitochondrial oxidative metabolism, and anti-inflammatory lipid mediator production [1]. Because herring is usually eaten as fillets rather than as oil alone, typical portions deliver marine omega-3s alongside protein and micronutrients rather than isolated fat.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, herring is treated as one of the **rotational oily fish options** alongside salmon, mackerel, and sardines. Regular intake of oily fish rich in EPA and DHA is associated with cardiometabolic benefits and may support aspects of cognitive and mood outcomes [1,2]. As a relatively small pelagic species, herring tends to accumulate less mercury than large predatory fish, which supports its use as a frequent marine omega-3 source within a varied dietary pattern
+export const benefitServing = {grams: 100, preparation: "herring, weighed raw before cooking", observations: {
+  "DHA": {value: frontMatter.nutrition_per_100g.dha_mg, unit: "mg"},
+  "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and DHA alongside protein, vitamin B12 and selenium. Fresh, smoked and pickled herring have different nutritional profiles.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Preparation matters.** The omega-3 figures below describe the raw reference fish. Cured and pickled products can differ in salt content and composition.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g fillet weighed raw contains approximately 709 mg EPA and 862 mg DHA in the reference record. Check salt on the label when choosing cured or pickled herring.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Choose herring from fisheries with transparent sustainability assessments and contaminant monitoring; smaller pelagic species such as herring typically have lower mercury levels than large predatory fish.
-- Lightly processed forms (fresh, frozen, or simply cured) are preferable to heavily sweetened or ultra-processed preparations where possible.
+Check species, origin and preparation on the label.
 
 ### Preparation
 
-- Prefer gentle or moist-heat cooking methods (baking, steaming, stewing) to preserve EPA/DHA and reduce oxidation compared with intense high-temperature frying.
-- Incorporate herring into meals that also contain vegetables and whole grains so that oily fish contributes marine omega-3s and vitamin D within a balanced plate.
+Bake fresh herring and serve it with vegetables and whole grains.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Herring" />
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Herring" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS1-FM3-PM7::PM7-DIT-1", "BRS3-FM3-PM8::PM8-DIT-1"]}
+  summaryBenefits={{"BRS1-FM3-PM7::PM7-DIT-1": "DHA is a structural fat in nerve-cell membranes.", "BRS3-FM3-PM8::PM8-DIT-1": "Cells can use EPA to make signals involved in regulating inflammation."}}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Herring provides preformed EPA and DHA alongside other oily fish such as salmon, sardines and mackerel."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] These intrinsic nutrients contribute to neuronal membrane phospholipid composition, mitochondrial oxidative metabolism, and anti-inflammatory lipid mediator production. McNamara & Carlson 2006. [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+
+<span id="food-source-2" />
 
 [2] DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
 
-[3] As a relatively small pelagic species, herring tends to accumulate less mercury than large predatory fish, which supports its use as a frequent marine omega-3 source within a varied dietary pattern. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-3" />
+
+[3] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Report on dietary protein quality and the DIAAS method.
 
 [4] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.3 mg coenzyme Q10 per 3 oz marinated herring. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a marinated serving, not the raw Atlantic herring panel on this page. <span id="food-source-4"></span>

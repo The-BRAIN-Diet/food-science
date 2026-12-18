@@ -24,7 +24,7 @@ const referenceKeys = {
   Phosphorus: 'phosphorus_mg', Zinc: 'zinc_mg',
 };
 const establishedReference = /^(?:Vitamin |Zinc$|Calcium$|Sodium$|Folate$|Riboflavin$|Thiamine$|Niacin$|Pantothenic acid$|Protein$|Indispensable amino-acid supply$)/i;
-const distinctive = /sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
+const distinctive = /egcg|theanine|gingerol|shogaol|allicin|sulforaphane|glucoraphanin|creatine|carnitine|coenzyme q10|coq10|ubiquinol|ubiquinone|carotenoid|carotene|lutein|zeaxanthin|lycopene|anthocyanin|cyanidin|delphinidin|peonidin|polyphenol|flavanol|flavonol|catechin|quercetin|ellagitannin|resveratrol|genistein|isoflavone|oleocanthal|oleacein|hydroxytyrosol|tyrosol|chlorogenic|phospholipid|phosphatidyl|lecithin/i;
 const provisionRows = {
   'beef-creatine-energy-buffering': {substance: 'Creatine', compositionKey: 'creatine_polak_longissimus_24h'},
   'chicken-creatine-provision': {substance: 'Creatine', compositionKey: 'creatine_raw_minced_leg_processes_2025'},

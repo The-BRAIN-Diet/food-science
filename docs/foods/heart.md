@@ -122,52 +122,83 @@ substance_relationships:
     source_url: 'https://pubmed.ncbi.nlm.nih.gov/10775376/'
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Heart is an organ meat often highlighted for its CoQ10 content, supporting mitochondrial electron transport and antioxidant function [1]. Reviews of edible offal note that different organs concentrate different nutrients; in practice, heart is typically used as an occasional rotational offal food rather than a daily staple [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, heart can be used strategically when prioritising mitochondrial-supportive nutrients such as CoQ10, while keeping the overall dietary pattern plant-forward. Sourcing from reputable producers and using gentle, moist-heat cooking methods help preserve palatability and avoid excessive high-heat byproducts [1,2].
+export const benefitServing = {grams: 100, preparation: "beef heart, weighed raw before cooking", observations: {
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Nutrient-dense source of complete protein plus highly bioavailable vitamins and minerals.
-- Typically richer than standard muscle meat in vitamin B12 and other micronutrients.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Nutrient concentrations can be very high, so portion size and frequency are useful practical levers.
-- Processing and cooking method still matter for overall dietary context.
+Beef heart is an organ meat with a firm, muscular texture. It supplies protein, iron and vitamin B12. The page also records separate evidence on creatine and CoQ10 in defined materials [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Composition depends on the sample.** Harris et al. measured creatine in uncooked ox heart. The observation remains available in the composition table while analytical comparability is under review.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g portion weighed raw provides around 4.3 mg iron on the beef-heart panel. Cook before serving and pair with vegetables or pulses to add fibre.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of nutrient-dense animal food strategy
-
-### Sourcing
-
-- Source from grass-fed/pasture-raised when possible
-
 ### Preparation
 
-- Best prepared with gentle cooking
-- Important for CoQ10 intake
+Trim tough connective tissue before cooking.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Heart" />
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Heart" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-1"]}
+  summaryBenefits={{"BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria release energy from food."}}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Heart adds another animal protein option within a varied diet that also includes plant protein sources."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Heart is an organ meat often highlighted for its CoQ10 content, supporting mitochondrial electron transport and antioxidant function. Crane et al. 2001. [Biochemical functions of coenzyme Q10 in mitochondria](/docs/papers/BRAIN-Diet-References#crane_coq10_2001)
+
+<span id="food-source-2" />
 
 [2] Reviews of edible offal note that different organs concentrate different nutrients; in practice, heart is typically used as an occasional rotational offal food rather than a daily staple. Latoch & Stasiak 2024. [Edible offal as a valuable source of nutrients (review)](/docs/papers/BRAIN-Diet-References#latoch_edible_2024)

@@ -110,45 +110,84 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/171304/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Greek yogurt is fermented dairy providing live probiotics, complete protein, **calcium**, and B vitamins, supporting gut–brain axis communication. Key contributions include calcium, protein, and zinc. Pair with berries or nuts for polyphenol synergy.
+export const benefitServing = {grams: 150, preparation: "plain Greek yoghurt", observations: {
+}}
 
-**Protein profile:** Complete essential amino acid profile [1].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Plain Greek yoghurt combines fermented milk with a thick texture and relatively concentrated protein. The reference product provides protein, calcium and vitamin B12. Live cultures depend on the product.
 
-- **Protein profile:** Complete essential amino acid profile.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Milk protein and calcium.** The plain reference product provides 9 g of protein and 100 mg of calcium per 100 g.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 150 g bowl of plain yoghurt provides around 13.5 g protein and 150 mg calcium using the reference panel. Choose unsweetened yoghurt when you want to control added sugar.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of fermented foods strategy; fermented foods provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling
-- Supports gut microbiome diversity; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with berries/nuts for polyphenol synergy; practical pairings: berries + greek yogurt/nuts
-
 ### Sourcing
 
-- Choose plain, unsweetened products with live active cultures for probiotic benefits
+Check the label for added sugars and whether the product contains live cultures.
 
-### Essential Amino Acid Profile
+### Serving suggestions
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+Try it with fruit, oats and nuts.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Greek Yogurt" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Greek Yogurt" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Greek yoghurt supplies milk protein as an option alongside pulses, nuts, eggs and fish."
+  },
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Yoghurt adds a fermented dairy food alongside other fermented foods. Check the product for live cultures.",
+    "qualification": "Food classification. The fermented-food pattern remains provisional."
+  }
+]}
+/>
 
 ## References
+
+
+<span id="food-source-1" />
 
 [1] Fermentation goes further: lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels. LeBlanc & Laiño 2011. [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011)

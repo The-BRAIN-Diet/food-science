@@ -118,37 +118,71 @@ substance_relationships:
       to assign ghee a quantified or established K2 claim.
 substance_review_candidates:
   - Vitamin K2
+food_page_layout: integrated
 ---
-## Overview
 
-Ghee is clarified butter providing butyrate, vitamins A/D/E, and heat stability, making it suitable for high-heat cooking.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, ghee provides butyrate, vitamins A/D/E, is heat-stable, and low in lactose/casein, making it suitable for high-heat cooking and Ayurvedic dishes.
+export const benefitServing = {grams: 5, preparation: "ghee", observations: {
+}}
+
+<FoodOverview hasScience>
+
+Ghee is clarified butter. Removing most of the water and milk solids leaves a concentrated cooking fat with a nutty flavour.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Milk fat.** The reference panel is almost entirely fat and contains about 62 g saturated fat per 100 g.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A teaspoon, about 5 g, adds flavour and provides about 3.1 g of saturated fat on the reference panel. Use a small amount where its flavour matters.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of stable cooking fat strategy
-
 ### Preparation
 
-- Heat-stable for high-heat cooking
-- Low in lactose/casein (suitable for some sensitivities)
-- Supports butyrate intake
+Use a little to sauté spices or vegetables.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Ghee" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Ghee" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Grass-fed dairy fats differ in fatty-acid profile from conventional dairy, including CLA content. Daley et al. 2010. [A review of nutritional differences between grass-fed and grain-fed beef](/docs/papers/BRAIN-Diet-References#daley_grassfed_2010)
+
+<span id="food-source-2" />
 
 [2] Short-chain fatty acids from saturated fats and fermentation support colonic and metabolic health context. Rose et al. 2018. [Butyrate enhances mitochondrial function during oxidative stress in cell lines from boys with autism](/docs/papers/BRAIN-Diet-References#rose_butyrate_2018)

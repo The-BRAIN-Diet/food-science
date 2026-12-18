@@ -170,52 +170,89 @@ substance_relationships:
       Not oligofructose, not fructo-oligosaccharides as a separated amount, not
       galacto-oligosaccharides, and not the combined experimental preparation.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Garlic provides allicin (when crushed), sulfur compounds for glutathione synthesis, and prebiotic fiber supporting gut health and antioxidant defenses. Jovanovic-Malinovska et al. measured **fructans** at 7.51 ± 0.209 g per 100 g fresh weight, reported separately from fructooligosaccharides [5]. Sulphur-containing vegetables that provide glutathione precursors (e.g., broccoli, Brussels sprouts, garlic, onions) support NAD+ availability, glutathione synthesis, and mitochondrial health.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, garlic is part of the allium family with prebiotic benefits.
+export const benefitServing = {grams: 3, preparation: "raw garlic", observations: {
+}}
+
+<FoodOverview hasScience>
+
+Garlic gets its sharp aroma when chopping or crushing brings its sulphur compounds into contact with enzymes. It also contains fructans, a type of fermentable carbohydrate [[2]](#food-source-2) [[5]](#food-source-5).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Sulphur compounds.** Allicin forms when garlic tissue is disrupted. Preparation changes which sulphur compounds are present [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use a clove or two to season a shared dish. At culinary portions, garlic mainly contributes flavour and small amounts of fermentable carbohydrate.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse plant food strategy; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-
 ### Preparation
 
-- Crush or chop to activate allicin formation; allicin is formed when garlic is crushed
-- Allow to sit 10 minutes after crushing before cooking to maximize allicin formation
-- Cooking reduces allicin but may enhance other compounds
-- Sulphur-containing vegetables that provide glutathione precursors support antioxidant defenses
+Crush or chop the clove before adding it to the dish. Raw garlic tastes sharper than gently cooked garlic.
 
-### Essential Amino Acid Profile
+</section>
 
-Garlic contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Garlic" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Garlic" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Garlic adds allium variety alongside other vegetables, whole grains and pulses."
+  }
+]}
+/>
 
 ## References
 
-[1] Entezari & Maracy 2016. [Effect of garlic and lemon juice mixture on lipid profile and cardiovascular risk factors in moderate hyperlipidaemia](/docs/papers/BRAIN-Diet-References#entezari_garlic_lemon_hyperlipidaemia_2016). Randomized trial of a garlic-and-lemon juice mixture in moderate hyperlipidaemia; mixed-food intervention, not garlic alone.
 
-[2] Borlinghaus et al. 2014. [Allicin chemistry and biological properties review](/docs/papers/BRAIN-Diet-References#borlinghaus_allicin_chemistry_2014). Constituent-level review of allicin chemistry, not a garlic-food feeding trial.
+<span id="food-source-1" />
+
+[1] Entezari & Maracy (2016). [Effect of garlic and lemon juice mixture on lipid profile and cardiovascular risk factors in moderate hyperlipidaemia](/docs/papers/BRAIN-Diet-References#entezari_garlic_lemon_hyperlipidaemia_2016). Randomized trial of a garlic-and-lemon juice mixture in moderate hyperlipidaemia; mixed-food intervention, not garlic alone.
+
+<span id="food-source-2" />
+
+[2] Borlinghaus et al. (2014). [Allicin chemistry and biological properties review](/docs/papers/BRAIN-Diet-References#borlinghaus_allicin_chemistry_2014). Constituent-level review of allicin chemistry, not a garlic-food feeding trial.
 
 <span id="food-source-3" />
 
-[3] [Functionality of garlic sulfur compounds (Review, 2025)](/docs/papers/BRAIN-Diet-References#food_composition_7452fbc2e72c)
+[3] Review (2025). [Functionality of garlic sulphur compounds](/docs/papers/BRAIN-Diet-References#food_composition_7452fbc2e72c). Reviews constituent chemistry and biological research.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169230/nutrients)
+[4] USDA (2018). [FoodData Central 169230, raw garlic](/docs/papers/BRAIN-Diet-References#usda_garlic_raw_169230). Composition basis for the raw garlic panel.
+
+<span id="food-source-5" />
 
 [5] Jovanovic-Malinovska et al. (2014). [Oligosaccharide profile in fruits and vegetables as sources of prebiotics and functional foods](/docs/papers/BRAIN-Diet-References#jovanovic_malinovska_food_oligosaccharides_2014). Garlic fructans were 7.51 ± 0.209 g per 100 g fresh weight, reported separately from fructooligosaccharides.

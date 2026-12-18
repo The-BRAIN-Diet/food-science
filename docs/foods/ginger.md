@@ -80,41 +80,77 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Ginger provides gingerols with gut-brain axis support, anti-inflammatory effects, and prokinetic properties helpful for SIBO management.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, ginger supports gut-brain axis support and anti-inflammatory effects at 1–2 g/day fresh or powdered root, and many members of the Zingiberaceae family (which includes ginger, turmeric, and galangal) have pleiotropic effects overlapping between metabolic regulation and neurocognitive outcomes.
+export const benefitServing = {grams: 5, preparation: "fresh ginger", observations: {
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Ginger supports gut-brain axis support and anti-inflammatory effects at 1–2 g/day fresh or powdered root, and many members of the Zingiberaceae family (which includes ginger, turmeric, and galangal) have pleiotropic effects overlapping b… [2]
+Ginger is a pungent rhizome used fresh, dried or infused. Its aroma and warmth make it useful in both savoury dishes and drinks.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Gingerols and related compounds.** Ginger contains plant bioactives studied in broader research on culinary spices [[1]](#food-source-1). The cited evidence does not establish a treatment effect from cooking with ginger.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A small piece of fresh ginger, around 5 g, can season a pan of vegetables or a pot of tea.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of gut-brain axis strategy
-
 ### Preparation
 
-- Can be used fresh, powdered, or as tea
-- Prokinetic effects support SIBO management
-- Anti-inflammatory support
+Grate fresh ginger into dressings or slice it for an infusion. Fresh and powdered ginger have different strengths.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Ginger" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Ginger" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Ginger contributes rhizome variety alongside other vegetables and spices."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Culinary herbs and spices including ginger contribute bioactive polyphenols with anti-inflammatory relevance. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)
+
+<span id="food-source-2" />
 
 [2] Plant-derived bioactives influence gut microbiota composition linked to gut–brain axis pathways. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)

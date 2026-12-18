@@ -266,65 +266,101 @@ manganese_study_evidence:
   excluded: >-
     FoodStruct sweetened ready-to-drink ginseng/honey tea and its
     serving-specific 16% are not used.
+food_page_layout: integrated
 ---
-## Overview
 
-Green tea provides **catechins** (especially EGCG), **L-theanine**, and other polyphenols in a low-calorie brewed beverage. These intrinsic compounds support antioxidant defenses and are widely studied for cognitive and metabolic relevance, alongside small amounts of **manganese**, **fluoride**, and **potassium** from the leaf and brew matrix.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, green tea is best used as a **polyphenol beverage** rather than a calorie or protein source. In Green Mediterranean Diet trials, added green-tea polyphenols contributed to greater visceral adiposity reduction than a standard Mediterranean diet alone [1], and the same trial programme linked the green-Mediterranean pattern to attenuated brain atrophy with glycemic control as part of the neuroprotective signal
+export const benefitServing = {grams: 200, preparation: "brewed green tea", observations: {
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- **EGCG** and related catechins dominate the polyphenol profile; brew strength, leaf dose, and steep time strongly affect extraction.
-- Green-tea polyphenols in the Green Mediterranean Diet were associated with greater visceral adiposity reduction than standard Mediterranean diet alone [1].
-- Brain MRI follow-up in DIRECT PLUS linked the green-Mediterranean pattern to attenuated brain atrophy, with glycemic control contributing to the neuroprotective signal [2].
-- **L-theanine** is a tea-specific amino acid often discussed alongside catechins for calm, non-sedating focus.
-- Can reduce non-heme iron absorption when taken with meals; spacing from iron-rich meals or adding vitamin C may help.
+Green tea contains catechins, including EGCG, and the amino acid L-theanine. The amount extracted into a cup depends on the leaves and brewing conditions [[3]](#food-source-3) [[5]](#food-source-5).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Brew strength changes provision.** One green-tea study measured 0.371–0.560 mg manganese per 100 ml across its tested brew times. Another reported 0.175–0.667 mg per 100 ml under different conditions [[7]](#food-source-7) [[8]](#food-source-8).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A cup of around 200 ml is a useful serving example, but strength varies. If non-haem iron intake is a concern, consider drinking tea between meals. Brewed tea and concentrated catechin extracts have separate safety considerations [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Can reduce non-heme iron absorption if taken with meals; space ≥1 hour from iron-rich meals or add lemon (vitamin C) to mitigate this.
-
 ### Preparation
 
-- Steep at lower temperatures (roughly 70–80 °C) to preserve catechins and limit bitter tannin extraction.
-- Unsweetened brews fit best within polyphenol-forward dietary patterns; cup strength varies widely by leaf type and steep time.
-- Adding milk to black tea did not impair catechin bioavailability in a 12-person crossover; green-tea catechins were also rapidly absorbed. This trial did not test milk with green tea [3].
+Adjust steeping time to taste. Trials combining green tea with other dietary changes assess the pattern as a whole [[1]](#food-source-1) [[2]](#food-source-2).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Green Tea" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
-
-**Manganese varies with tea and brewing conditions.** In a 2022 study, green tea brewed with 2 g leaves per 100 ml boiling water for 6–30 minutes had brewing-time means of **0.3708–0.5602 mg/100 ml** (16.1–24.4% of the site’s adult Adequate Intake) [7]. A 1993 study reported **0.175–0.667 mg/100 ml** in green-tea infusions under varied infusion conditions (7.6–29.0%) [8]. These are separate study results, not a universal range. Their basis is 100 ml of brewed liquid; the USDA table retains its 100 g basis.
+<FoodRecipes tag="Green Tea" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Brewed green tea contributes tea catechins alongside the different polyphenols in fruit and vegetables."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] In Green Mediterranean Diet trials, added green-tea polyphenols contributed to greater visceral adiposity reduction than a standard Mediterranean diet alone. Zelicha et al. 2022. [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022)
 
+<span id="food-source-2" />
+
 [2] Brain MRI follow-up in DIRECT PLUS linked the green-Mediterranean pattern to attenuated brain atrophy, with glycemic control contributing to the neuroprotective signal. Pachter et al. 2024. [Glycemic control contributes to the neuroprotective effects of Mediterranean and green-Mediterranean diets on brain age: the DIRECT PLUS brain-magnetic resonance imaging randomized controlled trial](/docs/papers/BRAIN-Diet-References#pachter_glycemic_2024)
+
+<span id="food-source-3" />
 
 [3] Randomised crossover (n = 12): green-tea and black-tea catechins rose rapidly in blood; adding 100 ml semi-skimmed milk to 600 ml black tea did not significantly change catechin AUC versus black tea alone. Milk was not tested with green tea. van het Hof et al. 1998. [Bioavailability of catechins from tea: the effect of milk](/docs/papers/BRAIN-Diet-References#van_het_hof_catechins_milk_1998)
 
 <span id="food-source-4" />
 
-[4] [EFSA (2018), Scientific opinion on green tea catechins](/docs/papers/BRAIN-Diet-References#food_composition_d8291992bb52)
+[4] EFSA (2018). [Scientific opinion on green tea catechins](/docs/papers/BRAIN-Diet-References#food_composition_d8291992bb52). Safety assessment distinguishes infusions and concentrated extracts.
 
 <span id="food-source-5" />
 
-[5] [Li et al. (2022), L-Theanine: A Unique Functional Amino Acid in Tea](/docs/papers/BRAIN-Diet-References#food_composition_75ad4b4a0b2b)
+[5] Li et al. (2022). [L-theanine in tea](/docs/papers/BRAIN-Diet-References#food_composition_75ad4b4a0b2b). Reviews theanine occurrence and constituent research.
 
 <span id="food-source-6" />
 
-[6] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/171917/nutrients)
+[6] USDA (2018). [FoodData Central 171917, brewed green tea](/docs/papers/BRAIN-Diet-References#usda_green_tea_brewed_171917). Reference composition for the brewed tea panel.
+
+<span id="food-source-7" />
 
 [7] Klepacka (2022). [Tea Infusions as a Source of Phenolic Compounds in the Human Diet](/docs/papers/BRAIN-Diet-References#klepacka_tea_infusions_2022). Table 1 reports green-tea infusion measurements at four brewing times.
+
+<span id="food-source-8" />
 
 [8] Matsushima et al. (1993). [Contents of Aluminum and Manganese in Tea Leaves and Tea Infusions](/docs/papers/BRAIN-Diet-References#matsushima_tea_manganese_1993). The publisher abstract reports the green-tea infusion range.

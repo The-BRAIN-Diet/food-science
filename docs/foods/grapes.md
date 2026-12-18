@@ -281,37 +281,77 @@ substance_relationships:
       reproduce an experimental intestinal glucose stimulus.
     chemical_form: glucose
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Grapes provide resveratrol, a polyphenol that activates SIRT1, enhancing NAD+-dependent processes and supporting mitochondrial function. **Red and purple grape varieties** additionally supply anthocyanins built on [Malvidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/malvidin), [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin), [Delphinidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/delphinidin), [Peonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/peonidin), and [Petunidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/petunidin) backbones (green/white grapes contribute little anthocyanin).
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, polyphenols (e.g., resveratrol) activate SIRT1, enhancing NAD⁺-dependent processes, and are found in grapes, blueberries, cranberries, peanuts, and dark chocolate.
+export const benefitServing = {grams: 80, preparation: "raw grapes", observations: {
+}}
+
+<FoodOverview hasScience>
+
+Grapes provide a juicy source of fruit carbohydrate. Red and purple varieties also supply anthocyanin pigments, while resveratrol is among the grape polyphenols researchers have studied [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Whole fruit and juice.** Whole grapes retain their skins and fruit structure. The polyphenol profile varies with variety and processing [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A small handful, around 80 g, is a practical whole-fruit portion. The raw reference panel gives about 12 g of naturally occurring sugars at that weight.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Serving suggestions
 
-- Part of diverse polyphenol intake
-- Pair with other resveratrol sources
+Add whole grapes to a fruit salad or eat them with plain yoghurt.
 
-### Preparation
+</section>
 
-- Can be consumed fresh or as juice (whole fruit preferred)
-- Supports mitochondrial NAD+ pathways
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Grapes" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Grapes" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Coloured grapes bring grape-skin polyphenols alongside those found in different berries and other fruits."
+  }
+]}
+/>
 
 ## References
 
+
+<span id="food-source-1" />
+
 [1] Polyphenol-rich fruit patterns are associated with cognitive endpoints in flavonoid intervention trials. Neshatdoust et al. 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+
+<span id="food-source-2" />
 
 [2] Grape polyphenols such as resveratrol are studied for antioxidant and nutraceutical mechanisms. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
