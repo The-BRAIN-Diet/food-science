@@ -2,9 +2,7 @@
 id: fermented-hot-sauce
 title: Fermented Hot Sauce
 sidebar_label: Fermented Hot Sauce
-description: >-
-  Fermented chilli-based condiment used in small amounts to add heat, acidity,
-  and complexity.
+description: Fermented chilli condiment with product-specific salt content.
 tags:
   - Food
   - Fermented Hot Sauce
@@ -50,39 +48,65 @@ nutrition_source:
 main_image: /img/foods/fermented-hot-sauce/fermented-hot-sauce_medium.webp
 legacy_list_image: /img/foods/fermented-hot-sauce/fermented-hot-sauce_thumb.webp
 legacy_main_image: /img/foods/fermented-hot-sauce/fermented-hot-sauce_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Fermented hot sauce is made by fermenting chilli peppers (often with garlic, salt, and sometimes other vegetables) before blending into a pourable sauce.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from "@site/src/components/FoodPagePresentation";
 
-Fermentation develops acidity and flavour, but finished products vary and may be pasteurised. At the dash-sized quantities used as a condiment, fermented hot sauce should be treated as a flavouring rather than a probiotic intervention.
+<FoodOverview hasScience>
+
+Fermented chilli sauces bring heat and acidity to a meal. Ingredients and processing vary, and some sauces are pasteurised.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Start with a dash, around 5 g. Check the label for salt and follow the storage instructions after opening.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Use sparingly to add heat and acidity to meals built around BRAIN Diet staple foods (vegetables, legumes, whole grains, quality proteins).
-
-### Sourcing
-
-- After fermentation, the mixture is blended and strained to create a smooth hot sauce; some versions are left unpasteurised and stored chilled.
-
 ### Preparation
 
-- Typically produced by fermenting chopped chillies with salt (and sometimes garlic and other aromatics) at room temperature for several days to weeks.
+- Add a dash at the table. Follow a tested recipe if making fermented sauce at home.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Fermented Hot Sauce" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Fermented Hot Sauce" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+<p>The composition panel describes one ready-to-serve pepper sauce [[3]](#food-source-3). It cannot establish the salt content or microbiology of other sauces.</p>
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
-[1] Fermented foods can modulate gut–brain signalling through microbiota and metabolite pathways. Bravo et al. 2011. [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011)
+<span id="food-source-1" />
 
-[2] Fermentation-derived products contribute organic acids and microbial metabolites alongside capsaicin-rich matrices. Antony et al. 2023. [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023)
+[1] [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011). Mouse study of an isolated bacterial strain; the study did not test fermented hot sauce.
+
+<span id="food-source-2" />
+
+[2] [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023). Microbiome supplementation review; general background, not evidence for a dash of sauce.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central. [Sauce, ready-to-serve, pepper, TABASCO, FDC 174528](https://fdc.nal.usda.gov/food-details/174528/nutrients). Composition of the preparation listed.

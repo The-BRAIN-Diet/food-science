@@ -2,14 +2,13 @@
 id: fermented-vegetables
 title: Fermented Vegetables
 sidebar_label: Fermented Vegetables
-description: General category of fermented vegetable foods
+description: Vegetables fermented with varied ingredients and processing methods.
 tags:
   - Food
   - Vegan
   - Vegetarian
 list_image: /img/foods/fermented-vegetables/fermented-vegetables_thumb.webp
 nutrition_per_100g: {}
-complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/fermented-vegetables/fermented-vegetables_medium.webp
 legacy_list_image: /img/foods/fermented-vegetables/fermented-vegetables_thumb.webp
 legacy_main_image: /img/foods/fermented-vegetables/fermented-vegetables_medium.webp
@@ -22,35 +21,63 @@ composition_withdrawn:
   reason: The composition record does not identify the named food and preparation.
   queue: system/specialist-composition-review-queue.md
 substance_relationships: []
+food_page_layout: integrated
 ---
-## Overview
 
-Fermented vegetables provide live probiotics, postbiotic compounds, and enhanced nutrient bioavailability, supporting gut-brain axis communication. Fermented Foods: Sauerkraut, kimchi, kefir, miso, kombucha provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling.
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, fermentation goes further: lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels [1].
+<FoodOverview hasScience>
+
+Fermented vegetables, such as sauerkraut and kimchi, vary by ingredients, microbes and processing. The results for one recipe or product cannot describe every fermented vegetable.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try 30 g as a condiment-sized side. Check salt and follow the product’s storage instructions. The consolidated page has no active quantitative panel.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Supports gut microbiome diversity; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-
 ### Preparation
 
-- Include in diverse fermented foods rotation; fermented foods provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling
-- Enhanced nutrient bioavailability; fermentation goes further: lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels
-- Some varieties may produce GABA through specific bacterial strains; Levilactobacillus brevis strains isolated from fermented foods can produce GABA
+- Serve alongside grains or pulses. Follow a tested recipe for home fermentation.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Fermented Vegetables" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Fermented Vegetables" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Adds fermented vegetable variety. Products differ in processing and whether live microorganisms remain."
+  }
+]}
+/>
 
 ## References
 
-[1] Fermentation goes further: lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels. LeBlanc & Laiño 2011. [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011)
+<span id="food-source-1" />
+
+[1] [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011). Review of B-vitamin production by lactic acid bacteria. The finding is strain- and process-dependent.
