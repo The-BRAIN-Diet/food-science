@@ -288,7 +288,7 @@ Green tea contains catechins, including EGCG, and the amino acid L-theanine. The
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A cup of around 200 ml is a useful serving example, but strength varies. If non-haem iron intake is a concern, consider drinking tea between meals. Brewed tea and concentrated catechin extracts have separate safety considerations [[4]](#food-source-4).
+- **Portions & frequency.** A cup of around 200 ml is a useful serving example, but strength varies. Brewed tea and concentrated catechin extracts have separate safety considerations [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 

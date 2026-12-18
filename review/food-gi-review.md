@@ -2,7 +2,7 @@
 
 Nine active canonical food pages by displayed title. G and H contain all nine. I contains no active food page. The eight existing constituent patterns were screened for each food. The table lists every assigned pattern. Other memberships were omitted where the existing evidence did not establish a distinct contribution.
 
-Source baseline is production `1222c2ef` plus the 12 source-accepted D–F food pages at `734621a0` and the independently accepted A–F correction. G–I remains a review candidate. Review the exact local source commit cited at handoff. The local browser used the shared checkout, which retains pre-existing local food metadata edits.
+Source baseline is production `1222c2ef` plus the 12 source-accepted D–F food pages at `734621a0` and the independently accepted A–F correction. G–I is closed at source scope after the final editorial corrections. Review the exact local source commit cited at handoff. The local browser used the shared checkout, which retains pre-existing local food metadata edits.
 
 Started at 2026-12-18T17:06:41Z. Measured through completed source and responsive verification at 2026-12-18T17:11:56Z, 5m 15s elapsed including A–F closeout and the local rendering checks. There was no deployment wait.
 
@@ -24,7 +24,7 @@ Started at 2026-12-18T17:06:41Z. Measured through completed source and responsiv
 - All nine rendered at 1,280 px and 390 px, with guidance and the evidence section available and no horizontal page overflow. The grid appears only when there is a qualified principal contribution or pattern entry.
 - Heart and Herring have five principal contributions between them. Duplicate PM links remain in the technical views. Serving references, qualitative evidence and scientific claims retain their independent scope.
 - Sulforaphane, creatine, epicatechin and zinc regression tests passed, including the approved-demotion guard. Confirmed 995 records in the reused approved ranking artifact. No ranking changes, new admissions, operations on the manuscript or new literature searches.
-- No full build or deployment. G–I is submitted to the owner for review. Independent source acceptance and owner publication approval remain outstanding.
+- No full build or deployment. G–I closeout is complete at source scope. Publication remains pending owner approval.
 
 ## Targeted source-review corrections
 
@@ -35,3 +35,9 @@ The independent review of `0445fbc9` returned a targeted fail. This revision add
 - Public descriptions and references reflect the measured food forms. The ghee panel cites USDA anhydrous butter oil. Grass-fed butter retains the generic comparator and butter-specific study with their original boundaries. Green tea restores brew conditions and attributes the trial result to the combined dietary intervention.
 - Yoghurt, heart and herring guidance now describes the nutrients supported by the matched portion data. Heart includes mitochondrial nutrient complementarity. These editorial additions introduce no food–PM admissions.
 - Scoped Health Benefits validation, three regression tests, canonical checks, citation integrity and MDX compilation passed. The approved ranking artifact still contains 995 connections. No full build or push.
+
+## Final source closeout
+
+[Independent review](https://chatgpt.com/c/6b112aa3-a6b8-83ed-ba8a-4c5156619335) of `16a4ee2a` confirmed 65 G–I dispositions, five principal contributions and both creatine ranking restrictions. It identified two final editorial corrections and recommended acceptance once fixed, without another comprehensive review. The Green Tea meal-spacing sentence was removed because it lacked an applicable page citation. The catechin-extract qualification remains. The Grass-Fed Butter overview now describes the vitamin K1 and MK-4 differences in the cited comparison.
+
+The five G–I principal rows are recorded in the accepted-principal baseline. No push, full build or J–L work.

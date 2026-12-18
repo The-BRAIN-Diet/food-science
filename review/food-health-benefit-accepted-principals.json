@@ -160,7 +160,23 @@
     "flax-seeds": [
       "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"
     ],
-    "fortified-plant-milks": []
+    "fortified-plant-milks": [],
+    "garlic": [],
+    "ghee": [],
+    "ginger": [],
+    "grapes": [],
+    "grass-fed-butter": [],
+    "greek-yogurt": [],
+    "green-tea": [],
+    "heart": [
+      "BRS4-FM1-PM1::PM1-DIT-1",
+      "study:heart-creatine-provision"
+    ],
+    "herring": [
+      "BRS1-FM3-PM7::PM7-DIT-1",
+      "BRS3-FM3-PM8::PM8-DIT-1",
+      "study:herring-creatine-provision"
+    ]
   },
   "approvedDemotions": {}
 }
