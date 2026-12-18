@@ -219,7 +219,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Amaranth is a gluten-free grain with comparatively lysine-rich protein. The uncooked grain provides magnesium and iron. Preparation matters because it can change protein digestibility and mineral accessibility. [[1]](#food-source-1) [[3]](#food-source-3)
 

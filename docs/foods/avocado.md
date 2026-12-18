@@ -184,7 +184,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [[1]](#food-source-1).
 

@@ -91,7 +91,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [[1]](#food-source-1) [[3]](#food-source-3).
 

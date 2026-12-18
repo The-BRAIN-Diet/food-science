@@ -199,7 +199,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, a complete protein, **niacin**, **selenium**, and useful **calcium**, together with a high **sodium** load from curing [[1]](#food-source-1).
 

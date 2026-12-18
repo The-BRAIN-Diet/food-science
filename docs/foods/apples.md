@@ -200,7 +200,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure. Whole fruit is more filling and produces a smaller post-meal insulin response than apple juice [[1]](#food-source-1).
 

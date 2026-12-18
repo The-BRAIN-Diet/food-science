@@ -82,7 +82,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview>
+<FoodOverview hasScience>
 
 Avocado oil is a monounsaturated-fat culinary oil whose main fatty acid is **oleic acid** [[1]](#food-source-1). Composition varies with cultivar and processing, so it should not be treated as one fixed oil.
 
