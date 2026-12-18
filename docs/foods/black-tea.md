@@ -95,32 +95,68 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/173227/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Black tea is a low-energy drink whose distinctive polyphenols include **theaflavins** formed during oxidation, alongside remaining **catechins** [1]. Unsweetened cups add flavour without much energy.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is a flavonoid beverage.
+<FoodOverview hasScience>
+
+Black tea develops much of its colour and flavour as the leaves oxidise, producing theaflavins while leaving some catechins. How the tea is brewed affects what reaches the cup [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Tea processing.** Oxidation distinguishes black tea from less oxidised teas and changes the polyphenols available in the brew [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
 - Brew strength and time affect the resulting drink.
-- Adding 100 ml semi-skimmed milk to 600 ml black tea did not significantly change blood catechin levels versus black tea alone in a small crossover study [2].
+- Adding 100 ml semi-skimmed milk to 600 ml black tea did not significantly change blood catechin levels versus black tea alone in a small crossover study [[2]](#food-source-2).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Black Tea" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-4"]}
+  patternContributions={[
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Brewed black tea adds theaflavins and remaining catechins alongside the different polyphenols in fruit and other plant foods."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Li et al. (2013). [Black tea: chemical analysis and stability](/docs/papers/BRAIN-Diet-References#li_black_tea_2013). Black-tea-specific review describing the major theaflavins, their formation from catechins and the stability of these compounds.
+
+<span id="food-source-2" />
 
 [2] van het Hof et al. (1998). [Bioavailability of catechins from tea: the effect of milk](/docs/papers/BRAIN-Diet-References#van_het_hof_catechins_milk_1998). Randomised crossover in 12 adults: adding 100 ml semi-skimmed milk to 600 ml black tea did not significantly change blood catechin exposure versus black tea alone.

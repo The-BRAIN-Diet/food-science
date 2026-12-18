@@ -38,12 +38,28 @@ nutrition_supplementary_sources:
     source_group: >-
       Black goji (Lycium ruthenicum) is characterised by dense anthocyanin
       pigmentation.
+food_page_layout: integrated
 ---
-## Overview
 
-Black goji (*Lycium ruthenicum*) is a small berry characterised by dense **anthocyanins**. Analyses of fruit from multiple Chinese regions found a shared anthocyanin pattern but substantial variation in individual and total concentrations [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is one berry among others. It does not replace everyday fruit.
+<FoodOverview>
+
+Black goji (*Lycium ruthenicum*) is a small dark berry with anthocyanin pigments. Studies of fruit from different regions found a shared pigment profile, with substantial variation in the amounts measured [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Anthocyanin variation.** The amount and mix vary with origin, so a dried serving or infusion cannot be assigned a value from the fresh-fruit studies [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -55,16 +71,31 @@ Within a BRAIN-aligned pattern it is one berry among others. It does not replace
 
 - Typically dried or infused; serving sizes stay small.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Black Goji" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+    {
+      "pattern": "polyphenol-rich-foods",
+      "explanation": "Black goji adds a distinctive mix of anthocyanins alongside the different polyphenols in other berries.",
+      "qualification": "The amount varies by growing region and preparation."
+    }
+  ]} />
+
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
+<span id="food-source-1" />
 
 [1] Wang et al. (2018). [Comparison and multivariate statistical analysis of anthocyanin composition in Lycium ruthenicum Murray from different regions to trace geographical origins: The case of China](/docs/papers/BRAIN-Diet-References#wang_lycium_anthocyanins_2018). HPLC analysis of 45 *L. ruthenicum* samples found a consistent anthocyanin pattern with region-dependent concentrations.

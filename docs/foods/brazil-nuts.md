@@ -90,18 +90,35 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
+safety_priority: true
 ---
-## Overview
 
-Brazil nuts are the seeds of *Bertholletia excelsa*. USDA SR Legacy records **1917 µg selenium per 100 g** for dried, unblanched nuts, and **543 µg in the 1 oz (28.35 g) portion** of that same record [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-That ounce is a large selenium amount. The selenium guidance is to avoid frequent high-dose intake, because selenium has a narrower safety margin than many other minerals.
+<FoodOverview hasScience>
 
-## Other Nutritional Highlights
+Brazil nuts are seeds of *Bertholletia excelsa* and a concentrated source of selenium. The amount can vary considerably, making serving size and frequency particularly important [[1]](#food-source-1) [[2]](#food-source-2).
 
-- Selenium 1917 µg per 100 g, and 543 µg per 1 oz (28.35 g), on the dried unblanched USDA record [1].
-- The same record also reports magnesium 376 mg, phosphorus 725 mg and copper 1.743 mg per 100 g [1].
-- A usual portion is a small number of nuts. The per-100 g figure is not a serving.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Selenium concentration.** The USDA dried, unblanched sample provides the table value. Individual nuts and batches vary [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Keep Brazil nuts occasional and portions small. Selenium varies substantially, and regular consumption can bring total intake above EFSA’s adult upper level of 255 µg/day [[1]](#food-source-1) [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -110,16 +127,39 @@ That ounce is a large selenium amount. The selenium guidance is to avoid frequen
 - Use dried nuts in small portions.
 - This page records the dried, unblanched USDA food. It is not a butter, flour or extract.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Brazil Nuts" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-1"]}
+  patternContributions={[
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Brazil nuts add selenium alongside foods supplying vitamin C and vitamin E.",
+      "qualification": "Selenium concentrations vary. See the guidance above for portion and frequency considerations."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
-[1] USDA Agricultural Research Service (2019). [Nuts, brazilnuts, dried, unblanched](https://fdc.nal.usda.gov/food-details/170569/nutrients). FoodData Central SR Legacy record, FDC 170569. Selenium is 1917 µg per 100 g, and 543 µg in the 1 oz (28.35 g) portion.
+[1] USDA Agricultural Research Service (2019). [Nuts, brazilnuts, dried, unblanched](/docs/papers/BRAIN-Diet-References#usda_brazil_nuts_170569). FoodData Central SR Legacy record, FDC 170569. Selenium is 1917 µg per 100 g, and 543 µg in the 1 oz (28.35 g) portion.
+
+<span id="food-source-2" />
+
+[2] EFSA (2023). [Tolerable upper intake level for selenium](/docs/papers/BRAIN-Diet-References#efsa_selenium_ul_2023). Sets the adult upper level for habitual total selenium intake.

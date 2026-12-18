@@ -113,33 +113,60 @@ substance_relationships:
     source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
     requires_supplementary_key: "pc_choline_moiety_usda_02030"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Black pepper is a culinary spice characterised by **piperine**. It is used in small amounts as a flavouring, not as a bulk food.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it remains a flavouring. Piperine–curcumin pharmacokinetic evidence used isolated compounds at specified doses and should not be read as proof that ordinary seasoning produces the same effect [1].
+<FoodOverview hasScience>
+
+Black pepper is a seasoning whose pungency comes in part from piperine. Ordinary culinary amounts differ from the defined doses of isolated piperine used in human research [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Piperine.** The amount used in the isolated-constituent study cannot be inferred from a pinch of pepper [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Black pepper and turmeric are often used together, but the cited piperine study tested a defined constituent dose rather than an ordinary culinary pairing [1].
+- Black pepper and turmeric are often used together, but the cited piperine study tested a defined constituent dose rather than an ordinary culinary pairing [[1]](#food-source-1).
 
 ### Preparation
 
 - Use in culinary amounts; grind peppercorns shortly before serving.
 
+</section>
+
 ## Recipes
 
 <FoodRecipes tag="Black Pepper" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Shoba et al. (1998). [Influence of Piperine on the Pharmacokinetics of Curcumin in Animals and Human Volunteers](/docs/papers/BRAIN-Diet-References#shoba_influence_1998). Constituent-dose pharmacokinetic evidence for piperine with curcumin; not a trial of culinary black pepper and turmeric.

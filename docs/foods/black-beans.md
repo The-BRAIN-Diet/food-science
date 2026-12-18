@@ -234,26 +234,26 @@ substance_relationships:
     source_url: "https://doi.org/10.1016/j.nfs.2016.02.002"
     material_limitations: "Dry-weight assay. Do not convert it to cooked fresh weight. Room-temperature holding in the study is not a food-handling instruction."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Black beans provide plant protein and fibre. Soaking and cooking change phytate content [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-## Food Context
+<FoodOverview hasScience>
 
-### Synergies
+Black beans combine plant protein with fibre and other carbohydrates. Soaking and cooking change their phytate and resistant-starch content, so preparation matters when interpreting the composition [[1]](#food-source-1) [[4]](#food-source-4).
 
-- Pair with grains for complete amino acid profile; grain–legume complementarity improves essential amino-acid coverage.
-- Pair with vitamin C-rich foods to enhance non-heme iron absorption [3].
+</FoodOverview>
 
-### Preparation
+<FoodPageLeadSections>
 
-- In the cited controlled processing study, endogenous phytase performed best near 60°C and pH 6.0; this is not equivalent to a validated household lemon-or-vinegar recipe [1].
-- Cook beans thoroughly after soaking.
+<FoodKeyNutritionalHighlights>
 
-### Essential Amino Acid Profile
+- **Resistant starch.** Cooked and raw beans differ, and the published resistant-starch results are on a dry-weight basis [[4]](#food-source-4).
 
-Black Beans provide a strong plant protein source but are not a complete protein.
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Black beans provide lysine-rich plant protein.
 
 Notable amino acids:
 
@@ -261,28 +261,78 @@ Notable amino acids:
 
 Limiting amino acids:
 
-- Methionine and cysteine (DIAAS ~65–70)
+- Methionine and cysteine are relatively less abundant in bean protein.
 
 Protein pairing strategy:
 
 Black Beans are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
 
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+- Pair with grains to broaden indispensable amino-acid provision across the diet [[2]](#food-source-2).
+- Pair with vitamin C-rich foods to enhance non-haem iron absorption [[3]](#food-source-3).
+
+### Preparation
+
+- In the cited controlled processing study, endogenous phytase performed best near 60°C and pH 6.0; this is not equivalent to a validated household lemon-or-vinegar recipe [[1]](#food-source-1).
+- Cook beans thoroughly after soaking.
+
+</section>
+
+<FoodBenefitSummarySlot />
+
 ## Recipes
 
 <FoodRecipes tag="Black Beans" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS5-FM2-PM5::PM5-DIT-1"]}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Cooked black beans add pulse fibre and resistant starch alongside the different fibres in grains and vegetables."
+    },
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Black beans supply lysine-rich plant protein that complements cereal proteins."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Soaking and cooking can reduce myo-inositol phosphates that limit mineral absorption in black beans; this paper measured phytate reduction in black beans (Phaseolus vulgaris). Greiner & Konietzny 1999. [Improving enzymatic reduction of myo-inositol phosphates with inhibitory effects on mineral absorption in black beans](/docs/papers/BRAIN-Diet-References#greiner_improving_1999)
 
+<span id="food-source-2" />
+
 [2] Mariotti & Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Dietary-pattern evidence for complementary plant-protein sources; not evidence for black-bean polyphenol content or a black-bean feeding trial.
+
+<span id="food-source-3" />
 
 [3] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human mixed-meal iron-absorption series: phytate inhibits non-haem iron absorption; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a trial of this food.
 
-[4] <span id="food-source-4" />Fabbri, Schacht and Crosby (2016). [Evaluation of resistant starch content of cooked black beans, pinto beans, and chickpeas](https://doi.org/10.1016/j.nfs.2016.02.002). Cooked black beans contained about 3–5 g resistant starch per 100 g dry weight. Raw beans in the same assay were about 31 g per 100 g dry weight.
+<span id="food-source-4" />
+
+[4] Fabbri, Schacht and Crosby (2016). [Evaluation of resistant starch content of cooked black beans, pinto beans, and chickpeas](/docs/papers/BRAIN-Diet-References#fabbri_resistant_starch_2016). Cooked black beans contained about 3–5 g resistant starch per 100 g dry weight. Raw beans in the same assay were about 31 g per 100 g dry weight.

@@ -109,12 +109,28 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170383/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Brussels sprouts are a cruciferous vegetable providing **folate**, **vitamin C** and fibre at modest energy. Like other crucifers, their glucosinolates can form isothiocyanates through myrosinase-dependent reactions; the cited source is general crucifer mechanism evidence, not a Brussels-sprout composition study [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern they add crucifer diversity.
+<FoodOverview hasScience>
+
+Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, the compounds that give cruciferous vegetables part of their distinctive flavour. The cited conversion research concerns crucifers more broadly [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Crucifer chemistry.** Myrosinase can convert glucosinolates into isothiocyanates. The amount produced depends on the food and preparation [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -126,16 +142,42 @@ Within a BRAIN-aligned pattern they add crucifer diversity.
 
 - Cook to the texture you prefer; a Brussels-sprout-specific preparation comparison is not established here.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Brussels Sprouts" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM6::PM6-DIT-1"]}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Brussels sprouts add another cruciferous vegetable alongside leafy greens, roots and pulses."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Brussels sprouts contribute vitamin C alongside nuts and seeds that supply vitamin E."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Brussels sprouts add food folate alongside other sources of one-carbon nutrients."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Houghton et al. (2016). [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016). Mechanistic context for glucosinolate-derived isothiocyanates in crucifers; not direct Brussels-sprout evidence.

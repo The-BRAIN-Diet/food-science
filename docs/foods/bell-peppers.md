@@ -122,34 +122,88 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Bell peppers provide **vitamin C**, carotenoids and low energy density. Colour (red, yellow, orange) tracks the carotenoid mix. A little dietary fat with the meal can improve carotenoid absorption in mixed salads [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern they are a vitamin C–rich vegetable for mixed meals, contributing carotenoid diversity and supporting non-heme iron absorption.
+<FoodOverview hasScience>
+
+Red bell peppers provide vitamin C and carotenoids, while yellow and orange varieties have different pigment profiles. Their crisp texture makes raw peppers useful in mixed meals with pulses or other vegetables.
+
+</FoodOverview>
+
+export const benefitServing = {grams: 75, preparation: 'raw red bell pepper', observations: {
+  'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Colour and composition.** This table describes raw red peppers. Other colours have different carotenoid profiles.
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 75 g portion of raw red pepper provides vitamin C.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
 - Pair with iron-rich plant meals to enhance absorption
-- Include a little dietary fat with carotenoid-rich peppers; this is mixed-salad evidence, not a bell-pepper-specific trial [1].
+- Include a little dietary fat with carotenoid-rich peppers; this is mixed-salad evidence, not a bell-pepper-specific trial [[1]](#food-source-1).
 
 ### Preparation
 
 - Can be consumed raw or cooked.
 
+</section>
+
+<FoodBenefitSummarySlot />
+
 ## Recipes
 
 <FoodRecipes tag="Bell Peppers" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Bell peppers add colourful vegetables with different carotenoid profiles."
+    },
+    {
+      "pattern": "antioxidant-network-support",
+      "explanation": "Red bell peppers provide vitamin C alongside foods that supply vitamin E and other antioxidant-network nutrients."
+    }
+  ]}
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps maintain the body\u2019s antioxidant defences."
+  }}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Mixed-salad meal evidence for dietary fat increasing carotenoid bioavailability; not a bell-pepper-specific trial.

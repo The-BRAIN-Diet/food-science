@@ -280,12 +280,38 @@ substance_relationships:
 substance_card_captions:
   Betaine: Occurs directly in raw beets; 129 mg per 100 g in the erratum-corrected Zeisel assay.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Beetroot is a root vegetable characterised by naturally occurring **nitrate** and red-violet **betalain** pigments, with useful **folate** [1]. Nitrate and pigment levels vary with cultivar, growing conditions and preparation [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is included as an ordinary vegetable for this combination of pigments, nitrate and folate, not as a nitrate supplement.
+<FoodOverview hasScience>
+
+Beetroot gets its red-violet colour from betalain pigments. It also provides folate and naturally occurring nitrate, both of which vary with the food and preparation. Whole beetroot adds these compounds as part of a vegetable rather than a concentrated juice or supplement [[1]](#food-source-1).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 80, preparation: 'raw beetroot', observations: {
+  'Vitamin B9 (folate)': {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg DFE'},
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Food form.** Cultivar, growing conditions and processing affect nitrate and pigments. The composition of whole beetroot differs from that of concentrated products [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 80 g raw portion provides folate. Cooked beetroot and concentrated products have separate composition bases.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -293,30 +319,58 @@ Use beetroot as a whole vegetable rather than treating it as equivalent to a con
 
 ### Preparation
 
-- Preparation can change nitrate and pigment content; published values vary substantially among cultivars and products [1].
+- Preparation can change nitrate and pigment content; published values vary substantially among cultivars and products [[1]](#food-source-1).
 - Roasting is useful for flavour; it does not turn beetroot into a nitrate extract.
+
+</section>
+
+<FoodBenefitSummarySlot />
 
 ## Recipes
 
 <FoodRecipes tag="Beetroot" />
 
-<NutritionTable details={frontMatter} />
-
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM2::PM2-DIT-1"]}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Beetroot adds root-vegetable variety, with betalain pigments and naturally occurring nitrate."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Beetroot provides folate and betaine alongside foods that supply other one-carbon nutrients."
+    }
+  ]}
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine."
+  }}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Milton-Laskibar et al. (2021). [Current Knowledge on Beetroot Bioactive Compounds: Role of Nitrate and Betalains in Health and Disease](/docs/papers/BRAIN-Diet-References#milton_laskibar_beetroot_2021). Beetroot-specific review describing nitrate and betalains as major bioactive constituents and documenting substantial variation with variety and processing.
 
 <span id="food-source-2" />
 
-[2] [Current Knowledge on Beetroot Bioactive Compounds: Role of Nitrate and Betalains in Health and Disease (2021)](/docs/papers/BRAIN-Diet-References#food_composition_e9d2786d6670)
+[2] Milton-Laskibar et al. (2021). [Current knowledge on beetroot bioactive compounds](/docs/papers/BRAIN-Diet-References#food_composition_e9d2786d6670). Reports composition and variation in the food material.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169145/nutrients)
+[3] USDA (2018). [FoodData Central SR Legacy 169145](/docs/papers/BRAIN-Diet-References#usda_beets_raw_169145). Composition for raw beets.
 
 <span id="food-source-4" />
 

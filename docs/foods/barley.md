@@ -107,12 +107,34 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/170283/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Barley is a whole grain valued for **beta-glucan** soluble fibre. It is among the richer common grain sources of cereal beta-glucan. Beta-glucan is an intrinsic barley component (also present in oats), distinct from downstream fermentation products such as SCFAs.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, barley contributes plant protein within a varied diet. Combining grains and legumes is a practical dietary-pattern strategy for broadening essential amino-acid intake [1].
+<FoodOverview hasScience>
+
+Hulled barley is a whole grain with soluble beta-glucan fibre. It adds a chewy texture to soups and grain dishes, alongside plant protein that complements the amino acids in pulses.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Beta-glucan.** This soluble fibre occurs in barley itself. Gut microbes can ferment some of it after it is eaten.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Barley contributes plant protein, but its amino-acid profile and digestibility should not be inferred from a generic grain citation. Across a varied plant-based diet, combining grains with legumes can broaden essential amino-acid intake [[1]](#food-source-1).
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -120,20 +142,38 @@ Within the BRAIN Diet framework, barley contributes plant protein within a varie
 
 - Include among other whole grains rather than relying on barley alone.
 
-### Essential Amino Acid Profile
+</section>
 
-Barley contributes plant protein, but its amino-acid profile and digestibility should not be inferred from a generic grain citation. Across a varied plant-based diet, combining grains with legumes can broaden essential amino-acid intake [1].
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Barley" />
-
-<NutritionTable details={frontMatter} />
+<span id="recipes" />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  patternContributions={[
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Hulled barley adds cereal beta-glucan to meals alongside the different fibres in pulses and vegetables."
+    },
+    {
+      "pattern": "protein-diversity",
+      "explanation": "Barley protein complements the amino-acid profile of legumes across a varied diet."
+    }
+  ]}
+/>
 
 ## References
+<span id="food-source-1" />
 
 [1] Mariotti & Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Dietary-pattern evidence for obtaining adequate amino acids from varied plant-protein sources; not a barley composition study.
