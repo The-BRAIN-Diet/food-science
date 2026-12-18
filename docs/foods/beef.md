@@ -645,7 +645,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Beef" withHeading />
 
 ## Substances
 

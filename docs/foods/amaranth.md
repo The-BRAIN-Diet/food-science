@@ -271,6 +271,10 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 ## Food Context
 
+### Synergies
+
+- Pair amaranth with legumes and other grains for dietary variety [[1]](#food-source-1).
+
 ### Preparation
 
 - Rinse before cooking to reduce the small saponin amounts reported in amaranth grain [[2]](#food-source-2).
@@ -282,7 +286,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Amaranth" withHeading />
 
 ## Substances
 

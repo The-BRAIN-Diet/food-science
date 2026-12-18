@@ -239,7 +239,7 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Apples" withHeading />
 
 ## Substances
 

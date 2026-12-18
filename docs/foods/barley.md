@@ -156,7 +156,7 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Barley" withHeading />
 
 ## Substances
 

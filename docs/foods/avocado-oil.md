@@ -122,7 +122,7 @@ Within the BRAIN Diet, it can help absorb carotenoids from salads and salsa [[2]
 
 </section>
 
-<span id="recipes" />
+<FoodRecipes tag="Avocado Oil" withHeading />
 
 ## Substances
 

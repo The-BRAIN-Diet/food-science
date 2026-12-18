@@ -134,7 +134,7 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Algal Oil" withHeading />
 
 ## Substances
 

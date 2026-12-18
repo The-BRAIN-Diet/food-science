@@ -189,6 +189,8 @@ Within the BRAIN Diet, aubergine adds fibre and polyphenol variety. Cultivar and
 
 ## Food Context
 
+<span id="synergies" />
+
 ### Serving suggestions
 
 - Roasting or grilling with a modest amount of olive oil is ordinary culinary practice for flavour and texture. Nasunin is an anthocyanin, not a fat-soluble carotenoid, and dietary fat is not cited here as improving nasunin extraction or absorption.

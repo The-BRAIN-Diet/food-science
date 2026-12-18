@@ -83,7 +83,7 @@ Black goji (*Lycium ruthenicum*) is a small dark berry with anthocyanin pigments
     }
   ]} />
 
-<span id="recipes" />
+<FoodRecipes tag="Black Goji" withHeading />
 
 ## Substances
 

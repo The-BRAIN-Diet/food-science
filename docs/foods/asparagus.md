@@ -224,7 +224,7 @@ export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagu
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Asparagus" withHeading />
 
 ## Substances
 

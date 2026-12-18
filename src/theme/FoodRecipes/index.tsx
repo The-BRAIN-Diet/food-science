@@ -1,6 +1,7 @@
 import React from "react"
 import { usePluginData } from "@docusaurus/useGlobalData"
 import Link from "@docusaurus/Link"
+import Heading from "@theme/Heading"
 import styles from "../TagList/styles.module.css"
 
 /**
@@ -33,6 +34,7 @@ type TagToDocMap = Record<string, Document[]>
  */
 interface FoodRecipesProps {
   tag: string
+  withHeading?: boolean
 }
 
 function DocItemImage({ doc }: { doc: Document }) {
@@ -59,7 +61,7 @@ function DocItemImage({ doc }: { doc: Document }) {
  * Finds recipes that are tagged with the given food tag.
  * Displays recipes in a collapsible section.
  */
-export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactElement {
+export default function FoodRecipes({ tag, withHeading = false }: FoodRecipesProps): React.ReactElement {
   const allTags = usePluginData("category-listing") as TagToDocMap
 
   if (!tag) {
@@ -101,6 +103,7 @@ export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactEleme
   })
 
   if (foodRecipes.length === 0) {
+    if (withHeading) return <span id="recipes" />
     return (
       <div className="bok-tag-list">
         <em>no recipes found</em>
@@ -108,7 +111,8 @@ export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactEleme
     )
   }
 
-  return (
+  return (<>
+    {withHeading && <Heading as="h2" id="recipes">Recipes</Heading>}
     <div className="bok-tag-list" data-food-recipes="">
       <details open>
         <summary
@@ -140,7 +144,7 @@ export default function FoodRecipes({ tag }: FoodRecipesProps): React.ReactEleme
         </div>
       </details>
     </div>
-  )
+  </>)
 }
 
 

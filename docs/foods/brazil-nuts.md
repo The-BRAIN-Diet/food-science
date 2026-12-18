@@ -135,7 +135,7 @@ export const benefitServing = {grams: 5, preparation: 'Brazil nut, illustrative 
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Brazil Nuts" withHeading />
 
 ## Substances
 

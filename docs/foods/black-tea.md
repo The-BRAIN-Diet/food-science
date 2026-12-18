@@ -135,7 +135,7 @@ Black tea develops much of its colour and flavour as the leaves oxidise, produci
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Black Tea" withHeading />
 
 ## Substances
 

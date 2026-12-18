@@ -386,7 +386,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Almonds" withHeading />
 
 ## Substances
 

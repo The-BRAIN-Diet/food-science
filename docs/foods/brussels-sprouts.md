@@ -152,7 +152,7 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 
 <FoodBenefitSummarySlot />
 
-<span id="recipes" />
+<FoodRecipes tag="Brussels Sprouts" withHeading />
 
 ## Substances
 
