@@ -484,6 +484,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 100, preparation: "chicken meat and skin, weighed raw before cooking", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 }}
@@ -585,9 +586,11 @@ Food-composition values are representative, not fixed. Variety, preparation and 
     "explanation": "Chicken adds poultry protein alongside fish, eggs and pulses."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+
   "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides."
 }}

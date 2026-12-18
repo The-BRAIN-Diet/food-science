@@ -170,6 +170,8 @@ export const benefitServing = {grams: 28, preparation: "plain cashews", observat
   "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
   "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+
 }}
 
 <FoodOverview hasScience>
@@ -238,12 +240,13 @@ Cashews contribute plant protein alongside other protein foods.
     "explanation": "Cashew magnesium and copper complement the nutrients in other foods."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM1-PM4::PM4-DIT-4", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM1-PM4::PM4-DIT-4", "BRS3-FM2-PM4::PM4-DIT-4", "BRS1-FM1-PM3::PM3-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
   "BRS1-FM1-PM4::PM4-DIT-4": "Copper supports an enzyme involved in making noradrenaline.",
-  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy.",
+  "BRS1-FM1-PM3::PM3-DIT-1": "Iron helps enzymes make neurotransmitters, the chemical messengers used by nerve cells.",
 }}
 />
 

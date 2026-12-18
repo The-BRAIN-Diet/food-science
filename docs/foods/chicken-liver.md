@@ -278,10 +278,10 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Try {safetyServing.grams} g {safetyServing.preparation} as a small, occasional meal component. One liver is about this size in the USDA record. Pan-fry it thoroughly and serve it with mushrooms and wholegrain toast for a meal that includes folate, vitamin B12 and iron [[1]](#food-source-1).
-- **Vitamin A, copper and frequency.** That amount provides about {Math.round(safetyServing.observations.Retinol.value * safetyServing.grams / 100).toLocaleString('en-GB')} µg of retinol and {(safetyServing.observations.Copper.value * safetyServing.grams / 100).toFixed(2)} mg of copper before cooking. The 3,000 µg adult upper level for preformed vitamin A concerns habitual intake from all sources. The NHS advises eating liver at most once a week and avoiding vitamin A supplements if you eat liver weekly [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-- **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[3]](#food-source-3).
-- **Purines.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats. Higher short-term purine intake was associated with more flares in people with gout. [[7]](#food-source-7) [[10]](#food-source-10)
-- **Cooking.** Cook chicken liver through to 74 °C (165 °F) using a food thermometer. [USDA poultry cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
+- **Vitamin A, copper and frequency.** That amount provides about {Math.round(safetyServing.observations.Retinol.value * safetyServing.grams / 100).toLocaleString('en-GB')} µg of retinol and {(safetyServing.observations.Copper.value * safetyServing.grams / 100).toFixed(2)} mg of copper before cooking. The 3,000 µg adult upper level for preformed vitamin A concerns habitual intake from all sources. The UK NHS advises eating liver at most once a week and avoiding vitamin A supplements if you eat liver weekly [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+- **Pregnancy.** UK NHS guidance advises avoiding liver and liver products during pregnancy or when planning pregnancy [[3]](#food-source-3).
+- **Purines.** Liver is rich in purines. If you have gout, UK NHS guidance advises limiting or avoiding organ meats. Higher short-term purine intake was associated with more flares in people with gout. [[7]](#food-source-7) [[10]](#food-source-10)
+- **Cooking.** US USDA guidance advises cooking chicken liver through to 74 °C (165 °F). Use a food thermometer. [USDA poultry cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
 </NutritionalGuidanceAndSafety>
 
@@ -326,6 +326,7 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
   },
   {
     "pattern": "protein-diversity",
+    "complementaryWhenCovered": true,
     "explanation": "An occasional small portion adds an organ-meat option alongside other proteins."
   }
 ]}

@@ -294,7 +294,16 @@ Animal cheese provides a **complete** essential amino acid profile with high dig
 
 </FoodNutrition>
 
+export const benefitServing = {grams: 30, preparation: "Cheddar cheese", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
+}}
+
 <BiologicalContributions
+  summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+  }}
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
+  serving={benefitServing}
   foodId={frontMatter.id}
   patternContributions={[
   {
@@ -308,7 +317,7 @@ Animal cheese provides a **complete** essential amino acid profile with high dig
 
 <span id="food-source-1" />
 
-[1] USDA FoodData Central (2018). [Cheese, cheddar (Includes foods for USDA's Food Distribution Program), FDC 173414](/docs/papers/BRAIN-Diet-References#batchc_fdc_173414).
+[1] USDA (2018). [Cheese, cheddar (Includes foods for USDA's Food Distribution Program), FDC 173414](/docs/papers/BRAIN-Diet-References#batchc_fdc_173414). Composition of the specified food and preparation.
 
 <span id="food-source-2" />
 

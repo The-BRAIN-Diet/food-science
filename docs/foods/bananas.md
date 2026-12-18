@@ -282,7 +282,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-3']}
+  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-3', "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM"]}
   patternContributions={[
     {
       "pattern": "plant-diversity",
@@ -292,7 +292,8 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
   serving={benefitServing}
   summaryBenefits={{
     "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
-  }}
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+}}
 >
 
 ### Polyphenol oxidase (PPO) and smoothie pairing

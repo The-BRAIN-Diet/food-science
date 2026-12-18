@@ -196,7 +196,7 @@ Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matche
 
 <span id="food-source-1" />
 
-[1] USDA FoodData Central (2018). [Cucumber, with peel, raw, FDC 168409](/docs/papers/BRAIN-Diet-References#batchc_fdc_168409).
+[1] USDA (2018). [Cucumber, with peel, raw, FDC 168409](/docs/papers/BRAIN-Diet-References#batchc_fdc_168409). Composition of the specified food and preparation.
 
 <span id="food-source-2" />
 

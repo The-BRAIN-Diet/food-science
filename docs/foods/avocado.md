@@ -242,7 +242,18 @@ Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed d
 
 </FoodNutrition>
 
+export const benefitServing = {grams: 75, preparation: "raw avocado flesh", observations: {
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
+  "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: "mg"},
+}}
+
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+  "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect the fats in cell membranes from oxidation.",
+  }}
+  principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1"]}
+  serving={benefitServing}
   patternContributions={[
     {
       "pattern": "plant-diversity",

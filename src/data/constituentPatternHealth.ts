@@ -4,6 +4,7 @@ export type PatternContribution = {
   pattern: string;
   explanation: string;
   qualification?: string;
+  complementaryWhenCovered?: boolean;
   alternativeDhaProvision?: boolean;
 };
 

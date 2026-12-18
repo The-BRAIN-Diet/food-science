@@ -80,4 +80,4 @@ Fermented vegetables, such as sauerkraut and kimchi, vary by ingredients, microb
 
 <span id="food-source-1" />
 
-[1] [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011). Review of B-vitamin production by lactic acid bacteria. The finding is strain- and process-dependent.
+[1] LeBlanc et al. (2011). [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011). Review of B-vitamin production by lactic acid bacteria. The finding is strain- and process-dependent.

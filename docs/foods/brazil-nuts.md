@@ -116,7 +116,7 @@ export const benefitServing = {grams: 5, preparation: 'Brazil nut, illustrative 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 5 g portion (about one nut) gives about 96 µg of selenium on the reference composition basis. Keep portions small and occasional. Selenium varies substantially, and regular consumption can bring total intake above EFSA’s adult upper level of 255 µg/day [[1]](#food-source-1) [[2]](#food-source-2).
+- **Portions & frequency.** One Brazil nut (about 5 g) provides an estimated 96 µg of selenium. This is 137% of EFSA’s adult adequate intake (70 µg/day) and 38% of its adult tolerable upper intake level (255 µg/day) [[1]](#food-source-1) [[2]](#food-source-2). A single nut eaten occasionally can make a substantial contribution. Selenium content varies widely, so account for other foods and supplements and avoid handful-sized portions.
 
 </NutritionalGuidanceAndSafety>
 

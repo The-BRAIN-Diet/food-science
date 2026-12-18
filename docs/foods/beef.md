@@ -597,6 +597,7 @@ A serving of beef combines protein with vitamin B12, iron and zinc. Beef also co
 </FoodOverview>
 
 export const benefitServing = {grams: 100, preparation: 'ground beef, weighed raw before cooking', observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Zinc': {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
   'Selenium': {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
@@ -661,6 +662,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
   foodId={frontMatter.id}
   studyTopics={{'beef-creatine-energy-buffering': 'Creatine'}}
   studySummaries={{'beef-creatine-energy-buffering': 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
@@ -679,7 +681,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
     evidence: <><a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a>{' · '}<a href="https://doi.org/10.1007/s00217-006-0491-x">Polak et al. (2007)</a></>,
     detail: <p>The measured raw muscle sample is separate from the ground-beef panel. The amount varies by cut and preparation. The evidence does not establish that eating beef increases brain creatine.</p>,
   }]}
-  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4', 'BRS1-FM1-PM3::PM3-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-1', 'BRS5-FM1-PM1::PM1-DIT-5']}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4', 'BRS1-FM1-PM3::PM3-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-1', 'BRS5-FM1-PM1::PM1-DIT-5', "BRS1-FM1-PM3::PM3-DIT-1"]}
   patternContributions={[
     {
       "pattern": "protein-diversity",
@@ -687,20 +689,24 @@ Beef provides the essential amino acids expected from an animal muscle protein.
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",
-      "explanation": "Beef contributes vitamin B12 alongside folate-rich vegetables and pulses."
+      "complementaryWhenCovered": true,
+      "explanation": "Pair beef with beans or leafy vegetables to bring folate alongside the vitamin B12 in the meat."
     },
     {
       "pattern": "mitochondrial-nutrient-complementarity",
-      "explanation": "Beef supplies iron and creatine as complementary dietary resources."
+      "explanation": "Beef adds creatine to a varied diet that also supplies energy-related nutrients from foods such as pulses and whole grains."
     }
   ]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+
     "BRS5-FM1-PM1::PM1-DIT-5": "Zinc supports maintenance of the intestinal barrier. The percentage uses the highest adult EFSA reference, which varies with dietary phytate.",
     "BRS3-FM2-PM4::PM4-DIT-1": "Selenium is part of enzymes that help protect cells from oxidative damage.",
     "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body use amino acids to make neurotransmitters.",
     "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate in the body\u2019s one-carbon metabolism.",
-  }}
+  "BRS1-FM1-PM3::PM3-DIT-1": "Iron helps enzymes make neurotransmitters, the chemical messengers used by nerve cells.",
+}}
 />
 
 ## References

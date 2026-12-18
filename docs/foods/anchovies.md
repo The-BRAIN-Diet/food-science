@@ -211,6 +211,8 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
   DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+
 }}
 
 <FoodPageLeadSections>
@@ -268,6 +270,9 @@ This food provides a complete essential amino acid profile typical of animal pro
 </FoodNutrition>
 
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS3-FM2-PM4::PM4-DIT-1": "The body uses selenium to make proteins that help protect cells from oxidative damage.",
+  }}
   patternContributions={[
     {
       "pattern": "marine-foods",
@@ -279,12 +284,12 @@ This food provides a complete essential amino acid profile typical of animal pro
     },
     {
       "pattern": "antioxidant-network-support",
-      "explanation": "Anchovies contribute selenium, complementing foods that provide vitamin C and vitamin E."
+      "explanation": "Pair anchovies with foods such as peppers and nuts to bring vitamin C and vitamin E alongside the minerals in the fish."
     }
   ]}
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1', 'BRS3-FM3-PM8::PM8-DIT-1']}
+  principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1', 'BRS3-FM3-PM8::PM8-DIT-1', "BRS3-FM2-PM4::PM4-DIT-1"]}
   publicContributions={{
     'BRS1-FM3-PM7::PM7-DIT-1': 'DHA forms part of the membranes around nerve cells, where proteins help cells send and receive signals.',
     'BRS3-FM3-PM8::PM8-DIT-1': 'The body can use EPA to make signals involved in winding down inflammation.',

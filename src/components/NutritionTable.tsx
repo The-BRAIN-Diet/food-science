@@ -426,7 +426,7 @@ export default function NutritionTable({details, view = "highlights"}: Nutrition
         <thead><tr><th style={thStyle}>Nutrient</th><th style={thStyle}>Amount per 100 g</th><th style={thStyle}>% reference intake per 100 g</th></tr></thead>
         <tbody>{advancedMicroRows}</tbody>
       </table>
-      {MICRONUTRIENT_KEYS.some(key => isPublicTableKey(details, key) && !isKeyFoodMicronutrient(details, key) && typeof nutrition[key] === "number" && RDA_VALUES[key] > 0) && <p>Reference intakes: US Dietary Reference Intakes for adults (19–50 years; using the higher of male/female values where they differ).</p>}
+      {MICRONUTRIENT_KEYS.some(key => isPublicTableKey(details, key) && !isKeyFoodMicronutrient(details, key) && typeof nutrition[key] === "number" && RDA_VALUES[key] > 0) && <p>US comparison profile: Dietary Reference Intakes for adults (19–50 years; using the higher of male/female values where they differ).</p>}
       {source.database && <p>Composition source: {source.source_reference ? <a href={String(source.source_reference)}>{String(source.database)}</a> : String(source.database)}{source.food_name ? `, ${String(source.food_name)}` : ""}{source.fdc_id ? `, FDC ID ${String(source.fdc_id)}` : ""}.</p>}
       </>}
       {formObservations.length > 0 && <details id="vitamin-b3-individual-forms" open>
@@ -648,7 +648,7 @@ export default function NutritionTable({details, view = "highlights"}: Nutrition
       {hasUsdaCompositionTables && (
       <div style={{marginTop: "0.75rem", fontSize: "0.9em", color: "var(--ifm-font-color-base)"}}>
         {hasReferencePercent && <div style={{marginBottom: "0.25rem"}}>
-          <strong>Reference intakes:</strong> US Dietary Reference Intakes for adults (19–50 years;
+          <strong>US comparison profile:</strong> Dietary Reference Intakes for adults (19–50 years;
           using the higher of male/female values where they differ).
         </div>}
         {source && (source.database || source.food_name || source.fdc_id) && (

@@ -339,6 +339,7 @@ Within a BRAIN-aligned pattern, almonds are a practical whole-food snack or meal
 </FoodOverview>
 
 export const benefitServing = {grams: 28, preparation: 'plain almonds', observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Copper': {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
   'Magnesium': {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
@@ -417,8 +418,10 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
   ]}
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS3-FM2-PM4::PM4-DIT-4', 'BRS3-FM2-PM5::PM5-DIT-1', 'BRS4-FM1-PM10::PM10-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-3']}
-  publicContributions={{
+  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS3-FM2-PM4::PM4-DIT-4', 'BRS3-FM2-PM5::PM5-DIT-1', 'BRS4-FM1-PM10::PM10-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-3', "BRS1-FM1-PM1::PM1-DIT-1"]}
+  summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+
     "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps antioxidant enzymes protect cells against oxidative damage.",
     "BRS4-FM1-PM10::PM10-DIT-3": "Riboflavin helps cells release energy from food.",
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.',

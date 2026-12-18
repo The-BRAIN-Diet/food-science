@@ -6,6 +6,7 @@ title: Ghee
 sidebar_label: Ghee
 description: "Clarified butter, a concentrated milk fat."
 tags:
+  - Caprylic Acid
   - Food
   - Ghee
   - Vegetarian
@@ -63,6 +64,26 @@ nutrition_supplementary_sources:
     omit_substance_card: true
     evidence_status: unresolved
 substance_relationships:
+  - substance: Caprylic Acid
+    substance_id: caprylic-acid
+    relationship: contains
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    evidence_source: USDA FoodData Central SR Legacy, nutrient 1261 (SFA 8:0); amount in nutrition_per_100g.caprylic_g.
+    evidence_material: "Butter oil, anhydrous"
+    source_url: https://fdc.nal.usda.gov/food-details/173412/nutrients
+    chemical_form: Total C8 fatty-acid composition
+    material_limitations: Total C8 does not quantify the non-esterified fraction or intact trioctanoin.
+    food_delivery_notes: The composition table gives total C8 in this reference food. The assay does not specify how much is already free or present as intact trioctanoin.
+  - substance: Octanoate
+    substance_id: octanoate
+    relationship: dietary-precursor
+    input: Total C8 in anhydrous butter oil
+    process: Digestion releases esterified C8 fatty acid, represented as octanoate at physiological pH.
+    evidence_status: supported
+    evidence_source: USDA SR Legacy reports total C8 fatty acid in anhydrous butter oil, the reference material for this page.
+    source_url: https://fdc.nal.usda.gov/food-details/173412/nutrients
+    material_limitations: This upstream relationship does not quantify non-esterified octanoate or intact trioctanoin in the food.
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains

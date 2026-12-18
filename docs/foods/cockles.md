@@ -286,7 +286,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** A 75 g portion of edible cockle meat weighed raw provides about 12 mg iron in the Alaska Native composition record [[1]](#food-source-1). Use a matching record for a serving weighed after cooking.
-- **Shellfish safety.** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
+- **Shellfish safety (US CDC guidance).** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
 

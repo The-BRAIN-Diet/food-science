@@ -140,6 +140,8 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 export const benefitServing = {grams: 80, preparation: "raw cabbage", observations: {
   "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
+
 }}
 
 <FoodOverview hasScience>
@@ -209,10 +211,11 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
     "explanation": "Raw cabbage supplies vitamin C alongside foods that provide vitamin E."
   }
 ]}
-  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2"]}
   serving={benefitServing}
   summaryBenefits={{
-  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage."
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 to recycle homocysteine, a step in one-carbon metabolism.",
 }}
 />
 

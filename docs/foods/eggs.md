@@ -368,9 +368,10 @@ food_page_layout: integrated
 
 import NutritionTable from "@site/src/components/NutritionTable";
 
-import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot, FoodAminoAcidProfile} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 50, preparation: "whole egg, weighed raw before cooking", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 }}
@@ -387,12 +388,14 @@ Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the y
 
 - Egg yolk supplies carotenoids. Domestic cooking changes the amounts and forms measured in the yolk [[3]](#food-source-3) [[5]](#food-source-5).
 
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One large egg is about 50 g edible weight before cooking. The raw reference provides about 147 mg choline at that weight [[6]](#food-source-6); cooked weights and nutrient values can differ.
-- **Cooking safety.** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
+- **Cooking safety (US FDA guidance).** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
 
@@ -438,9 +441,11 @@ The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g
     "explanation": "Whole eggs contribute choline alongside other foods supplying folate and vitamin B12."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+
   "BRS1-FM2-PM6::PM6-DIT-1": "Choline is used to make acetylcholine, a brain messenger involved in attention and memory.",
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides."
 }}
@@ -470,4 +475,4 @@ The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g
 
 <span id="food-source-6" />
 
-[6] USDA FoodData Central. [Egg, whole, raw, fresh, FDC 171287](https://fdc.nal.usda.gov/food-details/171287/nutrients). Composition of the preparation listed.
+[6] USDA (2018). [Raw whole egg, FDC 171287](/docs/papers/BRAIN-Diet-References#usda_egg_whole_raw_171287). Composition of the preparation listed.

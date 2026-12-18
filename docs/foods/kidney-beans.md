@@ -208,6 +208,7 @@ safety_priority: true
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 50, preparation: "kidney beans, weighed dry before cooking", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "\u00b5g DFE"},
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
   "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
@@ -232,7 +233,7 @@ Kidney beans supply plant protein, fibre, folate and non-haem iron. Their firm t
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Use around 50 g weighed dry for a cooked serving, or choose ready-to-eat canned kidney beans.
-- **Cooking dried beans.** Soak for 6–12 hours until softened, discard the soaking water, then boil in fresh water at 100 °C for at least 30 minutes. Undercooked beans can cause acute illness [[1]](#food-source-1).
+- **Cooking dried beans.** EFSA advises soaking for 6–12 hours until softened. Discard the soaking water, then boil in fresh water at 100 °C for at least 30 minutes. Undercooked beans can cause acute illness [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 
@@ -265,11 +266,14 @@ Combine beans with grains for complementary amino-acid profiles. Serve with vita
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4", "BRS6-FM1-PM3::PM3-DIT-1"]}
-  summaryBenefits={{"BRS2-FM1-PM4::PM4-DIT-3": "Folate supports the transfer of one-carbon units used to make and recycle cellular compounds.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron helps cells release energy from food.", "BRS6-FM1-PM3::PM3-DIT-1": "Magnesium supports normal cellular signalling and enzyme function."}}
+  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4", "BRS6-FM1-PM3::PM3-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1"]}
+  summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+"BRS2-FM1-PM4::PM4-DIT-3": "Folate supports the transfer of one-carbon units used to make and recycle cellular compounds.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron helps cells release energy from food.", "BRS6-FM1-PM3::PM3-DIT-1": "Magnesium supports normal cellular signalling and enzyme function."}}
   patternContributions={[
   {
     "pattern": "protein-diversity",
+    "complementaryWhenCovered": true,
     "explanation": "Kidney beans contribute plant protein and seed fibre alongside grains and other pulses."
   },
   {

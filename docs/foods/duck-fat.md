@@ -154,7 +154,7 @@ Rendered duck fat is used to roast vegetables and brown foods. The composition r
 
 <span id="food-source-1" />
 
-[1] [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil; no duck-fat intervention effect.
+[1] Schwingshackl and Hoffmann (2014). [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil; no duck-fat intervention effect.
 
 <span id="food-source-2" />
 
@@ -162,4 +162,4 @@ Rendered duck fat is used to roast vegetables and brown foods. The composition r
 
 <span id="food-source-3" />
 
-[3] [USDA National Nutrient Database, SR28 (2015), NDB 04574 Fat, duck](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/SR28/reports/sr28fg04.pdf)
+[3] USDA (2015). [Duck fat, NDB 04574](/docs/papers/BRAIN-Diet-References#usda_duck_fat_04574). Standard Reference composition for duck fat.

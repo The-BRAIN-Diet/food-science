@@ -147,6 +147,10 @@ export const EFSA_ADULT_REFERENCE_SOURCE = "https://www.efsa.europa.eu/sites/def
 
 const EFSA_ADULT_REFERENCES = {
   vitamin_b12_ug: {targets: [4], basis: "ai"},
+  vitamin_c_mg: {targets: [110, 95], basis: "pri"},
+  vitamin_e_mg: {targets: [13, 11], basis: "ai"},
+  // Use the highest adult PRI as a conservative comparison across phytate intakes.
+  zinc_mg: {targets: [16.3], basis: "pri"},
   folate_ug: {targets: [330], basis: "pri"},
   choline_mg: {targets: [400], basis: "ai"},
   iron_mg: {targets: [16, 11], basis: "pri"},
@@ -160,6 +164,10 @@ const EFSA_ADULT_REFERENCES = {
   vitamin_b2_mg: {targets: [1.6], basis: "pri"},
   vitamin_b5_mg: {targets: [5], basis: "ai"},
   vitamin_b6_mg: {targets: [1.7, 1.6], basis: "pri"},
+}
+
+export function efsaAdultReference(key) {
+  return EFSA_ADULT_REFERENCES[key]
 }
 
 export function efsaAdultComparison(key, amount) {

@@ -234,7 +234,7 @@ Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This 
 
 <span id="food-source-1" />
 
-[1] USDA FoodData Central (2018). [Cherries, sweet, raw, FDC 171719](/docs/papers/BRAIN-Diet-References#batchc_fdc_171719).
+[1] USDA (2018). [Cherries, sweet, raw, FDC 171719](/docs/papers/BRAIN-Diet-References#batchc_fdc_171719). Composition of the specified food and preparation.
 
 <span id="food-source-2" />
 

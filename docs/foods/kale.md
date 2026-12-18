@@ -348,6 +348,8 @@ export const benefitServing = {grams: 50, preparation: "raw kale", observations:
   "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
   "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "\u00b5g RAE"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Vitamin B2": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+
 }}
 
 <FoodOverview hasScience>
@@ -400,12 +402,15 @@ Shred raw leaves into a salad or cook them briefly for a side dish.
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS5-FM1-PM1::PM1-DIT-4", "BRS4-FM2-PM5::PM5-DIT-MN"]}
-  summaryBenefits={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.", "BRS5-FM1-PM1::PM1-DIT-4": "Provitamin A carotenoids can contribute to vitamin A, which helps maintain the intestinal lining.", "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese supports an antioxidant enzyme in mitochondria."}}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS5-FM1-PM1::PM1-DIT-4", "BRS4-FM2-PM5::PM5-DIT-MN", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2"]}
+  summaryBenefits={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.", "BRS5-FM1-PM1::PM1-DIT-4": "Provitamin A carotenoids can contribute to vitamin A, which helps maintain the intestinal lining.", "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese supports an antioxidant enzyme in mitochondria.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2": "Riboflavin helps enzymes process nutrients and supports the chemistry used to make brain messengers.",
+}}
   patternContributions={[
   {
     "pattern": "plant-diversity",
-    "explanation": "Kale adds leafy vegetable fibre and vitamin C alongside plant foods providing different fibres and antioxidant nutrients."
+    "complementaryWhenCovered": true,
+    "explanation": "Kale brings leafy vegetable fibre alongside the different fibres in fruit, pulses and whole grains."
   },
   {
     "pattern": "antioxidant-network-support",

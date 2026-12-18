@@ -280,7 +280,7 @@ The yolk concentrates much of an egg’s choline and supplies carotenoids such a
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One yolk weighs about 17 g before cooking. The raw reference supplies about 139 mg choline at that weight [[5]](#food-source-5).
-- **Cooking safety.** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
+- **Cooking safety (US FDA guidance).** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
 
@@ -343,12 +343,12 @@ The vitamin K and carotenoid studies used different samples and analytical metho
 
 <span id="food-source-4" />
 
-[4] [Schurgers and Vermeer (2000), Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#food_composition_a955736e9d48)
+[4] Schurgers and Vermeer (2000). [Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#schurgers_phylloquinone_menaquinones_2000). Separate analytical source for vitamin K forms.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/172184/nutrients)
+[5] USDA (2018). [Raw egg yolk, FDC 172184](/docs/papers/BRAIN-Diet-References#usda_egg_yolk_raw_172184). Composition of the raw yolk used for the serving estimate.
 
 <span id="food-source-6" />
 
-[6] [Sommerburg et al. (1998), Table 1](https://www.kinkiagri.or.jp/CropFFF/vegetables/Pdf/zeaxanthin1.pdf)
+[6] Sommerburg et al. (1998). [Food sources of lutein and zeaxanthin](/docs/papers/BRAIN-Diet-References#sommerburg_lutein_zeaxanthin_1998). Table 1 reports a separate carotenoid analysis.

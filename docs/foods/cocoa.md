@@ -344,7 +344,16 @@ Unsweetened cocoa powder brings chocolate flavour without the added sugar of man
 
 </FoodNutrition>
 
+export const benefitServing = {grams: 10, preparation: "unsweetened cocoa powder, weighed dry", observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+}}
+
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps enzymes use the energy that cells need for their everyday work.",
+  }}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  serving={benefitServing}
   foodId={frontMatter.id}
   studyTopics={{'cocoa-epicatechin-provision': 'Epicatechin'}}
   studySummaries={{'cocoa-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}

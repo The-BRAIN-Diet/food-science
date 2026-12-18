@@ -2,6 +2,47 @@
   "manuscript_rows": [
     {
       "brs": "BRS-X",
+      "fm": "BRS-X(Circadian-FM1)",
+      "pm": "BRS-X(Circadian-FM1-PM1)",
+      "biological_mechanism": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+      "dietary_input": "Caffeine",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "caffeine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "unresolved"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": null,
+      "food_title": null,
+      "food_material": null,
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "unresolved",
+      "food_evidence": null,
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F4"
+        ],
+        "citation_keys": [
+          "burke_effects_2015"
+        ]
+      },
+      "preparation": null,
+      "delivery": null,
+      "conversion_pathway": [],
+      "limitations": [
+        "Five healthy adults after two weeks of caffeine abstinence; one human dose and timing. Capsules, not a tested coffee preparation. Phase delay is not reduced melatonin synthesis, universal harm, improved sleep or ADHD efficacy. No validated avoidance cutoff, chronic-use response or human dose-response curve. Bright-light plus caffeine was not significantly different from bright-light placebo (p=0.26)."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
       "fm": "BRS-X(ECS-FM1)",
       "pm": "BRS-X(ECS-PM1)",
       "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
@@ -4838,7 +4879,7 @@
   "pattern_candidates": [],
   "scope": "BRS-X",
   "schema_version": 4,
-  "source_revision": 1794679879854.0771,
+  "source_revision": 1797261077147.3496,
   "pilot_pms": [
     "BRS-X(Circadian-FM1-PM1)",
     "BRS-X(Circadian-FM1-PM2)",
@@ -4857,6 +4898,107 @@
     "BRS-X(Hormones-PM7)"
   ],
   "relationships": [
+    {
+      "operation": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+      "scientific_assessment": {
+        "atom_id": "PM1-DIT-1",
+        "status": "admitted",
+        "type": "B",
+        "classification": "direct",
+        "operation": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+        "mechanism_engagement": {
+          "status": "established",
+          "statement": "Circadian phase modulation measured by subsequent melatonin onset; negative/disruptive direction at this evening exposure. Molecular mediation in humans remains unconfirmed.",
+          "sources": [
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ]
+        },
+        "dietary_exposure": {
+          "status": "established",
+          "statement": "Oral 2.9 mg/kg caffeine capsules, three hours before habitual bedtime; no ordinary beverage equivalence asserted.",
+          "sources": [
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ]
+        },
+        "food_target_research": {
+          "completed": true,
+          "sources_examined": [
+            "registry/substances.json",
+            "docs/substances/bioactive-compounds/alkaloids/caffeine.md",
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ],
+          "sufficient_coverage_rationale": "Existing ontology identity and the recorded Burke 2015 capsule exposure were examined. This bounded admission concerns caffeine itself, not a specific coffee, tea or food preparation. No food-composition value, beverage equivalence, food-source edge or ranking is projected. The existing source coverage is sufficient for this capsule-specific relationship; any later food mapping requires its own preparation-specific composition evidence."
+        },
+        "reviewed_on": "2026-11-16",
+        "scope": "Owner-approved bounded disruptive regulation. Canonical caffeine identity resolved; no food or ranking projection.",
+        "canonical_substance_id": "caffeine"
+      },
+      "historical_admission": false,
+      "source_identity": null,
+      "id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "brs": "BRS-X",
+      "fm": "BRS-X(Circadian-FM1)",
+      "pm": "BRS-X(Circadian-FM1-PM1)",
+      "pm_page": "/docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment",
+      "input": "Caffeine",
+      "input_type": "regulatory modulator",
+      "relationship_type": {
+        "layer": "dietary-requirement",
+        "classification": "direct",
+        "mode": "state-regulation",
+        "addressability": "direct",
+        "claim_ceiling": "modulation-demonstrated"
+      },
+      "biological_role": "Oral caffeine (2.9 mg/kg), three hours before habitual bedtime, delayed subsequent dim-light melatonin onset by approximately 40 minutes relative to dim-light placebo.",
+      "dietary_input": true,
+      "dietary_input_note": "Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established.",
+      "dietary_input_flags": [],
+      "accounting": "A",
+      "accounting_label": "PM-owned dietary relationship",
+      "upstream": [],
+      "pool_references": [],
+      "members": [],
+      "substance_id": "caffeine",
+      "substance_page": "/docs/substances/bioactive-compounds/alkaloids/caffeine",
+      "identity_status": "resolved",
+      "network_activation": null,
+      "projection_status": null,
+      "source_record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx#dietary_input_traceability/PM1-DIT-1",
+      "evidence": {
+        "finding_ids": [
+          "PM1-F4"
+        ],
+        "citation_keys": [
+          "burke_effects_2015"
+        ]
+      },
+      "limitation": "Five healthy adults after two weeks of caffeine abstinence; one human dose and timing. Capsules, not a tested coffee preparation. Phase delay is not reduced melatonin synthesis, universal harm, improved sleep or ADHD efficacy. No validated avoidance cutoff, chronic-use response or human dose-response curve. Bright-light plus caffeine was not significantly different from bright-light placebo (p=0.26).",
+      "derived_target_atom_id": null,
+      "derived_target": null,
+      "qualification": "Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established.",
+      "presentations": [
+        {
+          "label": "Caffeine — potential disruption of circadian timing",
+          "section": "3.1.1"
+        }
+      ],
+      "relationship_owner": "BRS-X(Circadian-FM1-PM1)",
+      "canonical_supply_owner": [],
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "admission_errors": [],
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "unresolved"
+      },
+      "food_target_mapping": "unresolved",
+      "food_targets": [],
+      "food_target_reconciliations": [],
+      "coverage_warnings": [
+        "Caffeine: Food ontology coverage unresolved."
+      ]
+    },
     {
       "operation": "Support the body's capacity to synthesise melatonin from serotonin through the availability of essential precursors and the activity of its biosynthetic enzymes.",
       "scientific_assessment": {
@@ -8763,6 +8905,126 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
@@ -9795,6 +10057,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports EPA in Fish, tuna, fresh, bluefin, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "EPA (Eicosapentaenoic Acid)"
+        },
+        {
+          "id": "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 690,
+              "high": 690,
+              "display": "690 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -13046,6 +13428,23 @@
     }
   ],
   "substances": [
+    {
+      "id": "caffeine",
+      "title": "Caffeine",
+      "aliases": [
+        "1,3,7-Trimethylxanthine",
+        1,
+        3,
+        "7-Trimethylxanthine"
+      ],
+      "page": "/docs/substances/bioactive-compounds/alkaloids/caffeine",
+      "record": "registry/substances.json#caffeine",
+      "exists": true,
+      "dietary_accounted": true,
+      "relationships": [
+        "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1"
+      ]
+    },
     {
       "id": "tryptophan",
       "title": "Tryptophan",
@@ -26576,8 +26975,8 @@
     {
       "pm_id": "BRS-X(Circadian-FM1-PM1)",
       "record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx",
-      "accepted_relationships": 0,
-      "structured_atoms": 0
+      "accepted_relationships": 1,
+      "structured_atoms": 1
     },
     {
       "pm_id": "BRS-X(Circadian-FM1-PM2)",
@@ -26665,11 +27064,6 @@
     }
   ],
   "gaps": [
-    {
-      "kind": "no-structured-admissions",
-      "pm_id": "BRS-X(Circadian-FM1-PM1)",
-      "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
-    },
     {
       "kind": "no-structured-admissions",
       "pm_id": "BRS-X(Circadian-FM1-PM2)",
@@ -26816,26 +27210,32 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
+    },
+    {
+      "kind": "mapping-gap",
+      "relationship_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "input": "Caffeine",
+      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],
   "summary": {
     "dietary_input": {
-      "yes": 4,
+      "yes": 5,
       "no": 3,
       "unset": 10
     },
     "pms": 15,
-    "relationships": 17,
+    "relationships": 18,
     "accounting": {
-      "A": 7,
+      "A": 8,
       "B": 0,
       "C": 0,
       "D": 0,
       "E": 10,
       "unresolved": 0
     },
-    "unique_dietary_substances": 3,
+    "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
     "food_source_materials": 202,
     "quantified_observations": 188,

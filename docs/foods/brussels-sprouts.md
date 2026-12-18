@@ -85,6 +85,40 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+  - key: vitamin-b9_cooked_usda_169971
+    label: "Folate (boiled Brussels sprouts)"
+    substance_id: vitamin-b9
+    value: 60
+    unit: "µg DFE"
+    basis: per 100 g edible portion
+    evidence_material: "Brussels sprouts, cooked, boiled, drained, without salt"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/169971/nutrients
+    source_reference: "#food-source-2"
+    source_note: "USDA SR Legacy, NDB 11099."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific observation used for the cooked serving presentation."
+  - key: vitamin-c_cooked_usda_169971
+    label: "Vitamin C (boiled Brussels sprouts)"
+    substance_id: vitamin-c
+    value: 62
+    unit: "mg"
+    basis: per 100 g edible portion
+    evidence_material: "Brussels sprouts, cooked, boiled, drained, without salt"
+    preparation_state: cooked
+    source_url: https://fdc.nal.usda.gov/food-details/169971/nutrients
+    source_reference: "#food-source-2"
+    source_note: "USDA SR Legacy, NDB 11099."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific observation used for the cooked serving presentation."
 substance_relationships:
   - substance: Vitamin B9
     relationship: contains
@@ -116,9 +150,15 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, Nutrit
 
 <FoodOverview hasScience>
 
-Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, the compounds that give cruciferous vegetables part of their distinctive flavour. The cited conversion research concerns crucifers more broadly [[1]](#food-source-1).
+Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, the compounds that give cruciferous vegetables part of their distinctive flavour.
 
 </FoodOverview>
+
+export const benefitServing = {grams: 84, preparation: 'boiled, drained Brussels sprouts', observations: Object.fromEntries(
+  [['Vitamin B9 (folate)', 'vitamin-b9'], ['Vitamin C', 'vitamin-c']].map(([label, key]) => [
+    label, frontMatter.nutrition_supplementary_sources.find(record => record.key === key + '_cooked_usda_169971'),
+  ]),
+)}
 
 <FoodPageLeadSections>
 
@@ -130,7 +170,7 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Serve a portion of cooked sprouts as one of several vegetables. The listed folate and vitamin C values are for raw sprouts and should not be used to calculate a cooked serving.
+- **Portions & frequency.** Serve about four boiled, drained sprouts (84 g) as a vegetable side. This cooked portion provides about 50 µg of dietary folate equivalents and 52 mg of vitamin C [[2]](#food-source-2).
 
 </NutritionalGuidanceAndSafety>
 
@@ -143,10 +183,6 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 ### Synergies
 
 - Include among other cruciferous vegetables for glucosinolate diversity.
-
-### Preparation
-
-- Cook to the texture you prefer; a Brussels-sprout-specific preparation comparison is not established here.
 
 </section>
 
@@ -166,6 +202,12 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}
+  summaryBenefits={{
+    'BRS2-FM1-PM1::PM1-DIT-2': 'Folate works with vitamin B12 to recycle homocysteine, a step in one-carbon metabolism.',
+    'BRS3-FM2-PM6::PM6-DIT-1': 'Vitamin C helps protect cells from oxidative damage.',
+  }}
   patternContributions={[
     {
       "pattern": "plant-diversity",
@@ -177,7 +219,7 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",
-      "explanation": "Brussels sprouts add food folate alongside other sources of one-carbon nutrients."
+      "explanation": "Pair Brussels sprouts with eggs or soy to bring choline into a meal that also supplies folate."
     }
   ]}
 />
@@ -186,3 +228,7 @@ Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, t
 <span id="food-source-1" />
 
 [1] Houghton et al. (2016). [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016). Mechanistic context for glucosinolate-derived isothiocyanates in crucifers; not direct Brussels-sprout evidence.
+
+<span id="food-source-2" />
+
+[2] USDA (2018). [Boiled, drained Brussels sprouts, FDC 169971](/docs/papers/BRAIN-Diet-References#usda_brussels_sprouts_cooked_169971). Brussels sprouts, cooked, boiled, drained, without salt (NDB 11099). USDA lists one cooked sprout as 21 g. The main composition panel describes raw sprouts.

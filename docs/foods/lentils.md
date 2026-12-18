@@ -263,8 +263,11 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 import AdvancedNutrition from '@site/src/components/AdvancedNutrition';
 
 export const benefitServing = {grams: 50, preparation: "lentils, weighed dry before cooking", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "\u00b5g DFE"},
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+
 }}
 
 <FoodOverview hasScience>
@@ -338,11 +341,16 @@ The study measured protein digestibility in rats, so its digestibility-adjusted 
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4"]}
-  summaryBenefits={{"BRS2-FM1-PM4::PM4-DIT-3": "Folate contributes to one-carbon metabolism.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron supports cellular energy production."}}
+  principalRelationshipIds={["BRS2-FM1-PM4::PM4-DIT-3", "BRS4-FM1-PM10::PM10-DIT-4", "BRS2-FM1-PM2::PM2-DIT-4", "BRS1-FM1-PM1::PM1-DIT-1"]}
+  summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+"BRS2-FM1-PM4::PM4-DIT-3": "Folate contributes to one-carbon metabolism.", "BRS4-FM1-PM10::PM10-DIT-4": "Iron supports cellular energy production.",
+  "BRS2-FM1-PM2::PM2-DIT-4": "Zinc helps an enzyme recycle homocysteine into methionine using betaine, a separate route within one-carbon metabolism.",
+}}
   patternContributions={[
   {
     "pattern": "protein-diversity",
+    "complementaryWhenCovered": true,
     "explanation": "Whole lentils add plant protein and retain the seed coat. Their amino-acid profile complements grains."
   },
   {

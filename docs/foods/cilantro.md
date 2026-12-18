@@ -120,7 +120,7 @@ Fresh cilantro, also called coriander leaf, is usually used for its citrus-like 
 
 <span id="food-source-1" />
 
-[1] USDA FoodData Central (2018). [Coriander (cilantro) leaves, raw, FDC 169997](/docs/papers/BRAIN-Diet-References#batchc_fdc_169997).
+[1] USDA (2018). [Coriander (cilantro) leaves, raw, FDC 169997](/docs/papers/BRAIN-Diet-References#batchc_fdc_169997). Composition of the specified food and preparation.
 
 <span id="food-source-2" />
 

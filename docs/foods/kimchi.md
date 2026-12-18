@@ -67,6 +67,22 @@ nutrition_supplementary_sources:
     omit_substance_card: true
     evidence_status: unresolved
 substance_relationships:
+  - substance: Iron
+    relationship: contains
+    evidence_status: supported
+    evidence_source: USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089
+    evidence_material: Cabbage, kimchi
+    source_url: https://fdc.nal.usda.gov/food-details/170392/nutrients
+    source_reference: '#food-source-5'
+    presence_status: presence_and_amount_supported
+  - substance: Vitamin B9
+    relationship: contains
+    evidence_status: supported
+    evidence_source: USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190
+    evidence_material: Cabbage, kimchi
+    source_url: https://fdc.nal.usda.gov/food-details/170392/nutrients
+    source_reference: '#food-source-5'
+    presence_status: presence_and_amount_supported
   - substance: Vitamin K2
     relationship: contains
     recovery_origin: legacy-tag-migration
@@ -116,6 +132,7 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 </FoodPageLeadSections>
 
+
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
@@ -144,17 +161,29 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 <BiologicalContributions
   rows={kimchiEvidence}
+  studyDetailsInEvidence
   studyTopics={{
-    'immune-mixed': 'Immune signalling',
-    'whole-ecology': 'Gut microbial ecology',
-    'fasting-dose': 'Blood glucose between meals',
+    'immune-mixed': 'Immune signalling in a mixed fermented-food diet',
+    'whole-ecology': 'Fresh and fermented kimchi and gut microbes',
+    'fasting-dose': 'Kimchi intake and fasting blood glucose',
   }}
   studySummaries={{
-    'immune-mixed': 'Immune cells use chemical signals to coordinate inflammation and wind it down once it is no longer needed.',
-    'whole-ecology': 'Gut microbes help break down food components and produce compounds that interact with the cells lining the gut.',
-    'fasting-dose': 'Between meals, the liver releases glucose while tissues use it for energy. The balance helps keep blood glucose steady.',
+    'immune-mixed': 'Immune signals help regulate inflammation. Research on a mixed fermented-food diet leaves kimchi’s individual contribution unknown.',
+    'whole-ecology': 'Researchers compared gut microbial profiles after eating fresh or fermented kimchi. Whether differences in those profiles translate into improved gut function remains unresolved.',
+    'fasting-dose': 'Fasting glucose reflects how the body manages blood sugar between meals. The effect of a customary serving of kimchi remains unestablished.',
   }}
   foodId={frontMatter.id}
+  patternContributions={[
+    {
+      "pattern": "fermented-foods--provisional",
+      "explanation": "Kimchi complements other fermented foods by adding fermentation-derived compounds and, depending on processing and storage, live microbes.",
+      "qualification": "Pattern evidence is provisional. The best combination and frequency remain unestablished."
+    },
+    {
+      "pattern": "plant-diversity",
+      "explanation": "Kimchi provides fibre from cabbage and other vegetables in fermented form, complementing the different fibres in pulses, grains and fresh produce."
+    }
+  ]}
   pmStudies={{
     'BRS2-FM1-PM1::PM1-DIT-2': {froese_vitamin_2019: [{findingId: 'PM1-F1', label: 'Froese et al. (2019)'}]},
     'BRS4-FM1-PM1::PM1-DIT-1': {vercellino_respiratory_chain_2022: [{findingId: 'PM1-F1', label: 'Vercellino and Sazanov (2022)'}]},

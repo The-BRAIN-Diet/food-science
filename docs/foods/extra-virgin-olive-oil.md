@@ -339,18 +339,18 @@ The main USDA composition panel is for general olive oil. It is not an analysis 
 
 <span id="food-source-1" />
 
-[1] Schwingshackl & Hoffmann 2014. [Monounsaturated fatty acids, olive oil and health status](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil in relation to cardiovascular and all-cause mortality; dietary-pattern evidence, not a trial of this specific oil.
+[1] Schwingshackl and Hoffmann (2014). [Monounsaturated fatty acids, olive oil and health status](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014). Cohort meta-analysis of monounsaturated fat and olive oil in relation to cardiovascular and all-cause mortality; dietary-pattern evidence, not a trial of this specific oil.
 
 <span id="food-source-2" />
 
-[2] Fielding & Rowley 2005. [Increases in plasma lycopene after tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005). Tomato–olive-oil cooking increased plasma lycopene; pairing/matrix evidence, not an extra-virgin-olive-oil-only trial.
+[2] Fielding et al. (2005). [Increases in plasma lycopene after tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005). Tomato–olive-oil cooking increased plasma lycopene; pairing/matrix evidence, not an extra-virgin-olive-oil-only trial.
 
 <span id="food-source-3" />
 
-[3] [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f). Individual phenolics and related derivatives; composition varies.
+[3] Bendini et al. (2007). [Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f). Individual phenolics and related derivatives; composition varies.
 
 <span id="food-source-4" />
 
-[4] [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f)
+[4] Bendini et al. (2007). [Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f)
 
 [5] Zmitek, Rodríguez-Aguilera and Pravst (2014). [Factors Influencing the Contents of Coenzyme Q10 and Q9 in Olive Oils](/docs/papers/BRAIN-Diet-References#zmitek_factors_2014). HPLC of fresh extra-virgin and commercial olive oils. Cultivar and maturity changed CoQ10. The cited literature spans 4.1 to 160 mg/kg, and that range is shown rather than a single portion amount. <span id="food-source-5"></span>

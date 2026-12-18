@@ -132,12 +132,12 @@ Dandelion greens are bitter leaves that can add variety to salads and cooked gre
 
 <span id="food-source-1" />
 
-[1] [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022). Review of chicory; context on chicory-family plants rather than a dandelion feeding trial.
+[1] Pouille et al. (2022). [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022). Review of chicory; context on chicory-family plants rather than a dandelion feeding trial.
 
 <span id="food-source-2" />
 
-[2] [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Constituent-level evidence on lutein and zeaxanthin.
+[2] Johnson et al. (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Constituent-level evidence on lutein and zeaxanthin.
 
 <span id="food-source-3" />
 
-[3] USDA FoodData Central. [Dandelion greens, raw, FDC 169226](https://fdc.nal.usda.gov/food-details/169226/nutrients). Composition of the preparation listed.
+[3] USDA (2018). [Dandelion greens, raw, FDC 169226](/docs/papers/BRAIN-Diet-References#usda_dandelion_greens_raw_169226). Composition of the preparation listed.

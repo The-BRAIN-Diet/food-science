@@ -270,6 +270,8 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 200, preparation: "brewed green tea", observations: {
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+
 }}
 
 <FoodOverview hasScience>
@@ -319,6 +321,11 @@ Adjust steeping time to taste. Trials combining green tea with other dietary cha
 </FoodNutrition>
 
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps antioxidant enzymes protect cells from oxidative damage.",
+  }}
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
   foodId={frontMatter.id}
   patternContributions={[
   {

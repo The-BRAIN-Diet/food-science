@@ -1,7 +1,8 @@
+import {recipePresentationKey} from '@site/src/utils/recipePresentationKey.mjs';
+import recipePresentation from '@generated/category-listing/default/recipe-presentation.json';
 import foodPresentation from '@generated/category-listing/default/food-presentation.json';
 import {foodServingProjection} from '@site/src/utils/foodServingProjection.mjs';
-import recipePresentation from '@generated/category-listing/default/recipe-presentation.json';
-import {recipePresentationKey} from '@site/src/utils/recipePresentationKey.mjs';
+import {EFSA_ADULT_REFERENCE_SOURCE} from '../../utils/nutrientReference.mjs';
 import React, {Children, createContext, useContext, useEffect, useRef, useState, type ReactNode} from 'react';
 import {createPortal} from 'react-dom';
 import {isRecipeMatrixValidated} from '../../utils/recipeMatrixGate.mjs';
@@ -248,6 +249,7 @@ export type FoodEvidenceRow = {
   url?: string;
   contribution: ReactNode;
   status: string;
+  provision?: ReactNode;
   reference?: number;
   evidence?: ReactNode;
   detail?: ReactNode;
@@ -256,7 +258,9 @@ export type FoodEvidenceRow = {
 const columns = ['PM target', 'Pattern / Food / Substance', 'Biological contribution', 'SEC / Status', 'Evidence'];
 const referenceLink = (reference: number) => <a href={'#food-source-' + reference}>[{reference}]</a>;
 
-function EvidenceRow({row}: {row: FoodEvidenceRow}) {
+function EvidenceRow({row, food = false}: {row: FoodEvidenceRow; food?: boolean}) {
+  const hasDetail = Boolean(row.detail || (food && row.status));
+  const qualification = row.proposedTarget ? 'PROPOSED' : /\bprovisional\b/i.test(row.status) ? 'PROVISIONAL' : /\bproposed\b/i.test(row.status) ? 'PROPOSED' : null;
   const [open, setOpen] = useState(false);
   useEffect(() => {
     const revealLinkedRow = () => {
@@ -276,37 +280,41 @@ function EvidenceRow({row}: {row: FoodEvidenceRow}) {
 
   return <div className="food-layout-matrix-row" id={row.id}>
       <div className="food-layout-target">
-        {row.proposedTarget && <><span className="food-layout-proposed-target">PROPOSED</span>{' '}</>}
+        {(food ? qualification : row.proposedTarget ? 'PROPOSED' : null) && <><span className="food-layout-proposed-target">{food ? qualification : 'PROPOSED'}</span>{' '}</>}
         {row.url ? <a href={row.url}>{row.target}</a> : row.target}
       </div>
       <div className="food-layout-entity">
-        {row.detail ? <button type="button" className="brs-dietary-lever-trigger" aria-expanded={open}
+        {hasDetail ? <button type="button" className="brs-dietary-lever-trigger" aria-expanded={open}
           aria-controls={row.id + '-detail'} onClick={() => setOpen(current => !current)}>
           <span className="food-layout-disclosure-arrow" aria-hidden="true" />{row.title}
         </button> : <strong>{row.title}</strong>}
         <small>{row.kind}</small>
       </div>
       <div className="food-layout-contribution">{row.contribution}</div>
-      <div className="food-layout-status">{row.status}</div>
+      {food ? <div className="food-layout-per-serving">{row.provision}</div>
+        : <div className="food-layout-status">{row.status}</div>}
       <div className="food-layout-evidence">{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</div>
-      {row.detail && <div className="food-layout-science-detail" id={row.id + '-detail'} hidden={!open}>{row.detail}</div>}
+      {hasDetail && <div className="food-layout-science-detail" id={row.id + '-detail'} hidden={!open}>
+        {food && row.status && <p><strong>Evidence status</strong>{' · '}{row.status}</p>}
+        {row.detail}
+      </div>}
     </div>;
 }
 
-function EvidenceColumns() {
+function EvidenceColumns({food = false}: {food?: boolean}) {
   return <div className="food-layout-matrix-columns" aria-hidden="true">
-    {columns.map(column => <strong key={column}>{column}</strong>)}
+    {columns.map(column => <strong key={column}>{food && column === 'SEC / Status' ? 'Per serving' : column}</strong>)}
   </div>;
 }
 
-function EvidenceGroup({row}: {row: FoodEvidenceRow}) {
+function EvidenceGroup({row, food = false}: {row: FoodEvidenceRow; food?: boolean}) {
   return <section className="food-layout-science-group" data-brs={row.accent ?? row.brs}>
     <div className="food-layout-science-header">
       <h3>BRS{row.brs} · {row.heading}</h3>
       {row.context && <p>{row.context}</p>}
     </div>
-    <EvidenceColumns />
-    <EvidenceRow row={row} />
+    <EvidenceColumns food={food} />
+    <EvidenceRow row={row} food={food} />
   </section>;
 }
 
@@ -373,9 +381,9 @@ function groupFoodRelationshipsByPm(relationships: readonly VerifiedFoodRelation
   return groups;
 }
 
-function CompositionEvidenceGroups({relationships, publicContributions, consolidatedRelationships}: {
+function CompositionEvidenceGroups({relationships, serving, consolidatedRelationships}: {
+  serving?: BenefitServing;
   relationships: readonly VerifiedFoodRelationship[];
-  publicContributions?: Readonly<Record<string, ReactNode>>;
   consolidatedRelationships?: ReadonlyMap<string, readonly VerifiedFoodRelationship[]>;
 }) {
   const groups = new Map<string, FoodEvidenceRow[]>();
@@ -393,10 +401,10 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
       title: relationship.input,
       target: relationship.pm,
       url: relationship.pm_page,
-      contribution: publicContributions?.[relationship.id] ||
-        relationship.biological_role || '',
+      contribution: relationship.biological_role || '',
       status: relationship.type ? `Admitted PM relationship · Type ${relationship.type}` : 'Admitted PM relationship',
       evidence,
+      provision: serving && <ServingProvision relationship={relationship} serving={serving} />,
       detail: consolidatedRelationships
         ? (consolidatedRelationships.get(relationship.pm) ?? [relationship]).map(input =>
           <section key={input.id} aria-label={input.input}>
@@ -416,16 +424,35 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
       <details className="food-layout-science-group" key={brs} id={prefix + 'brs-' + brs.toLowerCase()}
         data-brs={brs} data-food-disclosure="" open>
         <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {biologicalSystemNames[brs] ?? biologicalSystemNames.X} · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
-        <EvidenceColumns />
-        {entries.map(row => <EvidenceRow key={row.id} row={row} />)}
+        <EvidenceColumns food />
+        {entries.map(row => <EvidenceRow key={row.id} row={row} food />)}
       </details>
     )}
   </section>;
 }
 
-
 function foodSupplyAnchor(id: string) {
   return 'food-supply-' + id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
+}
+
+function ServingProvision({relationship, serving, showQuantity = true}: {
+  relationship: VerifiedFoodRelationship;
+  serving: BenefitServing;
+  showQuantity?: boolean;
+}) {
+  const observation = serving.observations[relationship.input];
+  const {metadata} = useDoc();
+  const cached = foodPresentation.foods[metadata.permalink];
+  const row = cached?.rows[relationship.input];
+  const {scaled, basis, percent} = cached?.grams === serving.grams && row &&
+      JSON.stringify(row.observation) === JSON.stringify(observation)
+    ? row.result : foodServingProjection(relationship.input, observation, serving.grams);
+  if (!observation || scaled.status !== 'numeric') return null;
+  const amount = <strong>{Number(scaled.value.toPrecision(3))} {observation.unit}</strong>;
+  if (percent === null) return amount;
+  return showQuantity
+    ? <>{amount}<small>{' '}{percent}% {basis}</small></>
+    : <><strong>{percent}%</strong> <small>{basis}</small></>;
 }
 
 function ServingBenefitRow({relationship, serving, benefit}: {
@@ -433,15 +460,8 @@ function ServingBenefitRow({relationship, serving, benefit}: {
   serving: BenefitServing;
   benefit: ReactNode;
 }) {
-  const name = relationship.input;
+  const name = relationship.input === 'Indispensable amino-acid supply' ? 'Protein and indispensable amino acids' : relationship.input;
   const brs = relationship.brs.replace(/^BRS-?/, '');
-  const observation = serving.observations[name];
-  const {metadata} = useDoc();
-  const cached = foodPresentation.foods[metadata.permalink];
-  const row = cached?.rows[name];
-  const {scaled, basis, percent} = cached?.grams === serving.grams && row &&
-      JSON.stringify(row.observation) === JSON.stringify(observation)
-    ? row.result : foodServingProjection(name, observation, serving.grams);
   const evidenceHref = '#' + foodSupplyAnchor(relationship.id);
   const systemHref = BRAIN_SYSTEMS.find(system => system.id === 'BRS' + brs)?.href
     ?? '/docs/biological-targets/cross-system-regulation';
@@ -449,8 +469,7 @@ function ServingBenefitRow({relationship, serving, benefit}: {
     <td><a href={evidenceHref}><strong>{name}</strong></a>
       <small><Link to={systemHref}>{biologicalSystemNames[brs] ?? biologicalSystemNames.X}</Link></small></td>
     <td><a className="food-benefit-link" href={evidenceHref}>{benefit} <span aria-hidden="true">›</span></a></td>
-    <td>{percent !== null && basis ? <><strong>{percent}%</strong> <small>{basis}</small></>
-      : scaled.status === 'numeric' && observation ? <strong>{Number(scaled.value.toPrecision(3))} {observation.unit}</strong> : '—'}</td>
+    <td><ServingProvision relationship={relationship} serving={serving} showQuantity={false} /></td>
   </tr>;
 }
 
@@ -491,7 +510,7 @@ export function FoodPatternSummary({contributions}: {contributions: readonly Pat
   return <QualifiedStudySummary rows={[]} relationships={[]} summaries={{}} patternContributions={contributions} />;
 }
 
-function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits, patternContributions = [], studyDetailsInEvidence}: {
+function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits, patternContributions = [], additionalRelationshipIds = []}: {
   rows: readonly FoodEvidenceRow[];
   topics?: Readonly<Record<string, string>>;
   relationships: readonly VerifiedFoodRelationship[];
@@ -499,30 +518,42 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
   benefits?: Readonly<Record<string, ReactNode>>;
   summaries: Readonly<Record<string, ReactNode>>;
   patternContributions?: readonly PatternContribution[];
-  studyDetailsInEvidence?: boolean;
+  additionalRelationshipIds?: readonly string[];
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null);
   useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
-  const selected = rows.slice(0, 6).filter(row => summaries[row.id])
+  const [expanded, setExpanded] = useState(false);
+  const selected = rows.filter(row => summaries[row.id])
     .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
-  if (!slot || (!selected.length && !patternContributions.length)) return null;
   const servingRows = serving ? relationships.filter(relationship => benefits?.[relationship.id]) : [];
-  const visibleRows = [
+  const additionalIds = new Set(additionalRelationshipIds);
+  const asServingRow = (relationship: VerifiedFoodRelationship) => ({brs: relationship.brs.replace(/^BRS-?/, ''), relationship});
+  const eligibleRows = [
+    ...servingRows.filter(relationship => !additionalIds.has(relationship.id)).map(asServingRow),
     ...selected.map(row => ({brs: row.brs, study: row})),
-    ...servingRows.map(relationship => ({brs: relationship.brs.replace(/^BRS-?/, ''), relationship})),
-  ].sort((a, b) => a.brs.localeCompare(b.brs, undefined, {numeric: true}));
+    ...servingRows.filter(relationship => additionalIds.has(relationship.id)).map(asServingRow),
+  ];
+  const represented = new Set(eligibleRows.filter(entry => 'relationship' in entry).map(entry => 'BRS' + entry.brs));
+  const patterns = patternContributions.filter(contribution => {
+    const principal = constituentPattern(contribution.pattern).connections.filter(entry => entry.relevance === 'principal');
+    return contribution.complementaryWhenCovered || !principal.length || principal.some(entry => !represented.has(entry.brs));
+  });
+  const visibleRows = (expanded ? eligibleRows : eligibleRows.slice(0, 6))
+    .sort((a, b) => a.brs.localeCompare(b.brs, undefined, {numeric: true}));
+  const additional = Math.max(0, eligibleRows.length - 6);
+  if (!slot || (!eligibleRows.length && !patterns.length)) return null;
 
   return createPortal(<section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
     <header className="food-layout-context-panel">
       <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
-      {patternContributions.length > 0 && <p>Pattern rows explain how this food fits into a wider diet. The BRS links describe relevance for the pattern as a whole.</p>}
+      {patterns.length > 0 && <p>Pattern rows explain how this food fits into a wider diet. The BRS links describe relevance for the pattern as a whole.</p>}
       {selected.length > 0 && <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
         : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>}
       {serving && servingRows.length > 0 && <p><strong>{serving.grams} g</strong> {serving.preparation}.{' '}
-        <a href="https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf">EFSA adult references</a>. AI means adequate intake.</p>}
+        <a href={EFSA_ADULT_REFERENCE_SOURCE}>EFSA adult reference values</a>. AI means adequate intake. PRI means population reference intake.</p>}
     </header>
     <table>
-      <thead><tr><th scope="col">{patternContributions.length ? 'Biological or dietary focus' : topics ? 'Biological focus' : 'Study focus'}</th><th scope="col">{topics || patternContributions.length ? 'Why it matters' : 'What researchers found'}</th><th scope="col">Per serving</th></tr></thead>
+      <thead><tr><th scope="col">{patterns.length ? 'Biological or dietary focus' : 'Biological focus'}</th><th scope="col">Why it matters</th><th scope="col">Per serving</th></tr></thead>
       <tbody>{visibleRows.map(entry => {
         if ('relationship' in entry && serving) {
           const {relationship} = entry;
@@ -541,41 +572,18 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
             <small>{systemHref ? <Link to={systemHref}>{row.heading}</Link> : row.heading}</small></td>
           <td>
             <a className="food-benefit-link" href={evidenceHref}>{summaries[row.id]} <span aria-hidden="true">›</span></a>
-            {!studyDetailsInEvidence && <>
-            <small>{row.reference === undefined ? row.evidence : referenceLink(row.reference)}</small>
-            <small>{row.proposedTarget && <><span className="food-layout-proposed-target">PROPOSED</span>{' '}</>}{row.status}</small>
-            </>}
+            {row.proposedTarget || /\bproposed\b/i.test(row.status) ? <small>Proposed</small>
+              : /\bprovisional\b/i.test(row.status) ? <small>Provisional</small> : null}
           </td>
           <td />
         </tr>;
-      })}{patternContributions.map(contribution => <PatternBenefitRow key={contribution.pattern} contribution={contribution} />)}</tbody>
+      })}</tbody>
+      <tbody>{patterns.map(contribution => <PatternBenefitRow key={contribution.pattern} contribution={contribution} />)}</tbody>
     </table>
-  </section>, slot);
-}
-
-function BenefitSummary({relationships, benefits, serving}: {
-  relationships: readonly VerifiedFoodRelationship[];
-  benefits?: Readonly<Record<string, ReactNode>>;
-  serving: BenefitServing;
-}) {
-  const [slot, setSlot] = useState<HTMLElement | null>(null);
-  useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
-  if (!slot) return null;
-  const rows = relationships.filter(relationship => benefits?.[relationship.id])
-    .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
-  if (!rows.length) return null;
-
-  return createPortal(<section className="food-benefit-preview" aria-labelledby="food-benefit-summary">
-    <header className="food-layout-context-panel">
-      <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
-      <p className="food-benefit-serving"><strong>Serving suggestions &amp; portions:</strong>{' '}<b>{serving.grams} g</b>{' '}{serving.preparation}.</p>
-      <p><a href="https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf">EFSA adult references</a>. PRI means population reference intake. AI means adequate intake.</p>
-    </header>
-    <table>
-      <thead><tr><th scope="col">Substance</th><th scope="col">Health Benefit</th><th scope="col">Per serving</th></tr></thead>
-      <tbody>{rows.map(relationship => <ServingBenefitRow key={relationship.id}
-        relationship={relationship} serving={serving} benefit={benefits?.[relationship.id]} />)}</tbody>
-    </table>
+    {additional > 0 && <button type="button" className="food-benefit-more" aria-expanded={expanded}
+      onClick={() => setExpanded(current => !current)}>
+      {expanded ? 'Show fewer biological contributions' : `Show more biological contributions (+${additional})`}
+    </button>}
   </section>, slot);
 }
 
@@ -587,7 +595,7 @@ export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof
   </FoodPmEvidence.Provider>;
 }
 
-function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, studyDetailsInEvidence}: {
+function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, consolidateByPm = false, supportingPms, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, additionalRelationshipIds = []}: {
   serving?: BenefitServing;
   summaryBenefits?: Readonly<Record<string, ReactNode>>;
   studySummaries?: Readonly<Record<string, ReactNode>>;
@@ -599,15 +607,25 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   publicContributions?: Readonly<Record<string, ReactNode>>;
   rows?: readonly FoodEvidenceRow[];
   principalRelationshipIds?: readonly string[];
+  additionalRelationshipIds?: readonly string[];
   foodId: string;
   children?: ReactNode;
 }) {
   const {metadata} = useDoc();
   const relationships = foodDietaryRelationships(scopes, foodId);
-  const principalIds = new Set(principalRelationshipIds);
-  const selected = relationships.filter(relationship => principalIds.has(relationship.id))
-    .sort((a, b) => (principalRelationshipIds?.indexOf(a.id) ?? 0) - (principalRelationshipIds?.indexOf(b.id) ?? 0))
-    .slice(0, Math.max(0, 6 - rows.length));
+  const selectionIds = [...(principalRelationshipIds ?? []), ...additionalRelationshipIds];
+  const byId = new Map(relationships.map(relationship => [relationship.id, relationship]));
+  const selected = selectionIds.flatMap(id => {
+    const relationship = byId.get(id);
+    return relationship ? [relationship] : [];
+  });
+  const uniqueInputs = new Set<string>();
+  const summaryRelationships = selected.filter(relationship => {
+    const key = relationship.substance_page || relationship.input;
+    if (uniqueInputs.has(key)) return false;
+    uniqueInputs.add(key);
+    return true;
+  });
   const consolidatedRelationships = consolidateByPm ? groupFoodRelationshipsByPm(relationships) : undefined;
   const principalPms = new Set(selected.map(relationship => relationship.pm));
   if (consolidatedRelationships && supportingPms) {
@@ -626,9 +644,9 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
     .filter(relationship => !principalPms.has(relationship.pm))
     .map(relationship => [relationship.pm, relationship.pm_page]));
   return <>
-    {(studySummaries || patternContributions?.length) ? <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions} studyDetailsInEvidence={studyDetailsInEvidence}
-        relationships={selected} serving={serving} benefits={summaryBenefits ?? publicContributions} />
-      : serving && <BenefitSummary relationships={selected} benefits={summaryBenefits ?? publicContributions} serving={serving} />}
+    <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions}
+      relationships={summaryRelationships} serving={serving} benefits={summaryBenefits ?? publicContributions}
+      additionalRelationshipIds={additionalRelationshipIds} />
     <AdvancedNutrition tabOnly>
       <p id="all-food-relationships">
         <Link to={metadata.permalink + '#nutritional-composition'}>Nutritional Composition</Link>
@@ -643,10 +661,10 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         </React.Fragment>
       )}</span>
     }>
-      {rows.slice(0, 6).map(row => <EvidenceGroup key={row.id} row={row} />)}
+      {rows.map(row => <EvidenceGroup key={row.id} row={row} food />)}
       {children}
-      {(selected.length > 0 || (!rows.length && !relationships.length)) && <CompositionEvidenceGroups relationships={selected}
-        publicContributions={publicContributions} consolidatedRelationships={consolidatedRelationships} />}
+      {(selected.length > 0 || (!rows.length && !relationships.length)) && <CompositionEvidenceGroups relationships={selected} serving={serving}
+        consolidatedRelationships={consolidatedRelationships} />}
       {relatedPmLinks.size > 0 && <details>
         <summary>Related mechanism records</summary>
         <ul>{[...relatedPmLinks].map(([pm, href]) => <li key={pm}><a href={href}>{pm}</a></li>)}</ul>

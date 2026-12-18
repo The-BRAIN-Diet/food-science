@@ -147,7 +147,16 @@ Black tea develops much of its colour and flavour as the leaves oxidise, produci
 
 </FoodNutrition>
 
+export const benefitServing = {grams: 200, preparation: "brewed black tea", observations: {
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
+
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps antioxidant enzymes protect cells from oxidative damage.",
+  }}
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
   foodId={frontMatter.id}
   patternContributions={[
     {

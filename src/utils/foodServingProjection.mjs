@@ -1,24 +1,36 @@
 import {scaleNutrient} from './recipeNutritionCalculate.mjs';
+import {efsaAdultReference} from './nutrientReference.mjs';
 
-// Adult references used in the existing EFSA dietary adequacy review.
-export const benefitReferences = {
-  Choline: {basis: 'AI', targets: [400]},
-  'Vitamin B9 (folate)': {basis: 'PRI', targets: [330]},
-  'Vitamin B12 (cobalamin)': {basis: 'AI', targets: [4]},
-  Copper: {basis: 'AI', targets: [1.3, 1.6]},
-  Iron: {basis: 'PRI', targets: [11, 16]},
-  'Vitamin A': {basis: 'PRI', targets: [650, 750]},
-  'Vitamin B2': {basis: 'PRI', targets: [1.6]},
-  'Vitamin B2 (riboflavin)': {basis: 'PRI', targets: [1.6]},
-  // Use the highest adult PRI as a conservative comparison across phytate intakes.
-  Zinc: {basis: 'PRI', targets: [16.3]},
-  Selenium: {basis: 'AI', targets: [70]},
-  Magnesium: {basis: 'AI', targets: [300, 350]},
-  Manganese: {basis: 'AI', targets: [3]},
-  'Vitamin B6': {basis: 'PRI', targets: [1.6, 1.7]},
-  'Vitamin C': {basis: 'PRI', targets: [95, 110]},
-  'Vitamin E': {basis: 'AI', targets: [11, 13]},
+export const benefitReferenceKeys = {
+  Choline: 'choline_mg',
+  'Vitamin B9 (folate)': 'folate_ug',
+  'Vitamin B12 (cobalamin)': 'vitamin_b12_ug',
+  Copper: 'copper_mg',
+  Iron: 'iron_mg',
+  'Vitamin A': 'vitamin_a_rae_ug',
+  Riboflavin: 'vitamin_b2_mg',
+  'Vitamin B2': 'vitamin_b2_mg',
+  'Vitamin B2 (riboflavin)': 'vitamin_b2_mg',
+  'Vitamin B5': 'vitamin_b5_mg',
+  'Vitamin B5 (pantothenic acid)': 'vitamin_b5_mg',
+  Zinc: 'zinc_mg',
+  Selenium: 'selenium_ug',
+  Magnesium: 'magnesium_mg',
+  Potassium: 'potassium_mg',
+  Phosphorus: 'phosphorus_mg',
+  Manganese: 'manganese_mg',
+  'Vitamin B6': 'vitamin_b6_mg',
+  'Vitamin C': 'vitamin_c_mg',
+  'Vitamin C (ascorbate)': 'vitamin_c_mg',
+  'Vitamin E': 'vitamin_e_mg',
 };
+
+export const benefitReferences = Object.fromEntries(
+  Object.entries(benefitReferenceKeys).map(([name, key]) => {
+    const {basis, targets} = efsaAdultReference(key);
+    return [name, {basis: basis.toUpperCase(), targets}];
+  }),
+);
 
 export function foodServingProjection(name, observation, grams) {
   const scaled = scaleNutrient(observation?.value, grams);

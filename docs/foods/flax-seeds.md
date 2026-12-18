@@ -265,8 +265,8 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 
 <span id="food-source-3" />
 
-[3] USDA FoodData Central. [Seeds, flaxseed, FDC 169414](https://fdc.nal.usda.gov/food-details/169414/nutrients). Composition of the preparation listed.
+[3] USDA (2018). [Flaxseed, FDC 169414](/docs/papers/BRAIN-Diet-References#usda_flaxseed_169414). Composition of the preparation listed.
 
 <span id="food-source-4" />
 
-[4] German Federal Institute for Risk Assessment. [Hydrocyanic acid and cadmium in linseeds](https://www.bfr.bund.de/en/notification/hydrocyanic-acid-and-cadmium-in-linseeds/). Adult consumption advice for ground linseed.
+[4] German Federal Institute for Risk Assessment (2026). [Hydrocyanic acid and cadmium in linseeds](/docs/papers/BRAIN-Diet-References#bfr_hydrocyanic_acid_linseed). Adult consumption advice for ground linseed.

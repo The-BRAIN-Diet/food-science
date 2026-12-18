@@ -243,7 +243,16 @@ Whole cranberries have a sharp flavour and provide fibre and polyphenols. Dried 
 
 </FoodNutrition>
 
+export const benefitServing = {grams: 80, preparation: "raw whole cranberries", observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+}}
+
 <BiologicalContributions
+  summaryBenefits={{
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.",
+  }}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  serving={benefitServing}
   foodId={frontMatter.id}
   patternContributions={[
   {
@@ -252,7 +261,7 @@ Whole cranberries have a sharp flavour and provide fibre and polyphenols. Dried 
   },
   {
     "pattern": "polyphenol-rich-foods",
-    "explanation": "Whole cranberries add anthocyanin pigments alongside other plant polyphenols."
+    "explanation": "Cranberries add proanthocyanidins alongside the other polyphenols in a varied plant diet."
   }
 ]}
 />
@@ -261,7 +270,7 @@ Whole cranberries have a sharp flavour and provide fibre and polyphenols. Dried 
 
 <span id="food-source-1" />
 
-[1] USDA FoodData Central (2018). [Cranberries, raw, FDC 171722](/docs/papers/BRAIN-Diet-References#batchc_fdc_171722).
+[1] USDA (2018). [Cranberries, raw, FDC 171722](/docs/papers/BRAIN-Diet-References#batchc_fdc_171722). Composition of the specified food and preparation.
 
 <span id="food-source-2" />
 

@@ -1,12 +1,13 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {test} from 'node:test';
+import {fileURLToPath} from 'node:url';
 import {acceptedPrincipalIssues, selectionInventory} from './lib/food-benefit-selection.mjs';
 import {foodServingProjection} from '../src/utils/foodServingProjection.mjs';
 
 const root = new URL('../', import.meta.url);
 const baseline = JSON.parse(fs.readFileSync(new URL('review/food-health-benefit-accepted-principals.json', root)));
-const foodsDir = new URL('docs/foods/', root).pathname;
+const foodsDir = fileURLToPath(new URL('docs/foods/', root));
 
 test('accepted sulforaphane, creatine, epicatechin and zinc retain their scope and placement', () => {
   const cases = {
@@ -21,7 +22,7 @@ test('accepted sulforaphane, creatine, epicatechin and zinc retain their scope a
     'cacao-nibs-raw': ['study:cacao-nibs-raw-epicatechin-provision', 'selected-study'],
     'dark-chocolate': ['study:dark-chocolate-epicatechin-provision', 'selected-study'],
   };
-  const inventory = selectionInventory(root.pathname, foodsDir, Object.keys(cases));
+  const inventory = selectionInventory(fileURLToPath(root), foodsDir, Object.keys(cases));
   for (const [food, [id, reason]] of Object.entries(cases)) {
     assert.equal(new Map(inventory[food].contributions).get(id), reason, food);
     assert.deepEqual(inventory[food].unverifiedProvision, [], food);
@@ -46,11 +47,26 @@ test('distinctive composition and evidence gaps receive dispositions', () => {
     garlic: [['composition:fructans', 'composition-no-pm']],
     ginger: [['candidate:gingerols', 'distinctive-evidence-gap']],
     grapes: [['composition:malvidin', 'composition-quantity-gap'], ['composition:petunidin', 'composition-quantity-gap']],
-    herring: [['composition:creatine', 'same-substance']],
+    herring: [['BRS4-FM1-PM3::PM3-DIT-1', 'same-substance']],
   };
-  const inventory = selectionInventory(root.pathname, foodsDir, Object.keys(cases));
+  const inventory = selectionInventory(fileURLToPath(root), foodsDir, Object.keys(cases));
   for (const [food, pairs] of Object.entries(cases)) {
     const actual = new Map(inventory[food].contributions);
     for (const [id, reason] of pairs) assert.equal(actual.get(id), reason, food + ': ' + id);
   }
+});
+
+test('verified amino-acid provision and Chickpea potassium recover overflow without displacing accepted rows', () => {
+  const aminoAcidId = 'BRS1-FM1-PM1::PM1-DIT-1';
+  const potassiumId = 'BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM';
+  const inventory = selectionInventory(fileURLToPath(root), foodsDir, ['beef', 'chickpeas', 'eggs', 'butter']);
+  assert.deepEqual(inventory.beef.page.additional, [aminoAcidId]);
+  assert.deepEqual(inventory.chickpeas.page.additional, [aminoAcidId, potassiumId]);
+  for (const {contributions, invalidAdditional} of [inventory.beef, inventory.chickpeas]) {
+    assert.equal(new Map(contributions).get(aminoAcidId), 'selected-additional');
+    assert.deepEqual(invalidAdditional, []);
+  }
+  assert.equal(new Map(inventory.eggs.contributions).get(aminoAcidId), 'selected-nutrient');
+  assert.deepEqual(inventory.butter.page.additional, []);
+  assert.equal(foodServingProjection('Indispensable amino-acid supply', {value: 18.59}, 100).percent, null);
 });

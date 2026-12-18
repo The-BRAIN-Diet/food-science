@@ -4,9 +4,7 @@ fcir_cases:
   - FCIR-016
 title: Cordyceps Mushroom
 sidebar_label: Cordyceps Mushroom
-description: >-
-  Medicinal mushroom traditionally used to support energy, endurance, and
-  mitochondrial function
+description: "Cordyceps mushroom containing polysaccharides."
 tags:
   - Food
   - Cordyceps Mushroom

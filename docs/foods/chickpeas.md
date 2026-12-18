@@ -382,10 +382,15 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 50, preparation: "chickpeas, weighed dry before cooking", observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
   "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+
 }}
 
 <FoodOverview hasScience>
@@ -426,7 +431,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 50 g dry ingredient portion supplies about 10 g protein before cooking. Use a cooked or drained canned record for a portion weighed as served.
+- **Portions & frequency.** A 50 g dry ingredient portion supplies about 10 g protein before cooking. Health Benefits uses the same dry ingredient basis. Use a cooked or drained canned record for a portion weighed as served.
 
 </NutritionalGuidanceAndSafety>
 
@@ -461,10 +466,12 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM"]}
   foodId={frontMatter.id}
   patternContributions={[
   {
     "pattern": "protein-diversity",
+    "complementaryWhenCovered": true,
     "explanation": "Chickpeas contribute pulse protein to meals with grains and seeds."
   },
   {
@@ -473,16 +480,22 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
   },
   {
     "pattern": "one-carbon-and-phospholipid-support",
+    "complementaryWhenCovered": true,
     "explanation": "Chickpea folate complements B12- and choline-containing foods."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM4::PM4-DIT-4", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM4::PM4-DIT-4", 'BRS1-FM1-PM3::PM3-DIT-3']}
+  principalRelationshipIds={["BRS1-FM1-PM4::PM4-DIT-4", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM4::PM4-DIT-4", 'BRS1-FM1-PM3::PM3-DIT-3', "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM1-PM3::PM3-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
+    "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+
     "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body use amino acids to make neurotransmitters.",
   "BRS1-FM1-PM4::PM4-DIT-4": "Copper supports an enzyme involved in making noradrenaline.",
   "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine.",
-  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps enzymes use the energy that cells need for their everyday work.",
+  "BRS1-FM1-PM3::PM3-DIT-1": "Iron helps enzymes make neurotransmitters, the chemical messengers used by nerve cells.",
 }}
 />
 

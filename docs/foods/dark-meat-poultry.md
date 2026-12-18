@@ -126,7 +126,7 @@ Poultry thighs and legs provide another protein option alongside fish, eggs and 
 
 <span id="food-source-1" />
 
-[1] [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010). Taurine review. No serving estimate for a generic dark-meat cut is established.
+[1] Wójcik et al. (2010). [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010). Taurine review. No serving estimate for a generic dark-meat cut is established.
 
 <span id="food-source-2" />
 
@@ -134,8 +134,8 @@ Poultry thighs and legs provide another protein option alongside fish, eggs and 
 
 <span id="food-source-3" />
 
-[3] [The potential protective effects of taurine on coronary heart disease (2009)](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16)
+[3] Wójcik et al. (2010). [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16). Review of taurine sources and cardiovascular evidence.
 
 <span id="food-source-4" />
 
-[4] [USDA FoodData Central, Chicken, broilers or fryers, dark meat, meat and skin, cooked, roasted (FDC 171065)](https://fdc.nal.usda.gov/food-details/171065/nutrients)
+[4] USDA (2018). [Roasted chicken dark meat and skin, FDC 171065](/docs/papers/BRAIN-Diet-References#usda_roasted_dark_chicken_171065). Composition of the specified cut and preparation.

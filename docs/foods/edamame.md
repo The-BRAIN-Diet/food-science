@@ -51,6 +51,22 @@ main_image: /img/foods/edamame/edamame_medium.webp
 legacy_list_image: /img/foods/edamame/edamame_thumb.webp
 legacy_main_image: /img/foods/edamame/edamame_medium.webp
 nutrition_supplementary_sources:
+  - key: usda_168411_vitamin_b9
+    label: "Folate"
+    substance_id: "vitamin-b9"
+    value: 311.0
+    unit: "µg"
+    basis: "per 100 g edible portion"
+    evidence_material: "Edamame, frozen, prepared"
+    preparation_state: "frozen, prepared"
+    source_url: "https://fdc.nal.usda.gov/food-details/168411/nutrients"
+    source_note: "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445."
+    public_display: "table"
+    exclude_from_recipe_sum: true
+    evidence_status: "supported"
+    presence_status: "presence_and_amount_supported"
+    rank_eligible: true
+    comparison_group: "edible::frozen, prepared"
   - key: genistein_qual
     label: Genistein
     status: Present — quantity not established
@@ -243,16 +259,16 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 
 <span id="food-source-1" />
 
-[1] [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022). This review focuses on genistein and draws principally on preclinical evidence. It does not establish an effect from eating edamame.
+[1] Fuloria et al. (2022). [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022). This review focuses on genistein and draws principally on preclinical evidence. It does not establish an effect from eating edamame.
 
 <span id="food-source-2" />
 
-[2] [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). General context on protein quality and assessment methods. The report does not establish a digestibility comparison for the edamame portion shown here.
+[2] FAO (2013). [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). General context on protein quality and assessment methods. The report does not establish a digestibility comparison for the edamame portion shown here.
 
 <span id="food-source-3" />
 
-[3] [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b)
+[3] NTP-CERHR (2006). [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b). Assessment of genistein used for compositional context.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/168410/nutrients)
+[4] USDA (2018). [Frozen, unprepared edamame, FDC 168410](/docs/papers/BRAIN-Diet-References#usda_edamame_unprepared_168410). Composition on the unprepared ingredient basis.

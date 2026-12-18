@@ -181,12 +181,12 @@ Plant drinks made from soy, oats, nuts and other ingredients vary in protein and
 
 <span id="food-source-1" />
 
-[1] [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Controlled study of ascorbic acid and phytate effects on iron absorption; it does not quantify fortification in plant drinks.
+[1] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Controlled study of ascorbic acid and phytate effects on iron absorption; it does not quantify fortification in plant drinks.
 
 <span id="food-source-2" />
 
-[2] [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016). Review of B-vitamin biology, separate from the composition of retail drinks.
+[2] Kennedy (2016). [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016). Review of B-vitamin biology, separate from the composition of retail drinks.
 
 <span id="food-source-3" />
 
-[3] [A Comprehensive Analysis of Plant-Based Drinks and Yogurt Alternatives in Europe (2023)](/docs/papers/BRAIN-Diet-References#food_composition_d822ffe0318e)
+[3] Medici et al. (2023). [Nutritional Composition of Plant-Based Drinks and Yogurt Alternatives in Europe](/docs/papers/BRAIN-Diet-References#food_composition_d822ffe0318e). Product composition and fortification vary.

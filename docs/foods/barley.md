@@ -2,7 +2,7 @@
 id: barley
 title: Barley
 sidebar_label: Barley
-description: Beta-glucan fiber and whole grain for gut health
+description: "Whole grain containing beta-glucan soluble fibre."
 tags:
   - Food
   - Barley

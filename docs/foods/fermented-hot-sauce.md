@@ -101,12 +101,12 @@ Fermented chilli sauces bring heat and acidity to a meal. Ingredients and proces
 
 <span id="food-source-1" />
 
-[1] [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011). Mouse study of an isolated bacterial strain; the study did not test fermented hot sauce.
+[1] Bravo et al. (2011). [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011). Mouse study of an isolated bacterial strain; the study did not test fermented hot sauce.
 
 <span id="food-source-2" />
 
-[2] [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023). Microbiome supplementation review; general background, not evidence for a dash of sauce.
+[2] Antony et al. (2023). [Gut microbiome supplementation as therapy for metabolic syndrome](/docs/papers/BRAIN-Diet-References#antony_gut_2023). Microbiome supplementation review; general background, not evidence for a dash of sauce.
 
 <span id="food-source-3" />
 
-[3] USDA FoodData Central. [Sauce, ready-to-serve, pepper, TABASCO, FDC 174528](https://fdc.nal.usda.gov/food-details/174528/nutrients). Composition of the preparation listed.
+[3] USDA (2018). [Sauce, ready-to-serve, pepper, TABASCO, FDC 174528](/docs/papers/BRAIN-Diet-References#usda_hot_sauce_174528). Composition of the preparation listed.

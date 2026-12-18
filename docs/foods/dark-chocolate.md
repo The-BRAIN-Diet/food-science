@@ -335,11 +335,11 @@ The indicative epicatechin, catechin and procyanidin amounts have pending source
 
 <span id="food-source-1" />
 
-[1] [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016). High-flavonoid diet trials. These results do not isolate dark chocolate.
+[1] Neshatdoust et al. (2016). [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016). High-flavonoid diet trials. These results do not isolate dark chocolate.
 
 <span id="food-source-2" />
 
-[2] [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006). Study of a flavanol-rich cocoa preparation and vascular endpoints.
+[2] Schroeter et al. (2006). [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006). Study of a flavanol-rich cocoa preparation and vascular endpoints.
 
 <span id="food-source-3" />
 
@@ -347,12 +347,12 @@ The indicative epicatechin, catechin and procyanidin amounts have pending source
 
 <span id="food-source-4" />
 
-[4] [Occurrence of heavy metals in chocolates and health risk assessment (origin and geogenic context)](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). Review of geographical variation in cadmium. Origin cannot establish the concentration of a finished bar.
+[4] Godebo et al. (2024). [Occurrence of heavy metals in chocolates and health risk assessment (origin and geogenic context)](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). Review of geographical variation in cadmium. Origin cannot establish the concentration of a finished bar.
 
 <span id="food-source-5" />
 
-[5] [Katz et al. (2011), Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab)
+[5] Katz et al. (2011). [Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab). Review of cocoa composition and health research.
 
 <span id="food-source-6" />
 
-[6] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170273/nutrients)
+[6] USDA (2018). [Dark chocolate, 70–85% cacao solids, FDC 170273](/docs/papers/BRAIN-Diet-References#usda_dark_chocolate_170273). Generic composition of the listed food.

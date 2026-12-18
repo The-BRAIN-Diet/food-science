@@ -330,11 +330,11 @@ export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Keep portions small, around {benefitServing.grams} g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. NHS guidance advises eating liver no more than once a week [[4]](#food-source-4) [[6]](#food-source-6).
+- **Portions & frequency.** Keep portions small, around {benefitServing.grams} g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. The UK NHS advises eating liver no more than once a week [[4]](#food-source-4) [[6]](#food-source-6).
 - **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Consider your intake of both from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
-- **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
-- **Gout.** Limit or avoid liver if you have gout [[8]](#food-source-8).
-- **Cooking.** Cook thoroughly to an internal temperature of 71 °C [[14]](#food-source-14).
+- **Pregnancy.** UK NHS guidance advises avoiding liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
+- **Gout.** UK NHS guidance advises limiting or avoiding liver if you have gout [[8]](#food-source-8).
+- **Cooking.** US USDA guidance advises cooking organ meats to an internal temperature of 71 °C (160 °F) [[14]](#food-source-14).
 
 </NutritionalGuidanceAndSafety>
 

@@ -342,3 +342,12 @@
   padding-inline-start: .25rem;
   white-space: nowrap;
 }
+
+.food-benefit-more {margin: .75rem; background: transparent; color: inherit; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .5rem; padding: .5rem .75rem; cursor: pointer}
+.food-layout-per-serving:empty {display: none}
+@media (max-width: 600px) {
+  .food-layout-per-serving:not(:empty)::before {content: 'Per serving: '; font-weight: 700}
+}
+@media (min-width: 601px) {
+  .food-layout-per-serving:empty {display: block}
+}

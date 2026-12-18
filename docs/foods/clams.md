@@ -166,7 +166,7 @@ Clams supply all nine indispensable amino acids.
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** In the mixed-species record, 85 g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12. Use a matching cooked record for a portion weighed after cooking.
-- **Shellfish safety.** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
+- **Shellfish safety (US CDC guidance).** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
 

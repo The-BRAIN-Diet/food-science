@@ -2,7 +2,7 @@
 id: coconut-oil
 title: Coconut Oil
 sidebar_label: Coconut Oil
-description: MCTs for rapid brain energy and ketone production
+description: "Culinary oil rich in saturated fatty acids, including lauric and caprylic acids."
 tags:
   - Food
   - Coconut Oil

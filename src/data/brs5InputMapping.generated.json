@@ -2752,253 +2752,6 @@
     },
     {
       "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Oligofructose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "oligofructose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F4"
-        ],
-        "citation_keys": [
-          "cani_glp2_endotoxemia_2009",
-          "parnell_oligofructose_lps_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The human result used 21 g/day for 12 weeks in 37 adults; it does not establish nutritional necessity, clinical benefit or equivalent effects from every food or fibre."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Type 2 resistant starch (tested aged-mouse exposure)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "resistant-starch-type-2-zhang-2020",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F4"
-        ],
-        "citation_keys": [
-          "zhang_rs2_endotoxin_2020"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Sixteen-week mouse protocol; no human dose or equivalence to cooled potatoes, rice or green bananas. Measured metabolite changes do not prove SCFA mediation."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Fish-oil-containing meal (tested comparison)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": null,
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F3"
-        ],
-        "citation_keys": [
-          "lyte_meal_endotoxin_2016"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Acute comparison of entire meals with differing fatty-acid profiles. Differences from the lower-fat olive-oil control were not significant. No isolated DHA/EPA effect, cofactor status, chronic containment or inflammation benefit established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM2",
-      "biological_mechanism": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "dietary_input": "Milk-fat physical structure (tested comparison)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": null,
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F3"
-        ],
-        "citation_keys": [
-          "vors_emulsion_endotoxemia_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Eight normal-weight men did not show the same area difference. Physical emulsification is not equivalent to every emulsifier additive; no general avoidance rule or clinical benefit follows."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM3",
-      "biological_mechanism": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "dietary_input": "Oligofructose-enriched inulin",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "oligofructose-enriched-inulin-schroeder-2018",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "schroeder_bifidobacteria_2018"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "A defined mouse exposure, not an indispensable nutrient or a human dose recommendation. The responsible microbial effector was not isolated; combining it with NCC2705 did not preserve the penetrability effect."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM1)",
-      "pm": "BRS5-FM1-PM3",
-      "biological_mechanism": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "dietary_input": "Bifidobacterium longum NCC2705",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "bifidobacterium-longum-ncc2705",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "schroeder_bifidobacteria_2018"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "Strain-specific preclinical modulation does not establish a human dietary requirement, clinical benefit or equivalence to fermented foods. Penetrability and thickness were not restored by the strain."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
       "fm": "BRS5(FM2)",
       "pm": "BRS5-FM2-PM4",
       "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
@@ -3624,6 +3377,58 @@
       "fm": "BRS5(FM2)",
       "pm": "BRS5-FM2-PM4",
       "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
+      "dietary_input": "Resistant starch (RS2/RS3)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "ze_resistant_starch_2012"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Cultures and one donor’s faecal rescue do not establish oral R. bromii efficacy, uniform human processing, equivalence to RS4 or clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM4",
+      "biological_mechanism": "Adjust community substrate-processing capacity through resource competition and changes in microbial function.",
       "dietary_input": "Inulin",
       "type": "A",
       "classification": "direct",
@@ -4073,6 +3878,60 @@
         ]
       },
       "preparation": "Baked or boiled, then chilled to 4°C; distinguish reheated material",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Utilisation and product distribution depend on starch structure, processing, accessibility, primary degraders and cross-feeding partners. Evidence for one formulation does not establish an equivalent butyrate response from another preparation or whole food. No predictable yield, intake target or brain benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM5",
+      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
+      "dietary_input": "Resistant starch",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1"
+        ],
+        "citation_keys": [
+          "baxter_fermentable_fibers_2019",
+          "ze_resistant_starch_2012",
+          "fassler_resistant_starch_2006"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -5074,156 +4933,6 @@
       "fm": "BRS5(FM3)",
       "pm": "BRS5-FM3-PM7",
       "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Lactobacillus rhamnosus JB-1",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "lacticaseibacillus-rhamnosus-jb-1",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F1"
-        ],
-        "citation_keys": [
-          "bravo_ingestion_2011",
-          "kelly_jb1_translation_2017"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The human placebo-controlled trial did not reproduce overall stress/cognitive benefit. No generic probiotic, fermented-food or nutritional-necessity claim."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Glucose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "glucose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "bananas",
-      "food_title": "Bananas",
-      "food_material": "Bananas, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/bananas.md#substance_relationships/Glucose",
-          "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-          "source_reference": null,
-          "citation_keys": [
-            "usda_sr_foodless_targets_2018"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F2"
-        ],
-        "citation_keys": [
-          "kaelberer_nutrient_neural_circuit_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Experimental neural response is not an optimal intake, an inadequacy threshold or benefit from more sugar."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "dietary_input": "Glucose",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "glucose",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "grapes",
-      "food_title": "Grapes",
-      "food_material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/grapes.md#substance_relationships/Glucose",
-          "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-          "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-          "source_reference": null,
-          "citation_keys": [
-            "usda_sr_foodless_targets_2018"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F2"
-        ],
-        "citation_keys": [
-          "kaelberer_nutrient_neural_circuit_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Experimental neural response is not an optimal intake, an inadequacy threshold or benefit from more sugar."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM7",
-      "biological_mechanism": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
       "dietary_input": "Linoleic acid",
       "type": "B",
       "classification": "direct",
@@ -5260,14 +4969,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5312,14 +5022,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5364,14 +5075,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5416,14 +5128,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5468,14 +5181,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5520,14 +5234,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5572,14 +5287,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "dried",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5624,14 +5340,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "roasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5676,14 +5393,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5728,14 +5446,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5780,14 +5499,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": null
     },
@@ -5848,14 +5568,15 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
       "preparation": "salted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
-        "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better."
+        "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit."
       ],
       "missing_ontology_edge": "salmon-roe → linoleic-acid [Chum salmon (Oncorhynchus keta), salted roe (ikura); salted]"
     },
@@ -6015,47 +5736,6 @@
       "conversion_pathway": [],
       "limitations": [
         "Substrate participation is not benefit from increased intake; host absorption, endogenous competition and microbial compartmentation differ from brain precursor delivery."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM3)",
-      "pm": "BRS5-FM3-PM8",
-      "biological_mechanism": "Maintain gut-side processing that shapes neurotransmitter precursor availability.",
-      "dietary_input": "Apple pectin (studied preparation)",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "apple-pectin-sinha-2024",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": null,
-      "food_title": null,
-      "food_material": null,
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "unresolved",
-      "food_evidence": null,
-      "pm_evidence": {
-        "finding_ids": [
-          "PM8-F1"
-        ],
-        "citation_keys": [
-          "sinha_dietary_2024"
-        ]
-      },
-      "preparation": null,
-      "delivery": null,
-      "conversion_pathway": [],
-      "limitations": [
-        "The experiment does not establish equivalence to all fibre or pectin foods, a human intake recommendation or brain neurotransmitter benefit."
       ],
       "missing_ontology_edge": null
     }
@@ -6329,7 +6009,7 @@
   "pattern_candidates": [],
   "scope": "BRS5",
   "schema_version": 4,
-  "source_revision": 1794679977468.3713,
+  "source_revision": 1797261077147.3496,
   "pilot_pms": [
     "BRS5-FM1-PM1",
     "BRS5-FM1-PM2",
@@ -7272,6 +6952,99 @@
                   }
                 ],
                 "qualification": [],
+                "substance_title": "Resistant starch",
+                "mapping_status": "verified",
+                "delivery": "precursor-source",
+                "limitations": "Defined RS2/RS3 preparations can support microbial utilisation and increased butyrate proportions in suitable communities. This reuses the approved BRS5-FM2-PM5 Type A/Direct substrate assessment. It does not transfer the resistant-potato-starch faecal response to ordinary foods, and it does not establish epithelial butyrate exposure or tight-junction engagement.",
+                "review_status": "verified-substrate-food"
+              },
+              {
+                "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+                "substance_id": "resistant-starch",
+                "food_id": "rice",
+                "food_title": "Rice",
+                "food_page": "/docs/foods/rice",
+                "food_record": "docs/foods/rice.md",
+                "material": "Tested white rice cooked, refrigerated and reheated",
+                "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+                "species": null,
+                "product": null,
+                "edible_part": null,
+                "chemical_form": null,
+                "food_matrix": null,
+                "preparation_effects": null,
+                "absorption_evidence": null,
+                "observations": [
+                  {
+                    "key": "resistant_starch_reheated_white_rice",
+                    "label": "Resistant starch",
+                    "substance_id": "resistant-starch",
+                    "value": 1.65,
+                    "unit": "g",
+                    "basis": "per 100 g cooked, refrigerated and reheated rice",
+                    "measurement_kind": "measured",
+                    "rank_eligible": false,
+                    "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+                    "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+                    "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+                    "source_reference": "#food-source-3",
+                    "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+                    "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+                    "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+                    "public_display": "table",
+                    "omit_substance_card": true,
+                    "range": null,
+                    "material": "Tested white rice cooked, refrigerated and reheated",
+                    "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+                    "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+                    "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+                    "verified": true,
+                    "nutrition_value_reviews": [],
+                    "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+                    "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+                    "comparison_group": null,
+                    "low": 1650,
+                    "high": 1650,
+                    "display": "1.65 g"
+                  }
+                ],
+                "presence_records": [
+                  {
+                    "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+                    "evidence": "Sonia et al. (2015)",
+                    "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+                    "source_reference": "#food-source-3",
+                    "citation_keys": [],
+                    "relationship_type": "contains",
+                    "presence_status": "product_or_preparation_dependent",
+                    "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+                  },
+                  {
+                    "key": "resistant_starch_reheated_white_rice",
+                    "label": "Resistant starch",
+                    "substance_id": "resistant-starch",
+                    "value": 1.65,
+                    "unit": "g",
+                    "basis": "per 100 g cooked, refrigerated and reheated rice",
+                    "measurement_kind": "measured",
+                    "rank_eligible": false,
+                    "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+                    "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+                    "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+                    "source_reference": "#food-source-3",
+                    "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+                    "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+                    "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+                    "public_display": "table",
+                    "omit_substance_card": true,
+                    "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+                    "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+                    "presence_status": "qualitative",
+                    "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+                  }
+                ],
+                "qualification": [],
+                "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
                 "substance_title": "Resistant starch",
                 "mapping_status": "verified",
                 "delivery": "precursor-source",
@@ -11289,7 +11062,7 @@
     },
     {
       "operation": "Maintain epithelial tight junction integrity and selective permeability at the gut lining.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM1-PM1::PM1-KC1-UPSTREAM-3",
       "brs": "BRS5",
@@ -11305,7 +11078,7 @@
         "addressability": null,
         "claim_ceiling": "dietary-provision"
       },
-      "biological_role": "Resistant starch supplies colonic microbes whose fermentation products contribute upstream to epithelial barrier biology.",
+      "biological_role": "Tested resistant-starch preparations deliver starch to the end of the small intestine. Recovered material can supply fermentable substrate under the tested conditions.",
       "dietary_input": true,
       "dietary_input_note": "Accepted upstream dietary constituent provision is distinct from the pool/constraint reference. Existing role, conditional scope and limitations remain unchanged.",
       "dietary_input_flags": [],
@@ -11337,13 +11110,14 @@
       "source_record": "docs/biological-targets/brs5/fm1/brs5-fm1-pm1-gut-barrier-tight-junction-integrity.mdx#dietary_input_traceability/PM1-KC1-UPSTREAM-3",
       "evidence": {
         "finding_ids": [
-          "PM1-F7"
+          "PM1-F7",
+          "PM1-F13"
         ],
         "citation_keys": [
           "sobh_tolerability_2022"
         ]
       },
-      "limitation": "Response varies with starch type, preparation, dose and microbiota. Faecal short-chain fatty acids do not measure epithelial delivery or establish human tight-junction improvement; resistant potato starch results do not establish effects for every RS2 or RS3 preparation.",
+      "limitation": "Bounded to the tested preparations and fermentable resource availability. Ileostomy recovery and ex-vivo fermentation do not quantify in-vivo microbial utilisation, specific metabolite production or epithelial delivery, or regulation of tight junctions.",
       "derived_target_atom_id": null,
       "derived_target": null,
       "qualification": "Accepted upstream dietary constituent provision is distinct from the pool/constraint reference. Existing role, conditional scope and limitations remain unchanged. Supported upstream resource supply; not reclassified as limiting iKC applicability.",
@@ -11358,7 +11132,7 @@
     },
     {
       "operation": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM1-PM2::PM2-DIT-1",
       "brs": "BRS5",
@@ -11375,8 +11149,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "Oligofructose lowered plasma LPS in adults with overweight/obesity; separate obese-mouse experiments support a GLP-2-sensitive barrier route.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11401,47 +11175,14 @@
       "limitation": "The human result used 21 g/day for 12 weeks in 37 adults; it does not establish nutritional necessity, clinical benefit or equivalent effects from every food or fibre.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Oligofructose",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM2",
-      "canonical_supply_owner": [],
-      "food_delivery_assessment": {
-        "review_date": "2026-10-26",
-        "status": "no-ordinary-food-source",
-        "classification": "E",
-        "reason": "The admitted oligofructose exposure is a defined inulin-hydrolysate preparation. Native food FOS fractions do not establish an equivalent chain-length mixture or supplement exposure.",
-        "sources": [
-          "https://doi.org/10.1080/10942912.2012.680221",
-          "https://doi.org/10.1093/jn/137.11.2493S"
-        ],
-        "admission_changed": false
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Oligofructose: The admitted oligofructose exposure is a defined inulin-hydrolysate preparation. Native food FOS fractions do not establish an equivalent chain-length mixture or supplement exposure."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM1-PM2::PM2-DIT-2",
       "brs": "BRS5",
@@ -11458,8 +11199,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "In aged female mice on a high-fat diet, adding 20% type 2 resistant starch lowered serum and faecal LPS and increased colonic mucin.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11483,36 +11224,14 @@
       "limitation": "Sixteen-week mouse protocol; no human dose or equivalence to cooled potatoes, rice or green bananas. Measured metabolite changes do not prove SCFA mediation.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Type 2 resistant starch (tested aged-mouse exposure)",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM2",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Type 2 resistant starch (tested aged-mouse exposure): Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": {
         "kind": "dietary-matrix",
         "pm_atom_id": "BRS5-FM1-PM2::PM2-DIT-3",
@@ -11534,8 +11253,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "In twenty healthy adults, serum endotoxin was lower after the tested fish-oil-containing n-3 meal than after the tested coconut-oil-rich meal.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11559,37 +11278,14 @@
       "limitation": "Acute comparison of entire meals with differing fatty-acid profiles. Differences from the lower-fat olive-oil control were not significant. No isolated DHA/EPA effect, cofactor status, chronic containment or inflammation benefit established.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "resolved-pm-source-atom Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Fish-oil-containing meal (tested comparison)",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "resolved-pm-source-atom Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM2",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Fish-oil-containing meal (tested comparison): canonical substance identity unresolved.",
-        "Fish-oil-containing meal (tested comparison): Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": {
         "kind": "preparation-characteristic",
         "pm_atom_id": "BRS5-FM1-PM2::PM2-DIT-4",
@@ -11611,8 +11307,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "In eight obese men, the same 40 g milk-fat load as an emulsion produced a higher early chylomicron-LPS peak but a lower eight-hour plasma LPS area than a spread.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11636,33 +11332,10 @@
       "limitation": "Eight normal-weight men did not show the same area difference. Physical emulsification is not equivalent to every emulsifier additive; no general avoidance rule or clinical benefit follows.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "resolved-pm-source-atom Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Milk-fat physical structure (tested comparison)",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "resolved-pm-source-atom Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM2",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "unresolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Milk-fat physical structure (tested comparison): canonical substance identity unresolved.",
-        "Milk-fat physical structure (tested comparison): Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Limit host exposure to bacterial endotoxin and related inflammatory microbial products.",
@@ -11776,7 +11449,7 @@
     },
     {
       "operation": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM1-PM3::PM3-DIT-1",
       "brs": "BRS5",
@@ -11793,8 +11466,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "In Western-diet mice, this inulin preparation prevented increased inner-colonic mucus penetrability; mucus growth was not restored.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11818,35 +11491,14 @@
       "limitation": "A defined mouse exposure, not an indispensable nutrient or a human dose recommendation. The responsible microbial effector was not isolated; combining it with NCC2705 did not preserve the penetrability effect.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Oligofructose-enriched inulin",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM3",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Oligofructose-enriched inulin: Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Support intestinal mucus maintenance and mucosal immune regulation through defined microbial activities.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM1-PM3::PM3-DIT-2",
       "brs": "BRS5",
@@ -11863,8 +11515,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "Administering this exact strain prevented reduced colonic mucus growth in Western-diet mice.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -11888,32 +11540,10 @@
       "limitation": "Strain-specific preclinical modulation does not establish a human dietary requirement, clinical benefit or equivalence to fermented foods. Penetrability and thickness were not restored by the strain.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Bifidobacterium longum NCC2705",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM1-PM3",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Bifidobacterium longum NCC2705: Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "id": "BRS5-FM2-PM4::PM4-KC1-SUPPLY",
@@ -13056,6 +12686,110 @@
             }
           ],
           "substance_title": "Resistant starch"
+        },
+        {
+          "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+          "substance_id": "resistant-starch",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "range": null,
+              "material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "comparison_group": null,
+              "low": 1650,
+              "high": 1650,
+              "display": "1.65 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            },
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "presence_status": "qualitative",
+              "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Resistant starch"
         }
       ],
       "food_target_reconciliations": [
@@ -14149,6 +13883,110 @@
             }
           ],
           "substance_title": "Resistant starch"
+        },
+        {
+          "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+          "substance_id": "resistant-starch",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "range": null,
+              "material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "comparison_group": null,
+              "low": 1650,
+              "high": 1650,
+              "display": "1.65 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            },
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "presence_status": "qualitative",
+              "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Resistant starch"
         }
       ],
       "food_target_reconciliations": [
@@ -14367,8 +14205,8 @@
         "claim_ceiling": "biological-dependency"
       },
       "biological_role": "The studied FOS/GOS mixture is a candidate microbial carbohydrate substrate; the corrected study does not sufficiently establish the existing PM-specific Capacity admission.",
-      "dietary_input": true,
-      "dietary_input_note": "Historical Type A/Direct record retained; current scientific admission requires review and is excluded from admitted manuscript food-target output. Dietary input Yes records historical dietary applicability, not renewed approval.",
+      "dietary_input": false,
+      "dietary_input_note": "The studied FOS/GOS mixture remains unresolved for PM-specific admission. This result supplies no dietary provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -14392,32 +14230,10 @@
       "limitation": "Requiring review: distinguish the studied mixture from individual FOS/GOS constituents, substrate utilisation from measured SCFA production, and SCFAs generally from butyrate. Ileal observations do not establish colonic absence; separate SCFA infusion and modelled estimates do not directly trace substrate conversion.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. Historical Type A/Direct record retained; current scientific admission requires review and is excluded from admitted manuscript food-target output. Dietary input Yes records historical dietary applicability, not renewed approval.",
-      "presentations": [
-        {
-          "label": "Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation)",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. The studied FOS/GOS mixture remains unresolved for PM-specific admission. This result supplies no dietary provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM2-PM5",
-      "canonical_supply_owner": [],
-      "scientific_admission": "unresolved",
-      "admission_basis": "versioned-assessment",
-      "admission_errors": [
-        "functional_dependency-unresolved"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation): Scientific admission requires review. Historical mixture-specific Capacity admission requires review: limited anatomical observations and indirect/modelled results do not sufficiently establish the existing substrate-to-SCFA claim; no independent constituent or butyrate admission is made.",
-        "Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation): Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
@@ -15562,6 +15378,9 @@
             {
               "key": "ellagitannins_commercial_juice",
               "label": "Ellagitannins",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
               "value": 156.17,
               "unit": "mg",
               "basis": "per 100 mL",
@@ -15582,7 +15401,6 @@
               "nutrition_value_reviews": [],
               "limitations": "Gil et al. 2000 Table 3, juice 3: gallagyl-type tannins 1561.7 mg/L, including punicalagin. Commercial whole-fruit pressing extracts rind tannins. This is not free ellagic acid and not a fresh-aril value.",
               "id": "docs/foods/pomegranates.md#nutrition_supplementary_sources/ellagitannins_commercial_juice",
-              "rank_eligible": false,
               "comparison_group": null,
               "low": 156.17,
               "high": 156.17,
@@ -15603,6 +15421,9 @@
             {
               "key": "ellagitannins_commercial_juice",
               "label": "Ellagitannins",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
               "value": 156.17,
               "unit": "mg",
               "basis": "per 100 mL",
@@ -16483,7 +16304,7 @@
     },
     {
       "operation": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM3-PM7::PM7-DIT-1",
       "brs": "BRS5",
@@ -16500,8 +16321,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "This exact strain elicited vagus-dependent receptor-transcript and behavioural responses in mice.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -16526,36 +16347,14 @@
       "limitation": "The human placebo-controlled trial did not reproduce overall stress/cognitive benefit. No generic probiotic, fermented-food or nutritional-necessity claim.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Lactobacillus rhamnosus JB-1",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM3-PM7",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Lactobacillus rhamnosus JB-1: Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM3-PM7::PM7-DIT-2",
       "brs": "BRS5",
@@ -16572,8 +16371,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "Luminal glucose acted as a sensory stimulus in the tested mouse neuropod–vagal circuit.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Glucose was a defined luminal stimulus in the tested mouse circuit. The response supplies no PM-specific dietary provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -16597,246 +16396,10 @@
       "limitation": "Experimental neural response is not an optimal intake, an inadequacy threshold or benefit from more sugar.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Glucose",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "PM identity says missing; canonical registry now resolves. Scientific admission unchanged. Glucose was a defined luminal stimulus in the tested mouse circuit. The response supplies no PM-specific dietary provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM3-PM7",
-      "canonical_supply_owner": [],
-      "food_delivery_assessment": {
-        "review_date": "2026-10-26",
-        "status": "verified-quantitative",
-        "classification": "B",
-        "sources": [
-          "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-          "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-          "https://fdc.nal.usda.gov/food-details/169640/nutrients"
-        ],
-        "admission_changed": false
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "food_target_mapping": "verified",
-      "food_targets": [
-        {
-          "id": "bananas::glucose::bananas raw::raw",
-          "substance_id": "glucose",
-          "food_id": "bananas",
-          "food_title": "Bananas",
-          "food_page": "/docs/foods/bananas",
-          "food_record": "docs/foods/bananas.md",
-          "material": "Bananas, raw",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": "glucose",
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "glucose_sr_173944",
-              "label": "Glucose",
-              "substance_id": "glucose",
-              "value": 4.98,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-              "source_note": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "evidence_material": "Bananas, raw",
-              "preparation_state": "raw",
-              "fdc_id": 173944,
-              "evidence_status": "supported",
-              "public_display": "public",
-              "range": null,
-              "material": "Bananas, raw",
-              "preparation": "raw",
-              "record": "docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944",
-              "source_record": "docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "id": "docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 4980,
-              "high": 4980,
-              "display": "4.98 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/bananas.md#substance_relationships/Glucose",
-              "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-              "source_reference": null,
-              "citation_keys": [
-                "usda_sr_foodless_targets_2018"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "supported-qualitative",
-              "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-            },
-            {
-              "key": "glucose_sr_173944",
-              "label": "Glucose",
-              "substance_id": "glucose",
-              "value": 4.98,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-              "source_note": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "evidence_material": "Bananas, raw",
-              "preparation_state": "raw",
-              "fdc_id": 173944,
-              "evidence_status": "supported",
-              "public_display": "public",
-              "record": "docs/foods/bananas.md#nutrition_supplementary_sources/glucose_sr_173944",
-              "evidence": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "source_reference": null,
-              "presence_status": "qualitative",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "food_delivery_notes": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus.",
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/bananas.md#substance_relationships/Glucose",
-              "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-              "source_reference": null,
-              "citation_keys": [
-                "usda_sr_foodless_targets_2018"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "supported-qualitative",
-              "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Glucose"
-        },
-        {
-          "id": "grapes::glucose::grapes red or green european type such as thompson seedless raw::raw",
-          "substance_id": "glucose",
-          "food_id": "grapes",
-          "food_title": "Grapes",
-          "food_page": "/docs/foods/grapes",
-          "food_record": "docs/foods/grapes.md",
-          "material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": "glucose",
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "glucose_sr_174683",
-              "label": "Glucose",
-              "substance_id": "glucose",
-              "value": 7.2,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-              "source_note": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "evidence_material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-              "preparation_state": "raw",
-              "fdc_id": 174683,
-              "evidence_status": "supported",
-              "public_display": "public",
-              "range": null,
-              "material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-              "preparation": "raw",
-              "record": "docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683",
-              "source_record": "docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "id": "docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 7200,
-              "high": 7200,
-              "display": "7.2 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/grapes.md#substance_relationships/Glucose",
-              "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-              "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-              "source_reference": null,
-              "citation_keys": [
-                "usda_sr_foodless_targets_2018"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "supported-qualitative",
-              "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-            },
-            {
-              "key": "glucose_sr_174683",
-              "label": "Glucose",
-              "substance_id": "glucose",
-              "value": 7.2,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-              "source_note": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "evidence_material": "Grapes, red or green (European type, such as Thompson seedless), raw",
-              "preparation_state": "raw",
-              "fdc_id": 174683,
-              "evidence_status": "supported",
-              "public_display": "public",
-              "record": "docs/foods/grapes.md#nutrition_supplementary_sources/glucose_sr_174683",
-              "evidence": "USDA SR Legacy glucose (nutrient 1011), distinct from total sugars. Exact source food and form retained.",
-              "source_reference": null,
-              "presence_status": "qualitative",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "food_delivery_notes": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus.",
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/grapes.md#substance_relationships/Glucose",
-              "evidence": "USDA SR Legacy nutrient 1011 reports glucose separately from fructose, sucrose, total sugars and carbohydrate.",
-              "source_url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
-              "source_reference": null,
-              "citation_keys": [
-                "usda_sr_foodless_targets_2018"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "supported-qualitative",
-              "limitations": "Composition only; ripeness, cultivar and product vary. Not evidence that ordinary portions reproduce an experimental intestinal glucose stimulus."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Glucose"
-        }
-      ],
-      "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "canonical_supply_owner": []
     },
     {
       "operation": "Maintain gut-to-brain nerve signalling through the vagus nerve and enteric nervous system.",
@@ -16934,7 +16497,7 @@
           ]
         },
         "assessment_date": "2026-10-23",
-        "assessment_limitations": "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better.",
+        "assessment_limitations": "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit.",
         "review_source": "system/reviews/deferred-stage2ab-2026-10-23/assessment-plan.json#BRS5-FM3-PM7"
       },
       "historical_admission": false,
@@ -16955,7 +16518,7 @@
       },
       "biological_role": "Linoleic acid engages intestinal fatty-acid sensing and vagal/brainstem nutrient signalling in the tested mouse circuits.",
       "dietary_input": true,
-      "dietary_input_note": "Admitted provision/exposure is distinct from a food-specific intervention effect.",
+      "dietary_input_note": "Feinle et al. tested a mixed-triglyceride emulsion infused into the duodenum with and without lipase inhibition in humans. The study supports the digestion step through gut-hormone and motility responses. It did not measure linoleic-acid-specific vagal activity.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -16973,13 +16536,14 @@
           "PM7-F3"
         ],
         "citation_keys": [
-          "li_gut_brain_fat_2022"
+          "li_gut_brain_fat_2022",
+          "feinle_duodenal_fat_digestion_2003"
         ]
       },
-      "limitation": "This is physiological nutrient sensing, not a beneficial direction or a need to increase linoleic acid. Human food-level circuit responses, vagal tone, ADHD and clinical benefits were not established. Foods generally supply esterified fatty acids released during digestion; the experimental free-fatty-acid stimulus is not a demonstrated food effect. More signalling is not automatically better.",
+      "limitation": "The study tested a free-fatty-acid stimulus delivered directly into the mouse intestine. Foods typically supply linoleic acid in esterified form, from which digestion releases fatty acids. Whether ordinary meals reproduce the tested neural response in humans remains unknown. The study did not establish a dietary dose–response, a change in baseline vagal tone, or any ADHD or clinical benefit.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Admitted provision/exposure is distinct from a food-specific intervention effect.",
+      "qualification": "Feinle et al. tested a mixed-triglyceride emulsion infused into the duodenum with and without lipase inhibition in humans. The study supports the digestion step through gut-hormone and motility responses. It did not measure linoleic-acid-specific vagal activity.",
       "presentations": [
         {
           "label": "Linoleic acid",
@@ -18239,7 +17803,7 @@
     },
     {
       "operation": "Maintain gut-side processing that shapes neurotransmitter precursor availability.",
-      "historical_admission": true,
+      "historical_admission": false,
       "source_identity": null,
       "id": "BRS5-FM3-PM8::PM8-DIT-2",
       "brs": "BRS5",
@@ -18256,8 +17820,8 @@
         "claim_ceiling": "modulation-demonstrated"
       },
       "biological_role": "The tested pectin supplies cross-fed carbohydrate that redirects microbial tryptophan processing.",
-      "dietary_input": true,
-      "dietary_input_note": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
+      "dietary_input": false,
+      "dietary_input_note": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
       "dietary_input_flags": [],
       "accounting": "A",
       "accounting_label": "PM-owned dietary relationship",
@@ -18281,32 +17845,10 @@
       "limitation": "The experiment does not establish equivalence to all fibre or pectin foods, a human intake recommendation or brain neurotransmitter benefit.",
       "derived_target_atom_id": null,
       "derived_target": null,
-      "qualification": "Dietary applicability is already admitted in the Direct/Derived section. This does not establish ordinary-food equivalence, a quantitative requirement, extra-intake benefit or independent supply of a derived product.",
-      "presentations": [
-        {
-          "label": "Apple pectin (studied preparation)",
-          "section": "3.1.1"
-        }
-      ],
+      "qualification": "Evidence is specific to the tested protocol. This record supplies no dietary substance provision or food projection.",
+      "presentations": [],
       "relationship_owner": "BRS5-FM3-PM8",
-      "canonical_supply_owner": [],
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "admission_errors": [
-        "section-input-type-ineligible",
-        "scientific-assessment-missing"
-      ],
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "unresolved"
-      },
-      "food_target_mapping": "unresolved",
-      "food_targets": [],
-      "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Apple pectin (studied preparation): Food ontology coverage unresolved."
-      ]
+      "canonical_supply_owner": []
     },
     {
       "operation": "Maintain gut-side processing that shapes neurotransmitter precursor availability.",
@@ -18501,7 +18043,7 @@
         ],
         "admission_changed": false
       },
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM1-PM2::PM2-DIT-1"
       ]
@@ -18516,7 +18058,7 @@
       "identity_registered": true,
       "network_activation": "held",
       "parent_substance_id": "resistant-starch",
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM1-PM2::PM2-DIT-2"
       ]
@@ -18543,7 +18085,7 @@
       "identity_registered": true,
       "network_activation": "held",
       "parent_substance_id": "inulin",
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM1-PM3::PM3-DIT-1"
       ]
@@ -18558,7 +18100,7 @@
       "identity_registered": true,
       "network_activation": "held",
       "parent_substance_id": "bifidobacterium-longum",
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM1-PM3::PM3-DIT-2"
       ]
@@ -18669,7 +18211,7 @@
       "identity_registered": true,
       "network_activation": "held",
       "parent_substance_id": "lacticaseibacillus-rhamnosus",
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM3-PM7::PM7-DIT-1"
       ]
@@ -18692,7 +18234,7 @@
         ],
         "admission_changed": false
       },
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM3-PM7::PM7-DIT-2"
       ]
@@ -18752,7 +18294,7 @@
       "identity_registered": true,
       "network_activation": "held",
       "parent_substance_id": "pectin",
-      "dietary_accounted": true,
+      "dietary_accounted": false,
       "relationships": [
         "BRS5-FM3-PM8::PM8-DIT-2"
       ]
@@ -37327,6 +36869,9 @@
         {
           "key": "ellagitannins_commercial_juice",
           "label": "Ellagitannins",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
           "value": 156.17,
           "unit": "mg",
           "basis": "per 100 mL",
@@ -37347,7 +36892,6 @@
           "nutrition_value_reviews": [],
           "limitations": "Gil et al. 2000 Table 3, juice 3: gallagyl-type tannins 1561.7 mg/L, including punicalagin. Commercial whole-fruit pressing extracts rind tannins. This is not free ellagic acid and not a fresh-aril value.",
           "id": "docs/foods/pomegranates.md#nutrition_supplementary_sources/ellagitannins_commercial_juice",
-          "rank_eligible": false,
           "comparison_group": null,
           "low": 156.17,
           "high": 156.17,
@@ -37368,6 +36912,9 @@
         {
           "key": "ellagitannins_commercial_juice",
           "label": "Ellagitannins",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Sample-specific gallagyl-type tannins by juice volume; no comparable mass-based total ellagitannin pool.",
           "value": 156.17,
           "unit": "mg",
           "basis": "per 100 mL",
@@ -38810,6 +38357,126 @@
       ],
       "presence_records": [],
       "qualification": []
+    },
+    {
+      "id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Brown basmati and white basmati, distinct CoFID entries",
+      "preparation": "Boiled in unsalted water",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page."
+    },
+    {
+      "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+      "substance_id": "resistant-starch",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Tested white rice cooked, refrigerated and reheated",
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "resistant_starch_reheated_white_rice",
+          "label": "Resistant starch",
+          "substance_id": "resistant-starch",
+          "value": 1.65,
+          "unit": "g",
+          "basis": "per 100 g cooked, refrigerated and reheated rice",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+          "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "source_reference": "#food-source-3",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+          "public_display": "table",
+          "omit_substance_card": true,
+          "range": null,
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "comparison_group": null,
+          "low": 1650,
+          "high": 1650,
+          "display": "1.65 g"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        },
+        {
+          "key": "resistant_starch_reheated_white_rice",
+          "label": "Resistant starch",
+          "substance_id": "resistant-starch",
+          "value": 1.65,
+          "unit": "g",
+          "basis": "per 100 g cooked, refrigerated and reheated rice",
+          "measurement_kind": "measured",
+          "rank_eligible": false,
+          "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+          "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "source_reference": "#food-source-3",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+          "public_display": "table",
+          "omit_substance_card": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+          "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+          "presence_status": "qualitative",
+          "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation."
     },
     {
       "id": "rice::magnesium::rice white long grain regular raw unenriched::raw",
@@ -46273,10 +45940,9 @@
         "vitamin-a",
         "zinc",
         "resistant-starch",
-        "glucose",
         "linoleic-acid"
       ],
-      "unique_input_coverage": 5,
+      "unique_input_coverage": 4,
       "biological_reach": 4,
       "connected_pms": [
         "BRS5-FM1-PM1",
@@ -47781,10 +47447,9 @@
       "unique_dietary_inputs": [
         "vitamin-a",
         "zinc",
-        "glucose",
         "linoleic-acid"
       ],
-      "unique_input_coverage": 4,
+      "unique_input_coverage": 3,
       "biological_reach": 2,
       "connected_pms": [
         "BRS5-FM1-PM1",
@@ -49154,21 +48819,29 @@
       "page": "/docs/foods/rice",
       "substance_ids": [
         "magnesium",
+        "resistant-starch",
         "zinc",
         "linoleic-acid"
       ],
       "unique_dietary_inputs": [
         "zinc",
+        "resistant-starch",
         "linoleic-acid"
       ],
-      "unique_input_coverage": 2,
-      "biological_reach": 2,
+      "unique_input_coverage": 3,
+      "biological_reach": 4,
       "connected_pms": [
         "BRS5-FM1-PM1",
+        "BRS5-FM2-PM4",
+        "BRS5-FM2-PM5",
         "BRS5-FM3-PM7"
       ],
-      "shared_pools": [],
+      "shared_pools": [
+        "BRS5(KC1)"
+      ],
       "sources": [
+        "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+        "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
         "rice::magnesium::rice white long grain regular raw unenriched::raw",
         "rice::zinc::rice white long grain regular raw unenriched::raw",
         "rice::linoleic-acid::rice white long grain regular raw unenriched::raw"
@@ -50452,6 +50125,56 @@
       ]
     },
     {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM2",
+      "id": "PM2-DIT-1"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM2",
+      "id": "PM2-DIT-2"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM2",
+      "id": "PM2-DIT-3"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM2",
+      "id": "PM2-DIT-4"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM3",
+      "id": "PM3-DIT-1"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM1-PM3",
+      "id": "PM3-DIT-2"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM2-PM5",
+      "id": "PM5-DIT-2"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM3-PM7",
+      "id": "PM7-DIT-1"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM3-PM7",
+      "id": "PM7-DIT-2"
+    },
+    {
+      "kind": "unpresented-admitted-atom",
+      "pm_id": "BRS5-FM3-PM8",
+      "id": "PM8-DIT-2"
+    },
+    {
       "kind": "specialist-specification-not-joined",
       "food_id": "algal-oil",
       "record": "docs/foods/algal-oil.md",
@@ -50474,60 +50197,6 @@
       "kind": "mapping-gap",
       "relationship_id": "BRS5-FM1-PM1::PM1-KC1-UPSTREAM-1",
       "input": "FOS/GOS",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM2::PM2-DIT-1",
-      "input": "Oligofructose",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM2::PM2-DIT-2",
-      "input": "Type 2 resistant starch (tested aged-mouse exposure)",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM2::PM2-DIT-3",
-      "input": "Fish-oil-containing meal (tested comparison)",
-      "reason": "Identity/compound-class mapping unresolved; no dietary equivalent inferred."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM2::PM2-DIT-4",
-      "input": "Milk-fat physical structure (tested comparison)",
-      "reason": "Identity/compound-class mapping unresolved; no dietary equivalent inferred."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM3::PM3-DIT-1",
-      "input": "Oligofructose-enriched inulin",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM1-PM3::PM3-DIT-2",
-      "input": "Bifidobacterium longum NCC2705",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM2-PM5::PM5-DIT-2",
-      "input": "Fructo-oligosaccharides / galacto-oligosaccharides (studied preparation)",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM3-PM7::PM7-DIT-1",
-      "input": "Lactobacillus rhamnosus JB-1",
-      "reason": "No supported canonical food-source record found."
-    },
-    {
-      "kind": "mapping-gap",
-      "relationship_id": "BRS5-FM3-PM8::PM8-DIT-2",
-      "input": "Apple pectin (studied preparation)",
       "reason": "No supported canonical food-source record found."
     }
   ],
@@ -50584,8 +50253,8 @@
   ],
   "summary": {
     "dietary_input": {
-      "yes": 29,
-      "no": 11,
+      "yes": 19,
+      "no": 21,
       "unset": 2
     },
     "pms": 8,
@@ -50598,12 +50267,12 @@
       "E": 7,
       "unresolved": 0
     },
-    "unique_dietary_substances": 20,
+    "unique_dietary_substances": 13,
     "unique_shared_pools": 1,
-    "food_source_materials": 551,
-    "quantified_observations": 521,
-    "qualitative_materials": 40,
-    "gaps": 15,
+    "food_source_materials": 553,
+    "quantified_observations": 522,
+    "qualitative_materials": 42,
+    "gaps": 16,
     "conflicts": 7
   }
 }

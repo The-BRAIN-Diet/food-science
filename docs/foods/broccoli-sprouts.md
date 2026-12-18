@@ -236,7 +236,7 @@ Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act 
 
 <NutritionalGuidanceAndSafety>
 
-- **Raw sprout safety.** Cooking sprouts until steaming hot throughout is the safest option. If serving them raw, choose sprouts specifically labelled ready to eat and follow storage and use-by instructions. Pregnant people, young children, older adults and people with weakened immune systems should avoid raw sprouts. Rinsing alone cannot reliably remove pathogens [[5]](#food-source-5) [[6]](#food-source-6).
+- **Raw sprout safety.** Cooking sprouts until steaming hot throughout is the safest option. UK guidance advises choosing sprouts specifically labelled ready to eat if serving them raw and following the storage and use-by instructions. US CDC and Irish FSAI guidance advises people at higher risk of foodborne illness to avoid raw sprouts, including pregnant people, young children, older adults and those with weakened immune systems. Rinsing alone cannot reliably remove pathogens [[5]](#food-source-5) [[6]](#food-source-6).
 
 </NutritionalGuidanceAndSafety>
 

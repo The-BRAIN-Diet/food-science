@@ -1023,6 +1023,59 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
@@ -4850,6 +4903,60 @@
         ]
       },
       "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Manganese",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -9345,6 +9452,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
@@ -13692,6 +13851,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Brown basmati and white basmati, distinct CoFID entries",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "Boiled in unsalted water",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
@@ -15495,6 +15706,58 @@
         "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
     }
   ],
   "cursor_queue": [
@@ -15693,7 +15956,7 @@
   "pattern_candidates": [],
   "scope": "BRS3",
   "schema_version": 4,
-  "source_revision": 1794678169214.678,
+  "source_revision": 1797261077147.3496,
   "pilot_pms": [
     "BRS3-FM1-PM1",
     "BRS3-FM1-PM2",
@@ -17607,6 +17870,54 @@
           "substance_title": "Selenium"
         },
         {
+          "id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+          "substance_id": "selenium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Brown basmati and white basmati, distinct CoFID entries",
+          "preparation": "Boiled in unsalted water",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
           "id": "salmon::selenium::fish salmon atlantic farmed raw::raw",
           "substance_id": "selenium",
           "food_id": "salmon",
@@ -18194,6 +18505,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
+          "id": "salmon::selenium::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "selenium",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 0.0414,
+              "high": 0.0414,
+              "display": "41.4 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -22036,6 +22467,80 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "Copper"
+        },
+        {
+          "id": "liver::copper::beef variety meats and by products liver raw::raw",
+          "substance_id": "copper",
+          "food_id": "liver",
+          "food_title": "Liver (beef)",
+          "food_page": "/docs/foods/liver",
+          "food_record": "docs/foods/liver.md",
+          "material": "Beef, variety meats and by-products, liver, raw",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Beef, variety meats and by-products, liver, raw",
+                "fdc_id": 169451,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 9.755,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Beef, variety meats and by-products, liver, raw",
+              "preparation": "raw",
+              "record": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+              "source_record": "docs/foods/liver.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::raw",
+              "low": 9.755,
+              "high": 9.755,
+              "display": "9.755 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/liver.md#substance_relationships/Copper",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/liver.md#substance_relationships/Copper",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Copper"
         }
       ],
       "food_target_reconciliations": [],
@@ -23249,6 +23754,54 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports manganese in Quinoa, uncooked."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Manganese"
+        },
+        {
+          "id": "rice::manganese::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+          "substance_id": "manganese",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Brown basmati and white basmati, distinct CoFID entries",
+          "preparation": "Boiled in unsalted water",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Manganese",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Manganese",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more."
             }
           ],
           "delivery": "direct-input-source",
@@ -27420,6 +27973,80 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Iron"
+        },
+        {
+          "id": "kimchi::iron::cabbage kimchi::unspecified",
+          "substance_id": "iron",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 2.5,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 2.5,
+              "high": 2.5,
+              "display": "2.5 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Iron"
         }
       ],
       "food_target_reconciliations": [],
@@ -29513,6 +30140,54 @@
           "substance_title": "Selenium"
         },
         {
+          "id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+          "substance_id": "selenium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Brown basmati and white basmati, distinct CoFID entries",
+          "preparation": "Boiled in unsalted water",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
           "id": "salmon::selenium::fish salmon atlantic farmed raw::raw",
           "substance_id": "selenium",
           "food_id": "salmon",
@@ -30100,6 +30775,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
+          "id": "salmon::selenium::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "selenium",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 0.0414,
+              "high": 0.0414,
+              "display": "41.4 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -35399,6 +36194,54 @@
           "substance_title": "Selenium"
         },
         {
+          "id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+          "substance_id": "selenium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Brown basmati and white basmati, distinct CoFID entries",
+          "preparation": "Boiled in unsalted water",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Selenium",
+              "evidence": "CoFID 2021, entries 11-867 and 11-858",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
           "id": "salmon::selenium::fish salmon atlantic farmed raw::raw",
           "substance_id": "selenium",
           "food_id": "salmon",
@@ -35986,6 +36829,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        },
+        {
+          "id": "salmon::selenium::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "selenium",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 0.0414,
+              "high": 0.0414,
+              "display": "41.4 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "selenium_cooked_usda_175168",
+              "label": "Selenium (cooked salmon)",
+              "substance_id": "selenium",
+              "value": 41.4,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918252.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -37071,6 +38034,126 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "EPA (Eicosapentaenoic Acid)"
+        },
+        {
+          "id": "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 690,
+              "high": 690,
+              "display": "690 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "EPA (Eicosapentaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
@@ -38071,6 +39154,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Fish, tuna, fresh, bluefin, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -67535,7 +68738,18 @@
           "display": "2.5 mg"
         }
       ],
-      "presence_records": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -83330,6 +84544,102 @@
       ],
       "presence_records": [],
       "qualification": []
+    },
+    {
+      "id": "rice::manganese::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+      "substance_id": "manganese",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Brown basmati and white basmati, distinct CoFID entries",
+      "preparation": "Boiled in unsalted water",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Manganese",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "0.57 mg in brown basmati and 0.20 mg in white basmati per 100 g cooked. Both contribute manganese; the brown entry contains more."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page."
+    },
+    {
+      "id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Brown basmati and white basmati, distinct CoFID entries",
+      "preparation": "Boiled in unsalted water",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Magnesium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "44 mg in brown basmati and 6 mg in white basmati per 100 g cooked. The brown entry is the more substantial source."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page."
+    },
+    {
+      "id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+      "substance_id": "selenium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "Brown basmati and white basmati, distinct CoFID entries",
+      "preparation": "Boiled in unsalted water",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Selenium",
+          "evidence": "CoFID 2021, entries 11-867 and 11-858",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "6 µg in brown basmati and 5 µg in white basmati per 100 g cooked. Selenium content can vary with growing conditions."
+        }
+      ],
+      "qualification": [],
+      "food_delivery_notes": "Cooked brown and white basmati differ in measured content. See the side-by-side cooked composition table on the Rice page."
     },
     {
       "id": "rice::vitamin-e::rice white long grain regular raw unenriched::raw",
@@ -99981,8 +101291,8 @@
         "iron",
         "vitamin-e",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 9,
       "biological_reach": 4,
@@ -101801,8 +103111,8 @@
         "vitamin-e",
         "vitamin-c",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 10,
       "biological_reach": 4,
@@ -102249,8 +103559,8 @@
         "iron",
         "vitamin-e",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 9,
       "biological_reach": 4,
@@ -102782,8 +104092,8 @@
         "vitamin-e",
         "vitamin-c",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 10,
       "biological_reach": 4,
@@ -103415,8 +104725,8 @@
         "vitamin-e",
         "vitamin-c",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 10,
       "biological_reach": 4,
@@ -104725,14 +106035,14 @@
       "title": "Rice",
       "page": "/docs/foods/rice",
       "substance_ids": [
+        "manganese",
+        "magnesium",
+        "selenium",
         "vitamin-e",
         "iron",
-        "magnesium",
         "copper",
-        "manganese",
         "vitamin-b2",
-        "zinc",
-        "selenium"
+        "zinc"
       ],
       "unique_dietary_inputs": [
         "selenium",
@@ -104752,6 +106062,9 @@
       ],
       "shared_pools": [],
       "sources": [
+        "rice::manganese::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+        "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
+        "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
         "rice::vitamin-e::rice white long grain regular raw unenriched::raw",
         "rice::iron::rice white long grain regular raw unenriched::raw",
         "rice::magnesium::rice white long grain regular raw unenriched::raw",
@@ -105037,8 +106350,8 @@
         "iron",
         "vitamin-e",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 9,
       "biological_reach": 4,
@@ -106016,8 +107329,8 @@
         "iron",
         "vitamin-e",
         "vitamin-b2",
-        "dha-docosahexaenoic-acid",
-        "epa-eicosapentaenoic-acid"
+        "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid"
       ],
       "unique_input_coverage": 10,
       "biological_reach": 6,
@@ -106683,9 +107996,9 @@
     },
     "unique_dietary_substances": 14,
     "unique_shared_pools": 1,
-    "food_source_materials": 1255,
+    "food_source_materials": 1258,
     "quantified_observations": 1213,
-    "qualitative_materials": 46,
+    "qualitative_materials": 49,
     "gaps": 5,
     "conflicts": 0
   }
