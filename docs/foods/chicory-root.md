@@ -169,19 +169,39 @@ substance_relationships:
 main_image: /img/foods/chicory-root/chicory-root_medium.webp
 legacy_list_image: /img/foods/chicory-root/chicory-root_thumb.webp
 legacy_main_image: /img/foods/chicory-root/chicory-root_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Chicory root contains **fructans** at 8.40 ± 0.186 g per 100 g fresh weight. That figure is reported separately from fructooligosaccharides and is not a combined fructo-oligosaccharide and galacto-oligosaccharide amount [4]. The nutrient table is raw chicory root. Dietary fibre in that table is 1.5 g per 100 g and does not include inulin. Prebiotic fibres have been studied for gut–brain axis markers including cortisol response [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chicory root (and inulin ingredients) support fermentable-fibre diversity; typical use is as roasted drink or inulin additive rather than whole-root bulk intake [1,2].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Chicory root contains fructans, fermentable carbohydrates that gut microbes can use. Fresh root, roasted chicory drinks and isolated inulin are distinct preparations.
 
-- Fructans, 8.40 ± 0.186 g per 100 g fresh weight, reported separately from fructooligosaccharides [4]. The table’s 1.5 g fibre is dietary fibre and does not include this fructan figure.
-- Prebiotic intake studied for cortisol and emotional-bias endpoints [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Fructans, 8.40 ± 0.186 g per 100 g fresh weight, reported separately from fructooligosaccharides [[4]](#food-source-4). The table’s 1.5 g fibre is dietary fibre and does not include this fructan figure.
+- Prebiotic intake studied for cortisol and emotional-bias endpoints [[2]](#food-source-2).
 - Roasted chicory beverage is caffeine-free coffee substitute.
 - Introduce gradually to limit fermentative GI discomfort.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Start with a small amount if fermentable carbohydrates cause digestive symptoms. The measured fresh-root fructans do not give a dose for a cup of roasted chicory.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -195,24 +215,38 @@ Within the BRAIN Diet framework, chicory root (and inulin ingredients) support f
 - High inulin content
 - Supports Bifidobacterium and Akkermansia
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Chicory Root" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chicory Root" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] High inulin content — fermentable prebiotic fibre. Pouille & Ouaza 2022. [Chicory: Understanding the Effects and Effectors of This Functional Food](/docs/papers/BRAIN-Diet-References#pouille_chicory_2022)
+
+<span id="food-source-2" />
 
 [2] Prebiotic intake studied for cortisol and emotional-bias endpoints. Schmidt & Cowen 2015. [Prebiotic intake reduces the waking cortisol response and alters emotional bias in healthy volunteers](/docs/papers/BRAIN-Diet-References#schmidt_prebiotic_2015)
 
 <span id="food-source-3" />
 
-[3] [Chicory roots, raw (Cichorium intybus), USDA SR Legacy FDC 169993](https://tools.myfooddata.com/nutrition-facts/169993/wt1)
+[3] Source record (2026). [Chicory roots, raw (Cichorium intybus), USDA SR Legacy FDC 169993](/docs/papers/BRAIN-Diet-References#batchc_chicory_root_source_3). Undated source, accessed in 2026.
+
+<span id="food-source-4" />
 
 [4] Jovanovic-Malinovska et al. (2014). [Oligosaccharide profile in fruits and vegetables as sources of prebiotics and functional foods](/docs/papers/BRAIN-Diet-References#jovanovic_malinovska_food_oligosaccharides_2014). Chicory-root fructans were 8.40 ± 0.186 g per 100 g fresh weight, reported separately from fructooligosaccharides.

@@ -124,20 +124,40 @@ substance_relationships:
     source_url: http://phenol-explorer.eu/contents/graph?compound_id=291&experimental_method_group_id=2&food_id=786&unit_type=weight
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Capers are a condiment. Chromatography without hydrolysis reports a mean of **32.82 mg quercetin per 100 g** fresh weight in commercial Mediterranean capers, from 17 samples [1] [2]. Quercetin 3-O-rutinoside is a separate compound on the same record and is not included.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, capers remain a seasoning. High-flavonoid dietary patterns have been associated with cognitive endpoints in controlled trials [3]. Pickled varieties can be high in sodium — rinsing may be appropriate.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Capers are flower buds usually preserved in salt or brine. A few buds add sharpness and saltiness to a dish.
 
-- Quercetin mean 32.82 mg per 100 g fresh weight in commercial capers (chromatography without hydrolysis; n=17) [1] [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Quercetin mean 32.82 mg per 100 g fresh weight in commercial capers (chromatography without hydrolysis; n=17) [[1]](#food-source-1) [[2]](#food-source-2).
 - This value is not the USDA canned-capers flavonoid panel and not quercetin 3-O-rutinoside.
 - Low energy density (23 kcal per 100 g); practical intake is seasoning-scale.
-- Flavonoid-rich dietary patterns link to cognitive improvements in human trials [3].
+- Flavonoid-rich dietary patterns link to cognitive improvements in human trials [[3]](#food-source-3).
 - Rinse high-sodium pickled capers; buying jars preserved in extra virgin olive oil is an even better strategy; use as a polyphenol booster in Mediterranean-style dishes.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 5 g portion of the canned reference provides about 117 mg sodium. Taste before adding more salt, especially when using other brined ingredients.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -151,20 +171,34 @@ Within the BRAIN Diet framework, capers remain a seasoning. High-flavonoid dieta
 - Can be used as seasoning or condiment
 - Rinse if high-sodium pickled variety
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Capers" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Capers" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Quercetin in commercial Mediterranean capers, mean 32.82 mg per 100 g fresh weight across 17 samples. Inocencio et al. 2000. [Flavonoid content of commercial capers produced in Mediterranean countries](/docs/papers/BRAIN-Diet-References#inocencio_flavonoid_2000)
 
+<span id="food-source-2" />
+
 [2] Phenol-Explorer compilation of that chromatography record. Neveu et al. 2010. [Phenol-Explorer: an online comprehensive database on polyphenol contents in foods](/docs/papers/BRAIN-Diet-References#neveu_phenol-explorer_2010)
+
+<span id="food-source-3" />
 
 [3] Flavonoid-rich dietary patterns link to cognitive improvements in human trials. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)

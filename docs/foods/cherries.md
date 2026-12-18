@@ -159,19 +159,36 @@ substance_relationships:
     source_url: 'https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf'
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cherries (especially tart varieties) provide **anthocyanins**—principally [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) and [Peonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/peonidin) backbones—plus **melatonin** and other polyphenols studied in sleep and recovery contexts [1]. Berry-class polyphenols have systematic-review support for cognitive performance endpoints in aging [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cherries are a polyphenol fruit used fresh, frozen, or as tart juice in targeted portions rather than as a primary calorie source [1,2].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This page describes whole sweet cherries. Sour cherry juice and concentrates have a separate evidence base.
 
-- Anthocyanin-rich stone fruit; tart varieties noted for melatonin interest [1].
-- Berry polyphenol cognitive evidence from systematic reviews [2].
-- Frozen whole cherries preserve polyphenols better than juice-only patterns.
-- Low energy density fresh; juice concentrates sugar — portion accordingly.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Sweet and sour cherries.** The composition table covers raw sweet cherries. See [Sour Cherries](/docs/foods/tart-cherry/) for the evidence on specific tart cherry juices and concentrates.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g edible portion of raw sweet cherries provides about 2.1 g fibre. Juice and concentrates have a different composition and serving basis.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -183,18 +200,42 @@ Within the BRAIN Diet framework, cherries are a polyphenol fruit used fresh, fro
 
 - See [Tart Cherry](./tart-cherry.md) for detailed sleep support information
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cherries" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cherries" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Whole sweet cherries add fruit fibre alongside whole grains and pulses."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Dark-skinned sweet cherries add anthocyanin pigments alongside other fruits with different polyphenols."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Anthocyanin-rich stone fruit; tart varieties noted for melatonin interest. Hein & Whyte 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+
+<span id="food-source-2" />
 
 [2] Berry polyphenol cognitive evidence from systematic reviews. Neshatdoust & Saunders 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)

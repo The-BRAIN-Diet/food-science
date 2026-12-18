@@ -133,19 +133,43 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Cabbage is a cruciferous vegetable providing **glucosinolates**, **vitamin C**, **folate**, and fibre at very low energy density [1]. Fermented cabbage (sauerkraut) delivers **Lactobacillus**-rich fermented vegetable matrices supporting gut microbiome diversity as part of fermented-food patterns [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cabbage is useful fresh or fermented: fresh for crucifer phytonutrients and vitamin C; fermented for probiotic-adjacent dietary patterns where food-derived bioactives modulate gut microbiota
+export const benefitServing = {grams: 80, preparation: "raw cabbage", observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Crucifer glucosinolate/isothiocyanate pathways linked to Nrf2 biology [1].
+Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooked and fermented cabbage bring different qualities to a meal.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Crucifer glucosinolate/isothiocyanate pathways linked to Nrf2 biology [[1]](#food-source-1).
 - Very low energy density (~25 kcal per 100 g) with vitamin C and fibre.
-- Fermented forms (sauerkraut) support fermented-vegetable diversity for gut microbiota modulation [2].
+- Fermented forms (sauerkraut) support fermented-vegetable diversity for gut microbiota modulation [[2]](#food-source-2).
 - Raw, lightly cooked, or fermented preparations preserve different bioactive fractions.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 80 g raw portion provides about 29 mg vitamin C. Use preparation-matched values for cooked or fermented cabbage.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -159,18 +183,47 @@ Within the BRAIN Diet framework, cabbage is useful fresh or fermented: fresh for
 - Fermentation (sauerkraut) provides probiotics
 - Supports gut health
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cabbage" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cabbage" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Cabbage adds a cruciferous vegetable to meals with grains and pulses."
+  },
+  {
+    "pattern": "antioxidant-network-support",
+    "explanation": "Raw cabbage supplies vitamin C alongside foods that provide vitamin E."
+  }
+]}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Crucifer glucosinolate/isothiocyanate pathways linked to Nrf2 biology. Houghton & Fassett 2016. [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016)
+
+<span id="food-source-2" />
 
 [2] Fermented forms (sauerkraut) support fermented-vegetable diversity for gut microbiota modulation. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)

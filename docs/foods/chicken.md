@@ -478,27 +478,50 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Method-releasable vitamer in the study sample. Native free concentration, cooked serving and total-niacin equivalence are outside this measurement."
+food_page_layout: integrated
 ---
-## Overview
 
-Chicken provides **niacin (vitamin B3)** for NAD⁺ synthesis, **zinc**, and amino acids including **tryptophan**, supporting neurotransmitter synthesis and mitochondrial function. Niacin feeds NAD⁺ salvage pathways relevant to ATP production and cognitive energy metabolism.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chicken is a flexible protein base. Large-neutral-amino-acid balance in mixed meals affects tryptophan brain uptake; this is meal-pattern evidence, not a chicken feeding trial [1]. Pair with fibre- and polyphenol-rich plants; gentler cooking helps preserve B vitamins.
+export const benefitServing = {grams: 100, preparation: "chicken meat and skin, weighed raw before cooking", observations: {
+  "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
+
+Chicken supplies protein and nutrients including vitamin B6 and selenium. Cut, skin and cooking method affect the composition.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - Complete, highly digestible animal protein with niacin and zinc.
-- Tryptophan source; LNAA competition in mixed meals affects serotonin-pathway routing (meal-pattern evidence) [1].
+- Tryptophan source; LNAA competition in mixed meals affects serotonin-pathway routing (meal-pattern evidence) [[1]](#food-source-1).
 - Lower heme-iron density than red meat; lower saturated fat when skin limited.
 - Processing level matters: minimally processed cuts differ from cured/deli products.
 
-## Advanced Nutrition
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-### Amino acids
+This food provides a complete essential amino acid profile typical of animal proteins.
 
-Chicken supplies cystine, which contributes to cysteine availability. This raw meat and skin contains **249 mg per 100 g**, about **281 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
+</FoodAminoAcidProfile>
 
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** The reference raw meat-and-skin panel supplies about 19 g protein per 100 g weighed before cooking. Cook thoroughly and use a cooked record for a serving weighed after cooking.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -513,21 +536,49 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 - Dark meat provides more taurine, which regulates calcium signaling, antioxidant defense, and neurotransmission
 - Supports NAD+ and neurotransmitter synthesis
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Chicken" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chicken" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+### Advanced Nutrition
+
+### Amino acids
+
+Chicken supplies cystine, which contributes to cysteine availability. This raw meat and skin contains **249 mg per 100 g**, about **281 mg in 113 g (4 oz)**. On that raw weight it is a relatively rich cystine source.
+
+Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Chicken adds poultry protein alongside fish, eggs and pulses."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides."
+}}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Fernstrom et al. (2013). [Large neutral amino acids: dietary effects on brain neurochemistry and function](/docs/papers/BRAIN-Diet-References#fernstrom_lnna_2013). Meal-pattern evidence: large-neutral-amino-acid balance affects tryptophan uptake into the brain; not a chicken feeding trial.
 

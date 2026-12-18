@@ -178,3 +178,18 @@ This is the definitive current page-build architecture for food pages as impleme
 ### Shared food-page lead sections
 
 Use `FoodPageLeadSections` for the highlights and guidance in both reviewed layouts. Author highlights before guidance. The renderer reverses them in DOM order for an explicitly reviewed `safety_priority: true`. Use `FoodKeyNutritionalHighlights` to render the heading, Lightbulb icon and compatibility anchor. Legacy Markdown headings keep their anchors and display the canonical label through the shared heading mapping.
+
+## Batch source review and deployment acceptance
+
+Apply this workflow from Batch C onwards and to any remaining Batch A/B corrections. Keep the draft PR open during source review.
+
+| Stage | Required verification | Netlify build |
+| --- | --- | --- |
+| Implementation | Run scoped canonical validation and the applicable scientific governance checks locally. Push a focused source revision. Put `[skip netlify]` in the draft PR title before opening it or pushing review commits. | None |
+| Independent source review | Give Mr Nosey the exact GitHub commit, affected files, checks and scientific boundaries. Review findings against that revision. | None |
+| Corrections | Address findings locally, rerun affected checks and push the revised source while the skip marker is present. | None |
+| Local visual verification | Inspect desktop and mobile layouts, navigation and evidence disclosures. Provide screenshots when visual feedback is needed. | None |
+| Final acceptance | Consolidate and verify the source corrections. Remove the title marker and push the final candidate to trigger one full Deploy Preview. Supply the immutable Netlify URL, matching SHA and validation results for independent deployed review. | One candidate preview |
+| Publication | Obtain owner approval before merging. Retain the full production build requirement. | Production build |
+
+The moving PR preview URL may serve an earlier deploy while previews are suppressed. Cite the immutable deploy ID alongside the matching SHA. If a final preview fails, diagnose its actual failure separately and retry after a relevant corrective change. Preserve the scientific checks and record the resolution in the PR. [Netlify deploy controls](https://docs.netlify.com/deploy/manage-deploys/manage-deploys-overview/#skip-a-deploy).

@@ -62,19 +62,39 @@ substance_relationships:
     citation_keys:
       - moeenfard_coffee_cqa_2014
     description: 'HPLC-DAD measured 5-CQA separately from 3-CQA and 4-CQA. Concentrations varied across the tested coffees and brew methods.'
+food_page_layout: integrated
 ---
-## Overview
 
-Coffee provides **caffeine**, an adenosine-receptor antagonist that increases striatal **dopamine D2/D3 receptor availability** and acute alertness [1]. Brewed coffee contains [chlorogenic acid](/docs/substances/bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acid), a phenolic acid measured in several brewing methods [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, coffee is a polyphenol beverage used morning-to-midday; caffeine timing affects sleep — stop ~8 hours before bed if sensitive [1]. Avoid taking with iron-rich plant meals if optimising non-heme iron absorption.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Brewed coffee contains caffeine and plant compounds including chlorogenic acids. Roast, brewing method and serving size affect what ends up in the cup.
 
-- Caffeine modulates dopamine receptor availability and alertness [1].
-- Chlorogenic acid content varies with the coffee and brewing method [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Caffeine modulates dopamine receptor availability and alertness [[1]](#food-source-1).
+- Chlorogenic acid content varies with the coffee and brewing method [[2]](#food-source-2).
 - Timing matters for sleep; individual caffeine metabolism varies.
 - Unsweetened brews only; polyphenol–iron absorption competition with meals.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the serving size of the actual brew when considering caffeine. Cup size and coffee strength vary, and decaffeinated coffee is a separate option.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -85,18 +105,38 @@ Within the BRAIN Diet framework, coffee is a polyphenol beverage used morning-to
 - Space ≥1 hour from iron-rich meals or add lemon
 - Strategic, sparing use may be most effective for ADHD
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Coffee" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Coffee" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Coffee adds chlorogenic acids alongside foods and drinks that provide different families of polyphenols."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Caffeine modulates dopamine receptor availability and alertness. Volkow & Wang 2015. [Caffeine increases striatal dopamine D2/D3 receptor availability in the human brain](/docs/papers/BRAIN-Diet-References#volkow_caffeine_2015)
 
-[2] Moeenfard et al. (2014). [Quantification of Caffeoylquinic Acids in Coffee Brews by HPLC-DAD](/docs/papers/BRAIN-Diet-References#moeenfard_coffee_cqa_2014).
+<span id="food-source-2" />
+
+[2] Moeenfard et al. (2014). [Quantification of Caffeoylquinic Acids in Coffee Brews by HPLC-DAD](/docs/papers/BRAIN-Diet-References#moeenfard_coffee_cqa_2014)

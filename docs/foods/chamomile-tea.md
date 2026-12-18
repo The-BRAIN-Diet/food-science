@@ -40,19 +40,39 @@ nutrition_source:
 main_image: /img/foods/chamomile-tea/chamomile-tea_medium.webp
 legacy_list_image: /img/foods/chamomile-tea/chamomile-tea_thumb.webp
 legacy_main_image: /img/foods/chamomile-tea/chamomile-tea_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Chamomile tea provides **apigenin**, a flavone that binds benzodiazepine-site receptors and is studied for calm and sleep-supportive effects [1]. It is a caffeine-free herbal infusion used in evening wind-down patterns.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chamomile is a herbal polyphenol beverage used for relaxation context rather than micronutrient density
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Chamomile tea is a floral infusion. Its composition depends on the plant material, the amount used and the steeping time.
 
-- Apigenin-rich herbal infusion with GABAergic receptor-binding interest [1].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Apigenin-rich herbal infusion with GABAergic receptor-binding interest [[1]](#food-source-1).
 - Caffeine-free evening beverage option.
 - Polyphenol yield varies with steep time and flower quality.
-- Culinary/tea doses differ from concentrated extract trials [1].
+- Culinary/tea doses differ from concentrated extract trials [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the pack directions for an ordinary brewed cup. Findings on concentrated extracts cannot establish what one cup supplies or does.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -66,16 +86,26 @@ Within the BRAIN Diet framework, chamomile is a herbal polyphenol beverage used 
 - Steep 5-10 minutes for optimal extraction
 - Can be combined with other calming herbs
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Chamomile Tea" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chamomile Tea" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Culinary/tea doses differ from concentrated extract trials. Kramer & Johnson 2024. [Apigenin: a natural molecule at the intersection of sleep and aging](/docs/papers/BRAIN-Diet-References#kramer_apigenin_2024)

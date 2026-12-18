@@ -251,29 +251,46 @@ nutrition_value_reviews:
       Retain the estimate while attaching its quantitative source and verifying
       preparation and denominator. Presence citations do not independently
       verify this amount.
+food_page_layout: integrated
 ---
-## Overview
 
-Cacao powder is the minimally processed end of the cacao-to-chocolate chain: unsweetened powder from fermented, dried, and cold-pressed or lightly processed cacao beans. It is a concentrated source of **cocoa flavanols** — especially **epicatechin**, **catechin**, and **oligomeric procyanidins** — together with **magnesium**, **iron**, **zinc**, and **fibre**. Roasting and Dutch (alkali) processing substantially reduce flavan-3-ol content and alter stereochemistry, so minimally processed cacao powder generally retains a higher native polyphenol profile than heavily processed cocoa powders [1].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cacao powder functions as a functional polyphenol ingredient rather than a dessert product. Typical culinary portions (roughly 5–10 g) deliver meaningful flavanol and mineral context without large sugar loads. Vascular and neurocognitive research on cocoa flavanols supports mechanistic relevance through endothelial function pathways [2,3], while product sourcing and portion control remain important because heavy-metal variability is common across cocoa supply chains [4,5].
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small culinary amounts. Fermentation, roasting and alkalisation affect its profile.
 
-- Minimally processed, non-alkalised cacao powder retains higher flavan-3-ol levels than roasted or Dutch-processed cocoa products [1].
-- Mechanistic and clinical work links cocoa flavanol intake — particularly epicatechin — to vascular function endpoints [2].
-- High-flavonoid dietary patterns have been associated with cognitive improvements in controlled feeding studies [3].
-- Per 100 g, cacao powder is mineral-dense (magnesium ~499 mg; iron ~13.9 mg; fibre ~33 g), though practical servings are much smaller.
-- Heavy-metal variability (cadmium, lead) and origin matter for regular intake; sourcing quality is part of the functional profile [4,5].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Processing and flavanols.** Alkalisation can lower flavanol concentrations. The generic unsweetened powder panel shared by both pages does not resolve mineral or fibre differences between products [[1]](#food-source-1).
+- **Product-specific evidence.** Cocoa flavanol studies used particular preparations. The cited outcomes do not establish the response to a spoonful of generic powder [[2]](#food-source-2) [[3]](#food-source-3).
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use about 5–10 g for flavour. The generic unsweetened powder panel provides about 25–50 mg magnesium at that weight. A product-specific amount depends on its composition.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
 - Prefer unsweetened, non-alkalised (non-Dutch) cacao powder with no added sugars or fillers.
-- Minimally processed products processed below roasting temperatures used for conventional cocoa retain more native flavanols [1].
-- Select low-Cd/Pb origins with published contaminant testing where available; Latin American origins often show higher cadmium than West African beans, mainly reflecting soil geology [5].
-- Pair with calcium- and zinc-containing foods as part of a broader strategy that may help reduce cadmium uptake over time [6].
+- Minimally processed products processed below roasting temperatures used for conventional cocoa retain more native flavanols [[1]](#food-source-1).
+- Select low-Cd/Pb origins with published contaminant testing where available; Latin American origins often show higher cadmium than West African beans, mainly reflecting soil geology [[5]](#food-source-5).
+- Pair with calcium- and zinc-containing foods as part of a broader strategy that may help reduce cadmium uptake over time [[6]](#food-source-6).
 
 ### Synergies
 
@@ -284,52 +301,66 @@ Within the BRAIN Diet framework, cacao powder functions as a functional polyphen
 
 - Favour no-heat or low-heat applications (smoothies, overnight oats, raw desserts) when aiming to preserve native flavanol content.
 - Store airtight in a cool, dry place away from light to limit oxidation.
-- If used in baked or heated recipes, expect flavour and bioactive profile to shift with temperature and process [1].
+- If used in baked or heated recipes, expect flavour and bioactive profile to shift with temperature and process [[1]](#food-source-1).
 
-### Essential Amino Acid Profile
 
-Cacao powder is not used as a primary protein food in this framework; typical servings are too small for essential amino-acid contribution to be the main reason to include it. Per 100 g it contains substantial protein (~20 g), but relevance here is polyphenol and mineral density rather than protein quality.
 
-Notable amino acids:
+</section>
 
-- Phenylalanine and leucine (relative strengths within the cacao protein fraction)
+<FoodBenefitSummarySlot />
 
-Limiting amino acids:
-
-- Lysine and sulfur amino acids (methionine, cysteine) relative to legumes and animal proteins
-
-Protein pairing strategy:
-
-When cacao powder contributes meaningfully to protein intake in a meal, pair with grains or legumes to improve essential amino-acid balance.
-
-## Recipes
-
-<FoodRecipes tag="Cacao Powder" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cacao Powder" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Unsweetened powder adds cocoa flavanols alongside the different polyphenols in fruit and tea."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Payne et al. (2011). [Impact of fermentation, drying, roasting and Dutch processing on flavan-3-ol stereochemistry in cacao beans and cocoa ingredients](/docs/papers/BRAIN-Diet-References#paynter_flavan3ol_cocoa_processing_2011). If used in baked or heated recipes, expect flavour and bioactive profile to shift with temperature and process.
+
+<span id="food-source-2" />
 
 [2] Schroeter et al. (2006). [(-)-Epicatechin mediates beneficial effects of flavanol-rich cocoa on vascular function in humans](/docs/papers/BRAIN-Diet-References#schroeter_epicatechin_flavanol_cocoa_vascular_2006). Mechanistic and clinical work links cocoa flavanol intake — particularly epicatechin — to vascular function endpoints.
 
+<span id="food-source-3" />
+
 [3] Neshatdoust et al. (2016). [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016). High-flavonoid dietary patterns have been associated with cognitive improvements in controlled feeding studies.
+
+<span id="food-source-4" />
 
 [4] Hands et al. (2024). [A multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024)
 
+<span id="food-source-5" />
+
 [5] Godebo et al. (2024). [Occurrence of heavy metals coupled with elevated levels of essential elements in chocolates: Health risk assessment](/docs/papers/BRAIN-Diet-References#godebo_occurrence_2024). Select low-Cd/Pb origins with published contaminant testing where available; Latin American origins often show higher cadmium than West African beans, mainly reflecting soil geology.
+
+<span id="food-source-6" />
 
 [6] Zhai et al. (2015). [Dietary Strategies for the Treatment of Cadmium and Lead Toxicity](/docs/papers/BRAIN-Diet-References#zhai_dietary_2015). Pair with calcium- and zinc-containing foods as part of a broader strategy that may help reduce cadmium uptake over time.
 
 <span id="food-source-7" />
 
-[7] [Katz et al. (2011), Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab)
+[7] Katz et al. (2011). [Katz et al. (2011), Cocoa and Chocolate in Human Health and Disease](/docs/papers/BRAIN-Diet-References#food_composition_12a9ef0926ab). Existing evidence source for the material described.
 
 <span id="food-source-8" />
 
-[8] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169593/nutrients)
+[8] USDA FoodData Central (2018). [USDA SR Legacy April 2018](/docs/papers/BRAIN-Diet-References#batchc_cacao_powder_source_8). Source cited in the existing food record.

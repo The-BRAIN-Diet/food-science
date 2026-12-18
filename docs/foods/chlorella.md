@@ -61,19 +61,45 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5788147/
     source_reference: '#food-source-3'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Chlorella is a **microalgae** providing protein, chlorophyll, and bioavailable **vitamin B12** (true cobalamin forms in validated preparations) unlike many spirulina products [1]. It is used in supplement-scale portions for micronutrient and protein density.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chlorella can help close B12 gaps in plant-forward patterns when a validated algae source is used
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Chlorella is a microalga often sold as a powder or tablet. Its nutrient profile varies with the product and processing.
 
-- Microalgae protein with validated true B12 in some preparations [1].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Microalgae protein with validated true B12 in some preparations [[1]](#food-source-1).
 - Very high table protein per 100 g; typical use is supplement grams/day.
 - Source quality matters for B12 form (cobalamin vs analogues).
 - Introduce gradually; GI tolerance varies.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Chlorella contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the labelled portion for the actual product. Protein, iron and B12 figures from the recorded powder do not apply automatically to other powders or tablets.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -90,28 +116,34 @@ Within the BRAIN Diet framework, chlorella can help close B12 gaps in plant-forw
 - Available as powder, tablets, or capsules
 - Important for vegan B12 intake
 
-### Essential Amino Acid Profile
+</section>
 
-Chlorella contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Chlorella" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chlorella" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Microalgae protein with validated true B12 in some preparations. Watanabe & Takenaka 2002. [Characterization and Bioavailability of Vitamin B12-Compounds from Edible Algae.](/docs/papers/BRAIN-Diet-References#watanabe_characterization_2002)
 
 <span id="food-source-2" />
 
-[2] [Potential of Chlorella as a Dietary Supplement to Promote Human Health (2020)](/docs/papers/BRAIN-Diet-References#food_composition_d554e82bb827)
+[2] Cited study (2020). [Potential of Chlorella as a Dietary Supplement to Promote Human Health (2020)](/docs/papers/BRAIN-Diet-References#food_composition_d554e82bb827). Existing evidence source for the material described.
 
 <span id="food-source-3" />
 
-[3] [Vitamin B12 sources and microbial interaction (2018)](/docs/papers/BRAIN-Diet-References#food_composition_c033cc5196a3)
+[3] Cited study (2018). [Vitamin B12 sources and microbial interaction (2018)](/docs/papers/BRAIN-Diet-References#food_composition_c033cc5196a3). Existing evidence source for the material described.

@@ -123,19 +123,39 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Cucumber provides **water**, **vitamin K**, modest **vitamin C**, and very low energy density [1]. As a hydrating vegetable, it supports volume and phytochemical diversity within plant-forward patterns [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cucumber is a low-calorie hydration vegetable; peel-on varieties add fibre and polyphenols.
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matches the raw reference used on this page.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - Very high water content; low energy (~15 kcal per 100 g).
-- Vitamin K in whole-cucumber preparations with peel [1].
-- Supports meal volume and hydration in plant-forward patterns [2].
+- Vitamin K in whole-cucumber preparations with peel [[1]](#food-source-1).
+- Supports meal volume and hydration in plant-forward patterns [[2]](#food-source-2).
 - Pair with fat-containing dressings when co-ingesting fat-soluble nutrients from salads.
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 100 g raw portion with peel provides about 0.5 g fibre. Combine it with other fibre-rich foods.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -149,18 +169,38 @@ Within the BRAIN Diet framework, cucumber is a low-calorie hydration vegetable; 
 - Supports mitochondrial NAD+ availability
 - Hydrating and low-calorie
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cucumber" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cucumber" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Cucumber adds a fresh vegetable alongside more substantial fibre sources such as beans and grains."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Vitamin K in whole-cucumber preparations with peel. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+
+<span id="food-source-2" />
 
 [2] Supports meal volume and hydration in plant-forward patterns. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)

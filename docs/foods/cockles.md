@@ -250,19 +250,49 @@ substance_relationships:
       Alaska record is unavailable.
     source_reference: '#food-source-5'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cockles are small bivalve shellfish providing **vitamin B12**, **iron**, **zinc**, **selenium**, and **taurine** in a low-fat marine protein matrix [1,2]. Shellfish contribute complete highly digestible protein [3].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cockles are a sustainable shellfish option used for B12, iron, and marine taurine density; brief steaming preserves the natural liquor minerals [1,2].
+export const benefitServing = {grams: 75, preparation: "edible cockle meat, weighed raw before cooking", observations: {
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- Very high vitamin B12 and iron per 100 g; bivalve nutrient density [1].
-- Marine taurine source; phospholipid-bound omega-3 in shellfish matrices [2].
-- Complete animal protein (DIAAS context) [3].
+Cockles are small shellfish that supply protein and iron. Composition depends on species and preparation.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Very high vitamin B12 and iron per 100 g; bivalve nutrient density [[1]](#food-source-1).
+- Marine taurine source; phospholipid-bound omega-3 in shellfish matrices [[2]](#food-source-2).
+- Complete animal protein (DIAAS context) [[3]](#food-source-3).
 - Low mercury compared with many large predatory fish; purge and steam briefly.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+This food provides a complete essential amino acid profile typical of animal proteins.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 75 g portion of the reference raw edible meat contains about 12 mg iron before cooking. Use a matching record for a cooked serving weighed after preparation.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -280,44 +310,71 @@ Within the BRAIN Diet framework, cockles are a sustainable shellfish option used
 - Brief steaming preserves the natural liquor, which contains minerals and peptides
 - Marine taurine intake estimated 300–450 mg per serving when cooked with liquor
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodBenefitSummarySlot />
 
-## Recipes
-
-<FoodRecipes tag="Cockles" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Cockles" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Cockles add an iron-containing shellfish option alongside fish and other molluscs."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Cockles contribute shellfish protein to a varied rotation."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-1": "Iron supports an enzyme used in the production of dopamine."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Very high vitamin B12 and iron per 100 g; bivalve nutrient density. Pawlak & Parrott 2013. [How prevalent is vitamin B $_\textrm{12}$ deficiency among vegetarians?](/docs/papers/BRAIN-Diet-References#pawlak_how_2013)
 
+<span id="food-source-2" />
+
 [2] Marine taurine source; phospholipid-bound omega-3 in shellfish matrices. Wójcik & Koenig 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
+
+<span id="food-source-3" />
 
 [3] Complete animal protein (DIAAS context). FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 
 <span id="food-source-4" />
 
-[4] [Changes in taste and texture of the foot of Japanese cockle by cooking and storage (2002)](/docs/papers/BRAIN-Diet-References#food_composition_4c7c714595ba)
+[4] Cited study (2002). [Changes in taste and texture of the foot of Japanese cockle by cooking and storage (2002)](/docs/papers/BRAIN-Diet-References#food_composition_4c7c714595ba). Existing evidence source for the material described.
 
 <span id="food-source-5" />
 
-[5] [The Concise New Zealand Food Composition Tables, 9th edition (2012), T31](https://www.foodcomposition.co.nz/downloads/concise-9-edition.pdf)
+[5] Source record (2012). [The Concise New Zealand Food Composition Tables, 9th edition (2012), T31](/docs/papers/BRAIN-Diet-References#batchc_cockles_source_5). Source cited in the existing food record.
 
 <span id="food-source-6" />
 
-[6] [Maher et al. (1997), Selenium occurrence, distribution and speciation in the cockle Anadara trapezia](/docs/papers/BRAIN-Diet-References#food_composition_06a16e50c3c0)
+[6] Maher et al. (1997). [Maher et al. (1997), Selenium occurrence, distribution and speciation in the cockle Anadara trapezia](/docs/papers/BRAIN-Diet-References#food_composition_06a16e50c3c0). Existing evidence source for the material described.
 
 <span id="food-source-7" />
 
-[7] [Fatty Acid Composition in Edible Tissue of Cerastoderma edule (2015)](/docs/papers/BRAIN-Diet-References#food_composition_7fe823d36d49)
+[7] Cited study (2015). [Fatty Acid Composition in Edible Tissue of Cerastoderma edule (2015)](/docs/papers/BRAIN-Diet-References#food_composition_7fe823d36d49). Existing evidence source for the material described.
 
 <span id="food-source-8" />
 
-[8] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169803/nutrients)
+[8] USDA FoodData Central (2018). [USDA SR Legacy April 2018](/docs/papers/BRAIN-Diet-References#batchc_cockles_source_8). Source cited in the existing food record.

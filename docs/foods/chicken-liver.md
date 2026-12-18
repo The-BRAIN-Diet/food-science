@@ -236,24 +236,57 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_05027"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
+safety_priority: true
 ---
-## Overview
 
-Chicken liver is rich in vitamin A, vitamin B12 and folate, and provides iron and choline. It’s also a concentrated source of preformed vitamin A, so how much you eat and how often matters. See the [Health Notice](#health-notice) for more detail.
+export const safetyServing = {grams: 44, preparation: "chicken liver, weighed raw before cooking", observations: {Retinol: {value: 3290, unit: "µg"}, Copper: {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"}}}
 
-## Health Notice
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
+export const benefitServing = {grams: 44, preparation: "chicken liver, weighed raw before cooking", observations: {
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
+  "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "µg RAE"},
+}}
+
+<FoodOverview hasScience>
+
+Chicken liver packs folate, vitamin B12, choline and preformed vitamin A into a small portion. Its concentrated composition makes it a complement to a varied diet, with portion and frequency worth considering.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply beta-carotene, which the body can convert into retinol [[2]](#food-source-2).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+**Protein profile:** Complete essential amino acid profile.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<span id="health-notice" />
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try {safetyServing.grams} g {safetyServing.preparation} as a small, occasional meal component. One liver is about this size in the USDA record. Pan-fry it thoroughly and serve it with mushrooms and wholegrain toast for a meal that includes folate, vitamin B12 and iron [[1]](#food-source-1).
+- **Vitamin A, copper and frequency.** That amount provides about {Math.round(safetyServing.observations.Retinol.value * safetyServing.grams / 100).toLocaleString('en-GB')} µg of retinol and {(safetyServing.observations.Copper.value * safetyServing.grams / 100).toFixed(2)} mg of copper before cooking. The 3,000 µg adult upper level for preformed vitamin A concerns habitual intake from all sources. The NHS advises eating liver at most once a week and avoiding vitamin A supplements if you eat liver weekly [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+- **Pregnancy.** Avoid liver and liver products during pregnancy or when planning pregnancy [[3]](#food-source-3).
 - **Purines.** Liver is rich in purines. If you have gout, NHS guidance advises limiting or avoiding organ meats. Higher short-term purine intake was associated with more flares in people with gout. [[7]](#food-source-7) [[10]](#food-source-10)
-- **Copper.** Beef liver is especially concentrated. The 150 g braised example contains about **21.4 mg**, compared with EFSA’s habitual-intake reference of **4.9 mg/day for a 70 kg adult**. That daily reference does not predict toxicity from one meal. [[6]](#food-source-6)
-- **Retinol.** Preformed vitamin A can accumulate with repeated high intake. Both cooked examples exceed the **3,000 µg/day** adult upper level for habitual preformed vitamin A intake. Consider portion size, frequency, and vitamin A from other foods and supplements. Avoid liver and liver products during pregnancy or when planning pregnancy. [[5]](#food-source-5)
+- **Cooking.** Cook chicken liver through to 74 °C (165 °F) using a food thermometer. [USDA poultry cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
-## Other Nutritional Highlights
+</NutritionalGuidanceAndSafety>
 
-Chicken liver supplies preformed vitamin A, which is retinol and retinyl esters. Beta-carotene from plants is the vitamin A form the body converts into retinol. That conversion is not the reason to limit liver [2].
+</FoodPageLeadSections>
 
-Preformed retinol is stored. The adult upper level is 3,000 µg a day, and it applies to retinol and retinyl esters from animal foods and supplements. It does not apply to beta-carotene [2]. Raw chicken liver provides 3,296 µg vitamin A per 100 g, so a 100 g portion is already above that daily upper level. One 44 g liver, about 1,450 µg, is below it [1,2].
-
-For liver as a food group, UK guidance is to eat liver or liver products no more than once a week, to avoid them in pregnancy, and not to combine a weekly liver meal with a vitamin A supplement [3].
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -263,76 +296,99 @@ For liver as a food group, UK guidance is to eat liver or liver products no more
 
 **How to read %RDA.** It measures contribution to daily requirements. Retinol and copper have separate safety references. Vitamin B12 has no established upper intake level. [[9]](#food-source-9)
 
-### Cooked liver: a 150 g comparison
+<span id="cooked-liver-a-150-g-comparison" />
 
-| Nutrient | Raw chicken, per 100 g | Raw beef, per 100 g | Pan-fried chicken, 150 g | Braised beef, 150 g |
-| --- | ---: | ---: | ---: | ---: |
-| Retinol | 3,290 µg | 4,948 µg | 6,440 µg | 14,140 µg |
-| Copper | 0.49 mg | 9.76 mg | 0.80 mg | 21.4 mg |
-| Total purines | 312.2 mg | 219.8 mg | No matched measurement | No matched measurement |
+**Preparation and composition.** USDA records for raw and pan-fried chicken liver describe different samples. See the [preparation comparison on Beef Liver](/docs/foods/liver/#cooked-liver-a-150-g-comparison) for the analytical context [[4]](#food-source-4) [[11]](#food-source-11).
 
-The raw and cooked figures come from separate samples and use different weights. Retinol and copper are from USDA records. The cooked values are rounded calculations from the named preparations. [[11]](#food-source-11) [[4]](#food-source-4)
+</section>
 
-Kaneko et al. (2014) measured the purine values shown for raw liver. USDA and NIH also report **211.3 mg per 100 g** in a separate cooked beef liver sample. That sample does not establish a purine value for the braised beef entry above. [[8]](#food-source-8) [[12]](#food-source-12)
+<FoodBenefitSummarySlot />
 
-### Essential Amino Acid Profile
-
-**Protein profile:** Complete essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Chicken Liver" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chicken Liver" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "Chicken liver supplies folate, choline and B12 alongside folate-rich vegetables and pulses."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "An occasional small portion adds an organ-meat option alongside other proteins."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM1::PM1-DIT-4", "BRS5-FM1-PM1::PM1-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-1": "Iron supports an enzyme used in the production of dopamine.",
+  "BRS1-FM2-PM6::PM6-DIT-1": "Choline provides a building block for acetylcholine, a brain messenger involved in attention and memory.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine.",
+  "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 helps the body recycle homocysteine.",
+  "BRS5-FM1-PM1::PM1-DIT-4": "Vitamin A supports cells that form the protective lining of the intestine."
+}}
+/>
 
 ## References
 
-[1] USDA Agricultural Research Service (2019). [Chicken, liver, all classes, raw](https://fdc.nal.usda.gov/food-details/171060/nutrients). FoodData Central SR Legacy record for raw chicken liver (FDC 171060), including 3,296 µg RAE vitamin A per 100 g (3,290 µg retinol) and a 44 g portion for one liver.
+<span id="food-source-1" />
+
+[1] USDA Agricultural Research Service (2019). [Chicken, liver, all classes, raw](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_1). FoodData Central SR Legacy record for raw chicken liver (FDC 171060), including 3,296 µg RAE vitamin A per 100 g (3,290 µg retinol) and a 44 g portion for one liver.
+
+<span id="food-source-2" />
 
 [2] National Institutes of Health Office of Dietary Supplements (2025). [Vitamin A and Carotenoids: Health Professional Fact Sheet](/docs/papers/BRAIN-Diet-References#nih_ods_vitamin_a_2025). Provitamin A carotenoids are converted into retinol. Animal foods, including organ meats, supply preformed retinol and retinyl esters. The adult upper level is 3,000 µg RAE per day and applies to that preformed vitamin A, not to beta-carotene.
+
+<span id="food-source-3" />
 
 [3] NHS (2020). [Vitamin A](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020). Food-group page, last reviewed 3 August 2020. It treats liver and liver products as a particularly rich retinol source, sets a once-a-week limit, advises avoidance in pregnancy, and describes beta-carotene from plants separately as a form the body can convert into retinol.
 
 <span id="food-source-4" />
 
-[4] USDA (2015). Standard Reference Release 28: [Poultry Products, NDB 05661, chicken liver, pan-fried](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg05.pdf); [Beef Products, NDB 13326, beef liver, braised](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg13.pdf). Values per 100 g edible cooked food; 150 g amounts calculated above.
+[4] USDA (2015). [Poultry Products, NDB 05661, chicken liver, pan-fried](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_4). [Beef Products, NDB 13326, beef liver, braised](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg13.pdf). Values per 100 g edible cooked food.
 
 <span id="food-source-5" />
 
-[5] EFSA (2024). [Scientific opinion on the tolerable upper intake level for preformed vitamin A and β-carotene](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2024.8814), conclusions and section 3.8.1. Compare [NHS vitamin A guidance](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020).
+[5] NHS (2020). [NHS vitamin A guidance](/docs/papers/BRAIN-Diet-References#nhs_vitamin_a_2020)
 
 <span id="food-source-6" />
 
-[6] EFSA (2023). [Re-evaluation of the existing health-based guidance values for copper and exposure assessment from all sources](https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7728).
+[6] EFSA (2023). [Re-evaluation of the existing health-based guidance values for copper and exposure assessment from all sources](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_6). Source cited in the existing food record.
 
 <span id="food-source-7" />
 
-[7] West Suffolk NHS Foundation Trust. [Gout and diet](https://www.wsh.nhs.uk/CMS-Documents/Patient-leaflets/NutritionandDieteticService/6753-1-Gout-and-diet.pdf). Organ-meat advice concerns gout; it is not a universal purine safe-intake limit.
+[7] West Suffolk NHS Foundation Trust (2026). [Gout and diet](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_7). Organ-meat advice concerns gout; it is not a universal purine safe-intake limit.
 
 <span id="food-source-8" />
 
-[8] Kaneko et al. (2014). [Total Purine and Purine Base Content of Common Foodstuffs for Facilitating Nutritional Therapy for Gout and Hyperuricemia](https://www.jstage.jst.go.jp/article/bpb/37/5/37_b13-00967/_html), Table 4.
+[8] Kaneko et al (2014). [Total Purine and Purine Base Content of Common Foodstuffs for Facilitating Nutritional Therapy for Gout and Hyperuricemia](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_8). Table 4.
 
 <span id="food-source-9" />
 
-[9] NIH Office of Dietary Supplements. [Vitamin B12: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/).
+[9] NIH Office of Dietary Supplements (2026). [Vitamin B12: Health Professional Fact Sheet](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_9). Undated source, accessed in 2026.
 
 <span id="food-source-10" />
 
-[10] Zhang et al. (2012, online publication). [Purine-rich foods intake and recurrent gout attacks](https://pmc.ncbi.nlm.nih.gov/articles/PMC3889483/).
+[10] Zhang et al (2012). [Purine-rich foods intake and recurrent gout attacks](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_10). Source cited in the existing food record.
 
 <span id="food-source-11" />
 
-[11] USDA FoodData Central, SR Legacy. [Raw chicken liver (171060)](https://fdc.nal.usda.gov/food-details/171060/nutrients) and [raw beef liver (169451)](https://fdc.nal.usda.gov/food-details/169451/nutrients).
+[11] USDA FoodData Central, SR Legacy (2026). [Raw chicken liver (171060)](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_1). and [raw beef liver (169451)](https://fdc.nal.usda.gov/food-details/169451/nutrients).
 
 <span id="food-source-12" />
 
-[12] USDA and NIH Office of Dietary Supplements (2026). [Database for the Purine Content of Foods, release 3.0](https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/purine-content-of-foods), Tables 1 and 2.
+[12] USDA and NIH Office of Dietary Supplements (2026). [Database for the Purine Content of Foods, release 3.0](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_12). Tables 1 and 2.
 
 <span id="food-source-13" />
 
-[13] Kettawan et al. (2007). [The Quality Control Assessment of Commercially Available Coenzyme Q10-Containing Dietary and Health Supplements in Japan](https://pmc.ncbi.nlm.nih.gov/articles/PMC2170950/). Table 4, raw chicken liver.
+[13] Kettawan et al (2007). [The Quality Control Assessment of Commercially Available Coenzyme Q10-Containing Dietary and Health Supplements in Japan](/docs/papers/BRAIN-Diet-References#batchc_chicken_liver_source_13). Table 4, raw chicken liver.

@@ -152,19 +152,54 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Chia seeds provide **ALA omega-3**, **fibre**, and plant protein in a hydrophilic seed matrix [1]. They are lysine-limited like most nuts/seeds and pair with legumes for amino-acid balance [2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, chia is a fibre and ALA source used in puddings, yogurts, and baked goods; hydration forms a gel that slows gastric emptying.
+export const benefitServing = {grams: 20, preparation: "chia seeds, weighed dry", observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
 
-## Key Nutritional Highlights
+<FoodOverview hasScience>
 
-- ALA omega-3 and very high fibre per 100 g; typical portions are 1–2 tablespoons [1].
-- Lysine-limited plant protein; pair with legumes [2].
+Chia seeds absorb water and thicken when hydrated. They provide alpha-linolenic acid, fibre and minerals such as magnesium.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- ALA omega-3 and very high fibre per 100 g; typical portions are 1–2 tablespoons [[1]](#food-source-1).
+- Lysine-limited plant protein; pair with legumes [[2]](#food-source-2).
 - Gel formation when soaked; useful soluble-fibre addition.
 - Energy-dense; 100 g table values exceed normal serving sizes.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Chia Seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+
+Protein pairing strategy:
+
+Pair with legumes or grains to complete essential amino acid coverage.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 20 g dry portion mixed into food provides about 6.9 g fibre, 3.6 g ALA and 67 mg magnesium. ALA is counted separately from EPA and DHA.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -178,26 +213,44 @@ Within the BRAIN Diet framework, chia is a fibre and ALA source used in puddings
 - Can be consumed raw, soaked, or in recipes; soaking creates gel-like consistency
 - Supports gut health via soluble fiber; prebiotic fibres support Bifidobacterium, Akkermansia; ↑ butyrate production; improved gut barrier
 
-### Essential Amino Acid Profile
+</section>
 
-Chia Seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+<FoodBenefitSummarySlot />
 
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Chia Seeds" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Chia Seeds" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Chia adds seed fibre alongside the different fibres in fruit, oats and pulses."
+  }
+]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
+}}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] ALA omega-3 and very high fibre per 100 g; typical portions are 1–2 tablespoons. NIH 2025. [Omega-3 Fatty Acids: Fact Sheet for Health Professionals](/docs/papers/BRAIN-Diet-References#nih_omega3_factsheet_2025)
+
+<span id="food-source-2" />
 
 [2] Lysine-limited plant protein; pair with legumes. Mariotti & Gardner 2019. [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)

@@ -148,19 +148,39 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_02010"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Cinnamon provides **polyphenols** (including proanthocyanidins) studied for glycaemic and metabolic endpoints [1]. Cassia cinnamon contains **coumarin** — regular high intake may warrant Ceylon varieties for frequent use.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-Within the BRAIN Diet framework, cinnamon is a spice used in 1–3 g/day culinary or therapeutic contexts rather than as a bulk food
+<FoodOverview hasScience>
 
-## Key Nutritional Highlights
+Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinnamon differ in their composition, including coumarin content.
 
-- Polyphenol-rich spice with glycaemic-control research interest [1].
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- Polyphenol-rich spice with glycaemic-control research interest [[1]](#food-source-1).
 - Typical doses are 1–3 g/day; not 100 g USDA portions.
 - Cassia vs Ceylon matters for coumarin exposure with frequent use.
-- Pair with carbohydrate-containing meals in glycaemic-management patterns [1].
+- Pair with carbohydrate-containing meals in glycaemic-management patterns [[1]](#food-source-1).
+
+</FoodKeyNutritionalHighlights>
+
+
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use cinnamon in culinary quantities. Check the variety if using it regularly, as cassia generally contains more coumarin than Ceylon cinnamon.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -174,17 +194,21 @@ Within the BRAIN Diet framework, cinnamon is a spice used in 1–3 g/day culinar
 - Ceylon cinnamon preferred over cassia for lower coumarin
 - Supports insulin sensitivity
 
-### Essential Amino Acid Profile
 
-Cinnamon contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Cinnamon" />
+<FoodRecipes tag="Cinnamon" withHeading />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
 
 <NutritionTable details={frontMatter} />
 
-## Nutrient & Bioactive Table (per 100 g dry ground cinnamon)
+### Nutrient & Bioactive Table (per 100 g dry ground cinnamon)
 
 | Compound / Nutrient | Approx Amount / 100 g | Notes / References |
 |---------------------|----------------------|-------------------|
@@ -209,14 +233,18 @@ Cinnamon contribute plant protein. Pair with complementary protein sources (e.g.
 
 **Notes on Interpretation:** Polyphenol estimates indicate cinnamon is extremely high in phenolic compounds, often cited as one of the highest among common spices. Bioactives like cinnamaldehyde and procyanidins are not part of standard nutrition databases and require analytical chemistry studies for quantification. Coumarin content is especially high in Cassia cinnamon, which matters for toxicity limits. Ceylon cinnamon has far lower coumarin.
 
-## Substances
+</FoodNutrition>
 
-<FoodSubstancesFromTable details={frontMatter} />
+<BiologicalContributions
+  foodId={frontMatter.id}
+/>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Polyphenol-rich spice with glycaemic-control research interest. Boots & Haenen 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
 
 <span id="food-source-2" />
 
-[2] [Ranasinghe et al. (2013), Medicinal properties of true cinnamon](/docs/papers/BRAIN-Diet-References#food_composition_bff5b40ffef8)
+[2] Ranasinghe et al. (2013). [Ranasinghe et al. (2013), Medicinal properties of true cinnamon](/docs/papers/BRAIN-Diet-References#food_composition_bff5b40ffef8). Existing evidence source for the material described.
