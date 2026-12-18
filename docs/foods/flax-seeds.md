@@ -120,7 +120,7 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 limiting_amino_acids: Lysine (typical of nuts and seeds).
-complementary_pairings: Legumes or grains for complete essential amino acid profile.
+complementary_pairings: Include flax seeds alongside a variety of protein foods, such as grains and pulses.
 main_image: /img/foods/flax-seeds/flax-seeds_medium.webp
 legacy_list_image: /img/foods/flax-seeds/flax-seeds_thumb.webp
 legacy_main_image: /img/foods/flax-seeds/flax-seeds_medium.webp
@@ -208,7 +208,7 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** A 15 g adult portion contains about 59 mg magnesium and 0.37 mg manganese in the reference record [[3]](#food-source-3).
-- **Ground flax seeds.** Follow the package instructions, including any advice to cook or bake before eating. The German Federal Institute for Risk Assessment gives 15–20 g per day as the upper end of its adult ground-linseed consumption advice [[4]](#food-source-4).
+- **Ground flax seeds.** Follow the package instructions, including any advice to cook or bake before eating. Grinding releases more hydrocyanic acid from naturally occurring compounds in the seeds. The German Federal Institute for Risk Assessment gives 15–20 g per day as the upper end of its adult ground-linseed advice and advises against giving raw ground flax seeds to young children [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 

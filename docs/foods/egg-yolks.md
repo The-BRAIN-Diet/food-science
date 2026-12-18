@@ -273,14 +273,14 @@ The yolk concentrates much of an egg’s choline and supplies carotenoids such a
 
 <FoodKeyNutritionalHighlights>
 
-- The vitamin K and carotenoid records use different samples and methods [[3]](#food-source-3) [[4]](#food-source-4) [[6]](#food-source-6). Keep them separate from the primary raw yolk panel [[5]](#food-source-5).
+- Yolk concentrates much of an egg’s choline and contains the yellow pigments lutein and zeaxanthin [[3]](#food-source-3) [[5]](#food-source-5).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One yolk weighs about 17 g before cooking. The raw reference supplies about 139 mg choline at that weight [[5]](#food-source-5).
-- **Cooking safety.** Cook shell eggs until the whites and yolks are firm. [FoodSafety.gov minimum cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+- **Cooking safety.** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
 
@@ -305,6 +305,8 @@ The yolk concentrates much of an egg’s choline and supplies carotenoids such a
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
 <FoodNutrition>
+
+The vitamin K and carotenoid studies used different samples and analytical methods [[3]](#food-source-3) [[4]](#food-source-4) [[6]](#food-source-6). These measurements are separate from the primary USDA raw yolk panel [[5]](#food-source-5).
 
 <NutritionTable details={frontMatter} />
 

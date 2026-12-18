@@ -9,7 +9,6 @@ tags:
   - Vegetarian
 list_image: /img/foods/fermented-vegetables/fermented-vegetables_thumb.webp
 nutrition_per_100g: {}
-complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/fermented-vegetables/fermented-vegetables_medium.webp
 legacy_list_image: /img/foods/fermented-vegetables/fermented-vegetables_thumb.webp
 legacy_main_image: /img/foods/fermented-vegetables/fermented-vegetables_medium.webp

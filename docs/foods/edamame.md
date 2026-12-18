@@ -243,11 +243,11 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 
 <span id="food-source-1" />
 
-[1] Edamame supplies soy isoflavones such as genistein studied for metabolic and neuroinflammatory pathways. Fuloria et al. 2022. [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022)
+[1] [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022). This review focuses on genistein and draws principally on preclinical evidence. It does not establish an effect from eating edamame.
 
 <span id="food-source-2" />
 
-[2] Young soybeans provide complete plant protein with favourable digestibility for a legume. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+[2] [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). General context on protein quality and assessment methods. The report does not establish a digestibility comparison for the edamame portion shown here.
 
 <span id="food-source-3" />
 

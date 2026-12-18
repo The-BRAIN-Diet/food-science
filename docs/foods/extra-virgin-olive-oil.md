@@ -319,6 +319,8 @@ Extra virgin olive oil is rich in oleic acid and contains phenolic compounds inc
 
 <FoodNutrition>
 
+The main USDA composition panel is for general olive oil. It is not an analysis of an extra virgin olive oil. The extra virgin olive oil phenolic and CoQ10 literature records have their own samples and analytical bases [[3]](#food-source-3) [[5]](#food-source-5).
+
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>

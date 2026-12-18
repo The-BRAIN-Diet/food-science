@@ -69,7 +69,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 <FoodOverview hasScience>
 
@@ -79,9 +79,16 @@ Dandelion greens are bitter leaves that can add variety to salads and cooked gre
 
 <FoodPageLeadSections>
 
+<FoodKeyNutritionalHighlights>
+
+- **Vitamin K.** A 30 g portion of raw dandelion greens provides about 234 µg of vitamin K in the USDA reference [[3]](#food-source-3).
+
+</FoodKeyNutritionalHighlights>
+
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Use around 30 g raw as part of a mixed salad, or cook the leaves and weigh the cooked portion separately.
+- **Warfarin.** If you take warfarin, keep your vitamin K intake consistent and discuss significant dietary changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
 
 </NutritionalGuidanceAndSafety>
 

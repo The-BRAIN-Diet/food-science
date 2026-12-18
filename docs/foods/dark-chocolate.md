@@ -138,7 +138,6 @@ nutrition_functional_metrics:
     notes: >-
       Strongly influenced by cocoa percentage, fermentation, roasting, and
       alkalisation.
-complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/dark-chocolate/dark-chocolate_medium.webp
 legacy_list_image: /img/foods/dark-chocolate/dark-chocolate_thumb.webp
 legacy_main_image: /img/foods/dark-chocolate/dark-chocolate_medium.webp
@@ -299,6 +298,8 @@ Dark chocolate contributes cocoa flavanols, including epicatechin. Cocoa percent
 
 <FoodNutrition>
 
+The indicative epicatechin, catechin and procyanidin amounts have pending source verification. They cannot establish a measured concentration or serving amount for a particular bar.
+
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
@@ -325,7 +326,7 @@ Dark chocolate contributes cocoa flavanols, including epicatechin. Cocoa percent
 
 <span id="food-source-3" />
 
-[3] Heavy-metal variability across products means sourcing and cocoa % selection matter for regular intake. Hands & Anderson 2024. [Multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024)
+[3] Hands et al. (2024). [Multi-year heavy metal analysis of 72 dark chocolate and cocoa products in the USA](/docs/papers/BRAIN-Diet-References#hands_multi-year_2024). The study found variation across tested products. Cocoa percentage alone does not establish a product’s contaminant level.
 
 <span id="food-source-4" />
 

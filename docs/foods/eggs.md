@@ -392,7 +392,7 @@ Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the y
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One large egg is about 50 g edible weight before cooking. The raw reference provides about 147 mg choline at that weight [[6]](#food-source-6); cooked weights and nutrient values can differ.
-- **Cooking safety.** Cook shell eggs until the whites and yolks are firm. [FoodSafety.gov minimum cooking temperatures](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures).
+- **Cooking safety.** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
 
@@ -404,7 +404,7 @@ Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the y
 
 ### Preparation
 
-- Serve cooked eggs with a mixed vegetable salad. A study found higher carotenoid absorption with scrambled whole eggs alongside the salad [[4]](#food-source-4).
+- Serve cooked eggs with a mixed vegetable salad. The study found significantly higher total carotenoid absorption with 150 g of scrambled whole eggs alongside the salad [[4]](#food-source-4). It did not establish the same result for a one-egg serving.
 
 </section>
 
@@ -422,7 +422,7 @@ Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the y
 
 ### Amino acids
 
-The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g egg. Cystine is the reported analytical form.
+The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g egg [[6]](#food-source-6). Cystine is the reported analytical form.
 
 </FoodNutrition>
 
