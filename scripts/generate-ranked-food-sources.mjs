@@ -2,6 +2,7 @@ import {semanticPublication, compareSemanticPublication} from './lib/ranked-sema
 import {partitionPublicationSources} from './lib/ranked-publication-sources.mjs';
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import matter from 'gray-matter';
 import {attributeSharedReferencePanels} from './lib/shared-reference-attribution.mjs';
+import {reuseInputMappingArtifact} from './lib/input-mapping-artifact.mjs';
 import {buildInputSubstanceFood} from './lib/input-substance-food.mjs';
 import {selectRankedFoodSources,RANKED_FOOD_POLICY,isRankEligibleObservation} from '../src/data/rankedFoodSources.mjs';
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex'),root=process.cwd(),policy=JSON.parse(fs.readFileSync('system/ranked-food-source-policy.json'));
@@ -20,7 +21,8 @@ for(const d of publication.excluded) console.warn(`[ranked sources] ${d.food_id}
 const rankingSources=attributeSharedReferencePanels(review?sources:publication.eligible,duplicatePanels,policy);
 const sourceFiles=[...new Set([...maps.flatMap(m=>m.source_records),...foodDocs.map(f=>f.file),'system/ranked-food-source-policy.json','system/ranked-food-publication-sources.json','scripts/lib/shared-reference-attribution.mjs','scripts/lib/ranked-publication-sources.mjs','scripts/lib/input-substance-food.mjs','src/data/relatedSubstanceRelationships.mjs','scripts/generate-ranked-food-sources.mjs','src/data/rankedFoodSources.mjs','src/lib/aminoAcidProfileSources.mjs','src/lib/aggregateFoodComposition.mjs'])].sort();
 const source_hashes=Object.fromEntries(sourceFiles.filter(f=>fs.existsSync(f)).map(f=>[f,hash(fs.readFileSync(f))]));
-const snapshot_id=hash(JSON.stringify({source_hashes,policy:RANKED_FOOD_POLICY})),targets=[],semanticTargets=[];
+function selectTargets() {
+const targets=[],semanticTargets=[];
 for(const target_id of [...new Set(relationships.filter(r=>r.dietary_input===true&&r.substance_id).map(r=>r.pm+'|'+r.substance_id))].sort()){
  const rs=relationships.filter(r=>r.pm+'|'+r.substance_id===target_id&&r.dietary_input===true),r=rs[0],hold=policy.target_holds.find(h=>h.target_id===target_id);
  const sourcePool=rankingSources.filter(s=>s.substance_id===r.substance_id),result=hold?{selected:[],excluded:sourcePool.map(s=>({food_id:s.food_id,reason:hold.reason})),comparisons:[]}:selectRankedFoodSources(sourcePool);
@@ -31,6 +33,10 @@ for(const target_id of [...new Set(relationships.filter(r=>r.dietary_input===tru
    .filter(observation=>isRankEligibleObservation(source,observation))
    .map(observation=>({file:source.food_record,observation})))});
 }
+return {targets,semanticTargets};
+}
+const {targets,semanticTargets}=!review && process.env.BRAIN_REUSE_INPUT_MAPPING_ARTIFACTS === '1'
+  ? reuseInputMappingArtifact(root,{brs:'ranked-selection'},selectTargets) : selectTargets();
 const bodies=new Map(foodDocs.map(doc=>[doc.file,doc.content]));
 function resolveReference(file, reference) {
  if (typeof reference!=='string' || !/^#food-source-\d+$/.test(reference)) return reference;
@@ -39,6 +45,8 @@ function resolveReference(file, reference) {
 }
 const semantic=semanticPublication({targets:semanticTargets,policy,rankingPolicy:RANKED_FOOD_POLICY,resolveReference});
 const changes=compareSemanticPublication(approved.semantic,semantic);
+// Byte-level source provenance is recorded separately from scientific identity.
+const snapshot_id=hash(JSON.stringify({semantic,targets,duplicatePanels,policy:RANKED_FOOD_POLICY}));
 if (!review && (changes.policyChanged || changes.material.length)) {
  throw Error('Ranked-food publication approval required: '+[...(changes.policyChanged?['ranking policy or holds']:[]),...changes.material].join(', ')+'. Use --reference-preview for diagnostics.');
 }

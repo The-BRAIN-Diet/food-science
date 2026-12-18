@@ -104,3 +104,5 @@ static/img/recipes/originals/
 /src/data/rankedFoodSources.generated.json
 /system/generated/ranked-food-sources/
 /build-food-wheel-top-ten-2026-11-09/
+
+/.brain-build-cache/

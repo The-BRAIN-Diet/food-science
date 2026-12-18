@@ -1,8 +1,12 @@
+import foodPresentation from '@generated/category-listing/default/food-presentation.json';
+import {foodServingProjection} from '@site/src/utils/foodServingProjection.mjs';
+import recipePresentation from '@generated/category-listing/default/recipe-presentation.json';
+import {recipePresentationKey} from '@site/src/utils/recipePresentationKey.mjs';
 import React, {Children, createContext, useContext, useEffect, useRef, useState, type ReactNode} from 'react';
 import {createPortal} from 'react-dom';
 import {isRecipeMatrixValidated} from '../../utils/recipeMatrixGate.mjs';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {calculateRecipeNutrition, scaleNutrient} from '../../utils/recipeNutritionCalculate.mjs';
+import {calculateRecipeNutrition} from '../../utils/recipeNutritionCalculate.mjs';
 import AminoAcidComposition from '../AminoAcidComposition';
 import Heading from '@theme/Heading';
 import {BRAIN_SYSTEMS} from '../BrainSystemsExplorer/systems';
@@ -423,21 +427,6 @@ function CompositionEvidenceGroups({relationships, publicContributions, consolid
   </section>;
 }
 
-// Adult references used in the existing EFSA dietary adequacy review.
-const benefitReferences: Readonly<Record<string, {basis: 'AI' | 'PRI'; targets: readonly number[]}>> = {
-  Choline: {basis: 'AI', targets: [400]},
-  'Vitamin B9 (folate)': {basis: 'PRI', targets: [330]},
-  'Vitamin B12 (cobalamin)': {basis: 'AI', targets: [4]},
-  Copper: {basis: 'AI', targets: [1.3, 1.6]},
-  Iron: {basis: 'PRI', targets: [11, 16]},
-  'Vitamin A': {basis: 'PRI', targets: [650, 750]},
-  Selenium: {basis: 'AI', targets: [70]},
-  Magnesium: {basis: 'AI', targets: [300, 350]},
-  Manganese: {basis: 'AI', targets: [3]},
-  'Vitamin B6': {basis: 'PRI', targets: [1.6, 1.7]},
-  'Vitamin C': {basis: 'PRI', targets: [95, 110]},
-  'Vitamin E': {basis: 'AI', targets: [11, 13]},
-};
 
 function foodSupplyAnchor(id: string) {
   return 'food-supply-' + id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase();
@@ -451,11 +440,12 @@ function ServingBenefitRow({relationship, serving, benefit}: {
   const name = relationship.input;
   const brs = relationship.brs.replace(/^BRS-?/, '');
   const observation = serving.observations[name];
-  const scaled = scaleNutrient(observation?.value, serving.grams);
-  const reference = benefitReferences[name];
-  const amounts = scaled.status === 'numeric' && reference
-    ? reference.targets.map(target => Math.round(scaled.value / target * 100)).sort((a, b) => a - b) : [];
-  const percent = amounts.length ? (amounts[0] === amounts.at(-1) ? amounts[0] : amounts.join('–')) : null;
+  const {metadata} = useDoc();
+  const cached = foodPresentation.foods[metadata.permalink];
+  const row = cached?.rows[name];
+  const {scaled, basis, percent} = cached?.grams === serving.grams && row &&
+      JSON.stringify(row.observation) === JSON.stringify(observation)
+    ? row.result : foodServingProjection(name, observation, serving.grams);
   const evidenceHref = '#' + foodSupplyAnchor(relationship.id);
   const systemHref = BRAIN_SYSTEMS.find(system => system.id === 'BRS' + brs)?.href
     ?? '/docs/biological-targets/cross-system-regulation';
@@ -463,7 +453,7 @@ function ServingBenefitRow({relationship, serving, benefit}: {
     <td><a href={evidenceHref}><strong>{name}</strong></a>
       <small><Link to={systemHref}>{biologicalSystemNames[brs] ?? biologicalSystemNames.X}</Link></small></td>
     <td><a className="food-benefit-link" href={evidenceHref}>{benefit} <span aria-hidden="true">›</span></a></td>
-    <td>{percent !== null && reference ? <><strong>{percent}%</strong> <small>{reference.basis}</small></>
+    <td>{percent !== null && basis ? <><strong>{percent}%</strong> <small>{basis}</small></>
       : scaled.status === 'numeric' && observation ? <strong>{Number(scaled.value.toPrecision(3))} {observation.unit}</strong> : '—'}</td>
   </tr>;
 }
@@ -478,7 +468,8 @@ const patternSystemLabels: Readonly<Record<string, string>> = {
 };
 
 function PatternBenefitRow({contribution}: {contribution: PatternContribution}) {
-  const {name, connections, href} = constituentPattern(contribution.pattern);
+  const {name, connections, href} = foodPresentation.patternIndex[contribution.pattern]
+    ?? constituentPattern(contribution.pattern);
   return <tr>
     <td>
       <strong><a href={href}>{name}</a></strong>
@@ -781,7 +772,9 @@ export function RecipeEvidencePreview({selections, ingredientLabels, ingredientN
   const foodDocs = new Map(Object.values(allTags).flat()
     .filter(doc => doc.permalink.includes('/foods/'))
     .map(doc => [String(doc.frontMatter.id ?? ''), doc]));
-  const nutrition = calculateRecipeNutrition(frontMatter, [...foodDocs.values()]);
+  const cached = recipePresentation[metadata.permalink];
+  const nutrition = cached?.key === recipePresentationKey(frontMatter)
+    ? cached.nutrition : calculateRecipeNutrition(frontMatter, [...foodDocs.values()]);
   if (nutrition.status !== 'calculated') return null;
   const servings = nutrition.servings;
   const formatMg = (value: number) => new Intl.NumberFormat('en-GB', {

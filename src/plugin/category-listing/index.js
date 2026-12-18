@@ -9,9 +9,9 @@ module.exports = async function myPlugin(context, options) {
     async contentLoaded({ content, actions }) {
     },
     async allContentLoaded({ actions, allContent }) {
-      const { setGlobalData, addRoute } = actions;
+      const { setGlobalData, createData } = actions;
       const allVersions = allContent['docusaurus-plugin-content-docs']['default']['loadedVersions'];
-      allVersions.forEach(version => {
+      for (const version of allVersions) {
         const docs = version.docs;
 
         //console.log(JSON.stringify(docs));
@@ -44,7 +44,16 @@ module.exports = async function myPlugin(context, options) {
 
         // add the mapping to global data
         setGlobalData(tagToDocMap)
-      })
+        const foods = [...new Map(Object.values(tagToDocMap).flat()
+          .filter(doc => doc.permalink.includes('/foods/'))
+          .map(doc => [doc.permalink, doc])).values()];
+        const {projectRecipePresentation} = await import('./recipe-presentation-artifact.mjs');
+        const normalizedDocs = docs.map(doc => ({...doc, permalink: siteRelativePermalink(doc.permalink)}));
+        const projection = projectRecipePresentation(context.siteDir, normalizedDocs, foods);
+        await createData('recipe-presentation.json', JSON.stringify(projection));
+        const {projectFoodPresentation} = await import('./food-presentation-artifact.mjs');
+        await createData('food-presentation.json', JSON.stringify(projectFoodPresentation(context.siteDir, normalizedDocs)));
+      }
     },
     /* other lifecycle API */
   };

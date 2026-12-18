@@ -4,7 +4,7 @@ import path from 'node:path';
 import {deserialize, serialize} from 'node:v8';
 import matter from 'gray-matter';
 
-const format = 1;
+const format = 2;
 const sha256 = value => createHash('sha256').update(value).digest('hex');
 
 function filesUnder(dir, include) {
@@ -15,24 +15,49 @@ function filesUnder(dir, include) {
   });
 }
 
+function codeDependencies(root, entries) {
+  const seen = new Set();
+  function visit(file) {
+    if (seen.has(file) || !fs.existsSync(file)) return;
+    seen.add(file);
+    const code = fs.readFileSync(file, 'utf8');
+    for (const match of code.matchAll(/(?:from\s*|import\s*\(\s*)['"](\.[^'"]+)['"]/g)) {
+      const resolved = path.resolve(path.dirname(file), match[1]);
+      visit(resolved);
+    }
+  }
+  entries.forEach(entry => visit(path.join(root, entry)));
+  return [...seen];
+}
+
 /** Scope joins use authored records, while publication checks still inspect current sources. */
 function dependencies(root) {
   const relative = dir => path.join(root, dir);
-  const documents = filesUnder(relative('docs'), file => /\.mdx?$/.test(file));
+  const documents = ['foods', 'substances', 'biological-targets'].flatMap(dir =>
+    filesUnder(relative('docs/' + dir), file => /\.mdx?$/.test(file)));
   const sources = [
     relative('package-lock.json'),
+    relative('scripts/generate-ranked-food-sources.mjs'),
     relative('system/food-target-research.json'),
+    relative('system/dietary-input-historical-baseline.json'),
+    relative('system/dietary-input-identity-reconciliations.json'),
+    relative('system/ranked-food-publication-sources.json'),
+    relative('system/ranked-food-source-policy.json'),
+    ...filesUnder(relative('system/sec-assessments'), file => /\.json$/.test(file)),
     ...filesUnder(relative('registry'), file => /\.json$/.test(file)),
-    ...['scripts/lib', 'src/lib', 'src/data'].flatMap(dir =>
-      filesUnder(relative(dir), file => /\.(?:mjs|cjs|js|ts)$/.test(file))),
+    ...codeDependencies(root, ['scripts/lib/input-substance-food.mjs',
+      'scripts/generate-ranked-food-sources.mjs', 'src/data/nutritionTableMapping.ts']),
   ];
 
   const hash = createHash('sha256');
   for (const file of [...documents, ...sources].sort()) {
-    const bytes = fs.readFileSync(file);
-    const input = /\.mdx?$/.test(file)
-      ? JSON.stringify(matter(bytes.toString('utf8')).data)
-      : bytes;
+    const bytes = fs.existsSync(file) ? fs.readFileSync(file) : Buffer.from('absent');
+    let input = bytes;
+    if (path.relative(root, file).startsWith('docs/foods/') && /\.mdx?$/.test(file)) {
+      const {data} = matter(bytes.toString('utf8'));
+      const {description, food_page_layout, list_image, safety_priority, ...scientific} = data;
+      input = JSON.stringify(scientific);
+    }
     hash.update(JSON.stringify([path.relative(root, file), sha256(input)]));
   }
   return hash.digest('hex');
@@ -66,22 +91,19 @@ export function reuseInputMappingArtifact(root, options, generate) {
   const inputs = dependencies(root);
   const runtime = process.versions.v8;
   const key = sha256(JSON.stringify([format, runtime, options]));
-  const dir = path.join(root, 'node_modules/.cache/brain-input-mappings');
+  const dir = path.join(root, '.brain-build-cache/scientific');
   const file = path.join(dir, key + '.artifact');
   const old = readArtifact(file, inputs);
   if (old) {
-    // The historical selector uses the current source mtime in development.
-    old.source_revision = Math.max(0, ...old.source_records.map(record =>
-      fs.statSync(path.join(root, record), {throwIfNoEntry: false})?.mtimeMs ?? 0));
     report('reused');
     return old;
   }
 
-  const result = generate();
+  const result = {...generate(), source_revision: 0};
   if (dependencies(root) !== inputs) {
     throw new Error('Scientific inputs changed while generating the mapping artifact.');
   }
-  const bytes = serialize({...result, source_revision: 0});
+  const bytes = serialize(result);
   const manifest = {version: format, dependencies: inputs, content: sha256(bytes)};
   fs.mkdirSync(dir, {recursive: true});
   const temp = file + '.' + randomUUID();

@@ -104,7 +104,7 @@
     "test:framework-qc": "node --test scripts/framework-qc.test.mjs",
     "docusaurus": "docusaurus",
     "start": "INCLUDE_INTERNAL_DOCS=true docusaurus start",
-    "build": "DOCUSAURUS_GENERATED_FILES_DIR_NAME=.docusaurus-build docusaurus build",
+    "build": "node scripts/build-website.mjs",
     "swizzle": "docusaurus swizzle",
     "deploy": "DOCUSAURUS_GENERATED_FILES_DIR_NAME=.docusaurus-build docusaurus deploy",
     "clear": "docusaurus clear",

@@ -1,3 +1,6 @@
+import recipePresentation from '@generated/category-listing/default/recipe-presentation.json';
+import {recipePresentationKey} from '@site/src/utils/recipePresentationKey.mjs';
+import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import React from "react"
 import {usePluginData} from "@docusaurus/useGlobalData"
 import {rankRecipeContributors, RecipeIngredientSources} from "@site/src/components/FoodPagePresentation"
@@ -118,6 +121,7 @@ function isInformativeConversion(source: string | null | undefined): boolean {
  */
 export default function RecipeNutrition({details}: RecipeNutritionProps): React.ReactElement {
   const allTags = usePluginData("category-listing") as TagToDocMap
+  const {metadata} = useDoc()
 
   if (!details) {
     return <div>Error: Recipe details (frontMatter) is required</div>
@@ -147,7 +151,9 @@ export default function RecipeNutrition({details}: RecipeNutritionProps): React.
     })
   }
 
-  const nutrition = calculateRecipeNutrition(details, foods) as unknown as CalculatedNutrition
+  const cached = recipePresentation[metadata.permalink];
+  const nutrition = (cached?.key === recipePresentationKey(details)
+    ? cached.nutrition : calculateRecipeNutrition(details, foods)) as unknown as CalculatedNutrition
 
   if (nutrition.status !== "calculated") {
     return (
