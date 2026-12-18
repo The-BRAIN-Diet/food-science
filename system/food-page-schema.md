@@ -515,7 +515,7 @@ For an explicitly accepted temporary composition hold, preserve the source-speci
 
 ## Nutritional guidance and safety
 
-Retain culinary options when the relevant risks can be communicated with clear preparation, storage, labelling or population-specific precautions. Place essential safety advice where readers make the choice and keep it consistent between the food and recipe pages. Distinguish the effects shown for each preparation. A food safety flag alone does not justify removing a culinary option.
+Food safety flags help readers choose how to prepare and use a food. Retain culinary options supported by authoritative guidance. Distinguish general precautions from restrictions for specific groups, and give safer preparation alternatives at the point of choice. Use concise, non-repetitive wording and align linked food and recipe guidance. Preserve the scientific qualifications specific to each preparation. The [broccoli soup garnish](/docs/recipes/dinner/broccoli-potato-onion-soup/#method) is the reference: mustard powder is the default, with sprouts as a qualified alternative.
 
 In the integrated layout, author **Nutritional Guidance & Safety** after the hero when food-specific advice earns a place. Use a short list and keep preparation, consumption frequency and population-specific warnings visible.
 
@@ -551,7 +551,7 @@ Keep public Health Benefits rows from the same BRS together in BRS order, retain
 
 Leave a visible gap below the indispensable amino-acid composition disclosure on integrated food pages.
 
-The shared Health Benefits grid can combine qualified study rows and verified nutrient provision. Use Per serving for applicable preparation-matched nutrient amounts and label EFSA AI or PRI comparisons. For study rows, retain the evidence status, PROPOSED label where applicable, citations and links to the detailed disclosure. Leave Per serving blank for study rows and keep their evidence status beside the finding. Keep existing editorial exclusions and scientific admission decisions.
+The shared Health Benefits grid can combine qualified study rows and verified nutrient provision. Use Per serving for applicable preparation-matched nutrient amounts and label EFSA AI or PRI comparisons. For study rows, retain a direct link to the detailed disclosure and leave Per serving blank. Keep the evidence status and citations beside the finding by default. Apples and Blueberries use the approved concise display: the summary explains why the biology matters and links directly to the assessed study, where citations, status and results remain visible. Show PROPOSED wherever required by the candidate presentation rule. Keep existing editorial exclusions and scientific admission decisions.
 
 ## Serving-based editorial significance
 
@@ -571,7 +571,7 @@ Place `FoodBenefitSummarySlot` after Food Context and configure it through `Biol
 
 Use the same realistic portion and preparation as **Portions & frequency**. Pass the serving weight and verified preparation-matched per-100 g observations through `serving`. The shared renderer scales the observations and displays the percentage of the applicable EFSA adult AI or PRI in **Per serving**. Use the measured amount when an applicable reference is unavailable. Leave study rows blank in this column.
 
-For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
+For study rows, use `studyTopics` for the plain-language topic and `studySummaries` to explain why the biology matters to the reader. Keep evidence status and citations beside the explanation by default. For the approved Apples and Blueberries display, use `studyDetailsInEvidence` and place that material at the linked evidence disclosure. Put measured outcomes, study design, dose and detailed limitations under **Explore the Evidence**, using the existing citation and Study details controls. Frame biological roles as biological context and keep food-specific claims within their assessed scope.
 
 
 ### Food-page build checklist
@@ -583,7 +583,7 @@ For study rows, use `studyTopics` for the plain-language topic and `studySummari
 | Key Nutritional Highlights | Explain nutritional identity, meaningful provision or variability. Place detailed composition and study results in their supporting disclosures. |
 | Nutritional Guidance & Safety | Use Portions & frequency when supported. Keep essential precautions prominent and preserve the serving preparation and basis. |
 | Food Context | Put preparation, sourcing, complementarity and culinary serving suggestions here. Avoid repetition with guidance. |
-| Health Benefits | Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study status with the row and its serving cell blank. Omit the public grid if no row merits it. |
+| Health Benefits | Select up to six meaningful contributions. Verify unrounded per-serving placement, preparation match, documented exceptions and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study serving cells blank. Verify study status and citations at the row or at the direct evidence destination for the approved Apples and Blueberries display. Omit the public grid if no row merits it. |
 | Recipes and Substances | Check the canonical links, expanded recipe list and food-card labels. Show hero links only for populated destinations. |
 | Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |
 | Explore the Evidence | Verify existing food–substance–PM links, limits and citations. Respect the six-row principal selection and retain complete eligible relationships in Advanced. Reuse existing qualified dietary-pattern and practice links. |

@@ -154,7 +154,7 @@ recipe_ingredients:
     conversion_source: >-
       Recipe states 3 g. USDA SR Legacy FDC 170929 food_portion: 1 tsp = 2 g.
     formulation_note: mustard seed powder is the calculated default garnish
-  - display: 40 g fresh broccoli sprouts
+  - display: 40 g broccoli sprouts, optional alternative to the mustard seed powder
     food_slug: broccoli-sprouts
     quantity: 40
     unit: g
