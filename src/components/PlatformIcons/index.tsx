@@ -1,13 +1,14 @@
 import React, {createContext} from 'react';
 import {
   ArrowLeft, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronDown, Combine,
-  CookingPot, FlaskConical, HeartPulse, Info, Lightbulb, ListChecks, Microscope,
+  CookingPot, FlaskConical, HeartPulse, Info, Layers, Lightbulb, ListChecks, Microscope,
   Search, ShieldCheck, ShoppingBasket, Sprout, Utensils, X,
 } from 'lucide-react';
 import './styles.css';
 
 const icons = {
   healthBenefits: HeartPulse,
+  dietaryPatterns: Layers,
   recipes: Utensils,
   nutrition: ChartNoAxesColumn,
   science: Microscope,
