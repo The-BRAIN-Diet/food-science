@@ -1,0 +1,57 @@
+{
+  "dataset": "USDA FoodData Central SR Legacy, April 2018 CSV",
+  "download": "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+  "archiveSha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
+  "sourceTable": "food_portion.csv",
+  "rows": {
+    "93954": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "1 cup",
+      "grams": 150,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93955": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "1 oz",
+      "grams": 28.35,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93956": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "1 large",
+      "grams": 20,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93957": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "1 medium",
+      "grams": 16,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93958": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "1 small",
+      "grams": 10,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93959": {
+      "record": "usda-fdc:174216",
+      "material": "Mollusks, mussel, blue, raw",
+      "measure": "3 oz",
+      "grams": 85,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174216/nutrients"
+    },
+    "93960": {
+      "record": "usda-fdc:174217",
+      "material": "Mollusks, mussel, blue, cooked, moist heat",
+      "measure": "3 oz",
+      "grams": 85,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/174217/nutrients"
+    }
+  }
+}

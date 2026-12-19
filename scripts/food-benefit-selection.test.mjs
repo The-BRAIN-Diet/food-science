@@ -255,3 +255,62 @@ test('pattern register rejects noncanonical keys', () => {
   });
   assert(issues.includes('Unknown dietary pattern disposition: intact-matrices'));
 });
+
+test('Mussels cannot use a cooked FDC household portion to scale a raw nutrient record', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'mussels-portion-source-'));
+  try {
+    const slug = 'mussels';
+    const raw = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+    const page = path.join(temp, slug + '.md');
+    const iron = 'BRS4-FM1-PM1::PM1-DIT-1';
+    function fixture(source, portionMetadata = {}, servingGrams = 85) {
+      const portion = {id: '93959', measure: '3 oz', grams: 85, preparation: 'raw blue mussels',
+        basis: 'edible portion', source_reference: 'https://fdc.nal.usda.gov/food-details/174216/nutrients',
+        ...portionMetadata};
+      const yaml = Object.entries(portion).map(([field, value], i) =>
+        `${i ? '      ' : '    - '}${field}: ${JSON.stringify(value)}`).join('\n');
+      return raw.replace('---\n', '---\nfood_page_layout: integrated\n').replace('  fdc_id: 174216', `  fdc_id: 174216\n  portions:\n${yaml}`) + `
+
+export const benefitServing = {
+  grams: ${servingGrams},
+  preparation: 'raw blue mussels',
+  ${source === undefined ? '' : `portionSource: ${JSON.stringify(source)},`}
+  observations: {Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'}},
+}
+
+<BiologicalContributions
+  serving={benefitServing}
+  principalRelationshipIds={['${iron}']}
+  summaryBenefits={{'${iron}': 'Provides iron.'}}
+/>
+`;
+    }
+    const rawPortion = {kind: 'source-derived', record: 'usda-fdc:174216', portionId: '93959'};
+    const cases = [
+      ['85 g from cooked FDC 174217', {...rawPortion, record: 'usda-fdc:174217', portionId: '93960'}, {}, false],
+      ['cooked row relabelled as raw', {...rawPortion, portionId: '93960'}, {id: '93960'}, false],
+      ['invented measure with a valid FDC citation', {...rawPortion, portionId: '99999999'}, {id: '99999999'}, false],
+      ['invented label for a real row', rawPortion, {measure: '1 serving'}, false],
+      ['invented weight repeated in record and serving', rawPortion, {grams: 86}, false, 86],
+      ['authentic row cited to the wrong record', rawPortion,
+        {source_reference: 'https://fdc.nal.usda.gov/food-details/174217/nutrients'}, false],
+      ['missing provenance on a future migration', undefined, {}, false],
+      ['unknown USDA measure', {...rawPortion, portionId: 'unknown'}, {}, false],
+      ['weight differs from source measure', rawPortion, {grams: 86}, false],
+      ['source measure is cooked', rawPortion, {preparation: 'boiled mussels'}, false],
+      ['source measure includes shell', rawPortion, {basis: 'whole with shell'}, false],
+      ['source measure has no citation', rawPortion, {source_reference: ''}, false],
+      ['matching raw source record and edible portion', rawPortion, {}, true],
+      ['illustrative raw edible weight', {kind: 'illustrative'}, {}, true],
+    ];
+    for (const [label, portionSource, metadata, accepted, servingGrams] of cases) {
+      fs.writeFileSync(page, fixture(portionSource, metadata, servingGrams));
+      const [issue] = selectionInventory(fileURLToPath(root), temp, [slug])[slug].principalServingGaps;
+      assert.equal(issue?.id, accepted ? undefined : iron, label);
+      const failures = runHealthBenefitSelectionValidation(temp, slug, fileURLToPath(root));
+      assert.equal(failures[0].issues.some(message => message.includes('preparation-matched serving observation')), !accepted, label);
+    }
+  } finally {
+    fs.rmSync(temp, {recursive: true, force: true});
+  }
+});

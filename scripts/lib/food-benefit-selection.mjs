@@ -10,8 +10,27 @@ import {foodDietaryRelationships} from '../../src/lib/foodDietaryProjection.mjs'
 import {efsaAdultComparison} from '../../src/utils/nutrientReference.mjs';
 import {benefitReferenceKeys, foodServingAssessment} from '../../src/utils/foodServingProjection.mjs';
 
+const usdaHouseholdMeasures = JSON.parse(fs.readFileSync(
+  new URL('../data/usda-household-measures.json', import.meta.url), 'utf8',
+)).rows;
+
 const rootDefault = fileURLToPath(new URL('../..', import.meta.url));
 const parser = unified().use(remarkParse).use(remarkMdx);
+// Only the 92 frozen A–L pages may omit portion provenance for existing servings.
+const frozenPortionPages = new Set(`
+  algal-oil almonds amaranth anchovies apples asparagus aubergine avocado avocado-oil bananas
+  barley beef beetroot bell-peppers black-beans black-goji black-pepper black-tea blueberries
+  brazil-nuts broccoli broccoli-sprouts brussels-sprouts buckwheat butter cabbage cacao-nibs-raw
+  cacao-powder capers carrots cashews cauliflower chamomile-tea cheddar-cheese cherries
+  chia-seeds chicken chicken-liver chickpeas chicory-root chlorella cilantro cinnamon clams
+  cloves cockles cocoa coconut-oil cod coffee cordyceps-mushroom corn crab cranberries cucumber
+  dandelion-greens dark-chocolate dark-meat-poultry duck-fat edamame egg-yolks eggs
+  extra-virgin-olive-oil fermented-hot-sauce fermented-vegetables flax-seeds
+  fortified-plant-milks garlic ghee ginger grapes grass-fed-butter greek-yogurt green-tea heart
+  herring jerusalem-artichokes kale kefir kidney kidney-beans kimchi kombucha lamb leeks lemon
+  lemon-balm-tea lentils lions-mane-mushroom liver lumpfish-roe lupins
+`.trim().split(/\s+/));
+
 const nutrientNames = {
   'Vitamin C (ascorbate)': 'Vitamin C', Riboflavin: 'Vitamin B2', 'Vitamin B2 (riboflavin)': 'Vitamin B2',
   'Vitamin B5 (pantothenic acid)': 'Vitamin B5',
@@ -117,6 +136,11 @@ function readPage(raw, root) {
   const declarations = children.flatMap(n => n.data?.estree?.body ?? [])
     .flatMap(n => n.declaration?.declarations ?? []);
   const declared = declarations.find(n => n.id?.name === 'benefitServing')?.init;
+  const portionSource = property(declared, 'portionSource');
+  // A migrated serving must be readable as written, without executable or overriding fields.
+  const staticServing = declared?.type === 'ObjectExpression' &&
+    declared.properties.every(p => p.type === 'Property' && !p.computed) &&
+    new Set(declared.properties.map(p => p.key.name ?? p.key.value)).size === declared.properties.length;
   const servingValues = new Map((property(declared, 'observations')?.properties ?? []).map(entry => {
     const observation = entry.value?.type === 'Identifier'
       ? declarations.find(n => n.id?.name === entry.value.name)?.init : entry.value;
@@ -140,10 +164,15 @@ function readPage(raw, root) {
   return {
     data, principals, additional, benefitIds: summaryBenefits ? benefitKeys(summaryBenefits) : publicBenefitIds,
     publicBenefitIds, usesExplicitSummary: Boolean(summaryBenefits), studyIds, summaryIds, grams,
-    hasAuthoredServing: Boolean(declared && attr('serving')?.name === 'benefitServing' &&
+    hasAuthoredServing: Boolean(staticServing && attr('serving')?.name === 'benefitServing' &&
       property(declared, 'grams')?.type === 'Literal' &&
       (!guidanceGrams || portion.includes('{benefitServing.grams}') || Number(guidanceGrams) === grams)),
     servingValues, content,
+    portionSource: portionSource?.type === 'ObjectExpression' &&
+      portionSource.properties.every(p => p.type === 'Property' && !p.computed) &&
+      new Set(portionSource.properties.map(p => p.key.name ?? p.key.value)).size === portionSource.properties.length
+      ? Object.fromEntries(portionSource.properties.map(p => [p.key.name ?? p.key.value, p.value.value]))
+      : portionSource ? {} : undefined,
     preparation: property(declared, 'preparation')?.value ?? portion,
     unsupported: (selectedNode && selectedNode.type !== 'ArrayExpression')
       || (additionalNode && additionalNode.type !== 'ArrayExpression')
@@ -246,6 +275,34 @@ export function servingPreparationMatches(serving, material, reviewedPair) {
   return signature !== null && signature === servingPreparationSignature(material);
 }
 
+function compositionPortionIdentity(record) {
+  const fdcId = record?.fdc_id ?? /^https:\/\/fdc\.nal\.usda\.gov\/food-details\/(\d+)(?:[/?#]|$)/
+    .exec(record?.source_url ?? '')?.[1];
+  return fdcId ? `usda-fdc:${fdcId}` : record?.record_id;
+}
+
+function portionSourceMatches(page, slug, record, material, reviewedPair) {
+  const provenance = page.portionSource;
+  if (!provenance) return frozenPortionPages.has(slug);
+  if (provenance.kind === 'illustrative') return Object.keys(provenance).length === 1;
+  if (provenance.kind !== 'source-derived' || typeof provenance.record !== 'string' ||
+      typeof provenance.portionId !== 'string' || !provenance.portionId.trim() ||
+      Object.keys(provenance).length !== 3 || provenance.record !== compositionPortionIdentity(record)) return false;
+
+  if (!Array.isArray(record.portions)) return false;
+  const portions = record.portions.filter(portion => portion.id === provenance.portionId);
+  if (portions.length !== 1) return false;
+  const [portion] = portions;
+  const verified = Object.hasOwn(usdaHouseholdMeasures, provenance.portionId)
+    ? usdaHouseholdMeasures[provenance.portionId] : undefined;
+  return Boolean(verified && verified.record === provenance.record && verified.material === material &&
+    verified.measure === portion.measure && verified.grams === portion.grams &&
+    verified.source_reference === portion.source_reference &&
+    portion.basis === 'edible portion' && portion.grams === page.grams &&
+    servingPreparationMatches(portion.preparation, material, reviewedPair) &&
+    servingPreparationMatches(page.preparation, portion.preparation));
+}
+
 function selectedServingAssessment(relationship, page, slug) {
   const name = inputName(relationship.input);
   const key = benefitReferenceKeys[name];
@@ -266,20 +323,22 @@ function selectedServingAssessment(relationship, page, slug) {
     source?.fdc_id === 170569 && reviewedPair && page.grams === 5 &&
     authored?.value === 1917 && page.content.includes('#usda_brazil_nuts_170569');
   if (authored?.mainKey === key && source?.basis === 'per 100 g edible portion' &&
-      matchesPreparation && (verifiedObservation || citedBrazilNutPanel) && Number.isFinite(authored.value)) {
+      matchesPreparation && portionSourceMatches(page, slug, source, source.food_name, reviewedPair) &&
+      (verifiedObservation || citedBrazilNutPanel) && Number.isFinite(authored.value)) {
     return foodServingAssessment(name, authored, page.grams);
   }
   const inline = reviewedInlineServing[slug]?.[name];
   if (inline && page.grams === inline.grams && page.preparation === inline.preparation && authored?.value === inline.value &&
-      page.content.includes(inline.citation)) {
+      page.content.includes(inline.citation) && portionSourceMatches(page, slug)) {
     return foodServingAssessment(name, authored, page.grams);
   }
   const observation = page.data.nutrition_supplementary_sources?.find(record => record.key === authored?.sourceKey);
+  const material = observation?.evidence_material ?? observation?.preparation_state;
   if (observation?.substance_id === relationship.foods[0]?.substance_id &&
       observation?.evidence_status === 'supported' && observation.verified === true &&
       (observation.source_url || observation.source_reference) && observation.basis === 'per 100 g edible portion' &&
       Number.isFinite(observation.value) &&
-      servingPreparationMatches(page.preparation, observation.evidence_material ?? observation.preparation_state)) {
+      servingPreparationMatches(page.preparation, material) && portionSourceMatches(page, slug, observation, material)) {
     return foodServingAssessment(name, observation, page.grams);
   }
   return {missing: true};
@@ -388,7 +447,7 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
   return Object.entries(inventory).flatMap(([name, {page, contributions, belowPrincipalThreshold, invalidAdditional, unverifiedProvision, principalServingGaps}]) => {
     if (page.data.food_page_layout !== 'integrated' && !ledger.foods[name]) return [];
     const issues = unverifiedProvision.map(id => `Qualitative provision row lacks its supporting source relationship or composition record: ${id}.`);
-    if (!ledger.foods[name]) return [{slug: name, issues: ['Health Benefits dispositions are missing.']}];
+    if (!ledger.foods[name]) issues.push('Health Benefits dispositions are missing.');
     const currentPrincipals = contributions.filter(([, reason]) =>
       reason === 'selected-nutrient' || reason === 'selected-additional' || reason === 'selected-study').map(([id]) => id);
     issues.push(...acceptedPrincipalIssues(name, currentPrincipals, accepted));
@@ -406,12 +465,17 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
     for (const r of belowPrincipalThreshold) issues.push(`Principal selection below the 10% threshold: ${r.id}.`);
     for (const id of page.principals) if (!expected.has(id)) issues.push(`Principal relationship is not verified: ${id}.`);
     const aminoAcidId = 'BRS1-FM1-PM1::PM1-DIT-1';
+    const proteinSource = page.data.nutrition_source;
+    const proteinMaterialMatches = frozenPortionPages.has(name) && !page.portionSource ||
+      (proteinSource?.basis === 'per 100 g edible portion' &&
+        servingPreparationMatches(page.preparation, proteinSource.food_name));
     if (configuredIds.includes(aminoAcidId) && (!page.hasAuthoredServing || !page.benefitIds.includes(aminoAcidId) ||
-      !(page.grams > 0 && page.data.nutrition_per_100g?.protein_g > 0))) {
+      !(page.grams > 0 && page.data.nutrition_per_100g?.protein_g > 0) ||
+      !proteinMaterialMatches || !portionSourceMatches(page, name, proteinSource, proteinSource?.food_name))) {
       issues.push('Indispensable amino-acid provision requires a realistic serving, documented protein provision and an authored explanation.');
     }
     for (const id of page.summaryIds) if (!expected.has(`study:${id}`)) issues.push(`Summary has no assessed study row: ${id}.`);
-    for (const [reason, ids] of Object.entries(ledger.foods[name])) {
+    for (const [reason, ids] of Object.entries(ledger.foods[name] ?? {})) {
       if (!Object.hasOwn(dispositionReasons, reason)) issues.push(`Unknown disposition reason: ${reason}.`);
       for (const id of ids) {
         if (seen.has(id)) issues.push(`Duplicate disposition: ${id}.`);
@@ -420,7 +484,7 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
         else if (reason !== expected.get(id)) issues.push(`Review disposition for ${id}: recorded ${reason}, current source suggests ${expected.get(id)}.`);
       }
     }
-    for (const id of expected.keys()) if (!seen.has(id)) issues.push(`Missing Health Benefits disposition: ${id}.`);
+    for (const id of ledger.foods[name] ? expected.keys() : []) if (!seen.has(id)) issues.push(`Missing Health Benefits disposition: ${id}.`);
     return issues.length ? [{slug: name, issues}] : [];
   });
 }

@@ -165,6 +165,7 @@ type BenefitServing = {
   grams: number;
   preparation: string;
   observations: Record<string, {value: number; unit: string}>;
+  portionSource?: {kind: 'illustrative'} | {kind: 'source-derived'; record: string; portionId: string};
 };
 
 export function FoodKeyNutritionalHighlights({children}: {children: ReactNode}) {
