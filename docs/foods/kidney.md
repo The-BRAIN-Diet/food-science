@@ -135,7 +135,8 @@ Trim the central core and cook thoroughly before serving.
   },
   {
     "pattern": "mitochondrial-nutrient-complementarity",
-    "explanation": "The raw kidney panel documents iron and riboflavin, which complement other nutrients involved in cellular energy metabolism."
+    "complementaryWhenCovered": true,
+    "explanation": "The beef kidney reference provides riboflavin as well as iron. An occasional 75 g portion weighed raw contains about 2.13 mg riboflavin, alongside the energy-related nutrients supplied by other foods."
   }
 ]}
 />

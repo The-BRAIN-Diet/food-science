@@ -256,6 +256,10 @@ export const benefitServing = {grams: 75, preparation: "raw avocado flesh", obse
   serving={benefitServing}
   patternContributions={[
     {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Raw avocado contributes folate alongside other one-carbon nutrients in the diet, including vitamin B12 from foods such as eggs or dairy."
+    },
+    {
       "pattern": "plant-diversity",
       "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."
     }

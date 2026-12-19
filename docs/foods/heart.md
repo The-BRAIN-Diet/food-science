@@ -208,7 +208,8 @@ Trim tough connective tissue before cooking.
   },
   {
     "pattern": "mitochondrial-nutrient-complementarity",
-    "explanation": "Heart provides iron and riboflavin for cellular energy metabolism alongside complementary nutrients from other foods."
+    "complementaryWhenCovered": true,
+    "explanation": "The beef heart reference provides riboflavin as well as iron. A 100 g portion weighed raw contains about 0.91 mg riboflavin, adding to the mix of nutrients involved in cellular energy metabolism."
   }
 ]}
 />

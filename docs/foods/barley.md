@@ -175,6 +175,10 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
   summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
   patternContributions={[
     {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Hulled barley adds magnesium, iron and manganese to meals with other sources of nutrients involved in cellular energy metabolism. The composition reference is 45 g weighed dry before cooking."
+    },
+    {
       "pattern": "plant-diversity",
       "explanation": "Hulled barley adds cereal beta-glucan to meals alongside the different fibres in pulses and vegetables."
     },

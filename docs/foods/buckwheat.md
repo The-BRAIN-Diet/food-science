@@ -163,6 +163,10 @@ Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is
   summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
   patternContributions={[
     {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Buckwheat contributes magnesium, iron and manganese alongside other energy-related nutrients in foods such as beans and leafy greens. The composition reference is 45 g weighed dry before cooking."
+    },
+    {
       "pattern": "plant-diversity",
       "explanation": "Buckwheat adds a whole pseudograin alongside cereal grains, pulses and other plant foods."
     },

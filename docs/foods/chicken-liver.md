@@ -322,7 +322,8 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
   patternContributions={[
   {
     "pattern": "one-carbon-and-phospholipid-support",
-    "explanation": "Chicken liver supplies folate, choline and B12 alongside folate-rich vegetables and pulses."
+    "complementaryWhenCovered": true,
+    "explanation": "A small portion of chicken liver brings folate, vitamin B12 and total choline together. Leafy vegetables and pulses add other sources of folate across the wider diet."
   },
   {
     "pattern": "protein-diversity",
