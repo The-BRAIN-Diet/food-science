@@ -101,7 +101,7 @@ substance_review_candidates:
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition} from '@site/src/components/FoodPagePresentation';
 import kimchiEvidence from '@site/src/data/foodPresentation/kimchi';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Kimchi is a vibrant Korean fermented vegetable dish that illustrates how the biological characteristics of a food can extend beyond its original ingredients. Fermentation gives kimchi its tang as microbes use some of the vegetables’ sugars to produce compounds such as lactic and acetic acids [[1]](#food-source-1). The vegetables still supply fibre, so kimchi brings both plant fibre and fermentation products to a meal.
 
@@ -161,7 +161,6 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 <BiologicalContributions
   rows={kimchiEvidence}
-  studyDetailsInEvidence
   studyTopics={{
     'immune-mixed': 'Immune signalling in a mixed fermented-food diet',
     'whole-ecology': 'Fresh and fermented kimchi and gut microbes',

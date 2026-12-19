@@ -104,7 +104,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lion’s mane is an edible mushroom with a shaggy fruiting body. It contributes fungal polysaccharides and has a different composition from concentrated or mycelial preparations.
 

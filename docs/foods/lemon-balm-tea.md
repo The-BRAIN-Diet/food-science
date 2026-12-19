@@ -30,7 +30,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lemon balm makes a fragrant herbal infusion with a lemon-like aroma. The strength depends on how much leaf is used and how long it steeps.
 

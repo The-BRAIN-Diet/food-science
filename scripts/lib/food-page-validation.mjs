@@ -8,6 +8,40 @@ import {INTEGRATED_FOOD_OVERVIEW} from "./food-overview-section.mjs"
 import fs from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
+
+const patternAudit = JSON.parse(fs.readFileSync(new URL("../../review/food-pattern-completeness-dispositions.json", import.meta.url), "utf8"))
+const blueprint = JSON.parse(fs.readFileSync(new URL("../../static/explore/food-wheel/two-ring/constituent-patterns.json", import.meta.url), "utf8"))
+const patternIds = new Set(blueprint.map(({id}) => id))
+const legacyLayouts = new Set(patternAudit.legacyLayouts)
+const existingIntegratedReferences = new Set(patternAudit.preexistingIntegratedReferences)
+
+const patternDispositions = new Set(["authored", "covered", "deferred", "no-distinct-basis"])
+
+export function patternDispositionIssues(slug, content, dispositions = patternAudit.foods[slug]) {
+  const issues = []
+  const authored = [...content.matchAll(/(?:["']pattern["']|\bpattern)\s*:\s*["']([a-z0-9-]+)["']/g)]
+    .map(match => match[1])
+  if (!dispositions && !existingIntegratedReferences.has(slug)) {
+    issues.push("Record a disposition for each of the eight canonical dietary patterns.")
+  }
+  if (new Set(authored).size !== authored.length) issues.push("A canonical dietary pattern is authored more than once.")
+  for (const id of authored) {
+    if (!patternIds.has(id)) issues.push("Unknown canonical dietary pattern: " + id)
+  }
+  if (!dispositions) return issues
+  for (const id of Object.keys(dispositions)) {
+    if (!patternIds.has(id)) issues.push("Unknown dietary pattern disposition: " + id)
+  }
+  for (const id of patternIds) {
+    const {disposition, reason} = dispositions[id] ?? {}
+    if (!patternDispositions.has(disposition) || typeof reason !== "string" || !reason.trim()) {
+      issues.push("Missing or unresolved dietary pattern disposition: " + id)
+    } else if ((disposition === "authored") !== authored.includes(id)) {
+      issues.push("Dietary pattern differs from its reviewed disposition: " + id)
+    }
+  }
+  return issues
+}
 import { isExplainedReferenceLine, loadBibIndex } from "./bib-citation-format.mjs"
 import { scanFoodCitationIntegrity, collectIdenticalHighlightWarnings } from "./food-citation-integrity.mjs"
 
@@ -215,6 +249,20 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     const raw = fs.readFileSync(filePath, "utf8")
     const { data: fm, content } = matter(raw)
     const issues = []
+    if (fm.food_page_layout !== "integrated" &&
+        (!legacyLayouts.has(slug) || patternAudit.foods[slug])) {
+      issues.push("New or reviewed food pages must use the integrated food-page layout.")
+    }
+    if (fm.food_page_layout === "integrated") issues.push(...patternDispositionIssues(slug, content))
+    if (/\bRelated mechanism records\b/i.test(content)) {
+      issues.push("Explore the Evidence must use selected contributions and supporting studies, without a generic mechanism list.")
+    }
+    if (/\bpatternsBelowTable\b/.test(content) || Object.hasOwn(fm, "patternsBelowTable")) {
+      issues.push("The shared renderer owns Dietary Pattern Contributions placement. Remove the obsolete patternsBelowTable option.")
+    }
+    if (/^#{2,6}\s+(?:Health Benefits|Dietary Pattern Contributions)\s*#*\s*$/im.test(content)) {
+      issues.push("Use the shared renderer for Health Benefits and Dietary Pattern Contributions headings.")
+    }
 
     const positions = {}
     for (const { id, re } of CANONICAL_SECTIONS) {
@@ -234,6 +282,42 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
       issues.push("safety_priority requires <FoodPageLeadSections>")
     }
     if (fm.food_page_layout === "integrated") {
+      const overviews = [...content.matchAll(/^<FoodOverview\b[^>]*>([\s\S]*?)^<\/FoodOverview>/gm)]
+      if (overviews.length !== 1) issues.push("Use one shared FoodOverview")
+      if (overviews.length === 1) {
+        const prose = overviews[0][1]
+          .replace(/\[\[(?:\d+)\]\]\([^)]*\)/g, "")
+          .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+          .replace(/<[^>]+>/g, "")
+        const words = prose.match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length ?? 0
+        if (!words || words > 100) issues.push("FoodOverview must contain 1–100 words of introductory prose")
+      }
+      if (/^#{2,6}\s+Overview Continued\b/im.test(content)) {
+        issues.push("Keep the full introduction in FoodOverview")
+      }
+      const leadSections = [...content.matchAll(/^<FoodPageLeadSections>([\s\S]*?)^<\/FoodPageLeadSections>/gm)]
+      const leadBlocks = [...content.matchAll(/^<(?:FoodKeyNutritionalHighlights|NutritionalGuidanceAndSafety)\b/gm)]
+      if (leadSections.length !== 1 || leadBlocks.some(block =>
+        !leadSections.some(lead => block.index > lead.index && block.index < lead.index + lead[0].length))) {
+        issues.push("Author integrated highlights and guidance in one shared FoodPageLeadSections")
+      }
+      if ([...content.matchAll(/^<FoodKeyNutritionalHighlights\b/gm)].length > 1) {
+        issues.push("Use at most one Key Nutritional Highlights section")
+      }
+      const slots = [...content.matchAll(/^<FoodBenefitSummarySlot\s*\//gm)]
+      const evidence = [...content.matchAll(/^<BiologicalContributions\b/gm)]
+      const patternSummaries = [...content.matchAll(/^<FoodPatternSummary\b/gm)]
+      const usesSummary = patternSummaries.length > 0 ||
+        /\b(?:patternContributions|principalRelationshipIds|additionalRelationshipIds|studySummaries)=/.test(content)
+      if (slots.length > 1 || (usesSummary && slots.length !== 1)) {
+        issues.push("Provide one shared summary slot when authoring biological or pattern contributions")
+      }
+      if (evidence.length + patternSummaries.length > 1) {
+        issues.push("Use only one shared biological or pattern summary producer")
+      }
+      if (/^#{2,6}\s+Verified biological relationships\b/im.test(content)) {
+        issues.push("The exhaustive biological relationship matrix does not belong in Advanced Nutrition")
+      }
       const guidance = [...content.matchAll(/^<NutritionalGuidanceAndSafety\b[^>]*>/gm)]
       if (guidance.length > 1) issues.push("Use one Nutritional Guidance & Safety section")
       if (guidance.length) {

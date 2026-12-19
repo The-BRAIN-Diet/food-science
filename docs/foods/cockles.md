@@ -259,7 +259,7 @@ export const benefitServing = {grams: 75, preparation: "edible cockle meat, weig
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Cockles are small shellfish that supply protein and iron. Composition depends on species and preparation.
 

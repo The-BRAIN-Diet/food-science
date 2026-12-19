@@ -277,7 +277,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Extra virgin olive oil is rich in oleic acid and contains phenolic compounds including oleocanthal and oleacein. Their concentrations vary with the olives, extraction and storage [[3]](#food-source-3).
 

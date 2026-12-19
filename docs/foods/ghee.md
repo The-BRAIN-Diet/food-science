@@ -147,7 +147,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 export const benefitServing = {grams: 5, preparation: "ghee", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Ghee is clarified butter. Removing most of the water and milk solids leaves a concentrated cooking fat with a nutty flavour.
 

@@ -176,7 +176,7 @@ food_page_layout: integrated
 ---
 import {FoodPageLeadSections, FoodKeyNutritionalHighlights, FoodNutrition, FoodOverview, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lemon brings acidity and aroma to meals. Juice, zest and whole lemon offer different contributions. Most of the fibre stays with the flesh and pith, while the peel supplies aromatic oils and a different mix of flavanones.
 

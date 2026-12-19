@@ -289,7 +289,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 export const benefitServing = {grams: 80, preparation: "raw grapes", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Grapes provide a juicy source of fruit carbohydrate. Red varieties can supply anthocyanins in the skins [[2]](#food-source-2).
 
@@ -338,6 +338,7 @@ Add whole grapes to a fruit salad or eat them with plain yoghurt.
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[
+  {"pattern": "plant-diversity", "explanation": "Whole grapes add the plant fibre of another fruit alongside berries, apples and other whole fruits."},
   {
     "pattern": "polyphenol-rich-foods",
     "explanation": "Coloured grapes bring grape-skin polyphenols alongside those found in different berries and other fruits."

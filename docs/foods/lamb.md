@@ -154,7 +154,7 @@ export const benefitServing = {grams: 100, preparation: "ground lamb, weighed ra
   "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats it contains creatine, whose amount depends on cut and preparation.
 

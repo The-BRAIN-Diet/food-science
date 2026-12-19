@@ -99,7 +99,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Jerusalem artichokes are tubers with a nutty flavour. Their carbohydrate profile includes fructans, measured separately from the shorter fructooligosaccharides in the cited food analysis [[3]](#food-source-3).
 

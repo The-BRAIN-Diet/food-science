@@ -256,7 +256,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Unsweetened cacao powder contributes bitter flavour and cocoa flavanols in small culinary amounts. Fermentation, roasting and alkalisation affect its profile.
 

@@ -200,7 +200,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodStudyDetails, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure.
 
@@ -265,7 +265,6 @@ Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. L
     }
   ]}
   foodId={frontMatter.id}
-  studyDetailsInEvidence
   studyTopics={{'apple-whole-fruit-fibre': 'Whole-fruit fibre'}}
   studySummaries={{'apple-whole-fruit-fibre': 'The structure of whole fruit influences how filling it is and how the body responds after eating.'}}
   rows={[{

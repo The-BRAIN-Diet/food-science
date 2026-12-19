@@ -2,7 +2,7 @@
 /**
  * Read-only USDA SR Legacy household-measure lookup.
  *
- * Usage: node scripts/usda-portion-lookup.mjs <fdc_id> [<fdc_id> ...]
+ * Usage: node scripts/usda-portion-lookup.mjs [--json] <fdc_id> [<fdc_id> ...]
  *
  * Prints every recorded food_portion row so recipe conversions cite a real
  * household measure instead of assuming a millilitre-to-gram equivalence.
@@ -56,7 +56,8 @@ async function readCsv(file, onRow) {
   }
 }
 
-const wanted = new Set(process.argv.slice(2))
+const json = process.argv.includes("--json")
+const wanted = new Set(process.argv.slice(2).filter(arg => arg !== "--json"))
 if (!wanted.size) {
   console.error("usage: node scripts/usda-portion-lookup.mjs <fdc_id> [...]")
   process.exit(1)
@@ -74,13 +75,31 @@ const portions = []
 await readCsv("food_portion.csv", (r) => {
   if (!wanted.has(r.fdc_id)) return
   portions.push({
+    id: r.id,
     fdc_id: r.fdc_id,
+    portion_description: r.portion_description,
     amount: r.amount,
     unit: units.get(r.measure_unit_id) || "",
     modifier: r.modifier,
     gram_weight: r.gram_weight,
   })
 })
+
+if (json) {
+  const extracted = Object.fromEntries(portions.map(row => {
+    const unit = row.unit === "undetermined" ? "" : row.unit
+    const measure = row.portion_description || [row.amount, unit, row.modifier].filter(Boolean).join(" ")
+    return [row.id, {
+      record: `usda-fdc:${row.fdc_id}`,
+      material: descriptions.get(row.fdc_id),
+      measure,
+      grams: Number(row.gram_weight),
+      source_reference: `https://fdc.nal.usda.gov/food-details/${row.fdc_id}/nutrients`,
+    }]
+  }))
+  console.log(JSON.stringify(extracted, null, 2))
+  process.exit(0)
+}
 
 for (const id of wanted) {
   console.log(`\n=== ${id} — ${descriptions.get(id) || "(not in SR Legacy)"} ===`)

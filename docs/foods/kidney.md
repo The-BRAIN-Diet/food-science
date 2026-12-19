@@ -77,7 +77,7 @@ export const benefitServing = {grams: 75, preparation: "beef kidney, weighed raw
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Beef kidney is an organ meat that supplies vitamin B12, selenium and iron. It has a stronger flavour than most muscle cuts and brings a different nutrient profile to the meal.
 
@@ -135,7 +135,8 @@ Trim the central core and cook thoroughly before serving.
   },
   {
     "pattern": "mitochondrial-nutrient-complementarity",
-    "explanation": "The raw kidney panel documents iron and riboflavin, which complement other nutrients involved in cellular energy metabolism."
+    "complementaryWhenCovered": true,
+    "explanation": "The beef kidney reference provides riboflavin as well as iron. An occasional 75 g portion weighed raw contains about 2.13 mg riboflavin, alongside the energy-related nutrients supplied by other foods."
   }
 ]}
 />

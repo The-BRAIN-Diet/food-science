@@ -105,7 +105,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 export const benefitServing = {grams: 5, preparation: "grass-fed butter", observations: {
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Grass-fed butter is a concentrated dairy fat. The cited butter comparison found higher vitamin K1 and menaquinone-4 (MK-4, a form of vitamin K2) in butter from pasture-fed cows than in butter from cows fed a total mixed ration [[2]](#food-source-2).
 

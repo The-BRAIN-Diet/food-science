@@ -102,7 +102,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Rendered duck fat is used to roast vegetables and brown foods. The composition record reflects the rendered fat; it does not describe duck meat [[3]](#food-source-3).
 

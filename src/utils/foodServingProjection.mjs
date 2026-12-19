@@ -1,5 +1,5 @@
 import {scaleNutrient} from './recipeNutritionCalculate.mjs';
-import {efsaAdultReference} from './nutrientReference.mjs';
+import {efsaAdultComparison, efsaAdultReference} from './nutrientReference.mjs';
 
 export const benefitReferenceKeys = {
   Choline: 'choline_mg',
@@ -32,11 +32,19 @@ export const benefitReferences = Object.fromEntries(
   }),
 );
 
-export function foodServingProjection(name, observation, grams) {
+export function foodServingAssessment(name, observation, grams) {
   const scaled = scaleNutrient(observation?.value, grams);
-  const reference = benefitReferences[name];
-  const amounts = scaled.status === 'numeric' && reference
-    ? reference.targets.map(target => Math.round(scaled.value / target * 100)).sort((a, b) => a - b) : [];
+  const reference = scaled.status === 'numeric'
+    ? efsaAdultComparison(benefitReferenceKeys[name], scaled.value) : null;
+  const percentages = reference?.percentages ?? [];
+  const low = percentages.length ? Math.min(...percentages) : null;
+  const eligibility = low === null ? null : low < 5 ? 'below-five' : low < 10 ? 'below-ten' : 'threshold-review';
+  return {scaled, basis: reference?.basis.toUpperCase(), percentages, eligibility};
+}
+
+export function foodServingProjection(name, observation, grams) {
+  const {scaled, basis, percentages} = foodServingAssessment(name, observation, grams);
+  const amounts = percentages.map(Math.round).sort((a, b) => a - b);
   const percent = amounts.length ? (amounts[0] === amounts.at(-1) ? amounts[0] : amounts.join('–')) : null;
-  return {scaled, basis: reference?.basis, percent};
+  return {scaled, basis: basis ?? benefitReferences[name]?.basis, percent};
 }

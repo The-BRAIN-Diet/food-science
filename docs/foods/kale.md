@@ -352,7 +352,7 @@ export const benefitServing = {grams: 50, preparation: "raw kale", observations:
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Kale combines the fibre of a leafy vegetable with vitamin C, folate and carotenoids. Its sturdy leaves work in salads and cooked dishes.
 

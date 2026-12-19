@@ -148,17 +148,16 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Brussels sprouts provide fibre, folate and vitamin C alongside glucosinolates, the compounds that give cruciferous vegetables part of their distinctive flavour.
 
 </FoodOverview>
 
-export const benefitServing = {grams: 84, preparation: 'boiled, drained Brussels sprouts', observations: Object.fromEntries(
-  [['Vitamin B9 (folate)', 'vitamin-b9'], ['Vitamin C', 'vitamin-c']].map(([label, key]) => [
-    label, frontMatter.nutrition_supplementary_sources.find(record => record.key === key + '_cooked_usda_169971'),
-  ]),
-)}
+export const benefitServing = {grams: 84, preparation: 'boiled, drained Brussels sprouts', observations: {
+  'Vitamin B9 (folate)': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'vitamin-b9_cooked_usda_169971'),
+  'Vitamin C': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'vitamin-c_cooked_usda_169971'),
+}}
 
 <FoodPageLeadSections>
 

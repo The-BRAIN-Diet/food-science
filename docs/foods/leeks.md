@@ -122,7 +122,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Leeks are allium vegetables with a mild onion flavour. The bulb and lower leaves provide fibre and folate, while composition depends on which part is used.
 
@@ -171,6 +171,10 @@ Slice and rinse between the layers to remove grit, then soften gently.
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Leeks add folate alongside vegetables and pulses. The raw reference provides about 51 µg in an 80 g portion weighed before cooking."
+    },
   {
     "pattern": "plant-diversity",
     "explanation": "Leeks add an allium vegetable alongside the different fibres in pulses and whole grains."

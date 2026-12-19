@@ -189,7 +189,7 @@ export const benefitServing = {grams: 80, preparation: "shelled edamame, weighed
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Edamame are young soybeans. A serving provides plant protein and folate, and the beans add a distinct texture to salads and grain bowls [[4]](#food-source-4).
 
@@ -239,6 +239,7 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Shelled edamame adds a soy pulse alongside vegetables, whole grains and other pulses, broadening the plant foods and fibres in a meal."},
   {
     "pattern": "protein-diversity",
     "explanation": "Adds a soybean protein option alongside grains and other pulses."

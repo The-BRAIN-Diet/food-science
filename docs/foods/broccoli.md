@@ -456,7 +456,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Broccoli provides vitamin C and folate alongside glucoraphanin, a precursor of sulforaphane. Chopping or chewing brings the precursor into contact with myrosinase, and heating can alter how much active enzyme remains [[1]](#food-source-1) [[4]](#food-source-4).
 
@@ -493,6 +493,7 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
 
 ### Preparation
 
+- **Steaming.** In the tested broccoli preparations, steaming retained more [folate](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation/#brs2-pm1-sop-folate-steam-1) and [vitamin C](/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling/#broccoli-vitamin-c-retention) than boiling.
 - Chopping or chewing lets broccoli myrosinase meet glucoraphanin and form sulforaphane [[1]](#food-source-1).
 - In the Okunade sous-vide series at 100 °C, myrosinase activity fell by 40% after 2 minutes and by 90% after 6 minutes. None was measurable after 8 minutes. The feeding meal was cooked for 20 minutes [[4]](#food-source-4).
 - After that long cook, urinary sulforaphane-NAC was still detected. The authors read that remainder as conversion by gut microbes, and it varied between the 12 adults [[4]](#food-source-4).

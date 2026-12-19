@@ -219,7 +219,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Amaranth is a gluten-free grain with comparatively lysine-rich protein. The uncooked grain provides magnesium and iron. Preparation matters because it can change protein digestibility and mineral accessibility. [[1]](#food-source-1) [[3]](#food-source-3)
 
@@ -227,6 +227,7 @@ Amaranth is a gluten-free grain with comparatively lysine-rich protein. The unco
 
 export const benefitServing = {grams: 45, preparation: 'amaranth, weighed dry before cooking', observations: {
   Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
 }}
 
 <FoodPageLeadSections>
@@ -315,9 +316,11 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
     }
   ]}
   foodId={frontMatter.id}
-  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM']}
+  principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS4-FM1-PM1::PM1-DIT-1']}
   serving={benefitServing}
-  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.'}}
+  summaryBenefits={{'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and related signalling molecules.',
+    'BRS4-FM1-PM1::PM1-DIT-1': 'Iron helps mitochondria produce energy. Phytate affects how much iron the body can absorb from amaranth.'
+  }}
 />
 
 ## References

@@ -220,7 +220,7 @@ safety_priority: true
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act together to form sulforaphane. Handling and preparation influence that reaction. Sprouts also warrant particular care because the conditions that support germination can support bacterial growth [[1]](#food-source-1) [[5]](#food-source-5).
 

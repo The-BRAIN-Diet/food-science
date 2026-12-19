@@ -285,7 +285,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Beetroot gets its red-violet colour from betalain pigments. It also provides folate and naturally occurring nitrate, both of which vary with the food and preparation. Whole beetroot adds these compounds as part of a vegetable rather than a concentrated juice or supplement [[1]](#food-source-1).
 

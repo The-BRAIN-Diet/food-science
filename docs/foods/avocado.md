@@ -184,7 +184,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [[1]](#food-source-1).
 
@@ -255,6 +255,10 @@ export const benefitServing = {grams: 75, preparation: "raw avocado flesh", obse
   principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1"]}
   serving={benefitServing}
   patternContributions={[
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Raw avocado contributes folate alongside other one-carbon nutrients in the diet, including vitamin B12 from foods such as eggs or dairy."
+    },
     {
       "pattern": "plant-diversity",
       "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."

@@ -253,7 +253,7 @@ export const benefitServing = {grams: 44, preparation: "chicken liver, weighed r
   "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "µg RAE"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chicken liver packs folate, vitamin B12, choline and preformed vitamin A into a small portion. Its concentrated composition makes it a complement to a varied diet, with portion and frequency worth considering.
 
@@ -322,7 +322,8 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
   patternContributions={[
   {
     "pattern": "one-carbon-and-phospholipid-support",
-    "explanation": "Chicken liver supplies folate, choline and B12 alongside folate-rich vegetables and pulses."
+    "complementaryWhenCovered": true,
+    "explanation": "A small portion of chicken liver brings folate, vitamin B12 and total choline together. Leafy vegetables and pulses add other sources of folate across the wider diet."
   },
   {
     "pattern": "protein-diversity",

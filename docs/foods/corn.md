@@ -120,7 +120,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow corn contains carotenoid pigments, and kernels, flour and refined starch differ in composition.
 

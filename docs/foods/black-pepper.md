@@ -118,7 +118,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodNutrition, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Black pepper is a seasoning whose pungency comes in part from piperine. Ordinary culinary amounts differ from the defined doses of isolated piperine used in human research [[1]](#food-source-1).
 

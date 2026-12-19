@@ -165,7 +165,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Butter is a concentrated dairy fat used in small quantities for flavour and texture. It contains mostly saturated fat and also provides some vitamin A. Food composition studies have reported menaquinones in butter [[1]](#food-source-1).
 

@@ -180,7 +180,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Asparagus spears provide **folate**, fibre and modest amounts of **inulin-type fructans**. The plant’s root contains more inulin, but its concentration should not be treated as the composition of the vegetable as eaten. [[1]](#food-source-1) [[2]](#food-source-2)
 

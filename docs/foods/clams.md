@@ -143,7 +143,7 @@ export const benefitServing = {grams: 85, preparation: "edible clam meat, weighe
   "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Clams are lean shellfish that supply protein and vitamin B12. Species, edible portion and preparation determine how much a serving provides.
 

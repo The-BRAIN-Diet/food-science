@@ -162,7 +162,7 @@ export const benefitServing = {grams: 20, preparation: "chia seeds, weighed dry"
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Chia seeds absorb water and thicken when hydrated. They provide alpha-linolenic acid, fibre and minerals such as magnesium.
 

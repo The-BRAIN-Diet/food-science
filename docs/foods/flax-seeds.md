@@ -191,7 +191,7 @@ export const benefitServing = {grams: 15, preparation: "flax seeds, weighed befo
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant omega-3 with limited conversion to long-chain omega-3s [[1]](#food-source-1).
 

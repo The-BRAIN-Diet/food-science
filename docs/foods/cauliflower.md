@@ -206,7 +206,7 @@ export const benefitServing = {grams: 80, preparation: "raw cauliflower", observ
 
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can be eaten raw or cooked, and the preparation affects how much vitamin C is retained.
 

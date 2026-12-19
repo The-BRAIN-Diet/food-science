@@ -214,7 +214,7 @@ export const benefitServing = {grams: 50, preparation: "kidney beans, weighed dr
   "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Kidney beans supply plant protein, fibre, folate and non-haem iron. Their firm texture makes them useful in stews and bean salads.
 

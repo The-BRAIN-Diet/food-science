@@ -387,7 +387,7 @@ substance_review_candidates: []
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 import EvidencePresentation from '@site/src/components/EvidencePresentation';
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Blueberries are rich in **anthocyanins**, a family of polyphenols responsible for their distinctive blue-purple colour [[1]](#food-source-1). They also provide dietary fibre, vitamin C and manganese.
 
@@ -495,14 +495,13 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       "qualification": "Whole berries are the food basis. Results from powders and isolated pigments apply to the tested preparations."
     }
   ]}
-  studyDetailsInEvidence
   studyTopics={{
     'blueberries-task-performance': 'Blueberry powder and cognitive tasks',
     'blueberries-phenolic-exposure': 'Blueberry powder and polyphenol metabolism',
     'blueberries-insulin-sensitivity': 'Whole-blueberry powder and insulin sensitivity',
   }}
   studySummaries={{
-    'blueberries-task-performance': 'Memory and attention matter for everyday tasks. The human study found mixed results across the tasks it tested.',
+    'blueberries-task-performance': 'In the human study, immediate recall and task-switching accuracy were better with blueberry powder, while delayed recall was worse. Overall cognitive benefit remains uncertain.',
     'blueberries-phenolic-exposure': 'The body transforms blueberry polyphenols during digestion and metabolism. The study tracked compounds in urine, which shows exposure to metabolites.',
     'blueberries-insulin-sensitivity': 'The admitted six-week blueberry powder protocol improved insulin sensitivity in adults with obesity and insulin resistance. The evidence applies to the tested preparation and population.',
   }}

@@ -131,7 +131,7 @@ export const benefitServing = {grams: 100, preparation: "beef heart, weighed raw
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Beef heart is an organ meat with a firm, muscular texture. It supplies protein, iron and vitamin B12. The page also records separate evidence on creatine and CoQ10 in defined materials [[1]](#food-source-1) [[2]](#food-source-2).
 
@@ -208,7 +208,8 @@ Trim tough connective tissue before cooking.
   },
   {
     "pattern": "mitochondrial-nutrient-complementarity",
-    "explanation": "Heart provides iron and riboflavin for cellular energy metabolism alongside complementary nutrients from other foods."
+    "complementaryWhenCovered": true,
+    "explanation": "The beef heart reference provides riboflavin as well as iron. A 100 g portion weighed raw contains about 0.91 mg riboflavin, adding to the mix of nutrients involved in cellular energy metabolism."
   }
 ]}
 />

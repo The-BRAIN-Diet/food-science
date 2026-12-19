@@ -71,7 +71,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Poultry thighs and legs provide another protein option alongside fish, eggs and pulses. Species, cut, skin and cooking method matter when comparing composition.
 

@@ -189,7 +189,7 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
-<FoodOverview hasScience>
+<FoodOverview>
 
 Whole cranberries have a sharp flavour and provide fibre and polyphenols. Dried cranberries and cranberry drinks differ in fibre, concentration and added sugar.
 
