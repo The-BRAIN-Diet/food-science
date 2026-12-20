@@ -1000,3 +1000,5 @@ Completed reconciliation of 19 unique dietary practices and 25 Table 6.1 placeme
 - Final ten-food closeout: owner authorised corrections, matched evidence checks, reproducible baseline comparison and one independent source/render handoff. Preserve Appendix A, rankings and SEC. No push, publication, production build or Batch M.
 
 - Ten-food closeout source candidate: 78 feedback entries and 80 pattern decisions reconciled, five recipe defaults checked, and ranked-viewer, prose and recipe failures reproduced on base c55b3e6d. Await independent review and editorial sign-off.
+
+- Ten-food acceptance corrections: owner requested raw Almonds serving, USDA Anchovies citation, exact Asparagus inulin materials, and restoration of Amaranth complementarity. Provide full-width and mobile evidence to Mr Nosey. No release or next batch.

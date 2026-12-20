@@ -88,8 +88,9 @@ nutrition_supplementary_sources:
       inulin 1.30 g/100 g dry matter; DP4 and DP3 were 0 in the edible spear and
       were measured in the root only (DP4 0.97, DP3 1.01 g/100 g dry matter).
       Root inulin was 16.18 g/100 g dry matter and is not this record. Goñi et
-      al. 2024 reported about 1.48–1.52 g/100 g dry weight in edible spear and
-      is not averaged into this value. USDA SR Legacy fibre is not this analyte.
+      al. 2024 reported 1.48 g/100 g dry matter in the edible spear and
+      1.52 g/100 g in the basal spear by-product of Primens. These are not
+      averaged into this value. USDA SR Legacy fibre is not this analyte.
     public_note: >-
       1.30 g per 100 g dry matter in lyophilized edible spear. Not a fresh-weight
       serving, and not a root value.

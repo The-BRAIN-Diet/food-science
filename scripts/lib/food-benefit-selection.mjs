@@ -196,10 +196,15 @@ function candidateReason(r, page, slug, ranked, selectedInputs) {
   const reference = key && efsaAdultComparison(key, 1);
   if (reference) {
     const prep = preparationClass(page.preparation);
+    const source = page.data.nutrition_source;
+    const pair = reviewedPanelPairs[slug];
+    const verifiedPanel = pair && source?.fdc_id === pair[2] &&
+      servingPreparationMatches(page.preparation, source.food_name, pair);
     const matches = r.foods.flatMap(f => f.observations ?? []).filter(o => o.verified &&
       Number.isFinite(o.value) && o.record === `docs/foods/${slug}.md#nutrition_per_100g/${key}` &&
       o.basis === 'per 100 g edible portion' &&
-      (!prep || preparationClass(o.preparation ?? o.material) === prep ||
+      (!prep || (verifiedPanel && o.nutrition_source?.fdc_id === pair[2] && o.nutrition_source?.food_name === pair[1]) ||
+        preparationClass(o.preparation ?? o.material) === prep ||
         (prep === 'dry' && preparationClass(o.preparation ?? o.material) === 'uncooked')));
     if (!page.grams || !page.preparation || !matches.length) return 'assay-or-serving-gap';
     const value = Math.min(...matches.map(o => o.value));
@@ -228,7 +233,7 @@ const reviewedInlineServing = {
 // Exact previously reviewed serving labels and named reference panels.
 // This list records food-specific source decisions. It does not authorise other forms.
 const reviewedPanelPairs = {
-  almonds: ['plain almonds', 'Nuts, almonds', 170567],
+  almonds: ['raw almonds', 'Nuts, almonds', 170567],
   anchovies: ['canned anchovies, drained', 'Fish, anchovy, european, canned in oil, drained solids', 174183],
   amaranth: ['amaranth, weighed dry before cooking', 'Amaranth grain, uncooked', 170682],
   barley: ['hulled barley, weighed dry before cooking', 'Barley, hulled', 170283],

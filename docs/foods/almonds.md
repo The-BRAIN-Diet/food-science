@@ -336,7 +336,7 @@ A small handful of almonds (28 g) provides about **7.2 mg of vitamin E**, which 
 
 </FoodOverview>
 
-export const benefitServing = {grams: 28, preparation: 'plain almonds', portionSource: {kind: 'illustrative'}, observations: {
+export const benefitServing = {grams: 28, preparation: 'raw almonds', portionSource: {kind: 'illustrative'}, observations: {
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Copper': {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
@@ -361,7 +361,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small handful of plain almonds, about {benefitServing.grams} g, provides unsaturated fats, fibre and vitamin E.
+- **Portions & frequency.** A small handful of raw almonds, about {benefitServing.grams} g, provides unsaturated fats, fibre and vitamin E.
 
 </NutritionalGuidanceAndSafety>
 

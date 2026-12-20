@@ -1501,3 +1501,10 @@ Original lines 425-428
 **Final closeout check** — Opened the nested PPO disclosure and confirmed primary text Cmax number vs capsule control. The wording about after-swallowing activity is tentative and specific to the tested compounds.
 
 **Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
+### Independent acceptance corrections after eecb20fb
+
+- Almonds: the illustrative 28 g portion and its validator match now specify raw almonds. The USDA panel and quantities are unchanged.
+- Amaranth: keep the egg/yoghurt riboflavin pairing visible using the established overlap flag. The direct BRS4 iron contribution and the cross-food complementarity explain different things.
+- Anchovies: the 15 g drained-portion amounts route to new numbered citation [4], the actual FDC 174183 record. The vinegar-marinated preparation retains its separate qualification.
+- Asparagus: corrected the distinct edible and basal Primens materials in the technical note, reference annotation and bibliography abstract. The matched denominator remains dry matter.

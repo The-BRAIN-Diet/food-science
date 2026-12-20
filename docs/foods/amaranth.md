@@ -327,6 +327,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
     },
     {
       "pattern": "mitochondrial-nutrient-complementarity",
+      "complementaryWhenCovered": true,
       "explanation": "Cooked amaranth adds magnesium and iron to meals alongside riboflavin from eggs or yoghurt. Cells use these nutrients in different steps of energy production.",
       "qualification": "The serving uses the separate USDA cooked-grain record."
     }

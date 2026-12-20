@@ -202,7 +202,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Even a seasoning-sized portion of **oil-packed, drained anchovies** provides EPA and DHA, the long-chain omega-3 fats found in oily fish. These fillets also supply selenium, which the body uses in antioxidant enzymes. Curing makes them a concentrated source of salt [[1]](#food-source-1).
+Even a seasoning-sized portion of **oil-packed, drained anchovies** provides EPA and DHA, the long-chain omega-3 fats found in oily fish. These fillets also supply selenium, which the body uses in antioxidant enzymes. Curing makes them a concentrated source of salt [[4]](#food-source-4).
 
 </FoodOverview>
 
@@ -217,13 +217,13 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <FoodKeyNutritionalHighlights>
 
-- **Marine omega-3s.** A 15 g portion of these drained fillets supplies about 114 mg EPA and 194 mg DHA [[1]](#food-source-1).
+- **Marine omega-3s.** A 15 g portion of these drained fillets supplies about 114 mg EPA and 194 mg DHA [[4]](#food-source-4).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. That portion contains about 550 mg sodium (about 1.4 g salt equivalent), so taste the dish before adding salt [[1]](#food-source-1). The same portion also supplies about 3 mg niacin and 35 mg calcium.
+- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. That portion contains about 550 mg sodium (about 1.4 g salt equivalent), so taste the dish before adding salt. The same portion also supplies about 3 mg niacin and 35 mg calcium [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 
@@ -291,7 +291,7 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <span id="food-source-1" />
 
-[1] McNamara & Carlson (2006). [Role of omega-3 fatty acids in brain development and function: potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Labelled EPA/DHA neurobiology context: this review is not an anchovy feeding study; canned drained anchovy composition includes EPA and DHA as reported in the table.
+[1] McNamara & Carlson (2006). [Role of omega-3 fatty acids in brain development and function: potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Labelled EPA/DHA neurobiology context: this review is not an anchovy feeding study.
 
 <span id="food-source-2" />
 
@@ -300,3 +300,7 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 <span id="food-source-3" />
 
 [3] Spanish Agency for Food Safety and Nutrition (2026). [Anisakiasis and fish preparation](/docs/papers/BRAIN-Diet-References#aesan_anisakiasis_guidance). Identifies the applicable food or exposure basis.
+
+<span id="food-source-4" />
+
+[4] USDA (2018). [FoodData Central SR Legacy: European anchovy, canned in oil, drained solids (FDC 174183)](/docs/papers/BRAIN-Diet-References#usda_anchovy_drained_174183). Source for the EPA, DHA, sodium, selenium, niacin and calcium values in the weighed drained portion.
