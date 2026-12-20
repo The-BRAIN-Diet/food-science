@@ -1006,3 +1006,5 @@ Completed reconciliation of 19 unique dietary practices and 25 Table 6.1 placeme
 - Owner requested final Asparagus reference [1] annotation correction and reader-friendly Almonds vitamin E wording. Verify both on localhost and return the local follow-up to Mr Nosey. No release or next batch.
 
 - Banana Overview: owner requested reader-friendly nutrition context from the supplied composition and potassium comparison. Use the existing raw banana observation and EFSA adult reference basis in the local candidate.
+
+- Final ten-food presentation sign-off: name EFSA in the Almonds and Bananas overviews, capture Bananas on desktop and mobile and Almonds and Asparagus on mobile, and send the exact local revision for independent sign-off. Hold publication, the remaining 82 foods and Batch M.

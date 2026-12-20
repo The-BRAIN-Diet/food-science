@@ -216,7 +216,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small peeled banana (about 100 g) provides **more than a fifth of the adult daily reference intake for vitamin B6** (about 22–23%, or 0.37 mg). The body uses vitamin B6 to make messenger molecules such as dopamine. Bananas are mostly water and provide about 23 g of carbohydrate per 100 g, with the balance of starch and sugars changing as they ripen [[2]](#food-source-2) [[3]](#food-source-3).
+A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (about 22–23%, or 0.37 mg). The body uses vitamin B6 to make messenger molecules such as dopamine. Bananas are mostly water and provide about 23 g of carbohydrate per 100 g, with the balance of starch and sugars changing as they ripen [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 

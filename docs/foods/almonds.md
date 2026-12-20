@@ -332,7 +332,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small handful of raw almonds (28 g) provides **more than half the daily vitamin E reference intake for adults** (about 55–65%, or 7.2 mg). Vitamin E helps protect the fats in cell membranes. Almonds also provide unsaturated fats, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
+A small handful of raw almonds (28 g) provides **more than half the EFSA daily vitamin E reference intake for adults** (about 55–65%, or 7.2 mg). Vitamin E helps protect the fats in cell membranes. Almonds also provide unsaturated fats, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
 
 </FoodOverview>
 
