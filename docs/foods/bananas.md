@@ -216,7 +216,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Ripeness changes the kind of carbohydrate a banana provides. **Greener bananas contain more resistant starch**, some of which can reach the large intestine and feed gut microbes. As the fruit ripens, more of its starch becomes sugar [[2]](#food-source-2).
+A small peeled banana (about 100 g) provides **more than a fifth of the adult daily reference intake for vitamin B6** (about 22–23%, or 0.37 mg). The body uses vitamin B6 to make messenger molecules such as dopamine. Bananas are mostly water and provide about 23 g of carbohydrate per 100 g, with the balance of starch and sugars changing as they ripen [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -229,13 +229,13 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
 
 <FoodKeyNutritionalHighlights>
 
-- **Vitamin B6.** A small peeled banana provides about 0.37 mg of vitamin B6 [[3]](#food-source-3).
+- **Resistant starch.** Greener bananas contain more resistant starch. Some reaches the large intestine, where gut microbes can use it [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small banana, around 100 g peeled, makes a quick snack or adds sweetness to porridge. That portion provides about 358 mg potassium, compared with about 485 mg in 100 g raw avocado [[3]](#food-source-3).
+- **Portions & frequency.** A small banana, around 100 g peeled, makes a quick snack or adds sweetness to porridge. That portion supplies about 10% of the EFSA adult adequate intake for potassium (358 mg). The same edible weight of raw avocado provides about 485 mg [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
