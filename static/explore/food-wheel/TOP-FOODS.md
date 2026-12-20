@@ -1,6 +1,6 @@
 # Shared PM/Wheel ranked sources
 
-Snapshot: 5ae2260a859998af4ad162b9941bde3e0bd0454fedd803237d78944689bb1f74
+Snapshot: c22652a8fd32e1d06f46f2422043189729c2992e88223dd1bb3b1c9035e45b22
 
 Provisional source power ≥10%; up to ten; no padding. Original quantities, states and sources retained.
 
@@ -172,7 +172,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS1-FM1-PM3|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM3|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM3|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS1-FM1-PM3|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS1-FM1-PM3|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS1-FM1-PM3|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM3|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM4|betaine|quinoa|1|100|630 mg per 100 g edible portion|uncooked (NDB crosswalk; not stated in the 2008 table)|https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf|
@@ -264,7 +264,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS1-FM1-PM4|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM4|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM4|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS1-FM1-PM4|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS1-FM1-PM4|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS1-FM1-PM4|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM4|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS1-FM1-PM4|vitamin-c|parsley|1|100|133 mg per 100 g edible portion||docs/foods/parsley.md#nutrition_per_100g/vitamin_c_mg|
@@ -351,7 +351,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS1-FM2-PM6|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS1-FM2-PM6|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS1-FM2-PM6|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS1-FM2-PM6|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS1-FM2-PM6|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS1-FM2-PM6|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS1-FM2-PM6|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS1-FM3-PM7|betaine|quinoa|1|100|630 mg per 100 g edible portion|uncooked (NDB crosswalk; not stated in the 2008 table)|https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf|
@@ -392,7 +392,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS1-FM3-PM7|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS1-FM3-PM7|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS1-FM3-PM7|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS1-FM3-PM7|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS1-FM3-PM7|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS1-FM3-PM7|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS1-FM3-PM7|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS1-FM4-PM10|potassium|turmeric|1|100|2080 mg per 100 g edible portion||docs/foods/turmeric.md#nutrition_per_100g/potassium_mg|
@@ -478,7 +478,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS2-FM1-PM1|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM1|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM1|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS2-FM1-PM1|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS2-FM1-PM1|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS2-FM1-PM1|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM1|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM2|betaine|quinoa|1|100|630 mg per 100 g edible portion|uncooked (NDB crosswalk; not stated in the 2008 table)|https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf|
@@ -554,7 +554,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS2-FM1-PM3|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM3|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM3|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS2-FM1-PM3|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS2-FM1-PM3|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS2-FM1-PM3|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM3|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM4|betaine|quinoa|1|100|630 mg per 100 g edible portion|uncooked (NDB crosswalk; not stated in the 2008 table)|https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf|
@@ -624,7 +624,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS2-FM1-PM4|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM4|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM4|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS2-FM1-PM4|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS2-FM1-PM4|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS2-FM1-PM4|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS2-FM1-PM4|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS2-FM2-PM5|methionine|sardines|1|100|1.086 g per 100 g edible portion|canned|docs/foods/sardines.md#nutrition_per_100g/methionine_g|
@@ -714,7 +714,7 @@ Provisional source power ≥10%; up to ten; no padding. Original quantities, sta
 |BRS2-FM3-PM7|vitamin-b9|kidney-beans|5|67.00680272108845|394 µg per 100 g edible portion|raw|docs/foods/kidney-beans.md#nutrition_per_100g/folate_ug|
 |BRS2-FM3-PM7|vitamin-b9|soy|6|63.775510204081634|375 µg per 100 g edible portion|raw|docs/foods/soy.md#nutrition_per_100g/folate_ug|
 |BRS2-FM3-PM7|vitamin-b9|lupins|7|60.37414965986394|355 µg per 100 g edible portion|raw|docs/foods/lupins.md#nutrition_per_100g/folate_ug|
-|BRS2-FM3-PM7|vitamin-b9|edamame|8|51.53061224489795|303 µg per 100 g edible portion|frozen|docs/foods/edamame.md#nutrition_per_100g/folate_ug|
+|BRS2-FM3-PM7|vitamin-b9|edamame|8|52.89115646258503|311 µg per 100 g edible portion|frozen, prepared|https://fdc.nal.usda.gov/food-details/168411/nutrients|
 |BRS2-FM3-PM7|vitamin-b9|liver|9|49.31972789115646|290 µg per 100 g edible portion|raw|docs/foods/liver.md#nutrition_per_100g/folate_ug|
 |BRS2-FM3-PM7|vitamin-b9|wheat-germ|10|47.78911564625851|281 µg per 100 g edible portion||docs/foods/wheat-germ.md#nutrition_per_100g/folate_ug|
 |BRS3-FM1-PM1|glycine|pumpkin-seeds|1|100|1.843 g per 100 g edible portion|Seeds, pumpkin and squash seed kernels, dried|https://fdc.nal.usda.gov/food-details/170556/nutrients|
