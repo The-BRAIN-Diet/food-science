@@ -216,7 +216,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A firm banana and a speckled one work differently in the kitchen. As bananas ripen, starch breaks down into sugars and the fruit becomes softer and sweeter. Bananas supply **vitamin B6** and potassium, although avocado contains more potassium at the same edible weight [[2]](#food-source-2) [[3]](#food-source-3).
+Ripeness changes the kind of carbohydrate a banana provides. **Greener bananas contain more resistant starch**, some of which can reach the large intestine and feed gut microbes. As the fruit ripens, more of its starch becomes sugar. Bananas also provide vitamin B6 and potassium, although avocado contains more potassium by edible weight [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -247,11 +247,15 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 ### Preparation
 
-- Use firm, greener bananas where you want less sweetness. Mash soft, speckled bananas into porridge or freeze them for baking.
+- Use firm, greener bananas where you want less sweetness. Mash soft, speckled bananas into porridge.
+
+### Food Preservation
+
+- Peel and freeze ripe bananas for baking.
 
 ### Synergies
 
-- If your aim is to retain more flavan-3-ols in a blended drink, use a lower-enzyme base. In a human study, a high-polyphenol-oxidase banana smoothie reduced exposure to the tested flavan-3-ols [[1]](#food-source-1).
+- For a smoothie intended to supply flavan-3-ols, use a lower-PPO base such as the tested mixed-berry blend [[1]](#food-source-1).
 
 </section>
 
@@ -287,12 +291,14 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 }}
 >
 
-### Polyphenol oxidase (PPO) and smoothie pairing
-
+<details id="banana-ppo-smoothie">
+<summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
 
 Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled crossover study, a flavan-3-ol-containing **banana-based smoothie** produced peak plasma flavan-3-ol metabolite concentrations about **84% lower** than capsule control, whereas a **low-PPO mixed-berry smoothie** did not [[1]](#food-source-1). Co-ingesting flavan-3-ols with a high-PPO banana drink **without prior blender contact** still reduced plasma levels, suggesting post-ingestion PPO activity (for example in the stomach) can degrade polyphenols after swallowing [[1]](#food-source-1).
 
-**Practical implication:** when a smoothie is intended to deliver flavan-3-ols, use a low-PPO base rather than banana. The study did not establish the same effect for every polyphenol class or every way of eating banana [[1]](#food-source-1).
+The finding applies to the flavan-3-ols and preparations tested [[1]](#food-source-1).
+
+</details>
 
 </BiologicalContributions>
 

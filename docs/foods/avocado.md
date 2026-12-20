@@ -186,7 +186,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 <FoodOverview>
 
-Avocado brings a creamy texture to meals along with unsaturated fat, fibre and folate. Its flesh also contains **lutein**, a yellow pigment found in the central retina. Try avocado in meals that could use a creamy element without adding a separate dressing [[2]](#food-source-2) [[3]](#food-source-3).
+Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It also provides fibre, folate, vitamin E, potassium and **lutein**, a carotenoid found in the macula, the part of the retina used for central vision [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 

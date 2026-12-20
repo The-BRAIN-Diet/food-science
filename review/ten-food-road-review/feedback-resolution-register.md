@@ -1163,3 +1163,30 @@ Original lines 425-428
 **Evidence** — [Candidate source](../../docs/foods/bananas.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+## RR-076 · Nutritional distinctiveness XEC
+
+**Owner instruction** — Lead with nutritional distinctiveness. Explain what makes the food nutritionally or biologically interesting and how it differs from comparable foods where useful. Keep culinary guidance in Food Context. Distinguish composition from demonstrated dietary effects.
+
+**Action** — Reassess the ten candidate Overviews, update the governing standard and checklist, and return a comparison for each page.
+
+**Resolution** — Revised the ten Overviews and added the rule to the existing specification and acceptance checklist. [Before-and-after comparisons](overview-comparisons.md).
+
+**Disposition** — Implemented in the source candidate. Independent and owner acceptance pending. The other acceptance findings remain open.
+
+
+## RR-077 · Bananas — Food Preservation
+
+**Owner instruction** — Put the banana freezing tip under Food Context → Food Preservation.
+
+**Resolution** — Added the visible subsection and moved the freezing tip from Preparation.
+
+**Disposition** — Implemented.
+
+## RR-078 · Bananas — PPO evidence
+
+**Owner instruction** — Put the detailed PPO smoothie study in an Explore the Evidence disclosure.
+
+**Resolution** — Added a named disclosure inside Explore the Evidence. The practical pairing advice remains in Synergies; measured effects and study limits sit in the disclosure.
+
+**Disposition** — Implemented.

@@ -202,7 +202,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Eating apples whole keeps the fibre, including **pectin**, that feeds gut microbes. Apples provide a little **vitamin C** and flavonols such as **quercetin**, many of which are concentrated in the peel [[3]](#food-source-3).
+A whole apple provides **pectin**, a fibre that gut microbes can ferment, and flavonols such as **quercetin**, which are concentrated in the peel. It also provides a modest amount of vitamin C. Keeping the fruit whole retains more of its fibre than juicing it [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5) [[7]](#food-source-7).
 
 </FoodOverview>
 

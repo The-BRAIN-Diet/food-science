@@ -84,7 +84,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Avocado oil makes a mild dressing or cooking oil. Most of its fat is **oleic acid**, the same monounsaturated fatty acid that predominates in olive oil. Flavour and cooking properties depend on the grade and how the oil was processed [[1]](#food-source-1) [[3]](#food-source-3).
+Avocado oil supplies mainly **oleic acid**, the monounsaturated fat that also predominates in olive oil. This makes it an option for replacing fats higher in saturated fat. The balance of fatty acids varies with the fruit and the way the oil is made [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 

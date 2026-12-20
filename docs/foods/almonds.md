@@ -332,7 +332,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A handful of almonds adds crunch, fibre and unsaturated fats to a meal or snack. Almonds are particularly useful for **vitamin E**, which helps protect the fats in cell membranes. Their plant protein adds variety alongside foods such as beans and lentils [[4]](#food-source-4) [[7]](#food-source-7).
+A small handful of almonds provides a substantial amount of **vitamin E**, which helps protect the fats in cell membranes. Almonds also add unsaturated fat, fibre and plant protein, giving them a different nutritional role from starchy snacks [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
 
 </FoodOverview>
 
@@ -455,3 +455,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 <span id="food-source-7" />
 
 [7] Packer, Slater & Willson (1979). [Direct observation of a free radical interaction between vitamin E and vitamin C](/docs/papers/BRAIN-Diet-References#packer_vitamin_ec_1979). Experiment demonstrating the chemical interaction.
+
+<span id="food-source-8" />
+
+[8] USDA (2018). [FoodData Central SR Legacy: almonds](/docs/papers/BRAIN-Diet-References#usda_almonds_170567). The raw almond record provides vitamin E, unsaturated fats, fibre and protein.

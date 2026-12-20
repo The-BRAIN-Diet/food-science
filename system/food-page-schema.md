@@ -571,6 +571,10 @@ Use Overview → Key Nutritional Highlights → Nutritional Guidance & Safety �
 
 Read the page once as a reader, then check every statement against its source. Give each section a distinct job. Use concrete complementary foods in pattern explanations and place specific food interactions in Synergies. Identify constituents, preparation and credible amounts where useful. Keep analytical identity, methods and study limits in evidence or composition details. Number prose citations and link technical-provenance calls to the exact source note. Check all eight patterns, treat experimental claims as such, and test the section order and deep links at desktop and mobile widths.
 
+### Mandatory Overview standard
+
+**Lead with nutritional distinctiveness.** The opening should tell an informed reader what makes this food nutritionally or biologically interesting, why it is worth considering, and how it differs from comparable foods when the evidence supports a comparison. Explain the relevance of the distinctive constituents in everyday language. Distinguish what the food contains from effects demonstrated by actually eating it. Use a preparation- and quantity-matched comparison where quantities matter. Keep flavour, texture, preparation and serving ideas in Food Context. Avoid repetitive branding, generic health claims and stock openings. Write naturally in UK English and keep the Overview within 100 words.
+
 ### Authoring Health Benefits
 
 Place `FoodBenefitSummarySlot` after Food Context and configure it through `BiologicalContributions`. Show up to six meaningful contributions initially across nutrient and study rows. Use additionalRelationshipIds for independently justified overflow after the reviewed initial set. Combine duplicate substance rows in the public summary while retaining their PM links. Apply the serving-based editorial gate before selecting nutrient rows, and reconcile each principal nutrient row with its corresponding public benefit and evidence anchor. For nutrient rows, select existing canonical PM-input relationships with `principalRelationshipIds` and write the reader-facing biological explanation in `summaryBenefits` or `publicContributions`. Link each summary to its evidence disclosure.
@@ -603,7 +607,7 @@ Run `node scripts/validate-food-pages.mjs --health-benefits` for the scoped sour
 | Check | What to verify |
 | --- | --- |
 | Identity and front matter | Confirm canonical ID, route, tags, description, image and applicable food-type schema. Check for aliases before migrating. |
-| Overview | Use a food-specific, accessible introduction in UK English, within 100 words. Check the square hero crop and applicable links. |
+| Overview | **Lead with nutritional distinctiveness.** Confirm the opening names what makes the food interesting, explains why it matters, and compares like with like when a comparison helps. Check claims and citations, distinguish composition from demonstrated effects, and move culinary material to Food Context. Use natural UK English within 100 words. Check the square hero crop and applicable links. |
 | Key Nutritional Highlights | Explain nutritional identity, meaningful provision or variability. Place detailed composition and study results in their supporting disclosures. |
 | Nutritional Guidance & Safety | Use Portions & frequency when supported. Keep essential precautions prominent and preserve the serving preparation and basis. |
 | Food Context | Put preparation, sourcing, complementarity and culinary serving suggestions here. Avoid repetition with guidance. |

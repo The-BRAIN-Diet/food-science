@@ -161,7 +161,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodPatternSummary, FoodKeyNutriti
 
 <FoodOverview>
 
-Aubergine turns silky when roasted and takes on the flavours of herbs and spices. Its purple skin supplies anthocyanin pigments, while the flesh of both purple and white varieties provides other polyphenols. Keeping the skin on gives you both parts in the same dish [[1]](#food-source-1) [[2]](#food-source-2).
+Aubergine offers different polyphenols in its skin and flesh. The purple peel contains **anthocyanins**, including nasunin in some varieties, while the flesh of both purple and white varieties can supply **chlorogenic acid**. Colour can tell you something about the peel pigments and only part of what the vegetable provides [[1]](#food-source-1) [[2]](#food-source-2) [[4]](#food-source-4).
 
 </FoodOverview>
 

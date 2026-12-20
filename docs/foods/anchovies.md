@@ -201,7 +201,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A few anchovy fillets add a deep savoury flavour to sauces, dressings and toast. The oil-packed, drained fillets profiled here supply **EPA and DHA**, as well as protein and selenium. Curing makes them salty, so a little goes a long way [[1]](#food-source-1).
+Even a seasoning-sized portion of **oil-packed, drained anchovies** provides EPA and DHA, the long-chain omega-3 fats found in oily fish. These fillets also supply selenium, which the body uses in antioxidant enzymes. Curing makes them a concentrated source of salt [[1]](#food-source-1).
 
 </FoodOverview>
 

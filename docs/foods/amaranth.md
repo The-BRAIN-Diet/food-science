@@ -245,7 +245,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 <FoodOverview>
 
-Amaranth cooks into a soft, slightly nutty grain for porridge or savoury bowls. Compared with conventional cereal grains such as wheat or rice, it supplies more lysine relative to its protein. Cooked amaranth also provides magnesium and iron [[1]](#food-source-1) [[5]](#food-source-5).
+Compared with grains such as wheat or rice, **amaranth provides more lysine relative to its protein**. This gives it a useful place among plant protein sources. Cooked amaranth also supplies magnesium and iron, minerals the body uses in energy metabolism [[1]](#food-source-1) [[5]](#food-source-5).
 
 </FoodOverview>
 

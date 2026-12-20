@@ -93,7 +93,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Algal oil offers a way to get **DHA** without eating fish. DHA is a building block of cell membranes in the brain and retina. Some algal oils also supply **EPA**. Check the label for each fatty acid when choosing a product [[1]](#food-source-1) [[3]](#food-source-3) [[6]](#food-source-6).
+Algal oil provides preformed **DHA** without fish. DHA is a structural fat in the membranes of brain and retinal cells. Some formulations also provide **EPA**, so the amounts of the two omega-3s depend on the product [[1]](#food-source-1) [[3]](#food-source-3) [[6]](#food-source-6).
 
 </FoodOverview>
 

@@ -182,7 +182,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Tender asparagus spears work equally well warm or in a crisp spring salad. They provide **folate**, which helps cells make DNA, as well as fibres that add variety to the carbohydrates available to gut microbes [[2]](#food-source-2) [[3]](#food-source-3).
+Asparagus spears provide **folate**, which cells need to make DNA. They also contain **inulin**, one of the fibres gut microbes can ferment. The spear therefore brings both a useful vitamin and a different kind of fibre to a meal [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
