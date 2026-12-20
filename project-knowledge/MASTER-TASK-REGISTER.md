@@ -996,3 +996,7 @@ Completed reconciliation of 19 unique dietary practices and 25 Table 6.1 placeme
 - Ten-page source candidate: 75 feedback dispositions, 80 pattern checks, four computed recipe drafts and scoped checks complete. Preview route smoke check passed; responsive and independent acceptance pending.
 
 - Nutritional distinctiveness XEC: owner requested a mandatory nutrition-first Overview and checklist for the ten-food candidate, before-and-after comparisons and independent review. Hold the remaining A–L pages and Batch M.
+
+- Final ten-food closeout: owner authorised corrections, matched evidence checks, reproducible baseline comparison and one independent source/render handoff. Preserve Appendix A, rankings and SEC. No push, publication, production build or Batch M.
+
+- Ten-food closeout source candidate: 78 feedback entries and 80 pattern decisions reconciled, five recipe defaults checked, and ranked-viewer, prose and recipe failures reproduced on base c55b3e6d. Await independent review and editorial sign-off.

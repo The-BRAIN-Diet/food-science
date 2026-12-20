@@ -237,14 +237,14 @@ Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It
 
 </FoodNutrition>
 
-export const benefitServing = {grams: 75, preparation: "raw avocado flesh", observations: {
+export const benefitServing = {grams: 75, preparation: "raw avocado flesh", portionSource: {kind: 'illustrative'}, observations: {
   "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
   "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: "mg"},
 }}
 
 <BiologicalContributions
   summaryBenefits={{
-  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
   "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect the fats in cell membranes from oxidation.",
   }}
   principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1"]}
@@ -256,7 +256,11 @@ export const benefitServing = {grams: 75, preparation: "raw avocado flesh", obse
     },
     {
       "pattern": "plant-diversity",
-      "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."
+      "explanation": "Whole avocado adds fruit fibre alongside the fibres in beans and whole grains."
+    },
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Avocado contributes pantothenic acid (vitamin B5) for converting nutrients into usable energy. Beans provide complementary magnesium and iron."
     }
   ]}
   foodId={frontMatter.id}

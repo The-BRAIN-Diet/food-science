@@ -151,7 +151,7 @@ DHA is the principal identity constituent of typical authorised algal oils and i
       "pattern": "marine-foods",
       "alternativeDhaProvision": true,
       "explanation": "Algal oil supplies preformed DHA when fish is excluded. Beans and lentils can contribute the protein that the oil does not supply.",
-      "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. The capsule comparison concerns DHA availability."
+      "qualification": "The capsule and cooked-salmon comparison found similar DHA availability under the conditions tested. Other nutrients differ between the two sources."
     }
   ]}
 />

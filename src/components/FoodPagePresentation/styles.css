@@ -17,7 +17,7 @@
 .food-layout-context-panel > h2:first-child {margin-top: 0}
 .food-layout-context-panel > :last-child {margin-bottom: 0}
 .food-layout-food-hero h1 {
-  font-size: clamp(3.2rem, 7vw, 5.5rem);
+  font-size: clamp(2.4rem, 9.5cqi, 5.5rem);
   line-height: 1;
   letter-spacing: -.06em;
   margin: 0 0 .85rem;

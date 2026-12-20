@@ -332,11 +332,11 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small handful of almonds provides a substantial amount of **vitamin E**, which helps protect the fats in cell membranes. Almonds also add unsaturated fat, fibre and plant protein, giving them a different nutritional role from starchy snacks [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
+A small handful of almonds (28 g) provides about **7.2 mg of vitamin E**, which helps protect the fats in cell membranes. Almonds also add unsaturated fat, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
 
 </FoodOverview>
 
-export const benefitServing = {grams: 28, preparation: 'plain almonds', observations: {
+export const benefitServing = {grams: 28, preparation: 'plain almonds', portionSource: {kind: 'illustrative'}, observations: {
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Copper': {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
@@ -349,7 +349,6 @@ export const benefitServing = {grams: 28, preparation: 'plain almonds', observat
 
 <FoodKeyNutritionalHighlights>
 
-- **Vitamin E and antioxidant defence.** Vitamin E helps limit oxidative damage to fats in cell membranes. Vitamin C can help regenerate vitamin E in experimental systems [[7]](#food-source-7).
 - **A useful snack swap.** Trials comparing almonds with other snacks have measured effects on blood lipids, post-meal glucose or fullness. Findings apply to the swaps studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
@@ -409,7 +408,12 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
     },
     {
       "pattern": "antioxidant-network-support",
-      "explanation": "Almonds supply vitamin E alongside vitamin C from peppers, kiwifruit or oranges. These nutrients contribute to antioxidant defence in different parts of cells and tissues."
+      "explanation": "Peppers, kiwifruit or oranges add vitamin C alongside almond vitamin E. Laboratory work shows vitamin C can help regenerate vitamin E.",
+      "qualification": "The chemical interaction has been measured in experiments. A combined meal effect has not been established."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Almonds contribute riboflavin for enzymes that process folate. Lentils supply folate to the same set of pathways."
     }
   ]}
   foodId={frontMatter.id}

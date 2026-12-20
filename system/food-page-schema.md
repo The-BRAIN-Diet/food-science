@@ -94,7 +94,7 @@ Do not yet formalise a Food BRS Matrix. Mechanistic content must not be deleted 
 
 ### Integrated template for new authoring and approved migrations
 
-The integrated food-page layout is selected by `food_page_layout: integrated`. Use **Blueberries** as the primary integrated reference. **Kimchi** governs the fermented-food example and **Rice** demonstrates nutritional trade-offs, preparation and amino-acid complementarity. Apply the specialist composition and evidence requirements for each food type, including formulation-specific authorised specifications for algal oils. Use this reading order: Overview / Hero; Key Nutritional Highlights; Nutritional Guidance & Safety; Food Context; Biological Contributions (shown as Health Benefits); Recipes; Substances and Related Substances; Nutritional Composition; Biological Exploration (shown as Explore the Evidence). Keep References at the end and omit optional sections without qualified content. Open Recipes by default. Use `FoodBenefitSummarySlot` at the summary position and `BiologicalContributions` for the detailed matrix. Preserve existing source anchors and keep food-specific evidence disclosures with the science they support.
+The integrated food-page layout is selected by `food_page_layout: integrated`. Use **Blueberries** as the primary integrated reference. **Kimchi** governs the fermented-food example and **Rice** demonstrates nutritional trade-offs, preparation and amino-acid complementarity. Apply the specialist composition and evidence requirements for each food type, including formulation-specific authorised specifications for algal oils. Use this reading order: Overview / Hero; Key Nutritional Highlights; Nutritional Guidance & Safety; Food Context; Recipes; Health Benefits; Dietary Pattern Contributions; Substances and Related Substances; Nutritional Composition; Biological Exploration (shown as Explore the Evidence). Keep References at the end and omit optional sections without qualified content. Open Recipes by default. Use `FoodBenefitSummarySlot` as a post-context fallback when there are no recipes and `BiologicalContributions` for the detailed matrix. Preserve existing source anchors and keep food-specific evidence disclosures with the science they support.
 
 - **Nutritional Guidance & Safety** covers portion, frequency, nutritional adequacy, balance, trade-offs and relevant precautions. Use **Portions & frequency** as the first bullet when a realistic portion or relevant frequency adds value. Keep general selection, preparation, pairing and serving ideas in Food Context. Keep essential preparation precautions visible in Nutritional Guidance & Safety.
 - **Key Nutritional Highlights** uses the shared Lightbulb icon and appears expanded. Explain what makes the food nutritionally distinctive. Preserve useful educational findings that lack a better home and avoid repeating the hero, practical guidance or contribution matrix. Omit the section when there is no meaningful content.
@@ -527,7 +527,7 @@ Owner EXEC — Simplify Nutritional Guidance & Safety, 15 December 2026. This su
 
 ## Serving-based Health Benefits summary
 
-On integrated pages with a reviewed principal selection, the optional summary precedes Recipes and shows up to six initial verified contributions and discloses qualified overflow. Keep the linked technical evidence and Advanced composition details. Link each public benefit to its matching disclosure. Keep candidates in their qualified evidence sections. Use the same food portion in guidance and the summary, match the composition preparation, distinguish EFSA PRI and AI, and leave missing quantities blank.
+On integrated pages with a reviewed principal selection, the optional summary follows populated Recipes and shows up to six initial verified contributions and discloses qualified overflow. Keep the linked technical evidence and Advanced composition details. Link each public benefit to its matching disclosure. Keep candidates in their qualified evidence sections. Use the same food portion in guidance and the summary, match the composition preparation, distinguish EFSA PRI and AI, and leave missing quantities blank.
 
 When a realistic portion adds value, author **Portions & frequency** as the first item in Nutritional Guidance & Safety, using the same styling as the other bullets. State the portion, its nutritional relevance and frequency where warranted. Reuse the structured serving for the Health Benefits summary and quantitative safety comparisons. Specify whether the weight is before or after cooking and use a matching composition record. Retain relevant precautions. Name the responsible authority and its jurisdiction when presenting food-safety advice, and attribute different UK, EU and US advice separately. Keep practical preparation guidance in Food Context and put meaningful research limits beside their evidence. Omit preparation text that only states a study is missing. An illustrative portion is a practical example and does not establish a prescribed intake.
 
@@ -575,6 +575,22 @@ Read the page once as a reader, then check every statement against its source. G
 
 **Lead with nutritional distinctiveness.** The opening should tell an informed reader what makes this food nutritionally or biologically interesting, why it is worth considering, and how it differs from comparable foods when the evidence supports a comparison. Explain the relevance of the distinctive constituents in everyday language. Distinguish what the food contains from effects demonstrated by actually eating it. Use a preparation- and quantity-matched comparison where quantities matter. Keep flavour, texture, preparation and serving ideas in Food Context. Avoid repetitive branding, generic health claims and stock openings. Write naturally in UK English and keep the Overview within 100 words.
 
+### Mandatory section responsibilities
+
+**Every section must earn its place.** Include a section when it adds information to a reader’s decision or understanding. Repeat a statement only when its later appearance adds meaningful detail.
+
+| Section | Editorial purpose |
+| --- | --- |
+| Overview | Nutritional identity and distinctiveness |
+| Key Nutritional Highlights | Additional nutritional insights |
+| Nutritional Guidance & Safety | Practical portions, choices and precautions |
+| Food Context → Synergies | Specific complementary food interactions |
+| Food Context → Preparation | Culinary guidance |
+| Food Context → Food Preservation | Storage, preservation and reducing waste |
+| Dietary Pattern Contributions | Food-specific nutritional complementarity |
+| Health Benefits | Qualified, scientifically traceable biological contributions |
+| Explore the Evidence | Study findings, methods, sources and limitations |
+
 ### Authoring Health Benefits
 
 Place `FoodBenefitSummarySlot` after Food Context and configure it through `BiologicalContributions`. Show up to six meaningful contributions initially across nutrient and study rows. Use additionalRelationshipIds for independently justified overflow after the reviewed initial set. Combine duplicate substance rows in the public summary while retaining their PM links. Apply the serving-based editorial gate before selecting nutrient rows, and reconcile each principal nutrient row with its corresponding public benefit and evidence anchor. For nutrient rows, select existing canonical PM-input relationships with `principalRelationshipIds` and write the reader-facing biological explanation in `summaryBenefits` or `publicContributions`. Link each summary to its evidence disclosure.
@@ -610,7 +626,7 @@ Run `node scripts/validate-food-pages.mjs --health-benefits` for the scoped sour
 | Overview | **Lead with nutritional distinctiveness.** Confirm the opening names what makes the food interesting, explains why it matters, and compares like with like when a comparison helps. Check claims and citations, distinguish composition from demonstrated effects, and move culinary material to Food Context. Use natural UK English within 100 words. Check the square hero crop and applicable links. |
 | Key Nutritional Highlights | Explain nutritional identity, meaningful provision or variability. Place detailed composition and study results in their supporting disclosures. |
 | Nutritional Guidance & Safety | Use Portions & frequency when supported. Keep essential precautions prominent and preserve the serving preparation and basis. |
-| Food Context | Put preparation, sourcing, complementarity and culinary serving suggestions here. Avoid repetition with guidance. |
+| Food Context | Put selection, culinary preparation, serving ideas, preservation and synergies in their appropriate subsections. Check each section adds information. Verify populated Recipes precede Health Benefits and the separate pattern card. |
 | Health Benefits | Account for every verified relationship and assessed food finding in the disposition record. Check the nutrient, bioactive and food-study routes separately. Verify six initial rows at most, the count and contents of qualifying overflow and one row per substance. Verify qualified dietary patterns render in a separate card. Verify unrounded per-serving placement, preparation match, documented exceptions, explicit illustrative or verified source-derived portion provenance for new migrations, and principal-to-summary alignment. Use the same portion for qualified EFSA AI or PRI comparisons. Keep study serving cells blank. Verify visible Proposed and Provisional qualifiers and status and citations at the linked evidence destination. Omit the public grid if no row merits it. |
 | Recipes and Substances | Check the canonical links, expanded recipe list and food-card labels. Show hero links only for populated destinations. |
 | Nutritional Composition | Check the record's food identity, preparation, units, source and serving basis. Keep missing values unknown. |

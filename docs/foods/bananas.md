@@ -216,11 +216,11 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Ripeness changes the kind of carbohydrate a banana provides. **Greener bananas contain more resistant starch**, some of which can reach the large intestine and feed gut microbes. As the fruit ripens, more of its starch becomes sugar. Bananas also provide vitamin B6 and potassium, although avocado contains more potassium by edible weight [[2]](#food-source-2) [[3]](#food-source-3).
+Ripeness changes the kind of carbohydrate a banana provides. **Greener bananas contain more resistant starch**, some of which can reach the large intestine and feed gut microbes. As the fruit ripens, more of its starch becomes sugar [[2]](#food-source-2).
 
 </FoodOverview>
 
-export const benefitServing = {grams: 100, preparation: 'raw peeled banana', observations: {
+export const benefitServing = {grams: 100, preparation: 'raw peeled banana', portionSource: {kind: 'illustrative'}, observations: {
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
   'Potassium': {value: frontMatter.nutrition_per_100g.potassium_mg, unit: 'mg'},
 }}
@@ -229,7 +229,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 <FoodKeyNutritionalHighlights>
 
-- **Ripeness changes the kind of carbohydrate.** Greener fruit generally supplies more resistant starch. Some of that starch reaches the large intestine, where gut microbes can use it [[2]](#food-source-2).
+- **Vitamin B6.** A small peeled banana provides about 0.37 mg of vitamin B6 [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
 
@@ -255,7 +255,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 ### Synergies
 
-- For a smoothie intended to supply flavan-3-ols, use a lower-PPO base such as the tested mixed-berry blend [[1]](#food-source-1).
+- For a smoothie intended to supply flavan-3-ols, use the tested mixed-berry combination as an example of a base lower in the enzyme that breaks down these compounds [[1]](#food-source-1).
 
 </section>
 
@@ -282,19 +282,23 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
     {
       "pattern": "plant-diversity",
       "explanation": "A banana adds fruit fibre alongside the beta-glucan in oats and the different fibres in beans and lentils."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Bananas contribute vitamin B6, which helps enzymes handle one-carbon compounds. Lentils contribute folate and eggs supply vitamin B12 for related steps."
     }
   ]}
   serving={benefitServing}
   summaryBenefits={{
-    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
-  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 supplies the active form an enzyme needs to make dopamine from L-DOPA.",
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
 }}
 >
 
 <details id="banana-ppo-smoothie">
 <summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
 
-Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled crossover study, a flavan-3-ol-containing **banana-based smoothie** produced peak plasma flavan-3-ol metabolite concentrations about **84% lower** than capsule control, whereas a **low-PPO mixed-berry smoothie** did not [[1]](#food-source-1). Co-ingesting flavan-3-ols with a high-PPO banana drink **without prior blender contact** still reduced plasma levels, suggesting post-ingestion PPO activity (for example in the stomach) can degrade polyphenols after swallowing [[1]](#food-source-1).
+Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled crossover study of eight healthy men, a flavan-3-ol-containing **banana-based smoothie** produced peak plasma flavan-3-ol metabolite concentrations about **84% lower** than capsule control, whereas a **low-PPO mixed-berry smoothie** did not [[1]](#food-source-1). Co-ingesting flavan-3-ols with a high-PPO banana drink **without prior blender contact** still reduced plasma levels, consistent with a possible effect of the enzyme after swallowing on the flavan-3-ols tested [[1]](#food-source-1).
 
 The finding applies to the flavan-3-ols and preparations tested [[1]](#food-source-1).
 

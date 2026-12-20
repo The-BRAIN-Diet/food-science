@@ -92,7 +92,7 @@ Avocado oil supplies mainly **oleic acid**, the monounsaturated fat that also pr
 
 <FoodKeyNutritionalHighlights>
 
-- **Fat quality.** Avocado oil provides mainly unsaturated fats. Its mild flavour makes it an easy culinary replacement for a solid cooking fat where you want a lighter taste [[1]](#food-source-1).
+- **Vitamin E varies by product.** Avocado oil contains alpha-tocopherol, a form of vitamin E. The amount depends on how the oil was made [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
 

@@ -161,7 +161,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodPatternSummary, FoodKeyNutriti
 
 <FoodOverview>
 
-Aubergine offers different polyphenols in its skin and flesh. The purple peel contains **anthocyanins**, including nasunin in some varieties, while the flesh of both purple and white varieties can supply **chlorogenic acid**. Colour can tell you something about the peel pigments and only part of what the vegetable provides [[1]](#food-source-1) [[2]](#food-source-2) [[4]](#food-source-4).
+Aubergine offers different polyphenols in its skin and flesh. The purple peel contains **anthocyanins**, including nasunin in some varieties, while the flesh of both purple and white varieties can supply **chlorogenic acid** [[2]](#food-source-2) [[4]](#food-source-4) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -169,7 +169,7 @@ Aubergine offers different polyphenols in its skin and flesh. The purple peel co
 
 <FoodKeyNutritionalHighlights>
 
-- **Peel and flesh offer different polyphenols.** Nasunin, one pigment found in purple peel, limited lipid oxidation in laboratory assays. The flesh supplies chlorogenic acid, another polyphenol studied for its antioxidant activity. These experiments describe the compounds and their behaviour in tests [[2]](#food-source-2) [[5]](#food-source-5).
+- **What the lab work found.** Isolated nasunin limited fat oxidation in laboratory assays. This helps explain research interest in purple aubergine peel. The tests did not measure a health effect from eating aubergine [[5]](#food-source-5).
 
 </FoodKeyNutritionalHighlights>
 
@@ -197,7 +197,7 @@ Aubergine offers different polyphenols in its skin and flesh. The purple peel co
 <FoodPatternSummary contributions={[
     {
       "pattern": "plant-diversity",
-      "explanation": "Aubergine adds a vegetable with a distinctive mix of peel and flesh polyphenols."
+      "explanation": "Aubergine adds soft vegetable fibre to meals with chickpeas and barley, which supply different fermentable carbohydrates."
     },
     {
       "pattern": "polyphenol-rich-foods",

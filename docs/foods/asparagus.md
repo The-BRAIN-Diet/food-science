@@ -55,6 +55,22 @@ main_image: /img/foods/asparagus/asparagus_medium.webp
 legacy_list_image: /img/foods/asparagus/asparagus_thumb.webp
 legacy_main_image: /img/foods/asparagus/asparagus_medium.webp
 nutrition_supplementary_sources:
+  - key: asparagus_cooked_folate_168390
+    label: Folate (cooked, boiled and drained)
+    substance_id: vitamin-b9
+    value: 149
+    unit: µg DFE
+    basis: per 100 g edible portion
+    verified: true
+    evidence_status: supported
+    evidence_material: Asparagus, cooked, boiled, drained
+    preparation_state: boiled and drained
+    source_reference: '#food-source-3'
+    source_url: https://fdc.nal.usda.gov/food-details/168390/nutrients
+    source_note: USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.
+    rank_eligible: false
+    public_display: table
+    nutrition_panel_eligible: true
   - key: inulin_spear_dry
     label: Inulin
     value: 1.3
@@ -86,12 +102,9 @@ nutrition_supplementary_sources:
       Dabeek and Marra 2019 compile Phenol-Explorer and USDA flavonoid values
       showing kaempferol in Asparagus; a single defensible per-100 g value is
       not taken from the abbreviated USDA nutrient panel.
-    public_note: >-
-      Dabeek and Marra 2019 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
-    source_group: >-
-      Dabeek and Marra 2019 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
+    public_note: Occurrence is documented qualitatively.
+    source_reference: '#food-source-4'
+    source_group: Asparagus kaempferol
   - key: "arginine_usda_168389"
     label: "Arginine"
     substance_id: "arginine"
@@ -182,13 +195,13 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Asparagus spears provide **folate**, which cells need to make DNA. They also contain **inulin**, one of the fibres gut microbes can ferment. The spear therefore brings both a useful vitamin and a different kind of fibre to a meal [[2]](#food-source-2) [[3]](#food-source-3).
+Asparagus spears provide **folate**, which cells need to make DNA. They also contain **inulin**, one of the fibres gut microbes can ferment [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
-export const cookedFolate = {value: 149, unit: 'µg DFE'}
+export const cookedFolate = frontMatter.nutrition_supplementary_sources.find(row => row.key === 'asparagus_cooked_folate_168390')
 export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagus', portionSource: {kind: 'illustrative'}, observations: {
-  'Vitamin B9 (folate)': cookedFolate,
+  'Vitamin B9 (folate)': frontMatter.nutrition_supplementary_sources.find(row => row.key === 'asparagus_cooked_folate_168390'),
 }}
 
 <FoodPageLeadSections>
@@ -234,13 +247,17 @@ export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagu
 
 USDA reports {cookedFolate.value} {cookedFolate.unit} per 100 g of boiled, drained asparagus [[3]](#food-source-3). The main table describes raw spears. The two records represent different samples and cannot establish the effect of boiling on folate retention.
 
+### Fibre in different parts of the spear
+
+In the tested green Primens variety, the basal spear by-product and edible spear contained respectively 57.70 and 22.85 g total dietary fibre, and 34.66 and 9.99 g insoluble non-starch polysaccharides, per 100 g dry matter. Inulin was 1.52 and 1.48 g per 100 g dry matter, respectively. These are separate analytical measures. They do not specify the fresh weight or the amount retained in soup [[1]](#food-source-1).
+
 </FoodNutrition>
 
 <BiologicalContributions
   patternContributions={[
     {
       "pattern": "plant-diversity",
-      "explanation": "The fibre in asparagus complements well with different fibres such as those in whole grains and pulses."
+      "explanation": "Asparagus contributes inulin and other vegetable fibres alongside oat beta-glucan and the fibres in beans and lentils."
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",
@@ -259,7 +276,7 @@ USDA reports {cookedFolate.value} {cookedFolate.unit} per 100 g of boiled, drain
 
 <span id="food-source-1" />
 
-[1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Edible-spear inulin was about 1.48–1.52 g/100 g dry weight versus 14.92 g/100 g dry weight in root; DP3/DP4 oligosaccharides were quantified in root only.
+[1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Edible-spear inulin was about 1.48–1.52 g/100 g dry weight versus 14.92 g/100 g dry weight in root; DP3/DP4 oligosaccharides were quantified in root only. Tables 1 and 3 distinguish total dietary fibre from insoluble non-starch polysaccharides.
 
 <span id="food-source-2" />
 
@@ -268,3 +285,7 @@ USDA reports {cookedFolate.value} {cookedFolate.unit} per 100 g of boiled, drain
 <span id="food-source-3" />
 
 [3] USDA (2018). [FoodData Central SR Legacy 168390](/docs/papers/BRAIN-Diet-References#usda_asparagus_cooked_168390). Boiled, drained asparagus (NDB 11012).
+
+<span id="food-source-4" />
+
+[4] Dabeek & Marra (2019). [Dietary quercetin and kaempferol](/docs/papers/BRAIN-Diet-References#dabeek_dietary_kaempferol_2019). Review and compilation of food flavonol records.

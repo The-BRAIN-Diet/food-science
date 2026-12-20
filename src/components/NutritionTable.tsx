@@ -555,13 +555,17 @@ export default function NutritionTable({details, view = "highlights"}: Nutrition
           <ul>
             {Array.from(noteGroups.values()).map(({number, rows}) => (
               <li key={number} id={`nutrition-source-${number}`}>
-                <strong>{rows.map((row) => row.label).join(", ")}:</strong>{" "}{rows[0].public_note?.replace(/\s*See technical provenance[^.]*\.?/i, '')}{' '}
-                <a href={`#nutrition-note-${rows[0].key}`} onClick={event => {
-                  const note = event.currentTarget.ownerDocument.getElementById(`nutrition-note-${rows[0].key}`);
-                  const disclosure = note?.closest('details');
-                  if (disclosure) disclosure.open = true;
-                }}>See technical provenance</a>
-                {rows[0].source_reference ? <> <a href={rows[0].source_reference}>[{rows[0].source_reference.match(/food-source-(\d+)$/)?.[1] || "Reference"}]</a></> : null}
+                {rows.map(row => (
+                  <div key={row.key}>
+                    <strong>{row.label}:</strong>{' '}{row.public_note?.replace(/\s*See technical provenance[^.]*\.?/i, '')}{' '}
+                    <a href={`#nutrition-note-${row.key}`} onClick={event => {
+                      const note = event.currentTarget.ownerDocument.getElementById(`nutrition-note-${row.key}`);
+                      const disclosure = note?.closest('details');
+                      if (disclosure) disclosure.open = true;
+                    }}>See technical provenance</a>
+                    {row.source_reference ? <> <a href={row.source_reference}>[{row.source_reference.match(/food-source-(\d+)$/)?.[1] || "Reference"}]</a></> : null}
+                  </div>
+                ))}
               </li>
             ))}
           </ul>

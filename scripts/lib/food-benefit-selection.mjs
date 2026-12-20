@@ -466,12 +466,14 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
     for (const id of page.principals) if (!expected.has(id)) issues.push(`Principal relationship is not verified: ${id}.`);
     const aminoAcidId = 'BRS1-FM1-PM1::PM1-DIT-1';
     const proteinSource = page.data.nutrition_source;
+    const proteinPanel = reviewedPanelPairs[name];
+    const reviewedProteinPair = proteinSource?.fdc_id === proteinPanel?.[2] ? proteinPanel : undefined;
     const proteinMaterialMatches = frozenPortionPages.has(name) && !page.portionSource ||
       (proteinSource?.basis === 'per 100 g edible portion' &&
-        servingPreparationMatches(page.preparation, proteinSource.food_name));
+        servingPreparationMatches(page.preparation, proteinSource.food_name, reviewedProteinPair));
     if (configuredIds.includes(aminoAcidId) && (!page.hasAuthoredServing || !page.benefitIds.includes(aminoAcidId) ||
       !(page.grams > 0 && page.data.nutrition_per_100g?.protein_g > 0) ||
-      !proteinMaterialMatches || !portionSourceMatches(page, name, proteinSource, proteinSource?.food_name))) {
+      !proteinMaterialMatches || !portionSourceMatches(page, name, proteinSource, proteinSource?.food_name, reviewedProteinPair))) {
       issues.push('Indispensable amino-acid provision requires a realistic serving, documented protein provision and an authored explanation.');
     }
     for (const id of page.summaryIds) if (!expected.has(`study:${id}`)) issues.push(`Summary has no assessed study row: ${id}.`);

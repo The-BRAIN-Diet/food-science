@@ -194,10 +194,11 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+eaa_profile_applicable: false
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -205,7 +206,7 @@ Even a seasoning-sized portion of **oil-packed, drained anchovies** provides EPA
 
 </FoodOverview>
 
-export const benefitServing = {grams: 15, preparation: 'canned anchovies, drained', observations: {
+export const benefitServing = {grams: 15, preparation: 'canned anchovies, drained', portionSource: {kind: 'illustrative'}, observations: {
   DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
@@ -216,19 +217,13 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <FoodKeyNutritionalHighlights>
 
-- **Marine omega-3s.** Even a small amount of drained anchovy adds the long-chain omega-3 fats EPA and DHA. Use the nutrition panel for the specific preserved form profiled here [[1]](#food-source-1).
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-</FoodAminoAcidProfile>
+- **Marine omega-3s.** A 15 g portion of these drained fillets supplies about 114 mg EPA and 194 mg DHA [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. Curing contributes sodium, so taste the dish before adding salt.
+- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. That portion contains about 550 mg sodium (about 1.4 g salt equivalent), so taste the dish before adding salt [[1]](#food-source-1). The same portion also supplies about 3 mg niacin and 35 mg calcium.
 
 </NutritionalGuidanceAndSafety>
 
@@ -280,7 +275,7 @@ This food provides a complete essential amino acid profile typical of animal pro
     },
     {
       "pattern": "antioxidant-network-support",
-      "explanation": "Pair anchovies with foods such as peppers and nuts to bring vitamin C and vitamin E alongside the minerals in the fish."
+      "explanation": "Peppers and nuts bring vitamins C and E alongside anchovy selenium. Selenium is used by enzymes that help control oxidation."
     }
   ]}
   foodId={frontMatter.id}

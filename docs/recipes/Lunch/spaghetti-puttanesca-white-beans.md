@@ -93,7 +93,7 @@ recipe_ingredients:
     unit: "g"
     calculation_weight_g: 50
     included_in_default: true
-    preparation_state: "brined, drained"
+    preparation_state: "canned, drained"
     composition_basis: "Named food-page composition record"
     conversion_source: "Recipe-stated edible grams"
   - display: "20 g canned capers, drained"
@@ -102,8 +102,8 @@ recipe_ingredients:
     unit: "g"
     calculation_weight_g: 20
     included_in_default: true
-    preparation_state: "brined, drained"
-    composition_basis: "Named food-page composition record"
+    preparation_state: "canned, drained"
+    composition_basis: "USDA FDC 172238 canned capers, using its drained household weight basis"
     conversion_source: "Recipe-stated edible grams"
 ---
 
@@ -123,8 +123,8 @@ White beans make this punchy tomato, olive and anchovy pasta a substantial suppe
 - 20 g extra virgin olive oil
 - 10 g garlic, peeled
 - 24 g oil-packed anchovy fillets, drained
-- 50 g pitted olives, drained
-- 20 g capers, drained
+- 50 g canned ripe pitted olives, drained
+- 20 g canned capers, drained
 
 ## Method
 

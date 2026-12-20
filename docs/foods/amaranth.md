@@ -78,6 +78,7 @@ nutrition_supplementary_sources:
     evidence_material: Amaranth grain, cooked
     preparation_state: cooked
     rank_eligible: false
+    nutrition_panel_eligible: true
     public_display: table
     source_reference: '#food-source-5'
     source_url: https://fdc.nal.usda.gov/food-details/170683/nutrients
@@ -93,6 +94,7 @@ nutrition_supplementary_sources:
     evidence_material: Amaranth grain, cooked
     preparation_state: cooked
     rank_eligible: false
+    nutrition_panel_eligible: true
     public_display: table
     source_reference: '#food-source-5'
     source_url: https://fdc.nal.usda.gov/food-details/170683/nutrients
@@ -245,7 +247,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 <FoodOverview>
 
-Compared with grains such as wheat or rice, **amaranth provides more lysine relative to its protein**. This gives it a useful place among plant protein sources. Cooked amaranth also supplies magnesium and iron, minerals the body uses in energy metabolism [[1]](#food-source-1) [[5]](#food-source-5).
+Amaranth is a naturally gluten-free grain. The varieties studied provided **more lysine relative to their protein** than is typical of cereals such as wheat or rice. Cooked amaranth also supplies magnesium and iron, minerals the body uses in energy metabolism [[1]](#food-source-1) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -325,7 +327,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
     },
     {
       "pattern": "mitochondrial-nutrient-complementarity",
-      "explanation": "Amaranth grain contains magnesium and iron alongside the different nutrients supplied by other foods.",
+      "explanation": "Cooked amaranth adds magnesium and iron to meals alongside riboflavin from eggs or yoghurt. Cells use these nutrients in different steps of energy production.",
       "qualification": "The serving uses the separate USDA cooked-grain record."
     }
   ]}

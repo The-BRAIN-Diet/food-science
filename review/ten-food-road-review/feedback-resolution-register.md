@@ -16,6 +16,10 @@ Original lines 191
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Rendered populated recipe lists above the Health Benefits and pattern cards on Anchovies, Asparagus, Avocado and Bananas. Aligned old schema instructions and source-slot validation with shared rendering.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-002 · Shared template and editorial
 
 Original lines 193
@@ -29,6 +33,10 @@ Original lines 193
 **Evidence** — [Candidate source](../../system/food-page-schema.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — All ten openings lead with food-specific reader information.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-003 · Shared template and editorial
 
@@ -44,6 +52,10 @@ Original lines 195
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Use named complementary ingredients and components. See independent 80-cell screen.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-004 · Shared template and editorial
 
 Original lines 196
@@ -57,6 +69,10 @@ Original lines 196
 **Evidence** — [Candidate source](../../system/food-page-schema.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Contrast fruit fibre with oat beta-glucan and pulse fibres. Ripeness explanation stays in highlights.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-005 · Algal Oil
 
@@ -72,6 +88,10 @@ Original lines 201
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — 1 g oil × 40% DHA = 400 mg DHA. Labelled oil mass and fatty-acid dose are distinct. No universal daily dose supplied.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-006 · Algal Oil
 
 Original lines 201
@@ -85,6 +105,10 @@ Original lines 201
 **Evidence** — [Candidate source](../../docs/foods/algal-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — DHA contributes to neural and retinal membrane structure. No claim about myelination or brain accretion from a serving.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-007 · Algal Oil
 
@@ -100,6 +124,10 @@ Original lines 201
 
 **Disposition** — Researched and resolved.
 
+**Final closeout check** — EMA identity remains unresolved. EPA oxidation in mouse/rat tracer studies does not quantify the fraction of human brain energy from algal oil. Omit the percentage and energy proposition.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-008 · Algal Oil
 
 Original lines 201
@@ -113,6 +141,10 @@ Original lines 201
 **Evidence** — [Candidate source](../../docs/foods/algal-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Use specialised pro-resolving mediators (SPMs) in technical review. EPA and DHA can be precursor substrates; no product-specific inflammatory outcome inferred.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-009 · Algal Oil
 
@@ -128,6 +160,10 @@ Original lines 202
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Open research question: identify EMA and obtain the cited human cerebral energy source before proposing the percentage. Animal oxidation experiments do not establish it.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
+
 ## RR-010 · Algal Oil
 
 Original lines 203
@@ -142,6 +178,10 @@ Original lines 203
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Shared block label receives distinct line layout.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-011 · Algal Oil
 
 Original lines 204
@@ -155,6 +195,10 @@ Original lines 204
 **Evidence** — [Candidate source](../../docs/foods/algal-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Proposed for scientific governance.
+
+**Final closeout check** — Proposed only. Verify a formulation-specific EPA exposure and dopamine-specific evidence before a BRS1 PM3 appraisal.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
 
 ## RR-012 · Algal Oil
 
@@ -171,6 +215,10 @@ Original lines 205-206
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Use alternative preformed DHA when fish is excluded. No blanket requirement for supplements.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-013 · Algal Oil
 
 Original lines 207-208
@@ -186,6 +234,10 @@ Original lines 207-208
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — DHA-focused oils and combined oils vary. Authorised specifications are not a market-share survey.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-014 · Algal Oil
 
 Original lines 210
@@ -200,6 +252,10 @@ Original lines 210
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Storage guidance retained.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-015 · Algal Oil
 
 Original lines 212
@@ -213,6 +269,10 @@ Original lines 212
 **Evidence** — [Candidate source](../../docs/foods/algal-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Refrigerate according to the product label; do not make a blanket instruction or imply olive oil needs refrigeration.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-016 · Almonds
 
@@ -229,6 +289,10 @@ Original lines 215-216
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Named peppers, kiwifruit and oranges, added 7.2 mg vitamin E at 28 g and reviewed riboflavin and One-carbon membership.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-017 · Almonds
 
 Original lines 218
@@ -242,6 +306,10 @@ Original lines 218
 **Evidence** — [Candidate source](../../docs/foods/almonds.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Placed the vitamin C and vitamin E interaction with antioxidant-pattern text and retained its laboratory limitation.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-018 · Amaranth
 
@@ -258,6 +326,10 @@ Original lines 221-222
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Identified lysine-rich sampled varieties and described the grain as naturally gluten-free.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-019 · Amaranth
 
 Original lines 223
@@ -271,6 +343,10 @@ Original lines 223
 **Evidence** — [Candidate source](../../docs/foods/amaranth.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Structured panel-eligible FDC 170683 cooked magnesium and iron separately from FDC 170682. Cooked serving 150 g.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-020 · Amaranth
 
@@ -286,6 +362,10 @@ Original lines 224
 
 **Disposition** — Implemented.
 
+**Final closeout check** — USDA 170683 complements dry USDA 170682.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-021 · Amaranth
 
 Original lines 224
@@ -299,6 +379,10 @@ Original lines 224
 **Evidence** — [Candidate source](../../docs/foods/amaranth.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Researched and resolved.
+
+**Final closeout check** — True-retention percentages deferred until matched preparation, material and cooking yield are available.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
 
 ## RR-022 · Amaranth
 
@@ -314,6 +398,10 @@ Original lines 225
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Retain author names in formal references or technical source notes.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-023 · Amaranth
 
 Original lines 226
@@ -327,6 +415,10 @@ Original lines 226
 **Evidence** — [Candidate source](../../docs/foods/amaranth.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Presence only. Numbered reference and exact source-note link.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-024 · Amaranth
 
@@ -342,6 +434,10 @@ Original lines 227
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Presence only. Numbered Hejazi reference and exact source-note link. Malting experiment is not a cooked-grain estimate.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-025 · Amaranth
 
 Original lines 228
@@ -356,6 +452,10 @@ Original lines 228
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Rendered per-observation source links now open the technical disclosure and land on the exact note. Confirmed on cooked asparagus folate.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-026 · Anchovies
 
 Original lines 230
@@ -369,6 +469,10 @@ Original lines 230
 **Evidence** — [Candidate source](../../docs/foods/anchovies.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Boquerones sourcing guidance retained. Quantitative card deferred until a matched vinegar-marinated composition panel is verified.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
 
 ## RR-027 · Anchovies
 
@@ -385,6 +489,10 @@ Original lines 231-232
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Oil-packed and drained preparation specified. Added niacin and calcium in the portion guidance. Standalone protein profile omitted at the 15 g condiment basis; canonical data remains.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-028 · Anchovies
 
 Original lines 234, 236
@@ -399,6 +507,10 @@ Original lines 234, 236
 **Evidence** — [Candidate source](../../docs/foods/anchovies.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Calculated 114 mg EPA and 194 mg DHA at 15 g and stated about 550 mg sodium in guidance.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-029 · Anchovies
 
@@ -415,6 +527,10 @@ Original lines 238, 240
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Preference for flavour and product choice.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-030 · Anchovies
 
 Original lines 238, 241
@@ -429,6 +545,10 @@ Original lines 238, 241
 **Evidence** — [Candidate source](../../docs/foods/anchovies.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Retained once in sourcing with the measurement basis.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-031 · Anchovies
 
@@ -445,6 +565,10 @@ Original lines 243, 245
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Existing default ingredients include drained anchovies. Link directly.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-032 · Anchovies
 
 Original lines 246
@@ -458,6 +582,10 @@ Original lines 246
 **Evidence** — [Candidate source](../../docs/foods/anchovies.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Verified default 24 g drained anchovies in the four-serving Caesar recipe and preserved reciprocal links.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-033 · Anchovies
 
@@ -474,6 +602,10 @@ Original lines 247, 251
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Visible puttanesca ingredient strings reconciled to all eight default records; 436 kcal and 18.3 g protein per serving from the existing engine.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-034 · Anchovies
 
 Original lines 252
@@ -487,6 +619,10 @@ Original lines 252
 **Evidence** — [Candidate source](../../docs/foods/anchovies.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Recipe authored with explicit default weights. Calculation uses canned capers matched to the drained measure in USDA FDC 172238.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-035 · Apples
 
@@ -502,6 +638,10 @@ Original lines 256-257
 **Evidence** — [Candidate source](../../docs/foods/apples.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Kept cultures and mice separate from whole fruit. Verified PM8 and dependency scope; added direct KC1 evidence link.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-036 · Apples
 
@@ -519,6 +659,10 @@ Original lines 258-260
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Distinct whole-fruit Overview retained; the pectin claim cites its own source.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-037 · Apples
 
 Original lines 260
@@ -532,6 +676,10 @@ Original lines 260
 **Evidence** — [Candidate source](../../docs/foods/apples.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Peel citation does not support a residue claim. Wash under running water; no production-method restriction.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-038 · Apples
 
@@ -547,6 +695,10 @@ Original lines 262
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Followed the direct Apple KC1 link to the expanded Pectin evidence panel; consolidated duplicate qualitative occurrence and restored local citation routing.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-039 · Apples
 
 Original lines 264
@@ -561,6 +713,10 @@ Original lines 264
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Retain optional peel in Preparation. Whole fruit gets its own human-study highlight.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-040 · Apples
 
 Original lines 266
@@ -574,6 +730,10 @@ Original lines 266
 **Evidence** — [Candidate source](../../docs/foods/apples.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Formula 8.28 mg, 10.35% EU label NRV and 7.53% lower EFSA PRI. Added separate food source [8] and retained composition-only vitamin C.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-041 · Asparagus
 
@@ -590,6 +750,10 @@ Original lines 268-269
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Recipe with shaved spears, cabbage, carrot and yoghurt dressing.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-042 · Asparagus
 
 Original lines 271, 273
@@ -605,6 +769,10 @@ Original lines 271, 273
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Soup-stock technique in Preparation. Strain stringy material.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-043 · Asparagus
 
 Original lines 273
@@ -618,6 +786,10 @@ Original lines 273
 **Evidence** — [Candidate source](../../docs/foods/asparagus.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Use unsalted cooking liquid for soup. Do not assign recovered inulin without direct measurement.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-044 · Asparagus
 
@@ -633,6 +805,10 @@ Original lines 273
 
 **Disposition** — Researched and resolved.
 
+**Final closeout check** — Primens basal by-product 57.70 vs edible spear 22.85 g total fibre per 100 g dry (2.53×). This cannot give household soup retention.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-045 · Asparagus
 
 Original lines 274
@@ -647,6 +823,10 @@ Original lines 274
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Retain 1.30 g/100 g dry spear and root-specific DP3/DP4 in composition. No supplement recommendation.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-046 · Asparagus
 
 Original lines 275
@@ -660,6 +840,10 @@ Original lines 275
 **Evidence** — [Candidate source](../../docs/foods/asparagus.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Researched and resolved.
+
+**Final closeout check** — Primens insoluble NSP 34.66 vs 9.99 g/100 g dry (3.47×); inulin 1.52 vs 1.48 g/100 g dry. Separate assays and no extrapolation to human response.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-047 · Aubergine
 
@@ -678,6 +862,10 @@ Original lines 278, 280, 282-283
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Lead with flavour, texture and useful peel/flesh distinction.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-048 · Aubergine
 
 Original lines 278, 283, 290, 295
@@ -694,6 +882,10 @@ Original lines 278, 283, 290, 295
 **Evidence** — [Candidate source](../../docs/foods/aubergine.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Noda et al. laboratory activity, a peel anthocyanin rather than free delphinidin or a carotenoid. Keep identity in technical detail.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-049 · Aubergine
 
@@ -712,6 +904,10 @@ Original lines 283, 285-286, 289
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — It is a flesh polyphenol studied for antioxidant activity; no human clinical claim.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-050 · Aubergine
 
 Original lines 291-292
@@ -727,6 +923,10 @@ Original lines 291-292
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Move cooking results into preparation context, distinguish extractability from human effect.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-051 · Aubergine
 
 Original lines 294
@@ -740,6 +940,10 @@ Original lines 294
 **Evidence** — [Candidate source](../../docs/foods/aubergine.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Olive oil and herbs for flavour and texture.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-052 · Aubergine
 
@@ -755,6 +959,10 @@ Original lines 295
 
 **Disposition** — Researched and resolved.
 
+**Final closeout check** — Deferred. Locate a preparation-matched olive-oil-and-herbs aubergine comparison measuring named ALE products before any proposed relationship.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
+
 ## RR-053 · Aubergine
 
 Original lines 296
@@ -769,6 +977,10 @@ Original lines 296
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Cutting, blanching and salting lowered assay measures in tested cultivars. No universal ranking across cultivars or methods.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-054 · Aubergine
 
 Original lines 298
@@ -782,6 +994,10 @@ Original lines 298
 **Evidence** — [Candidate source](../../docs/foods/aubergine.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — USDA material remains with the nutrition panel.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-055 · Avocado Oil
 
@@ -799,6 +1015,10 @@ Original lines 300, 302, 304
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Lead with flavour and how to use the oil.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-056 · Avocado Oil
 
 Original lines 306, 308
@@ -813,6 +1033,10 @@ Original lines 306, 308
 **Evidence** — [Candidate source](../../docs/foods/avocado-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Focus on dressings and cooking.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-057 · Avocado Oil
 
@@ -829,6 +1053,10 @@ Original lines 310, 312
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Explain predominant unsaturated fat and culinary substitution without claiming a direct therapeutic effect.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-058 · Avocado Oil
 
 Original lines 313
@@ -842,6 +1070,10 @@ Original lines 313
 **Evidence** — [Candidate source](../../docs/foods/avocado-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Put taste and heat-use guidance in context and avoid a universal smoke point.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-059 · Avocado Oil
 
@@ -857,6 +1089,10 @@ Original lines 314, 316
 **Evidence** — [Candidate source](../../docs/foods/avocado-oil.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Keep food-matrix and study scope; remove from highlights and overview.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-060 · Avocado Oil
 
@@ -875,6 +1111,10 @@ Original lines 317-318, 320-321
 
 **Disposition** — Implemented.
 
+**Final closeout check** — One teaspoon as a starting example, without changing nutrient records.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-061 · Avocado Oil
 
 Original lines 323-326
@@ -892,6 +1132,10 @@ Original lines 323-326
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Oleic Acid source included, with naturally synthesised and dietary proportions described separately. Previous focused independent source review passed.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-062 · Avocado
 
 Original lines 329-330
@@ -906,6 +1150,10 @@ Original lines 329-330
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Explain food use and complementary nutritional value.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-063 · Avocado
 
@@ -923,6 +1171,10 @@ Original lines 331-333
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Use one 75 g serving with anchored amounts.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-064 · Avocado
 
 Original lines 335-337
@@ -938,6 +1190,10 @@ Original lines 335-337
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Show practical uses in Food Context.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-065 · Avocado
 
@@ -955,6 +1211,10 @@ Original lines 339-341
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Keep human meal result in Synergies only.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-066 · Avocado
 
 Original lines 343
@@ -968,6 +1228,10 @@ Original lines 343
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Grain bowls and dip. Remove oil-classification caveat.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-067 · Avocado
 
@@ -983,6 +1247,10 @@ Original lines 344
 
 **Disposition** — Implemented.
 
+**Final closeout check** — No existing canonical source page found in the candidate base. Created a simple guacamole in the existing recipe architecture and linked both ways.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-068 · Avocado
 
 Original lines 346-347
@@ -997,6 +1265,10 @@ Original lines 346-347
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Removed from Food Context.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-069 · Avocado
 
@@ -1020,6 +1292,10 @@ Original lines 349-357
 
 **Disposition** — Researched and resolved.
 
+**Final closeout check** — Verified 75 g quantities and lower unrounded EFSA comparisons in the closeout science table; distinct pattern-level B5 retained.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-070 · Avocado
 
 Original lines 358
@@ -1033,6 +1309,10 @@ Original lines 358
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Proposed for scientific governance.
+
+**Final closeout check** — Proposed: reconcile EFSA-eligible folate and B6 with exact verified PM input matches. Do not promote solely on composition. Potassium wording now specifies glutamate clearance.
+
+**Closeout status** — Scientific deferral or proposed relationship. See the closeout science register for its next action.
 
 ## RR-071 · Avocado
 
@@ -1103,6 +1383,10 @@ Original lines 359-415
 
 **Disposition** — Implemented with evidence-based qualification.
 
+**Final closeout check** — Treat table, footer and navigation as evidence of page state, not rewrite orders. Preserve lutein’s study-specific amount, technical arginine/serine provenance and existing PM links. Verify per-serving basis independently.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-072 · Avocado
 
 Original lines 416
@@ -1116,6 +1400,10 @@ Original lines 416
 **Evidence** — [Candidate source](../../docs/foods/avocado.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Explain macular pigment and link older-adult study. No prevention or treatment claim.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-073 · Bananas
 
@@ -1133,6 +1421,10 @@ Original lines 419, 421, 423
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Ripeness and fermentation appear in the opening; B6 provision earns the highlight. Potassium comparison stays in Guidance.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-074 · Bananas
 
 Original lines 423
@@ -1146,6 +1438,10 @@ Original lines 423
 **Evidence** — [Candidate source](../../docs/foods/bananas.md) and [assessment notes](science-and-validation.md).
 
 **Disposition** — Implemented with evidence-based qualification.
+
+**Final closeout check** — Verified USDA equal edible weight comparison and kept it in Guidance only.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-075 · Bananas
 
@@ -1164,6 +1460,10 @@ Original lines 425-428
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Replace with short preparation guidance selecting texture and ripeness.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-076 · Nutritional distinctiveness XEC
 
 **Owner instruction** — Lead with nutritional distinctiveness. Explain what makes the food nutritionally or biologically interesting and how it differs from comparable foods where useful. Keep culinary guidance in Food Context. Distinguish composition from demonstrated dietary effects.
@@ -1174,6 +1474,9 @@ Original lines 425-428
 
 **Disposition** — Implemented in the source candidate. Independent and owner acceptance pending. The other acceptance findings remain open.
 
+**Final closeout check** — Final nutrition-first text carries the XEC forward, with the repeat-content rule added to both contract and checklist.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
 
 ## RR-077 · Bananas — Food Preservation
 
@@ -1183,6 +1486,10 @@ Original lines 425-428
 
 **Disposition** — Implemented.
 
+**Final closeout check** — Rendered 390 px browser view retains Food Context → Food Preservation and the freezing tip.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.
+
 ## RR-078 · Bananas — PPO evidence
 
 **Owner instruction** — Put the detailed PPO smoothie study in an Explore the Evidence disclosure.
@@ -1190,3 +1497,7 @@ Original lines 425-428
 **Resolution** — Added a named disclosure inside Explore the Evidence. The practical pairing advice remains in Synergies; measured effects and study limits sit in the disclosure.
 
 **Disposition** — Implemented.
+
+**Final closeout check** — Opened the nested PPO disclosure and confirmed primary text Cmax number vs capsule control. The wording about after-swallowing activity is tentative and specific to the tested compounds.
+
+**Closeout status** — Reconciled in scoped source; independent acceptance pending.

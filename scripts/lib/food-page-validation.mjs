@@ -381,9 +381,14 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
     if (usesSharedOrder) {
       const benefitsPos = content.search(/^<FoodBenefitSummarySlot\s*\//m)
       const evidencePos = content.search(/^<BiologicalContributions\b/m)
-      if (benefitsPos !== -1 && ((recipesIdx !== -1 && benefitsPos >= recipesIdx) ||
-          (positions.foodContext !== -1 && benefitsPos <= positions.foodContext))) {
-        issues.push("Section order: Health Benefits follows Food Context and precedes Recipes")
+      // This source slot is a fallback. The renderer uses the target after a populated recipe list.
+      if (benefitsPos !== -1 && ((positions.foodContext !== -1 && benefitsPos <= positions.foodContext) ||
+          (substancesIdx !== -1 && benefitsPos >= substancesIdx))) {
+        issues.push("Section order: the Health Benefits fallback belongs after Food Context and before Substances")
+      }
+      if (recipesIdx !== -1 && ((positions.foodContext !== -1 && recipesIdx <= positions.foodContext) ||
+          (substancesIdx !== -1 && recipesIdx >= substancesIdx))) {
+        issues.push("Section order: Recipes belongs after Food Context and before Substances")
       }
       if (evidencePos !== -1 && nutritionIdx !== -1 && evidencePos <= nutritionIdx) {
         issues.push("Section order: Explore the Evidence follows Nutritional Composition")
