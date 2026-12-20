@@ -1002,3 +1002,5 @@ Completed reconciliation of 19 unique dietary practices and 25 Table 6.1 placeme
 - Ten-food closeout source candidate: 78 feedback entries and 80 pattern decisions reconciled, five recipe defaults checked, and ranked-viewer, prose and recipe failures reproduced on base c55b3e6d. Await independent review and editorial sign-off.
 
 - Ten-food acceptance corrections: owner requested raw Almonds serving, USDA Anchovies citation, exact Asparagus inulin materials, and restoration of Amaranth complementarity. Provide full-width and mobile evidence to Mr Nosey. No release or next batch.
+
+- Owner requested final Asparagus reference [1] annotation correction and reader-friendly Almonds vitamin E wording. Verify both on localhost and return the local follow-up to Mr Nosey. No release or next batch.

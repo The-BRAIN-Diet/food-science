@@ -1508,3 +1508,8 @@ Original lines 425-428
 - Amaranth: keep the egg/yoghurt riboflavin pairing visible using the established overlap flag. The direct BRS4 iron contribution and the cross-food complementarity explain different things.
 - Anchovies: the 15 g drained-portion amounts route to new numbered citation [4], the actual FDC 174183 record. The vinegar-marinated preparation retains its separate qualification.
 - Asparagus: corrected the distinct edible and basal Primens materials in the technical note, reference annotation and bibliography abstract. The matched denominator remains dry matter.
+
+### Final focused sign-off corrections
+
+- Asparagus reference [1] now distinguishes 1.48 g edible spear, 1.52 g basal spear by-product and 14.92 g root per 100 g dry matter, with DP3 and DP4 quantified only in root.
+- Almonds leads with more than half the daily adult vitamin E reference intake in the 28 g raw serving, with 55–65% and 7.2 mg retained.

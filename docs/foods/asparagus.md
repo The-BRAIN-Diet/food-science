@@ -277,7 +277,7 @@ In the tested green Primens variety, the basal spear by-product and edible spear
 
 <span id="food-source-1" />
 
-[1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Edible-spear inulin was about 1.48–1.52 g/100 g dry weight versus 14.92 g/100 g dry weight in root; DP3/DP4 oligosaccharides were quantified in root only. Tables 1 and 3 distinguish total dietary fibre from insoluble non-starch polysaccharides.
+[1] Goñi et al. (2024). [Composition and Functional Properties of the Edible Spear and By-Products from Asparagus officinalis L. and Their Potential Prebiotic Effect](/docs/papers/BRAIN-Diet-References#goni_asparagus_spear_2024). Per 100 g dry matter, inulin was 1.48 g in the edible spear, 1.52 g in the basal spear by-product and 14.92 g in the root. DP3 and DP4 oligosaccharides were quantified only in the root. Tables 1 and 3 distinguish total dietary fibre from insoluble non-starch polysaccharides.
 
 <span id="food-source-2" />
 
