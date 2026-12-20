@@ -236,10 +236,28 @@ substance_relationships:
     source_reference: '#food-source-2'
 substance_review_candidates:
   - Oleuropein
+food_page_layout: integrated
 ---
-## Overview
 
-Early-harvest extra virgin olive oil is made from olives picked earlier in the season. It contains phenolics including oleocanthal, oleacein, hydroxytyrosol and tyrosol. Amounts vary with the olives, harvest, processing and storage. Oleuropein-related derivatives in oil should be distinguished from intact oleuropein.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
+
+Early-harvest extra virgin olive oil can contain phenolics such as oleocanthal and oleacein alongside oleic acid. In laboratory tests, oleocanthal inhibited enzymes that help make inflammatory signals. Oleacein has been studied for its effects on oxidative responses in activated mouse immune cells. These findings explain why researchers distinguish oils by phenolic profile. The amount in a particular oil varies with variety, processing and storage.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **What the lab studies tested.** Oleocanthal inhibited cyclooxygenase enzymes in laboratory assays. Oleacein was tested in activated mouse immune cells. Both findings concern isolated compounds [[3]](#food-source-3) [[4]](#food-source-4).
+
+</FoodKeyNutritionalHighlights>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -249,23 +267,43 @@ Early-harvest extra virgin olive oil is made from olives picked earlier in the s
 - Store away from heat and light.
 - Harvest timing alone does not guarantee a particular phenolic or CoQ10 concentration.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Olive Oil (Early Harvest)" />
+<FoodRecipes tag="Olive Oil (Early Harvest)" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Early-harvest extra virgin olive oil can add olive phenolics alongside polyphenols from fruit and vegetables. Actual amounts vary by oil."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-
 <span id="food-source-1" />
 
-[1] [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f)
+[1] Bendini et al. (2007). [Bendini et al. (2007), Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f). Review of phenolic compounds in virgin oils and the factors that alter their concentrations.
 
 <span id="food-source-2" />
 
-[2] [Pravst, Zmitek and Zmitek (2010), Coenzyme Q10 Contents in Foods and Fortification Strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb)
+[2] Pravst et al. (2010). [Pravst, Zmitek and Zmitek (2010), Coenzyme Q10 Contents in Foods and Fortification Strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb). Reviews CoQ10 observations in foods, including oil; it does not determine the amount in a particular early-harvest product.
+
+<span id="food-source-3" />
+
+[3] Beauchamp et al. (2005). [Phytochemistry: Ibuprofen-like activity in extra-virgin olive oil](/docs/papers/BRAIN-Diet-References#beauchamp_oleocanthal_cox_2005). Laboratory inhibition of cyclooxygenase by oleocanthal; no whole-oil consumption outcome.
+
+<span id="food-source-4" />
+
+[4] Muñoz-García et al. (2022). [Effects of Oleacein, a New Epinutraceutical Bioproduct from Extra Virgin Olive Oil, in LPS-Activated Murine Immune Cells](/docs/papers/BRAIN-Diet-References#oleacein_murine_immune_cells_2022). Tested isolated oleacein in activated murine immune cells, including markers of oxidative activity.

@@ -217,26 +217,46 @@ substance_relationships:
       https://www.jstage.jst.go.jp/article/suisan1932/51/9/51_9_1461/_article/-char/en
     source_reference: '#food-source-4'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Mackerel is an oily fish providing complete high-quality protein together with very high levels of long-chain omega-3 fatty acids **EPA** and **DHA**, as well as **vitamin B12**, **selenium**, and other trace minerals. These intrinsic compounds support neuronal membrane phospholipid composition, mitochondrial oxidative phosphorylation, and antioxidant enzyme systems [1]. Among commonly eaten fish, mackerel is one of the richer sources of EPA and DHA per 100 g, making small portions nutritionally dense for marine omega-3 intake [1].
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, mackerel functions as a **high-omega-3 oily fish** that can be rotated with salmon, sardines, and herring rather than used as the sole source. Its protein is highly digestible, and DIAAS data for similar oily fish indicate excellent indispensable amino acid coverage
+<FoodOverview>
 
-## Key Nutritional Highlights
+Atlantic mackerel supplies two marine omega-3 fats with different roles. DHA is a building block of nerve-cell membranes, where cells receive and send signals. EPA can be used to make lipid signals involved in regulating inflammation. The raw Atlantic mackerel record contains about 1.40 g DHA and 0.90 g EPA per 100 g.
 
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Product differences.** The panel describes Atlantic mackerel. Other species and cured or smoked products differ in composition, including salt.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** One USDA raw Atlantic mackerel fillet is 112 g edible weight. On that raw basis it provides about 1.57 g DHA and 1.01 g EPA. These figures do not represent a cooked or smoked serving [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Choose mackerel from well-managed fisheries that monitor stock status and contaminant levels; smaller pelagic species such as mackerel typically accumulate less mercury than large predatory fish.
+- Choose mackerel from well-managed fisheries that monitor stock status and contaminant levels; check current local species-specific advice because mercury levels differ among mackerel species.
 - Where possible, prefer products with transparent sustainability certification or independent fishery assessments to support long-term availability and ecosystem health.
 
 ### Preparation
@@ -244,34 +264,48 @@ Within the BRAIN Diet framework, mackerel functions as a **high-omega-3 oily fis
 - Prefer gentle or moist-heat cooking methods (baking, steaming, stewing) to help preserve EPA/DHA and reduce lipid oxidation compared with intense high-temperature pan-frying or grilling.
 - Use mackerel in modest portions within meals that also contain vegetables and whole grains, so the oily fish contributes marine omega-3s and B12 without dominating total energy or saturated fat intake.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+<FoodRecipes tag="Mackerel" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Mackerel" />
-
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Atlantic mackerel is an oily finfish source of DHA and EPA. It adds a different species and fat profile to a seafood rotation."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] These intrinsic compounds support neuronal membrane phospholipid composition, mitochondrial oxidative phosphorylation, and antioxidant enzyme systems. McNamara & Carlson 2006. [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+
+
+<span id="food-source-2" />
 
 [2] Its protein is highly digestible, and DIAAS data for similar oily fish indicate excellent indispensable amino acid coverage. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 
 <span id="food-source-3" />
 
-[3] [Pravst, Zmitek and Zmitek (2010), Coenzyme Q10 Contents in Foods and Fortification Strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb)
+[3] Pravst et al. (2010). [Pravst, Zmitek and Zmitek (2010), Coenzyme Q10 Contents in Foods and Fortification Strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb). Reviews CoQ10 occurrence and variability across foods.
 
 <span id="food-source-4" />
 
-[4] [Extractive Nitrogenous Constituents from the Dark Muscle of Fish (1985)](/docs/papers/BRAIN-Diet-References#food_composition_b7f31044141a)
+[4] Sakaguchi et al. (1985). [Extractive Nitrogenous Constituents from the Dark Muscle of Fish (1985)](/docs/papers/BRAIN-Diet-References#food_composition_b7f31044141a). Reports extractive nitrogenous constituents in the dark muscle of fish. The material and tissue matter when interpreting taurine.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/175119/nutrients)
+[5] USDA Agricultural Research Service (2018). [Fish, mackerel, Atlantic, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_175119). Matches the raw Atlantic mackerel composition panel; cooked and cured forms are separate.

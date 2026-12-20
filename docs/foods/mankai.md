@@ -2,7 +2,7 @@
 id: mankai
 title: Mankai (Duckweed)
 sidebar_label: Mankai
-description: Functional plant food with iron and B12 for vegan nutrient gaps
+description: Cultivated duckweed studied as a plant protein, with iron documented in the studied crop.
 tags:
   - Food
   - Mankai
@@ -90,47 +90,53 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9036174/
     source_reference: '#food-source-3'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Mankai (Wolffia globosa, duckweed) is a functional plant food providing bioavailable iron and true vitamin B12, helping close vegan nutrient gaps.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, precision sourcing of functional plant foods such as Mankai duckweed (iron, B12) helps narrow vegan nutrient gaps [1].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Mankai is a cultivated duckweed studied as a source of plant protein. A human feeding study measured amino-acid levels in the blood after a meal containing Mankai, showing how those levels changed after eating it. Iron has been documented in the studied crop. Dependable iron and vitamin B12 provision has yet to be established for duckweed products generally.
 
-- Precision sourcing of functional plant foods such as Mankai duckweed (iron, B12) helps narrow vegan nutrient gaps.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Sourcing
 
-- Part of functional food strategy
+- Check the identity and composition of the product. Whole duckweed and powders have separate preparation and composition records.
 
-### Preparation
+</section>
 
-- Can be consumed as powder, smoothie addition, or whole
-- Important for vegan/vegetarian B12 and iron intake
-- Supports nutrient density goals
-
-## Recipes
-
-<FoodRecipes tag="Mankai" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Mankai" withHeading />
 
 ## Substances
 
-<FoodSubstances details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Vitamin B₁₂ (also present in Wolffia globosa). Kaplan & Zelicha 2019. [Protein bioavailability of Wolffia globosa duckweed, a novel aquatic plant – A randomized controlled trial](/docs/papers/BRAIN-Diet-References#kaplan_protein_2019)
+<span id="food-source-1" />
+
+[1] Kaplan et al. (2019). [Protein bioavailability of Wolffia globosa duckweed, a novel aquatic plant – A randomized controlled trial](/docs/papers/BRAIN-Diet-References#kaplan_protein_2019). A human feeding study of the post-meal amino-acid response to cultivated Mankai. It does not establish a general duckweed B12 serving value.
 
 <span id="food-source-2" />
 
-[2] [The Metabolomic-Gut-Clinical Axis of Mankai Plant-Derived Dietary Polyphenols (2021)](/docs/papers/BRAIN-Diet-References#food_composition_c59c415b3a36)
+[2] Yaskolka Meir et al. (2021). [The Metabolomic-Gut-Clinical Axis of Mankai Plant-Derived Dietary Polyphenols (2021)](/docs/papers/BRAIN-Diet-References#food_composition_c59c415b3a36). Examines metabolites associated with polyphenols from cultivated Mankai under the tested conditions.
 
 <span id="food-source-3" />
 
-[3] [Freshwater Macrophytes: A Potential Source of Minerals and Fatty Acids (2022)](/docs/papers/BRAIN-Diet-References#food_composition_144b48850b91)
+[3] Freshwater macrophyte study (2022). [Freshwater Macrophytes: A Potential Source of Minerals and Fatty Acids (2022)](/docs/papers/BRAIN-Diet-References#food_composition_144b48850b91). Compares composition of freshwater aquatic plants. Findings depend on the sampled species and cultivation conditions.

@@ -277,50 +277,87 @@ composition_technical_provenance:
     Official 56.7 micrograms not assigned a general product quantity here;
     active-cobalamin evidence is retained separately for studied roasted
     products.
+food_page_layout: integrated
 ---
-## Overview
 
-Nori is a red seaweed used for sushi sheets and garnishes. The composition table below describes dried, toasted purple laver, rather than fresh seaweed. Its iodine content is concentrated, and the 100 g comparison basis is much larger than a usual portion.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, while nori may contain variable amounts of vitamin B12 depending on species and processing, it should not be relied upon as a sole B12 source. The seaweed polysaccharides and soluble fibre in nori contribute to gut barrier and microbiome modulation through cumulative, supportive effects.
+<FoodOverview>
 
-## Food Context
+Nori provides iodine, which the thyroid uses to make hormones that regulate energy use and support brain development. Dried seaweed concentrates iodine, and products vary, so the type and amount eaten matter. The toasted purple laver measured on this page is one example. Nori should not be relied on as the sole source of vitamin B12.
 
-### Synergies
+</FoodOverview>
 
-- Part of diverse plant food intake strategy
+<FoodPageLeadSections>
 
-### Preparation
+<FoodKeyNutritionalHighlights>
 
-- Commonly used in sushi rolls and as a garnish
-- Important for iodine intake, especially in plant-based diets
-- Folate and iron contributions are context-dependent and work best as part of a varied diet
-- Seaweed polysaccharides provide cumulative gut health benefits when consumed regularly
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Nori contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Nori" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the product label and actual sheet weight when assessing iodine. Iodine levels vary between seaweeds and products, and repeated high intakes can affect thyroid function [[3]](#food-source-3) [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+- Use dried toasted nori as a wrapper or garnish. Compare the actual product when substituting a different seaweed.
+
+</section>
+
+<FoodRecipes tag="Nori" withHeading />
+
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Toasted purple laver adds an edible seaweed form and iodine diversity alongside fish and shellfish. Its contribution is distinct from their EPA and DHA provision."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Seaweed foods may contribute variable vitamin B12 compounds; nori should not be relied on as a sole B12 source. Watanabe et al. 2002. [Characterization and Bioavailability of Vitamin B12-Compounds from Edible Algae.](/docs/papers/BRAIN-Diet-References#watanabe_characterization_2002)
 
-[2] [MEXT food 09004: dried, toasted purple laver](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09004_7&MODE=0&TYPE=print&WEIGHT=100). Preparation-specific composition source for the nutrition panel.
+
+<span id="food-source-2" />
+
+[2] MEXT (2023). [Standard Tables of Food Composition in Japan, food 09004: dried, toasted purple laver](/docs/papers/BRAIN-Diet-References#mext_toasted_nori_09004). Matches dried, toasted purple laver, with values per 100 g edible portion.
 
 <span id="food-source-3" />
 
-[3] [MEXT Standard Tables of Food Composition in Japan, 2023 supplement, food 09004](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09004_7&MODE=0&TYPE=print&WEIGHT=100)
+[3] MEXT (2023). [Standard Tables of Food Composition in Japan, food 09004: dried, toasted purple laver](/docs/papers/BRAIN-Diet-References#mext_toasted_nori_09004). Source of the preparation-specific Japanese composition panel and iodine observation.
 
 <span id="food-source-4" />
 
-[4] [Effect of roasted purple laver (nori) on vitamin B12 nutritional status of vegetarians (2024)](/docs/papers/BRAIN-Diet-References#food_composition_d353427cdc28)
+[4] Huang et al. (2024). [Effect of roasted purple laver (nori) on vitamin B12 nutritional status of vegetarians (2024)](/docs/papers/BRAIN-Diet-References#food_composition_d353427cdc28). Human roasted-purple-laver intervention. Its B12 findings concern the product, dose and population studied.
+
+<span id="food-source-5" />
+
+[5] German Federal Institute for Risk Assessment (2026). [Binding maximum iodine levels in edible seaweeds](/docs/papers/BRAIN-Diet-References#bfr_seaweed_iodine_2026). German authority review of iodine variability across edible seaweed products.

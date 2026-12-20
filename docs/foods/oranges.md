@@ -150,12 +150,33 @@ substance_relationships:
       Qualitative presence in the studied orange parts. No single per-100 g
       pectin amount is established. Peel and albedo are richer than juice.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Oranges provide high vitamin C content that enhances non-heme iron absorption when paired with iron-rich plant foods. The studied cultivars also contain pectin in peel, albedo, pulp and juice; the amount depends on the part and cultivar, and this page does not give one per-100 g pectin figure [3].
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, BiologicalContributions, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, pairing plant-based iron sources with citrus enhances iron absorption, and eating beans with vitamin C-rich foods (e.g., tomatoes, peppers, citrus) improves iron bioavailability.
+<FoodOverview>
+
+An illustrative 130 g portion of raw orange provides about 69 mg vitamin C and 39 µg folate. That is about 63–73% and 12%, respectively, of the EFSA adult population reference intakes. Vitamin C helps protect cells from oxidation and can improve absorption of iron from beans or lentils eaten in the same meal. Whole orange also provides fibre.
+
+</FoodOverview>
+
+export const benefitServing = {grams: 130, preparation: "raw oranges", portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg"},
+}}
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** The figures use an illustrative 130 g of edible raw orange. The serving comparison comes from the USDA whole-fruit record, with EFSA adult reference values used in Health Benefits [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -169,20 +190,58 @@ Within the BRAIN Diet framework, pairing plant-based iron sources with citrus en
 - Can be consumed as whole fruit or juice (whole fruit preferred for fiber)
 - Supports iron sufficiency in plant-based diets
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Oranges" />
+<FoodRecipes tag="Oranges" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2"]}
+  serving={benefitServing}
+  summaryBenefits={{
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew antioxidant defences that protect cells.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate carries small carbon units that cells use to build DNA and support normal cell renewal."
+}}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Whole oranges add citrus fibre alongside the different fibres in vegetables and grains."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Oranges provide citrus flavanones alongside the different polyphenols in berries and other fruits."
+  }
+]}
+/>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Flavanone-rich orange juice interventions are associated with cognitive performance endpoints. Kean et al. 2015. [The effects of flavanone-rich citrus juice on cognitive function and cerebral blood flow: an acute and chronic randomized controlled trial in healthy older adults](/docs/papers/BRAIN-Diet-References#kean_flavanone-rich_orange_juice_cognition_2015)
+
+
+<span id="food-source-2" />
 
 [2] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human mixed-meal iron-absorption series: phytate inhibits non-haem iron absorption; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a trial of this food.
 
+
+<span id="food-source-3" />
+
 [3] Ywassaki & Canniatti-Brazaca (2011). [Ascorbic acid and pectin in different sizes and parts of citric fruits](/docs/papers/BRAIN-Diet-References#ywassaki_citrus_pectin_2011). Total and soluble pectin were measured in peel, albedo, pulp and juice of ripe pêra, Valência, Lima, Natal and Bahia oranges. Amounts varied by part, cultivar and size and are not one per-100 g pectin figure for this page.
+
+<span id="food-source-4" />
+
+[4] USDA Agricultural Research Service (2018). [Oranges, raw, all commercial varieties](/docs/papers/BRAIN-Diet-References#usda_sr_food_169097). Source for the illustrative edible 130 g comparison, including vitamin C and folate.

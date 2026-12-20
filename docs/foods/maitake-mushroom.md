@@ -2,9 +2,7 @@
 id: maitake-mushroom
 title: Maitake Mushroom
 sidebar_label: Maitake Mushroom
-description: >-
-  Medicinal mushroom rich in beta-glucans, particularly D-fraction, supporting
-  immune function
+description: "Maitake mushroom containing beta-glucans and niacin."
 tags:
   - Food
   - Maitake Mushroom
@@ -95,46 +93,61 @@ substance_relationships:
       https://prod-media.megazyme.com/media/pdf/25/07/d6/screening-of-beta-glucan-contents-in-commercially-cultivated-and-wild-sari-et-al-2017.pdf
     source_reference: '#food-source-3'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Maitake mushroom (Grifola frondosa), also known as "hen of the woods," is a medicinal mushroom valued for its immune-supporting properties. It is particularly rich in beta-glucans, with the D-fraction being a well-studied extract that has shown immune-modulating effects in research. Maitake contains polysaccharides that may support immune cell function and help modulate inflammatory responses.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, the mushroom is also valued for its culinary properties, with a rich, earthy flavor and meaty texture. Maitake may support blood sugar regulation and metabolic health through its bioactive compounds.
+<FoodOverview>
+
+Maitake stands out for its vitamin D content. The USDA reference for raw maitake lists 28.1 µg per 100 g. Vitamin D helps the body absorb calcium for bone maintenance. Maitake also contains niacin, which cells use to make a coenzyme involved in obtaining energy from food. Vitamin D content can vary with light exposure and growing conditions.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
+### Food Preservation
 
-- Store fresh mushrooms in the refrigerator
+- Refrigerate fresh maitake.
 
 ### Preparation
 
-- Can be consumed fresh or dried; fresh maitake has a superior texture and flavor
-- Cooking enhances flavor and may improve bioavailability of some compounds
-- Can be sautéed, roasted, or added to soups and stews
-- Extracts may provide more concentrated beta-glucans, particularly the D-fraction
+- Sauté or roast, or add to soups and stews. The dried food and concentrated extracts have different composition bases.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Maitake Mushroom" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Maitake Mushroom" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Maitake supplies beta-glucans and fungal polysaccharides with immune-modulating research interest. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+<span id="food-source-1" />
 
-[2] Beta-glucans from fungi and yeast modulate innate immune signalling pathways. Lacasa et al. 2023. [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023)
+[1] Review of mushroom vitamin D provision and variability. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+
+
+<span id="food-source-2" />
+
+[2] Tested a yeast beta-glucan and multivitamin supplement in a specified clinical population. Lacasa et al. 2023. [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023)
 
 <span id="food-source-3" />
 
-[3] [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6)
+[3] Sari et al. (2017). [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6). Compares beta-glucan measurements in edible mushrooms. Species and analytical method affect the result.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169403/nutrients)
+[4] USDA Agricultural Research Service (2018). [Mushrooms, maitake, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_169403). Raw composition reference for the vitamin D and niacin figures.

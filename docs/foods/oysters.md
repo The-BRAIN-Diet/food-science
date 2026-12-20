@@ -248,19 +248,42 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926063/
     source_reference: '#food-source-4'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Oysters are bivalve shellfish that provide high levels of **zinc**, **vitamin B12**, **iron**, and **selenium**, as well as modest amounts of omega-3 fatty acids. Among commonly eaten foods, oysters are notable for their zinc density, supporting enzymes involved in neurotransmitter synthesis, antioxidant defence, and immune function [1]. Their B12 and iron content contribute to red blood cell formation and one-carbon metabolism, which are important for neurological and cardiovascular health.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, oysters are a strategic micronutrient-dense option where zinc and B12 adequacy are priorities, including some dietary patterns that otherwise use little or no animal foods. Zinc concentrations vary materially by species and environment, but oysters remain among the most zinc-dense commonly eaten foods even with that variability
+<FoodOverview>
 
-## Key Nutritional Highlights
+Zinc is a distinctive feature of oysters. It supports immune defences and helps proteins and enzymes involved in normal cell signalling work. Oysters also provide vitamin B12, which helps maintain the insulation around nerve fibres. Zinc and B12 vary by species and preparation, so the figures for one type cannot be assumed for another.
 
-- Highest selenium among BRAIN Diet fish and seafood pages (per 100 g). [1]
-- One of the most zinc-dense commonly consumed foods, with very high vitamin B12 density; zinc levels vary by species and origin. [2]
-- EPA and DHA are present, but amounts vary substantially by species and preparation.
-- As shellfish, oysters require strict sourcing and handling controls for microbiological safety, especially when consumed raw.
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Species and preparation.** The raw Eastern and cooked Pacific oyster records have separate mineral and fatty-acid values [[3]](#food-source-3) [[5]](#food-source-5).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+This food provides a complete essential amino acid profile typical of animal proteins.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** The USDA raw Eastern oyster record gives six medium oysters as 84 g edible flesh. That weight applies to the raw Eastern product, separate from cooked Pacific oysters [[3]](#food-source-3) [[5]](#food-source-5).
+
+- **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -271,37 +294,54 @@ Within the BRAIN Diet framework, oysters are a strategic micronutrient-dense opt
 
 ### Preparation
 
-- Oysters can be eaten cooked or, where safe and culturally appropriate, raw; steaming or baking reduces microbiological risk while retaining much of their micronutrient density.
 - Pair oysters with vegetable-rich accompaniments such as lemon, herbs, and leafy greens to integrate their concentrated mineral content into balanced meals.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodRecipes tag="Oysters" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Oysters" />
-
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Among commonly eaten foods, oysters are notable for their zinc density, supporting enzymes involved in neurotransmitter synthesis, antioxidant defence, and immune function. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
+
+[1] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Reviews how to evaluate dietary protein quality. Zinc and B12 in the raw Eastern oyster panel come from USDA [[5]](#food-source-5).
+
+
+<span id="food-source-2" />
 
 [2] Zinc concentrations vary materially by species and environment, but oysters remain among the most zinc-dense commonly eaten foods even with that variability. Yang & Li 2024. [Understanding the variable metal concentrations in estuarine oysters Crassostrea hongkongensis: A biokinetic analysis](/docs/papers/BRAIN-Diet-References#yang_metal_oysters_2024)
 
 <span id="food-source-3" />
 
-[3] [Composition evidence for EPA](https://tools.myfooddata.com/nutrition-facts/174250/wt2)
+[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The inherited secondary display points to cooked Pacific oysters. Its EPA record is separate from the raw Eastern oyster panel. [Original secondary display](https://tools.myfooddata.com/nutrition-facts/174250/wt2).
 
 <span id="food-source-4" />
 
-[4] [Exploitable Lipids in Crassostrea gigas on the French Atlantic Coast (2016)](/docs/papers/BRAIN-Diet-References#food_composition_491acbc23c17)
+[4] Dagorn et al. (2016). [Exploitable Lipids in Crassostrea gigas on the French Atlantic Coast (2016)](/docs/papers/BRAIN-Diet-References#food_composition_491acbc23c17). Characterises lipids in Pacific oysters from the French Atlantic coast, a different species from the main panel.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/171978/nutrients)
+[5] USDA Agricultural Research Service (2018). [Mollusks, oyster, eastern, wild, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_171978). Matches the raw wild Eastern oyster headline composition panel.
+
+<span id="food-source-6" />
+
+[6] US Centers for Disease Control and Prevention (2026). [Preventing Vibrio Infection](/docs/papers/BRAIN-Diet-References#cdc_vibrio_prevention). US guidance on raw oyster infection risk and thorough cooking.

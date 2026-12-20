@@ -594,6 +594,8 @@ Run `node scripts/validate-food-pages.mjs --health-benefits` for the scoped sour
 
 ### Food-page build checklist
 
+Apply the mandatory [Food-page editorial standard](food-page-editorial-standard.md) to all new or revised food-page prose. Future migration instructions must cite both canonical standards, and the review record must include their exact revisions.
+
 | Check | What to verify |
 | --- | --- |
 | Identity and front matter | Confirm canonical ID, route, tags, description, image and applicable food-type schema. Check for aliases before migrating. |

@@ -216,26 +216,22 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Ripeness changes what a banana provides. Greener fruit retains more resistant starch, while riper fruit is sweeter and softer. Bananas also provide vitamin B6 and potassium. Their enzymes can affect how much of certain polyphenols the body absorbs when bananas are blended with other ingredients [[1]](#food-source-1) [[2]](#food-source-2).
+A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (22–23%, or 0.37 mg). Active vitamin B6 helps convert L-DOPA into dopamine and 5-HTP into serotonin, two brain messengers.
+
+Greener bananas contain more resistant starch. It escapes digestion in the small intestine, reaching the large intestine where bacteria can ferment it into short-chain fatty acids. These help maintain the gut barrier and regulate immune responses. Butyrate fuels colon cells, and short-chain fatty acids participate in gut–brain signalling. As bananas ripen, starch becomes sugar.
 
 </FoodOverview>
 
-export const benefitServing = {grams: 100, preparation: 'raw peeled banana', observations: {
+export const benefitServing = {grams: 100, preparation: 'raw peeled banana', portionSource: {kind: 'illustrative'}, observations: {
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
   'Potassium': {value: frontMatter.nutrition_per_100g.potassium_mg, unit: 'mg'},
 }}
 
 <FoodPageLeadSections>
 
-<FoodKeyNutritionalHighlights>
-
-- Ripeness affects the balance of resistant starch and sugars. Green and ripe bananas have different nutritional uses [[2]](#food-source-2).
-
-</FoodKeyNutritionalHighlights>
-
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** The summary uses 100 g of peeled raw banana, about a small banana. Ripeness can guide which banana to use.
+- **Portions & frequency.** A small banana, around 100 g peeled, makes a quick snack or adds sweetness to porridge. This portion supplies about 10% of the EFSA adult adequate intake for potassium (358 mg) [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -245,22 +241,19 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 ## Food Context
 
-### Sourcing
-
-| Stage | Characteristic composition | Practical interpretation |
-|-------|----------------------------|--------------------------|
-| **Ripe** | Less resistant starch and more free sugars | Softer and sweeter; suitable for eating directly or adding sweetness to meals |
-| **Green / unripe** | More resistant starch and less free sugar | Firmer and less sweet; provides more fermentable resistant starch |
-
 ### Synergies
 
-- Use ripe fruit when sweetness and softness are wanted; use greener fruit when more resistant starch is wanted.
 - For flavan-3-ol-rich drinks, prefer a lower-PPO base than banana [[1]](#food-source-1).
 
 ### Preparation
 
 - **Ripe:** eat when yellow with brown speckling, or mash into meals for sweetness.
 - **Green / unripe:** use while still firm and green when more resistant starch is wanted.
+
+
+### Food Preservation
+
+- Peel and freeze ripe bananas for baking.
 
 </section>
 
@@ -296,16 +289,20 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 }}
 >
 
-### Polyphenol oxidase (PPO) and smoothie pairing
+<details id="banana-ppo-smoothie">
+<summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
 
 
 Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled crossover study, a flavan-3-ol-containing **banana-based smoothie** produced peak plasma flavan-3-ol metabolite concentrations about **84% lower** than capsule control, whereas a **low-PPO mixed-berry smoothie** did not [[1]](#food-source-1). Co-ingesting flavan-3-ols with a high-PPO banana drink **without prior blender contact** still reduced plasma levels, suggesting post-ingestion PPO activity (for example in the stomach) can degrade polyphenols after swallowing [[1]](#food-source-1).
 
 **Practical implication:** when a smoothie is intended to deliver flavan-3-ols, use a low-PPO base rather than banana. The study did not establish the same effect for every polyphenol class or every way of eating banana [[1]](#food-source-1).
 
+</details>
+
 </BiologicalContributions>
 
 ## References
+
 <span id="food-source-1" />
 
 [1] Ottaviani et al. (2023). [Impact of polyphenol oxidase on the bioavailability of flavan-3-ols in fruit smoothies: a controlled, single blinded, cross-over study](/docs/papers/BRAIN-Diet-References#ottaviani_polyphenol_oxidase_flavan_2023). In a controlled crossover study, a banana-based high-PPO smoothie substantially reduced flavan-3-ol bioavailability relative to capsule control; the result is specific to the tested smoothie and flavan-3-ols.
@@ -313,3 +310,7 @@ Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled cro
 <span id="food-source-2" />
 
 [2] Gao et al. (2016). [Analysis of resistant starch degradation in postharvest ripening of two banana cultivars: Focus on starch structure and amylases](/docs/papers/BRAIN-Diet-References#gao_banana_resistant_starch_2016). Resistant starch fell from 18.1 to 2.7 g per 100 g fresh weight in Cavendish and from 25.3 to 5.3 g per 100 g in plantain over five days.
+
+<span id="food-source-3" />
+
+[3] USDA Agricultural Research Service (2018). [Bananas, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_173944). Raw edible banana composition, including vitamin B6 and potassium.

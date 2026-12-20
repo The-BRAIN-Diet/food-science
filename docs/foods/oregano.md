@@ -103,41 +103,62 @@ substance_relationships:
     source_url: "https://www.ars.usda.gov/ARSUserFiles/80400525/data/choline/choln02.pdf#page=13"
     requires_supplementary_key: "pc_choline_moiety_usda_02027"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
+food_page_layout: integrated
 ---
-## Overview
 
-Oregano provides polyphenol antimicrobial compounds that can help suppress SIBO and pathobionts without harming beneficial commensals.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, overgrowth suppression (SIBO, Candida, Pathobionts) strategies include polyphenol antimicrobials (berberine, oregano, green tea); short-term low-FODMAP when needed; prokinetic foods (ginger).
+<FoodOverview>
+
+Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmarinic acid and luteolin. Researchers tested the extracts for their ability to neutralise free radicals in the lab. In everyday meals, a pinch of oregano adds flavour and another botanical source of polyphenols.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of SIBO management strategy
-
 ### Preparation
 
-- Can be used in culinary amounts or as extract
-- Supports gut health
-- Antimicrobial properties
+- Use oregano as a seasoning in sauces, beans or roasted vegetables.
 
-### Essential Amino Acid Profile
+</section>
 
-Oregano contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Oregano" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Oregano" />
-
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Culinary oregano adds an herb to a varied plant diet, typically in small seasoning quantities."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Culinary herb polyphenols including oregano contribute antioxidant and antimicrobial bioactivity. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+<span id="food-source-1" />
 
-[2] Herbs and spices are concentrated sources of polyphenol bioactives in Mediterranean-style diets. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)
+[1] Boots et al. (2008). [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008). Reviews quercetin research, without establishing an effect of eating culinary oregano.
+
+
+<span id="food-source-2" />
+
+[2] Bruni et al. (2021). [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021). Reviews herbal preparations and GABAergic or sleep research, without establishing an oregano seasoning dose.
+
+<span id="food-source-3" />
+
+[3] Mateus et al. (2024). [Beyond Thymol and Carvacrol: Phenolic Profiles and Antioxidant Capacity of Portuguese Oregano and Thyme](/docs/papers/BRAIN-Diet-References#mateus_oregano_thyme_2024). Identifies rosmarinic acid and luteolin in dried common oregano extracts. The generic USDA oregano record does not specify a species.

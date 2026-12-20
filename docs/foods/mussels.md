@@ -272,20 +272,40 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+food_page_layout: integrated
 ---
-## Overview
 
-Mussels are bivalve shellfish that provide substantial amounts of **vitamin B12**, **iron**, **zinc**, **selenium**, and long-chain omega-3 fatty acids. Compared with many terrestrial foods, mussels are particularly dense in B12 and bioavailable iron and zinc, nutrients that support red blood cell formation, myelination, and enzymatic antioxidant systems [1]. They also contribute marine omega-3 fatty acids in a different culinary format to finfish, adding trace minerals and beneficial lipids in relatively small portions.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, mussels serve as a rotational shellfish option that complements other dietary sources of B12 and iron. They are especially useful in dietary patterns where red meat intake is moderated but adequate intake of these micronutrients is still required [1]. As with all shellfish, sourcing and preparation are important—safe harvesting areas, proper storage, and thorough cooking reduce microbiological risk while preserving the nutrient density of the food
+<FoodOverview>
 
-## Key Nutritional Highlights
+Mussels add vitamin B12 and iron to a meal alongside marine fats. B12 helps maintain myelin, which insulates nerve fibres, while iron helps red blood cells carry oxygen. Their combination of B12 and iron gives mussels a different nutritional role from oily fish, which are often chosen chiefly for their omega-3 fats.
 
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Composition and preparation.** The headline panel uses raw blue mussel flesh. USDA also lists cooked blue mussels as a separate material [[3]](#food-source-3) [[5]](#food-source-5).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Cooking.** The US CDC advises boiling live shellfish until they open, then boiling for another 3–5 minutes. Discard any that stay shut. Opening alone is not the endpoint [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -296,31 +316,49 @@ Within the BRAIN Diet framework, mussels serve as a rotational shellfish option 
 
 ### Preparation
 
-- Cook mussels thoroughly—for example by steaming until all shells have opened and discarding any that remain closed—to reduce microbiological risk while retaining their nutrient density.
 - Serve mussels with vegetable-rich bases such as tomato, garlic, herbs, or leafy greens, and consider pairing with whole grains to build balanced meals that combine shellfish micronutrients with fibre and phytochemicals.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+<FoodRecipes tag="Mussels" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Mussels" />
-
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Blue mussels add bivalve diversity and provide B12 and iron alongside marine fats."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] They are especially useful in dietary patterns where red meat intake is moderated but adequate intake of these micronutrients is still required. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
+
+[1] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Reviews how to evaluate dietary protein quality. Vitamin B12 and iron in the raw blue mussel panel come from USDA [[3]](#food-source-3).
 
 <span id="food-source-2" />
 
-[2] [Current Progress in Lipidomics of Marine Invertebrates (2021)](/docs/papers/BRAIN-Diet-References#food_composition_12a56bba9e00)
+[2] Imbs et al. (2021). [Current Progress in Lipidomics of Marine Invertebrates (2021)](/docs/papers/BRAIN-Diet-References#food_composition_12a56bba9e00). Reviews lipid composition and analytical methods across marine invertebrates; species and material differ.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174216/nutrients)
+[3] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_174216). Raw blue mussel edible flesh; do not use to calculate a cooked serving.
+
+<span id="food-source-4" />
+
+[4] US Centers for Disease Control and Prevention (2026). [Preventing Vibrio Infection](/docs/papers/BRAIN-Diet-References#cdc_vibrio_prevention). US guidance on cooking shellfish and reducing Vibrio exposure.
+
+<span id="food-source-5" />
+
+[5] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174217). Separate cooked blue mussel material; raw composition must not be scaled to cooked grams.

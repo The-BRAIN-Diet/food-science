@@ -244,12 +244,21 @@ substance_relationships:
     requires_supplementary_key: "pc_choline_moiety_usda_11282"
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-White onion contains fructooligosaccharides and raffinose-family oligosaccharides. The published 2.24 ± 0.092 g per 100 g fresh weight is not assigned to either class, and it is not a combined fructo-oligosaccharide and galacto-oligosaccharide amount [3]. Onions also provide quercetin (polyphenol) and sulfur compounds that support gut microbiome, antioxidant defenses, and glutathione synthesis.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-The white-onion record names fructooligosaccharides and raffinose-family oligosaccharides. It is not an inulin amount, not conventional beta-galacto-oligosaccharides, and not a butyrate yield [3]. Quercetin is abundant in capers, apples, onions, berries, kale and soybeans.
+<FoodOverview>
+
+White onions contain fermentable carbohydrates that gut bacteria can use. Fermentation can produce short-chain fatty acids, which help support the gut lining and regulate immune responses. Onions also contribute quercetin compounds, a different group of plant substances studied for their activity in redox and cell signalling. The fibre study identifies which carbohydrates occur, without predicting the metabolites produced by a serving.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -263,20 +272,45 @@ The white-onion record names fructooligosaccharides and raffinose-family oligosa
 - Can be consumed raw or cooked; cooking may enhance some compounds
 - Sulphur-containing vegetables that provide glutathione precursors (e.g., broccoli, Brussels sprouts, garlic, onions) support antioxidant defenses
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Onions" />
+<FoodRecipes tag="Onions" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Onions add allium fructans alongside other fermentable fibres from grains and pulses."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Onion quercetin compounds complement the different polyphenols found in berries and greens."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Onions supply organosulfur compounds and quercetin glycosides with antioxidant relevance. Nicastro et al. 2015. [Garlic and onions: their cancer prevention properties](/docs/papers/BRAIN-Diet-References#nicastro_garlic_onions_2015)
 
+
+<span id="food-source-2" />
+
 [2] Quercetin from alliums is studied for anti-inflammatory and cardiovascular mechanisms. Davis et al. 2009. [Quercetin increases brain and muscle mitochondrial biogenesis and exercise tolerance](/docs/papers/BRAIN-Diet-References#davis_quercetin_2009)
+
+
+<span id="food-source-3" />
 
 [3] Jovanovic-Malinovska et al. (2014). [Oligosaccharide profile in fruits and vegetables as sources of prebiotics and functional foods](/docs/papers/BRAIN-Diet-References#jovanovic_malinovska_food_oligosaccharides_2014). White onion is named for fructooligosaccharides and raffinose-family oligosaccharides. The 2.24 ± 0.092 g per 100 g fresh weight figure is not separated by class.

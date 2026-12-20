@@ -4,7 +4,7 @@ fcir_cases:
   - FCIR-018
 title: Natto
 sidebar_label: Natto
-description: Fermented soybeans with unique Bacillus subtilis and vitamin K2
+description: Whole soybeans fermented with Bacillus subtilis, providing protein and menaquinones.
 tags:
   - Food
   - Natto
@@ -161,54 +161,96 @@ substance_relationships:
 substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Natto is fermented soybeans providing unique Bacillus subtilis probiotics, vitamin K2, and enhanced nutrient bioavailability.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, natto is fermented soybeans with unique Bacillus subtilis and is part of the fermented foods strategy.
+<FoodOverview>
 
-## Food Context
+Natto is made by fermenting whole soybeans with Bacillus subtilis. It is notable for menaquinone-7, a form of vitamin K. Vitamin K helps activate proteins involved in normal blood clotting and in binding calcium in bone. Natto also retains the soybean protein, so its contribution differs from a fermented soybean paste used mainly as a seasoning.
 
-### Synergies
+</FoodOverview>
 
-- Part of fermented foods rotation
+<FoodPageLeadSections>
 
-### Sourcing
+<FoodKeyNutritionalHighlights>
 
-- Choose quality sources
-
-### Preparation
-
-- Acquired taste; can be an acquired preference
-- Unique probiotic profile
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Natto provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Natto" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+<NutritionalGuidanceAndSafety>
+
+- **Warfarin.** Natto contains substantial vitamin K. If you take warfarin, check with your anticoagulation team before substantially changing how often or how much natto you eat [[6]](#food-source-6).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+- Serve the fermented beans with rice and vegetables. Live culture claims depend on the product and preparation [[7]](#food-source-7).
+
+</section>
+
+<FoodRecipes tag="Natto" withHeading />
+
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Natto adds whole soybeans fermented with bacteria to a varied diet. This contribution depends on the fermented preparation."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Natto fermentation by Bacillus subtilis produces unique peptides and microbial metabolites. Bravo et al. 2011. [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011)
+<span id="food-source-1" />
+
+[1] Bravo et al. (2011). [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011). A study of a specific Lactobacillus strain in mice. It did not study natto.
+
+
+<span id="food-source-2" />
 
 [2] Fermented soybeans retain isoflavones studied for metabolic and inflammatory pathways. Fuloria et al. 2022. [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022)
+
+
+<span id="food-source-3" />
 
 [3] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
 
 <span id="food-source-4" />
 
-[4] [Schurgers and Vermeer (2000), Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#food_composition_a955736e9d48)
+[4] Schurgers and Vermeer (2000). [Schurgers and Vermeer (2000), Determination of phylloquinone and menaquinones in food](/docs/papers/BRAIN-Diet-References#food_composition_a955736e9d48). Reports phylloquinone and menaquinone measurements in foods, including natto.
 
 <span id="food-source-5" />
 
-[5] [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
+[5] Muñoz-Esparza et al. (2021). [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0). Composition evidence for spermidine occurrence. The amount depends on the fermented food tested.
+
+<span id="food-source-6" />
+
+[6] Cambridge University Hospitals (2025). [Dietary advice for patients taking warfarin](/docs/papers/BRAIN-Diet-References#cuh_warfarin_diet). UK guidance on keeping vitamin K intake consistent when taking warfarin.
+
+<span id="food-source-7" />
+
+[7] Marco et al. (2021). [ISAPP consensus statement on fermented foods](/docs/papers/BRAIN-Diet-References#marco_fermented_foods_2021). Distinguishes fermented food from a strain-specific demonstrated probiotic effect.

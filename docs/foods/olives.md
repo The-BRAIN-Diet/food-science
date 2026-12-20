@@ -78,37 +78,58 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+food_page_layout: integrated
 ---
-## Overview
 
-Olives provide monounsaturated fats (MUFA) and polyphenols, supporting cardiovascular and brain health.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, sources of MUFA include extra-virgin olive oil, avocado, olives, and nuts.
+<FoodOverview>
+
+Whole olives supply oleic acid together with fibre retained in the fruit. The fibre is part of the whole-food matrix, while extracted olive oil supplies mainly fat. Curing can change the phenolic profile, and brined olives can add substantial salt. This makes the preparation and portion useful guides when comparing products.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Sourcing
 
-- Choose varieties with higher polyphenol content
+- Compare the salt on labels for ready-to-eat olives. Whole olives, brined products and extracted oil have separate composition records.
 
-### Preparation
+</section>
 
-- Can be consumed as whole fruit or in oil form
-- Part of Mediterranean diet pattern
-- Supports MUFA intake goals
+<FoodRecipes tag="Olives" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Olives" />
-
-<NutritionTable details={frontMatter} />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Whole olives add an olive-fruit matrix alongside vegetables and pulses. Brined olives can add substantial salt."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Olives and olive oil provide monounsaturated fats and polyphenols within Mediterranean dietary patterns. Schwingshackl et al. 2017. [Olive oil in the prevention and management of type 2 diabetes mellitus: a systematic review and meta-analysis of cohort studies and intervention trials](/docs/papers/BRAIN-Diet-References#schwingshackl_olive_2017)
+<span id="food-source-1" />
 
-[2] Olive oil phenolics influence intestinal inflammation and antioxidant status. Camuesco et al. 2006. [Intestinal anti-inflammatory activity of combined quercitrin and dietary olive oil supplemented with fish oil, rich in EPA and DHA (n-3) polyunsaturated fatty acids, in rats with DSS-induced colitis](/docs/papers/BRAIN-Diet-References#camuesco_intestinal_2006)
+[1] Schwingshackl et al. (2017). [Olive oil in the prevention and management of type 2 diabetes mellitus: a systematic review and meta-analysis of cohort studies and intervention trials](/docs/papers/BRAIN-Diet-References#schwingshackl_olive_2017). Reviews olive oil exposure and type 2 diabetes outcomes; it does not establish effects of eating table olives.
+
+
+<span id="food-source-2" />
+
+[2] Camuesco et al. (2006). [Intestinal anti-inflammatory activity of combined quercitrin and dietary olive oil supplemented with fish oil, rich in EPA and DHA (n-3) polyunsaturated fatty acids, in rats with DSS-induced colitis](/docs/papers/BRAIN-Diet-References#camuesco_intestinal_2006). Tests a combined dietary intervention in a rat colitis model; it does not isolate a whole table olive effect.

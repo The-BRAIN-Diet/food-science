@@ -58,34 +58,63 @@ composition_withdrawn:
     Cannellini is not Mucuna pruriens. Review ranges are not a coherent
     preparation-specific replacement panel.
   queue: system/specialist-composition-review-queue.md
+food_page_layout: integrated
 ---
 
-## Overview
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Mucuna beans are velvet bean seeds, *Mucuna pruriens*. Seed studies confirm L-DOPA (levodopa), a pharmacologically active precursor of dopamine [2]. Its presence does not establish a suitable dietary dose.
+<FoodOverview>
+
+Mucuna, or velvet bean, is unusual among legumes because its seeds contain levodopa (L-DOPA), the precursor the body converts to dopamine. Levodopa is pharmacologically active. Seed measurements cannot establish how much remains after home preparation or what amount of cooked beans would be suitable.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Preparation and safety.** Seed assays and descriptions of soaking or boiling do not establish a safe residual levodopa level in cooked beans. A Dutch safety review identified concerns for Mucuna supplements, which have a different exposure from cooked food [[2]](#food-source-2) [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-Soaking, boiling and other processing methods are discussed in the composition review [1]. These descriptions do not establish safe residual L-DOPA levels for a particular cooked preparation. Raw seeds, cooked beans, extracts and supplements have different compositions; seed assay results cannot be transferred between them.
+- Raw seeds, cooked beans, extracts and supplements are distinct preparations. The published processing descriptions do not establish a safe residual levodopa concentration for a home-prepared serving [[1]](#food-source-1).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Mucuna Beans" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Mucuna Beans" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Sowdhanya et al. (2024). [Nutritional significance of velvet bean and opportunities for its processing into value-added products](/docs/papers/BRAIN-Diet-References#sowdhanya_velvet_bean_2024). A review of composition and processing; it does not supply a single composition panel for cooked beans.
+
+
+<span id="food-source-2" />
 
 [2] Boonchoong et al. (2018). [Quantitative Analysis of L-DOPA in Mucuna pruriens Seeds by High Performance Liquid Chromatography](/docs/papers/BRAIN-Diet-References#boonchoong_ldopa_seeds_2018). Seed-specific evidence; not a cooked-food concentration.
 
 <span id="food-source-3" />
 
-[3] [Boonchoong et al. (2018)](/docs/papers/BRAIN-Diet-References#boonchoong_ldopa_seeds_2018)
+[3] Boonchoong et al. (2018). [Boonchoong et al. (2018)](/docs/papers/BRAIN-Diet-References#boonchoong_ldopa_seeds_2018). Chromatographic measurements of levodopa in seeds. The results do not establish residual levels after cooking.
+
+<span id="food-source-4" />
+
+[4] RIVM (2024). [Be cautious when using nutritional supplements containing Mucuna pruriens](/docs/papers/BRAIN-Diet-References#rivm_mucuna_supplements_2024). Dutch assessment of Mucuna supplements. It does not establish a safe cooked-food exposure.

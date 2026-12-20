@@ -396,41 +396,83 @@ substance_relationships:
 substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Mature soybeans provide plant protein, choline and isoflavones. The main table describes whole beans boiled without salt. The two additional panels describe raw mature beans and defatted soy flour. Each reports composition per 100 g of that preparation.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
 
-[Edamame](/docs/foods/edamame/) is harvested immature. [Tofu](/docs/foods/tofu/) and [tempeh](/docs/foods/tempeh/) have their own composition records.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Half a cup of boiled mature soybeans (86 g) provides about 41 mg choline and 46 µg folate, around 10% and 14% of their respective EFSA adult reference values. The body uses choline to make phosphatidylcholine, an important component of cell membranes. Folate helps transfer small carbon units needed for DNA synthesis and methylation. Soybeans also provide plant protein and isoflavones.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - **Genistein** and related soy isoflavones are studied for neuroinflammatory and metabolic pathways [1].
 - High **plant-protein** density with favourable digestibility for a legume; pair with grains for methionine balance [2].
 - Provides **choline**, tryptophan, tyrosine, and B vitamins relevant to neurotransmitter synthesis.
 
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Mature soybeans provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An 86 g half-cup is derived from the 172 g cup for boiled mature soybeans without salt. Use the boiled panel for this portion [[8]](#food-source-8).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
 ## Food Context
 
 ### Synergies
 
-- Pair with grains for complete amino acid profile; grain-legume complementarity improves essential amino-acid coverage
-- Part of diverse plant protein strategy
+- Serve cooked soybeans alongside grains or vegetables. Their relatively lysine-rich protein complements grain proteins across the day [[2]](#food-source-2).
 
 ### Preparation
 
-- Fermented forms (tempeh, miso, natto) may have additional benefits including probiotics and improved digestibility
-- Supports choline and neurotransmitter synthesis
-- Vegans should ensure adequate choline intake (e.g., soy or sunflower lecithin, soy foods, quinoa, broccoli) to support phosphatidylcholine synthesis
+- Use the boiled panel for cooked whole beans. [Edamame](/docs/foods/edamame/), [tofu](/docs/foods/tofu/) and [tempeh](/docs/foods/tempeh/) have separate food records.
 
-### Essential Amino Acid Profile
+</section>
 
-Mature soybeans provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
+<FoodRecipes tag="Soy" withHeading />
 
-## Recipes
+<FoodBenefitSummarySlot />
 
-<FoodRecipes tag="Soy" />
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."
+  },
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."
+  }
+]} />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
 
 ### Mature soybeans, boiled without salt
+
+The main panel describes cooked whole beans. The raw beans and defatted flour have separate per-100 g records. The phosphatidylcholine observation for raw beans reports the choline portion.
 
 The default serving-form panel uses [USDA FDC 174271](https://fdc.nal.usda.gov/food-details/174271/nutrients). USDA reports 0.598 g of total 18:3 per 100 g without specifying its isomer.
 
@@ -452,30 +494,40 @@ The default serving-form panel uses [USDA FDC 174271](https://fdc.nal.usda.gov/f
 
 </details>
 
-## Substances
-
-<FoodSubstancesFromTable details={frontMatter} />
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Genistein and related soy isoflavones are studied for neuroinflammatory and metabolic pathways. Fuloria et al. 2022. [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022)
 
+
+<span id="food-source-2" />
+
 [2] Soy provides highly digestible plant protein; legume–grain pairing improves essential amino-acid balance. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+
+<span id="food-source-3" />
 
 [3] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
 
 <span id="food-source-4" />
 
-[4] [Dynamic polyphenolic profiling of soybean seeds and leaves during developmental stages (2025)](/docs/papers/BRAIN-Diet-References#food_composition_d8e99613b6a5)
+[4] Ha et al. (2025). [Dynamic polyphenolic profiling of soybean seeds and leaves during developmental stages (2025)](/docs/papers/BRAIN-Diet-References#food_composition_d8e99613b6a5). Reports soybean polyphenols across tissues and developmental stages; values are material-specific.
 
 <span id="food-source-5" />
 
-[5] [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b)
+[5] Rozman et al. (2006). [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b). Expert appraisal of genistein evidence. Isolated genistein findings do not establish effects of eating mature beans.
 
 <span id="food-source-6" />
 
-[6] [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
+[6] Muñoz-Esparza et al. (2021). [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0). Composition evidence for spermidine occurrence; raw and prepared matrices are distinct.
 
 <span id="food-source-7" />
 
-[7] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174270/nutrients)
+[7] USDA Agricultural Research Service (2018). [Soybeans, mature seeds, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_174270). Raw mature seed composition. It is separate from the boiled soybean serving.
+
+<span id="food-source-8" />
+
+[8] USDA Agricultural Research Service (2018). [Soybeans, mature cooked, boiled, without salt](/docs/papers/BRAIN-Diet-References#usda_sr_food_174271). Household row 94059 lists a 172 g cup; the 86 g example is half that weight. Nutrient values are from boiled beans.

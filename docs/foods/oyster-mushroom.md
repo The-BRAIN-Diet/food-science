@@ -2,9 +2,7 @@
 id: oyster-mushroom
 title: Oyster Mushroom
 sidebar_label: Oyster Mushroom
-description: >-
-  Culinary mushroom rich in beta-glucans and B vitamins, supporting immune
-  function
+description: "Culinary mushroom containing beta-glucans and niacin."
 tags:
   - Food
   - Oyster Mushroom
@@ -100,44 +98,56 @@ substance_relationships:
       https://prod-media.megazyme.com/media/pdf/25/07/d6/screening-of-beta-glucan-contents-in-commercially-cultivated-and-wild-sari-et-al-2017.pdf
     source_reference: '#food-source-2'
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Oyster mushroom (Pleurotus ostreatus) is a popular culinary mushroom valued for its mild flavor, meaty texture, and nutritional benefits. It is rich in beta-glucans, polysaccharides that support immune function, and provides B vitamins including niacin (B3), which supports NAD+ synthesis and mitochondrial function.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, oyster mushrooms are widely cultivated and used in cooking, offering a versatile plant-based protein source. The mushroom contains lovastatin, a compound that has been studied for its potential cardiovascular benefits, and its beta-glucan content contributes to immune-modulating properties similar to other medicinal mushrooms.
+<FoodOverview>
+
+Oyster mushrooms contribute niacin, which the body uses to make NAD. This coenzyme helps transfer electrons in the reactions that turn nutrients into usable cellular energy. The mushroom also adds fungal fibres to meals. Studies of isolated fungal compounds address separate questions from the nutrient contribution of the whole mushroom.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
+### Food Preservation
 
-- Store fresh mushrooms in the refrigerator
+- Refrigerate fresh oyster mushrooms.
 
 ### Preparation
 
-- Can be consumed fresh or dried; fresh oyster mushrooms have a delicate texture
-- Cooking enhances flavor and may improve bioavailability of some nutrients
-- Can be sautéed, roasted, grilled, or added to soups and stews
-- The mushroom has a mild, slightly sweet flavor that pairs well with many dishes
+- Sauté or roast, or add to soups and stews. The dried food and concentrated extracts have different composition bases.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Oyster Mushroom" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Oyster Mushroom" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] Starck et al. (2024). [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024). Food-group mushroom vitamin D evidence; not an oyster-mushroom feeding trial.
 
 <span id="food-source-2" />
 
-[2] [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6)
+[2] Sari et al. (2017). [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6). Reports beta-glucan measurements in edible mushroom materials, with species and method qualifications.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/168580/nutrients)
+[3] USDA Agricultural Research Service (2018). [Mushrooms, oyster, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_168580). Raw oyster mushroom composition reference, including niacin.

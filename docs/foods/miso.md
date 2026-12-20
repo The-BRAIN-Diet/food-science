@@ -4,7 +4,7 @@ fcir_cases:
   - FCIR-018
 title: Miso
 sidebar_label: Miso
-description: Fermented soybean paste with probiotics and umami flavor
+description: Fermented soybean paste with savoury amino acids and a product-dependent sodium content.
 tags:
   - Food
   - Miso
@@ -143,44 +143,83 @@ substance_relationships:
     requires_supplementary_key: "l_carnitine_furusho_2026"
     material_limitations: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-Miso is a fermented soybean paste providing live probiotics, postbiotic compounds, and umami flavor, supporting gut-brain axis communication.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, fermented foods such as sauerkraut, kimchi, kefir, miso, and kombucha provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling.
+<FoodOverview>
 
-## Food Context
+During miso fermentation, enzymes from koji break some soybean protein down into peptides and amino acids, including glutamate, which gives the paste its savoury flavour. Miso is usually used a little at a time as a seasoning, and its sodium still counts towards the salt in the meal. Live cultures depend on how the paste is made and heated.
 
-### Synergies
+</FoodOverview>
 
-- Part of fermented foods strategy
+<FoodPageLeadSections>
 
-### Sourcing
+<FoodKeyNutritionalHighlights>
 
-- Choose unpasteurized for live probiotics
-
-### Preparation
-
-- Use in moderation due to sodium content
-- Add at end of cooking to preserve probiotics
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Miso provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Miso" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use miso as a seasoning and taste before adding salt. An illustrative 10 g portion from the composition panel contains about 373 mg sodium. Check the label for your paste because sodium varies between products.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+- Stir miso into soup or use it to season vegetables or dressings. Product processing and heating affect whether live cultures are present in the dish [[3]](#food-source-3) [[4]](#food-source-4).
+
+</section>
+
+<FoodRecipes tag="Miso" withHeading />
+
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."
+  }
+]} />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Fermented soy products such as miso modulate gut–brain signalling through microbiota pathways. Bravo et al. 2011. [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011)
+<span id="food-source-1" />
 
-[2] Traditional fermented soy pastes deliver live microbes and fermentation-derived metabolites. Jakobi et al. 2024. [The gut-microbiome in adult Attention-deficit/hyperactivity disorder - A Meta-analysis](/docs/papers/BRAIN-Diet-References#jakobi_gut-microbiome_2024)
+[1] Bravo et al. (2011). [Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve](/docs/papers/BRAIN-Diet-References#bravo_ingestion_2011). A mouse study of an isolated Lactobacillus strain. It did not test miso.
+
+
+<span id="food-source-2" />
+
+[2] Jakobi et al. (2024). [The gut-microbiome in adult Attention-deficit/hyperactivity disorder - A Meta-analysis](/docs/papers/BRAIN-Diet-References#jakobi_gut-microbiome_2024). An adult ADHD microbiome meta-analysis, not a trial of miso or evidence of live cultures in a served product.
+
+<span id="food-source-3" />
+
+[3] Kusumoto et al. (2021). [Japanese Traditional Miso and Koji Making](/docs/papers/BRAIN-Diet-References#kusumoto_miso_koji_2021). Describes koji fermentation, soy protein breakdown and formation of flavour-active amino acids.
+
+<span id="food-source-4" />
+
+[4] Marco et al. (2021). [ISAPP consensus statement on fermented foods](/docs/papers/BRAIN-Diet-References#marco_fermented_foods_2021). Distinguishes fermentation and live-culture claims from demonstrated probiotic effects.

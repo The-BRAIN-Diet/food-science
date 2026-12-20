@@ -269,7 +269,10 @@ test('Mussels cannot use a cooked FDC household portion to scale a raw nutrient 
         ...portionMetadata};
       const yaml = Object.entries(portion).map(([field, value], i) =>
         `${i ? '      ' : '    - '}${field}: ${JSON.stringify(value)}`).join('\n');
-      return raw.replace('---\n', '---\nfood_page_layout: integrated\n').replace('  fdc_id: 174216', `  fdc_id: 174216\n  portions:\n${yaml}`) + `
+      const integrated = /^food_page_layout: integrated$/m.test(raw)
+        ? raw
+        : raw.replace('---\n', '---\nfood_page_layout: integrated\n');
+      return integrated.replace('  fdc_id: 174216', `  fdc_id: 174216\n  portions:\n${yaml}`) + `
 
 export const benefitServing = {
   grams: ${servingGrams},

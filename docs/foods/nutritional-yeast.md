@@ -132,16 +132,40 @@ substance_relationships:
     evidence_material: "Marigold Engevita Nutritional Yeast Flakes with B12, dried inactive Saccharomyces cerevisiae"
     source_url: "https://www.marigoldhealthfoods.co.uk/engevita"
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-The nutrient table is Marigold Engevita nutritional yeast flakes with added B12. This dried inactive yeast is fortified with B vitamins and zinc.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, fortified nutritional yeast (B12, B6) helps narrow vegan nutrient gaps, and precision sourcing of functional plant foods such as Mankai duckweed (iron, B12), soy/soy lecithin (choline), and fortified nutritional yeast (B12, B6) is recommended.
+<FoodOverview>
 
-## Key Nutritional Highlights
+A 5 g sprinkle of Marigold Engevita nutritional yeast with added B12 provides 2.2 µg, about 55% of the EFSA adult adequate intake. Vitamin B12 helps maintain myelin, the protective insulation around nerve fibres. Fortification can make this a useful source when animal foods are absent from the diet. Check the label, as unfortified nutritional yeast has a different profile.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
 
 - The nutrient table is Marigold Engevita flakes with added B12. The label serving is 5 g; the table is per 100 g of the dry product.
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Nutritional Yeast contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use the label on the product you buy. The 5 g calculation uses the Marigold Engevita version with added B12 [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
@@ -158,26 +182,31 @@ Within the BRAIN Diet framework, fortified nutritional yeast (B12, B6) helps nar
 - Can be used as seasoning or supplement
 - Important for vegan/vegetarian diets
 
-### Essential Amino Acid Profile
+</section>
 
-Nutritional Yeast contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Nutritional Yeast" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Nutritional Yeast" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Fortified nutritional yeast helps close vitamin B12 gaps in vegan dietary patterns. Pawlak et al. 2013. [How prevalent is vitamin B $_\textrm{12}$ deficiency among vegetarians?](/docs/papers/BRAIN-Diet-References#pawlak_how_2013)
 
-[2] B-vitamin–rich yeast products support NAD⁺ and one-carbon cofactor availability. Pravst et al. 2010. [Coenzyme Q10 contents in foods and fortification strategies. Crit Rev Food Sci Nutr](/docs/papers/BRAIN-Diet-References#pravst_coenzyme_2010)
+
+<span id="food-source-2" />
+
+[2] Pravst et al. (2010). [Coenzyme Q10 contents in foods and fortification strategies. Crit Rev Food Sci Nutr](/docs/papers/BRAIN-Diet-References#pravst_coenzyme_2010). Reviews coenzyme Q10 in foods and fortification. The B-vitamin amounts for fortified Engevita come from the manufacturer label [[3]](#food-source-3).
 
 <span id="food-source-3" />
 
-[3] [Marigold Engevita Nutritional Yeast Flakes with B12, manufacturer label](https://www.marigoldhealthfoods.co.uk/engevita)
+[3] Marigold Health Foods (2026). [Engevita Nutritional Yeast Flakes with B12, product label consulted in 2026](/docs/papers/BRAIN-Diet-References#marigold_engevita_fortified_label). The fortified product label reports 2.2 µg vitamin B12 in its 5 g serving.

@@ -26,38 +26,58 @@ nutrition_source:
 main_image: /img/foods/olive-oil/olive-oil_medium.webp
 legacy_list_image: /img/foods/olive-oil/olive-oil_thumb.webp
 legacy_main_image: /img/foods/olive-oil/olive-oil_medium.webp
+food_page_layout: integrated
 ---
-## Overview
 
-Regular olive oil (refined or blended) has significantly lower bioactive polyphenol content compared to extra virgin olive oil (EVOO). **Olive oil's brain benefits come from polyphenols, not fatty acids.** Regular olive oil undergoes processing that reduces or eliminates the secoiridoids and phenolics (oleuropein, oleocanthal, oleacein, hydroxytyrosol, tyrosol) that provide the neuroprotective, anti-inflammatory, and antioxidant effects.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, for brain health benefits, extra virgin olive oil, particularly early harvest EVOO, is strongly recommended due to its much higher concentration of bioactive polyphenols.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Olive oil is rich in oleic acid, a monounsaturated fat. Using it in place of a fat high in saturated fat, such as butter, can help lower LDL cholesterol, which is relevant to cardiovascular health. Olive oil grades share a broadly similar fat profile, while phenolic compounds vary more with grade and processing.
 
-- **Olive oil's brain benefits come from polyphenols, not fatty acids.** Regular olive oil undergoes processing that reduces or eliminates the secoiridoids and phenolics (oleuropein, oleocanthal, oleacein, hydroxytyrosol, tyrosol) that pro… [2]
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Preparation
+### Synergies
 
-- See [Extra Virgin Olive Oil](./extra-virgin-olive-oil.md) for detailed information on bioactive polyphenols
-- Regular olive oil has significantly lower polyphenol content than EVOO
-- For brain health benefits, use extra virgin olive oil, preferably early harvest
-- EVOO provides secoiridoids and phenolics (oleuropein, oleocanthal, oleacein, hydroxytyrosol, tyrosol) that are largely absent in regular olive oil
+- Use olive oil in place of a more saturated fat where it suits the dish. WHO’s evidence review links replacement with monounsaturated fat to lower LDL cholesterol [[3]](#food-source-3).
 
-## Recipes
+### Sourcing
 
-<FoodRecipes tag="Olive Oil" />
+- Compare the grade on the label. See [Extra Virgin Olive Oil](/docs/foods/extra-virgin-olive-oil/) for the evidence tied to virgin-oil phenolics.
 
-<NutritionTable details={frontMatter} />
+</section>
+
+<FoodRecipes tag="Olive Oil" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
-[1] Extra-virgin olive oil polyphenols contribute cardiovascular and anti-inflammatory effects beyond fatty acids alone. Schwingshackl et al. 2017. [Olive oil in the prevention and management of type 2 diabetes mellitus: a systematic review and meta-analysis of cohort studies and intervention trials](/docs/papers/BRAIN-Diet-References#schwingshackl_olive_2017)
+<span id="food-source-1" />
+
+[1] Schwingshackl et al. (2017). [Olive oil in the prevention and management of type 2 diabetes mellitus: a systematic review and meta-analysis of cohort studies and intervention trials](/docs/papers/BRAIN-Diet-References#schwingshackl_olive_2017). Systematic review of olive oil exposure and type 2 diabetes outcomes across cohort and intervention evidence.
+
+
+<span id="food-source-2" />
 
 [2] Olive oil polyphenols at sufficient dose are associated with LDL oxidation protection in regulatory reviews. EFSA Panel on Dietetic Products & Allergies (NDA) 2011. [Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil and protection of LDL particles from oxidative damage pursuant to Article 13(1) of Regulation (EC) No 1924/2006](/docs/papers/BRAIN-Diet-References#efsa_polyphenols_olive_2011)
+
+<span id="food-source-3" />
+
+[3] World Health Organization (2023). [Saturated fatty acid and trans-fatty acid intake for adults and children: recommendations and supporting information](/docs/papers/BRAIN-Diet-References#who_saturated_fat_replacement_2023). Controlled-feeding evidence reviewed by WHO found lower LDL cholesterol when monounsaturated fat replaced saturated fat. This is a replacement comparison distinct from LDL oxidation.

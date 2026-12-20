@@ -350,31 +350,67 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+food_page_layout: integrated
 ---
-## Overview
 
-Milk provides protein, calcium, phosphorus, riboflavin and vitamin B12. A typical glass makes it a practical protein contributor despite the table's per-100 g protein value.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern, dairy milk is one option for protein and calcium; suitability depends on tolerance, preference and the nutritional profile of alternatives.
+<FoodOverview>
 
-## Food Context
+A cup of whole milk (244 g) provides about 7.7 g of protein and 1.1 µg of vitamin B12, around 27% of the EFSA adult adequate intake. Milk protein supplies all nine indispensable amino acids. Vitamin B12 helps maintain myelin, the insulation around nerve fibres. The same cup provides about 0.41 mg of riboflavin, which cells use to obtain energy from food, and 276 mg of calcium for bone structure.
 
-### Essential Amino Acid Profile
+</FoodOverview>
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Milk protein provides all essential amino acids and is used as a high-quality reference protein. Its relevance is practical at ordinary drink portions, not merely because of a per-100 g threshold [1].
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Milk" />
+</FoodKeyNutritionalHighlights>
 
-<NutritionTable details={frontMatter} />
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** The 244 g cup refers to whole cow’s milk with 3.25% milk fat and added vitamin D. Check fortification on your own product. Lactose-free dairy and plant drinks should be compared using their own panels [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<FoodRecipes tag="Milk" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<FoodPatternSummary contributions={[
+  {pattern: "protein-diversity", explanation: "Milk adds dairy protein and calcium alongside proteins from eggs, fish and legumes."}
+]} />
 
 ## References
 
-[1] FAO (2013). [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Protein-quality framework and reference data supporting milk protein as a complete, highly digestible protein source. <span id="food-source-1"></span>
+<span id="food-source-1" />
 
-[2] Trammell et al. (2016). [Nicotinamide Riboside Is a Major NAD+ Precursor Vitamin in Cow Milk](/docs/papers/BRAIN-Diet-References#trammell_nr_milk_2016). Primary LC-MS/MS occurrence evidence; no concentration is extrapolated to the USDA whole-milk material or an effective food dose. <span id="food-source-2"></span>
+[1] FAO (2013). [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Protein-quality framework and reference data supporting milk protein as a complete, highly digestible protein source.
+
+
+<span id="food-source-2" />
+
+[2] Trammell et al. (2016). [Nicotinamide Riboside Is a Major NAD+ Precursor Vitamin in Cow Milk](/docs/papers/BRAIN-Diet-References#trammell_nr_milk_2016). Primary LC-MS/MS occurrence evidence; no concentration is extrapolated to the USDA whole-milk material or an effective food dose.
+
+<span id="food-source-3" />
+
+[3] USDA Agricultural Research Service (2018). [Milk, whole, 3.25% milkfat, with added vitamin D](/docs/papers/BRAIN-Diet-References#usda_sr_food_171265). Household row 88314 lists a 244 g cup for this material.

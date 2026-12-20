@@ -2,7 +2,7 @@
 id: oats
 title: Oats
 sidebar_label: Oats
-description: 'Beta-glucans, B vitamins, and minerals for gut and neurotransmitter support'
+description: "Whole grain providing beta-glucan fibre and minerals such as magnesium."
 tags:
   - Food
   - Oats
@@ -275,22 +275,82 @@ nutrition_amino_acid_profiles:
       USDA database composition, including source-specific analytical or calculated values. No
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
+food_page_layout: integrated
 ---
 import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Oats provide beta-glucan fibre, B vitamins, and minerals, including magnesium, iron and folate. They are a practical grain for porridge, baking and meals built around slow-release carbohydrate.
+<FoodOverview>
 
-Rolled and quick oats cook into oatmeal. Dry oats are the ingredient weight; a bowl of oatmeal is the cooked food, and the two are not the same portion.
+Oats supply beta-glucan, a soluble fibre that thickens when it mixes with water. At sufficient amounts in a meal, this can slow glucose absorption and moderate the rise in blood glucose afterwards. Gut bacteria can also ferment some of this fibre. The amount and form of beta-glucan matter, so different oat products need not have the same effect.
 
-## Key Nutritional Highlights
+</FoodOverview>
 
-- **Beta-glucan:** The soluble oat fibre most linked to glycaemic and lipid benefits.
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Beta-glucan.** EFSA assessed the post-meal glucose response in carbohydrate-containing meals, where the effect depends on the amount and form of beta-glucan [[4]](#food-source-4).
 - **Minerals:** Magnesium, iron and folate in useful amounts for a grain.
 - **Naturally gluten-free as a grain,** though cross-contamination depends on sourcing and processing.
 
-## Advanced Nutrition
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Oats contribute plant protein. Lysine is the lowest ratio to the 2013 pattern; cystine amounts and that score are under Advanced Nutrition. Oats can be eaten with lysine-rich foods such as [lentils](/docs/foods/lentils) across the day [1,2].
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Dry grain and cooked oatmeal have separate panels. The cooked reference uses 234 g for a cup; use the cooked panel for that weight and dry values only for dry ingredient weights.
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+- Lentils and other pulses contribute lysine alongside the amino acids in grain proteins. A varied diet can provide these complementary profiles across the day [[2]](#food-source-2).
+
+### Preparation
+
+- For porridge, use cooking instructions for the type of oats you have. If logging nutrition, label the quantity as dry oats or cooked oatmeal.
+
+</section>
+
+<FoodRecipes tag="Oats" withHeading />
+
+<FoodBenefitSummarySlot />
+
+<FoodPatternSummary contributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Oats add beta-glucan fibre alongside the different fibres in pulses, vegetables and fruit."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Oats contribute grain protein, with a different amino-acid balance from pulses. Lentils or other lysine-rich foods can complement oats across the day."
+  }
+]} />
+
+## Substances
+
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+<details>
+
+<summary>Advanced Nutrition</summary>
 
 ### Amino acids
 
@@ -304,37 +364,26 @@ For these dry oats, lysine has the lowest ratio to the 2013 reference pattern fo
 
 A varied diet can provide complementary amino-acid profiles without requiring oats and legumes to be eaten in the same meal [2].
 
-## Food Context
+</details>
 
-### Synergies
-
-- Pair with tryptophan-rich proteins for serotonin synthesis; pair tryptophan-rich proteins with moderate carbs to increase Trp:LNAA ratio
-- Best consumed in evening for calming effect; timing midday or evening for calming effect
-- Lysine is often the lower ratio in grains, and methionine plus cysteine are proportionally slightly lower in legumes. Eating both across the day covers those ratios. The same meal is optional [2]
-- Tryptophan + complex carbohydrates aid serotonin conversion to melatonin; examples include pumpkin seeds + oats
-
-### Preparation
-
-- Soak overnight to reduce phytates and improve mineral bioavailability
-
-### Essential Amino Acid Profile
-
-Oats contribute plant protein. Lysine is the lowest ratio to the 2013 pattern; cystine amounts and that score are under Advanced Nutrition. Oats can be eaten with lysine-rich foods such as [lentils](/docs/foods/lentils) across the day [1,2].
-
-## Recipes
-
-<FoodRecipes tag="Oats" />
-
-<NutritionTable details={frontMatter} />
-
-## Substances
-
-<FoodSubstancesFromTable details={frontMatter} />
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Food and Agriculture Organization of the United Nations (2013). [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Scoring pattern for older children, adolescents and adults: lysine 48 mg/g protein and sulfur amino acids 23 mg/g protein. Applied to the dry oats on this page (FDC 169705; 16.89 g protein, 0.701 g lysine, 0.312 g methionine and 0.408 g cystine per 100 g): lysine 41.5 mg/g protein, uncorrected score 0.86; methionine plus cystine 42.6 mg/g protein, uncorrected score 1.85. Lysine is the lowest indispensable ratio on that pattern. Composition arithmetic, not an FAO oat trial and not PDCAAS or DIAAS.
+
+
+<span id="food-source-2" />
 
 [2] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Lysine is proportionally low in grains, and methionine plus cysteine are proportionally slightly low in legumes. The review treats “complete” and “incomplete” as misleading and finds no requirement to combine complementary proteins in the same meal when intake is varied across the day. Not an oat digestibility trial.
 
+
+<span id="food-source-3" />
+
 [3] Sean Davies (2018). [Oatmeal Effect on N-acyl-phosphatidylethanolamines](/docs/papers/BRAIN-Diet-References#sean_davies_oatmeal_2018). Trial registration proposing that one oatmeal meal would raise serum NAPE and NAE. This page does not use it as evidence of an oat effect.
+
+<span id="food-source-4" />
+
+[4] EFSA NDA Panel (2025). [Beta-glucans from oats or barley and reduction of postprandial glycaemic responses](/docs/papers/BRAIN-Diet-References#efsa_oat_barley_beta_glucan_2025). The opinion addresses post-meal glucose responses under specified conditions; dose relative to available carbohydrate and food form affect the result.

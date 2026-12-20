@@ -4,7 +4,7 @@ fcir_cases:
   - FCIR-012
 title: MCT Oil
 sidebar_label: MCT Oil
-description: Concentrated medium-chain triglycerides for brain energy
+description: "Concentrated medium-chain triglyceride oil, typically supplying C8 and C10 fatty acids."
 tags:
   - Food
   - MCT Oil
@@ -134,45 +134,57 @@ substance_relationships:
     source_reference: '#food-source-4'
 substance_review_candidates:
   - Caproic Triglyceride
+food_page_layout: integrated
 ---
-## Overview
 
-MCT oil is a concentrated triglyceride product usually made with caprylic (C8) and capric (C10) fatty acids. Formulations vary. Fatty-acid proportions do not identify every individual triglyceride molecule.
+import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-MCT oil differs in composition from ordinary coconut oil.
+<FoodOverview>
+
+MCT oil concentrates medium-chain fats, including caprylic acid (C8) and capric acid (C10). The liver can convert some of these fats into ketones. When ketone levels rise, the brain can use them as an alternative fuel alongside glucose. The example on this page is a labelled C8/C10 blend. The proportions vary between products.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Sourcing
 
-- Part of brain energy strategy
+- Compare the stated C8/C10 formulation when choosing products. This page’s composition basis is the product in reference [3].
 
-### Preparation
+</section>
 
-- Use in smoothies or small portions
-- Start with small amounts
-- Supports ketone production
-
-## Recipes
-
-<FoodRecipes tag="MCT Oil" />
-
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="MCT Oil" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Medium-chain triglycerides are rapidly oxidised and studied in ketogenic and metabolic contexts. Crosby et al. 2021. [Ketogenic Diets and Chronic Disease: Weighing the Benefits Against the Risks](/docs/papers/BRAIN-Diet-References#crosby_ketogenic_2021)
+
+
+<span id="food-source-2" />
 
 [2] Ketogenic substrates including MCTs influence brain energy metabolism in clinical research. Popiolek-Kalisz et al. 2024. [Ketogenic diet and cardiovascular risk – state of the art review](/docs/papers/BRAIN-Diet-References#popiolek-kalisz_ketogenic_2024)
 
 <span id="food-source-3" />
 
-[3] [Adopted manufacturer declaration FDC 2543941](https://fdc.nal.usda.gov/food-details/2543941/nutrients)
+[3] USDA Agricultural Research Service (2026). [FoodData Central branded MCT oil record 2543941, consulted in 2026](/docs/papers/BRAIN-Diet-References#usda_branded_mct_2543941). Manufacturer declaration for the specific C8/C10 formulation. It does not identify individual triglyceride molecules.
 
 <span id="food-source-4" />
 
-[4] [Kosarac et al. (2021), Frontiers in Chemistry 9:756745, unheated MCT oil, Table 1; ABITEC CAPTEX product identity](/docs/papers/BRAIN-Diet-References#food_composition_a1823fa6055f)
+[4] Kosarac et al. (2021). [Kosarac et al. (2021), Frontiers in Chemistry 9:756745, unheated MCT oil, Table 1; ABITEC CAPTEX product identity](/docs/papers/BRAIN-Diet-References#food_composition_a1823fa6055f). Reports measurements for the named unheated MCT oil. These are preparation- and formulation-specific.
