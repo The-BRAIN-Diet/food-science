@@ -216,7 +216,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Ripeness changes what a banana provides. Greener fruit retains more resistant starch, while riper fruit is sweeter and softer. Bananas also provide vitamin B6 and potassium. Their enzymes can affect how much of certain polyphenols the body absorbs when bananas are blended with other ingredients [[1]](#food-source-1) [[2]](#food-source-2).
+A firm banana and a speckled one work differently in the kitchen. As bananas ripen, starch breaks down into sugars and the fruit becomes softer and sweeter. Bananas supply **vitamin B6** and potassium, although avocado contains more potassium at the same edible weight [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -229,13 +229,13 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 <FoodKeyNutritionalHighlights>
 
-- Ripeness affects the balance of resistant starch and sugars. Green and ripe bananas have different nutritional uses [[2]](#food-source-2).
+- **Ripeness changes the kind of carbohydrate.** Greener fruit generally supplies more resistant starch. Some of that starch reaches the large intestine, where gut microbes can use it [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** The summary uses 100 g of peeled raw banana, about a small banana. Ripeness can guide which banana to use.
+- **Portions & frequency.** A small banana, around 100 g peeled, makes a quick snack or adds sweetness to porridge. That portion provides about 358 mg potassium, compared with about 485 mg in 100 g raw avocado [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -245,22 +245,13 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
 
 ## Food Context
 
-### Sourcing
+### Preparation
 
-| Stage | Characteristic composition | Practical interpretation |
-|-------|----------------------------|--------------------------|
-| **Ripe** | Less resistant starch and more free sugars | Softer and sweeter; suitable for eating directly or adding sweetness to meals |
-| **Green / unripe** | More resistant starch and less free sugar | Firmer and less sweet; provides more fermentable resistant starch |
+- Use firm, greener bananas where you want less sweetness. Mash soft, speckled bananas into porridge or freeze them for baking.
 
 ### Synergies
 
-- Use ripe fruit when sweetness and softness are wanted; use greener fruit when more resistant starch is wanted.
-- For flavan-3-ol-rich drinks, prefer a lower-PPO base than banana [[1]](#food-source-1).
-
-### Preparation
-
-- **Ripe:** eat when yellow with brown speckling, or mash into meals for sweetness.
-- **Green / unripe:** use while still firm and green when more resistant starch is wanted.
+- If your aim is to retain more flavan-3-ols in a blended drink, use a lower-enzyme base. In a human study, a high-polyphenol-oxidase banana smoothie reduced exposure to the tested flavan-3-ols [[1]](#food-source-1).
 
 </section>
 
@@ -286,7 +277,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', obs
   patternContributions={[
     {
       "pattern": "plant-diversity",
-      "explanation": "Bananas add fruit fibre to a diet that also includes whole grains and pulses. Greener fruit retains more resistant starch."
+      "explanation": "A banana adds fruit fibre alongside the beta-glucan in oats and the different fibres in beans and lentils."
     }
   ]}
   serving={benefitServing}
@@ -313,3 +304,7 @@ Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled cro
 <span id="food-source-2" />
 
 [2] Gao et al. (2016). [Analysis of resistant starch degradation in postharvest ripening of two banana cultivars: Focus on starch structure and amylases](/docs/papers/BRAIN-Diet-References#gao_banana_resistant_starch_2016). Resistant starch fell from 18.1 to 2.7 g per 100 g fresh weight in Cavendish and from 25.3 to 5.3 g per 100 g in plantain over five days.
+
+<span id="food-source-3" />
+
+[3] USDA (2018). [Bananas, raw, FDC 173944](/docs/papers/BRAIN-Diet-References#usda_banana_173944). For comparison, USDA FDC 171705 reports 485 mg potassium per 100 g raw avocado.

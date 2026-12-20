@@ -201,9 +201,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, a complete protein, **niacin**, **selenium**, and useful **calcium**, together with a high **sodium** load from curing [[1]](#food-source-1).
-
-Within a BRAIN-aligned pattern they are a compact, shelf-stable marine omega-3 seasoning and protein rather than a large fillet portion. Typical salad or dressing amounts are small; the composition values reflect the drained canned record rather than an assumed fresh fish [[1]](#food-source-1) [[2]](#food-source-2).
+A few anchovy fillets add a deep savoury flavour to sauces, dressings and toast. The oil-packed, drained fillets profiled here supply **EPA and DHA**, as well as protein and selenium. Curing makes them salty, so a little goes a long way [[1]](#food-source-1).
 
 </FoodOverview>
 
@@ -211,7 +209,6 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
   DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
-  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 
 }}
 
@@ -219,7 +216,7 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <FoodKeyNutritionalHighlights>
 
-- **Marine omega-3s.** Drained canned anchovies provide EPA and DHA alongside protein and selenium. [[1]](#food-source-1)
+- **Marine omega-3s.** Even a small amount of drained anchovy adds the long-chain omega-3 fats EPA and DHA. Use the nutrition panel for the specific preserved form profiled here [[1]](#food-source-1).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -243,13 +240,12 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 ### Sourcing
 
-- This page is canned European anchovy in oil, drained. Fresh, salted, or undrained packed fish are different foods.
-- Drain the packing oil before weighing. Prefer fillets packed in olive oil over refined oils where that choice exists.
+- Look for fillets packed in extra virgin olive oil if you like its flavour. Drain before weighing for the serving shown here.
+- **Vinegar-marinated anchovies (boquerones)** are a distinct preparation, typically milder and served as a tapa. Use the product label for salt and nutrition. Vinegar alone does not control fish parasites. Buy ready-to-eat fillets and follow the storage instructions [[3]](#food-source-3).
 
-### Preparation
+### Serving suggestions
 
-- Mash or blend drained fillets into dressings rather than frying them in additional oil.
-- Taste the dish before adding salt; anchovies, capers and cheese often already season it.
+- Mash a fillet into [tahini Caesar dressing](/docs/recipes/lunch/mixed-leaf-tahini-caesar-salad/) or serve on lightly grilled toast. Anchovies also melt into tomato sauce for [puttanesca with white beans](/docs/recipes/lunch/spaghetti-puttanesca-white-beans/) or give [parsley salsa verde](/docs/recipes/sides/italian-salsa-verde-anchovies/) a savoury depth.
 
 </section>
 
@@ -305,3 +301,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-2" />
 
 [2] Stonehouse et al. (2013). [DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013). Labelled DHA context: this is a DHA-capsule trial in healthy young adults, not an anchovy feeding trial.
+
+<span id="food-source-3" />
+
+[3] Spanish Agency for Food Safety and Nutrition (2026). [Anisakiasis and fish preparation](/docs/papers/BRAIN-Diet-References#aesan_anisakiasis_guidance). Identifies the applicable food or exposure basis.

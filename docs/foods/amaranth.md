@@ -67,6 +67,36 @@ main_image: /img/foods/amaranth/amaranth_medium.webp
 legacy_list_image: /img/foods/amaranth/amaranth_thumb.webp
 legacy_main_image: /img/foods/amaranth/amaranth_medium.webp
 nutrition_supplementary_sources:
+  - key: amaranth_cooked_magnesium
+    label: Magnesium
+    substance_id: magnesium
+    value: 65
+    unit: mg
+    basis: per 100 g edible portion
+    verified: true
+    evidence_status: supported
+    evidence_material: Amaranth grain, cooked
+    preparation_state: cooked
+    rank_eligible: false
+    public_display: table
+    source_reference: '#food-source-5'
+    source_url: https://fdc.nal.usda.gov/food-details/170683/nutrients
+    source_note: USDA SR Legacy FDC 170683, separate cooked observation.
+  - key: amaranth_cooked_iron
+    label: Iron
+    substance_id: iron
+    value: 2.1
+    unit: mg
+    basis: per 100 g edible portion
+    verified: true
+    evidence_status: supported
+    evidence_material: Amaranth grain, cooked
+    preparation_state: cooked
+    rank_eligible: false
+    public_display: table
+    source_reference: '#food-source-5'
+    source_url: https://fdc.nal.usda.gov/food-details/170683/nutrients
+    source_note: USDA SR Legacy FDC 170683, separate cooked observation.
   - key: phytate_qual
     substance_id: phytate
     evidence_status: supported
@@ -85,12 +115,9 @@ nutrition_supplementary_sources:
       Thakur et al. 2021). USDA SR Legacy (Amaranth grain, uncooked; FDC 170682)
       does not quantify phytate. This row records presence, not a per-100 g USDA
       value.
-    public_note: >-
-      Jan et al. 2023 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
-    source_group: >-
-      Jan et al. 2023 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
+    public_note: Present in the grain.
+    source_reference: '#food-source-2'
+    source_group: Amaranth grain phytate
   - key: oxalate_qual
     substance_id: oxalate
     evidence_status: supported
@@ -107,12 +134,9 @@ nutrition_supplementary_sources:
       approximately 38% reduction after optimized germination, with an
       approximately 30% reduction in phytic acid. USDA SR Legacy does not
       quantify oxalate. This row records presence, not a per-100 g USDA value.
-    public_note: >-
-      Hejazi et al. 2016 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
-    source_group: >-
-      Hejazi et al. 2016 supports this qualitative constituent record. See
-      technical provenance for food form and measurement details.
+    public_note: Present in the grain.
+    source_reference: '#food-source-3'
+    source_group: Amaranth grain oxalate
   - key: betaine_usda_review01_20001
     label: Betaine
     substance_id: betaine
@@ -221,23 +245,21 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 <FoodOverview>
 
-Amaranth is a gluten-free grain with comparatively lysine-rich protein. The uncooked grain provides magnesium and iron. Preparation matters because it can change protein digestibility and mineral accessibility. [[1]](#food-source-1) [[3]](#food-source-3)
+Amaranth cooks into a soft, slightly nutty grain for porridge or savoury bowls. Compared with conventional cereal grains such as wheat or rice, it supplies more lysine relative to its protein. Cooked amaranth also provides magnesium and iron [[1]](#food-source-1) [[5]](#food-source-5).
 
 </FoodOverview>
 
-export const benefitServing = {grams: 45, preparation: 'amaranth, weighed dry before cooking', observations: {
-  Magnesium: {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
-  Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+export const benefitServing = {grams: 150, preparation: 'cooked amaranth', portionSource: {kind: 'illustrative'}, observations: {
+  Magnesium: frontMatter.nutrition_supplementary_sources.find(row => row.key === 'amaranth_cooked_magnesium'),
+  Iron: frontMatter.nutrition_supplementary_sources.find(row => row.key === 'amaranth_cooked_iron'),
 }}
 
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
 
-- Gluten-free pseudograin with comparatively lysine-rich protein and substantial magnesium and iron [[1]](#food-source-1).
-- Phytate and oxalate mean table mineral totals are not absorbed amounts [[2]](#food-source-2) [[3]](#food-source-3).
-- Processing is a trade-off: popping or fermentation can reduce lysine, while germination can improve mineral accessibility [[1]](#food-source-1) [[3]](#food-source-3).
-- Useful for rotating whole-grain diversity in plant-forward patterns.
+- **Plant-protein variety.** Amaranth offers a different amino-acid profile from wheat or rice and can complement these grains in meals [[1]](#food-source-1).
+- **Minerals in cooked grain.** Magnesium supports energy metabolism, and iron helps carry oxygen. Phytate can limit how much mineral is absorbed [[2]](#food-source-2) [[3]](#food-source-3) [[5]](#food-source-5).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -260,9 +282,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 112 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
-
-- **Preparation and mineral provision.** Grain preparation changes protein digestibility and mineral accessibility. The composition table describes uncooked grain. [[1]](#food-source-1) [[3]](#food-source-3)
+- **Portions & frequency.** About 150 g cooked makes a side or porridge base and provides approximately 98 mg magnesium and 3.2 mg iron in the USDA cooked record [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
@@ -272,16 +292,10 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 ## Food Context
 
-### Synergies
-
-- Pair amaranth with legumes and other grains for dietary variety [[1]](#food-source-1).
-
 ### Preparation
 
-- Rinse before cooking to reduce the small saponin amounts reported in amaranth grain [[2]](#food-source-2).
-- Germination has been reported to reduce phytic acid by about 30% and oxalate by about 38% and to improve in-vitro protein digestibility [[3]](#food-source-3).
-- Fermentation can improve digestibility while still reducing some lysine; popping can reduce lysine and digestibility, so processing choice is not simply “reduces antinutrients” [[1]](#food-source-1).
-- Can be used in porridge, baked goods, or fermented breads. Nitrate data from amaranth leaves should not be applied to this grain page [[2]](#food-source-2).
+- Simmer in water until tender. Use as a porridge or spoon into a bowl with beans and greens.
+- If using popped, germinated or fermented amaranth, expect a different composition. The available studies report preparation-specific changes in digestibility, lysine and phytate [[1]](#food-source-1) [[3]](#food-source-3).
 
 </section>
 
@@ -312,7 +326,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
     {
       "pattern": "mitochondrial-nutrient-complementarity",
       "explanation": "Amaranth grain contains magnesium and iron alongside the different nutrients supplied by other foods.",
-      "qualification": "The composition record describes uncooked grain."
+      "qualification": "The serving uses the separate USDA cooked-grain record."
     }
   ]}
   foodId={frontMatter.id}
@@ -336,3 +350,7 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 <span id="food-source-3" />
 
 [3] Hejazi et al. (2016). [Improvement of the in vitro protein digestibility of amaranth grain through optimization of the malting process](/docs/papers/BRAIN-Diet-References#hejazi_amaranth_malting_2016). Optimized germination reduced phytic acid by about 30% and oxalate by about 38% in amaranth grain and improved in-vitro protein digestibility; tannin increased, so processing is not uniformly beneficial.
+
+<span id="food-source-5" />
+
+[5] USDA Agricultural Research Service (2018). [Amaranth grain, cooked, NDB 20002](/docs/papers/BRAIN-Diet-References#usda_amaranth_cooked_170683). FoodData Central SR Legacy 170683. Per 100 g cooked: 65 mg magnesium and 2.10 mg iron. Raw and cooked records are separate samples and do not measure true cooking retention.

@@ -182,12 +182,12 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Asparagus spears provide **folate**, fibre and modest amounts of **inulin-type fructans**. The plant’s root contains more inulin, but its concentration should not be treated as the composition of the vegetable as eaten. [[1]](#food-source-1) [[2]](#food-source-2)
+Tender asparagus spears work equally well warm or in a crisp spring salad. They provide **folate**, which helps cells make DNA, as well as fibres that add variety to the carbohydrates available to gut microbes [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
 export const cookedFolate = {value: 149, unit: 'µg DFE'}
-export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagus', observations: {
+export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagus', portionSource: {kind: 'illustrative'}, observations: {
   'Vitamin B9 (folate)': cookedFolate,
 }}
 
@@ -195,13 +195,13 @@ export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagu
 
 <FoodKeyNutritionalHighlights>
 
-- Edible spears contain **inulin** at 1.30 g per 100 g dry matter. DP3 and DP4 oligosaccharides were absent from the spear. Root inulin is not this figure, and it is not converted to fresh weight [[2]](#food-source-2).
+- **Different fibres in different parts.** Edible spears contain inulin. The woody ends are more fibrous, and root extracts have a different fructan profile. The reported spear measurement is on a dry-weight basis [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of boiled, drained asparagus (roughly four spears) provides about {Math.round(cookedFolate.value * benefitServing.grams / 100)} µg of dietary folate equivalents [[3]](#food-source-3).
+- **Portions & frequency.** About {benefitServing.grams} g of boiled, drained asparagus (use the weight after draining) provides about {Math.round(cookedFolate.value * benefitServing.grams / 100)} µg of dietary folate equivalents [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -211,14 +211,10 @@ export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagu
 
 ## Food Context
 
-### Sourcing
-
-- Distinguish edible spears from root-derived fructan extracts and spear by-products. Root values must not be attributed to the spear [[1]](#food-source-1) [[2]](#food-source-2).
-
 ### Preparation
 
-- Trim woody stem bases before cooking.
-- Can be consumed lightly cooked or raw.
+- Shave tender spears into [cabbage slaw](/docs/recipes/sides/asparagus-coleslaw/) or briefly steam them for a softer bite.
+- **Use the trimmings.** Wash and simmer the woody bases in unsalted water to flavour soup. Strain stringy pieces, then add tender spears. You can also use unsalted asparagus cooking water in the soup. Retaining the water keeps any soluble material that entered it, but the amount of inulin recovered is unknown.
 
 </section>
 

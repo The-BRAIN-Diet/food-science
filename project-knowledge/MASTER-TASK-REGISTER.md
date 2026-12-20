@@ -990,3 +990,7 @@ Completed: Wehrens exact Finding pinned at 4/8 and controlled meal scheduling fo
 
 **TABLE61-SOP-AUDIT.** Owner directed verification of each dietary practice in Table 6.1 and completion of approved PM placements. Keep family-level and exact protocol evidence distinct, reuse existing evidence, and preserve food-level ownership.
 Completed reconciliation of 19 unique dietary practices and 25 Table 6.1 placements. Verified 24 rendered §3.2 relationships across 17 PMs, including food-owned mustard formation linked to Nrf2 as upstream supply. Tomato remains food-owned. Fixed one missing BibTeX entry terminator to restore the shared references page and confirmed all 11 linked retained-SOP bibliography anchors in localhost. The admitted flaxseed adiponectin practice still has no separate SEC pin. Existing SEC validation (186 snapshots), dietary governance (67 PMs) and 18 layout tests pass. No Table 6.1 selection, scores, admissions or governance changed. See review/dietary-pattern-recognition/table-6-1-sop-pm-reconciliation.md.
+
+- Ten-page road review: owner requested a verbatim feedback package, scoped editorial and recipe changes, and scientific review before editorial acceptance. Candidate isolated from the shared checkout.
+
+- Ten-page source candidate: 75 feedback dispositions, 80 pattern checks, four computed recipe drafts and scoped checks complete. Preview route smoke check passed; responsive and independent acceptance pending.

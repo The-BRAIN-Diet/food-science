@@ -93,9 +93,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [[1]](#food-source-1) [[3]](#food-source-3).
-
-Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern.
+Algal oil offers a way to get **DHA** without eating fish. DHA is a building block of cell membranes in the brain and retina. Some algal oils also supply **EPA**. Check the label for each fatty acid when choosing a product [[1]](#food-source-1) [[3]](#food-source-3) [[6]](#food-source-6).
 
 </FoodOverview>
 
@@ -103,14 +101,13 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 <FoodKeyNutritionalHighlights>
 
-- **DHA** is the principal long-chain omega-3 in typical authorised algal oils [[1]](#food-source-1).
-- **EPA** is formulation-specific and is not assumed to be present in DHA-focused oils [[1]](#food-source-1).
+- **Two omega-3s, different formulations.** A DHA-rich oil can supply DHA directly. A combined oil supplies both DHA and EPA. EPA and DHA are starting materials for different signalling compounds, including compounds involved in resolving inflammation [[1]](#food-source-1) [[6]](#food-source-6).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Product serving.** Use the product’s measured serving and check its declared DHA and EPA amounts. Algal omega-3 products are sold as capsules or measured liquids.
+- **Portions & frequency.** Use the labelled serving and compare the milligrams of DHA and EPA it provides. For example, 1 g of oil labelled as 40% DHA supplies 400 mg of DHA. The concentration is an example, and the appropriate serving depends on the product [[1]](#food-source-1) [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -123,12 +120,11 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 ### Sourcing
 
-- Distinguish **DHA-rich** oils from **combined EPA/DHA** oils; read DHA and EPA milligrams on the label [[1]](#food-source-1) [[3]](#food-source-3).
-- Algal oil is a vegetarian omega-3 supplement source; available products cover a wide range of doses and forms [[3]](#food-source-3).
+- Choose a product that lists DHA and EPA separately per capsule or measured liquid serving.
 
-### Preparation
+### Storage
 
-- Store away from heat and light and respect shelf-life guidance.
+- Keep away from heat and light, follow the label’s instructions for refrigeration after opening and use within the stated shelf life.
 
 </section>
 
@@ -154,8 +150,8 @@ DHA is the principal identity constituent of typical authorised algal oils and i
     {
       "pattern": "marine-foods",
       "alternativeDhaProvision": true,
-      "explanation": "Algal oil supplies preformed DHA in diets that exclude fish. DHA is a structural fat in the nervous system.",
-      "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. EPA depends on formulation. Protein and micronutrients come from other foods."
+      "explanation": "Algal oil supplies preformed DHA when fish is excluded. Beans and lentils can contribute the protein that the oil does not supply.",
+      "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. The capsule comparison concerns DHA availability."
     }
   ]}
 />
@@ -181,3 +177,7 @@ DHA is the principal identity constituent of typical authorised algal oils and i
 <span id="food-source-5" />
 
 [5] EFSA (2014). [Extension of use for DHA and EPA-rich algal oil from Schizochytrium sp.](/docs/papers/BRAIN-Diet-References#food_composition_981932cb4ec6). Documents the distinct DHA- and EPA-rich formulation.
+
+<span id="food-source-6" />
+
+[6] NIH Office of Dietary Supplements (2024). [Omega-3 fatty acids: health professional fact sheet](/docs/papers/BRAIN-Diet-References#ods_omega3_professional). Identifies the applicable food or exposure basis.

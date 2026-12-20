@@ -84,9 +84,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Avocado oil is a monounsaturated-fat culinary oil whose main fatty acid is **oleic acid** [[1]](#food-source-1). Composition varies with cultivar and processing, so it should not be treated as one fixed oil.
-
-Within the BRAIN Diet, it can help absorb carotenoids from salads and salsa [[2]](#food-source-2). Prefer whole avocado when fibre and potassium also matter. Fat quality, oil grade and the rest of the meal still matter more than isolated oil intake.
+Avocado oil makes a mild dressing or cooking oil. Most of its fat is **oleic acid**, the same monounsaturated fatty acid that predominates in olive oil. Flavour and cooking properties depend on the grade and how the oil was processed [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -94,15 +92,13 @@ Within the BRAIN Diet, it can help absorb carotenoids from salads and salsa [[2]
 
 <FoodKeyNutritionalHighlights>
 
-- **Oleic acid** is the main fatty acid; composition varies by cultivar and processing [[1]](#food-source-1).
-- Adding avocado oil to salad helps absorb carotenoids from vegetables [[2]](#food-source-2).
-- Refined and extra-virgin grades differ; prefer whole avocado when fibre and potassium also matter [[1]](#food-source-1).
+- **Fat quality.** Avocado oil provides mainly unsaturated fats. Its mild flavour makes it an easy culinary replacement for a solid cooking fat where you want a lighter taste [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & use.** Use as a dressing or cooking fat, accounting for the amount of oil already in the meal. Whole avocado also supplies fibre and potassium.
+- **Portions & frequency.** Start with a teaspoon per person to dress a salad or lightly coat a pan. Adjust according to the other fats already in the meal.
 
 </NutritionalGuidanceAndSafety>
 
@@ -114,11 +110,11 @@ Within the BRAIN Diet, it can help absorb carotenoids from salads and salsa [[2]
 
 ### Synergies
 
-- Pair with carotenoid-rich vegetables; avocado oil and avocado fruit both enhanced carotenoid absorption in the same human trial [[2]](#food-source-2).
+- Add a little fat to salads with tomatoes, peppers or leafy greens. In a human meal study, avocado oil increased absorption of several carotenoids from salad [[2]](#food-source-2).
 
-### Preparation
+### Sourcing and preparation
 
-- Smoke point and heat stability depend on refining and product quality; extra-virgin avocado oil should not be assumed to have a higher smoke point than extra-virgin olive oil [[1]](#food-source-1) [[3]](#food-source-3).
+- Choose a fresh-tasting unrefined oil for dressings or a neutral refined oil if preferred for cooking. Follow the product’s heat guidance since smoke point depends on grade and quality [[1]](#food-source-1) [[3]](#food-source-3).
 
 </section>
 

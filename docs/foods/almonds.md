@@ -332,9 +332,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Almonds are a nutrient-dense source of **vitamin E**, magnesium, fibre, unsaturated fats and plant protein. Human feeding studies suggest that substituting almonds for refined snack foods can improve blood-lipid and post-meal glucose responses while supporting satiety [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-
-Within a BRAIN-aligned pattern, almonds are a practical whole-food snack or meal component. Their protein is relatively low in lysine, so almonds should contribute to a varied protein pattern rather than be treated as a complete protein source [[4]](#food-source-4).
+A handful of almonds adds crunch, fibre and unsaturated fats to a meal or snack. Almonds are particularly useful for **vitamin E**, which helps protect the fats in cell membranes. Their plant protein adds variety alongside foods such as beans and lentils [[4]](#food-source-4) [[7]](#food-source-7).
 
 </FoodOverview>
 
@@ -351,10 +349,8 @@ export const benefitServing = {grams: 28, preparation: 'plain almonds', observat
 
 <FoodKeyNutritionalHighlights>
 
-- Rich in **vitamin E**, magnesium, fibre and unsaturated fats.
-- Substituting almonds for refined snacks may support healthier blood-lipid and post-meal glucose responses [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-- A practical whole-food snack that can support satiety [[3]](#food-source-3).
-- Almond protein is relatively low in lysine; include varied protein sources, particularly legumes [[4]](#food-source-4).
+- **Vitamin E and antioxidant defence.** Vitamin E helps limit oxidative damage to fats in cell membranes. Vitamin C can help regenerate vitamin E in experimental systems [[7]](#food-source-7).
+- **A useful snack swap.** Trials comparing almonds with other snacks have measured effects on blood lipids, post-meal glucose or fullness. Findings apply to the swaps studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -413,7 +409,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
     },
     {
       "pattern": "antioxidant-network-support",
-      "explanation": "Almonds provide vitamin E alongside foods that provide vitamin C and other nutrients involved in antioxidant defence."
+      "explanation": "Almonds supply vitamin E alongside vitamin C from peppers, kiwifruit or oranges. These nutrients contribute to antioxidant defence in different parts of cells and tissues."
     }
   ]}
   foodId={frontMatter.id}
@@ -455,3 +451,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 <span id="food-source-6" />
 
 [6] Taylor et al. (2018). [The effects of ‘activating’ almonds on consumer acceptance and gastrointestinal tolerance](/docs/papers/BRAIN-Diet-References#taylor_activating_almonds_2018). 30 g/day soaked almonds did not improve gastrointestinal tolerance or acceptance; whole soaked almonds had higher phytate than unsoaked (563 vs 531 mg/100 g).
+
+<span id="food-source-7" />
+
+[7] Packer, Slater & Willson (1979). [Direct observation of a free radical interaction between vitamin E and vitamin C](/docs/papers/BRAIN-Diet-References#packer_vitamin_ec_1979). Experiment demonstrating the chemical interaction.

@@ -144,6 +144,7 @@ export default function FoodRecipes({ tag, withHeading = false }: FoodRecipesPro
         </div>
       </details>
     </div>
+    <div data-food-benefits-after-recipes="" />
   </>)
 }
 
