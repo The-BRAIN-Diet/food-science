@@ -143,6 +143,10 @@ export const benefitServing = {grams: 85, preparation: "edible clam meat, weighe
   "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
 }}
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodOverview>
 
 Clams are lean shellfish that supply protein and vitamin B12. Species, edible portion and preparation determine how much a serving provides.
@@ -165,7 +169,7 @@ Clams supply all nine indispensable amino acids.
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** In the mixed-species record, 85 g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12. Use a matching cooked record for a portion weighed after cooking.
+- **Portions & frequency.** In the mixed-species record, {benefitServing.grams} g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12 and {omega3Serving} [[2]](#food-source-2). Use a matching cooked record for a portion weighed after cooking. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 - **Shellfish safety (US CDC guidance).** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>

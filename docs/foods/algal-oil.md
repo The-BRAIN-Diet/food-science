@@ -108,7 +108,7 @@ Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is
 
 <NutritionalGuidanceAndSafety>
 
-- **Product serving.** Use the product’s measured serving and check its declared DHA and EPA amounts. Algal omega-3 products are sold as capsules or measured liquids.
+- **Product serving.** Check what the label declares per capsule or measured liquid serving. DHA-rich products supply DHA. If a combined product declares both EPA and DHA, add those amounts and compare the total with the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461). Leave EPA unquantified if the label gives no EPA amount.
 
 </NutritionalGuidanceAndSafety>
 

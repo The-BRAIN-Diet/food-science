@@ -510,6 +510,8 @@ nutrition_amino_acid_profiles:
 import NutritionTable from '@site/src/components/NutritionTable';
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview hasScience>
 
 Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
@@ -530,6 +532,8 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 }}
 
 
+export const omega3Serving = formatEpaDhaServing(benefitServing.observations.EPA.value, benefitServing.observations.DHA.value, benefitServing.grams);
+
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
@@ -542,7 +546,7 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of cooked salmon provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
+- **Portions & frequency.** An {benefitServing.grams} g cooked portion of farmed Atlantic salmon provides protein and {omega3Serving} [[6]](#food-source-6). Use the cooked weight when portioning a cooked fillet. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 - **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).

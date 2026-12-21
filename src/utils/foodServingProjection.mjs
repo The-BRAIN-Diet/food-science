@@ -1,5 +1,5 @@
 import {scaleNutrient} from './recipeNutritionCalculate.mjs';
-import {efsaAdultComparison, efsaAdultReference} from './nutrientReference.mjs';
+import {efsaAdultComparison, efsaAdultEpaDhaComparison, efsaAdultReference} from './nutrientReference.mjs';
 import {usdaVitaminAReferenceAmount} from './usda-vitamin-a-components.mjs';
 
 export const benefitReferenceKeys = {
@@ -55,4 +55,18 @@ export function foodServingProjection(name, observation, grams) {
   const amounts = percentages.map(Math.round).sort((a, b) => a - b);
   const percent = amounts.length ? (amounts[0] === amounts.at(-1) ? amounts[0] : amounts.join('–')) : null;
   return {scaled, basis: basis ?? benefitReferences[name]?.basis, percent};
+}
+
+/** Both per-100 g values must describe the same material and preparation as the portion. */
+export function formatEpaDhaServing(epaMgPer100g, dhaMgPer100g, grams) {
+  if (!Number.isFinite(grams) || grams <= 0) return null;
+  const epa = scaleNutrient(epaMgPer100g, grams);
+  const dha = scaleNutrient(dhaMgPer100g, grams);
+  if (epa.status !== 'numeric' || dha.status !== 'numeric') return null;
+  const comparison = efsaAdultEpaDhaComparison(epa.value, dha.value);
+  if (!comparison) return null;
+  const target = efsaAdultReference('epa_dha_mg').targets[0];
+  const amount = Math.round(comparison.amount).toLocaleString('en-GB');
+  const percent = Math.round(comparison.percentages[0]);
+  return `${amount} mg EPA and DHA combined (about ${percent}% of the EFSA adult adequate intake of ${target} mg/day)`;
 }

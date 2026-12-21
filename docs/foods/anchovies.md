@@ -200,6 +200,8 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, protein, **niacin**, **selenium**, and useful **calcium**, together with sodium from curing [[3]](#food-source-3).
@@ -215,6 +217,8 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 }}
 
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
@@ -225,7 +229,7 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. This portion provides about 550 mg sodium, so taste the dish before adding salt [[3]](#food-source-3).
+- **Portions & frequency.** About {benefitServing.grams} g of drained anchovy fillets used as a seasoning provides {omega3Serving} [[3]](#food-source-3). The same portion provides about 550 mg sodium, so taste the dish before adding salt. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 
 </NutritionalGuidanceAndSafety>
 

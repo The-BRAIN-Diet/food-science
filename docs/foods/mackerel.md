@@ -229,6 +229,8 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Atlantic mackerel supplies two marine omega-3 fats with different roles. DHA is a building block of nerve-cell membranes, where cells receive and send signals. EPA can be used to make lipid signals involved in regulating inflammation. The raw Atlantic mackerel record contains about 1.40 g DHA and 0.90 g EPA per 100 g.
@@ -244,6 +246,8 @@ export const benefitServing = {
     EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   },
 }
+
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -261,7 +265,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** For a fillet weighed before cooking, the USDA example uses {benefitServing.grams} g edible raw Atlantic mackerel. This provides about 1.57 g DHA and 1.01 g EPA on the raw-weight basis. Cooked and smoked mackerel use separate composition records [[5]](#food-source-5).
+- **Portions & frequency.** A {benefitServing.grams} g edible Atlantic mackerel fillet weighed before cooking provides {omega3Serving} on that raw-weight basis [[5]](#food-source-5). Use the matching record if weighing cooked or smoked mackerel. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 
 </NutritionalGuidanceAndSafety>
 

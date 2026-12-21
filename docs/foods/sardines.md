@@ -328,6 +328,8 @@ nutrition_amino_acid_profiles:
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Sardines bring together marine omega-3 fats and vitamin B12. Canned sardines with their soft bones also provide calcium, which helps maintain bones and supports muscle function. The composition here applies to Atlantic sardines canned in oil, drained and eaten with their bones [[5]](#food-source-5).
@@ -342,10 +344,12 @@ export const benefitServing = {grams: 85, preparation: 'Atlantic sardines, canne
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 85 g drained portion of bone-in sardines provides about 402 mg EPA, 433 mg DHA, 325 mg calcium and 7.6 µg vitamin B12 [[5]](#food-source-5). Check the label when choosing boneless or differently packed products.
+- **Portions & frequency.** An illustrative {benefitServing.grams} g drained portion of bone-in sardines provides {omega3Serving}, about 325 mg calcium and 7.6 µg vitamin B12 [[5]](#food-source-5). Check the label when choosing boneless or differently packed products. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

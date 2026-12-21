@@ -255,6 +255,8 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Zinc is a distinctive feature of oysters. It supports immune defences and helps proteins and enzymes involved in normal cell signalling work. Oysters also provide vitamin B12, which helps maintain the insulation around nerve fibres. Zinc and B12 vary by species and preparation, so the figures for one type cannot be assumed for another.
@@ -270,8 +272,11 @@ export const benefitServing = {
     'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
     Zinc: {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
     Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+    EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   },
 }
+
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -289,7 +294,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Six medium raw wild Eastern oysters weigh about {benefitServing.grams} g without their shells and provide about 33 mg of zinc. This example exceeds the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to eat a portion of this size [[5]](#food-source-5) [[7]](#food-source-7).
+- **Portions & frequency.** Six medium raw wild Eastern oysters weigh about {benefitServing.grams} g without their shells and provide about 33 mg of zinc. This example exceeds the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to eat a portion of this size [[5]](#food-source-5) [[7]](#food-source-7). This portion supplies {omega3Serving} [[5]](#food-source-5). [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
 
@@ -400,17 +405,20 @@ The USDA records describe specific oyster forms. Cooked Pacific oysters have a h
     'BRS2-FM1-PM1::PM1-DIT-4',
     'BRS3-FM2-PM4::PM4-DIT-2',
     'BRS3-FM2-PM4::PM4-DIT-1',
+    'BRS3-FM3-PM8::PM8-DIT-1',
   ]}
   consolidateByPm
   supportingPms={{
     'BRS2-FM1-PM1::PM1-DIT-4': ['BRS2-FM1-PM4'],
     'BRS3-FM2-PM4::PM4-DIT-1': ['BRS3-FM2-PM5', 'BRS3-FM2-PM6'],
+    'BRS3-FM3-PM8::PM8-DIT-1': ['BRS-X(ECS-PM2)'],
   }}
   summaryBenefits={{
     'BRS1-FM1-PM3::PM3-DIT-1': 'Iron helps an enzyme make L-DOPA, the starting material for dopamine and other nerve-cell messengers.',
     'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to turn homocysteine back into methionine. This lets cells reuse the building blocks they need for normal function.',
     'BRS3-FM2-PM4::PM4-DIT-2': 'Zinc helps hold the shape of an antioxidant enzyme that protects cells by converting a reactive oxygen compound into a form other enzymes can clear. The percentage uses the highest EFSA adult population reference intake for zinc.',
     'BRS3-FM2-PM4::PM4-DIT-1': 'Selenium helps enzymes clear peroxides, which can damage cells when they accumulate.',
+    'BRS3-FM3-PM8::PM8-DIT-1': 'EPA provides a building block for signalling molecules that help bring inflammation to a close.',
   }}
 />
 

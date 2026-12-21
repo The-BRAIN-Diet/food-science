@@ -171,6 +171,8 @@ substance_review_candidates:
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Scallops provide protein with little fat, alongside vitamin B12 and selenium [[4]](#food-source-4). The raw mixed-species record contains about 12 g protein per 100 g. Taurine has also been reported in raw scallops, although that separate source does not establish an amount for this composition record [[3]](#food-source-3).
@@ -182,10 +184,12 @@ export const benefitServing = {grams: 100, preparation: 'mixed-species scallops,
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 100 g of edible scallop, weighed raw before cooking, contains about 12 g protein, 1.4 µg vitamin B12 and 13 µg selenium [[4]](#food-source-4).
+- **Portions & frequency.** An illustrative {benefitServing.grams} g of edible scallop weighed raw before cooking provides about 12 g protein, 1.4 µg vitamin B12 and {omega3Serving} [[4]](#food-source-4). Use the raw weight when portioning before cooking. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>

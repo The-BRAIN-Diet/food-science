@@ -637,8 +637,10 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   if (consolidatedRelationships && supportingPms) {
     for (const relationship of selected) {
       const related = relationships.filter(input =>
-        input.brs === relationship.brs && !principalPms.has(input.pm) &&
-        supportingPms[relationship.id]?.includes(input.pm));
+        !principalPms.has(input.pm) &&
+        supportingPms[relationship.id]?.includes(input.pm) &&
+        (input.brs === relationship.brs ||
+          Boolean(relationship.substance_page) && input.substance_page === relationship.substance_page));
       if (!related.length) continue;
       consolidatedRelationships.set(relationship.id, related);
       related.forEach(input => principalPms.add(input.pm));

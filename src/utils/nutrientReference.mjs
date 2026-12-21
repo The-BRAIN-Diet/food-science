@@ -146,6 +146,13 @@ export const ADULT_REFERENCE_INTAKE = Object.fromEntries(
 export const EFSA_ADULT_REFERENCE_SOURCE = "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
 
 const EFSA_ADULT_REFERENCES = {
+  epa_dha_mg: {
+    targets: [250],
+    basis: "ai",
+    unit: "mg/day",
+    population: "adults",
+    source: "https://doi.org/10.2903/j.efsa.2010.1461",
+  },
   vitamin_b12_ug: {targets: [4], basis: "ai"},
   vitamin_c_mg: {targets: [110, 95], basis: "pri"},
   vitamin_e_mg: {targets: [13, 11], basis: "ai"},
@@ -174,4 +181,12 @@ export function efsaAdultComparison(key, amount) {
   const ref = EFSA_ADULT_REFERENCES[key]
   if (!ref || typeof amount !== "number" || !Number.isFinite(amount)) return null
   return {basis: ref.basis, percentages: ref.targets.map((target) => (amount / target) * 100)}
+}
+
+/** Compare EPA and DHA amounts in mg from the same serving or intake period. */
+export function efsaAdultEpaDhaComparison(epaMg, dhaMg) {
+  if (!Number.isFinite(epaMg) || !Number.isFinite(dhaMg) || epaMg < 0 || dhaMg < 0) return null
+  const amount = epaMg + dhaMg
+  const comparison = efsaAdultComparison("epa_dha_mg", amount)
+  return comparison && {amount, ...comparison}
 }

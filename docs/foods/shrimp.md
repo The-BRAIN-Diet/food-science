@@ -141,6 +141,8 @@ substance_review_candidates: []
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
+import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Shrimp provide lean protein, selenium and vitamin B12. Selenium is used in enzymes that protect cells from oxidative damage. The composition table describes a raw, mixed-species USDA record that may include moisture-retaining additives, which matters when comparing sodium with a particular product [[4]](#food-source-4).
@@ -151,10 +153,12 @@ export const benefitServing = {grams: 100, preparation: 'mixed-species shrimp, w
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
+export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 100 g of edible shrimp, weighed raw before cooking, contains about 14 g protein and 30 µg selenium in the USDA record. The same record reports 566 mg sodium, so compare product labels [[4]](#food-source-4).
+- **Portions & frequency.** An illustrative {benefitServing.grams} g edible shrimp portion weighed raw before cooking provides about 14 g protein, 30 µg selenium and {omega3Serving} [[4]](#food-source-4). The same record reports 566 mg sodium, so compare product labels. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
