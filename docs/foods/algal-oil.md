@@ -89,22 +89,15 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is part of brain and retinal cell membranes. Some oils are formulated mainly for DHA, while others provide both DHA and EPA. Check the product label for the amounts of each [[1]](#food-source-1) [[3]](#food-source-3).
+Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is part of brain and retinal cell membranes. Some oils are formulated mainly for DHA, while others provide both DHA and EPA. [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
-
-<FoodKeyNutritionalHighlights>
-
-- **DHA** is the principal long-chain omega-3 in DHA-rich formulations [[1]](#food-source-1).
-- **EPA in combined formulations.** Some algal oils provide EPA, a fatty acid the body can use to make signals that help bring inflammation to a close. Check the label for EPA because its amount varies by product [[1]](#food-source-1) [[5]](#food-source-5).
-
-</FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
@@ -119,11 +112,6 @@ Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is
 
 ## Food Context
 
-### Sourcing
-
-- Distinguish **DHA-rich** oils from **combined EPA/DHA** oils; read DHA and EPA milligrams on the label [[1]](#food-source-1) [[3]](#food-source-3).
-- Algal oil is a vegetarian omega-3 supplement source; available products cover a wide range of doses and forms [[3]](#food-source-3).
-
 ### Storage
 
 - Store away from heat and light. Follow the label if it calls for refrigeration, and use the oil within its stated shelf life.
@@ -135,8 +123,6 @@ Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is
 <FoodRecipes tag="Algal Oil" withHeading />
 
 ## Substances
-
-DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA is shown only as a formulation-specific substance, supported by the combined EPA/DHA row; it is not assumed to be present in meaningful amounts in DHA-focused oils.
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
