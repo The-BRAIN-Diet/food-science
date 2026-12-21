@@ -283,7 +283,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <FoodKeyNutritionalHighlights>
 
-- **Marine omega-3s.** The USDA raw Pacific oyster record provides more than twice as much EPA and DHA combined per 100 g as the raw wild Eastern record. Species and food form matter when estimating how much omega-3 a portion provides [[5]](#food-source-5) [[8]](#food-source-8).
+- **Marine omega-3s.** The USDA raw Pacific record reports more than twice the combined EPA and DHA per 100 g in the raw wild Eastern estimate. Species and preparation matter when comparing oyster records [[5]](#food-source-5) [[8]](#food-source-8).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -295,7 +295,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Six medium raw wild Eastern oysters ({benefitServing.grams} g edible flesh) provide about {Math.round(omega3Serving.amountMg)} mg of EPA and DHA combined, just over the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). The same portion provides about 33 mg of zinc, above the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to have a portion this size [[7]](#food-source-7).
+- **Portions & frequency.** For six medium raw wild Eastern oysters ({benefitServing.grams} g edible flesh), USDA estimates about {Math.round(omega3Serving.amountMg)} mg of EPA and DHA combined, just over the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). The same portion provides about 33 mg of zinc, above the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to have a portion this size [[7]](#food-source-7).
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
 
@@ -331,7 +331,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 export const oysterOmega3Keys = ['epa_mg', 'dha_mg', 'epa_cooked_usda_174250', 'dha_cooked_usda_174250']
 
 export const oysterOmega3Records = [
-  {label: 'Eastern, raw', reference: '#food-source-5', epa: frontMatter.nutrition_per_100g.epa_mg, dha: frontMatter.nutrition_per_100g.dha_mg},
+  {label: 'Eastern, raw (USDA estimate)', chartLabel: 'Eastern, raw*', reference: '#food-source-5', epa: frontMatter.nutrition_per_100g.epa_mg, dha: frontMatter.nutrition_per_100g.dha_mg},
   {label: 'Pacific, raw', reference: '#food-source-8', epa: 438, dha: 250},
   {label: 'Pacific, cooked (USDA estimate)', reference: '#food-source-3',
     epa: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['epa_mg', 'epa_cooked_usda_174250'].includes(row.key)).value,
@@ -354,7 +354,7 @@ export const oysterOmega3BarScale = 280 / 700
 
 ### EPA and DHA across oyster records
 
-Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is a USDA estimate. The cooked EPA and DHA entries have zero data points, so the table does not show a measured effect of cooking [[3]](#food-source-3) [[8]](#food-source-8).
+Amounts are in mg per 100 g of edible oyster flesh. The raw wild Eastern and cooked Pacific EPA and DHA entries are USDA estimates with zero analytical data points. The raw Pacific entries have two data points each. These separate records do not measure changes caused by cooking [[3]](#food-source-3) [[5]](#food-source-5) [[8]](#food-source-8).
 
 <table>
   <thead><tr><th scope="col">USDA oyster record</th><th scope="col">EPA</th><th scope="col">DHA</th><th scope="col">EPA + DHA</th></tr></thead>
@@ -369,16 +369,16 @@ Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is
 </table>
 
 <figure className="scientific-lesson-concept-chart">
-  <figcaption>EPA and DHA in the two raw USDA records (mg per 100 g edible portion)</figcaption>
+  <figcaption>EPA and DHA in the two raw USDA records (mg per 100 g edible portion). *Eastern values are USDA estimates.</figcaption>
   <svg viewBox="0 0 474 120" role="img" aria-labelledby="oyster-omega3-title oyster-omega3-desc" fontSize="13">
     <title id="oyster-omega3-title">EPA and DHA in the raw Eastern and Pacific oyster records</title>
     <desc id="oyster-omega3-desc">{oysterOmega3ChartRecords.map(({label, epa, dha}) => label + ': ' + epa + ' mg EPA and ' + dha + ' mg DHA').join('. ')}</desc>
-    {oysterOmega3ChartRecords.map(({label, epa, dha}, index) => {
+    {oysterOmega3ChartRecords.map(({label, chartLabel, epa, dha}, index) => {
       const y = 10 + index * 36;
       const epaWidth = epa * oysterOmega3BarScale;
       const dhaWidth = dha * oysterOmega3BarScale;
       return <g key={label}>
-        <text x="0" y={y + 15} fill="currentColor">{label}</text>
+        <text x="0" y={y + 15} fill="currentColor">{chartLabel ?? label}</text>
         <rect x="124" y={y} width={epaWidth} height="20" fill="var(--ifm-color-primary)" />
         <rect x={124 + epaWidth} y={y} width={dhaWidth} height="20" fill="currentColor" opacity="0.45" />
         <text x={132 + epaWidth + dhaWidth} y={y + 15} fill="currentColor">{(epa + dha).toLocaleString('en-GB')}</text>
@@ -451,7 +451,7 @@ Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is
 
 <span id="food-source-5" />
 
-[5] USDA Agricultural Research Service (2018). [Mollusks, oyster, eastern, wild, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_171978). Matches the raw wild Eastern oyster headline composition panel.
+[5] USDA Agricultural Research Service (2018). [Mollusks, oyster, eastern, wild, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_171978). Matches the raw wild Eastern oyster headline composition panel. EPA (row 1655319) and DHA (row 1655315) have zero analytical data points and USDA derivation code RA, a recipe-based estimate.
 
 <span id="food-source-6" />
 
