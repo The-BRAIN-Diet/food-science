@@ -228,7 +228,7 @@ export const benefitServing = {grams: 60, preparation: 'boiled, drained asparagu
 ### Preparation
 
 - Shave tender spears into [cabbage slaw](/docs/recipes/sides/asparagus-coleslaw/) or briefly steam them for a softer bite.
-- **Use the trimmings.** Wash and simmer the woody bases in unsalted water to flavour soup. Strain stringy pieces, then add tender spears. You can also use unsalted asparagus cooking water in the soup. Retaining the water keeps any soluble material that entered it, but the amount of inulin recovered is unknown.
+- **Use the trimmings.** Wash and simmer the woody bases in unsalted water to make [asparagus, leek and potato soup](/docs/recipes/dinner/woody-end-asparagus-soup/). Strain stringy pieces, then add tender spears. You can also use unsalted asparagus cooking water in the soup. Retaining the water keeps any soluble material that entered it, but the amount of inulin recovered is unknown.
 
 </section>
 
