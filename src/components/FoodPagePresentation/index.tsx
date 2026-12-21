@@ -241,7 +241,7 @@ export function FoodStudyDetails({children}: {children: ReactNode}) {
 export type FoodEvidenceRow = {
   id: string;
   brs: string;
-  accent?: 'circadian';
+  accent?: 'circadian' | 'ecs';
   heading: string;
   preview: string;
   context: string;
@@ -566,6 +566,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
         const evidenceHref = '#' + row.id;
         const systemHref = row.accent === 'circadian'
           ? '/docs/biological-targets/brs-x/circadian/brs-x-circadian'
+          : row.accent === 'ecs' ? '/docs/biological-targets/brs-x/ecs/brs-x-ecs'
           : system?.href;
         return <tr key={row.id} data-brs={row.accent ?? row.brs}>
           <td><a href={evidenceHref}><strong>{topics?.[row.id] ?? row.preview}</strong></a>
