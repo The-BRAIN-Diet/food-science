@@ -332,8 +332,6 @@ nutrition_amino_acid_profiles:
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
-
 <FoodOverview>
 
 Tuna brings together protein, selenium and the marine omega-3 fats EPA and DHA. The raw bluefin sample also provides niacin, which helps cells release energy from food. The reference composition applies to raw bluefin. Species and products such as canned tuna can have different nutrient profiles [[1]](#food-source-1) [[3]](#food-source-3).
@@ -347,7 +345,9 @@ export const benefitServing = {grams: 85, preparation: 'Fish, tuna, fresh, bluef
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
@@ -361,7 +361,7 @@ Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 
 </FoodKeyNutritionalHighlights>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative {benefitServing.grams} g portion of bluefin weighed raw before cooking provides about 20 g protein and {omega3Serving} [[3]](#food-source-3). Vary fish choices across the week. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** A modest bluefin portion ({benefitServing.grams} g weighed before cooking) provides about 20 g protein and {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, about four times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) in the raw bluefin record [[3]](#food-source-3). Vary fish choices across the week and check the species. Other tuna products can differ in omega-3 content and mercury exposure.
 - **Pregnancy and planning pregnancy.** UK NHS advice limits tuna to two steaks (about 140 g each when cooked) or four medium cans a week because of mercury exposure [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>

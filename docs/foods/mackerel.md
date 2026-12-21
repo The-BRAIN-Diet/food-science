@@ -229,7 +229,7 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
@@ -247,7 +247,7 @@ export const benefitServing = {
   },
 }
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -265,7 +265,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A {benefitServing.grams} g edible Atlantic mackerel fillet weighed before cooking provides {omega3Serving} on that raw-weight basis [[5]](#food-source-5). Use the matching record if weighing cooked or smoked mackerel. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** An Atlantic mackerel fillet is a concentrated source of marine omega-3s. The reference fillet ({benefitServing.grams} g edible weight before cooking) supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA and DHA combined, roughly ten times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). That makes it a substantial contribution in a varied seafood rotation. Use a matching record for fillets weighed after cooking or smoking.
 
 </NutritionalGuidanceAndSafety>
 

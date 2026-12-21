@@ -171,7 +171,7 @@ substance_review_candidates:
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
@@ -184,12 +184,12 @@ export const benefitServing = {grams: 100, preparation: 'mixed-species scallops,
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative {benefitServing.grams} g of edible scallop weighed raw before cooking provides about 12 g protein, 1.4 µg vitamin B12 and {omega3Serving} [[4]](#food-source-4). Use the raw weight when portioning before cooking. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** Scallops suit meals where you want a lean seafood protein. About {benefitServing.grams} g weighed before cooking provides roughly 12 g protein and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, about two-fifths of the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). Oily fish can provide a larger omega-3 contribution on other days.
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
@@ -236,7 +236,7 @@ Scallops add shellfish protein to meals based on grains or pulses. The raw recor
   "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate to recycle homocysteine into methionine. This supports methylation, which cells use to regulate many of their processes.",
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
 }}
-  patternContributions={[{"pattern": "marine-foods", "explanation": "Adds a lean shellfish protein option alongside oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Scallops add a lean shellfish protein alongside the plant proteins in a meal."}]}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Scallops add lean shellfish protein and some EPA and DHA to a rotation that includes richer omega-3 sources such as oily fish."}, {"pattern": "protein-diversity", "explanation": "Scallops add a lean shellfish protein alongside the plant proteins in a meal."}]}
 >
 
 **Taurine and composition.** The taurine review compiles observations on different foods and discusses a possible cardiovascular role [[2]](#food-source-2) [[3]](#food-source-3). It does not show a cardiovascular effect from eating scallops. The USDA panel is a separate raw mixed-species record [[4]](#food-source-4). The FAO report explains protein quality assessment [[1]](#food-source-1).

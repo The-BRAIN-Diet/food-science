@@ -227,9 +227,9 @@ export const benefitServing = {grams: 100, preparation: "herring, weighed raw be
   "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: "mg"},
 }}
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodOverview>
 
@@ -249,7 +249,7 @@ Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and D
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A {benefitServing.grams} g raw-weight Atlantic herring fillet provides {omega3Serving}, 13.7 µg vitamin B12, 36.5 µg selenium and 4.2 µg vitamin D [[5]](#food-source-5). Check salt on the label when choosing cured or pickled herring. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** A {benefitServing.grams} g Atlantic herring fillet, weighed raw, supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g of EPA and DHA combined, several times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). When choosing between fresh and preserved herring, check the salt content of smoked and pickled products.
 
 </NutritionalGuidanceAndSafety>
 

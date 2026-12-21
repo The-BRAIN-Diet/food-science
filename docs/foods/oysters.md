@@ -255,11 +255,11 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
-Zinc is a distinctive feature of oysters. It supports immune defences and helps proteins and enzymes involved in normal cell signalling work. Oysters also provide vitamin B12, which helps maintain the insulation around nerve fibres. Zinc and B12 vary by species and preparation, so the figures for one type cannot be assumed for another.
+Oysters combine marine omega-3 fats with unusually concentrated zinc and substantial vitamin B12. Zinc supports immune defences and vitamin B12 helps maintain the insulation around nerve fibres. EPA and DHA content differs by species and preparation, so the reference figures depend on which oysters you choose [[3]](#food-source-3) [[5]](#food-source-5) [[8]](#food-source-8).
 
 </FoodOverview>
 
@@ -276,7 +276,7 @@ export const benefitServing = {
   },
 }
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -294,7 +294,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Six medium raw wild Eastern oysters weigh about {benefitServing.grams} g without their shells and provide about 33 mg of zinc. This example exceeds the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to eat a portion of this size [[5]](#food-source-5) [[7]](#food-source-7). This portion supplies {omega3Serving} [[5]](#food-source-5). [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** Six medium raw wild Eastern oysters ({benefitServing.grams} g edible flesh) provide about {Math.round(omega3Serving.amountMg)} mg of EPA and DHA combined, just over the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). The same portion provides about 33 mg of zinc, above the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to have a portion this size [[7]](#food-source-7).
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
 
@@ -395,7 +395,7 @@ The USDA records describe specific oyster forms. Cooked Pacific oysters have a h
   {
     "pattern": "marine-foods",
     "complementaryWhenCovered": true,
-    "explanation": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."
+    "explanation": "Oysters diversify marine food intake by providing EPA and DHA alongside particularly rich contributions of zinc and vitamin B12. They complement oily fish with a different mix of nutrients."
   }
 ]}
   foodId={frontMatter.id}

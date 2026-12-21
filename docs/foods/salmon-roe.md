@@ -326,7 +326,7 @@ substance_review_candidates: []
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
@@ -341,12 +341,12 @@ export const benefitServing = {grams: 15, preparation: 'Chum salmon (Oncorhynchu
   'Vitamin E': {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
 }}
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative {benefitServing.grams} g garnish of salted chum salmon roe provides {omega3Serving}, about 7 µg vitamin B12 and 137 mg sodium [[8]](#food-source-8). Use it as a garnish and compare product labels for salt. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** Even a garnish-sized spoonful of salted chum salmon roe ({benefitServing.grams} g) supplies more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461), with about {Math.round(omega3Serving.amountMg)} mg EPA plus DHA. It also provides about 7 µg vitamin B12 and adds about 137 mg sodium [[8]](#food-source-8). Compare product labels for salt.
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

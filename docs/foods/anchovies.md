@@ -200,13 +200,13 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
 Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, protein, **niacin**, **selenium**, and useful **calcium**, together with sodium from curing [[3]](#food-source-3).
 
-Within a BRAIN-aligned pattern they are a compact, shelf-stable marine omega-3 seasoning and protein rather than a large fillet portion. Typical salad or dressing amounts are small; the composition values reflect the drained canned record rather than an assumed fresh fish [[1]](#food-source-1) [[2]](#food-source-2).
+Their concentrated flavour makes them useful in small amounts, including in dressings and sauces. The composition figures describe the canned fillets after draining [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -217,7 +217,7 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 }}
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -229,7 +229,7 @@ export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of drained anchovy fillets used as a seasoning provides {omega3Serving} [[3]](#food-source-3). The same portion provides about 550 mg sodium, so taste the dish before adding salt. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** Even a small amount of anchovy used to season a meal can make a substantial omega-3 contribution. About {benefitServing.grams} g of drained canned fillets supplies around {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, more than the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[3]](#food-source-3). It also adds about 550 mg sodium, so taste the dish before adding salt.
 
 </NutritionalGuidanceAndSafety>
 
@@ -247,7 +247,6 @@ export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.
 ### Preparation
 
 - Mash or blend drained fillets into dressings rather than frying them in additional oil.
-- Taste the dish before adding salt; anchovies, capers and cheese often already season it.
 
 </section>
 

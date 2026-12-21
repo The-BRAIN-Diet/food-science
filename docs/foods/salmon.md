@@ -510,7 +510,7 @@ nutrition_amino_acid_profiles:
 import NutritionTable from '@site/src/components/NutritionTable';
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview hasScience>
 
@@ -532,7 +532,7 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 }}
 
 
-export const omega3Serving = formatEpaDhaServing(benefitServing.observations.EPA.value, benefitServing.observations.DHA.value, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(benefitServing.observations.EPA.value, benefitServing.observations.DHA.value, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -546,8 +546,7 @@ export const omega3Serving = formatEpaDhaServing(benefitServing.observations.EPA
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An {benefitServing.grams} g cooked portion of farmed Atlantic salmon provides protein and {omega3Serving} [[6]](#food-source-6). Use the cooked weight when portioning a cooked fillet. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
-- **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
+- **Portions & frequency.** A small cooked fillet of farmed Atlantic salmon ({benefitServing.grams} g) provides complete protein and about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA plus DHA. That is more than seven times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[6]](#food-source-6), so even a modest salmon portion can make a substantial contribution across a varied week of meals.
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
 

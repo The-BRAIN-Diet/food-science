@@ -141,7 +141,7 @@ substance_review_candidates: []
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-import {formatEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
@@ -153,12 +153,12 @@ export const benefitServing = {grams: 100, preparation: 'mixed-species shrimp, w
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
-export const omega3Serving = formatEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative {benefitServing.grams} g edible shrimp portion weighed raw before cooking provides about 14 g protein, 30 µg selenium and {omega3Serving} [[4]](#food-source-4). The same record reports 566 mg sodium, so compare product labels. [EFSA fats reference](https://www.efsa.europa.eu/en/efsajournal/pub/1461).
+- **Portions & frequency.** About {benefitServing.grams} g of shrimp weighed before cooking provides roughly 14 g protein and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, just over half the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). The raw mixed-species reference contains 566 mg sodium in this amount and may include moisture-retaining additives. Compare labels when choosing packaged shrimp.
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
@@ -204,7 +204,7 @@ Shrimp can complement plant protein from peas or beans in a mixed meal. The raw 
   publicContributions={{
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
 }}
-  patternContributions={[{"pattern": "marine-foods", "explanation": "Adds a lean shellfish protein option alongside oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Shrimp supply shellfish protein that complements pulses or grains in a meal."}]}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Shrimp contribute lean protein, selenium and a moderate amount of EPA and DHA, complementing oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Shrimp supply shellfish protein that complements pulses or grains in a meal."}]}
 >
 
 **Raw shrimp and canned shrimp.** The main panel describes raw mixed-species shrimp [[4]](#food-source-4). The separate betaine measurement concerns canned shrimp and cannot be carried across to the raw panel [[3]](#food-source-3). The omega-3 review and protein cohort study provide wider context, without determining a shrimp-specific dietary effect [[1]](#food-source-1) [[2]](#food-source-2).
