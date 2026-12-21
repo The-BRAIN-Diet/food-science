@@ -230,7 +230,7 @@ function hasNutritionLayer(fm) {
  * Canonical structure checks (dark-chocolate schema).
  * @returns {Array<{slug: string, issues: string[]}>}
  */
-export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter = null) {
+export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter = null, independentReviews) {
   const dirAbs = path.resolve(process.cwd(), foodsDir)
   const slugs = getFoodSlugs(foodsDir).filter((s) => !slugFilter || s === slugFilter)
   const failures = []
@@ -253,7 +253,14 @@ export function runCanonicalValidation(foodsDir = FOODS_DIR_DEFAULT, slugFilter 
         (!legacyLayouts.has(slug) || patternAudit.foods[slug])) {
       issues.push("New or reviewed food pages must use the integrated food-page layout.")
     }
-    if (fm.food_page_layout === "integrated") issues.push(...patternDispositionIssues(slug, content))
+    if (fm.food_page_layout === "integrated") {
+      const decisions = independentReviews?.[slug]?.patterns;
+      const canonical = decisions && Object.fromEntries(Object.entries(decisions).map(([id, entry])=>[id,{
+        disposition:{visible:"authored",covered:"covered",gap:"deferred",none:"no-distinct-basis"}[entry.disposition],
+        reason:entry.reason,
+      }]));
+      issues.push(...patternDispositionIssues(slug, content, canonical));
+    }
     if (/\bRelated mechanism records\b/i.test(content)) {
       issues.push("Explore the Evidence must use selected contributions and supporting studies, without a generic mechanism list.")
     }

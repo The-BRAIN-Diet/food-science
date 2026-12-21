@@ -6106,6 +6106,59 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "beard_iron_2003",
+          "erikson_iron_2000"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human intake-to-dopamine responsiveness and clinical benefit were not established; the direct dopamine-metabolite evidence assessed here is preclinical deficiency evidence."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM3",
+      "biological_mechanism": "Maintain appropriately regulated dopamine synthesis, storage, release, receptor signalling, reuptake and metabolism across changing functional demand.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "lamb",
       "food_title": "Lamb",
       "food_material": "Lamb, ground, raw",
@@ -17123,6 +17176,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F2"
+        ],
+        "citation_keys": [
+          "beard_iron_2003"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human intake-to-noradrenaline responsiveness and clinical benefit were not established; the cited dopamine-metabolite and developmental evidence is not a noradrenaline-dosing trial."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM4",
+      "biological_mechanism": "Support noradrenergic alertness and executive control so attention and arousal stay appropriately engaged.",
+      "dietary_input": "Iron",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "lamb",
       "food_title": "Lamb",
       "food_material": "Lamb, ground, raw",
@@ -22574,6 +22679,61 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "liver",
+      "food_title": "Liver (beef)",
+      "food_material": "Beef, variety meats and by-products, liver, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/liver.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "goldstein_catecholamine_2026",
+          "vendelboe_dbh_2016",
+          "scheiber_metabolism_2014",
+          "lutsenko_copper_2019"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Copper is required by the enzyme. Genetic copper-trafficking disease and animal deficiency models are not evidence that extra dietary copper raises brain noradrenaline when copper status is adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM4",
+      "biological_mechanism": "Support noradrenergic alertness and executive control so attention and arousal stay appropriately engaged.",
+      "dietary_input": "Copper",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -24476,7 +24636,7 @@
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_material": "Cherries, sour, red, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -24674,6 +24834,103 @@
         "Ascorbate is required in the reaction. That does not show that ordinary dietary vitamin C increases human brain noradrenaline or improves attention when vitamin C status is adequate."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM4",
+      "biological_mechanism": "Support noradrenergic alertness and executive control so attention and arousal stay appropriately engaged.",
+      "dietary_input": "Vitamin C (ascorbate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-c",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "comparison_group": null,
+          "low": 62,
+          "high": 62,
+          "display": "62 mg"
+        },
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "goldstein_catecholamine_2026",
+          "vendelboe_dbh_2016",
+          "harrison_vitamin_2009"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Ascorbate is required in the reaction. That does not show that ordinary dietary vitamin C increases human brain noradrenaline or improves attention when vitamin C status is adequate."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-c [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
     },
     {
       "brs": "BRS1",
@@ -29106,6 +29363,59 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Iron is required by the hydroxylase. That is not evidence that extra dietary iron raises brain serotonin when iron status is adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM5",
+      "biological_mechanism": "Support serotonergic signalling so mood stability, inhibition, and behavioural regulation remain well grounded.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F2"
+        ],
+        "citation_keys": [
+          "fitzpatrick_aromatic_1999",
+          "fanet_tetrahydrobioterin_2021"
+        ]
+      },
+      "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -39710,6 +40020,62 @@
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F1",
+          "PM7-F2",
+          "PM7-F3"
+        ],
+        "citation_keys": [
+          "mcnamara_role_2006",
+          "patrick_role_2019",
+          "liu_higher_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Diet can provide DHA for membrane incorporation. That does not establish an ADHD treatment effect or a human dosing rule from the porcine phospholipid comparison."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM3)",
+      "pm": "BRS1-FM3-PM7",
+      "biological_mechanism": "Deliver and integrate DHA into neuronal membranes so the brain maintains a flexible, signal-ready lipid foundation.",
+      "dietary_input": "DHA",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -49533,6 +49899,60 @@
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM12-F6",
+          "PM12-F10"
+        ],
+        "citation_keys": [
+          "sakamoto_dha_ump_spines_2007",
+          "carbone_dha_cortical_connectivity_2020"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This is a preclinical structural state response, not proof of an indispensable intake or verified new synapse counts. It does not establish human synapse growth, ordinary-food equivalence or cognitive benefit. Developmental mouse marker and visual-response evidence is additional, context-specific support; marker abundance is not an ultrastructurally verified contact count."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM5)",
+      "pm": "BRS1-FM5-PM12",
+      "biological_mechanism": "Maintain and adapt physical connections between neurons through synapse formation, selective stabilisation, structural remodelling and elimination.",
+      "dietary_input": "Docosahexaenoic acid (DHA)",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -49728,164 +50148,6 @@
       "conversion_pathway": [],
       "limitations": [
         "This is a preclinical structural state response, not proof of an indispensable intake or verified new synapse counts. It does not establish human synapse growth, ordinary-food equivalence or cognitive benefit. Developmental mouse marker and visual-response evidence is additional, context-specific support; marker abundance is not an ultrastructurally verified contact count."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS1",
-      "fm": "BRS1(FM1)",
-      "pm": "BRS1-FM1-PM3",
-      "biological_mechanism": "Maintain appropriately regulated dopamine synthesis, storage, release, receptor signalling, reuptake and metabolism across changing functional demand.",
-      "dietary_input": "Iron",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "iron",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "kimchi",
-      "food_title": "Kimchi",
-      "food_material": "Cabbage, kimchi",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "beard_iron_2003",
-          "erikson_iron_2000"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human intake-to-dopamine responsiveness and clinical benefit were not established; the direct dopamine-metabolite evidence assessed here is preclinical deficiency evidence."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS1",
-      "fm": "BRS1(FM1)",
-      "pm": "BRS1-FM1-PM4",
-      "biological_mechanism": "Support noradrenergic alertness and executive control so attention and arousal stay appropriately engaged.",
-      "dietary_input": "Iron",
-      "type": null,
-      "classification": "direct",
-      "canonical_substance_id": "iron",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "kimchi",
-      "food_title": "Kimchi",
-      "food_material": "Cabbage, kimchi",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F2"
-        ],
-        "citation_keys": [
-          "beard_iron_2003"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human intake-to-noradrenaline responsiveness and clinical benefit were not established; the cited dopamine-metabolite and developmental evidence is not a noradrenaline-dosing trial."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS1",
-      "fm": "BRS1(FM1)",
-      "pm": "BRS1-FM1-PM5",
-      "biological_mechanism": "Support serotonergic signalling so mood stability, inhibition, and behavioural regulation remain well grounded.",
-      "dietary_input": "Iron",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "iron",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "kimchi",
-      "food_title": "Kimchi",
-      "food_material": "Cabbage, kimchi",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F2"
-        ],
-        "citation_keys": [
-          "fitzpatrick_aromatic_1999",
-          "fanet_tetrahydrobioterin_2021"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Iron is required by the hydroxylase. That is not evidence that extra dietary iron raises brain serotonin when iron status is adequate."
       ],
       "missing_ontology_edge": null
     }
@@ -50124,6 +50386,81 @@
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "brussels-sprouts",
+      "target_entity": "vitamin-c",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "brussels-sprouts",
+        "substance": "vitamin-c"
+      },
+      "candidate_food": "Brussels Sprouts",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "vitamin-c_cooked_usda_169971",
+            "label": "Vitamin C (boiled Brussels sprouts)",
+            "substance_id": "vitamin-c",
+            "value": 62,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "comparison_group": null,
+            "low": 62,
+            "high": 62,
+            "display": "62 mg"
+          },
+          {
+            "key": "vitamin-c_cooked_usda_169971",
+            "label": "Vitamin C (boiled Brussels sprouts)",
+            "substance_id": "vitamin-c",
+            "value": 62,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM1-PM4"
+      ],
+      "missing_edge": "docs/foods/brussels-sprouts.md#substance_relationships: contains vitamin-c (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
     },
     {
       "source_entity": "chicory-root",
@@ -50697,7 +51034,7 @@
   "pattern_candidates": [],
   "scope": "BRS1",
   "schema_version": 4,
-  "source_revision": 1797261077147.3496,
+  "source_revision": 0,
   "pilot_pms": [
     "BRS1-FM1-PM1",
     "BRS1-FM1-PM2",
@@ -62422,6 +62759,80 @@
           "substance_title": "Iron"
         },
         {
+          "id": "kimchi::iron::cabbage kimchi::unspecified",
+          "substance_id": "iron",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 2.5,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 2.5,
+              "high": 2.5,
+              "display": "2.5 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Iron"
+        },
+        {
           "id": "lamb::iron::lamb ground raw::raw",
           "substance_id": "iron",
           "food_id": "lamb",
@@ -64062,80 +64473,6 @@
           "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
-          "substance_title": "Iron"
-        },
-        {
-          "id": "kimchi::iron::cabbage kimchi::unspecified",
-          "substance_id": "iron",
-          "food_id": "kimchi",
-          "food_title": "Kimchi",
-          "food_page": "/docs/foods/kimchi",
-          "food_record": "docs/foods/kimchi.md",
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cabbage, kimchi",
-                "fdc_id": 170392,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 2.5,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cabbage, kimchi",
-              "preparation": null,
-              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "source_record": "docs/foods/kimchi.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 2.5,
-              "high": 2.5,
-              "display": "2.5 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "delivery": "direct-input-source",
           "substance_title": "Iron"
         }
       ],
@@ -74111,6 +74448,80 @@
           "substance_title": "Iron"
         },
         {
+          "id": "kimchi::iron::cabbage kimchi::unspecified",
+          "substance_id": "iron",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 2.5,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 2.5,
+              "high": 2.5,
+              "display": "2.5 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Iron"
+        },
+        {
           "id": "lamb::iron::lamb ground raw::raw",
           "substance_id": "iron",
           "food_id": "lamb",
@@ -75751,80 +76162,6 @@
           "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
-          "substance_title": "Iron"
-        },
-        {
-          "id": "kimchi::iron::cabbage kimchi::unspecified",
-          "substance_id": "iron",
-          "food_id": "kimchi",
-          "food_title": "Kimchi",
-          "food_page": "/docs/foods/kimchi",
-          "food_record": "docs/foods/kimchi.md",
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cabbage, kimchi",
-                "fdc_id": 170392,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 2.5,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cabbage, kimchi",
-              "preparation": null,
-              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "source_record": "docs/foods/kimchi.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 2.5,
-              "high": 2.5,
-              "display": "2.5 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "delivery": "direct-input-source",
           "substance_title": "Iron"
         }
       ],
@@ -77956,6 +78293,80 @@
           "substance_title": "Copper"
         },
         {
+          "id": "liver::copper::beef variety meats and by products liver raw::raw",
+          "substance_id": "copper",
+          "food_id": "liver",
+          "food_title": "Liver (beef)",
+          "food_page": "/docs/foods/liver",
+          "food_record": "docs/foods/liver.md",
+          "material": "Beef, variety meats and by-products, liver, raw",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Beef, variety meats and by-products, liver, raw",
+                "fdc_id": 169451,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 9.755,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Beef, variety meats and by-products, liver, raw",
+              "preparation": "raw",
+              "record": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+              "source_record": "docs/foods/liver.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::raw",
+              "low": 9.755,
+              "high": 9.755,
+              "display": "9.755 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/liver.md#substance_relationships/Copper",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/liver.md#substance_relationships/Copper",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Copper"
+        },
+        {
           "id": "nori::copper::purple laver porphyra spp dried toasted::dried",
           "substance_id": "copper",
           "food_id": "nori",
@@ -78743,80 +79154,6 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "Copper"
-        },
-        {
-          "id": "liver::copper::beef variety meats and by products liver raw::raw",
-          "substance_id": "copper",
-          "food_id": "liver",
-          "food_title": "Liver (beef)",
-          "food_page": "/docs/foods/liver",
-          "food_record": "docs/foods/liver.md",
-          "material": "Beef, variety meats and by-products, liver, raw",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Beef, variety meats and by-products, liver, raw",
-                "fdc_id": 169451,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 9.755,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Beef, variety meats and by-products, liver, raw",
-              "preparation": "raw",
-              "record": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
-              "source_record": "docs/foods/liver.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::raw",
-              "low": 9.755,
-              "high": 9.755,
-              "display": "9.755 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/liver.md#substance_relationships/Copper",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/liver.md#substance_relationships/Copper",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Copper"
         }
       ],
       "food_target_reconciliations": [],
@@ -79304,6 +79641,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Vitamin C (Ascorbate)"
         },
         {
@@ -80642,7 +80980,7 @@
           "id": "tart-cherry::vitamin-c::cherries sour red raw::raw",
           "substance_id": "vitamin-c",
           "food_id": "tart-cherry",
-          "food_title": "Tart Cherry",
+          "food_title": "Sour Cherries (Tart Cherries)",
           "food_page": "/docs/foods/tart-cherry",
           "food_record": "docs/foods/tart-cherry.md",
           "material": "Cherries, sour, red, raw",
@@ -80933,10 +81271,150 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "Vitamin C (Ascorbate)"
+        },
+        {
+          "id": "brussels-sprouts::vitamin-c::brussels sprouts cooked boiled drained without salt::cooked",
+          "substance_id": "vitamin-c",
+          "food_id": "brussels-sprouts",
+          "food_title": "Brussels Sprouts",
+          "food_page": "/docs/foods/brussels-sprouts",
+          "food_record": "docs/foods/brussels-sprouts.md",
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin-c_cooked_usda_169971",
+              "label": "Vitamin C (boiled Brussels sprouts)",
+              "substance_id": "vitamin-c",
+              "value": 62,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "comparison_group": null,
+              "low": 62,
+              "high": 62,
+              "display": "62 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "vitamin-c_cooked_usda_169971",
+              "label": "Vitamin C (boiled Brussels sprouts)",
+              "substance_id": "vitamin-c",
+              "value": 62,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "vitamin-c_cooked_usda_169971",
+              "label": "Vitamin C (boiled Brussels sprouts)",
+              "substance_id": "vitamin-c",
+              "value": 62,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "comparison_group": null,
+              "low": 62,
+              "high": 62,
+              "display": "62 mg"
+            },
+            {
+              "key": "vitamin-c_cooked_usda_169971",
+              "label": "Vitamin C (boiled Brussels sprouts)",
+              "substance_id": "vitamin-c",
+              "value": 62,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "Vitamin C (Ascorbate)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "coverage_warnings": [
+        "Brussels Sprouts → Vitamin C (Ascorbate) [Brussels sprouts, cooked, boiled, drained, without salt; cooked]: food ontology link pending."
+      ]
     },
     {
       "operation": "Support noradrenergic alertness and executive control so attention and arousal stay appropriately engaged.",
@@ -87234,6 +87712,80 @@
           "substance_title": "Iron"
         },
         {
+          "id": "kimchi::iron::cabbage kimchi::unspecified",
+          "substance_id": "iron",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 2.5,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 2.5,
+              "high": 2.5,
+              "display": "2.5 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Iron"
+        },
+        {
           "id": "lamb::iron::lamb ground raw::raw",
           "substance_id": "iron",
           "food_id": "lamb",
@@ -88874,80 +89426,6 @@
           "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
-          "substance_title": "Iron"
-        },
-        {
-          "id": "kimchi::iron::cabbage kimchi::unspecified",
-          "substance_id": "iron",
-          "food_id": "kimchi",
-          "food_title": "Kimchi",
-          "food_page": "/docs/foods/kimchi",
-          "food_record": "docs/foods/kimchi.md",
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cabbage, kimchi",
-                "fdc_id": 170392,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 2.5,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cabbage, kimchi",
-              "preparation": null,
-              "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "source_record": "docs/foods/kimchi.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 2.5,
-              "high": 2.5,
-              "display": "2.5 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "delivery": "direct-input-source",
           "substance_title": "Iron"
         }
       ],
@@ -98403,6 +98881,126 @@
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
           "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
           "substance_id": "dha-docosahexaenoic-acid",
           "food_id": "salmon",
@@ -98666,126 +99264,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Fish, tuna, fresh, bluefin, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "DHA (Docosahexaenoic Acid)"
-        },
-        {
-          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
-          "substance_id": "dha-docosahexaenoic-acid",
-          "food_id": "salmon",
-          "food_title": "Salmon",
-          "food_page": "/docs/foods/salmon",
-          "food_record": "docs/foods/salmon.md",
-          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-          "preparation": "cooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "range": null,
-              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation": "cooked",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "nutrition_value_reviews": [
-                {
-                  "title": "Astaxanthin amount: citation attachment pending",
-                  "substance_id": "astaxanthin",
-                  "section": "Bioactive compounds",
-                  "correction_status": "pending",
-                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
-                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
-                }
-              ],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "comparison_group": null,
-              "low": 1457,
-              "high": 1457,
-              "display": "1457 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
-            },
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -108738,6 +109216,126 @@
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
           "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
           "substance_id": "dha-docosahexaenoic-acid",
           "food_id": "salmon",
@@ -109001,126 +109599,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Fish, tuna, fresh, bluefin, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "DHA (Docosahexaenoic Acid)"
-        },
-        {
-          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
-          "substance_id": "dha-docosahexaenoic-acid",
-          "food_id": "salmon",
-          "food_title": "Salmon",
-          "food_page": "/docs/foods/salmon",
-          "food_record": "docs/foods/salmon.md",
-          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-          "preparation": "cooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "range": null,
-              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation": "cooked",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "nutrition_value_reviews": [
-                {
-                  "title": "Astaxanthin amount: citation attachment pending",
-                  "substance_id": "astaxanthin",
-                  "section": "Bioactive compounds",
-                  "correction_status": "pending",
-                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
-                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
-                }
-              ],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "comparison_group": null,
-              "low": 1457,
-              "high": 1457,
-              "display": "1457 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
-            },
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -121271,6 +121749,156 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked",
+      "substance_id": "vitamin-b9",
+      "food_id": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_page": "/docs/foods/brussels-sprouts",
+      "food_record": "docs/foods/brussels-sprouts.md",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "brussels-sprouts::vitamin-c::brussels sprouts cooked boiled drained without salt::cooked",
+      "substance_id": "vitamin-c",
+      "food_id": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_page": "/docs/foods/brussels-sprouts",
+      "food_record": "docs/foods/brussels-sprouts.md",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "comparison_group": null,
+          "low": 62,
+          "high": 62,
+          "display": "62 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -137936,6 +138564,80 @@
       "qualification": []
     },
     {
+      "id": "edamame::vitamin-b9::edamame frozen prepared::frozen prepared",
+      "substance_id": "vitamin-b9",
+      "food_id": "edamame",
+      "food_title": "Edamame",
+      "food_page": "/docs/foods/edamame",
+      "food_record": "docs/foods/edamame.md",
+      "material": "Edamame, frozen, prepared",
+      "preparation": "frozen, prepared",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "egg-yolks::tyrosine::egg yolk raw fresh::raw",
       "substance_id": "tyrosine",
       "food_id": "egg-yolks",
@@ -147289,6 +147991,122 @@
       "qualification": []
     },
     {
+      "id": "kimchi::iron::cabbage kimchi::unspecified",
+      "substance_id": "iron",
+      "food_id": "kimchi",
+      "food_title": "Kimchi",
+      "food_page": "/docs/foods/kimchi",
+      "food_record": "docs/foods/kimchi.md",
+      "material": "Cabbage, kimchi",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cabbage, kimchi",
+            "fdc_id": 170392,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 2.5,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+          "source_record": "docs/foods/kimchi.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 2.5,
+          "high": 2.5,
+          "display": "2.5 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
+      "substance_id": "vitamin-b9",
+      "food_id": "kimchi",
+      "food_title": "Kimchi",
+      "food_page": "/docs/foods/kimchi",
+      "food_record": "docs/foods/kimchi.md",
+      "material": "Cabbage, kimchi",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cabbage, kimchi",
+            "fdc_id": 170392,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 52,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+          "source_record": "docs/foods/kimchi.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 0.052000000000000005,
+          "high": 0.052000000000000005,
+          "display": "52 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "kimchi::potassium::cabbage kimchi::unspecified",
       "substance_id": "potassium",
       "food_id": "kimchi",
@@ -147427,64 +148245,6 @@
         }
       ],
       "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "kimchi::iron::cabbage kimchi::unspecified",
-      "substance_id": "iron",
-      "food_id": "kimchi",
-      "food_title": "Kimchi",
-      "food_page": "/docs/foods/kimchi",
-      "food_record": "docs/foods/kimchi.md",
-      "material": "Cabbage, kimchi",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cabbage, kimchi",
-            "fdc_id": 170392,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 2.5,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "record": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-          "source_record": "docs/foods/kimchi.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/kimchi.md#nutrition_per_100g/iron_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 2.5,
-          "high": 2.5,
-          "display": "2.5 mg"
-        }
-      ],
-      "presence_records": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
       "qualification": []
     },
     {
@@ -147673,64 +148433,6 @@
         }
       ],
       "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
-      "substance_id": "vitamin-b9",
-      "food_id": "kimchi",
-      "food_title": "Kimchi",
-      "food_page": "/docs/foods/kimchi",
-      "food_record": "docs/foods/kimchi.md",
-      "material": "Cabbage, kimchi",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cabbage, kimchi",
-            "fdc_id": 170392,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 52,
-          "unit": "µg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-          "source_record": "docs/foods/kimchi.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 0.052000000000000005,
-          "high": 0.052000000000000005,
-          "display": "52 µg"
-        }
-      ],
-      "presence_records": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
       "qualification": []
     },
     {
@@ -150341,6 +151043,64 @@
       "qualification": []
     },
     {
+      "id": "liver::copper::beef variety meats and by products liver raw::raw",
+      "substance_id": "copper",
+      "food_id": "liver",
+      "food_title": "Liver (beef)",
+      "food_page": "/docs/foods/liver",
+      "food_record": "docs/foods/liver.md",
+      "material": "Beef, variety meats and by-products, liver, raw",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Beef, variety meats and by-products, liver, raw",
+            "fdc_id": 169451,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 9.755,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Beef, variety meats and by-products, liver, raw",
+          "preparation": "raw",
+          "record": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+          "source_record": "docs/foods/liver.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::raw",
+          "low": 9.755,
+          "high": 9.755,
+          "display": "9.755 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/liver.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "liver::tyrosine::beef variety meats and by products liver raw::raw",
       "substance_id": "tyrosine",
       "food_id": "liver",
@@ -150983,53 +151743,6 @@
           "low": 69,
           "high": 69,
           "display": "69 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "liver::copper::beef variety meats and by products liver raw::raw",
-      "substance_id": "copper",
-      "food_id": "liver",
-      "food_title": "Liver (beef)",
-      "food_page": "/docs/foods/liver",
-      "food_record": "docs/foods/liver.md",
-      "material": "Beef, variety meats and by-products, liver, raw",
-      "preparation": "raw",
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Beef, variety meats and by-products, liver, raw",
-            "fdc_id": 169451,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 9.755,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Beef, variety meats and by-products, liver, raw",
-          "preparation": "raw",
-          "record": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
-          "source_record": "docs/foods/liver.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/liver.md#nutrition_per_100g/copper_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::raw",
-          "low": 9.755,
-          "high": 9.755,
-          "display": "9.755 mg"
         }
       ],
       "presence_records": [],
@@ -172323,6 +173036,110 @@
       "qualification": []
     },
     {
+      "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 1457,
+          "high": 1457,
+          "display": "1457 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "salmon::tyrosine::fish salmon atlantic farmed raw::raw",
       "substance_id": "tyrosine",
       "food_id": "salmon",
@@ -182722,7 +183539,7 @@
       "id": "tart-cherry::vitamin-c::cherries sour red raw::raw",
       "substance_id": "vitamin-c",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -182780,7 +183597,7 @@
       "id": "tart-cherry::choline::cherries sour red raw::raw",
       "substance_id": "choline",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -182827,7 +183644,7 @@
       "id": "tart-cherry::vitamin-b2::cherries sour red raw::raw",
       "substance_id": "vitamin-b2",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -182874,7 +183691,7 @@
       "id": "tart-cherry::vitamin-b9::cherries sour red raw::raw",
       "substance_id": "vitamin-b9",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -182921,7 +183738,7 @@
       "id": "tart-cherry::iron::cherries sour red raw::raw",
       "substance_id": "iron",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -182968,7 +183785,7 @@
       "id": "tart-cherry::magnesium::cherries sour red raw::raw",
       "substance_id": "magnesium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -183015,7 +183832,7 @@
       "id": "tart-cherry::sodium::cherries sour red raw::raw",
       "substance_id": "sodium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -183062,7 +183879,7 @@
       "id": "tart-cherry::copper::cherries sour red raw::raw",
       "substance_id": "copper",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -183109,7 +183926,7 @@
       "id": "tart-cherry::potassium::cherries sour red raw::raw",
       "substance_id": "potassium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -183156,7 +183973,7 @@
       "id": "tart-cherry::vitamin-b5::cherries sour red raw::raw",
       "substance_id": "vitamin-b5",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -183203,7 +184020,7 @@
       "id": "tart-cherry::vitamin-b6::cherries sour red raw::raw",
       "substance_id": "vitamin-b6",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -194207,7 +195024,9 @@
         "brussels-sprouts::vitamin-b2::brussels sprouts raw::raw",
         "brussels-sprouts::vitamin-b5::brussels sprouts raw::raw",
         "brussels-sprouts::vitamin-b6::brussels sprouts raw::raw",
-        "brussels-sprouts::potassium::brussels sprouts raw::raw"
+        "brussels-sprouts::potassium::brussels sprouts raw::raw",
+        "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked",
+        "brussels-sprouts::vitamin-c::brussels sprouts cooked boiled drained without salt::cooked"
       ]
     },
     {
@@ -196114,7 +196933,8 @@
         "edamame::magnesium::edamame frozen unprepared::frozen",
         "edamame::sodium::edamame frozen unprepared::frozen",
         "edamame::copper::edamame frozen unprepared::frozen",
-        "edamame::choline::edamame frozen unprepared::frozen"
+        "edamame::choline::edamame frozen unprepared::frozen",
+        "edamame::vitamin-b9::edamame frozen prepared::frozen prepared"
       ]
     },
     {
@@ -197159,15 +197979,15 @@
       "title": "Kimchi",
       "page": "/docs/foods/kimchi",
       "substance_ids": [
+        "iron",
+        "vitamin-b9",
         "potassium",
         "vitamin-b6",
         "choline",
-        "iron",
         "magnesium",
         "sodium",
         "copper",
-        "vitamin-b2",
-        "vitamin-b9"
+        "vitamin-b2"
       ],
       "unique_dietary_inputs": [
         "iron",
@@ -197197,15 +198017,15 @@
         "BRS2(KC1)"
       ],
       "sources": [
+        "kimchi::iron::cabbage kimchi::unspecified",
+        "kimchi::vitamin-b9::cabbage kimchi::unspecified",
         "kimchi::potassium::cabbage kimchi::unspecified",
         "kimchi::vitamin-b6::cabbage kimchi::unspecified",
         "kimchi::choline::cabbage kimchi::unspecified",
-        "kimchi::iron::cabbage kimchi::unspecified",
         "kimchi::magnesium::cabbage kimchi::unspecified",
         "kimchi::sodium::cabbage kimchi::unspecified",
         "kimchi::copper::cabbage kimchi::unspecified",
-        "kimchi::vitamin-b2::cabbage kimchi::unspecified",
-        "kimchi::vitamin-b9::cabbage kimchi::unspecified"
+        "kimchi::vitamin-b2::cabbage kimchi::unspecified"
       ]
     },
     {
@@ -197501,6 +198321,7 @@
       "title": "Liver (beef)",
       "page": "/docs/foods/liver",
       "substance_ids": [
+        "copper",
         "tyrosine",
         "choline",
         "iron",
@@ -197512,8 +198333,7 @@
         "vitamin-b6",
         "vitamin-b2",
         "magnesium",
-        "sodium",
-        "copper"
+        "sodium"
       ],
       "unique_dietary_inputs": [
         "tyrosine",
@@ -197550,6 +198370,7 @@
         "BRS2(KC1)"
       ],
       "sources": [
+        "liver::copper::beef variety meats and by products liver raw::raw",
         "liver::tyrosine::beef variety meats and by products liver raw::raw",
         "liver::choline::beef variety meats and by products liver raw::raw",
         "liver::iron::beef variety meats and by products liver raw::raw",
@@ -197561,8 +198382,7 @@
         "liver::vitamin-b6::beef variety meats and by products liver raw::raw",
         "liver::vitamin-b2::beef variety meats and by products liver raw::raw",
         "liver::magnesium::beef variety meats and by products liver raw::raw",
-        "liver::sodium::beef variety meats and by products liver raw::raw",
-        "liver::copper::beef variety meats and by products liver raw::raw"
+        "liver::sodium::beef variety meats and by products liver raw::raw"
       ]
     },
     {
@@ -199820,8 +200640,8 @@
       "title": "Salmon",
       "page": "/docs/foods/salmon",
       "substance_ids": [
-        "tyrosine",
         "dha-docosahexaenoic-acid",
+        "tyrosine",
         "phosphatidylcholine",
         "vitamin-b5",
         "vitamin-b6",
@@ -199873,6 +200693,7 @@
         "BRS2(KC1)"
       ],
       "sources": [
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::tyrosine::fish salmon atlantic farmed raw::raw",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "salmon::phosphatidylcholine::fish salmon atlantic farmed raw::raw",
@@ -200935,7 +201756,7 @@
     },
     {
       "food_id": "tart-cherry",
-      "title": "Tart Cherry",
+      "title": "Sour Cherries (Tart Cherries)",
       "page": "/docs/foods/tart-cherry",
       "substance_ids": [
         "vitamin-c",
@@ -202321,9 +203142,9 @@
     },
     "unique_dietary_substances": 19,
     "unique_shared_pools": 2,
-    "food_source_materials": 1601,
-    "quantified_observations": 1557,
-    "qualitative_materials": 82,
+    "food_source_materials": 1605,
+    "quantified_observations": 1561,
+    "qualitative_materials": 85,
     "gaps": 13,
     "conflicts": 0
   }
