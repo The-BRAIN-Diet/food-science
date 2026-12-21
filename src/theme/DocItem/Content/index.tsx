@@ -267,7 +267,7 @@ export default function DocItemContent({children}: Props): ReactNode {
             </IconPageScope.Provider>
         </FoodHeroMedia.Provider>
         {!integratedFood && <AminoAcidComposition frontMatter={frontMatter} />}
-        {!integratedFood && metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} />}
+        {!integratedFood && metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} title={metadata.title} />}
         {isSubstanceDoc && <SubstanceMatrix tag={String(frontMatter.id)} substanceId={String(frontMatter.id)} canonicalOnly />}
         {pmId && <TherapeuticAreaPmLinks pmId={pmId} />}
       </DocUtilityBar>

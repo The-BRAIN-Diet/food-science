@@ -277,7 +277,7 @@ export const benefitServing = {
 
 <FoodKeyNutritionalHighlights>
 
-- **Species and preparation.** The raw Eastern and cooked Pacific oyster records have separate mineral and fatty-acid values [[3]](#food-source-3) [[5]](#food-source-5).
+- **Marine omega-3s.** The USDA raw Pacific oyster record provides more than twice as much EPA and DHA combined per 100 g as the raw wild Eastern record. Species and food form matter when estimating how much omega-3 a portion provides [[5]](#food-source-5) [[8]](#food-source-8).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -320,9 +320,68 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+export const oysterOmega3Keys = ['epa_mg', 'dha_mg', 'epa_cooked_usda_174250', 'dha_cooked_usda_174250']
+
+export const oysterOmega3Records = [
+  {label: 'Eastern, raw', reference: '#food-source-5', epa: frontMatter.nutrition_per_100g.epa_mg, dha: frontMatter.nutrition_per_100g.dha_mg},
+  {label: 'Pacific, raw', reference: '#food-source-8', epa: 438, dha: 250},
+  {label: 'Pacific, cooked', reference: '#food-source-3',
+    epa: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['epa_mg', 'epa_cooked_usda_174250'].includes(row.key)).value,
+    dha: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['dha_mg', 'dha_cooked_usda_174250'].includes(row.key)).value},
+]
+
+export const oysterNutritionDisplay = {
+  ...frontMatter,
+  nutrition_per_100g: Object.fromEntries(Object.entries(frontMatter.nutrition_per_100g).filter(([key]) => !oysterOmega3Keys.includes(key))),
+  nutrition_supplementary_sources: frontMatter.nutrition_supplementary_sources.filter(row => !oysterOmega3Keys.includes(row.key)),
+}
+
+export const oysterOmega3BarScale = 280 / 1400
+
 <FoodNutrition>
 
-<NutritionTable details={frontMatter} />
+<NutritionTable details={oysterNutritionDisplay} />
+
+### EPA and DHA across oyster records
+
+Amounts are in mg per 100 g of edible oyster flesh.
+
+<table>
+  <thead><tr><th scope="col">USDA oyster record</th><th scope="col">EPA</th><th scope="col">DHA</th><th scope="col">EPA + DHA</th></tr></thead>
+  <tbody>
+    {oysterOmega3Records.map(({label, reference, epa, dha}) => (
+      <tr key={label}>
+        <th scope="row"><a href={reference}>{label}</a></th>
+        <td>{epa}</td><td>{dha}</td><td>{(epa + dha).toLocaleString('en-GB')}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<figure className="scientific-lesson-concept-chart">
+  <figcaption>EPA and DHA in each USDA record (mg per 100 g edible portion)</figcaption>
+  <svg viewBox="0 0 474 155" role="img" aria-labelledby="oyster-omega3-title oyster-omega3-desc" fontSize="13">
+    <title id="oyster-omega3-title">EPA and DHA across oyster records</title>
+    <desc id="oyster-omega3-desc">{oysterOmega3Records.map(({label, epa, dha}) => label + ': ' + epa + ' mg EPA and ' + dha + ' mg DHA').join('. ')}</desc>
+    {oysterOmega3Records.map(({label, epa, dha}, index) => {
+      const y = 10 + index * 36;
+      const epaWidth = epa * oysterOmega3BarScale;
+      const dhaWidth = dha * oysterOmega3BarScale;
+      return <g key={label}>
+        <text x="0" y={y + 15} fill="currentColor">{label}</text>
+        <rect x="124" y={y} width={epaWidth} height="20" fill="var(--ifm-color-primary)" />
+        <rect x={124 + epaWidth} y={y} width={dhaWidth} height="20" fill="currentColor" opacity="0.45" />
+        <text x={132 + epaWidth + dhaWidth} y={y + 15} fill="currentColor">{(epa + dha).toLocaleString('en-GB')}</text>
+      </g>;
+    })}
+    <rect x="124" y="126" width="13" height="13" fill="var(--ifm-color-primary)" />
+    <text x="143" y="137" fill="currentColor">EPA</text>
+    <rect x="189" y="126" width="13" height="13" fill="currentColor" opacity="0.45" />
+    <text x="208" y="137" fill="currentColor">DHA</text>
+  </svg>
+</figure>
+
+The USDA records describe specific oyster forms. Cooked Pacific oysters have a higher concentration per 100 g in these records. The figures alone cannot establish how cooking changes the amount of omega-3 in an individual oyster.
 
 </FoodNutrition>
 
@@ -386,3 +445,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-7" />
 
 [7] European Food Safety Authority (2025). [Overview of tolerable upper intake levels](/docs/papers/BRAIN-Diet-References#efsa_ul_summary_2025). Table 1 lists the European adult zinc upper level for habitual total intake, including food and supplements.
+
+<span id="food-source-8" />
+
+[8] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, raw, FDC 174219](/docs/papers/BRAIN-Diet-References#usda_sr_food_174219). SR Legacy composition for the raw edible portion.

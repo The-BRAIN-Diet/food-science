@@ -102,7 +102,7 @@ Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is
 <FoodKeyNutritionalHighlights>
 
 - **DHA** is the principal long-chain omega-3 in DHA-rich formulations [[1]](#food-source-1).
-- **EPA** is formulation-specific and is not assumed to be present in DHA-focused oils [[1]](#food-source-1).
+- **EPA in combined formulations.** Some algal oils provide EPA, a fatty acid the body can use to make signals that help bring inflammation to a close. Check the label for EPA because its amount varies by product [[1]](#food-source-1) [[5]](#food-source-5). [Explore the evidence](#food-dietary-relationships).
 
 </FoodKeyNutritionalHighlights>
 
@@ -148,6 +148,7 @@ DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA 
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  principalRelationshipIds={["BRS3-FM3-PM8::PM8-DIT-1", "BRS-X(ECS-PM2)::PM2-DIT-2"]}
   patternContributions={[
     {
       "pattern": "marine-foods",
@@ -156,7 +157,9 @@ DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA 
       "qualification": "A tested capsule and cooked salmon gave comparable DHA availability. EPA depends on formulation. Protein and micronutrients come from other foods."
     }
   ]}
-/>
+>
+<p><strong>EPA-containing algal oils.</strong> EPA also supplies a precursor for EPEA, a signalling lipid in the endocannabinoid system. The two EPA inputs below apply to combined EPA/DHA formulations or other algal oils with documented EPA. The authorised combined formulation supports EPA provision. It does not establish an amount per serving for algal oil generally or a meaningful EPA contribution from DHA-only oils. <a href="#food-source-1">[1]</a> <a href="#food-source-5">[5]</a></p>
+</BiologicalContributions>
 
 ## References
 
