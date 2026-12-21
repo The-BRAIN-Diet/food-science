@@ -273,6 +273,7 @@ export const benefitServing = {
     Zinc: {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
     Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
     EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+    DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   },
 }
 
@@ -404,6 +405,7 @@ Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is
   serving={benefitServing}
   principalRelationshipIds={[
     'BRS1-FM1-PM3::PM3-DIT-1',
+    'BRS1-FM3-PM7::PM7-DIT-1',
     'BRS2-FM1-PM1::PM1-DIT-4',
     'BRS3-FM2-PM4::PM4-DIT-2',
     'BRS3-FM2-PM4::PM4-DIT-1',
@@ -411,11 +413,13 @@ Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is
   ]}
   consolidateByPm
   supportingPms={{
+    'BRS1-FM3-PM7::PM7-DIT-1': ['BRS1-FM5-PM12'],
     'BRS2-FM1-PM1::PM1-DIT-4': ['BRS2-FM1-PM4'],
     'BRS3-FM2-PM4::PM4-DIT-1': ['BRS3-FM2-PM5', 'BRS3-FM2-PM6'],
     'BRS3-FM3-PM8::PM8-DIT-1': ['BRS-X(ECS-PM2)'],
   }}
   summaryBenefits={{
+    'BRS1-FM3-PM7::PM7-DIT-1': 'DHA is a structural fat in nerve-cell membranes, where cells receive and send signals.',
     'BRS1-FM1-PM3::PM3-DIT-1': 'Iron helps an enzyme make L-DOPA, the starting material for dopamine and other nerve-cell messengers.',
     'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to turn homocysteine back into methionine. This lets cells reuse the building blocks they need for normal function.',
     'BRS3-FM2-PM4::PM4-DIT-2': 'Zinc helps hold the shape of an antioxidant enzyme that protects cells by converting a reactive oxygen compound into a form other enzymes can clear. The percentage uses the highest EFSA adult population reference intake for zinc.',
