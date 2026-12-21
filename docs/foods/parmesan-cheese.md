@@ -2,7 +2,8 @@
 id: parmesan-cheese
 title: Parmesan Cheese
 sidebar_label: Parmesan Cheese
-description: CLA, K2, C15:0, and high protein/calcium
+description: Hard aged cheese providing calcium and milk protein.
+food_page_layout: integrated
 tags:
   - Food
   - Parmesan Cheese
@@ -114,48 +115,65 @@ substance_relationships:
     source_reference: '#food-source-2'
 substance_review_candidates: []
 ---
-## Overview
 
-Parmesan cheese provides CLA (conjugated linoleic acid), vitamin K2, C15:0 pentadecanoic acid, glutamate, high protein, and calcium. Evidence suggests hard cheeses with high calcium do not raise serum LDL levels, supporting their use in moderation within nutrient-dense dietary patterns [Soerensen et al. 2014](/docs/papers/BRAIN-Diet-References#soerensen_effect_2014).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
+
+Parmesan is a concentrated source of calcium and milk protein. Even a small grated portion can contribute calcium, which helps maintain bones and supports normal muscle function. The composition table describes generic hard Parmesan [[3]](#food-source-3). Cultured cheeses can also contain menaquinones, forms of vitamin K, but the amount varies by product [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 15 g topping provides about 178 mg calcium and 176 mg sodium from the generic hard Parmesan record [[3]](#food-source-3). Compare labels if salt matters for the rest of the meal.
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of nutrient-dense animal food strategy
-
-### Sourcing
-
-- Choose quality sources when possible
-
 ### Preparation
 
-- Use as grated topping or snacks for flavor and nutrient density
-- Supports K2 and calcium intake; studies have shown that hard cheeses with high calcium do not raise serum LDL levels [Soerensen et al. 2014](/docs/papers/BRAIN-Diet-References#soerensen_effect_2014)
-- When consumed in moderation within an anti-inflammatory, micronutrient-rich diet, foods like Parmesan cheese provide essential brain nutrients including choline, vitamin K2, butyrate, and fat-soluble vitamins A, D, and E
+- Grate it over vegetable, bean or pasta dishes for a savoury finish.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodRecipes tag="Parmesan Cheese" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Parmesan Cheese" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "protein-diversity", "explanation": "Parmesan adds milk protein in modest amounts alongside the other proteins in a meal."}]}>
+
+**Cheese and blood lipids.** The cited short crossover trial compared diets containing semihard cow’s cheese, milk or a non-dairy control. The cheese and milk diets attenuated increases in LDL cholesterol relative to the control in the young men studied. The trial does not establish an LDL response to Parmesan [[1]](#food-source-1).
+
+**Amino-acid provision.** The hard-cheese composition record includes tyrosine [[3]](#food-source-3). The framework links tyrosine to [amino-acid availability](/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation), [dopamine synthesis](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation) and [CoQ biosynthesis](/docs/biological-targets/brs4/fm1/brs4-fm1-pm10-coenzyme-q-biosynthesis-and-pool-availability). These are biological roles, not measurements of the effects of eating Parmesan.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Studies have shown that hard cheeses with high calcium do not raise serum LDL levels. Soerensen & Thorning 2014. [Effect of dairy calcium from cheese and milk on fecal fat excretion, blood lipids, and appetite in young men](/docs/papers/BRAIN-Diet-References#soerensen_effect_2014)
+<span id="food-source-1" />
+
+[1] Compares diets containing semihard cheese or milk with a non-dairy control. Soerensen et al. 2014. [Effect of dairy calcium from cheese and milk on fecal fat excretion, blood lipids, and appetite in young men](/docs/papers/BRAIN-Diet-References#soerensen_effect_2014)
 
 <span id="food-source-2" />
 
-[2] [Vitamin K content of Australian foods (2021)](/docs/papers/BRAIN-Diet-References#food_composition_686b2546ed9e)
+[2] Australian food composition study (2021). [Vitamin K content of Australian foods](/docs/papers/BRAIN-Diet-References#food_composition_686b2546ed9e). Reports product-specific vitamin K forms.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170848/nutrients)
+[3] USDA FoodData Central (2019). [Cheese, Parmesan, hard, FDC 170848](/docs/papers/BRAIN-Diet-References#usda_parmesan_170848). Source of the generic hard Parmesan composition table.

@@ -143,8 +143,69 @@ test('parallel authored explanations retain quantified anchovy rows without prom
 test('unknown and incompatible preparations do not pass the serving gate', () => {
   assert.equal(servingPreparationMatches('plain food', 'unspecified food'), false);
   assert.equal(servingPreparationMatches('dry powder', 'raw root'), false);
+  assert.equal(servingPreparationMatches('plain toasted wheat germ', 'Cereals ready-to-eat, wheat germ, toasted, plain'), true);
+  assert.equal(servingPreparationMatches('crude wheat germ', 'Cereals ready-to-eat, wheat germ, toasted, plain'), false);
+  assert.equal(servingPreparationMatches('roasted wheat germ', 'Cereals ready-to-eat, wheat germ, toasted, plain'), false);
+  assert.equal(servingPreparationMatches('dry-heat cooked salmon', 'Fish, salmon, Atlantic, farmed, cooked, dry heat'), true);
+  assert.equal(servingPreparationMatches('dried salmon', 'Fish, salmon, Atlantic, farmed, cooked, dry heat'), false);
   assert.equal(servingPreparationMatches('steamed broccoli', 'roasted broccoli'), false);
   assert.equal(servingPreparationMatches('boiled, drained sprouts', 'cooked, boiled, drained sprouts'), true);
+});
+
+test('Milk whole fortified serving binds to the matching USDA food and cup', () => {
+  const whole = 'Milk, whole, 3.25% milkfat, with added vitamin D';
+  assert.equal(servingPreparationMatches(whole, whole), true);
+  assert.equal(servingPreparationMatches(whole, 'Milk, reduced fat, with added vitamin D'), false);
+  assert.equal(servingPreparationMatches(whole, 'Milk, whole, 3.25% milkfat, without added vitamin D'), false);
+  assert.equal(servingPreparationMatches(whole, 'raw milk'), false);
+  const {milk} = selectionInventory(fileURLToPath(root), foodsDir, ['milk']);
+  assert.deepEqual(milk.principalServingGaps, []);
+  assert.equal(milk.contributions.filter(([,status]) => status === 'selected-nutrient').length, 4);
+});
+
+test('Oats provision accepts matched cooked protein and rejects borrowed or misidentified observations', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'oats-cooked-protein-'));
+  const src = fs.readFileSync(path.join(foodsDir, 'oats.md'), 'utf8');
+  try {
+    const file = path.join(temp, 'oats.md');
+    for (const [label, raw] of [
+      ['matching cooked protein', src],
+      ['wrong nutrient', src.replace('nutrient_id: "1003"', 'nutrient_id: "1219"')],
+      ['wrong household measure', src.replace("portionId: '93456'", "portionId: '85379'")],
+      ['conflicting raw preparation state', src.replace('preparation_state: cooked', 'preparation_state: raw')],
+      ['missing preparation state', src.replace('    preparation_state: cooked\n', '')],
+      ['non-protein row with cooked portion', src.replace("record.key === 'protein_cooked_usda_173905'", 'record.key === "cystine_cooked_mg"')],
+      ['nonexistent supplementary key', src.replace("record.key === 'protein_cooked_usda_173905'", 'record.key === "missing"')],
+    ]) {
+      fs.writeFileSync(file, raw);
+      const issues = runHealthBenefitSelectionValidation(temp, 'oats', fileURLToPath(root));
+      assert.equal(issues.length === 0, label === 'matching cooked protein', label);
+    }
+  } finally {
+    fs.rmSync(temp, {recursive: true, force: true});
+  }
+});
+
+test('Mussels protein serving must resolve the cooked profile and its exact household record', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'mussels-cooked-protein-'));
+  const src = fs.readFileSync(path.join(foodsDir, 'mussels.md'), 'utf8');
+  try {
+    const file = path.join(temp, 'mussels.md');
+    for (const [label, raw] of [
+      ['matching cooked profile', src],
+      ['same weight from the raw panel', src.replace("record: 'usda-fdc:174217', portionId: '93960'",
+        "record: 'usda-fdc:174216', portionId: '93959'")],
+      ['missing profile', src.replace("profile.id === 'usda-sr-174217'", "profile.id === 'missing'")],
+      ['contradictory preparation', src.replace('    preparation: cooked', '    preparation: raw')],
+      ['missing amino acid observation', src.replace('value: 0.267', 'value: null')],
+    ]) {
+      fs.writeFileSync(file, raw);
+      const issues = runHealthBenefitSelectionValidation(temp, 'mussels', fileURLToPath(root));
+      assert.equal(issues.length === 0, label === 'matching cooked profile', label);
+    }
+  } finally {
+    fs.rmSync(temp, {recursive: true, force: true});
+  }
 });
 
 test('new foods cannot bypass layout and pattern review by omitting the declaration', () => {
@@ -260,7 +321,10 @@ test('Mussels cannot use a cooked FDC household portion to scale a raw nutrient 
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'mussels-portion-source-'));
   try {
     const slug = 'mussels';
-    const raw = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+    // Replace the page's cooked provision fixture before injecting the raw iron case.
+    const raw = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8')
+      .replace(/^export const benefitServing = \{[\s\S]*?^\}\n/m, '')
+      .replace(/^<BiologicalContributions\b[\s\S]*?^\/>\n/m, '');
     const page = path.join(temp, slug + '.md');
     const iron = 'BRS4-FM1-PM1::PM1-DIT-1';
     function fixture(source, portionMetadata = {}, servingGrams = 85) {
@@ -315,5 +379,157 @@ export const benefitServing = {
     }
   } finally {
     fs.rmSync(temp, {recursive: true, force: true});
+  }
+});
+
+test('salted chum roe serving requires the reviewed MEXT food and source', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'ikura-serving-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'salmon-roe';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const b12 = 'BRS2-FM1-PM1::PM1-DIT-4';
+  const check = () => selectionInventory(fileURLToPath(root), cases, [slug])[slug];
+  fs.writeFileSync(file, original);
+  assert.deepEqual(check().principalServingGaps, []);
+  for (const mutation of [
+    original.replace("preparation: 'Chum salmon (Oncorhynchus keta), salted roe (ikura)'", "preparation: 'trout roe, raw'"),
+    original.replace('source_url: https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7', 'source_url: https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_8'),
+    original.replace('  vitamin_b12_ug: 47\n', '  vitamin_b12_ug: 48\n'),
+  ]) {
+    assert.notEqual(mutation, original);
+    fs.writeFileSync(file, mutation);
+    assert(check().principalServingGaps.some(row => row.id === b12));
+  }
+});
+
+test('fresh parsley garnish uses the matched USDA fresh-leaf record without promoting a sub-threshold row', () => {
+  const {parsley} = selectionInventory(fileURLToPath(root), foodsDir, ['parsley']);
+  assert.equal(parsley.page.grams, 5);
+  const rows = new Map(parsley.contributions);
+  assert.equal(rows.get('BRS3-FM2-PM6::PM6-DIT-1'), 'below-ten');
+  assert.equal(rows.get('BRS2-FM1-PM1::PM1-DIT-2'), 'below-five');
+  assert.equal(servingPreparationMatches('dried parsley', 'Parsley, fresh'), false);
+});
+
+test('vitamin A EFSA percentages require RE or a reviewed source for converting USDA RAE', () => {
+  assert.equal(foodServingProjection('Vitamin A', {value: 436, unit: 'µg RAE'}, 60).percent, null);
+  const romaine = {value: 436, unit: 'µg RAE', vitaminAReferenceFdcId: 169247};
+  const result = foodServingProjection('Vitamin A', romaine, 60);
+  assert.equal(result.scaled.value, 261.6);
+  assert.equal(result.percent, '70–80');
+  assert.equal(foodServingProjection('Vitamin A', {...romaine, value: 437}, 60).percent, null);
+  assert.equal(foodServingProjection('Vitamin A', {...romaine, vitaminAReferenceFdcId: 168421}, 60).percent, null);
+  assert.equal(foodServingProjection('Vitamin A', {value: 241, vitaminAReferenceFdcId: 168421}, 50).percent, '32–37');
+  assert.equal(foodServingProjection('Vitamin A', {value: 3296, vitaminAReferenceFdcId: 171060}, 44).percent, '194–223');
+  assert.equal(foodServingProjection('Vitamin A', {value: 4948, vitaminAForm: 'retinol'}, 30).percent, '198–228');
+});
+
+test('Romaine vitamin A cannot use a different food’s conversion', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'romaine-vitamin-a-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'romaine-lettuce';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const check = () => selectionInventory(fileURLToPath(root), cases, [slug])[slug];
+  fs.writeFileSync(file, original);
+  assert.deepEqual(check().principalServingGaps, []);
+  for (const mutation of [
+    original.replace('vitaminAReferenceFdcId: 169247', 'vitaminAReferenceFdcId: 168421'),
+    original.replace('vitaminAReferenceFdcId: 169247', 'vitaminAReferenceFdcId: 169247, vitaminAForm: "retinol"'),
+  ]) {
+    assert.notEqual(mutation, original);
+    fs.writeFileSync(file, mutation);
+    assert(check().principalServingGaps.some(row => row.id === 'BRS5-FM1-PM1::PM1-DIT-4'));
+  }
+});
+
+test('matched beta-carotene amounts are composition records, not quantity gaps', () => {
+  const cases = ['romaine-lettuce', 'watercress', 'avocado', 'bell-peppers', 'carrots', 'kale'];
+  for (const [slug, entry] of Object.entries(selectionInventory(fileURLToPath(root), foodsDir, cases))) {
+    assert.equal(new Map(entry.contributions).get('composition:betacarotene'), 'composition-no-pm', slug);
+  }
+});
+
+test('measured lycopene needs a preparation-matched composition panel', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'lycopene-panel-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'watermelon';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const disposition = () => new Map(selectionInventory(fileURLToPath(root), cases, [slug])[slug].contributions)
+    .get('composition:lycopene');
+  fs.writeFileSync(file, original);
+  assert.equal(disposition(), 'composition-no-pm');
+  const material = 'evidence_material: Watermelon, raw';
+  assert.ok(original.includes(material));
+  fs.writeFileSync(file, original.replace(material, material + '\n    preparation_state: raw'));
+  assert.equal(disposition(), 'composition-no-pm');
+  for (const mismatch of [
+    'evidence_material: Watermelon juice',
+    material + '\n    preparation_state: juice',
+    material + '\n    preparation_state: raw juice',
+    material + '\n    quantity_citation_pending: true',
+    material + '\n    pending: true',
+  ]) {
+    fs.writeFileSync(file, original.replace(material, mismatch));
+    assert.equal(disposition(), 'composition-quantity-gap', mismatch);
+  }
+});
+
+test('English walnut portions stay bound to the exact USDA material', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'walnut-serving-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'walnuts';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const gaps = () => selectionInventory(fileURLToPath(root), cases, [slug])[slug].principalServingGaps;
+  fs.writeFileSync(file, original);
+  assert.deepEqual(gaps(), []);
+  for (const mutation of [
+    original.replace("preparation: 'English walnut kernels (USDA 170187)'", "preparation: 'roasted walnut kernels'"),
+    original.replace('  fdc_id: 170187', '  fdc_id: 170188'),
+  ]) {
+    assert.notEqual(mutation, original);
+    fs.writeFileSync(file, mutation);
+    assert.ok(gaps().some(row => row.input === 'Magnesium'));
+  }
+});
+
+test('Quinoa protein uses the verified cooked cup and rejects a dry or mislabelled portion', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'quinoa-serving-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'quinoa';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const issues = () => runHealthBenefitSelectionValidation(cases, slug, fileURLToPath(root));
+  fs.writeFileSync(file, original);
+  assert.deepEqual(issues(), []);
+  for (const mutation of [
+    original.replace("preparation: 'Quinoa, cooked'", "preparation: 'Quinoa, uncooked'"),
+    original.replace('label: 1 cup', 'label: 1 tablespoon'),
+  ]) {
+    assert.notEqual(mutation, original);
+    fs.writeFileSync(file, mutation);
+    assert.ok(issues().some(row => row.issues.some(issue => issue.includes('Indispensable amino-acid provision'))));
+  }
+});
+
+test('Tempeh serving stays bound to the named USDA panel, separate from cooked tempeh', t => {
+  const cases = fs.mkdtempSync(path.join(os.tmpdir(), 'tempeh-serving-'));
+  t.after(() => fs.rmSync(cases, {recursive: true, force: true}));
+  const slug = 'tempeh';
+  const file = path.join(cases, slug + '.md');
+  const original = fs.readFileSync(path.join(foodsDir, slug + '.md'), 'utf8');
+  const gaps = () => selectionInventory(fileURLToPath(root), cases, [slug])[slug].principalServingGaps;
+  fs.writeFileSync(file, original);
+  assert.deepEqual(gaps(), []);
+  for (const mutation of [
+    original.replace("preparation: 'Tempeh (USDA 174272)'", "preparation: 'Tempeh, cooked'"),
+    original.replace('  fdc_id: 174272', '  fdc_id: 172467'),
+  ]) {
+    assert.notEqual(mutation, original);
+    fs.writeFileSync(file, mutation);
+    assert.ok(gaps().some(row => row.input === 'Magnesium'));
   }
 });

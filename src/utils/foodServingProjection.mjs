@@ -1,5 +1,6 @@
 import {scaleNutrient} from './recipeNutritionCalculate.mjs';
 import {efsaAdultComparison, efsaAdultReference} from './nutrientReference.mjs';
+import {usdaVitaminAReferenceAmount} from './usda-vitamin-a-components.mjs';
 
 export const benefitReferenceKeys = {
   Choline: 'choline_mg',
@@ -25,17 +26,24 @@ export const benefitReferenceKeys = {
   'Vitamin E': 'vitamin_e_mg',
 };
 
+export function foodServingReferenceKey(name) {
+  return name === 'Vitamin A' ? 'vitamin_a_re_ug' : benefitReferenceKeys[name];
+}
+
 export const benefitReferences = Object.fromEntries(
-  Object.entries(benefitReferenceKeys).map(([name, key]) => {
-    const {basis, targets} = efsaAdultReference(key);
+  Object.keys(benefitReferenceKeys).map(name => {
+    const {basis, targets} = efsaAdultReference(foodServingReferenceKey(name));
     return [name, {basis: basis.toUpperCase(), targets}];
   }),
 );
 
 export function foodServingAssessment(name, observation, grams) {
   const scaled = scaleNutrient(observation?.value, grams);
-  const reference = scaled.status === 'numeric'
-    ? efsaAdultComparison(benefitReferenceKeys[name], scaled.value) : null;
+  const referenceScaled = name === 'Vitamin A' && observation?.vitaminAForm !== 'retinol'
+    ? scaleNutrient(usdaVitaminAReferenceAmount(observation?.vitaminAReferenceFdcId, observation?.value), grams)
+    : scaled;
+  const reference = referenceScaled.status === 'numeric'
+    ? efsaAdultComparison(foodServingReferenceKey(name), referenceScaled.value) : null;
   const percentages = reference?.percentages ?? [];
   const low = percentages.length ? Math.min(...percentages) : null;
   const eligibility = low === null ? null : low < 5 ? 'below-five' : low < 10 ? 'below-ten' : 'threshold-review';

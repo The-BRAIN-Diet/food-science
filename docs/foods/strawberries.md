@@ -2,7 +2,8 @@
 id: strawberries
 title: Strawberries
 sidebar_label: Strawberries
-description: Polyphenol-rich berries supporting cognitive function
+description: Berries providing vitamin C, fibre and anthocyanin pigments.
+food_page_layout: integrated
 tags:
   - Food
   - Strawberries
@@ -207,53 +208,82 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
 
-Strawberries provide polyphenols—dominated by [Pelargonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/pelargonidin)-based anthocyanins, with [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) as a secondary backbone—plus vitamin C and fiber, supporting antioxidant networks and cognitive function.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, berries are mentioned as polyphenol-rich foods and are part of polyphenol-rich patterns (berries, olives/olive oil, herbs/spices) in the Mediterranean diet pattern.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Strawberries provide vitamin C alongside anthocyanins, particularly pigments derived from pelargonidin, that give the fruit its red colour [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5). Vitamin C helps protect cells by renewing vitamin E after it reacts with oxidants in cell membranes.
 
-- Strawberries provide polyphenols, vitamin C, and fiber, supporting antioxidant networks and cognitive function. [1]
-- Strawberries provide polyphenols, vitamin C, and fiber, supporting antioxidant networks and cognitive function.
+</FoodOverview>
+
+export const benefitServing = {grams: 80, preparation: 'raw strawberries', portionSource: {kind: 'illustrative'}, observations: {
+  'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 80 g portion of raw strawberries provides about 47 mg vitamin C and 1.6 g fibre [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse berry intake
-- Pair with other polyphenol sources
-
 ### Preparation
 
-- Best consumed fresh or frozen
-- Supports antioxidant networks
+- Serve whole or sliced with oats or yoghurt.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Strawberries" />
+<FoodRecipes tag="Strawberries" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."}}
+  consolidateByPm
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Strawberries add a whole-fruit option with a different fibre and nutrient mix from grains and pulses."}, {"pattern": "polyphenol-rich-foods", "explanation": "Pelargonidin-derived pigments in strawberries complement the different anthocyanin profiles found in other berries."}]}
+>
+
+**Strawberry pigments and study scope.** The strawberry analyses distinguish pigment composition from changes during extraction and processing [[3]](#food-source-3) [[4]](#food-source-4). The cited cognitive review is about blueberries. The other study tested higher-flavonoid diets and did not isolate the effect of eating strawberries [[1]](#food-source-1) [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Berry consumption is associated with cognitive benefits in aging populations. Hein et al. 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+<span id="food-source-1" />
 
-[2] Strawberry polyphenols contribute to high-flavonoid dietary patterns linked to cognitive endpoints. Neshatdoust et al. 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[1] Reviews blueberry studies on cognitive performance. Hein et al. 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+
+<span id="food-source-2" />
+
+[2] Assesses the effects of diets with different flavonoid intakes. Neshatdoust et al. 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
 
 <span id="food-source-3" />
 
-[3] [Total Anthocyanin Content of Strawberry and Profile Changes by Extraction and Processing (2022)](/docs/papers/BRAIN-Diet-References#food_composition_c5ca802b3fd4)
+[3] Taghavi et al. (2022). [Total Anthocyanin Content of Strawberry and the Profile Changes by Extraction Methods and Sample Processing](/docs/papers/BRAIN-Diet-References#food_composition_c5ca802b3fd4). Compares anthocyanin profiles across sample preparations and extraction methods.
 
 <span id="food-source-4" />
 
-[4] [USDA flavonoid database Release 3.3 (2018)](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf)
+[4] Haytowitz et al. (2018). [USDA flavonoid database, release 3.3](/docs/papers/BRAIN-Diet-References#batchc_usda_flavonoids_2018). Reports anthocyanidins as equivalents for sampled strawberries.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/167762/nutrients)
+[5] USDA FoodData Central (2019). [Strawberries, raw, FDC 167762](/docs/papers/BRAIN-Diet-References#usda_fruit_167762). Source of the raw edible-portion nutrient panel.

@@ -3,6 +3,7 @@ id: tahini
 title: Tahini
 sidebar_label: Tahini
 description: Ground sesame-seed paste; composition depends on hull and roast
+food_page_layout: integrated
 tags:
   - Food
   - Tahini
@@ -208,80 +209,114 @@ substance_relationships:
     source_reference: '#food-source-8'
 substance_review_candidates: []
 ---
-## Overview
 
-Tahini is a paste of ground [sesame seeds](/docs/foods/sesame-seeds). Its composition follows the seeds used — hulled or unhulled, raw or roasted — and it keeps substantially more of the seed matrix (protein, fibre, minerals and lignans) than isolated sesame oil [1]. The fat is predominantly unsaturated; **linoleic acid** and **oleic acid** are the principal fatty acids.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern, tahini is a practical sesame exposure, not a second plant. A typical serving is about 15–30 g; per-100 g figures are for comparison, not a portion. At that serving, copper, phosphorus, iron, selenium and thiamin still contribute, while folate and vitamin B6 are modest. Use it in dressings, hummus, sauces and spreads. The lipid phase can support carotenoid absorption from vegetables in the same meal; that mechanism comes from salad-dressing research, not a tahini trial [2]. Sesame is a major food allergen [3].
+<FoodOverview>
 
-## Other Nutritional Highlights
+Tahini is ground sesame seed. It retains seed protein, fibre and minerals alongside unsaturated fats, chiefly linoleic and oleic acids. The paste also contains sesame lignans. The amount of calcium depends on the seeds used, especially whether they retain their hulls [[1]](#food-source-1) [[4]](#food-source-4) [[9]](#food-source-9).
 
-- Calcium in hulled-kernel tahini is substantially lower than in whole unhulled seed, because much of the seed calcium sits in the hull [4].
-- Table minerals are amounts present in this roasted-kernel paste, not amounts absorbed. Phytate remains after grinding [5].
+</FoodOverview>
+
+export const benefitServing = {grams: 15, preparation: 'tahini from roasted and toasted sesame kernels', portionSource: {kind: 'illustrative'}, observations: {}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try about 15 g in a dressing or stirred into hummus. In the USDA roasted-kernel paste, that portion provides about 64 mg calcium, 110 mg phosphorus and 0.24 mg copper [[9]](#food-source-9).
+- **Sesame allergy.** Tahini is sesame paste. If you have a sesame allergy, check labels and ask whether sauces, dressings or hummus contain tahini or other sesame ingredients [[3]](#food-source-3) [[10]](#food-source-10).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
+### Preparation
+
+- Stir in any separated oil before use and follow the storage instructions on the jar.
+
 ### Sourcing
 
-- Unhulled tahini is darker and typically higher in measured calcium and fibre than hulled tahini [4].
-- Raw and roasted pastes differ in flavour and in lignan profile. Roasting can generate sesamol from sesamolin; that is a processing change, not a reason to treat roasted tahini as universally superior [1].
-- Do not combine composition figures from different tahini types. This page follows one roasted-and-toasted-kernel paste.
+- Compare labels for hulled, unhulled or whole-seed paste. The composition table describes a roasted and toasted kernel paste. It does not use the figures for whole [sesame seeds](/docs/foods/sesame-seeds/) [[4]](#food-source-4) [[9]](#food-source-9).
 
 ### Synergies
 
-- Pair with carotenoid-rich vegetables (for example mixed-leaf salads or roasted carrots). Co-ingested dietary fat improves carotenoid bioavailability in salads; Brown et al. demonstrated that with salad dressings, not with tahini [2].
-- A vitamin-C-rich food in the same meal can support non-haem iron absorption despite phytate; that is mixed-meal iron evidence, not a tahini trial [5].
-- Pair with legumes when tahini is used as a protein contributor. Grains are typically lysine-limited as well [6].
-- Tahini and sesame seeds are two forms of the same plant. They should not generate two separate weekly plant-diversity points. “Thirty plants per week” is a practical observational target, not a proven threshold [7].
+- Use tahini as a dressing with carrots or leafy greens. A mixed-salad study found that dietary fat helped people absorb carotenoids [[2]](#food-source-2).
+- Serve it with chickpeas or lentils, which complement the relatively low lysine content of sesame protein. Foods rich in vitamin C can also help with absorption of non-haem iron in the meal [[5]](#food-source-5) [[6]](#food-source-6).
 
-### Preparation
+</section>
 
-- Use in dressings, hummus, sauces and spreads. Natural oil separation is normal; stir before use.
-- Store according to the manufacturer. Protect from heat and prolonged oxidation.
-- Grinding improves physical accessibility but does not eliminate phytate [5].
+<FoodRecipes tag="Tahini" withHeading />
 
-### Essential Amino Acid Profile
-
-Tahini contributes plant protein but is not a complete protein; lysine is typically limiting for sesame, as for other nuts and seeds [6].
-
-Protein pairing strategy:
-
-Pair with legumes to improve lysine coverage. Grains are typically lysine-limited as well and should not be treated as the lysine complement to tahini.
-
-### Safety
-
-Sesame is a major regulated food allergen. Tahini is a concentrated sesame paste, so labelling and cross-contamination matter in kitchens and manufactured foods [3].
-
-## Recipes
-
-<FoodRecipes tag="Tahini" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[]}
+  patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Tahini adds sesame in a ground form alongside pulses, vegetables and whole grains. Tahini and whole sesame come from the same plant."},
+    {"pattern": "polyphenol-rich-foods", "explanation": "Tahini adds sesame lignans alongside the different polyphenols in fruit and vegetables. Lignan amounts depend on the seed and preparation."}
+  ]}
+>
+
+**Tahini and lignan research.** An experiment in rats measured lignans and their metabolites in blood after diets containing different sesame preparations, including tahini. The experiment does not establish a human effect or a composition figure for commercial tahini [[8]](#food-source-8). The analytical results apply to the preparation studied. The USDA table refers to a separate roasted-kernel product [[9]](#food-source-9).
+
+**Plant diversity context.** The cited research relates self-reported whole-diet plant diversity to microbial patterns. It does not test tahini individually or establish an intake threshold [[7]](#food-source-7).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Andargie et al. (2021). [Lignans of Sesame (Sesamum indicum L.): A Comprehensive Review](/docs/papers/BRAIN-Diet-References#andargie_sesame_lignans_2021). Sesamin and sesamolin are the major native lignans of sesame; concentration varies by cultivar, seed fraction and processing. Sesamol and sesaminol arise mainly during roasting and oil processing. No single ordinary-tahini lignan amount is taken from this review.
+
+<span id="food-source-2" />
 
 [2] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Human salad study showing higher carotenoid bioavailability with full-fat than fat-reduced dressings. General dietary-fat mechanism; not a tahini-specific clinical trial.
 
+<span id="food-source-3" />
+
 [3] Adatia et al. (2017). [Sesame allergy: current perspectives](/docs/papers/BRAIN-Diet-References#adatia_sesame_allergy_2017). Clinical review: sesame is a priority food allergen with mandatory labelling in the EU, Canada and Australia, and a recognised cross-contamination risk.
+
+<span id="food-source-4" />
 
 [4] Elleuch et al. (2007). [Quality characteristics of sesame seeds and by-products](/docs/papers/BRAIN-Diet-References#elleuch_sesame_2007). Hull versus dehulled fractions: much of the measured calcium is in the coat, so hulled products are not equivalent to whole seed.
 
+<span id="food-source-5" />
+
 [5] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human iron-absorption series: phytate inhibits non-haem iron absorption; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a tahini trial.
 
+<span id="food-source-6" />
+
 [6] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Nut and seed proteins are typically lysine-limited, as are cereal proteins; legumes are the lysine-rich plant complement.
+
+<span id="food-source-7" />
 
 [7] McDonald et al. (2018). [American Gut: an Open Platform for Citizen Science Microbiome Research](/docs/papers/BRAIN-Diet-References#mcdonald_american_gut_2018). Observational citizen-science cohort: self-reported intake of more than 30 plant types per week, versus 10 or fewer, associated with greater representation of putative fermenters. Not a randomised trial and not a proven threshold.
 
 <span id="food-source-8" />
 
-[8] [Effect of the form of the sesame-based diet on the absorption of lignans (2008)](/docs/papers/BRAIN-Diet-References#food_composition_37ef3b03edf7)
+[8] Papadakis et al. (2008). [Effect of the form of the sesame-based diet on the absorption of lignans](/docs/papers/BRAIN-Diet-References#food_composition_37ef3b03edf7). Compared lignans in experimental diets and measured plasma lignans in rats.
 
 <span id="food-source-9" />
 
-[9] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170189/nutrients)
+[9] USDA FoodData Central (2019). [Seeds, sesame butter, tahini, from roasted and toasted kernels, FDC 170189](/docs/papers/BRAIN-Diet-References#usda_tahini_170189). Roasted and toasted sesame-kernel paste composition.
+
+<span id="food-source-10" />
+
+[10] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Technical guidance on identifying sesame ingredients, including tahini.

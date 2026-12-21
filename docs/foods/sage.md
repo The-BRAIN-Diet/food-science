@@ -2,7 +2,8 @@
 id: sage
 title: Sage
 sidebar_label: Sage
-description: Memory and cognitive enhancement
+description: Aromatic culinary herb used in small quantities as a seasoning.
+food_page_layout: integrated
 tags:
   - Food
   - Sage
@@ -42,38 +43,54 @@ main_image: /img/foods/sage/sage_medium.webp
 legacy_list_image: /img/foods/sage/sage_thumb.webp
 legacy_main_image: /img/foods/sage/sage_medium.webp
 ---
-## Overview
 
-Sage provides compounds that support memory and cognitive enhancement, with therapeutic benefits demonstrated at 200–400 mg/day extract or through regular culinary doses.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
+
+Sage contains plant compounds that researchers have examined for their effects on enzymes involved in nerve signalling. Human studies used specific sage preparations to investigate attention, memory and mood [[1]](#food-source-1) [[2]](#food-source-2). Sage used as a seasoning contributes relatively little to daily fibre or protein intake because the amounts used are small.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse herb/spice strategy
-
 ### Preparation
 
-- Can be used in culinary amounts or as extract
-- Supports memory and cognition
-- Culinary use is generally safe
+- Use a few sage leaves to season beans, roasted squash or a sauce.
 
-### Essential Amino Acid Profile
+</section>
 
-Sage contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Sage" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Sage" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Sage adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
+
+**Tested sage preparations.** Scholey et al. tested a sage extract in older volunteers [[1]](#food-source-1). Kennedy et al. gave healthy adults capsules containing 300 or 600 mg of dried sage leaf and assessed mood and performance [[2]](#food-source-2). The trials report acute responses to the preparations studied.
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Salvia officinalis (sage) extracts improve attention and memory in acute human trials. Scholey et al. 2008. [An extract of Salvia (sage) with anticholinesterase properties improves memory and attention in healthy older volunteers](/docs/papers/BRAIN-Diet-References#scholey_sage_attention_2008)
 
-[2] Sage polyphenols modulate cholinergic and mood-related endpoints in controlled studies. Kennedy et al. 2006. [Effects of cholinesterase inhibiting sage (Salvia officinalis) on mood, anxiety and performance on a psychological stressor battery](/docs/papers/BRAIN-Diet-References#kennedy_sage_mood_2006)
+<span id="food-source-2" />
+
+[2] Tests acute responses to capsules containing dried sage leaf. Kennedy et al. 2006. [Effects of cholinesterase inhibiting sage (Salvia officinalis) on mood, anxiety and performance on a psychological stressor battery](/docs/papers/BRAIN-Diet-References#kennedy_sage_mood_2006)

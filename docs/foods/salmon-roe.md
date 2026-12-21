@@ -2,7 +2,8 @@
 id: salmon-roe
 title: Salmon Roe
 sidebar_label: Salmon Roe
-description: Premium salmon (ikura) eggs — phospholipid-bound EPA/DHA and choline
+description: Salted chum salmon roe (ikura) providing EPA, DHA and vitamin B12, with choline-containing phospholipids.
+food_page_layout: integrated
 tags:
   - Food
   - Salmon Roe
@@ -322,66 +323,99 @@ substance_relationships:
     source_url: "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7"
 substance_review_candidates: []
 ---
-## Overview
 
-Salmon roe provides **DHA** and **EPA** within a phospholipid-rich matrix [1,2], alongside **choline**, **vitamin B12**, **astaxanthin** and high-quality protein. This unusually concentrated combination makes small portions useful in preparations such as Neuroeshot. The nutrient table is salted chum salmon ikura (*Oncorhynchus keta*).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-## Key Nutritional Highlights
+<FoodOverview>
 
-- Roe is a phospholipid-rich marine matrix. The cited mechanistic studies concern phospholipid-form DHA, but they do not establish the proportion of EPA or DHA in particular lipid classes for this preparation [1,2].
-- **Astaxanthin** (carotenoid) is present, but its amount in a particular commercial product is not established without product-relevant analysis.
-- The table is cured ikura. Sodium in that record is part of the salt cure.
-- **Freshness and cold chain** matter: oxidation risk rises with poor storage even if the matrix is phospholipid-bound.
+Salted chum salmon roe, or ikura, provides the marine omega-3 fats EPA and DHA and a substantial amount of vitamin B12 even in a small garnish portion [[8]](#food-source-8). Salmon roe also contains choline as part of phosphatidylcholine, one of the fats that form cell membranes [[5]](#food-source-5). The ikura composition record gives the total EPA and DHA amounts but does not say how much of either is bound to phospholipids.
+
+</FoodOverview>
+
+export const benefitServing = {grams: 15, preparation: 'Chum salmon (Oncorhynchus keta), salted roe (ikura)', portionSource: {kind: 'illustrative'}, observations: {
+  EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+  DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
+  'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+  'Vitamin E': {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 15 g garnish provides about 7 µg vitamin B12, 240 mg EPA, 300 mg DHA and 137 mg sodium from the salted ikura record [[8]](#food-source-8). Compare product labels, as the salt content can vary.
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with vegetables and whole grains as a flavour-dense, small-portion ingredient rather than a bulk protein source.
-- Vitamin C–rich foods support iron balance in mixed meals (roe provides modest iron).
-
-### Sourcing
-
-- Prefer reputable suppliers with clear species and harvest region; frozen ikura is common and acceptable when thawed safely.
-- Colour and texture vary by species, diet, and season — not a reliable purity test on its own.
-- The composition table is salted chum salmon (*Oncorhynchus keta*) ikura.
-
 ### Preparation
 
-- Traditionally eaten **cold** or lightly warmed (on rice, in sushi, or as a spoonful) to limit heat damage to unsaturated fats.
-- Avoid prolonged high heat; treat as a delicate fat + protein ingredient.
-- If the roe tastes heavily cured, a brief rinse in clean cold water followed by thorough draining can remove surface brine and reduce saltiness. A very short cold-water soak may reduce it further, but the resulting sodium content cannot be calculated from the original label. Keep the roe cold and avoid prolonged soaking, which can impair texture [3].
+- Serve chilled as a garnish over rice or vegetables. Follow the product’s storage and use-by instructions.
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodRecipes tag="Salmon Roe" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Salmon Roe" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[
+    'BRS1-FM3-PM7::PM7-DIT-1',
+    'BRS2-FM1-PM1::PM1-DIT-4',
+    'BRS3-FM3-PM8::PM8-DIT-1',
+    'BRS3-FM2-PM6::PM6-DIT-2',
+  ]}
+  publicContributions={{
+    'BRS1-FM3-PM7::PM7-DIT-1': 'DHA is an omega-3 fat that forms part of nerve-cell membranes, where proteins help cells send and receive signals.',
+    'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to recycle homocysteine into methionine. This supports methylation, a set of processes cells use to regulate and renew their components.',
+    'BRS3-FM3-PM8::PM8-DIT-1': 'The body can use EPA to make signals involved in winding down inflammation.',
+    'BRS3-FM2-PM6::PM6-DIT-2': 'Vitamin E helps protect fats in cell membranes from oxidative damage.',
+  }}
+  patternContributions={[{"pattern":"marine-foods","explanation":"A small portion of marine roe adds EPA and DHA alongside the long-chain omega-3 fats supplied by oily fish and other marine foods."}]}
+>
+
+**Lipid form and research scope.** The piglet study compared two labelled DHA preparations, and the transport review describes pathways for different forms of DHA [[1]](#food-source-1) [[2]](#food-source-2). Neither measured brain uptake after eating salmon roe. Other sources identify astaxanthin in crude salmon roe oil and phosphatidylcholine in salmon roe. A separate extension guide describes curing [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5). The public serving values come from the separate MEXT salted chum roe record [[8]](#food-source-8).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Liu et al. (2014). [Higher efficacy of dietary DHA provided as a phospholipid than as a triglyceride for brain DHA accretion in neonatal piglets](/docs/papers/BRAIN-Diet-References#liu_higher_2014). Neonatal piglets given a single oral dose of 13C-DHA as phosphatidylcholine accumulated about 1.9-fold more labeled DHA in brain gray matter than piglets given the same DHA as triglyceride.
+<span id="food-source-1" />
 
-[2] Patrick (2019). [Role of phosphatidylcholine-DHA in preventing APOE4-associated Alzheimer's disease](/docs/papers/BRAIN-Diet-References#patrick_role_2019). Review: phosphatidylcholine-DHA can be converted to lysophosphatidylcholine-DHA, which uses MFSD2A transport into the brain more efficiently than triglyceride-bound or unesterified DHA. Mechanistic context for roe's phospholipid DHA, not a salmon-roe feeding study.
+[1] Liu et al. (2014). [Higher efficacy of dietary DHA provided as a phospholipid than as a triglyceride for brain DHA accretion in neonatal piglets](/docs/papers/BRAIN-Diet-References#liu_higher_2014). Compares labelled DHA given in two lipid forms in neonatal piglets.
 
-[3] Shallcross et al. (2022). [Salmon Roe Caviar](/docs/papers/BRAIN-Diet-References#shallcross_salmon_caviar_2022)
+<span id="food-source-2" />
+
+[2] Patrick (2019). [Role of phosphatidylcholine-DHA in preventing APOE4-associated Alzheimer’s disease](/docs/papers/BRAIN-Diet-References#patrick_role_2019). Reviews lipid forms and DHA transport pathways.
+
+<span id="food-source-3" />
+
+[3] Shallcross et al. (2022). [Salmon Roe Caviar](/docs/papers/BRAIN-Diet-References#shallcross_salmon_caviar_2022). Describes a method for preparing cured salmon roe.
 
 <span id="food-source-4" />
 
-[4] [Yamaguchi et al. (2012), Journal of Oleo Science 61:505–513](/docs/papers/BRAIN-Diet-References#food_composition_838f60c581a0)
+[4] Yamaguchi et al. (2012). [Oxidative stability of glyceroglycolipids containing polyunsaturated fatty acids](/docs/papers/BRAIN-Diet-References#food_composition_838f60c581a0). Reports detection of astaxanthin in crude salmon roe oil, without a whole-roe concentration.
 
 <span id="food-source-5" />
 
-[5] [Phospholipids of Animal and Marine Origin: Structure and Function (2018)](/docs/papers/BRAIN-Diet-References#food_composition_61edf925ad9f)
+[5] Lordan et al. (2017). [Phospholipids of animal and marine origin: Structure, function, and anti-inflammatory properties](/docs/papers/BRAIN-Diet-References#food_composition_61edf925ad9f). Identifies phosphatidylcholine in salmon roe; it does not supply an amount for this ikura panel.
 
 <span id="food-source-8" />
 
-[8] [MEXT Standard Tables of Food Composition in Japan, 2023 supplement, food 10140, chum salmon salted roe (ikura)](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7)
+[8] MEXT (2023). [Standard tables of food composition, food 10140, salted chum salmon roe (ikura)](/docs/papers/BRAIN-Diet-References#mext_ikura_10140). Source of the composition and fatty-acid values per 100 g edible portion.

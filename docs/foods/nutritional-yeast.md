@@ -135,7 +135,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -195,6 +195,16 @@ Nutritional Yeast contribute plant protein. Pair with complementary protein sour
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+>
+
+**Added B12 in the named product.** The Marigold Engevita label for flakes with added B12 declares cyanocobalamin at 44 µg per 100 g of dry product, or 2.2 µg in its 5 g serving [[3]](#food-source-3). Other fortified formulations and unfortified flakes have their own composition.
+
+**What vitamin B12 does.** Cells convert dietary cobalamin into a cofactor for [homocysteine remethylation](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation). The label measures provision from a specified formulation. It does not measure a change in this pathway after eating the flakes.
+
+</BiologicalContributions>
 
 ## References
 

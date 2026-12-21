@@ -2,9 +2,8 @@
 id: saffron
 title: Saffron
 sidebar_label: Saffron
-description: >-
-  Culinary spice rich in crocin and safranal; gentle preparation preserves
-  colour and aroma
+description: Dried crocus stigmas containing crocins and safranal.
+food_page_layout: integrated
 tags:
   - Food
   - Saffron
@@ -48,52 +47,66 @@ main_image: /img/foods/saffron/saffron_medium.webp
 legacy_list_image: /img/foods/saffron/saffron_thumb.webp
 legacy_main_image: /img/foods/saffron/saffron_medium.webp
 ---
-## Overview
 
-Saffron is the dried stigma of *Crocus sativus*, prized as a culinary spice for its golden colour, honeyed aroma, and distinctive flavour. Its defining phytochemistry includes **crocin** (a carotenoid pigment), **safranal** (a volatile aroma compound), and related crocus constituents that reviews link to neurotransmitter, anti-inflammatory, and antioxidant pathways [1,3].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, saffron belongs with **concentrated herbs and spices**—used in threads or pinches steeped in warm liquid or fat, not as a bulk staple or daily supplement. Clinical literature on mood, stress, and ADHD has largely tested **standardized extracts or stigma at fixed medicinal doses**; those trials inform the biology but do not map directly to recipe-level pinches [1–4]. Gentle blooming and limiting prolonged high heat help preserve volatile and pigment fractions in cooking
+<FoodOverview>
 
-## Key Nutritional Highlights
+Saffron’s crocins give food its golden colour, and safranal contributes to its aroma. Water and oil extract different compounds from the threads [[5]](#food-source-5). As saffron is typically used by the pinch, its mineral content per 100 g is of limited practical relevance.
 
-- **Crocin** and **safranal** define saffron's pigment and aroma; typical culinary pinches are far smaller than standardized extract doses used in trials [1,2].
-- USDA spice data report iron (~11 mg) and magnesium (~264 mg) per 100 g, but practical intake is pinches, not gram-scale portions.
-- Systematic review evidence synthesizes antidepressant mechanisms—including serotonin-related pathways—and clinical signals for *C. sativus* extracts in depression research [1].
-- A comparative review links crocin, crocetin, and safranal to neurotransmitter, anti-inflammatory, and neuroprotective mechanisms, with extract efficacy signals in mild-to-moderate depression; an eight-week RCT in healthy adults also reported improved subclinical mood with standardized extract [2,3].
-- Pilot ADHD trial data exist for saffron stigma at medicinal doses—not culinary pinches [4].
-- **Safranal** and crocins are heat- and temperature-sensitive; infusion medium and temperature strongly affect aroma and pigment extraction [5].
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Bloom saffron in fat or warm liquid within mixed dishes (rice, stews, roast vegetables) to distribute colour and aroma evenly.
-- Use as part of a broader herb-and-spice pattern for phytochemical diversity rather than as a single targeted ingredient.
-
 ### Preparation
 
-- Crush or steep threads in warm water, broth, or olive oil (~50–70 °C) before adding to the dish; safranal enrichment in oil is favoured at moderate temperatures (≤ ~80 °C) [5].
-- Add saffron-infused oil or liquid near the end of cooking when possible to limit prolonged high-heat exposure to volatiles [5].
-- Store in a cool, dark, dry place; crocin and safranal degrade with light, moisture, heat, and oxidation [5].
+- Steep the threads in warm water or stock before adding them to rice or a stew. An infusion experiment found that safranal was enriched in the oil phase at lower temperatures [[5]](#food-source-5).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Saffron" />
+<FoodRecipes tag="Saffron" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "A pinch of saffron adds another botanical ingredient to dishes built around grains, beans or vegetables."}]}>
+
+**Culinary saffron and studied preparations.** Research on depression and mood examined specific saffron products or constituents [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The pilot ADHD study tested a defined medicinal dose [[4]](#food-source-4). The findings apply to the preparations and doses assessed.
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Systematic review evidence synthesizes antidepressant mechanisms—including serotonin-related pathways—and clinical signals for *C. sativus* extracts in depression research. Lopresti & Drummond 2014. [Saffron (*Crocus sativus*) for depression — systematic review of clinical studies and antidepressant mechanisms](/docs/papers/BRAIN-Diet-References#lopresti_saffron_2014)
 
-[2] Jackson & Forster 2021. [Saffron extract supplementation, mood, and psychosocial stress response in healthy adults (RCT)](/docs/papers/BRAIN-Diet-References#jackson_effects_2021)
+<span id="food-source-2" />
+
+[2] Examines mood and stress responses with a specified saffron extract. Jackson & Forster 2021. [Saffron extract supplementation, mood, and psychosocial stress response in healthy adults (RCT)](/docs/papers/BRAIN-Diet-References#jackson_effects_2021)
+
+<span id="food-source-3" />
 
 [3] Exploring the Potential of Saffron as a Therapeutic Agent in Depression Treatment: A Comparative Review. Chauhan et al. 2024. [Comparative review of saffron for depression — neurotransmitter, anti-inflammatory, and neuroprotective mechanisms](/docs/papers/BRAIN-Diet-References#chauhan_saffron_2024)
 
+<span id="food-source-4" />
+
 [4] Pilot ADHD trial data exist for saffron stigma at medicinal doses—not culinary pinches. Baziar & Aqamolaei 2019. [*Crocus sativus* vs methylphenidate in children with ADHD — randomized double-blind pilot (medicinal dosing)](/docs/papers/BRAIN-Diet-References#baziar_crocus_2019)
 
-[5] Store in a cool, dark, dry place; crocin and safranal degrade with light, moisture, heat, and oxidation. Criado-Navarro & Ledesma-Escobar 2024. [Bioactive compound distribution by infusion temperature and time in oil/water systems — gastronomic extraction of crocin and safranal](/docs/papers/BRAIN-Diet-References#criado-navarro_distribution_2024)
+<span id="food-source-5" />
+
+[5] Examines how time, temperature and the oil or water phase affect extraction. Criado-Navarro & Ledesma-Escobar 2024. [Bioactive compound distribution by infusion temperature and time in oil/water systems — gastronomic extraction of crocin and safranal](/docs/papers/BRAIN-Diet-References#criado-navarro_distribution_2024)

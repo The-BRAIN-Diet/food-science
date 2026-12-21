@@ -2,7 +2,8 @@
 id: pomegranates
 title: Pomegranates
 sidebar_label: Pomegranates
-description: Ellagitannins for urolithin A production and polyphenol support
+description: Fruit with fibre-containing arils and anthocyanin pigments.
+food_page_layout: integrated
 tags:
   - Food
   - Pomegranates
@@ -245,44 +246,87 @@ nutrition_supplementary_sources:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Pomegranates provide ellagitannins that gut bacteria convert to urolithin A, supporting mitochondrial resilience, mitophagy, and cognitive function. They also contribute anthocyanins built on [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin), [Delphinidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/delphinidin), and [Pelargonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/pelargonidin) backbones. The Green Mediterranean Diet study showed greater visceral adipose tissue loss that tracked with higher total plasma polyphenols and with the microbiome-derived markers urolithin A (via ellagitannins: walnuts/pomegranate).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, higher polyphenol intake and microbial diversity increase urolithin A and related metabolites, supporting mitochondrial resilience and mitophagy and improving cognitive endurance.
+<FoodOverview>
+
+Pomegranate arils provide fibre and contain red anthocyanin pigments. Pomegranate juice can also contain ellagitannins, which some people’s gut microbes can convert into urolithins. Juice prepared from the whole fruit can contain a different mix of compounds from juice pressed from the arils alone [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 100, preparation: 'raw pomegranates', portionSource: {kind: 'illustrative'}, observations: {
+  'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 100 g portion of raw arils provides about 4 g fibre and 10 mg vitamin C [[4]](#food-source-4). The nutrient figures describe the raw fruit rather than juice.
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with diverse plant foods to support microbiome; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-
 ### Preparation
 
-- Consume whole fruit or juice to obtain ellagitannins
-- Production of urolithin A depends on gut microbiome diversity; higher polyphenol intake and microbial diversity increase urolithin A production
-- Part of polyphenol-rich dietary pattern; polyphenol sources including berries, green tea catechins, cocoa flavanols, cranberries, pomegranate support gut microbiome health
+- Scatter the arils over salads, grains or yoghurt. Use them whole when you want to retain the fruit fibre.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Pomegranates" />
+<FoodRecipes tag="Pomegranates" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  patternContributions={[
+    {"pattern":"plant-diversity","explanation":"Whole pomegranate arils add a different fruit matrix alongside berries, grains and pulses."},
+    {"pattern":"polyphenol-rich-foods","explanation":"Pomegranate adds anthocyanin pigments to the mix of dietary polyphenols. The mix in juice depends on which parts of the fruit are pressed."}
+  ]}
+>
+
+**Juice extraction and microbial conversion.** The analyses compared different juice products or extraction methods [[3]](#food-source-3) [[5]](#food-source-5). The measured juice tannins and ellagic acid cannot be used as aril amounts. Participants given pomegranate juice varied in how much urolithin A they produced; direct urolithin A supplementation was a separate exposure [[2]](#food-source-2) [[6]](#food-source-6). The [polyphenol biotransformation mechanism](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) distinguishes dietary precursors from compounds produced by gut microbes. The DIRECT-PLUS trial tested an overall dietary intervention, not pomegranate alone [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] The Green Mediterranean Diet study showed greater visceral adipose tissue loss that tracked with higher total plasma polyphenols and with the microbiome-derived markers urolithin A (via ellagitannins: walnuts/pomegranate). Zelicha & Kloting 2022. [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022)
+<span id="food-source-1" />
 
-[2] Urolithin A supports mitochondrial resilience and mitophagy, improving cognitive endurance [Andreux et al. 2019](/docs/papers/BRAIN-Diet-References#andreux_mitophagy_2019). Singh & D’Amico 2022. [Direct supplementation with Urolithin A overcomes limitations of dietary exposure and gut microbiome variability in healthy adults to achieve consistent levels across the population](/docs/papers/BRAIN-Diet-References#singh_direct_2022)
+[1] Zelicha et al. (2022). [The effect of high-polyphenol Mediterranean diet on visceral adiposity](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022). Tests a dietary pattern rather than an individual fruit.
+
+<span id="food-source-2" />
+
+[2] Singh et al. (2022). [Direct supplementation with urolithin A and variation in dietary exposure](/docs/papers/BRAIN-Diet-References#singh_direct_2022). Compares urolithin A exposure from pomegranate juice with direct supplementation.
 
 <span id="food-source-3" />
 
-[3] [Elucidation of Anthocyanins in Pomegranate Juices from Three Extraction Methods (2021)](/docs/papers/BRAIN-Diet-References#food_composition_a323fbc0c8cf)
+[3] Pomegranate juice analysis (2021). [Anthocyanins in pomegranate juices produced by three extraction methods](/docs/papers/BRAIN-Diet-References#food_composition_a323fbc0c8cf). Compares juice extracted from halved fruit, arils and macerated arils.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169134/nutrients)
+[4] USDA FoodData Central (2019). [Pomegranates, raw, FDC 169134](/docs/papers/BRAIN-Diet-References#usda_fruit_169134). Source of the raw edible-portion nutrient panel.
+
+<span id="food-source-5" />
+
+[5] Gil et al. (2000). [Antioxidant activity of pomegranate juice and its relationship with phenolic composition and processing](/docs/papers/BRAIN-Diet-References#gil_pomegranate_juice_2000). Measures phenolics in separately prepared juice samples.
+
+<span id="food-source-6" />
+
+[6] Andreux et al. (2019). [Urolithin A and mitochondrial biomarkers](/docs/papers/BRAIN-Diet-References#andreux_mitophagy_2019). Tests a direct supplement and does not assess eating pomegranate arils.

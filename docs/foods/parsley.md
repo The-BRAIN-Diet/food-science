@@ -2,7 +2,8 @@
 id: parsley
 title: Parsley
 sidebar_label: Parsley
-description: Reduces harmful cholesterol oxidation products when added to cooking
+description: Culinary herb providing vitamin K and containing carotenoids.
+food_page_layout: integrated
 tags:
   - Food
   - Parsley
@@ -122,36 +123,75 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Parsley, when added during cooking, significantly reduces harmful Cholesterol Oxidation Products (COPs), supporting cardiovascular and brain health.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, the strategy of simply adding parsley when cooking food has seen significant reductions in harmful COPs (Cholesterol Oxidation Products).
+<FoodOverview>
+
+Fresh parsley is rich in vitamin K even in small culinary amounts. It also contains carotenoids and vitamin C, although a garnish contributes much less than the per-100 g table suggests [[3]](#food-source-3).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg"},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 5 g of fresh parsley provides about 82 µg vitamin K and 7 mg vitamin C [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of food preparation strategy to reduce harmful byproducts
-
 ### Preparation
 
-- Add fresh parsley during cooking to reduce COPs
-- Can be used as garnish or cooking ingredient
-- Fresh is preferred over dried
+- Add chopped fresh parsley to pulses, salads or cooked dishes.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Parsley" />
+<FoodRecipes tag="Parsley" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[]}
+  publicContributions={{}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Fresh parsley adds a distinct herb to meals, typically as a small seasoning."}]}
+>
+
+**Parsley cooked with eggs.** A kitchen experiment measured cholesterol oxidation products in omelets cooked with or without parsley. Its results apply to the recipes and cooking methods tested. It did not measure health outcomes in people [[1]](#food-source-1). The separate review discusses food compounds and the gut microbiota more broadly [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Parsley and Apiaceae herbs provide polyphenols and vitamin K in culinary doses. de Oliveira et al. 2022. [Parsley (Petroselinum crispum Mill.): A source of bioactive compounds as a domestic strategy to minimize cholesterol oxidation during the thermal preparation of omelets](/docs/papers/BRAIN-Diet-References#de_oliveira_parsley_2022)
+<span id="food-source-1" />
 
-[2] Herb polyphenols may influence gut microbiota composition as part of diverse plant intake. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+[1] Compares cholesterol oxidation products under specified omelet cooking conditions. de Oliveira et al. 2022. [Parsley (Petroselinum crispum Mill.): A source of bioactive compounds as a domestic strategy to minimize cholesterol oxidation during the thermal preparation of omelets](/docs/papers/BRAIN-Diet-References#de_oliveira_parsley_2022)
+
+<span id="food-source-2" />
+
+[2] Reviews evidence on food-derived compounds and the gut microbiota. Yeo et al. 2023. [Influence of food-derived bioactives on gut microbiota compositions and their metabolites by focusing on neurotransmitters](/docs/papers/BRAIN-Diet-References#yeo_influence_2023)
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Parsley, fresh, FDC 170416](/docs/papers/BRAIN-Diet-References#usda_leaf_170416). Source of the raw edible-portion nutrient panel.

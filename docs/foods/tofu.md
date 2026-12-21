@@ -5,6 +5,7 @@ fcir_cases:
 title: Tofu
 sidebar_label: Tofu
 description: Soy-based protein source with isoflavones and choline
+food_page_layout: integrated
 tags:
   - Food
   - Tofu
@@ -393,61 +394,122 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Tofu is a soy-based food providing complete plant protein, isoflavones (genistein), and choline, supporting neurotransmitter synthesis and neuroprotection. Tofu is listed as a source for iron, choline, tryptophan, and tyrosine.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, high-tyrosine protein (eggs, tofu, turkey) for morning meals to support dopamine synthesis. Tofu is often calcium-fortified, making it valuable for plant-based diets.
+<FoodOverview>
+
+Firm tofu set with calcium sulfate provides soy protein and can contribute substantial calcium. The USDA reference product provides 17.3 g protein and 683 mg calcium per 100 g before any further cooking. Tofu set with other coagulants can have a different calcium content, so check the label [[5]](#food-source-5).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 100, preparation: 'raw firm tofu set with calcium sulfate', portionSource: {kind: 'illustrative'}, observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The reference product supplies all nine indispensable amino acids, including leucine and lysine [[5]](#food-source-5).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try 100 g of firm tofu, weighed before cooking, as the protein component of a stir-fry or bowl. The estimates apply to the calcium sulfate-set product in the USDA table [[5]](#food-source-5).
+- **Soya allergy.** Tofu contains soya. If you have a soya allergy, check labels and ask about ingredients in prepared dishes [[6]](#food-source-6).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with grains for complete amino acid profile; grain-legume complementarity improves essential amino-acid coverage
-- Part of diverse plant protein strategy
-- High-tyrosine protein (eggs, tofu, turkey) for morning meals to support dopamine synthesis
-
 ### Sourcing
 
-- Choose calcium-fortified varieties when possible for bone health and calcium support
+- Check the ingredients for calcium sulfate and compare calcium values on labels where available [[5]](#food-source-5).
 
-### Preparation
+### Synergies
 
-- Can be prepared various ways (baked, fried, steamed); gentle cooking preserves nutrients
+- Serve tofu with peppers or another vitamin C-rich food. Vitamin C can improve non-haem iron absorption in mixed meals [[2]](#food-source-2).
 
-### Essential Amino Acid Profile
+</section>
 
-This food provides a complete essential amino acid profile typical of soy.
+<FoodRecipes tag="Tofu" withHeading />
 
-Notable amino acids:
-
-- Leucine
-- Lysine
-
-## Recipes
-
-<FoodRecipes tag="Tofu" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  additionalRelationshipIds={["BRS4-FM2-PM5::PM5-DIT-MN"]}
+  publicContributions={{
+  "BRS1-FM1-PM1::PM1-DIT-1": "Tofu provides indispensable amino acids, the building blocks we must get from food to make and renew the body’s proteins.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work.",
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
+  "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria while cells produce energy.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium is part of an enzyme that removes peroxides, helping to protect cells from oxidative damage."
+}}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Tofu adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."
+  }
+]}
+>
+
+**Soy isoflavones and food form.** The genistein sources describe soy-food measurements and experimental genistein research [[1]](#food-source-1) [[3]](#food-source-3). They do not establish a memory effect from a tofu meal. The USDA choline observations are kept separate by tofu form [[4]](#food-source-4).
+
+**Calcium-set tofu.** Calcium sulfate is the coagulant for the specific USDA product. Its calcium and protein figures should not be carried over to a product made with a different coagulant or a different water content [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Tofu supplies soy isoflavones such as genistein studied for neuroinflammatory and metabolic pathways. Fuloria et al. 2022. [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022)
+<span id="food-source-1" />
+
+[1] Fuloria et al. (2022). [Genistein: A Potential Natural Lead Molecule for New Drug Design and Development for Treating Memory Impairment](/docs/papers/BRAIN-Diet-References#fuloria_genistein_2022). Discusses predominantly preclinical genistein research rather than a tofu intervention.
+
+<span id="food-source-2" />
 
 [2] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human mixed-meal iron-absorption series: phytate inhibits non-haem iron absorption; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a trial of this food.
 
 <span id="food-source-3" />
 
-[3] [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b)
+[3] NTP-CERHR (2006). [Expert Panel Report on Genistein](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b). Summarises analytical results for soy foods.
 
 <span id="food-source-4" />
 
-[4] [USDA Database for the Choline Content of Common Foods, Release 2 (2008)](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Choline/Choln02.pdf)
+[4] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Separate observations on tofu forms.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/172475/nutrients)
+[5] USDA FoodData Central (2019). [Tofu, raw, firm, prepared with calcium sulfate, FDC 172475](/docs/papers/BRAIN-Diet-References#usda_tofu_172475). Firm calcium sulfate-set tofu composition.
+
+<span id="food-source-6" />
+
+[6] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Technical guidance on identifying soya ingredients.

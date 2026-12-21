@@ -3,6 +3,7 @@ id: sweet-potatoes
 title: Sweet Potatoes
 sidebar_label: Sweet Potatoes
 description: 'Root vegetable rich in beta-carotene, fibre, and potassium'
+food_page_layout: integrated
 tags:
   - Food
   - Sweet Potatoes
@@ -56,18 +57,18 @@ nutrition_source:
 nutrition_supplementary_sources:
   - key: beta_carotene_ug
     label: Beta-carotene
-    value: 8500
+    substance_id: beta-carotene
+    value: 8509
     unit: µg
-    notes: Orange-fleshed varieties are typically richest in carotenoids.
-    source_note: >-
-      Typical USDA-reported beta-carotene order-of-magnitude for raw orange
-      sweet potato; values vary by cultivar and storage.
-    public_note: >-
-      Typical USDA-reported beta-carotene order-of-magnitude for raw orange
-      sweet potato; values vary by cultivar and storage.
-    source_group: >-
-      Typical USDA-reported beta-carotene order-of-magnitude for raw orange
-      sweet potato; values vary by cultivar and storage.
+    basis: per 100 g edible portion
+    preparation_state: raw
+    evidence_material: Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)
+    evidence_status: supported
+    source_reference: '#food-source-3'
+    source_url: https://fdc.nal.usda.gov/food-details/168482/nutrients
+    source_note: USDA SR Legacy food-nutrient row 1364177. This is the same beta-carotene observation as the main raw panel.
+    public_note: Same observation as the USDA raw nutrient panel; cultivar and storage affect amounts.
+    source_group: USDA SR Legacy April 2018
   - key: "arginine_usda_168482"
     label: "Arginine"
     substance_id: "arginine"
@@ -141,46 +142,75 @@ substance_relationships:
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
 ---
-## Overview
 
-Sweet potatoes are starchy roots that combine slow-digesting carbohydrate with meaningful fibre, potassium, and carotenoid density. Orange-fleshed varieties are especially relevant for **beta-carotene**, while also contributing vitamin C and vitamin B6 in whole-food form.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, sweet potatoes are best used as a whole-food carbohydrate base that can be roasted, steamed, or cooled/reheated depending on meal context. Their nutrient profile differs from white potatoes primarily through carotenoid concentration and generally higher intrinsic sweetness, while still supporting fibre-first meal construction.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Orange-fleshed sweet potatoes provide beta-carotene, the pigment the body can convert into vitamin A. Vitamin A helps the eyes adapt to dim light and helps maintain the tissues that line the body. The USDA panel records the nutrient composition of raw sweet potato [[3]](#food-source-3).
 
-- Provides fibre and potassium in a low-fat root-vegetable matrix. [1]
-- Orange-fleshed varieties add substantial beta-carotene contribution. [2]
-- Works well as a slower carbohydrate base when paired with protein, fibre, and fats.
-- Sweetness and texture are strongly variety- and cooking-method dependent.
+</FoodOverview>
+
+export const benefitServing = {grams: 150, preparation: 'cooked sweet potatoes', portionSource: {kind: 'illustrative'}, observations: {}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try an illustrative 150 g cooked portion alongside pulses or another protein source. The raw USDA panel cannot give a reliable nutrient total for that cooked portion [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with fat-containing foods (e.g. olive oil, yogurt, nuts/seeds) to support carotenoid absorption.
-
 ### Preparation
 
-- Roasting and mashing improve palatability and can increase practical intake in mixed meals.
-- Cooling after cooking changes starch structure and may improve post-meal glucose response.
+- Roast wedges or steam and mash the flesh.
 
-### Essential Amino Acid Profile
+### Synergies
 
-Sweet potatoes are not a protein-forward food; use legumes, dairy, eggs, fish, or other protein-rich foods alongside.
+- Serve with a little olive oil, nuts or seeds. Adding fat increased carotenoid absorption in a mixed-salad study [[2]](#food-source-2).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Sweet Potatoes" />
+<FoodRecipes tag="Sweet Potatoes" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[]}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Sweet potato adds a starchy root alongside the different fibres and plant foods in pulses, whole grains and greens."}]}
+>
+
+**Carotenoid evidence.** The USDA raw panel reports beta-carotene and vitamin A activity as separate measures with different units [[3]](#food-source-3). The review of lutein and zeaxanthin provides context on those particular pigments [[1]](#food-source-1). The salad dressing study tested mixed salads rather than a sweet potato serving [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Orange-fleshed sweet potatoes supply beta-carotene and carotenoid precursors for retinoid pathways. Johnson et al. 2014. [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014)
+<span id="food-source-1" />
 
-[2] Carotenoid bioavailability improves when paired with dietary fat in mixed meals. Brown et al. 2004. [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004)
+[1] Johnson (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). A review of lutein and zeaxanthin.
+
+<span id="food-source-2" />
+
+[2] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). A human study of salad dressings.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Sweet potato, raw, unprepared](/docs/papers/BRAIN-Diet-References#usda_root_168482). Raw edible-portion nutrient panel.

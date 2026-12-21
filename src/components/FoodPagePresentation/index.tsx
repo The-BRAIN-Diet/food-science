@@ -426,7 +426,7 @@ function CompositionEvidenceGroups({relationships, serving, consolidatedRelation
     {serving && relationships.some(({input}) =>
       foodServingProjection(input, serving.observations[input], serving.grams).percent !== null)
       && <p><FoodReferenceNote /></p>}
-    {[...groups].sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
+    {Array.from(groups.entries()).sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
       <details className="food-layout-science-group" key={brs} id={prefix + 'brs-' + brs.toLowerCase()}
         data-brs={brs} data-food-disclosure="" open>
         <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {biologicalSystemNames[brs] ?? biologicalSystemNames.X} · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
@@ -458,7 +458,10 @@ function ServingProvision({relationship, serving, showQuantity = true}: {
       JSON.stringify(row.observation) === JSON.stringify(observation)
     ? row.result : foodServingProjection(relationship.input, observation, serving.grams);
   if (!observation || scaled.status !== 'numeric') return null;
-  const amount = <strong>{Number(scaled.value.toPrecision(3))} {observation.unit}</strong>;
+  const unit = relationship.input === 'Indispensable amino-acid supply' && observation.unit === 'g'
+    ? 'g total protein'
+    : observation.unit;
+  const amount = <strong>{Number(scaled.value.toPrecision(3))} {unit}</strong>;
   if (percent === null) return amount;
   return showQuantity
     ? <>{amount}<small>{' '}{percent}% {basis}</small></>
@@ -676,7 +679,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         ? [[relationship.id, publicContributions[relationship.id]]] : [])),
     ...summaryBenefits,
   } : publicContributions;
-  const hasEvidence = Boolean(rows.length || selected.length || Children.toArray(children).length);
+  const hasEvidence = Boolean(rows.length || relationships.length || Children.toArray(children).length);
   return <>
     <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions}
       relationships={summaryRelationships} serving={serving} benefits={benefits}
@@ -695,6 +698,9 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         </React.Fragment>
       )}</span>
     }>
+      {relationships.length > 0 && <p><a href={`/explore/pm-explorer/?verifiedFood=${encodeURIComponent(foodId)}`}>
+        Explore all verified mechanisms
+      </a></p>}
       {rows.map(row => <EvidenceGroup key={row.id} row={row} food />)}
       {children}
       {selected.length > 0 && <CompositionEvidenceGroups relationships={selected} serving={serving}

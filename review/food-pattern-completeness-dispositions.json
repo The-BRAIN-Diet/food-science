@@ -92,6 +92,33 @@
     "tart-cherry"
   ],
   "foods": {
+    "seaweed": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"The represented seaweed category is used as a small ingredient with no substantial protein portion established."},"marine-foods":{"disposition":"deferred","reason":"Species-specific lipids are described, but no EPA or DHA amount is established for a representative serving."},"plant-diversity":{"disposition":"covered","reason":"Food Context identifies edible seaweed as a distinct addition to soups and salads and separates species choice."},"one-carbon-and-phospholipid-support":{"disposition":"no-distinct-basis","reason":"The varied B12 compounds described in algae do not establish complementary dietary cobalamin or other one-carbon provision."},"antioxidant-network-support":{"disposition":"deferred","reason":"The review covers varied material and lacks a characteristic serving-matched combination of antioxidant nutrients."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"Species-level mineral content does not establish a meaningful combination for a representative serving."},"polyphenol-rich-foods":{"disposition":"deferred","reason":"Different seaweeds possess different phytochemical profiles, without a representative polyphenol amount in this record."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The category does not specify a qualifying fermentation process."}},
+    "spirulina": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"Dried powder contains protein, but culinary doses are small and no substantial serving is established."},"marine-foods":{"disposition":"no-distinct-basis","reason":"The dried spirulina record does not establish useful preformed EPA or DHA."},"plant-diversity":{"disposition":"no-distinct-basis","reason":"Spirulina is a cyanobacterial powder, and no comparable whole plant matrix contribution is established."},"one-carbon-and-phospholipid-support":{"disposition":"no-distinct-basis","reason":"Pseudovitamin B12 does not substantiate one-carbon nutrient complementarity."},"antioxidant-network-support":{"disposition":"deferred","reason":"The pigment is identified, but evidence for a distinct antioxidant-network contribution in the consumed amount is insufficient."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"The dry-weight composition does not establish meaningful complementary nutrient provision in a customary portion."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"Phycocyanin is a pigment protein and does not establish a polyphenol-rich food contribution."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The represented dried powder has no documented qualifying fermentation process."}},
+    "tuna": {"protein-diversity":{"disposition":"authored","reason":"Fish protein adds diversity alongside eggs and pulses."},"marine-foods":{"disposition":"authored","reason":"Raw bluefin supplies EPA and DHA and complements other marine choices."},"plant-diversity":{"disposition":"no-distinct-basis","reason":"Tuna is fish rather than a plant ingredient."},"one-carbon-and-phospholipid-support":{"disposition":"covered","reason":"The composition records B12 and the Health Benefits and Highlights describe protein provision. No distinct one-carbon combination is established for the represented portion."},"antioxidant-network-support":{"disposition":"covered","reason":"Selenium and its antioxidant role are represented directly in Health Benefits."},"mitochondrial-nutrient-complementarity":{"disposition":"covered","reason":"Niacin and its energy role are explained in the Overview without separately claiming a dietary mitochondrial effect."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The fish record does not establish food polyphenol provision."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The raw bluefin panel does not represent fermented fish."}},
+    "turmeric": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"A culinary spice portion contributes little protein."},"marine-foods":{"disposition":"no-distinct-basis","reason":"Ground turmeric does not supply verified preformed EPA or DHA."},"plant-diversity":{"disposition":"authored","reason":"The ground rhizome complements pulses and vegetables as a distinct culinary plant ingredient."},"one-carbon-and-phospholipid-support":{"disposition":"no-distinct-basis","reason":"The customary spice quantity does not establish complementary one-carbon nutrient provision."},"antioxidant-network-support":{"disposition":"deferred","reason":"Concentrated curcuminoid studies do not establish an antioxidant-network contribution at culinary exposure."},"mitochondrial-nutrient-complementarity":{"disposition":"no-distinct-basis","reason":"A customary spice portion does not establish a characteristic complementary set of mitochondrial nutrients."},"polyphenol-rich-foods":{"disposition":"covered","reason":"The Overview and Explore the Evidence explain curcuminoids and qualify the difference between spice and extracts."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The ground spice does not represent a documented fermentation."}},
+    "wheat": {"protein-diversity":{"disposition":"authored","reason":"Wheat provides cereal protein. Pulses provide lysine, which complements wheat’s amino-acid profile."},"marine-foods":{"disposition":"no-distinct-basis","reason":"The represented cereal form has no documented provision of preformed EPA or DHA."},"plant-diversity":{"disposition":"authored","reason":"Whole wheat adds a cereal grain alongside pulses, vegetables and other grains."},"one-carbon-and-phospholipid-support":{"disposition":"deferred","reason":"The kernel panel does not establish amounts for a particular cooked wheat product."},"antioxidant-network-support":{"disposition":"deferred","reason":"The kernel panel does not establish amounts for a particular cooked wheat product."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"The kernel panel does not establish amounts for a particular cooked wheat product."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The available records for hard red winter wheat do not establish distinctive polyphenol provision in the consumed form."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The represented cereal form does not establish a qualifying fermentation process."}},
+    "whole-grains": {"protein-diversity":{"disposition":"authored","reason":"Whole cereal grains can be paired with pulses, which contribute lysine to complement grain protein."},"marine-foods":{"disposition":"no-distinct-basis","reason":"The represented cereal form has no documented provision of preformed EPA or DHA."},"plant-diversity":{"disposition":"authored","reason":"Whole oats, barley and wheat bring different grain fibres to a diet that also includes pulses and vegetables."},"one-carbon-and-phospholipid-support":{"disposition":"deferred","reason":"The hard red winter wheat example cannot establish provision across the category."},"antioxidant-network-support":{"disposition":"deferred","reason":"The hard red winter wheat example cannot establish provision across the category."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"The hard red winter wheat example cannot establish provision across the category."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The available records for whole grains as a category do not establish distinctive polyphenol provision in the consumed form."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The represented cereal form does not establish a qualifying fermentation process."}},
+    "wheat-germ": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"The represented food is ordinarily a small ingredient or a grain-based accompaniment."},"marine-foods":{"disposition":"no-distinct-basis","reason":"The represented cereal form has no documented provision of preformed EPA or DHA."},"plant-diversity":{"disposition":"authored","reason":"Wheat germ adds a different part of the cereal kernel alongside other grains, pulses and seeds."},"one-carbon-and-phospholipid-support":{"disposition":"deferred","reason":"The crude panel and the toasted germ studies describe different forms. A serving-matched assessment of complementary nutrients is deferred."},"antioxidant-network-support":{"disposition":"deferred","reason":"The crude panel and the toasted germ studies describe different forms. A serving-matched assessment of complementary nutrients is deferred."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"The crude panel and the toasted germ studies describe different forms. A serving-matched assessment of complementary nutrients is deferred."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The available records for crude wheat germ do not establish distinctive polyphenol provision in the consumed form."},"fermented-foods--provisional":{"disposition":"no-distinct-basis","reason":"The represented cereal form does not establish a qualifying fermentation process."}},
+    "sourdough-bread": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"The represented food is ordinarily a small ingredient or a grain-based accompaniment."},"marine-foods":{"disposition":"no-distinct-basis","reason":"The represented cereal form has no documented provision of preformed EPA or DHA."},"plant-diversity":{"disposition":"covered","reason":"Food Context distinguishes wholegrain and mixed-grain loaves and explains how the flour changes the contribution."},"one-carbon-and-phospholipid-support":{"disposition":"deferred","reason":"Flour type and formulation determine provision. The experimental bread does not represent every sourdough."},"antioxidant-network-support":{"disposition":"deferred","reason":"Flour type and formulation determine provision. The experimental bread does not represent every sourdough."},"mitochondrial-nutrient-complementarity":{"disposition":"deferred","reason":"Flour type and formulation determine provision. The experimental bread does not represent every sourdough."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The available records for sourdough bread across formulations do not establish distinctive polyphenol provision in the consumed form."},"fermented-foods--provisional":{"disposition":"deferred","reason":"Conventional baked bread has a transformed matrix, but the represented category does not establish a qualifying fermentation-derived exposure."}},
+    "vinegar-pickles": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The illustrative side provides about 0.15 g protein."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The dill pickle record has no documented preformed EPA or DHA."}, "plant-diversity": {"disposition": "covered", "reason": "The serving context already explains adding cucumber as a small vegetable garnish alongside pulses and greens."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The pickle portion contains small amounts of folate and choline and the phosphatidylcholine source only reports the choline moiety."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "A small dill pickle side contributes little vitamin C or other antioxidant nutrients."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The composition does not establish a meaningful complementary combination of minerals and B vitamins at 30 g."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The apple-vinegar studies do not establish dietary polyphenol provision from dill cucumber pickles."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "Vinegar acidification does not establish qualifying fermentation for this food form."}},
+    "turkey": {"protein-diversity": {"disposition": "authored", "reason": "Turkey adds a different animal protein alongside fish, eggs and legumes in a varied diet."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The represented terrestrial meat does not fulfil the marine-food role."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "The represented food is animal muscle."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "A distinctive combination is not established by the available preparation-matched serving evidence."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "The raw selenium record is not a measurement of the prepared serving."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "A preparation-matched combination of cofactors is not established by the raw main panel and cooked amino-acid profile."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinctive food polyphenol contribution is established."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The cut represented here is neither fermented nor cured."}},
+    "pork": {"protein-diversity": {"disposition": "authored", "reason": "Pork adds a different animal protein alongside fish, eggs and legumes in a varied diet."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The represented terrestrial meat does not fulfil the marine-food role."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "The represented food is animal muscle."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "A distinctive combination is not established by the available preparation-matched serving evidence."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected zinc row describes antioxidant capacity; the distinct muscle bioactive assays remain qualified."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The overview explains thiamine; the cut-specific creatine and carnitine records are kept separate."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinctive food polyphenol contribution is established."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The cut represented here is neither fermented nor cured."}},
+    "tempeh": {"protein-diversity": {"disposition": "covered", "reason": "The overview and Food Context explain the protein contribution of fermented soybeans and their use alongside grains."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The soy food contributes plant fats but has no verified preformed EPA or DHA at a meaningful level."}, "plant-diversity": {"disposition": "authored", "reason": "Tempeh adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "Available observations do not establish matched serving-level choline provision or separate phospholipid complementarity."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected copper and manganese rows describe relevant antioxidant enzyme capacity; soy bioactive occurrence is reported separately."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The selected iron and phosphorus rows explain complementary provision for ATP production."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "The inherited genistein observations are preparation-specific and do not establish a comparable polyphenol amount for the represented portion."}, "fermented-foods--provisional": {"disposition": "authored", "reason": "Tempeh adds fermented soybeans to meals that would otherwise use unfermented pulses or grains."}},
+    "tofu": {"protein-diversity": {"disposition": "covered", "reason": "The selected protein row explains indispensable amino-acid provision."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The soy food contributes plant fats but has no verified preformed EPA or DHA at a meaningful level."}, "plant-diversity": {"disposition": "authored", "reason": "Tofu adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "Available observations do not establish matched serving-level choline provision or separate phospholipid complementarity."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected copper and manganese rows describe relevant antioxidant enzyme capacity; soy bioactive occurrence is reported separately."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The selected iron and phosphorus rows explain complementary provision for ATP production."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "The inherited genistein observations are preparation-specific and do not establish a comparable polyphenol amount for the represented portion."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The calcium sulfate-set tofu reference is a non-fermented form."}},
+    "quinoa": {"protein-diversity": {"disposition": "covered", "reason": "The cooked amino-acid profile and the protein contribution row explain the preparation-matched provision; Food Context describes mixed plant protein use."}, "marine-foods": {"disposition": "deferred", "reason": "The historic DHA observation is held for independent confirmation and does not establish a marine contribution."}, "plant-diversity": {"disposition": "authored", "reason": "Quinoa adds a seed eaten as a grain alongside other staples, vegetables and pulses."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "The single betaine measurement concerns uncooked quinoa, and the raw B-vitamin data are not a cooked-serving result."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinctive antioxidant combination is demonstrated for the illustrated cooked material."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "Cooked portions cannot borrow the uncooked mineral panel for an energy-metabolism contribution."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The represented cooked portion lacks evidence of a distinct polyphenol contribution."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The source records describe cooked and uncooked quinoa without fermentation."}},
+    "peas": {"protein-diversity": {"disposition": "deferred", "reason": "Food Context preserves amino-acid complementarity. A matched cooked portion record is needed to assess distinctive protein provision."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw green pea panel has no documented meaningful provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Green peas add a legume and its cell-wall fibres alongside the different fibres in grains, roots and leafy vegetables."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "Folate is recorded in raw peas. The illustrative cooked portion lacks a preparation-matched observation for a distinct contribution."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Raw vitamin C data cannot establish a contribution from the cooked portion."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "A distinct combination of relevant nutrients is not established for the represented serving."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The evidence here concerns fibre and a polyamine, not a distinctive polyphenol contribution."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The records do not describe fermented peas."}},
+    "walnuts": {"protein-diversity": {"disposition": "covered", "reason": "The serving contributes plant protein. Food Context explains the pulse complement without a separate protein card."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The represented omega-3 is plant ALA. No meaningful provision of preformed EPA or DHA is established."}, "plant-diversity": {"disposition": "authored", "reason": "Walnuts add a tree nut alongside other plant foods such as pulses, whole grains and vegetables."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The supplementary phosphatidylcholine assay reports choline moiety; it does not establish a distinctive intact phospholipid or one-carbon contribution."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected copper and manganese rows describe distinct antioxidant roles. Ellagitannins are explained separately without an antioxidant outcome claim."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The phosphorus and manganese rows address ATP and mitochondrial antioxidant defence at the stated portion."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Walnut kernels add ellagitannins alongside other families of polyphenols from fruit and vegetables."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The reference panel does not describe fermentation."}},
+    "peanuts": {"protein-diversity": {"disposition": "covered", "reason": "The indispensable amino-acid row describes peanut protein, and Food Context identifies whole grains as a complementary source."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw peanut record has no documented meaningful provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Peanuts add a legume eaten as a kernel alongside the different plant foods in grains, leafy greens and roots."}, "one-carbon-and-phospholipid-support": {"disposition": "covered", "reason": "The folate row explains one-carbon capacity; the supplemental phosphatidylcholine result measures choline moiety rather than intact mass."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected copper and vitamin E rows explain distinct parts of antioxidant defence for this portion. The roasted CoQ10 observation stays separate."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The overview explains niacin, with ATP synthesis and mitochondrial antioxidant defence explained in the contributions."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "The inherited claim did not provide a usable source for distinctive resveratrol provision in the represented raw portion."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The USDA reference is raw, unfermented kernels."}},
+    "tomatoes": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The raw portion provides little protein."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw fruit has no documented meaningful provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Tomatoes add a fruit used as a vegetable, alongside the different plant foods in pulses, roots and leafy greens."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The supplemental value reports choline moiety; it does not establish a distinctive one-carbon or intact phospholipid contribution at this portion."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The vitamin C row explains the vitamin E recycling role. The carotenoid composition is distinct from a demonstrated antioxidant effect."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The raw portion does not establish a distinctive contribution of complementary energy-metabolism cofactors."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "Lycopene is a carotenoid; the cited evidence does not establish distinctive polyphenol provision for the represented raw portion."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The source panel is raw fruit with no documented fermentation."}},
+    "watermelon": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The raw portion provides little protein."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw fruit has no documented meaningful provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Watermelon adds a fresh fruit with a different pigment profile alongside vegetables, pulses and other fruits."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The supplemental value reports choline moiety; it does not establish a distinctive one-carbon or intact phospholipid contribution at this portion."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The vitamin C row explains the vitamin E recycling role. The carotenoid composition is distinct from a demonstrated antioxidant effect."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The raw portion does not establish a distinctive contribution of complementary energy-metabolism cofactors."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "Lycopene is a carotenoid; the cited evidence does not establish distinctive polyphenol provision for the represented raw portion."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The source panel is raw fruit with no documented fermentation."}},
+    "tahini": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The 15 g portion provides about 2.6 g protein. Food Context describes the lysine complement without a separate protein-pattern card."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The roasted sesame paste does not supply verified preformed EPA or DHA at a meaningful level."}, "plant-diversity": {"disposition": "authored", "reason": "Tahini adds sesame in a ground form alongside pulses, vegetables and whole grains. Tahini and whole sesame come from the same plant."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The 15 g reference portion does not establish a distinctive combination of one-carbon nutrients or phospholipids."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The page separately explains sesame lignan provision and the limits of the animal studies. There is no separate food outcome or distinctive complementary antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "The portion provides phosphorus and copper, but the canonical tahini projection does not establish qualified biological contribution rows. Review the appropriate source and complementarity in a separate evidence work item."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Tahini adds sesame lignans alongside the different polyphenols in fruit and vegetables. Lignan amounts depend on the seed and preparation."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The USDA reference is ground, roasted and toasted sesame kernels without documented fermentation."}},
+    "sesame-seeds": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The 15 g portion provides about 2.7 g protein. Food Context retains the lysine complement without a separate protein-pattern card."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole dried sesame has no documented meaningful provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Sesame adds a seed food alongside pulses, vegetables and whole grains. Whole seeds and tahini are forms of the same plant."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The whole dried seed does not show a distinctive complementary one-carbon or phospholipid supply at 15 g."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The copper contribution describes antioxidant enzyme capacity. Lignans are addressed separately without inferring an antioxidant outcome."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The iron row explains ATP-related capacity at the shown portion. The public summary gives the practical magnesium context."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Sesame adds lignans such as sesamin and sesamolin alongside the different polyphenols in fruit and vegetables. Lignan content varies with the seed and preparation."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The composition describes whole dried unfermented seeds."}},
+    "sunflower-seeds": {"protein-diversity": {"disposition": "covered", "reason": "The indispensable amino-acid row describes protein provision, and Food Context identifies pulses as a complement."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The dried seed data include a small historical EPA entry. This does not establish a meaningful alternative to marine long-chain omega-3 provision."}, "plant-diversity": {"disposition": "authored", "reason": "Sunflower kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "The assay reports choline moiety; it does not establish the intact phosphatidylcholine dose. The kernels and lecithin are distinct foods."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected vitamin E, copper and selenium rows explain distinct parts of antioxidant defence."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The overview explains thiamine and the evidence rows explain ATP synthesis and mitochondrial antioxidant defence."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "Spermidine is a polyamine, and the dried seed evidence does not establish a distinct polyphenol contribution."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The dried seed panel does not describe a fermented product."}},
+    "pumpkin-seeds": {"protein-diversity": {"disposition": "covered", "reason": "The indispensable amino-acid row describes protein provision and Food Context identifies pulses as a complementary protein source."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The dried kernel panel includes plant ALA but no verified marine EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Pumpkin seed kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "The 30 g dried kernel portion has no distinctive verified combination of choline, folate or other one-carbon nutrients."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The zinc row explains structural support for the antioxidant enzyme; the portion is not a distinctive vitamin E source."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The selected iron row and the magnesium provision explain the main relevant minerals at this portion."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The verified dried-kernel records do not establish dietary polyphenol provision distinctive enough for this pattern."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The kernels are dried; no fermentation is documented."}},
+    "potatoes": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The raw panel identifies this as a starchy vegetable with modest protein. A distinct protein contribution is not established."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw tuber or root record has no documented EPA or DHA provision."}, "plant-diversity": {"disposition": "authored", "reason": "Potatoes add a starchy tuber alongside the different food matrices of pulses, grains and leafy vegetables."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "There is no established distinctive combination of one-carbon nutrients or phospholipids for the cooked portion."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "A preparation-matched cooked portion is needed to assess antioxidant nutrient provision."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The important starch contribution is already explained; there is no distinct combination of energy-metabolism cofactors established for this cooked portion."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "The cooked Phureja result is specific to the tested genotypes. The generic raw panel does not establish a matched polyphenol-rich portion."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No fermented preparation is represented."}},
+    "sweet-potatoes": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The raw panel identifies this as a starchy vegetable with modest protein. A distinct protein contribution is not established."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw tuber or root record has no documented EPA or DHA provision."}, "plant-diversity": {"disposition": "authored", "reason": "Sweet potato adds a starchy root alongside the different fibres and plant foods in pulses, whole grains and greens."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "There is no established distinctive combination of one-carbon nutrients or phospholipids for the cooked portion."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "A preparation-matched cooked portion is needed to assess antioxidant nutrient provision."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The important starch contribution is already explained; there is no distinct combination of energy-metabolism cofactors established for this cooked portion."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The characteristic orange pigment is a carotenoid; the records do not establish a distinctive polyphenol contribution for this material."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No fermented preparation is represented."}},
+    "spinach": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The 50 g raw leaf portion contributes little protein."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw leaf record contains no verified dietary EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Spinach adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}, "one-carbon-and-phospholipid-support": {"disposition": "covered", "reason": "Health Benefits explains the folate route. Explore the Evidence explains the separate betaine route and why the two raw assays do not establish a general portion amount."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected vitamin C and manganese rows explain the distinct antioxidant roles shown for this portion."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "Manganese protection of mitochondria is explained directly; the portion provides modest amounts of other relevant minerals."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "Kaempferol is documented qualitatively; a matched portion amount or distinctive dietary contribution is not established."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The record represents raw, unfermented leaves."}},
+    "swiss-chard": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The 50 g raw leaf portion contributes little protein."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "The raw leaf record contains no verified dietary EPA or DHA."}, "plant-diversity": {"disposition": "authored", "reason": "Swiss chard adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "Total folate provision is small in the illustrated raw portion; separate vitamer research cannot be added to it."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "The record does not establish a distinctive combination of antioxidant nutrients for the portion; carotenoid coverage remains separate."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "The raw portion provides magnesium but does not establish a separate, distinctive combination of mitochondrial nutrients."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The highlighted measured pigments are carotenoids, and the available records do not establish a distinct polyphenol contribution."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The record represents raw, unfermented leaves."}},
     "early-harvest-olive-oil": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of early-harvest virgin olive oil does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Early-harvest virgin olive oil is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "Early-harvest virgin olive oil adds no distinct whole-plant or fibre contribution for this pattern."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for early-harvest virgin olive oil in ordinary use."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The nutrient, Overview or Polyphenol-Rich Foods explanation of early-harvest virgin olive oil already covers the specific antioxidant-related contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for early-harvest virgin olive oil."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Early-harvest extra virgin olive oil can add olive phenolics alongside polyphenols from fruit and vegetables. Actual amounts vary by oil."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of early-harvest virgin olive oil has no documented qualifying fermentation process."}},
     "mackerel": {"protein-diversity": {"disposition": "covered", "reason": "The Marine Foods card and amino-acid context describe the seafood contribution of raw Atlantic mackerel; an extra protein card adds no separate food-specific rationale."}, "marine-foods": {"disposition": "authored", "reason": "Atlantic mackerel is an oily finfish source of DHA and EPA. It adds a different species and fat profile to a seafood rotation."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "Raw atlantic mackerel adds no distinct whole-plant or fibre contribution for this pattern."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for raw Atlantic mackerel in ordinary use."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for raw Atlantic mackerel before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for raw Atlantic mackerel."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The raw Atlantic mackerel record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of raw Atlantic mackerel has no documented qualifying fermentation process."}},
     "maitake-mushroom": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of whole maitake mushroom does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole maitake mushroom is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "deferred", "reason": "Whole maitake mushroom contributes fungal fibres. Blueprint review is needed to classify fungi within Plant Diversity."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for whole maitake mushroom in ordinary use."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for whole maitake mushroom before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The Overview already explains how the relevant niacin, riboflavin or fuel contribution of whole maitake mushroom relates to cellular energy."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The whole maitake mushroom record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of whole maitake mushroom has no documented qualifying fermentation process."}},
@@ -100,6 +127,7 @@
     "milk": {"protein-diversity": {"disposition": "authored", "reason": "Milk adds dairy protein and calcium alongside proteins from eggs, fish and legumes."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole cow’s milk is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "Whole cow’s milk adds no distinct whole-plant or fibre contribution for this pattern."}, "one-carbon-and-phospholipid-support": {"disposition": "covered", "reason": "The Overview or nutrient summary gives the practical B-vitamin provision of whole cow’s milk. A distinct qualifying phospholipid complement has not been established for the same portion."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for whole cow’s milk before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The Overview already explains how the relevant niacin, riboflavin or fuel contribution of whole cow’s milk relates to cellular energy."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The whole cow’s milk record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of whole cow’s milk has no documented qualifying fermentation process."}},
     "miso": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of condiment-sized fermented soy paste does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Condiment-sized fermented soy paste is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "covered", "reason": "The fermented-food card identifies the soy form; a second card would repeat that food-specific contribution."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for condiment-sized fermented soy paste in ordinary use."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct antioxidant-network contribution is established for condiment-sized fermented soy paste at the represented food form and quantity."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for condiment-sized fermented soy paste."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "Existing polyphenol evidence for condiment-sized fermented soy paste depends on crop, fraction or fermentation. Review a matched edible preparation before adding a distinct explanation."}, "fermented-foods--provisional": {"disposition": "authored", "reason": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."}},
     "mucuna-beans": {"protein-diversity": {"disposition": "deferred", "reason": "Protein occurrence or post-meal evidence for levodopa-containing velvet beans lacks a suitable preparation-matched serving for this contribution."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Levodopa-containing velvet beans is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "deferred", "reason": "The appropriate culinary product or safe prepared serving for levodopa-containing velvet beans is unresolved."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for levodopa-containing velvet beans in ordinary use."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct antioxidant-network contribution is established for levodopa-containing velvet beans at the represented food form and quantity."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for levodopa-containing velvet beans."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The levodopa-containing velvet beans record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of levodopa-containing velvet beans has no documented qualifying fermentation process."}},
+    "mushrooms": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The illustrative boiled white mushroom portion does not provide a distinctive protein contribution."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "White mushrooms do not provide a marine food contribution or supported alternative provision of preformed EPA or DHA."}, "plant-diversity": {"disposition": "deferred", "reason": "White mushrooms are fungi. The Blueprint needs a specific decision on fungal foods before these fibres are assigned to Plant Diversity."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinctive combination of one-carbon nutrients or phospholipids is established at the illustrated mushroom portion."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The selected selenium contribution explains antioxidant enzyme support at the illustrated portion; a second card would duplicate that contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "authored", "reason": "The Blueprint identifies mushrooms as complementary B-vitamin sources. White mushrooms provide niacin and riboflavin alongside foods supplying minerals and other energy-metabolism cofactors."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The pinned preparation-specific white mushroom records do not quantify distinctive polyphenol provision."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The boiled and raw white mushroom records do not represent fermented foods."}},
     "mussels": {"protein-diversity": {"disposition": "covered", "reason": "The Marine Foods card and amino-acid context describe the seafood contribution of blue mussel flesh; an extra protein card adds no separate food-specific rationale."}, "marine-foods": {"disposition": "authored", "reason": "Blue mussels add bivalve diversity and provide B12 and iron alongside marine fats."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "Blue mussel flesh adds no distinct whole-plant or fibre contribution for this pattern."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "B12 or phospholipid observations for blue mussel flesh require matched form and provision before assigning this pattern."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for blue mussel flesh before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "Check the matched iron, riboflavin or other cofactor combination for blue mussel flesh and its overlap before promotion."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The blue mussel flesh record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of blue mussel flesh has no documented qualifying fermentation process."}},
     "natto": {"protein-diversity": {"disposition": "covered", "reason": "The fermented-food card identifies the retained whole soybean protein and the distinct whole-bean form."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole fermented soybeans is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "covered", "reason": "The fermented-food card identifies the soy form; a second card would repeat that food-specific contribution."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for whole fermented soybeans in ordinary use."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct antioxidant-network contribution is established for whole fermented soybeans at the represented food form and quantity."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for whole fermented soybeans."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "Existing polyphenol evidence for whole fermented soybeans depends on crop, fraction or fermentation. Review a matched edible preparation before adding a distinct explanation."}, "fermented-foods--provisional": {"disposition": "authored", "reason": "Natto adds whole soybeans fermented with bacteria to a varied diet. This contribution depends on the fermented preparation."}},
     "nori": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of dried toasted purple laver does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "authored", "reason": "Toasted purple laver adds an edible seaweed form and iodine diversity alongside fish and shellfish. Its contribution is distinct from their EPA and DHA provision."}, "plant-diversity": {"disposition": "covered", "reason": "The Marine Foods explanation already communicates seaweed diversity and the dried preparation."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "B12 or phospholipid observations for dried toasted purple laver require matched form and provision before assigning this pattern."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for dried toasted purple laver before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for dried toasted purple laver."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The dried toasted purple laver record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of dried toasted purple laver has no documented qualifying fermentation process."}},
@@ -109,12 +137,1066 @@
     "olives": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of whole cured table olives does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole cured table olives is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "authored", "reason": "Whole olives add an olive-fruit matrix alongside vegetables and pulses. Brined olives can add substantial salt."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for whole cured table olives in ordinary use."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct antioxidant-network contribution is established for whole cured table olives at the represented food form and quantity."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for whole cured table olives."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "Curing alters phenolics. Obtain a matched observation for the canned ripe olive preparation before assigning a distinct row."}, "fermented-foods--provisional": {"disposition": "deferred", "reason": "Curing differs by product. The canned ripe record does not establish a fermentation process for the displayed material."}},
     "onions": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of whole onions does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole onions is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "authored", "reason": "Onions add allium fructans alongside other fermentable fibres from grains and pulses."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for whole onions in ordinary use."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The nutrient, Overview or Polyphenol-Rich Foods explanation of whole onions already covers the specific antioxidant-related contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for whole onions."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Onion quercetin compounds complement the different polyphenols found in berries and greens."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of whole onions has no documented qualifying fermentation process."}},
     "oranges": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of edible raw orange does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Edible raw orange is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "authored", "reason": "Whole oranges add citrus fibre alongside the different fibres in vegetables and grains."}, "one-carbon-and-phospholipid-support": {"disposition": "covered", "reason": "The Overview or nutrient summary gives the practical B-vitamin provision of edible raw orange. A distinct qualifying phospholipid complement has not been established for the same portion."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The nutrient, Overview or Polyphenol-Rich Foods explanation of edible raw orange already covers the specific antioxidant-related contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for edible raw orange."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Oranges provide citrus flavanones alongside the different polyphenols in berries and other fruits."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of edible raw orange has no documented qualifying fermentation process."}},
+    "peppermint": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Customary quantities of peppermint serve as seasoning and do not provide a meaningful protein portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Peppermint has no documented provision of marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Peppermint adds a different herb to salads and other plant-based dishes."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established contribution of complementary folate, choline or B vitamins in the usual culinary quantities of peppermint."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not establish complementary antioxidant nutrient provision at customary culinary quantities of peppermint."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition records do not establish a meaningful combination of mitochondrial nutrients at customary culinary quantities of peppermint."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not quantify polyphenol provision in the fresh-leaf portion or a matched infusion."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented peppermint is an unfermented culinary herb."
+      }
+    },
+    "saffron": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Dried saffron threads are used by the pinch, so their protein contribution is negligible."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Saffron is a dried flower stigma with no demonstrated EPA or DHA provision."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "A pinch of saffron adds another botanical ingredient to dishes built around grains, beans or vegetables."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "A pinch of dried stigmas does not establish a meaningful portion of folate, choline or complementary B vitamins."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "Saffron infusion research concerns the extraction of its pigments and aroma compounds. It does not establish complementary antioxidant nutrient provision at culinary intake."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The spice composition reports minerals per 100 g, while a culinary pinch supplies too little to establish a distinct mitochondrial nutrient contribution."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The identified crocins and safranal are not polyphenols; the existing material does not establish a distinct polyphenol contribution per pinch."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Saffron threads are dried stigmas. Steeping them in water or oil is an infusion step, not fermentation."
+      }
+    },
+    "wasabi": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The relevant food is raw rhizome used in small condiment portions, which supply little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Wasabi may accompany seafood, but its own rhizome record provides no evidence of EPA or DHA supply."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Fresh wasabi adds a distinct cruciferous plant in small condiment portions."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw rhizome record does not support a meaningful complementary folate, choline or B-vitamin contribution in a condiment portion."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cultivar study measures isothiocyanates. It does not establish antioxidant nutrient complementarity from a serving of grated wasabi."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Small grated portions do not establish meaningful provision of a combination of mitochondrial nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The characteristic isothiocyanates are not polyphenols, and the raw portion has no established distinctive polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition and constituent evidence concerns raw rhizome. Fresh grating is not fermentation, and paste recipes are outside the record."
+      }
+    },
+    "radicchio": {
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Radicchio brings a red chicory leaf to meals alongside other leafy vegetables, pulses and grains."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "This food provides no documented marine long-chain omega-3 supply."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established distinctive combination of one-carbon nutrients at a preparation-matched serving."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available composition and food studies do not establish distinct complementary antioxidant provision for this pattern."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition does not establish a distinctive combination of mitochondrial nutrients at a preparation-matched serving."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The existing source set does not establish a distinctive polyphenol contribution in the represented food form."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented food is unfermented. A preparation suggestion does not establish fermentation of the composition record."
+      },
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "A salad portion of radicchio is not a meaningful dietary protein source."
+      }
+    },
+    "spelt": {
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Spelt adds a wheat grain option alongside other cereals and pulses."
+      },
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Whole spelt contributes cereal protein. Pulses supply lysine, which complements the amino-acid profile of grain proteins."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "This food provides no documented marine long-chain omega-3 supply."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established distinctive combination of one-carbon nutrients at a preparation-matched serving."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available composition and food studies do not establish distinct complementary antioxidant provision for this pattern."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition does not establish a distinctive combination of mitochondrial nutrients at a preparation-matched serving."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The existing source set does not establish a distinctive polyphenol contribution in the represented food form."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented food is unfermented. A preparation suggestion does not establish fermentation of the composition record."
+      }
+    },
+    "reishi-mushroom": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Reishi evidence concerns fruiting-body polysaccharides and gives no serving protein basis."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Reishi is a fungus with no documented EPA or DHA provision."
+      },
+      "plant-diversity": {
+        "disposition": "deferred",
+        "reason": "The Blueprint needs a decision on fungal foods; the reishi evidence also lacks a matched whole-food portion."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The reishi fruiting-body review does not establish combined folate, choline or B-vitamin provision."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The isolated reishi polysaccharide evidence does not establish antioxidant nutrient complementarity from a serving."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no matched reishi composition or serving that establishes a distinctive combination of mitochondrial nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The relevant reishi reference characterises polysaccharides and does not establish polyphenol intake."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "A reishi infusion or extract does not establish a qualifying fermentation preparation."
+      }
+    },
+    "turkey-tail-mushroom": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Dry turkey tail assays identify glucans and do not establish protein provision from an infusion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Turkey tail contains fungal carbohydrates; its assayed fruiting body has no EPA or DHA evidence."
+      },
+      "plant-diversity": {
+        "disposition": "deferred",
+        "reason": "The Blueprint needs a decision on fungal foods; the dried bracket-fungus assay is not a customary portion."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The turkey tail glucan assay supplies no matched choline, folate or B-vitamin data."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The turkey tail glucan measurement is not a measure of complementary antioxidant nutrients."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The dry-mass turkey tail assay provides no mitochondrial nutrient combination or dietary portion basis."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Turkey tail beta-glucans are polysaccharides and the assayed material provides no matched polyphenol basis."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The evidence concerns turkey tail fruiting bodies, not food fermentation."
+      }
+    },
+    "shiitake-mushroom": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw shiitake is a culinary mushroom rather than a substantial protein source at a typical meal portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Shiitake has no preparation-matched evidence of marine long-chain omega-3 provision."
+      },
+      "plant-diversity": {
+        "disposition": "deferred",
+        "reason": "Shiitake adds fungal diversity, but the Blueprint needs a decision on fungal foods before assigning it to Plant Diversity."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available raw shiitake panel does not establish a distinctive combination of complementary one-carbon nutrients."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The shiitake beta-glucan assay does not establish antioxidant nutrient complementarity."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Niacin is documented in raw shiitake, but the available records do not establish a distinctive complementary profile for cooked shiitake."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The distinctive shiitake polysaccharides are not polyphenols, and the current records do not establish polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Drying and rehydrating shiitake do not constitute a documented qualifying fermentation process."
+      }
+    },
+    "pistachios": {
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Pistachios add nut protein alongside other sources such as beans and lentils."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw pistachios provide nut fats rather than documented marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw pistachio panel does not establish a distinctive contribution of complementary one-carbon nutrients."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "CoQ10 occurrence and the separate roasted portion do not establish an antioxidant network contribution for a raw serving."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "CoQ10 is present in named samples, but no raw serving amount is adopted and the roasted figure cannot establish a mitochondrial nutrient combination."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "No preparation-matched distinct polyphenol contribution is established by the current pistachio records."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented pistachio is a raw nut, and the separate CoQ10 portion was roasted rather than fermented."
+      }
+    },
+    "psyllium-husk": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The husk is used as a fibre ingredient with little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The seed husk has no documented EPA or DHA contribution."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The isolated husk adds a specific fibre, without retaining the mix of constituents in a whole seed or adding a distinct established whole-food role."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The concentrated husk record does not establish complementary folate, choline or B-vitamin provision."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "Gel-forming fibre does not establish complementary antioxidant nutrient provision."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition record of the raw husk does not show a meaningful combination of mitochondrial nutrients at culinary use quantities."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The husk’s gel-forming fibre is not evidence of substantial polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Hydration of psyllium is a physical process and the represented husk is unfermented."
+      }
+    },
+    "sauerkraut": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "A cabbage accompaniment does not supply a meaningful portion of protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Fermented cabbage does not provide marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "covered",
+        "reason": "The cabbage contribution is already represented by the fermented-food entry, and the current record does not establish a distinct complementary plant-diversity explanation."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cited fermented-food menaquinone evidence does not establish a complementary folate or choline contribution."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The canned cabbage panel does not establish a distinctive complement of antioxidant nutrients at an accompaniment portion."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cited composition and mixed-food intervention do not establish a distinct mitochondrial nutrient contribution from sauerkraut."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The reviewed evidence concerns cabbage fermentation and does not establish distinct polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "authored",
+        "reason": "Salt fermentation changes the cabbage’s sugars into organic acids. Check the product form before assuming it retains live cultures."
+      }
+    },
+    "whey-protein": {
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Whey adds a dairy protein source alongside proteins from foods such as pulses, grains, eggs or fish."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Whey powder is milk-derived and does not establish marine EPA or DHA provision."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Whey protein comes from milk and adds no plant-matrix diversity."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "Leucine and general whey protein provision do not establish one-carbon nutrient complementarity."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "No preparation-matched evidence establishes antioxidant nutrient complementarity for the selected whey powder."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cited sources do not substantiate nicotinamide riboside in the selected powder or a distinct mitochondrial nutrient profile."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The literature cited concerns protein and amino acids, with no distinct polyphenol provision established."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The powder record does not describe a fermented product or verify a qualifying fermentation preparation."
+      }
+    },
+    "soy-lecithin": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Soy lecithin is a separated lipid mixture and the soybean lecithin oil panel is not a source of soy protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The soybean phospholipids have no verified EPA or DHA provision."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Soy lecithin lacks the fibre and food matrix of the parent soybean."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "deferred",
+        "reason": "EFSA identifies phosphatidylcholine and the USDA soybean lecithin oil panel records choline, but those sources and a realistic product-specific portion must be matched before demonstrating this contribution."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The soybean lecithin oil panel includes vitamin E; a realistic amount in the food application is unavailable for judging complementarity."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Phospholipid occurrence in soybean lecithin oil does not establish a combination of mitochondrial nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The lipid fraction has no distinct documented polyphenol contribution in its food form."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented soybean lecithin is separated during oil processing rather than a fermented food."
+      }
+    },
+    "sunflower-lecithin": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Sunflower lecithin is a phospholipid-rich separated fraction and the seed protein cannot be attributed to it."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "No EPA or DHA amount is established in the verified sunflower lecithin evidence."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Sunflower lecithin does not retain the fibre and food matrix of the seed."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "deferred",
+        "reason": "Phosphatidylcholine and bound choline occur in the characterised sunflower products, but no matched product quantity and realistic portion are established."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The withdrawn sunflower oil composition cannot be substituted for an antioxidant profile of sunflower lecithin."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available sunflower lecithin observations do not establish a serving-level combination of energy metabolism nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The EFSA data characterise phospholipids rather than documenting polyphenols in the sunflower fraction."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Liquid and de-oiled sunflower lecithins are processing forms; the cited evidence does not establish a fermented food."
+      }
+    },
+    "parmesan-cheese": {
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Parmesan contributes milk protein as an accompaniment to other protein sources."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Hard Parmesan is dairy, with no established marine fatty-acid provision."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Hard Parmesan does not add a plant food to the meal."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The calcium and protein figures do not establish complementary one-carbon nutrient provision for a small grated serving."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "Product-specific menaquinone evidence does not establish antioxidant network complementarity for the generic hard-cheese panel."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The tyrosine precursor relationship does not establish provision of a distinctive mitochondrial nutrient combination in a topping portion."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cited Parmesan composition does not establish a distinct polyphenol contribution."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "deferred",
+        "reason": "The generic hard-cheese panel does not establish viable cultures or a product-specific fermentation contribution meeting the Blueprint criteria."
+      }
+    },
+    "trout-roe": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "No preparation-matched serving protein amount is established for trout roe."
+      },
+      "marine-foods": {
+        "disposition": "deferred",
+        "reason": "The food is freshwater trout roe. Sample-specific EPA and DHA presence is documented, but alternative provision for the Marine Foods pattern requires a separately justified, preparation-matched nutritional comparison."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Fish roe does not supply a plant-food matrix."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "deferred",
+        "reason": "Phosphatidylcholine occurs in tested trout roe, but individual phospholipid and choline amounts are not established for a representative serving."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "No reference panel for trout roe establishes a matched antioxidant nutrient profile."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The study of product lipids does not establish a meaningful complementary mitochondrial nutrient combination."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "No matching trout roe evidence establishes polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented roe is not a documented fermented preparation."
+      }
+    },
+    "salmon-roe": {
+      "protein-diversity": {
+        "disposition": "covered",
+        "reason": "The overview and serving guidance describe the small garnish role. Its distinctive pattern contribution is marine omega-3 provision."
+      },
+      "marine-foods": {
+        "disposition": "authored",
+        "reason": "A small portion of marine roe adds EPA and DHA alongside the long-chain omega-3 fats supplied by oily fish and other marine foods."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Salted salmon eggs do not add a plant food to the meal."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "deferred",
+        "reason": "B12 is quantified and shown independently; choline and phosphatidylcholine are qualitative, so complementary one-carbon provision is not quantified in the serving."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "Vitamin E is shown directly; astaxanthin quantity is product-specific and does not establish a distinct complementary network in this portion."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The current evidence does not establish a distinct mitochondrial nutrient combination for the small salted-roe garnish."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The roe pigment astaxanthin is a carotenoid, and the ingredient has no established distinctive polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The source describes a salt-cured roe; it does not identify a fermented product."
+      }
+    },
+    "scallops": {
+      "marine-foods": {
+        "disposition": "authored",
+        "reason": "Adds a lean shellfish protein option alongside oily fish and other seafood."
+      },
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Scallops add a lean shellfish protein alongside the plant proteins in a meal."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "covered",
+        "reason": "The B12 contribution is already represented directly; no separate matched complement of folate or choline is established."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "Selenium’s antioxidant role is explained directly without claiming a second complementary nutrient effect."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw composition record and related taurine review do not establish matched complementary mitochondrial provision beyond the marine protein role."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Scallops do not add a plant food to the meal."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Mollusks, scallop, mixed species, raw record does not establish distinctive polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Mollusks, scallop, mixed species, raw food is not a documented fermented preparation."
+      }
+    },
+    "shrimp": {
+      "marine-foods": {
+        "disposition": "authored",
+        "reason": "Adds a lean shellfish protein option alongside oily fish and other seafood."
+      },
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Shrimp supply shellfish protein that complements pulses or grains in a meal."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "deferred",
+        "reason": "Betaine is documented in canned shrimp, whereas the principal panel describes raw mixed species; the two preparations cannot provide a combined serving estimate."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "Selenium’s contribution is covered directly, and the raw portion does not establish a second distinct antioxidant role."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The current raw panel does not establish an independent combination of complementary mitochondrial nutrients at the stated portion."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Shrimp do not add a plant food to the meal."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture) record does not establish distinctive polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture) food is not a documented fermented preparation."
+      }
+    },
+    "sardines": {
+      "marine-foods": {
+        "disposition": "authored",
+        "reason": "Bone-in canned sardines add EPA and DHA alongside calcium, complementing marine foods whose bones are not eaten."
+      },
+      "protein-diversity": {
+        "disposition": "authored",
+        "reason": "Sardines supply fish protein that can be used alongside beans or grains in a meal."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "covered",
+        "reason": "The preparation-specific B12 role is already addressed directly, with no distinct complementary one-carbon provision established here."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "The sardine selenium role is presented directly in Health Benefits. A separate pattern claim would repeat it."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "deferred",
+        "reason": "Separate literature reports CoQ10 in tested sardine products, without a matched complementary estimate for the stated bone-in portion."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Sardines do not add a plant food to the meal."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Fish, sardine, Atlantic, canned in oil, drained solids with bone record does not establish distinctive polyphenol provision."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented Fish, sardine, Atlantic, canned in oil, drained solids with bone food is not a documented fermented preparation."
+      }
+    },
+    "parsley": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "A small handful of chopped parsley used to season a dish contributes little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Fresh parsley does not provide marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Fresh parsley adds a distinct herb to meals, typically as a small seasoning."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The folate available from a 5 g garnish is small and the record does not establish a complementary one-carbon supply."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The evidence concerns oxidation during omelet preparation, not a combination of antioxidant nutrients with a dietary effect."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "An ordinary garnish does not establish provision of a distinctive complement of mitochondrial nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The omelet study tests a cooking application; it does not establish meaningful polyphenol provision in the stated 5 g raw portion."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented fresh parsley is an unfermented herb."
+      }
+    },
+    "romaine-lettuce": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Romaine is a salad leaf and a 60 g portion contributes little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw romaine contains no documented marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Romaine adds a leafy vegetable alongside other plants such as beans, roots and grains."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "covered",
+        "reason": "Its folate role is shown directly; the preparation-matched record does not establish a separate complementary contribution."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The combined pigment measurement and individual cultivar results do not establish complementary antioxidant provision in the illustrated portion."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw lettuce record does not show a distinctive combination of mitochondrial nutrients at the stated portion."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The highlighted lettuce pigments are carotenoids, and the available records do not establish a distinct polyphenol contribution."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition describes raw unfermented lettuce."
+      }
+    },
+    "watercress": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Watercress contributes little protein in a 30 g salad portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw watercress does not supply marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Watercress adds a leafy crucifer to a mix of salad vegetables, pulses and grains."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "At 30 g the leaf does not provide meaningful folate or a documented complementary one-carbon nutrient combination."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "The vitamin C contribution is explained directly. No additional matched nutritional explanation establishes distinct antioxidant network complementarity."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "No distinct combination of mitochondrial nutrients is established by the raw watercress record for a 30 g portion."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Glucosinolate-derived isothiocyanates and leaf carotenoids do not establish a distinct polyphenol contribution."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw watercress record concerns unfermented leaves."
+      }
+    },
+    "pears": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "A 150 g pear portion is primarily a source of fruit carbohydrate and fibre."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw pear supplies no established EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Whole pears add a different mix of fruit fibres, including pectin, alongside vegetables, pulses and grains."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The phosphatidylcholine observation is expressed as choline moiety; it does not establish an independent one-carbon nutrient combination."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The portion is not distinguished by complementary antioxidant nutrient provision."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The Bartlett pectin experiment concerns fibre fractions and does not establish complementary mitochondrial nutrients."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Pectin is a fibre, not a polyphenol, and the reviewed pear data do not establish an additional distinctive polyphenol contribution."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition panel describes raw, unfermented pears."
+      }
+    },
+    "raspberries": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The 80 g raspberry serving provides little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw raspberries do not provide marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Raspberries add a fibre-rich berry alongside other fruit, pulses and grains."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "Folate provision is below the principal threshold in an 80 g fruit serving, and no separate matched complement is established."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "Vitamin C’s antioxidant role is explained directly. The anthocyanins are covered through the polyphenol entry."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The current raw raspberry record does not establish a distinct complementary mitochondrial nutrient contribution."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "authored",
+        "reason": "Raspberry anthocyanins add a different pigment profile to polyphenols from cocoa, tea and other berries."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw raspberries are an unfermented fruit."
+      }
+    },
+    "strawberries": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The 80 g berry portion does not provide nutritionally distinctive protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Strawberries add no verified EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Strawberries add a whole-fruit option with a different fibre and nutrient mix from grains and pulses."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The 80 g strawberry serving does not provide distinctive folate and choline together."
+      },
+      "antioxidant-network-support": {
+        "disposition": "covered",
+        "reason": "The matched vitamin C contribution is explained directly, while the berries’ pigments are covered through the polyphenol entry."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition and fruit pigment evidence do not establish complementary mitochondrial nutrient provision."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "authored",
+        "reason": "Pelargonidin-derived pigments in strawberries complement the different anthocyanin profiles found in other berries."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The selected strawberry panel is raw fruit without a fermentation process."
+      }
+    },
+    "pomegranates": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw aril portion contributes fibre and pigments, with little protein."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Pomegranate arils do not provide marine EPA or DHA."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Whole pomegranate arils add a different fruit matrix alongside berries, grains and pulses."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The raw aril record does not establish a complementary one-carbon nutrient combination at the stated portion."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The aril and juice studies concern pigments and extract composition rather than complementary antioxidant nutrient provision."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Isolated urolithin A interventions do not establish mitochondrial nutrient complementarity from eating whole arils."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "authored",
+        "reason": "Pomegranate adds anthocyanin pigments to the mix of dietary polyphenols. The mix in juice depends on which parts of the fruit are pressed."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "Raw arils and pressed juice do not establish a qualifying fermentation preparation."
+      }
+    },
+    "rosemary": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Customary quantities of rosemary serve as seasoning and do not provide a meaningful protein portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Rosemary has no documented provision of marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Rosemary adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established contribution of complementary folate, choline or B vitamins in the usual culinary quantities of rosemary."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not establish complementary antioxidant nutrient provision at customary culinary quantities of rosemary."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition records do not establish a meaningful combination of mitochondrial nutrients at customary culinary quantities of rosemary."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "covered",
+        "reason": "The Overview and evidence describe the characteristic constituents and preparation limits of culinary rosemary; no distinct serving-level explanation is established."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented rosemary is an unfermented culinary herb."
+      }
+    },
+    "sage": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Customary quantities of sage serve as seasoning and do not provide a meaningful protein portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Sage has no documented provision of marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Sage adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established contribution of complementary folate, choline or B vitamins in the usual culinary quantities of sage."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not establish complementary antioxidant nutrient provision at customary culinary quantities of sage."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition records do not establish a meaningful combination of mitochondrial nutrients at customary culinary quantities of sage."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "covered",
+        "reason": "The Overview and evidence describe the characteristic constituents and preparation limits of culinary sage; no distinct serving-level explanation is established."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented sage is an unfermented culinary herb."
+      }
+    },
+    "thyme": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Customary quantities of thyme serve as seasoning and do not provide a meaningful protein portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Thyme has no documented provision of marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "authored",
+        "reason": "Thyme adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established contribution of complementary folate, choline or B vitamins in the usual culinary quantities of thyme."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not establish complementary antioxidant nutrient provision at customary culinary quantities of thyme."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition records do not establish a meaningful combination of mitochondrial nutrients at customary culinary quantities of thyme."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "covered",
+        "reason": "The Overview and evidence describe the characteristic constituents and preparation limits of culinary thyme; no distinct serving-level explanation is established."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The represented thyme is an unfermented culinary herb."
+      }
+    },
+    "vinegar": {
+      "protein-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Customary quantities of vinegar serve as seasoning and do not provide a meaningful protein portion."
+      },
+      "marine-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "Vinegar has no documented provision of marine long-chain omega-3 fats."
+      },
+      "plant-diversity": {
+        "disposition": "no-distinct-basis",
+        "reason": "Cider vinegar is a liquid seasoning and does not retain the fibre or matrix of the original apples."
+      },
+      "one-carbon-and-phospholipid-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "There is no established contribution of complementary folate, choline or B vitamins in the usual culinary quantities of vinegar."
+      },
+      "antioxidant-network-support": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available records do not establish complementary antioxidant nutrient provision at customary culinary quantities of vinegar."
+      },
+      "mitochondrial-nutrient-complementarity": {
+        "disposition": "no-distinct-basis",
+        "reason": "The composition records do not establish a meaningful combination of mitochondrial nutrients at customary culinary quantities of vinegar."
+      },
+      "polyphenol-rich-foods": {
+        "disposition": "no-distinct-basis",
+        "reason": "The cider vinegar panel does not establish a meaningful polyphenol contribution per culinary portion."
+      },
+      "fermented-foods--provisional": {
+        "disposition": "no-distinct-basis",
+        "reason": "The available cider vinegar record does not establish live cultures or qualifying fermentation-derived provision within the Blueprint criteria."
+      }
+    },
     "oregano": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of culinary dried oregano does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Culinary dried oregano is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "authored", "reason": "Culinary oregano adds an herb to a varied plant diet, typically in small seasoning quantities."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for culinary dried oregano in ordinary use."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The nutrient, Overview or Polyphenol-Rich Foods explanation of culinary dried oregano already covers the specific antioxidant-related contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No separate mitochondrial nutrient combination is established for culinary dried oregano."}, "polyphenol-rich-foods": {"disposition": "covered", "reason": "The Plant Diversity and Overview explanations cover the culinary herb contribution. Extract findings stay in the evidence and do not establish an ordinary serving dose."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of culinary dried oregano has no documented qualifying fermentation process."}},
     "oyster-mushroom": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The ordinary use of whole oyster mushrooms does not add a distinctive portion of protein to the pattern."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Whole oyster mushrooms is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "deferred", "reason": "Whole oyster mushrooms contributes fungal fibres. Blueprint review is needed to classify fungi within Plant Diversity."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No characteristic complementary choline, folate or B-vitamin combination is established for whole oyster mushrooms in ordinary use."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for whole oyster mushrooms before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The Overview already explains how the relevant niacin, riboflavin or fuel contribution of whole oyster mushrooms relates to cellular energy."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The whole oyster mushrooms record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of whole oyster mushrooms has no documented qualifying fermentation process."}},
     "oysters": {"protein-diversity": {"disposition": "covered", "reason": "The Marine Foods card and amino-acid context describe the seafood contribution of Eastern oysters and separate Pacific oyster evidence; an extra protein card adds no separate food-specific rationale."}, "marine-foods": {"disposition": "authored", "reason": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "Eastern oysters and separate pacific oyster evidence adds no distinct whole-plant or fibre contribution for this pattern."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "B12 or phospholipid observations for Eastern oysters and separate Pacific oyster evidence require matched form and provision before assigning this pattern."}, "antioxidant-network-support": {"disposition": "deferred", "reason": "Screen serving-matched nutrient or supported constituent provision for Eastern oysters and separate Pacific oyster evidence before adding a distinct antioxidant-network contribution."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "Check the matched iron, riboflavin or other cofactor combination for Eastern oysters and separate Pacific oyster evidence and its overlap before promotion."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "The Eastern oysters and separate Pacific oyster evidence record does not establish a distinctive polyphenol contribution in its dietary form."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of Eastern oysters and separate Pacific oyster evidence has no documented qualifying fermentation process."}},
     "soy": {"protein-diversity": {"disposition": "authored", "reason": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "Boiled mature soybeans is not a marine food or a verified alternative source of marine long-chain omega-3 fats."}, "plant-diversity": {"disposition": "authored", "reason": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct antioxidant-network contribution is established for boiled mature soybeans at the represented food form and quantity."}, "mitochondrial-nutrient-complementarity": {"disposition": "deferred", "reason": "Check the matched iron, riboflavin or other cofactor combination for boiled mature soybeans and its overlap before promotion."}, "polyphenol-rich-foods": {"disposition": "deferred", "reason": "Existing polyphenol evidence for boiled mature soybeans depends on crop, fraction or fermentation. Review a matched edible preparation before adding a distinct explanation."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "The represented form of boiled mature soybeans has no documented qualifying fermentation process."}},
     "algal-oil": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "The isolated algal lipid preparation does not supply meaningful protein."}, "marine-foods": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
-    "almonds": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The existing matrix and mineral provision communicate the contribution without a second generic energy claim."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
+    "almonds": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "Restores the approved complementarity of almond riboflavin with folate from legumes."}, "antioxidant-network-support": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "The existing matrix and mineral provision communicate the contribution without a second generic energy claim."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "amaranth": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "deferred", "reason": "Need a preparation-matched one-carbon panel for the grain as served rather than extending dry-weight values."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "anchovies": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "one-carbon-and-phospholipid-support": {"disposition": "covered", "reason": "Marine Foods covers the distinctive small fish contribution; no distinct combination of one-carbon nutrients is established at the anchovy portion."}, "antioxidant-network-support": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "mitochondrial-nutrient-complementarity": {"disposition": "covered", "reason": "Marine Foods covers the distinctive fish contribution; no additional mitochondrial complement is established at the small serving."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "apples": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
@@ -122,7 +1204,7 @@
     "aubergine": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "avocado": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "Reviewed raw 75 g serving supplies about 61 µg folate. Separate from the existing fibre and unsaturated-fat explanation."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "avocado-oil": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "The extracted oil does not retain the fruit fibre or intact fruit matrix."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
-    "bananas": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
+    "bananas": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "Restores the approved complementarity of banana vitamin B6 with folate and vitamin B12 in a varied diet."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "barley": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "authored", "reason": "Reviewed 45 g dry hulled-barley portion supplies magnesium, iron and manganese. Its combined mineral provision adds to the direct magnesium explanation."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "beef": {"protein-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "antioxidant-network-support": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "mitochondrial-nutrient-complementarity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},
     "beetroot": {"protein-diversity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "marine-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "plant-diversity": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "one-carbon-and-phospholipid-support": {"disposition": "authored", "reason": "Existing food-specific explanation and qualification in the canonical page. Shared overlap logic determines public visibility."}, "antioxidant-network-support": {"disposition": "covered", "reason": "The distinctive plant and pigment context captures the existing evidence; betalain presence does not establish an additional antioxidant nutrient network."}, "mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "polyphenol-rich-foods": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}, "fermented-foods--provisional": {"disposition": "no-distinct-basis", "reason": "No distinct, preparation-relevant contribution established for this Blueprint pattern in the current food record."}},

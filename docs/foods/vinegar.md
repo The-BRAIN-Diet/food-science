@@ -2,7 +2,8 @@
 id: vinegar
 title: Vinegar
 sidebar_label: Vinegar
-description: Apple cider vinegar for glucose regulation and bean soaking pH optimization
+description: Acidic culinary ingredient containing acetic acid.
+food_page_layout: integrated
 tags:
   - Food
   - Vinegar
@@ -65,35 +66,62 @@ substance_relationships:
       https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-525825-vinegar-definitions-adulteration-vinegar-eels
     presence_status: presence_supported_amount_unavailable
 ---
-## Overview
 
-Vinegar, particularly apple cider vinegar, supports glucose regulation and can be used in bean soaking to optimize pH for phytase enzyme activity. Its characteristic acid is [acetic acid](/docs/substances/bioactive-compounds/acetic-acid). The USDA panel on this page does not report a measured acetic acid quantity [3]. The studied comparison, vinegar with a starchy meal, is recorded on [BRS6-FM1-PM1 Glucose Appearance Kinetics](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics#pm1-f6).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, glucose regulation strategies include low-GI carbs, vinegar, berberine, cinnamon, protein + fibre pairing, and meal sequencing (veg → protein → carb).
+<FoodOverview>
+
+Vinegar’s main acid is [acetic acid](/docs/substances/bioactive-compounds/acetic-acid). In human research, vinegar consumed with a high-carbohydrate meal was tested for short-term changes in insulin sensitivity [[1]](#food-source-1). The USDA composition panel for cider vinegar does not give a measured acetic acid amount [[4]](#food-source-4).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Use in bean soaking to optimize pH for phytate reduction
-- May support postprandial glucose control
-- Dilute before consumption
-- Part of food preparation and glucose management strategies
+- Use vinegar to add acidity to dressings or marinades, or stir a little into cooked beans before serving.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Vinegar" />
+<FoodRecipes tag="Vinegar" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Vinegar with a high-carbohydrate meal.** The [PM finding](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics#pm1-f6) reports a separate bread-meal comparison by Liljeberg and Björck. Johnston et al. studied insulin sensitivity after a high-carbohydrate meal [[1]](#food-source-1). The separate research on meal glycaemic index and sleep onset did not test vinegar [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Vinegar with meals improves post-prandial glycaemia and insulin sensitivity in human trials. Johnston et al. 2004. [Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes.](/docs/papers/BRAIN-Diet-References#johnston_2004_14694010)
+<span id="food-source-1" />
 
-[2] Meal composition and glycaemic load modulate cognitive energy availability. Afaghi et al. 2007. [High-glycemic-index carbohydrate meals shorten sleep onset](/docs/papers/BRAIN-Diet-References#afaghi_high-glycemic-index_2007)
+[1] Examines acute insulin sensitivity after a single high-carbohydrate meal with vinegar. Johnston et al. 2004. [Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes.](/docs/papers/BRAIN-Diet-References#johnston_2004_14694010)
 
-[3] U.S. Food and Drug Administration (1995). [CPG Sec 525.825 Vinegar, Definitions - Adulteration with Vinegar Eels](/docs/papers/BRAIN-Diet-References#fda_cpg_525_825_vinegar_1995). Cider vinegar labeling guidance of 4 g acetic acid per 100 mL. Not a measured amount for USDA FDC 173469.
+<span id="food-source-2" />
+
+[2] Examines meal glycaemic index and sleep onset without testing vinegar. Afaghi et al. 2007. [High-glycemic-index carbohydrate meals shorten sleep onset](/docs/papers/BRAIN-Diet-References#afaghi_high-glycemic-index_2007)
+
+<span id="food-source-3" />
+
+[3] U.S. Food and Drug Administration (1995). [CPG Sec 525.825 Vinegar, Definitions - Adulteration with Vinegar Eels](/docs/papers/BRAIN-Diet-References#fda_cpg_525_825_vinegar_1995). US labelling guidance describes an acidity convention of 4 g acetic acid per 100 mL.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Vinegar, cider, SR Legacy, FDC 173469](/docs/papers/BRAIN-Diet-References#usda_cider_vinegar_173469). Source of the composition panel. The nutrient record does not report an acetic acid assay.

@@ -3,6 +3,7 @@ id: sesame-seeds
 title: Sesame Seeds
 sidebar_label: Sesame Seeds
 description: Whole sesame seed with unsaturated fat, minerals and lignans
+food_page_layout: integrated
 tags:
   - Food
   - Sesame Seeds
@@ -297,89 +298,142 @@ substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
 ---
-## Overview
 
-Sesame seeds are the whole seed of *Sesamum indicum*. Whole, unhulled seed is energy-dense, with predominantly unsaturated fat — chiefly **linoleic acid** and **oleic acid** — plus plant protein, fibre, and the characteristic lignans **sesamin** and **sesamolin**. Measured calcium is much higher in whole seed than in hulled kernels because a large share of the mineral load sits in the hull [1,2].
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern, sesame is one plant source whether eaten as seeds or as [tahini](/docs/foods/tahini). Practical portions are small (about 15–30 g). Human feeding of 25 g sesame daily raised lignan exposure without improving blood lipids, blood pressure or inflammatory markers [3]. The protein is relatively lysine-limited, so legumes are the useful complement [4]. Sesame is a major food allergen [5].
+<FoodOverview>
 
-## Other Nutritional Highlights
+Sesame seeds supply unsaturated fats, including linoleic and oleic acids, and contain the characteristic lignans sesamin and sesamolin. Whole seeds retain the hull, which accounts for much of their measured calcium. Hulled seeds therefore have a different mineral profile [[1]](#food-source-1) [[2]](#food-source-2) [[10]](#food-source-10) [[12]](#food-source-12).
 
-- The calcium value in the table is for whole, dried, unhulled seed. It should not be assumed for hulled sesame or ordinary hulled tahini [1].
-- Table minerals are amounts present, not amounts absorbed. Phytate in the seed matrix reduces mineral bioavailability [6].
+</FoodOverview>
+
+export const benefitServing = {grams: 15, preparation: 'whole dried sesame seeds', portionSource: {kind: 'illustrative'}, observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+- **Processing and lignans.** Toasting changes the balance of lignans in sesame. High heat can convert some sesamolin into sesamol [[2]](#food-source-2).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The seed protein supplies indispensable amino acids, with relatively little lysine compared with protein from pulses [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try about 15 g of whole dried sesame scattered over a meal. This provides about 53 mg magnesium and 2.2 mg iron. These figures describe the nutrients present in the seeds [[12]](#food-source-12).
+- **Sesame allergy.** If you have a sesame allergy, check labels and ask about sesame in foods such as bread, dressings and hummus. Tahini is sesame paste, and sesame oil is also a sesame product [[5]](#food-source-5) [[14]](#food-source-14).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Whole or unhulled seed retains the hull and therefore more measured calcium than decorticated kernels [1].
-- Raw and toasted forms differ in flavour and in lignan profile. High-heat roasting can convert sesamolin toward sesamol; that is a processing change, not evidence that roasting is universally superior [2].
-- Hulled sesame is milder and lighter in colour. Do not treat it as compositionally interchangeable with whole seed.
-
 ### Synergies
 
-- Pair with legumes to improve lysine coverage. Grains are typically lysine-limited as well and are not a lysine rescue for sesame [4].
-- A vitamin-C-rich food in the same meal can support non-haem iron absorption; that is mixed-meal iron evidence, not a sesame trial [6].
-- Dietary fat in the seed can help absorb carotenoids from vegetables eaten with it; the clinical demonstration used salad dressings, not sesame specifically [7].
-- Sesame counts once toward weekly plant diversity whether the form is seeds or tahini. “Thirty plants per week” is a practical target from observational microbiome work, not a proven biological threshold or an RCT-derived prescription [8].
+- Pair with beans or lentils for lysine, or add a source of vitamin C such as peppers to help absorb non-haem iron in the meal [[4]](#food-source-4) [[6]](#food-source-6).
 
-### Preparation
+### Sourcing
 
-- Use whole, toasted or ground seed according to the dish. Grinding improves physical accessibility of nutrients but does not remove phytate or other antinutritional factors [1,6].
-- Toast for flavour if wanted; avoid treating darker roast as a health upgrade [2].
+- Check whether the package says whole or hulled. Use the separately sourced [tahini](/docs/foods/tahini/) page for sesame paste. Its calcium content depends on whether the seeds were hulled [[1]](#food-source-1).
 
-### Essential Amino Acid Profile
+</section>
 
-Sesame seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds [4].
+<FoodRecipes tag="Sesame Seeds" withHeading />
 
-Protein pairing strategy:
-
-Pair with legumes to improve lysine coverage. Grains are typically lysine-limited as well and should not be treated as the lysine complement to sesame.
-
-### Safety
-
-Sesame is a major regulated food allergen. Reactions can be severe, and cross-contamination of processed foods matters. People with a known sesame allergy should avoid seeds, tahini and sesame oil unless their clinician advises otherwise [5].
-
-## Recipes
-
-<FoodRecipes tag="Sesame Seeds" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-1"]}
+  publicContributions={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Sesame adds a seed food alongside pulses, vegetables and whole grains. Whole seeds and tahini are forms of the same plant."}, {"pattern": "polyphenol-rich-foods", "explanation": "Sesame adds lignans such as sesamin and sesamolin alongside the different polyphenols in fruit and vegetables. Lignan content varies with the seed and preparation."}]}
+>
+
+**Sesame lignan intervention.** In the crossover trial, 25 g/day of the tested sesame for five weeks increased urinary enterolignans. The trial reported no changes in the measured blood lipids, blood pressure, inflammatory markers or F2-isoprostanes [[3]](#food-source-3). Its dose is distinct from the 15 g composition example.
+
+**Measurements and food form.** The dried-seed panel does not quantify the separate lignans or spermidine in a matched serving [[2]](#food-source-2) [[9]](#food-source-9) [[10]](#food-source-10) [[11]](#food-source-11). The compiled CoQ10 value is for an ounce of roasted sesame and should be read separately [[13]](#food-source-13). The carotenoid absorption study tested dressings on salad, and the plant-diversity microbiome study was observational [[7]](#food-source-7) [[8]](#food-source-8).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Elleuch et al. (2007). [Quality characteristics of sesame seeds and by-products](/docs/papers/BRAIN-Diet-References#elleuch_sesame_2007). Whole seed, coat and dehulled fractions: a large share of the mineral load, including calcium, is located in the hull, so dehulling lowers measured calcium relative to whole seed.
+
+<span id="food-source-2" />
 
 [2] Andargie et al. (2021). [Lignans of Sesame (Sesamum indicum L.): A Comprehensive Review](/docs/papers/BRAIN-Diet-References#andargie_sesame_lignans_2021). Sesamin and sesamolin are the major native lignans; content varies by cultivar, seed fraction and processing. Sesamol is a roasting and oil-processing product present only in traces in unroasted seed.
 
+<span id="food-source-3" />
+
 [3] Wu et al. (2009). [Sesame supplementation does not improve cardiovascular disease risk markers in overweight men and women](/docs/papers/BRAIN-Diet-References#wu_sesame_2009). Randomised crossover (n = 33): 25 g/day sesame for five weeks (~50 mg/day sesame lignans) increased urinary enterolignans about eight-fold but did not change lipids, ambulatory blood pressure, CRP, IL-6, TNF-α or F2-isoprostanes.
+
+<span id="food-source-4" />
 
 [4] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Nut and seed proteins are typically lysine-limited, as are cereal proteins; legumes are the lysine-rich plant complement.
 
+<span id="food-source-5" />
+
 [5] Adatia et al. (2017). [Sesame allergy: current perspectives](/docs/papers/BRAIN-Diet-References#adatia_sesame_allergy_2017). Clinical review: sesame is a priority food allergen with mandatory labelling in the EU, Canada and Australia, and a recognised cross-contamination risk.
+
+<span id="food-source-6" />
 
 [6] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human iron-absorption series: phytate inhibits non-haem iron absorption in a dose-dependent way; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a sesame trial.
 
+<span id="food-source-7" />
+
 [7] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Human salad study of co-ingested dietary fat and carotenoid absorption. General lipid-phase mechanism; not a sesame-seed trial.
 
+<span id="food-source-8" />
+
 [8] McDonald et al. (2018). [American Gut: an Open Platform for Citizen Science Microbiome Research](/docs/papers/BRAIN-Diet-References#mcdonald_american_gut_2018). Observational citizen-science cohort: self-reported intake of more than 30 plant types per week, versus 10 or fewer, associated with greater representation of putative fermenters. Not a randomised trial and not a proven threshold.
+
+<span id="food-source-9" />
 
 [9] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
 
 <span id="food-source-10" />
 
-[10] [Sesame: A Comprehensive Review of Nutritional Value and Phytochemical Composition (2022)](/docs/papers/BRAIN-Diet-References#food_composition_d5966553a52d)
+[10] Wei et al. (2022). [Sesame: a comprehensive review of nutritional value and phytochemical composition](/docs/papers/BRAIN-Diet-References#food_composition_d5966553a52d). Reviews measured composition, including the native seed lignans.
 
 <span id="food-source-11" />
 
-[11] [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
+[11] Muñoz-Esparza et al. (2021). [Composition evidence for spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0). Cross-reference to the analytical food study at [9].
 
 <span id="food-source-12" />
 
-[12] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/170150/nutrients)
+[12] USDA FoodData Central (2019). [Seeds, sesame seeds, whole, dried, FDC 170150](/docs/papers/BRAIN-Diet-References#usda_dried_sesame_seeds_170150). The unhulled, dried-seed nutrient panel.
 
-[13] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.7 mg coenzyme Q10 per 1 oz roasted sesame seeds. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the dried sesame panel on this page. <span id="food-source-13"></span>
+<span id="food-source-13" />
+
+[13] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.7 mg coenzyme Q10 per 1 oz roasted sesame seeds. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the dried sesame panel on this page.
+
+<span id="food-source-14" />
+
+[14] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Technical guidance on identifying sesame ingredients, including tahini.

@@ -216,9 +216,9 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (22–23%, or 0.37 mg). Active vitamin B6 helps convert L-DOPA into dopamine and 5-HTP into serotonin, two brain messengers.
+A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (22–23%, or 0.37 mg). The active form of B6 helps make dopamine and serotonin, two brain messengers [[3]](#food-source-3).
 
-Greener bananas contain more resistant starch. It escapes digestion in the small intestine, reaching the large intestine where bacteria can ferment it into short-chain fatty acids. These help maintain the gut barrier and regulate immune responses. Butyrate fuels colon cells, and short-chain fatty acids participate in gut–brain signalling. As bananas ripen, starch becomes sugar.
+Greener bananas contain more resistant starch. Some reaches the large intestine, where gut bacteria can ferment it into short-chain fatty acids. As bananas ripen, much of their starch is converted into sugars [[2]](#food-source-2).
 
 </FoodOverview>
 
@@ -280,12 +280,16 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
     {
       "pattern": "plant-diversity",
       "explanation": "Bananas add fruit fibre to a diet that also includes whole grains and pulses. Greener fruit retains more resistant starch."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Bananas contribute vitamin B6, which helps enzymes handle one-carbon compounds. Lentils contribute folate and eggs supply vitamin B12 for related steps."
     }
   ]}
   serving={benefitServing}
   summaryBenefits={{
     "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
-  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
 }}
 >
 
@@ -293,7 +297,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
 <summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
 
 
-Bananas are relatively **high in polyphenol oxidase (PPO)**. In a controlled crossover study, a flavan-3-ol-containing **banana-based smoothie** produced peak plasma flavan-3-ol metabolite concentrations about **84% lower** than capsule control, whereas a **low-PPO mixed-berry smoothie** did not [[1]](#food-source-1). Co-ingesting flavan-3-ols with a high-PPO banana drink **without prior blender contact** still reduced plasma levels, suggesting post-ingestion PPO activity (for example in the stomach) can degrade polyphenols after swallowing [[1]](#food-source-1).
+In a crossover study of eight men, peak concentrations of flavan-3-ol metabolites were about 84% lower after the banana-based smoothie than after the control capsule. The low-PPO mixed-berry smoothie did not show that reduction. A separate experiment in 11 participants found a lower response even when the banana drink and flavan-3-ols had no blender contact. That suggests the enzyme could act after swallowing [[1]](#food-source-1).
 
 **Practical implication:** when a smoothie is intended to deliver flavan-3-ols, use a low-PPO base rather than banana. The study did not establish the same effect for every polyphenol class or every way of eating banana [[1]](#food-source-1).
 

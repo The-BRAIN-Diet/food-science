@@ -250,7 +250,7 @@ export const benefitServing = {grams: 44, preparation: "chicken liver, weighed r
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
   "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
-  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "µg RAE"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, vitaminAReferenceFdcId: 171060, unit: "µg RAE"},
 }}
 
 <FoodOverview>

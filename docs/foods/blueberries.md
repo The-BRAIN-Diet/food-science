@@ -410,7 +410,7 @@ export const benefitServing = {grams: 80, preparation: 'whole blueberries', obse
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A portion of about {benefitServing.grams} g of whole blueberries provides fibre.
+- **Portions & frequency.** An {benefitServing.grams} g portion of whole blueberries provides about **{(frontMatter.nutrition_per_100g.fibre_g * benefitServing.grams / 100).toFixed(1)} g of fibre** and **{(frontMatter.nutrition_per_100g.vitamin_c_mg * benefitServing.grams / 100).toFixed(1)} mg of vitamin C**. The fibre helps support regular bowel movements.
 
 </NutritionalGuidanceAndSafety>
 

@@ -204,7 +204,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure.
 
-Within the BRAIN Diet, apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [[3]](#food-source-3).
+Apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [[3]](#food-source-3).
 
 </FoodOverview>
 

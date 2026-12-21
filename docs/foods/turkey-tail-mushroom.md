@@ -4,9 +4,8 @@ fcir_cases:
   - FCIR-015
 title: Turkey Tail Mushroom
 sidebar_label: Turkey Tail Mushroom
-description: >-
-  Medicinal mushroom rich in polysaccharides, particularly PSK and PSP,
-  supporting immune function
+description: Bracket fungus containing beta-glucan polysaccharides.
+food_page_layout: integrated
 tags:
   - Food
   - Turkey Tail Mushroom
@@ -103,41 +102,48 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Turkey Tail mushroom (Trametes versicolor) is a common medicinal mushroom found worldwide, recognized by its colorful, banded appearance resembling a turkey's tail. It is particularly rich in polysaccharides, including polysaccharide-K (PSK) and polysaccharide-peptide (PSP), which have been extensively studied for their immune-modulating properties.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, turkey Tail supports gut microbiome diversity and may help modulate immune responses. It is one of the most researched medicinal mushrooms for immune support and is commonly consumed as a tea, extract, or supplement.
+<FoodOverview>
 
-## Food Context
+Turkey tail (*Trametes versicolor*) is a tough bracket fungus with beta-glucans in its fruiting body. Researchers measured them in dried material [[3]](#food-source-3). That assay cannot establish the amount in an infusion or identify its beta-glucan content with the composition of a commercial extract.
 
-### Sourcing
+</FoodOverview>
 
-- Store dried mushrooms in a cool, dry place away from light
+<FoodPageLeadSections>
+</FoodPageLeadSections>
 
-### Preparation
+<FoodRecipes tag="Turkey Tail Mushroom" withHeading />
 
-- Most commonly consumed as a tea, extract, or supplement rather than whole mushroom
-- Dried Turkey Tail can be simmered to make a tea
-- Extracts may provide more concentrated polysaccharides
-- The mushroom itself is tough and not typically consumed whole
-
-## Recipes
-
-<FoodRecipes tag="Turkey Tail Mushroom" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Fruiting-body beta-glucans.** The study measured beta-glucans per dry mass [[3]](#food-source-3). PSK and PSP are distinct preparations discussed in the wider literature; the assay gives no separate amounts for them. The vitamin D review [[1]](#food-source-1) and yeast beta-glucan trial [[2]](#food-source-2) do not establish dietary effects of turkey tail.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Turkey tail provides polysaccharopeptides studied for immune-modulating effects. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+<span id="food-source-1" />
 
-[2] Fungal beta-glucans modulate innate immune and gut-associated signalling. Lacasa et al. 2023. [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023)
+[1] Reviews mushroom vitamin D in dietary guidance. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+
+<span id="food-source-2" />
+
+[2] Tests a yeast beta-glucan and multivitamin preparation. Lacasa et al. 2023. [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023)
 
 <span id="food-source-3" />
 
-[3] [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6)
+[3] Sari et al. (2017). [Screening of beta-glucan contents in commercially cultivated and wild growing mushrooms](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6). Reports measurements in dried fungal material.

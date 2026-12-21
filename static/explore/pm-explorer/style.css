@@ -17,3 +17,13 @@ body.day-mode #detail{background:#fff;color:#172338;border-color:#9baec5;box-sha
  #detail pre{font-size:10px}
  #close{padding:2px 8px;margin:0 0 6px 6px}
 }
+
+#verified-food { max-width: 62rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem); overflow-wrap: anywhere; }
+#verified-food h1 { line-height: 1.2; margin-block: 0.75rem; }
+#verified-food h2 { margin-top: 2rem; }
+#verified-food details { border-bottom: 1px solid currentColor; padding: 0.6rem 0; }
+#verified-food summary { cursor: pointer; min-height: 2rem; }
+#verified-food details section { margin-inline-start: 1rem; }
+#verified-food a { text-decoration: underline; }
+#verified-food section { display: block; height: auto; overflow: visible; padding: 0; }
+header #back[hidden], header #foodJump[hidden] { display: none; }
