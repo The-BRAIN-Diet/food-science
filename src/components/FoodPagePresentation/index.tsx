@@ -519,7 +519,12 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
   additionalRelationshipIds?: readonly string[];
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null);
-  useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
+  useEffect(() => {
+    const fallback = document.getElementById('food-benefit-summary-slot');
+    const page = fallback?.closest('.markdown');
+    const afterRecipes = page?.querySelector<HTMLElement>('[data-food-benefits-after-recipes]');
+    setSlot(afterRecipes ?? fallback);
+  }, []);
   const [expanded, setExpanded] = useState(false);
   const selected = rows.filter(row => summaries[row.id])
     .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));

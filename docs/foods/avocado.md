@@ -186,9 +186,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 <FoodOverview>
 
-Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [[1]](#food-source-1).
-
-Avocado is a whole-food fat source for salads and mixed dishes, contributing fibre and potassium alongside its unsaturated fats.
+Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It also provides fibre, folate, vitamin E, potassium and **lutein**, a carotenoid found in the macula, the part of the retina used for central vision [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -196,16 +194,14 @@ Avocado is a whole-food fat source for salads and mixed dishes, contributing fib
 
 <FoodKeyNutritionalHighlights>
 
-- **Oleic acid** is the main fat in the edible flesh.
-- Adding avocado to salad or salsa helps the body absorb carotenoids from those vegetables [[1]](#food-source-1).
-- Also contributes fibre and potassium.
-- Typical portions are much smaller than 100 g; nutrient totals scale with serving size.
+- **Fibre and folate.** A 75 g serving supplies about 5 g fibre and 61 µg folate. Folate helps make DNA and works alongside nutrients such as vitamin B12 in one-carbon metabolism [[3]](#food-source-3).
+- **Lutein and the eye.** Lutein is part of the pigment in the macula, the area used for central vision. A study in older adults measured macular pigment after a daily avocado intervention. The lutein value in the composition details applies to the Hass fruit tested [[2]](#food-source-2).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Half a medium avocado, about 75 g of edible flesh, provides about 5 g of fibre and 364 mg of potassium. Pair it with other fibre-rich foods across the day.
+- **Portions & frequency.** About half a medium avocado (75 g edible flesh) provides 364 mg potassium and about 1.6 mg vitamin E [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -217,12 +213,11 @@ Avocado is a whole-food fat source for salads and mixed dishes, contributing fib
 
 ### Synergies
 
-- Pair with carotenoid-rich vegetables: avocado fruit (and avocado oil in the companion trial) enhanced carotenoid absorption from salsa and salad [[1]](#food-source-1).
+- Pair avocado with tomatoes in salsa or with carrots and greens in salad. In a human meal study, avocado increased absorption of carotenoids from these meals [[1]](#food-source-1).
 
-### Preparation
+### Serving suggestions
 
-- Use as **whole fruit**: sliced or cubed in salads and bowls, mashed as a spread or dip, or blended into smoothies — the edible flesh is not a cooking oil.
-- **Avocado oil** (pressed/extracted fat) is a **different product** with a different nutrition profile and uses; see [Avocado Oil](/docs/foods/avocado-oil).
+- Slice over grain bowls or mash into [guacamole](/docs/recipes/sides/guacamole/).
 
 </section>
 
@@ -242,14 +237,14 @@ Avocado is a whole-food fat source for salads and mixed dishes, contributing fib
 
 </FoodNutrition>
 
-export const benefitServing = {grams: 75, preparation: "raw avocado flesh", observations: {
+export const benefitServing = {grams: 75, preparation: "raw avocado flesh", portionSource: {kind: 'illustrative'}, observations: {
   "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
   "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: "mg"},
 }}
 
 <BiologicalContributions
   summaryBenefits={{
-  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
+  "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
   "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect the fats in cell membranes from oxidation.",
   }}
   principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1"]}
@@ -257,11 +252,15 @@ export const benefitServing = {grams: 75, preparation: "raw avocado flesh", obse
   patternContributions={[
     {
       "pattern": "one-carbon-and-phospholipid-support",
-      "explanation": "Raw avocado contributes folate alongside other one-carbon nutrients in the diet, including vitamin B12 from foods such as eggs or dairy."
+      "explanation": "Raw avocado contributes folate which complements vitamin B12 from eggs or yoghurt in the One-carbon and Phospholipid Support pattern."
     },
     {
       "pattern": "plant-diversity",
-      "explanation": "Whole avocado adds fruit fibre and unsaturated fat alongside the different nutrients in pulses, grains and vegetables."
+      "explanation": "Whole avocado adds fruit fibre alongside the fibres in beans and whole grains."
+    },
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "Avocado contributes pantothenic acid (vitamin B5) for converting nutrients into usable energy. Beans provide complementary magnesium and iron."
     }
   ]}
   foodId={frontMatter.id}

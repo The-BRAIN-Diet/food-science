@@ -124,9 +124,9 @@ Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is
 - Distinguish **DHA-rich** oils from **combined EPA/DHA** oils; read DHA and EPA milligrams on the label [[1]](#food-source-1) [[3]](#food-source-3).
 - Algal oil is a vegetarian omega-3 supplement source; available products cover a wide range of doses and forms [[3]](#food-source-3).
 
-### Preparation
+### Storage
 
-- Store away from heat and light and respect shelf-life guidance.
+- Store away from heat and light. Follow the label if it calls for refrigeration, and use the oil within its stated shelf life.
 
 </section>
 

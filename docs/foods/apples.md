@@ -77,7 +77,7 @@ nutrition_supplementary_sources:
     evidence_status: supported
     presence_status: supported-qualitative
     source_url: https://doi.org/10.1016/j.ijbiomac.2023.125410
-    source_reference: /docs/papers/BRAIN-Diet-References#liu_apple_pectin_2023
+    source_reference: '#food-source-5'
     label: Pectin
     status: Present — quantity not established
     amount_display: Present — quantity not established
@@ -137,14 +137,6 @@ substance_relationships:
     citation_keys:
       - marks_apple_cqa_2007
     description: '5-CQA was a major phenolic in the flesh of the tested varieties.'
-  - substance: Pectin
-    relationship: contains
-    evidence_status: supported
-    presence_status: supported-qualitative
-    evidence_source: Liu et al. (2023), pectin isolated from thirteen apple cultivars.
-    source_url: https://doi.org/10.1016/j.ijbiomac.2023.125410
-    source_reference: /docs/papers/BRAIN-Diet-References#liu_apple_pectin_2023
-    material_limitations: Cultivar, plant part and extraction method affect the isolated fractions. No edible-food concentration is established; total fibre is not pectin quantity. Not equivalent to citrus pectin or a studied isolated apple-pectin protocol.
   - substance: Vitamin C
     relationship: contains
     description: >-
@@ -192,7 +184,7 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
     chemical_form: Plant cell-wall pectin
     food_delivery_notes: >-
-      Qualitative presence in apple cell walls. No per-100 g pectin amount is
+      Cultivar, fruit part and extraction affect analytical fractions. Qualitative presence in apple cell walls. No per-100 g pectin amount is
       established. This is not a standardised pectin dose.
 substance_review_candidates: []
 food_page_layout: integrated
@@ -202,9 +194,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Apples provide **pectin**, **quercetin** and **vitamin C** in an intact fruit structure.
-
-Apples are best eaten as whole fruit rather than juice. Leave the skin on when tolerated; much of the flavonol content is in the peel [[3]](#food-source-3).
+A whole apple provides **pectin**, a fibre that gut microbes can ferment, and flavonols such as **quercetin**, which are concentrated in the peel. It also provides a modest amount of vitamin C. Keeping the fruit whole retains more of its fibre than juicing it [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5) [[7]](#food-source-7).
 
 </FoodOverview>
 
@@ -212,15 +202,14 @@ Apples are best eaten as whole fruit rather than juice. Leave the skin on when t
 
 <FoodKeyNutritionalHighlights>
 
-- **Pectin** is present; USDA reports total fibre and does not quantify pectin [[5]](#food-source-5).
-- **Quercetin** and related flavonols are concentrated in the peel [[3]](#food-source-3).
-- Best eaten as whole fruit with the skin when tolerated.
+- **The whole-fruit structure matters.** Whole apples were more filling than juice in a human food-form comparison [[1]](#food-source-1).
+- **Pectin and gut microbes.** Pectin is a fermentable fibre. Research on isolated apple pectin is helping explain how fermentable carbohydrates can change the compounds that microbes make from tryptophan [[5]](#food-source-5) [[6]](#food-source-6).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A whole apple with skin, about 150 g of edible fruit, provides about 3.6 g of fibre. Keeping the peel also retains its polyphenols [[3]](#food-source-3).
+- **Portions & frequency.** A 180 g edible portion with the skin provides about 4.3 g fibre and 8.3 mg vitamin C, about 10% of the EU labelling reference value for vitamin C [[7]](#food-source-7) [[8]](#food-source-8).
 
 </NutritionalGuidanceAndSafety>
 
@@ -232,8 +221,7 @@ Apples are best eaten as whole fruit rather than juice. Leave the skin on when t
 
 ### Preparation
 
-- Avoid juicing or heavy processing that removes fibre and disrupts cell-wall structure [[1]](#food-source-1).
-- Leave skin on when tolerated; much of the flavonol content concentrates in peel tissue [[3]](#food-source-3).
+- Rinse under running water and leave the peel on if you enjoy it.
 
 </section>
 
@@ -265,8 +253,14 @@ Apples are best eaten as whole fruit rather than juice. Leave the skin on when t
     }
   ]}
   foodId={frontMatter.id}
-  studyTopics={{'apple-whole-fruit-fibre': 'Whole-fruit fibre'}}
-  studySummaries={{'apple-whole-fruit-fibre': 'The structure of whole fruit influences how filling it is and how the body responds after eating.'}}
+  studyTopics={{
+    'apple-whole-fruit-fibre': 'Whole-fruit fibre',
+    'apple-pectin-microbial-tryptophan': 'Apple pectin and gut microbes',
+  }}
+  studySummaries={{
+    'apple-whole-fruit-fibre': 'The structure of whole fruit influences how filling it is and how the body responds after eating.',
+    'apple-pectin-microbial-tryptophan': 'Gut microbes can turn tryptophan into different compounds. Isolated apple pectin shifted which compounds they made in laboratory cultures and mice.',
+  }}
   rows={[{
     id: 'apple-whole-fruit-fibre',
     brs: '6',
@@ -286,6 +280,26 @@ Apples are best eaten as whole fruit rather than juice. Leave the skin on when t
     </dl>,
     status: 'Contextual human evidence · Food-form comparison',
     evidence: <a href="#food-source-1">[1]</a>,
+  }, {
+    id: 'apple-pectin-microbial-tryptophan',
+    brs: '5',
+    heading: 'Gut–brain axis',
+    preview: 'Isolated apple pectin and microbial tryptophan metabolism',
+    kind: 'Substance',
+    title: 'Isolated apple pectin and microbial tryptophan metabolism',
+    target: 'BRS5–FM3–PM8',
+    url: '/docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability#pm8-f1',
+    contribution: 'Fermentable carbohydrate can change how gut microbes use tryptophan and which metabolites they produce.',
+    detail: <dl>
+      <dt>Input</dt><dd>Isolated apple pectin in the tested culture preparations</dd>
+      <dt>Input type</dt><dd>Experimental fibre exposure</dd>
+      <dt>Biological role</dt><dd>Carbohydrate released by pectin-degrading microbes can change how neighbouring microbes process tryptophan.</dd>
+      <dt>Evidence source</dt><dd><a href="#food-source-6">Sinha et al. (2024)</a>{' '}<FoodStudyDetails><p>Isolated apple pectin reduced indole and increased indolelactic acid in cultures derived from adult stool. Mice carrying human gut microbes also showed lower faecal indole on the tested pectin diet. In the separate defined-community mouse experiment, absolute serum tryptophan did not differ significantly between diet groups.</p></FoodStudyDetails>{' · '}<a href="/docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability#pm8-f1">BRS5 PM8 finding</a>{' · '}<a href="/docs/biological-targets/dependencies/brs5-to-brs1#microbial-tryptophan-handling">BRS5 → BRS1 context</a>{' · '}<a href="/docs/biological-targets/brs5/kc/brs5-kc1-fermentable-fibre-availability/#pectin-evidence-panel">BRS5 KC1 pectin evidence</a></dd>
+      <dt>Limitation</dt><dd>The study did not test eating whole apples, determine a pectin amount per apple serving, or measure brain tryptophan transport or serotonin synthesis.</dd>
+      <dt>Dietary input</dt><dd>Contextual experimental evidence. Whole apples contain pectin, but their total fibre value does not quantify it.</dd>
+    </dl>,
+    status: 'Contextual mechanistic evidence · Cultures and mice',
+    evidence: <a href="#food-source-6">[6]</a>,
   }]}
 />
 
@@ -302,3 +316,15 @@ Apples are best eaten as whole fruit rather than juice. Leave the skin on when t
 <span id="food-source-5" />
 
 [5] Liu et al. (2023). [A wide diversity exists in pectin structure from thirteen apple cultivars](/docs/papers/BRAIN-Diet-References#liu_apple_pectin_2023). Isolated pectin from 13 apple cultivars as alcohol-insoluble, water-soluble and chelating-soluble fractions; yields varied by cultivar and are not a USDA per-100 g pectin quantity, nor the 2.4 g total fibre on this page.
+
+<span id="food-source-6" />
+
+[6] Sinha et al. (2024). [Dietary fibre directs microbial tryptophan metabolism via metabolic interactions in the gut microbiota](/docs/papers/BRAIN-Diet-References#sinha_dietary_2024). Cultures and mouse experiments using a defined pectin exposure.
+
+<span id="food-source-7" />
+
+[7] USDA (2018). [Apples, raw, with skin, FDC 171688](/docs/papers/BRAIN-Diet-References#usda_apples_skin_171688). Per 100 g: 2.4 g fibre and 4.6 mg vitamin C.
+
+<span id="food-source-8" />
+
+[8] European Parliament and Council (2011). [Regulation (EU) No 1169/2011, Annex XIII](/docs/papers/BRAIN-Diet-References#eu_food_information_1169_2011). The labelling NRV is 80 mg vitamin C.

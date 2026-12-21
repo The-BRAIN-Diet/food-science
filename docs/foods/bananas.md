@@ -216,9 +216,9 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (22–23%, or 0.37 mg). The active form of B6 helps make dopamine and serotonin, two brain messengers [[3]](#food-source-3).
+A small peeled banana (about 100 g) provides **more than a fifth of the EFSA adult daily reference intake for vitamin B6** (22–23%, or 0.37 mg) [[3]](#food-source-3). Active vitamin B6 helps convert L-DOPA into dopamine and 5-HTP into serotonin, two brain messengers.
 
-Greener bananas contain more resistant starch. Some reaches the large intestine, where gut bacteria can ferment it into short-chain fatty acids. As bananas ripen, much of their starch is converted into sugars [[2]](#food-source-2).
+Greener bananas contain more resistant starch. It escapes digestion in the small intestine, reaching the large intestine where bacteria can ferment it into short-chain fatty acids. These help maintain the gut barrier and regulate immune responses. Butyrate fuels colon cells, and short-chain fatty acids participate in gut–brain signalling. As bananas ripen, starch becomes sugar [[2]](#food-source-2).
 
 </FoodOverview>
 
@@ -279,7 +279,7 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
   patternContributions={[
     {
       "pattern": "plant-diversity",
-      "explanation": "Bananas add fruit fibre to a diet that also includes whole grains and pulses. Greener fruit retains more resistant starch."
+      "explanation": "A banana adds fruit fibre alongside the beta-glucan in oats and the different fibres in beans and lentils."
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",

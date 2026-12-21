@@ -257,7 +257,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+Atlantic mackerel provides all nine indispensable amino acids.
 
 </FoodAminoAcidProfile>
 
@@ -331,7 +331,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <span id="food-source-2" />
 
-[2] Its protein is highly digestible, and DIAAS data for similar oily fish indicate excellent indispensable amino acid coverage. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+[2] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 
 <span id="food-source-3" />
 

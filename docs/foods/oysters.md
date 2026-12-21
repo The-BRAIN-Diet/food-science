@@ -299,6 +299,8 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
 
+- **Pregnancy.** UK NHS guidance advises avoiding raw oysters and other raw shellfish during pregnancy. Choose thoroughly cooked oysters [[9]](#food-source-9).
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -463,3 +465,7 @@ Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is
 <span id="food-source-8" />
 
 [8] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, raw, FDC 174219](/docs/papers/BRAIN-Diet-References#usda_sr_food_174219). SR Legacy composition for the raw edible portion. EPA and DHA rows 1841300 and 1841298 each report two data points. Household row 93962 lists 50 g for one medium raw Pacific oyster.
+
+<span id="food-source-9" />
+
+[9] NHS (2026). [Foods to avoid in pregnancy](/docs/papers/BRAIN-Diet-References#nhs_foods_to_avoid_in_pregnancy). UK guidance on raw and cooked shellfish.

@@ -589,6 +589,11 @@ export const omega3Serving = foodEpaDhaServing(benefitServing.observations.EPA.v
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[{
+    pattern: "marine-foods",
+    complementaryWhenCovered: true,
+    explanation: "Farmed Atlantic salmon contributes EPA and DHA alongside protein and vitamin B12. Rotate it with shellfish, which can add different minerals, such as zinc from oysters.",
+  }]}
   pmStudies={{
     "BRS-X(ECS-PM2)::PM2-DIT-1": {"kevala_synaptamide_precursors_2020":[{"findingId":"PM2-F1","label":"Kevala et al. (2020)"}]},
     "BRS-X(ECS-PM2)::PM2-DIT-2": {"pu_fatty_acid_ethanolamides_2016":[{"findingId":"PM2-F2","label":"Pu et al. (2016)"}],"yang_omega3_endocannabinoids_2019":[{"findingId":"PM2-F2","label":"Yang et al. (2019)"}]},
