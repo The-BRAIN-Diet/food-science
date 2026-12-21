@@ -403,7 +403,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Half a cup of boiled mature soybeans (86 g) provides about 41 mg choline and 46 µg folate, around 10% and 14% of their respective EFSA adult reference values. The body uses choline to make phosphatidylcholine, an important component of cell membranes. Folate helps transfer small carbon units needed for DNA synthesis and methylation. Soybeans also provide plant protein and isoflavones.
+Half a cup of boiled mature soybeans (86 g) provides about 41 mg of choline and 46 µg of folate, approximately 10% and 14% of their respective EFSA adult reference values. Both nutrients contribute to one-carbon metabolism, while choline also supports the synthesis of phosphatidylcholine, a major component of cell membranes. Soybeans combine these nutritional contributions with plant protein and naturally occurring isoflavones.
 
 </FoodOverview>
 

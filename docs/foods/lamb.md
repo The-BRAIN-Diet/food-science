@@ -180,6 +180,8 @@ Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats i
 
 ## Food Context
 
+<span id="preparation" />
+
 ### Serving suggestions
 
 Pair lamb with lentils, vegetables and whole grains for variety and fibre.

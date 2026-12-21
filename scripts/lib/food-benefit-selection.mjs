@@ -183,7 +183,7 @@ function readPage(raw, root) {
       const lhs = node?.left;
       if (node?.operator !== '===' || lhs?.type !== 'MemberExpression' || lhs.computed ||
           lhs.object?.name !== selector?.params?.[0]?.name || node.right?.type !== 'Literal' ||
-          !['key','source_url','source_reference','material','evidence_material','preparation','basis'].includes(lhs.property?.name) ||
+          !['key','record_id','source_url','source_reference','material','evidence_material','preparation','basis'].includes(lhs.property?.name) ||
           matches.some(([key])=>key===lhs.property.name)) return false;
       matches.push([lhs.property.name,node.right.value]);
       return true;
@@ -267,10 +267,6 @@ function candidateReason(r, page, slug, ranked, selectedInputs) {
 const reviewedInlineServing = {
   asparagus: {'Vitamin B9 (folate)': {citation: 'usda_asparagus_cooked_168390', grams: 60, value: 149, preparation: 'boiled, drained asparagus'}},
   liver: {'Vitamin A': {citation: 'usda_beef_liver_raw_169451', grams: 30, value: 4948, preparation: 'beef liver, weighed raw before cooking'}},
-  rice: {
-    Magnesium: {citation: 'food-source-4', grams: 150, value: 44, preparation: 'cooked brown basmati rice'},
-    Manganese: {citation: 'food-source-4', grams: 150, value: 0.57, preparation: 'cooked brown basmati rice'},
-  },
 };
 
 // Exact previously reviewed serving labels and named reference panels.

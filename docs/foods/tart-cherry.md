@@ -135,8 +135,6 @@ substance_review_candidates: []
 ---
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-<span id="overview" />
-
 <FoodOverview hasScience deemphasizeTitleQualifier>
 
 Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries. Their red colour comes from anthocyanin pigments, part of the range of polyphenols they contain. Sour cherry juice and concentrates have attracted scientific interest for their potential effects on sleep, inflammation and exercise recovery, although findings vary according to the preparation, dose and population studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
