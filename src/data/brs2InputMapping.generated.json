@@ -1376,6 +1376,72 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": null,
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "lentils",
       "food_title": "Lentils",
       "food_material": "Lentils, raw",
@@ -2329,6 +2395,223 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        },
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-b9 [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "edamame",
+      "food_title": "Edamame",
+      "food_material": "Edamame, frozen, prepared",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        },
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "frozen, prepared",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -3529,6 +3812,72 @@
         ]
       },
       "preparation": "salted",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b12",
+          "to": "methylcobalamin",
+          "process": "Absorbed cobalamin undergoes intracellular processing to methylcobalamin used by methionine synthase.",
+          "dependencies": [],
+          "limitations": "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary cobalamin is absorbed and processed intracellularly to the methylcobalamin cofactor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "cooked",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -13209,6 +13558,61 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "lentils",
       "food_title": "Lentils",
       "food_material": "Lentils, raw",
@@ -14011,6 +14415,201 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        },
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-b9 [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "edamame",
+      "food_title": "Edamame",
+      "food_material": "Edamame, frozen, prepared",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        },
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "frozen, prepared",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -15008,6 +15607,60 @@
         ]
       },
       "preparation": "salted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Added vitamin B12 can lower blood homocysteine further after folic acid. That is a concentration result, not a measured cycle-rate response."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "cooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -29149,127 +29802,6 @@
         "Endogenous remethylation also supplies methionine. Neonatal-piglet isotope incorporation does not establish an adult intake target, cerebral delivery or benefit above adequacy. Methyl allocation, SAH inhibition, transport and other substrate availability constrain the route; no shared KC admission follows."
       ],
       "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM1",
-      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "kimchi",
-      "food_title": "Kimchi",
-      "food_material": "Cabbage, kimchi",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F1"
-        ],
-        "citation_keys": [
-          "froese_vitamin_2019"
-        ]
-      },
-      "preparation": null,
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b9",
-          "to": "5-methyltetrahydrofolate",
-          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
-          "dependencies": [],
-          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
-          "evidence": {
-            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
-            "sources": [
-              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "kimchi",
-      "food_title": "Kimchi",
-      "food_material": "Cabbage, kimchi",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-IC1"
-        ],
-        "citation_keys": [
-          "finkelstein_homocysteine_1998",
-          "froese_vitamin_2019",
-          "collaboration_lowering_1998"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
-      ],
-      "missing_ontology_edge": null
     }
   ],
   "cursor_queue": [
@@ -29406,6 +29938,266 @@
       "missing_edge": "docs/foods/spinach.md#substance_relationships: contains 5-methyltetrahydrofolate (unspecified)",
       "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
       "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "brussels-sprouts",
+      "target_entity": "vitamin-b9",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "brussels-sprouts",
+        "substance": "vitamin-b9"
+      },
+      "candidate_food": "Brussels Sprouts",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "60 µg DFE"
+          },
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "60 µg DFE"
+          },
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS2-FM1-PM1",
+        "BRS2-FM1-PM4"
+      ],
+      "missing_edge": "docs/foods/brussels-sprouts.md#substance_relationships: contains vitamin-b9 (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "edamame",
+      "target_entity": "vitamin-b9",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "edamame",
+        "substance": "vitamin-b9"
+      },
+      "candidate_food": "Edamame",
+      "material": "Edamame, frozen, prepared",
+      "preparation": "frozen, prepared",
+      "evidence": [
+        [
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "range": null,
+            "material": "Edamame, frozen, prepared",
+            "preparation": "frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "verified": true,
+            "nutrition_value_reviews": [],
+            "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "low": 0.311,
+            "high": 0.311,
+            "display": "311 µg"
+          },
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "source_reference": null,
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "range": null,
+            "material": "Edamame, frozen, prepared",
+            "preparation": "frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "verified": true,
+            "nutrition_value_reviews": [],
+            "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "low": 0.311,
+            "high": 0.311,
+            "display": "311 µg"
+          },
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "source_reference": null,
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS2-FM1-PM1",
+        "BRS2-FM1-PM4"
+      ],
+      "missing_edge": "Edamame → Vitamin B9 (Folate) [Edamame, frozen, prepared; frozen, prepared]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
     },
     {
       "source_entity": "nori",
@@ -31475,7 +32267,7 @@
   "pattern_candidates": [],
   "scope": "BRS2",
   "schema_version": 4,
-  "source_revision": 1797261077147.3496,
+  "source_revision": 0,
   "pilot_pms": [
     "BRS2-FM1-PM1",
     "BRS2-FM1-PM2",
@@ -32938,6 +33730,7 @@
             }
           ],
           "delivery": "precursor-source",
+          "display_material_context": true,
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
@@ -33387,6 +34180,7 @@
             }
           ],
           "delivery": "precursor-source",
+          "display_material_context": true,
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
@@ -33532,6 +34326,80 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports folate in Beans, kidney, all types, mature seeds, raw.  The recorded analyte is folate."
+            }
+          ],
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
+          "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
+          "substance_id": "vitamin-b9",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 52,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 0.052000000000000005,
+              "high": 0.052000000000000005,
+              "display": "52 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
             }
           ],
           "delivery": "precursor-source",
@@ -34623,6 +35491,280 @@
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
+          "id": "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked",
+          "substance_id": "vitamin-b9",
+          "food_id": "brussels-sprouts",
+          "food_title": "Brussels Sprouts",
+          "food_page": "/docs/foods/brussels-sprouts",
+          "food_record": "docs/foods/brussels-sprouts.md",
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "comparison_group": null,
+              "low": null,
+              "high": null,
+              "display": "60 µg DFE"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "comparison_group": null,
+              "low": null,
+              "high": null,
+              "display": "60 µg DFE"
+            },
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "delivery": "precursor-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
+          "id": "edamame::vitamin-b9::edamame frozen prepared::frozen prepared",
+          "substance_id": "vitamin-b9",
+          "food_id": "edamame",
+          "food_title": "Edamame",
+          "food_page": "/docs/foods/edamame",
+          "food_record": "docs/foods/edamame.md",
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "range": null,
+              "material": "Edamame, frozen, prepared",
+              "preparation": "frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "low": 0.311,
+              "high": 0.311,
+              "display": "311 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "source_reference": null,
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "range": null,
+              "material": "Edamame, frozen, prepared",
+              "preparation": "frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "low": 0.311,
+              "high": 0.311,
+              "display": "311 µg"
+            },
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "source_reference": null,
+              "limitations": null
+            }
+          ],
+          "delivery": "precursor-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
           "id": "nori::vitamin-b9::purple laver porphyra spp dried toasted::dried",
           "substance_id": "vitamin-b9",
           "food_id": "nori",
@@ -34702,84 +35844,12 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Vitamin B9 (Folate)"
-        },
-        {
-          "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
-          "substance_id": "vitamin-b9",
-          "food_id": "kimchi",
-          "food_title": "Kimchi",
-          "food_page": "/docs/foods/kimchi",
-          "food_record": "docs/foods/kimchi.md",
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cabbage, kimchi",
-                "fdc_id": 170392,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 52,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cabbage, kimchi",
-              "preparation": null,
-              "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-              "source_record": "docs/foods/kimchi.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 0.052000000000000005,
-              "high": 0.052000000000000005,
-              "display": "52 µg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "delivery": "precursor-source",
-          "substance_title": "Vitamin B9 (Folate)"
         }
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
+        "Brussels Sprouts → Vitamin B9 (Folate) [Brussels sprouts, cooked, boiled, drained, without salt; cooked]: food ontology link pending.",
+        "Edamame → Vitamin B9 (Folate) [Edamame, frozen, prepared; frozen, prepared]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
         "Nori → Vitamin B9 (Folate) [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
@@ -36101,6 +37171,126 @@
           "substance_title": "Vitamin B12 (Cobalamin)"
         },
         {
+          "id": "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "vitamin-b12",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin_b12_cooked_usda_175168",
+              "label": "Vitamin B12 (cooked salmon)",
+              "substance_id": "vitamin-b12",
+              "value": 2.8,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 0.0028,
+              "high": 0.0028,
+              "display": "2.8 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "vitamin_b12_cooked_usda_175168",
+              "label": "Vitamin B12 (cooked salmon)",
+              "substance_id": "vitamin-b12",
+              "value": 2.8,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B12 (Cobalamin)"
+        },
+        {
           "id": "salmon::vitamin-b12::fish salmon atlantic farmed raw::raw",
           "substance_id": "vitamin-b12",
           "food_id": "salmon",
@@ -36391,126 +37581,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports vitamin B12 in Turkey, whole, meat only, raw."
-            }
-          ],
-          "delivery": "precursor-source",
-          "substance_title": "Vitamin B12 (Cobalamin)"
-        },
-        {
-          "id": "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
-          "substance_id": "vitamin-b12",
-          "food_id": "salmon",
-          "food_title": "Salmon",
-          "food_page": "/docs/foods/salmon",
-          "food_record": "docs/foods/salmon.md",
-          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-          "preparation": "cooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "vitamin_b12_cooked_usda_175168",
-              "label": "Vitamin B12 (cooked salmon)",
-              "substance_id": "vitamin-b12",
-              "value": 2.8,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "range": null,
-              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation": "cooked",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "nutrition_value_reviews": [
-                {
-                  "title": "Astaxanthin amount: citation attachment pending",
-                  "substance_id": "astaxanthin",
-                  "section": "Bioactive compounds",
-                  "correction_status": "pending",
-                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
-                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
-                }
-              ],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "comparison_group": null,
-              "low": 0.0028,
-              "high": 0.0028,
-              "display": "2.8 µg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
-            },
-            {
-              "key": "vitamin_b12_cooked_usda_175168",
-              "label": "Vitamin B12 (cooked salmon)",
-              "substance_id": "vitamin-b12",
-              "value": 2.8,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "precursor-source",
@@ -49579,6 +50649,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
@@ -50028,6 +51099,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
@@ -50173,6 +51245,80 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports folate in Beans, kidney, all types, mature seeds, raw.  The recorded analyte is folate."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
+          "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
+          "substance_id": "vitamin-b9",
+          "food_id": "kimchi",
+          "food_title": "Kimchi",
+          "food_page": "/docs/foods/kimchi",
+          "food_record": "docs/foods/kimchi.md",
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cabbage, kimchi",
+                "fdc_id": 170392,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 52,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cabbage, kimchi",
+              "preparation": null,
+              "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+              "source_record": "docs/foods/kimchi.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 0.052000000000000005,
+              "high": 0.052000000000000005,
+              "display": "52 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": null
             }
           ],
           "delivery": "direct-input-source",
@@ -51264,6 +52410,280 @@
           "substance_title": "Vitamin B9 (Folate)"
         },
         {
+          "id": "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked",
+          "substance_id": "vitamin-b9",
+          "food_id": "brussels-sprouts",
+          "food_title": "Brussels Sprouts",
+          "food_page": "/docs/foods/brussels-sprouts",
+          "food_record": "docs/foods/brussels-sprouts.md",
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "comparison_group": null,
+              "low": null,
+              "high": null,
+              "display": "60 µg DFE"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "range": null,
+              "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation": "cooked",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy, NDB 11099.",
+              "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "comparison_group": null,
+              "low": null,
+              "high": null,
+              "display": "60 µg DFE"
+            },
+            {
+              "key": "vitamin-b9_cooked_usda_169971",
+              "label": "Folate (boiled Brussels sprouts)",
+              "substance_id": "vitamin-b9",
+              "value": 60,
+              "unit": "µg DFE",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+              "source_reference": "#food-source-2",
+              "source_note": "USDA SR Legacy, NDB 11099.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+              "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+              "evidence": "USDA SR Legacy, NDB 11099.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
+          "id": "edamame::vitamin-b9::edamame frozen prepared::frozen prepared",
+          "substance_id": "vitamin-b9",
+          "food_id": "edamame",
+          "food_title": "Edamame",
+          "food_page": "/docs/foods/edamame",
+          "food_record": "docs/foods/edamame.md",
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "range": null,
+              "material": "Edamame, frozen, prepared",
+              "preparation": "frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "low": 0.311,
+              "high": 0.311,
+              "display": "311 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "source_reference": null,
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "range": null,
+              "material": "Edamame, frozen, prepared",
+              "preparation": "frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "low": 0.311,
+              "high": 0.311,
+              "display": "311 µg"
+            },
+            {
+              "key": "usda_168411_vitamin_b9",
+              "label": "Folate",
+              "substance_id": "vitamin-b9",
+              "value": 311,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Edamame, frozen, prepared",
+              "preparation_state": "frozen, prepared",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+              "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "public_display": "table",
+              "exclude_from_recipe_sum": true,
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::frozen, prepared",
+              "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+              "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+              "source_reference": null,
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Vitamin B9 (Folate)"
+        },
+        {
           "id": "nori::vitamin-b9::purple laver porphyra spp dried toasted::dried",
           "substance_id": "vitamin-b9",
           "food_id": "nori",
@@ -51343,84 +52763,12 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Vitamin B9 (Folate)"
-        },
-        {
-          "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
-          "substance_id": "vitamin-b9",
-          "food_id": "kimchi",
-          "food_title": "Kimchi",
-          "food_page": "/docs/foods/kimchi",
-          "food_record": "docs/foods/kimchi.md",
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cabbage, kimchi",
-                "fdc_id": 170392,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 52,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cabbage, kimchi",
-              "preparation": null,
-              "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-              "source_record": "docs/foods/kimchi.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 0.052000000000000005,
-              "high": 0.052000000000000005,
-              "display": "52 µg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-              "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-              "source_reference": "#food-source-5",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": null
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Vitamin B9 (Folate)"
         }
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
+        "Brussels Sprouts → Vitamin B9 (Folate) [Brussels sprouts, cooked, boiled, drained, without salt; cooked]: food ontology link pending.",
+        "Edamame → Vitamin B9 (Folate) [Edamame, frozen, prepared; frozen, prepared]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
         "Nori → Vitamin B9 (Folate) [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
@@ -52631,6 +53979,126 @@
           "substance_title": "Vitamin B12 (Cobalamin)"
         },
         {
+          "id": "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "vitamin-b12",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin_b12_cooked_usda_175168",
+              "label": "Vitamin B12 (cooked salmon)",
+              "substance_id": "vitamin-b12",
+              "value": 2.8,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 0.0028,
+              "high": 0.0028,
+              "display": "2.8 µg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "vitamin_b12_cooked_usda_175168",
+              "label": "Vitamin B12 (cooked salmon)",
+              "substance_id": "vitamin-b12",
+              "value": 2.8,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Vitamin B12 (Cobalamin)"
+        },
+        {
           "id": "salmon::vitamin-b12::fish salmon atlantic farmed raw::raw",
           "substance_id": "vitamin-b12",
           "food_id": "salmon",
@@ -52921,126 +54389,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports vitamin B12 in Turkey, whole, meat only, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Vitamin B12 (Cobalamin)"
-        },
-        {
-          "id": "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
-          "substance_id": "vitamin-b12",
-          "food_id": "salmon",
-          "food_title": "Salmon",
-          "food_page": "/docs/foods/salmon",
-          "food_record": "docs/foods/salmon.md",
-          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-          "preparation": "cooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "vitamin_b12_cooked_usda_175168",
-              "label": "Vitamin B12 (cooked salmon)",
-              "substance_id": "vitamin-b12",
-              "value": 2.8,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "range": null,
-              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation": "cooked",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "nutrition_value_reviews": [
-                {
-                  "title": "Astaxanthin amount: citation attachment pending",
-                  "substance_id": "astaxanthin",
-                  "section": "Bioactive compounds",
-                  "correction_status": "pending",
-                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
-                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
-                }
-              ],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "comparison_group": null,
-              "low": 0.0028,
-              "high": 0.0028,
-              "display": "2.8 µg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
-            },
-            {
-              "key": "vitamin_b12_cooked_usda_175168",
-              "label": "Vitamin B12 (cooked salmon)",
-              "substance_id": "vitamin-b12",
-              "value": 2.8,
-              "unit": "µg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -79962,6 +81310,81 @@
       "qualification": []
     },
     {
+      "id": "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked",
+      "substance_id": "vitamin-b9",
+      "food_id": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_page": "/docs/foods/brussels-sprouts",
+      "food_record": "docs/foods/brussels-sprouts.md",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "buckwheat::magnesium::buckwheat::unspecified",
       "substance_id": "magnesium",
       "food_id": "buckwheat",
@@ -92465,6 +93888,80 @@
       "qualification": []
     },
     {
+      "id": "edamame::vitamin-b9::edamame frozen prepared::frozen prepared",
+      "substance_id": "vitamin-b9",
+      "food_id": "edamame",
+      "food_title": "Edamame",
+      "food_page": "/docs/foods/edamame",
+      "food_record": "docs/foods/edamame.md",
+      "material": "Edamame, frozen, prepared",
+      "preparation": "frozen, prepared",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "edamame::serine::edamame frozen unprepared::frozen unprepared",
       "substance_id": "serine",
       "food_id": "edamame",
@@ -99594,6 +101091,64 @@
       "qualification": []
     },
     {
+      "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
+      "substance_id": "vitamin-b9",
+      "food_id": "kimchi",
+      "food_title": "Kimchi",
+      "food_page": "/docs/foods/kimchi",
+      "food_record": "docs/foods/kimchi.md",
+      "material": "Cabbage, kimchi",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cabbage, kimchi",
+            "fdc_id": 170392,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 52,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cabbage, kimchi",
+          "preparation": null,
+          "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+          "source_record": "docs/foods/kimchi.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 0.052000000000000005,
+          "high": 0.052000000000000005,
+          "display": "52 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "kimchi::potassium::cabbage kimchi::unspecified",
       "substance_id": "potassium",
       "food_id": "kimchi",
@@ -99873,64 +101428,6 @@
         }
       ],
       "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "kimchi::vitamin-b9::cabbage kimchi::unspecified",
-      "substance_id": "vitamin-b9",
-      "food_id": "kimchi",
-      "food_title": "Kimchi",
-      "food_page": "/docs/foods/kimchi",
-      "food_record": "docs/foods/kimchi.md",
-      "material": "Cabbage, kimchi",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cabbage, kimchi",
-            "fdc_id": 170392,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 52,
-          "unit": "µg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cabbage, kimchi",
-          "preparation": null,
-          "record": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-          "source_record": "docs/foods/kimchi.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/kimchi.md#nutrition_per_100g/folate_ug",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 0.052000000000000005,
-          "high": 0.052000000000000005,
-          "display": "52 µg"
-        }
-      ],
-      "presence_records": [
-        {
-          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
-          "source_reference": "#food-source-5",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": null
-        }
-      ],
       "qualification": []
     },
     {
@@ -117847,6 +119344,110 @@
       "qualification": []
     },
     {
+      "id": "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "vitamin-b12",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "vitamin_b12_cooked_usda_175168",
+          "label": "Vitamin B12 (cooked salmon)",
+          "substance_id": "vitamin-b12",
+          "value": 2.8,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 0.0028,
+          "high": 0.0028,
+          "display": "2.8 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "vitamin_b12_cooked_usda_175168",
+          "label": "Vitamin B12 (cooked salmon)",
+          "substance_id": "vitamin-b12",
+          "value": 2.8,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918244.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "salmon::methionine::fish salmon atlantic farmed raw::raw",
       "substance_id": "methionine",
       "food_id": "salmon",
@@ -125808,7 +127409,7 @@
       "id": "tart-cherry::choline::cherries sour red raw::raw",
       "substance_id": "choline",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -125855,7 +127456,7 @@
       "id": "tart-cherry::vitamin-b2::cherries sour red raw::raw",
       "substance_id": "vitamin-b2",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -125902,7 +127503,7 @@
       "id": "tart-cherry::vitamin-b9::cherries sour red raw::raw",
       "substance_id": "vitamin-b9",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -125949,7 +127550,7 @@
       "id": "tart-cherry::magnesium::cherries sour red raw::raw",
       "substance_id": "magnesium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -125996,7 +127597,7 @@
       "id": "tart-cherry::potassium::cherries sour red raw::raw",
       "substance_id": "potassium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -126043,7 +127644,7 @@
       "id": "tart-cherry::zinc::cherries sour red raw::raw",
       "substance_id": "zinc",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -126090,7 +127691,7 @@
       "id": "tart-cherry::vitamin-b6::cherries sour red raw::raw",
       "substance_id": "vitamin-b6",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -134186,7 +135787,8 @@
         "brussels-sprouts::vitamin-b2::brussels sprouts raw::raw",
         "brussels-sprouts::vitamin-b6::brussels sprouts raw::raw",
         "brussels-sprouts::potassium::brussels sprouts raw::raw",
-        "brussels-sprouts::zinc::brussels sprouts raw::raw"
+        "brussels-sprouts::zinc::brussels sprouts raw::raw",
+        "brussels-sprouts::vitamin-b9::brussels sprouts cooked boiled drained without salt::cooked"
       ]
     },
     {
@@ -135743,6 +137345,7 @@
         "edamame::zinc::edamame frozen unprepared::frozen",
         "edamame::magnesium::edamame frozen unprepared::frozen",
         "edamame::choline::edamame frozen unprepared::frozen",
+        "edamame::vitamin-b9::edamame frozen prepared::frozen prepared",
         "edamame::serine::edamame frozen unprepared::frozen unprepared"
       ]
     },
@@ -136625,13 +138228,13 @@
       "title": "Kimchi",
       "page": "/docs/foods/kimchi",
       "substance_ids": [
+        "vitamin-b9",
         "potassium",
         "zinc",
         "vitamin-b6",
         "choline",
         "magnesium",
-        "vitamin-b2",
-        "vitamin-b9"
+        "vitamin-b2"
       ],
       "unique_dietary_inputs": [
         "vitamin-b9",
@@ -136657,13 +138260,13 @@
         "BRS2(KC1)"
       ],
       "sources": [
+        "kimchi::vitamin-b9::cabbage kimchi::unspecified",
         "kimchi::potassium::cabbage kimchi::unspecified",
         "kimchi::zinc::cabbage kimchi::unspecified",
         "kimchi::vitamin-b6::cabbage kimchi::unspecified",
         "kimchi::choline::cabbage kimchi::unspecified",
         "kimchi::magnesium::cabbage kimchi::unspecified",
-        "kimchi::vitamin-b2::cabbage kimchi::unspecified",
-        "kimchi::vitamin-b9::cabbage kimchi::unspecified"
+        "kimchi::vitamin-b2::cabbage kimchi::unspecified"
       ]
     },
     {
@@ -138767,8 +140370,8 @@
       "title": "Salmon",
       "page": "/docs/foods/salmon",
       "substance_ids": [
-        "methionine",
         "vitamin-b12",
+        "methionine",
         "phosphatidylcholine",
         "vitamin-b6",
         "potassium",
@@ -138810,6 +140413,7 @@
         "BRS2(KC2)"
       ],
       "sources": [
+        "salmon::vitamin-b12::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::methionine::fish salmon atlantic farmed raw::raw",
         "salmon::vitamin-b12::fish salmon atlantic farmed raw::raw",
         "salmon::phosphatidylcholine::fish salmon atlantic farmed raw::raw",
@@ -139685,7 +141289,7 @@
     },
     {
       "food_id": "tart-cherry",
-      "title": "Tart Cherry",
+      "title": "Sour Cherries (Tart Cherries)",
       "page": "/docs/foods/tart-cherry",
       "substance_ids": [
         "choline",
@@ -140858,9 +142462,9 @@
     },
     "unique_dietary_substances": 18,
     "unique_shared_pools": 2,
-    "food_source_materials": 1196,
-    "quantified_observations": 1144,
-    "qualitative_materials": 96,
+    "food_source_materials": 1199,
+    "quantified_observations": 1147,
+    "qualitative_materials": 98,
     "gaps": 18,
     "conflicts": 0
   }
