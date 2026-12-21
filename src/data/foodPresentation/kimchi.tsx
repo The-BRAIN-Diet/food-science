@@ -2,17 +2,16 @@ import React from 'react';
 import {FoodStudyDetails, type FoodEvidenceRow} from '../../components/FoodPagePresentation';
 
 const mixedPm = '/docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation/';
-const ecologyPm = '/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/';
 
 const sections = [
   {brs: '3', heading: 'Inflammation & oxidative stress', preview: 'Mixed fermented-food pattern', context: 'Fermented-food research provides dietary-pattern context for immune signalling.',
-    id: 'immune-mixed', reference: 4, title: 'Mixed fermented-food diet', kind: 'Pattern', target: 'BRS3–FM3–PM7', url: mixedPm,
+    id: 'immune-mixed', reference: 4, title: 'Mixed fermented-food diet', kind: 'Pattern', target: 'BRS3–FM3–PM7', url: '/docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation/',
     status: '4/8 · Pattern context', contribution: 'Fermented foods can interact with the gut microbiota and immune signalling.'},
   {brs: '5', heading: 'Gut–brain axis', preview: 'Whole-kimchi microbial ecology', context: 'Fresh and fermented versions of the same vegetable dish can differ in their effects on stool microbial profiles.',
-    id: 'whole-ecology', reference: 2, title: 'Fresh vs fermented kimchi', kind: 'Food', target: 'BRS5–FM2–PM4 candidate', url: ecologyPm,
+    id: 'whole-ecology', reference: 2, title: 'Fresh vs fermented kimchi', kind: 'Food', target: 'BRS5–FM2–PM4 candidate', url: '/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/',
     status: 'SEC pending · Candidate', contribution: 'Fermentation changes the microbes and compounds in kimchi, which can influence the gut microbial environment.'},
   {brs: '6', heading: 'Metabolic regulation', preview: 'Whole-kimchi fasting glucose', context: '',
-    id: 'fasting-dose', reference: 3, title: 'Whole fermented kimchi', kind: 'Food', target: 'PM unresolved', url: null,
+    id: 'fasting-dose', reference: 3, title: 'Whole fermented kimchi', kind: 'Food', target: 'PM unresolved',
     status: '4/8 provisional · Fasting glucose', contribution: 'Fasting blood glucose reflects how the body balances glucose production and use between meals.'},
 ] as const;
 
@@ -83,7 +82,6 @@ const detail = {
 // Owner-review propositions for the food-page pilot. Candidate status is local to this presentation.
 const kimchiEvidence: FoodEvidenceRow[] = sections.map(row => ({
   ...row,
-  url: row.url ?? undefined,
   detail: detail[row.id],
 }));
 

@@ -4,6 +4,20 @@
   "archiveSha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0",
   "sourceTable": "food_portion.csv",
   "rows": {
+    "88856": {
+      "record": "usda-fdc:171496",
+      "material": "Turkey, whole, breast, meat only, cooked, roasted",
+      "measure": "3 oz",
+      "grams": 85,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171496/nutrients"
+    },
+    "83990": {
+      "record": "usda-fdc:168917",
+      "material": "Quinoa, cooked",
+      "measure": "1 cup",
+      "grams": 185,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/168917/nutrients"
+    },
     "93954": {
       "record": "usda-fdc:174216",
       "material": "Mollusks, mussel, blue, raw",
@@ -52,6 +66,41 @@
       "measure": "3 oz",
       "grams": 85,
       "source_reference": "https://fdc.nal.usda.gov/food-details/174217/nutrients"
+    },
+    "88314": {
+      "record": "usda-fdc:171265",
+      "material": "Milk, whole, 3.25% milkfat, with added vitamin D",
+      "measure": "1 cup",
+      "grams": 244,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171265/nutrients"
+    },
+    "93456": {
+      "record": "usda-fdc:173905",
+      "material": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+      "measure": "1 cup",
+      "grams": 234,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/173905/nutrients"
+    },
+    "89667": {
+      "record": "usda-fdc:171978",
+      "material": "Mollusks, oyster, eastern, wild, raw",
+      "measure": "6 medium",
+      "grams": 84,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/171978/nutrients"
+    },
+    "95788": {
+      "record": "usda-fdc:175168",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "measure": "3 oz",
+      "grams": 85,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/175168/nutrients"
+    },
+    "95677": {
+      "record": "usda-fdc:175119",
+      "material": "Fish, mackerel, Atlantic, raw",
+      "measure": "1 fillet",
+      "grams": 112,
+      "source_reference": "https://fdc.nal.usda.gov/food-details/175119/nutrients"
     }
   }
 }

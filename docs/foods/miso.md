@@ -146,7 +146,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -188,13 +188,6 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "fermented-foods--provisional",
-    "explanation": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -204,6 +197,22 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."
+  }
+]}
+>
+
+**Sodium in context.** The paste contributes sodium even when used as a seasoning. Sodium gradients help cells [take up choline](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support), [transport a form of DHA](/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation) and [clear glutamate](/docs/biological-targets/brs1/fm4/brs1-fm4-pm10-glutamate-clearance-and-recycling). These mechanisms do not show that consuming more sodium improves these functions.
+
+**L-carnitine in the tested paste.** Furusho and colleagues measured free L-carnitine in a Japanese rice-koji miso sample [[5]](#food-source-5). L-carnitine participates in [transporting long-chain fatty acids into mitochondria](/docs/biological-targets/brs4/fm3/brs4-fm3-pm6-carnitine-mediated-fat-transport). The sample measurement does not establish an amount for the 10 g serving of a different paste or an effect of eating it.
+
+</BiologicalContributions>
 
 ## References
 
@@ -223,3 +232,8 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
 <span id="food-source-4" />
 
 [4] Marco et al. (2021). [ISAPP consensus statement on fermented foods](/docs/papers/BRAIN-Diet-References#marco_fermented_foods_2021). Distinguishes fermentation and live-culture claims from demonstrated probiotic effects.
+
+
+<span id="food-source-5" />
+
+[5] Furusho et al. (2026). [Enantioselective determination of carnitine enantiomers in food and supplement samples](/docs/papers/BRAIN-Diet-References#furusho_carnitine_2026). Table 3 gives the free L-carnitine measurement in the tested rice-koji miso sample.

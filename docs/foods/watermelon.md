@@ -2,9 +2,8 @@
 id: watermelon
 title: Watermelon
 sidebar_label: Watermelon
-description: >-
-  Hydrating fruit contributing citrulline within an arginine-nitric oxide
-  network context
+description: Fresh fruit containing lycopene, vitamin C and citrulline.
+food_page_layout: integrated
 tags:
   - Food
   - Watermelon
@@ -172,7 +171,7 @@ substance_relationships:
     recovery_audit: watermelon|Citrulline
     presence_status: presence_and_amount_supported
     evidence_source: >-
-      Wehner et al. (2011), L-citrulline levels in watermelon cultigens tested
+      Davis et al. (2011), L-citrulline levels in watermelon cultigens tested
       in two environments
     evidence_material: fresh watermelon flesh
     source_url: >-
@@ -190,60 +189,85 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
 
-Watermelon is a high-water fruit that provides modest amounts of potassium, vitamin C, and carotenoid-rich red pigment compounds, and is one of the recognizable food sources of citrulline.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, watermelon is included as a network food rather than a single-nutrient food: citrulline links to arginine availability, nitric-oxide signaling, vascular function, and creatine-pathway context across connected systems.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Red watermelon contains lycopene, a pigment that contributes to its colour, and provides vitamin C. Its flesh also contains citrulline, an amino acid the body can use to make arginine. Citrulline amounts varied across the varieties and growing conditions tested [[3]](#food-source-3) [[4]](#food-source-4).
 
-- Practical food source of citrulline in whole-food patterns.
-- Helps connect a citrulline -> arginine -> nitric oxide pathway context relevant to vascular signaling.
-- Supports a broader citrulline-arginine-nitric oxide network context relevant to vascular signaling.
-- High water content and low energy density make it easy to include in larger portions.
-- Best interpreted as a network-support food, not a standalone arginine replacement.
+</FoodOverview>
+
+export const benefitServing = {grams: 150, preparation: 'raw watermelon flesh', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try 150 g of raw edible flesh as a snack or alongside a meal. It provides about 12 mg vitamin C and 6.8 mg lycopene in the USDA record [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Fits well with nitrate-rich vegetables and polyphenol-rich plant foods in vascular-support meal patterns.
-
 ### Preparation
 
-- Use fresh cut fruit for the highest practical intake volume; juice concentrates sugars and can reduce satiety.
-- Chill and combine with mineral-rich foods (for example, seeds or yogurt) when used in post-activity meals.
+- Cut into wedges or dice into a salad. The nutrient figures are for edible raw flesh [[4]](#food-source-4).
 
-## BRS Network Connection
+</section>
 
-Watermelon is included because it contributes to a connected biological network involving citrulline, arginine, nitric-oxide signaling, vascular function, and creatine biosynthesis, linking multiple Biological Regulatory Systems:
+<FoodRecipes tag="Watermelon" withHeading />
 
-- **BRS2** - one-carbon / methylation context supporting precursor-network handling
-- **BRS3** - nutrient transport and tissue-delivery context
-- **BRS4** - bioenergetic and creatine-pathway relevance
-- **BRS6** - vascular and perfusion-linked metabolic context
-
-## Recipes
-
-<FoodRecipes tag="Watermelon" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects the fats in cell membranes from oxidation."}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Watermelon adds a fresh fruit with a different pigment profile alongside vegetables, pulses and other fruits."}]}
+>
+
+**Citrulline and food form.** The fresh-flesh study reported cultivar means ranging from 109 to 452 mg per 100 g across its samples. This is a range of study means, not an estimate for the illustrated portion [[3]](#food-source-3). Citrulline can supply arginine for pathways that include nitric oxide synthesis. The measurements do not show that a serving changes vascular function or creatine status. The creatine review concerns supplementation, and the plant-protein review provides dietary context [[1]](#food-source-1) [[2]](#food-source-2).
+
+**Choline assay.** The supplementary result measures the choline portion of phosphatidylcholine. It should not be read as the amount of intact phosphatidylcholine [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Avgerinos et al. (2018). [Effects of creatine supplementation on cognitive function of healthy individuals: A systematic review of randomized controlled trials](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018)
+<span id="food-source-1" />
 
-[2] Mariotti & Gardner (2019). [Dietary protein and amino acids in vegetarian diets: Current issues and practical recommendations](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
+[1] Avgerinos et al. (2018). [Effects of creatine supplementation on cognitive function of healthy individuals](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018). A review of supplemental creatine trials.
+
+<span id="food-source-2" />
+
+[2] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews dietary protein adequacy and amino-acid complementarity.
 
 <span id="food-source-3" />
 
-[3] [Wehner et al. (2011), L-citrulline levels in watermelon cultigens tested in two environments](/docs/papers/BRAIN-Diet-References#food_composition_ef718bcbebc1)
+[3] Davis et al. (2011). [L-Citrulline Levels in Watermelon Cultigens Tested in Two Environments](/docs/papers/BRAIN-Diet-References#food_composition_ef718bcbebc1). Fresh-flesh analysis across multiple cultigens and two environments.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/167765/nutrients)
+[4] USDA FoodData Central (2019). [Watermelon, raw, FDC 167765](/docs/papers/BRAIN-Diet-References#usda_raw_watermelon_167765). Raw edible-flesh composition.
+
+<span id="food-source-5" />
+
+[5] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety.

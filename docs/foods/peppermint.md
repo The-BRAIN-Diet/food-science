@@ -2,7 +2,8 @@
 id: peppermint
 title: Peppermint
 sidebar_label: Peppermint
-description: Mental clarity and alertness support
+description: Fresh culinary herb with a characteristic menthol aroma.
+food_page_layout: integrated
 tags:
   - Food
   - Peppermint
@@ -76,36 +77,54 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Peppermint provides compounds that support mental clarity and alertness, useful for ADHD focus support.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, peppermint supports mental clarity and alertness and can be consumed as herbal tea or essential oil inhalation.
+<FoodOverview>
+
+Menthol gives peppermint its characteristic cooling sensation. The composition table describes fresh leaves, so it cannot tell you how much fibre or minerals pass into a strained peppermint tea.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse herb/spice strategy
-
 ### Preparation
 
-- Can be consumed as herbal tea
-- Essential oil can be used for inhalation
-- Supports mental clarity
+- Use fresh leaves in salads or steep them in hot water for a herbal infusion.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Peppermint" />
+<FoodRecipes tag="Peppermint" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Peppermint adds a different herb to salads and other plant-based dishes."}]}>
+
+**Herbal preparations and cognition.** The cited herbal review is broad [[1]](#food-source-1). The attention and memory trial tested sage extract [[2]](#food-source-2). Neither establishes an effect of drinking peppermint tea on attention.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Peppermint and menthol-containing herbs are studied for alertness and digestive comfort. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)
+<span id="food-source-1" />
 
-[2] Culinary herb interventions show acute cognitive and mood effects in controlled trials. Scholey et al. 2008. [An extract of Salvia (sage) with anticholinesterase properties improves memory and attention in healthy older volunteers](/docs/papers/BRAIN-Diet-References#scholey_sage_attention_2008)
+[1] Reviews herbal preparations studied in relation to sleep. Bruni et al. 2021. [Herbal Remedies and Their Possible Effect on the GABAergic System and Sleep](/docs/papers/BRAIN-Diet-References#bruni_herbal_2021)
+
+<span id="food-source-2" />
+
+[2] The acute attention and memory study tested a sage extract. Scholey et al. 2008. [An extract of Salvia (sage) with anticholinesterase properties improves memory and attention in healthy older volunteers](/docs/papers/BRAIN-Diet-References#scholey_sage_attention_2008)

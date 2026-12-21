@@ -3,6 +3,7 @@ id: whole-grains
 title: Whole Grains
 sidebar_label: Whole Grains
 description: General category of whole grain foods
+food_page_layout: integrated
 tags:
   - Food
   - Whole Grains
@@ -66,27 +67,26 @@ composition_withdrawn:
 nutrition_unavailable: true
 substance_review_candidates: []
 ---
-## Overview
+
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
 
 Whole grains retain all major kernel components (bran, germ, and endosperm), which preserves more fibre and micronutrients than highly refined grain products. In practice, this usually means higher intake of dietary fibre, B vitamins, and minerals within similar eating patterns.
 
-Within the BRAIN Diet framework, whole grains are used as a foundational carbohydrate category that supports glycaemic stability and gut-directed dietary structure when they replace refined grain patterns. Protein quality remains grain-typical (lysine-limited), so amino-acid balance still improves when paired with legumes [1,2].
+Whole grains provide different fibres depending on the grain and how it is processed. Grain proteins tend to be low in lysine, which pulses can supply [[1]](#food-source-1) [[2]](#food-source-2).
 
-## Key Nutritional Highlights
+</FoodOverview>
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
 
 - Category-level food identity: grains that retain bran, germ, and endosperm.
 - Consistently higher fibre density than refined grain equivalents.
 - Higher likelihood of preserving B vitamins and minerals than refined grain patterns.
-- Grain protein remains lysine-limited, so amino-acid balance improves with legumes [1,2].
+- Grain protein remains lysine-limited, so amino-acid balance improves with legumes [[1]](#food-source-1) [[2]](#food-source-2).
 
-## Food Context
-
-### Preparation
-
-- Prefer minimally refined whole-kernel or whole-flour products where tolerated.
-- Soaking, fermentation, and cooking method can alter tolerance and functional texture.
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Whole grains provide a useful plant protein source but are not a complete protein.
 
@@ -102,22 +102,52 @@ Protein pairing strategy:
 
 Grains such as whole grains are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Whole Grains" />
+</FoodKeyNutritionalHighlights>
+</FoodPageLeadSections>
 
-<NutritionTable details={frontMatter} />
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+- Prefer minimally refined whole-kernel or whole-flour products where tolerated.
+- Soaking, fermentation, and cooking method can alter tolerance and functional texture.
+
+</section>
+
+<FoodRecipes tag="Whole Grains" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole oats, barley and wheat bring different grain fibres to a diet that also includes pulses and vegetables."},{"pattern":"protein-diversity","explanation":"Whole cereal grains can be paired with pulses, which contribute lysine to complement grain protein."}]}>
+
+The hard red winter wheat panel is a single composition example. Its quantities do not apply to all whole grains.
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] FAO (2013). [Protein quality evaluation framework (DIAAS)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-2" />
 
 [2] Mariotti & Gardner (2019). [Plant-protein adequacy, limiting amino acids, and practical complementarity](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy, Wheat, hard red winter (FDC 168890)](https://fdc.nal.usda.gov/food-details/168890/nutrients)
+[3] USDA FoodData Central (2019). [Wheat, hard red winter (FDC 168890)](/docs/papers/BRAIN-Diet-References#usda_wheat_hard_red_winter_168890). Illustrative grain composition panel.

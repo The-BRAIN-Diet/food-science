@@ -2,9 +2,8 @@
 id: sauerkraut
 title: Sauerkraut
 sidebar_label: Sauerkraut
-description: >-
-  Lacto-fermented cabbage providing live lactic acid bacteria, organic acids,
-  and postbiotic compounds
+description: Salt-fermented cabbage providing vegetable fibre and sodium.
+food_page_layout: integrated
 tags:
   - Food
   - Sauerkraut
@@ -121,53 +120,75 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Sauerkraut is finely shredded raw cabbage preserved by **lactic acid fermentation** — the same broad pickling process used for traditional kimchi and lacto-fermented cucumbers. Airborne lactic acid bacteria on cabbage leaves acidify the shredded vegetable with salt, producing a distinctive sour flavour, extended shelf life, and a matrix of live microbes and fermentation metabolites when unpasteurized [1][2].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, sauerkraut belongs to the fermented-vegetable pattern supporting gut–brain axis modulation: live lactic acid bacteria, organic acids, and postbiotic peptides that may influence vagal and enteric nervous system signalling alongside broader microbiome diversity.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Sauerkraut begins with cabbage and salt. During fermentation, bacteria turn some of the cabbage sugars into lactic acid. The cabbage still provides fibre, and the final salt content varies by product. The composition panel describes canned sauerkraut with its liquid. An unpasteurised product may retain live cultures [[4]](#food-source-4).
 
-- Low energy density (~25 kcal per 100 g) with dietary fibre, potassium, iron, and calcium from the cabbage base.
-- Fermentation can increase bioavailability of some nutrients relative to raw cabbage; unpasteurized sauerkraut retains live *Lactobacillus* and related species [2].
-- Typical fermentation involves *Leuconostoc* and *Lactobacillus* species — including *L. brevis* and *L. plantarum* — lowering pH and producing organic acids [2].
-- Lacto-fermented vegetables increase microbiome diversity in fermented-food intervention trials when eaten as part of a broader fermented-food pattern [1].
-- High sodium content in many commercial products; portion size and label reading matter for salt-sensitive individuals.
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Salt.** Use sauerkraut as an accompaniment and compare labels when choosing between products. The canned sample in the composition table contains 661 mg sodium per 100 g [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of a diverse fermented-foods rotation alongside [kimchi](/docs/foods/kimchi), [kefir](/docs/foods/kefir), [miso](/docs/foods/miso), and other live-culture foods.
-- Pairs with plant-diversity patterns (fibre, polyphenols) that support microbial ecological turnover on BRS5 pathways.
-
 ### Sourcing
 
-- Choose **unpasteurized** sauerkraut refrigerated in the deli or fermentation section for live cultures; canned or shelf-stable products are often heat-treated.
-- Check labels for added vinegar only (quick-pickle) versus true fermentation (salt + time).
+- Check the label for salt content and, if live cultures matter to you, whether the product was pasteurised. Follow its storage instructions.
 
 ### Preparation
 
-- Serve cold or lightly warmed; prolonged high-heat cooking reduces live bacterial content.
-- Regular moderate intake within tolerated fermented-food rotation; start small if fermentable foods are new to the diet.
+- Serve a spoonful alongside beans, potatoes or a grain bowl.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Sauerkraut" />
+<FoodRecipes tag="Sauerkraut" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "fermented-foods--provisional", "explanation": "Salt fermentation changes the cabbage\u2019s sugars into organic acids. Check the product form before assuming it retains live cultures."}]}>
+
+**Fermented-food trials and composition.** Wastyk et al. studied a diet containing several fermented foods, so the results cannot be assigned to sauerkraut alone [[1]](#food-source-1). The separate probiotic trial tested a different intervention [[2]](#food-source-2). The menaquinone evidence concerns specific fermented samples and cannot establish the amount in every commercial product [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Lacto-fermented vegetables increase microbiome diversity in fermented-food intervention trials. Wastyk et al. 2021. [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021)
+<span id="food-source-1" />
 
-[2] Sauerkraut fermentation produces live lactic acid bacteria and organic acids through sequential *Leuconostoc* and *Lactobacillus* dominance. Pärtty et al. 2015. [A possible link between early probiotic intervention and the risk of neuropsychiatric disorders later in childhood: a randomized trial](/docs/papers/BRAIN-Diet-References#partty_possible_2015)
+[1] Studies a diet containing several types of fermented food. Wastyk et al. 2021. [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021)
+
+<span id="food-source-2" />
+
+[2] Tests early probiotic supplementation as a separate intervention. Pärtty et al. 2015. [A possible link between early probiotic intervention and the risk of neuropsychiatric disorders later in childhood: a randomized trial](/docs/papers/BRAIN-Diet-References#partty_possible_2015)
 
 <span id="food-source-3" />
 
-[3] [Walther et al. (2013), Menaquinones, Bacteria, and the Food Supply](/docs/papers/BRAIN-Diet-References#food_composition_c525a727f948)
+[3] Walther et al. (2013). [Menaquinones, bacteria, and the food supply](/docs/papers/BRAIN-Diet-References#food_composition_c525a727f948). Reviews the occurrence of menaquinones in foods and bacteria.
+
+<span id="food-source-4" />
+
+[4] Colorado State University Extension (2025). [Understanding and making sauerkraut](/docs/papers/BRAIN-Diet-References#csu_sauerkraut_fermentation). Explains lactic acid formation and the difference between processed and unpasteurised sauerkraut.
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central (2019). [Sauerkraut, canned, solids and liquids, FDC 169279](/docs/papers/BRAIN-Diet-References#usda_sauerkraut_169279). Source of the composition panel and sodium amount.

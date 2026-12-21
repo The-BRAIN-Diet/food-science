@@ -2,7 +2,8 @@
 id: romaine-lettuce
 title: Romaine Lettuce
 sidebar_label: Romaine Lettuce
-description: Crisp salad lettuce providing vitamin K, folate and carotenoids
+description: Salad lettuce providing vitamin K, folate and carotenoids.
+food_page_layout: integrated
 tags:
   - Food
   - Romaine Lettuce
@@ -207,49 +208,96 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 ---
-## Overview
 
-Romaine (cos) lettuce is a crisp salad leaf used as a volume base in mixed salads. It contributes **vitamin K**, **folate**, and carotenoids including **beta-carotene** and **lutein**, at very low energy density. The composition table reports lutein and zeaxanthin together. A separated assay of raw romaine reported trans-lutein and 0 µg trans-zeaxanthin per 100 g [3].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is a culinary-support salad vegetable rather than a distinctive neurological food. Its practical role is to carry dressings and other leaves, and to supply those fat-soluble carotenoids when eaten with dietary fat [1,2].
+<FoodOverview>
+
+Romaine, also called cos lettuce, provides folate and vitamin K along with carotenoids such as beta-carotene [[4]](#food-source-4). The USDA panel gives a combined lutein and zeaxanthin value. Separate studies measured those compounds in specific samples, so their results should be read alongside the variety and method tested [[5]](#food-source-5) [[6]](#food-source-6).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 60, preparation: 'raw romaine lettuce', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg'},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: 'µg RAE', vitaminAReferenceFdcId: 169247},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 60 g salad portion provides about 82 µg folate and 62 µg vitamin K [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Serve with a fat-containing dressing, avocado, or olive oil so carotenoids from the salad are absorbed more effectively [1].
-
 ### Preparation
 
-- Use raw, washed and thoroughly dried leaves so dressings coat rather than dilute.
-- Do not treat romaine as interchangeable with iceberg or mixed-leaf bags; those foods differ in carotenoid and folate density.
+- Serve the leaves with avocado or an oil-based dressing. A mixed-salad study found that added avocado or avocado oil increased absorption of several carotenoids [[1]](#food-source-1).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Romaine Lettuce" />
+<FoodRecipes tag="Romaine Lettuce" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS5-FM1-PM1::PM1-DIT-4"]}
+  publicContributions={{
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine into methionine, which supports the methylation reactions cells use to regulate many of their processes.",
+  "BRS5-FM1-PM1::PM1-DIT-4": "The body can convert beta-carotene from romaine into vitamin A, which helps maintain the cells that line the intestine."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Romaine adds a leafy vegetable alongside other plants such as beans, roots and grains."}]}
+>
+
+**Combined and individual carotenoids.** The USDA figure combines lutein and zeaxanthin [[4]](#food-source-4). The raw romaine study reported trans-lutein and a zero for trans-zeaxanthin in the particular sample [[3]](#food-source-3) [[5]](#food-source-5); another study analysed a different crop sample [[6]](#food-source-6). The review explains why these pigments matter in the retina [[2]](#food-source-2). The salad experiment tested a mixture of vegetables, so it does not isolate a romaine effect [[1]](#food-source-1).
+
+**Vitamin A reference basis.** The USDA table reports retinol activity equivalents (RAE). The EFSA percentage uses retinol equivalents (RE), calculated from the individual precursors in the same USDA record [[4]](#food-source-4) [[7]](#food-source-7).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Unlu et al. (2005). [Carotenoid Absorption from Salad and Salsa by Humans Is Enhanced by the Addition of Avocado or Avocado Oil](/docs/papers/BRAIN-Diet-References#unlu_carotenoid_2005). Adding avocado fruit or avocado oil to salad increased human absorption of α-carotene, β-carotene and lutein versus the same salad without added lipid.
+
+<span id="food-source-2" />
 
 [2] Johnson (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). This review is not a romaine feeding trial. The table on this page reports lutein and zeaxanthin as one sum.
 
-[3] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 3,824 µg trans-lutein and 0 µg trans-zeaxanthin per 100 g in the raw romaine measured by Perry et al. (2009).
+<span id="food-source-3" />
+
+[3] Eisenhauer et al. (2017). [Lutein and Zeaxanthin—Food Sources, Bioavailability and Dietary Variety in Age-Related Macular Degeneration Protection](/docs/papers/BRAIN-Diet-References#eisenhauer_lutein_zeaxanthin_2017). Table 4 reports 3,824 µg trans-lutein and a reported zero for trans-zeaxanthin per 100 g in the raw romaine measured by Perry et al. (2009).
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169247/nutrients)
+[4] USDA FoodData Central (2019). [Lettuce, cos or romaine, raw, FDC 169247](/docs/papers/BRAIN-Diet-References#usda_leaf_169247). Source of the raw edible-portion nutrient panel.
 
 <span id="food-source-5" />
 
-[5] [Perry et al. (2009), values reproduced in Eisenhauer et al. (2017) Table 4](/docs/papers/BRAIN-Diet-References#food_composition_1ad51bbc7239)
+[5] Perry et al. (2009). [Raw romaine carotenoid values reproduced in Eisenhauer et al. (2017), Table 4](/docs/papers/BRAIN-Diet-References#food_composition_1ad51bbc7239). Reports separate trans-carotenoid observations for the sampled romaine.
 
 <span id="food-source-6" />
 
-[6] [Hwang et al. (2025), Identification and quantification of carotenoid in agricultural crops in Korea](/docs/papers/BRAIN-Diet-References#food_composition_7eb22a16814e)
+[6] Hwang et al. (2025). [Identification and quantification of carotenoid in agricultural crops in Korea](/docs/papers/BRAIN-Diet-References#food_composition_7eb22a16814e). Reports carotenoid measurements in specific crop samples.
+
+<span id="food-source-7" />
+
+[7] EFSA (2015). [Dietary reference values for vitamin A](/docs/papers/BRAIN-Diet-References#efsa_vitamin_a_drv_2015). Sets adult PRIs in retinol equivalents and gives conversion factors for individual precursors.

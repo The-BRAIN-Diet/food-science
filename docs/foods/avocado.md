@@ -188,7 +188,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, Food
 
 Avocado is a monounsaturated-fat-rich fruit providing **oleic acid**, fibre and potassium. Its fat helps the body absorb carotenoids from vegetables eaten in the same meal [[1]](#food-source-1).
 
-Within the BRAIN Diet, avocado is a whole-food fat source for salads and mixed dishes, contributing fibre and potassium alongside its unsaturated fats.
+Avocado is a whole-food fat source for salads and mixed dishes, contributing fibre and potassium alongside its unsaturated fats.
 
 </FoodOverview>
 

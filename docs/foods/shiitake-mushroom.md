@@ -2,9 +2,8 @@
 id: shiitake-mushroom
 title: Shiitake Mushroom
 sidebar_label: Shiitake Mushroom
-description: >-
-  Culinary and medicinal mushroom rich in beta-glucans, supporting immune
-  function and providing umami flavor
+description: Culinary mushroom providing niacin and containing fungal beta-glucans.
+food_page_layout: integrated
 tags:
   - Food
   - Shiitake Mushroom
@@ -96,45 +95,71 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Shiitake mushroom (Lentinula edodes) is both a popular culinary mushroom and a valued medicinal food. It is rich in beta-glucans, polysaccharides that support immune function, and provides a rich umami flavor to dishes. Shiitake contains eritadenine, a compound that may support cardiovascular health, and is a good source of B vitamins including niacin (B3), which supports NAD+ synthesis and mitochondrial function.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, the mushroom also contains lentinan, a beta-glucan that has been studied for its immune-modulating properties. Shiitake is widely used in cooking and can be consumed fresh or dried.
+<FoodOverview>
+
+Shiitake (*Lentinula edodes*) provides niacin, which the body uses to make coenzymes involved in releasing energy from food. Shiitake also contains beta-glucans, a type of carbohydrate found in fungal cell walls [[3]](#food-source-3). The niacin figure comes from the raw mushroom record [[4]](#food-source-4); the beta-glucan study analysed dried material.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Cooking.** Cook fresh and rehydrated shiitake thoroughly. France’s food-safety authorities advise against eating them raw or undercooked because they can cause an itchy rash [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Fresh shiitake should be stored in the refrigerator
-
 ### Preparation
 
-- Can be consumed fresh or dried; dried shiitake have a more concentrated flavor
-- Rehydrate dried mushrooms in warm water before cooking; reserve the soaking liquid for soups and sauces
-- Cooking enhances the bioavailability of some nutrients
-- The stems are tougher and can be removed or used to make stock
+- Rehydrate dried shiitake before cooking. Use the caps in soups or stir-fries and the tougher stems to make stock.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Shiitake Mushroom" />
+<FoodRecipes tag="Shiitake Mushroom" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Shiitake composition.** Beta-glucan measurements depend on the material tested, including which parts of the mushroom were sampled [[3]](#food-source-3). Dry-mass assays do not give a cooked serving amount. The USDA record separately documents niacin in raw shiitake [[4]](#food-source-4). The broader reviews concern mushroom vitamin D [[1]](#food-source-1) and dietary neurotransmitters [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Shiitake provides lentinan beta-glucans and B vitamins within a low-calorie mushroom matrix. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+<span id="food-source-1" />
 
-[2] Mushroom consumption is associated with favourable dietary quality and micronutrient intake. Briguglio et al. 2018. [Dietary Neurotransmitters: A Narrative Review on Current Knowledge](/docs/papers/BRAIN-Diet-References#briguglio_dietary_2018)
+[1] Reviews mushroom vitamin D in dietary guidance. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+
+<span id="food-source-2" />
+
+[2] Reviews dietary neurotransmitters. Briguglio et al. 2018. [Dietary Neurotransmitters: A Narrative Review on Current Knowledge](/docs/papers/BRAIN-Diet-References#briguglio_dietary_2018)
 
 <span id="food-source-3" />
 
-[3] [Sari et al. (2017), Food Chemistry 216:45–51](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6)
+[3] Sari et al. (2017). [Screening of beta-glucan contents in commercially cultivated and wild growing mushrooms](/docs/papers/BRAIN-Diet-References#food_composition_6047947d4ba6). Reports measurements in dried fungal material.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/169242/nutrients)
+[4] USDA FoodData Central (2019). [Mushrooms, shiitake, raw, FDC 169242](/docs/papers/BRAIN-Diet-References#usda_shiitake_169242). Source of the raw-mushroom nutrition panel.
+
+<span id="food-source-5" />
+
+[5] ANSES and DGCCRF (2021). [Cook shiitake mushrooms thoroughly before eating](/docs/papers/BRAIN-Diet-References#anses_shiitake_cooking_2021). French food-safety advice on dermatitis following raw or undercooked shiitake.

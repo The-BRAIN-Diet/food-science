@@ -280,7 +280,7 @@ composition_technical_provenance:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -322,13 +322,6 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "marine-foods",
-    "explanation": "Toasted purple laver adds an edible seaweed form and iodine diversity alongside fish and shellfish. Its contribution is distinct from their EPA and DHA provision."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -338,6 +331,22 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "explanation": "Toasted purple laver adds an edible seaweed form and iodine diversity alongside fish and shellfish. Its contribution is distinct from their EPA and DHA provision."
+  }
+]}
+>
+
+**Vitamin B12 in the tested roasted laver.** In a four-week trial in vegetarians, 5 g daily of the tested roasted purple laver increased serum B12 and holotranscobalamin compared with the control group [[4]](#food-source-4). The study used a specific product and measured blood markers. It does not establish a B12 amount for the Japanese composition panel or a serving recommendation for other nori products.
+
+**Iodine is a separate measurement.** The Japanese panel represents dried, toasted purple laver. Iodine varies among products, so the value applies to the reported material [[3]](#food-source-3) [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
 

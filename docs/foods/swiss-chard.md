@@ -3,6 +3,7 @@ id: swiss-chard
 title: Swiss Chard
 sidebar_label: Swiss Chard
 description: 'Leafy green rich in iron, magnesium, folate, and carotenoids'
+food_page_layout: integrated
 tags:
   - Food
   - Swiss Chard
@@ -237,37 +238,109 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
 ---
-## Overview
 
-Swiss chard is a nutrient-dense leafy green providing iron, magnesium, folate, and carotenoids. Similar to other leafy greens like kale and spinach, it supports neurotransmitter synthesis and antioxidant function.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-The BRAIN diet specifically targets leafy green vegetables such as kale and spinach that are rich in iron, magnesium, and zinc, and Swiss chard fits within this category.
+<FoodOverview>
+
+Swiss chard supplies vitamin K and beta-carotene, a pigment the body can convert into vitamin A. The raw leaves also provide magnesium. Their lutein and zeaxanthin are reported together in the USDA table. These two pigments are found in the macula of the eye [[2]](#food-source-2) [[3]](#food-source-3).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 50, preparation: 'raw swiss chard', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg"},
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
+  "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+  "Vitamin B2": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: 'µg RAE', vitaminAReferenceFdcId: 169991},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 50 g portion of raw leaves provides about 415 µg vitamin K and 41 mg magnesium. The composition figures apply to the raw leaves [[3]](#food-source-3).
+
+- **Warfarin.** UK NHS guidance advises keeping vitamin K intake consistent if you take warfarin. Discuss significant changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with vitamin C sources to enhance iron absorption
-- Pair with fat (olive oil, avocado) for carotenoid absorption
-- Part of diverse leafy green strategy
+- Serve tender raw leaves with a little olive oil or avocado. In a human mixed-salad study, adding avocado or avocado oil increased absorption of several carotenoids [[4]](#food-source-4).
 
 ### Preparation
 
-- Boiling reduces oxalates and improves mineral bioavailability
-- Can be used raw in salads or cooked in various dishes
+- Cook the thicker stalks before adding the leaves so both soften without overcooking the leaves.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Swiss Chard" />
+<FoodRecipes tag="Swiss Chard" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS5-FM1-PM1::PM1-DIT-4", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  publicContributions={{
+  "BRS5-FM1-PM1::PM1-DIT-4": "The body can convert beta-carotene from swiss chard into vitamin A, which helps maintain the protective cells lining the intestine.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Swiss Chard adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}]}
+>
+
+**Folate and carotenoid measurements.** The USDA total-folate result and the form-specific 5-methyltetrahydrofolate assay are from separate records. The latter used heat as part of the extraction method and is not a cooked serving result [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5). The combined lutein and zeaxanthin amount should not be reported as a separate amount of either pigment.
+
+**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[3]](#food-source-3) [[6]](#food-source-6).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Leafy greens supply folate and B vitamins supporting one-carbon and neurochemical metabolism. Kennedy et al. 2016. [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016)
+<span id="food-source-1" />
 
-[2] Green leafy vegetables contribute lutein and carotenoids relevant to neuroprotection. Johnson et al. 2014. [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014)
+[1] Kennedy (2016). [B Vitamins and the Brain: Mechanisms, Dose and Efficacy—A Review](/docs/papers/BRAIN-Diet-References#kennedy_b_2016). Reviews the biological roles of B vitamins.
+
+<span id="food-source-2" />
+
+[2] Johnson (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). Reviews the roles of the macular pigments.
+
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Chard, swiss, raw, FDC 169991](/docs/papers/BRAIN-Diet-References#usda_leaf_169991). Raw edible-portion nutrient panel.
+
+<span id="food-source-4" />
+
+[4] Unlu et al. (2005). [Carotenoid Absorption from Salad and Salsa by Humans Is Enhanced by the Addition of Avocado or Avocado Oil](/docs/papers/BRAIN-Diet-References#unlu_carotenoid_2005). The salad trial is evidence for a mixed meal.
+
+<span id="food-source-5" />
+
+[5] Wang, Riedl and Schwartz (2010). [Folate glutamate species in vegetables](/docs/papers/BRAIN-Diet-References#wang_native_5mthf_2010). Form-specific analysis including Swiss chard.
+
+<span id="food-source-6" />
+
+[6] EFSA (2015). [Dietary reference values for vitamin A](/docs/papers/BRAIN-Diet-References#efsa_vitamin_a_drv_2015). Conversion factors for calculating retinol equivalents.

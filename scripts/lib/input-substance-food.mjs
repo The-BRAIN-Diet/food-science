@@ -213,7 +213,9 @@ function computeInputSubstanceFood(root, {brs, additionalSubstanceIds, includePr
             if (!ident.id || !needed.has(ident.id) || heldSubstances.has(ident.id))
                 continue;
             const e = entry(ident.id, material, prep);
-            e.observations.push(observation({ nutrition_source: src, public_note: src.public_note, material_limitations: src.material_limitations, source_note: src.source_note, value, unit: nutrientLabels[key].unit, basis: src.basis, source_url: src.source_url || null, source_reference: src.source_reference || null, material, preparation: prep, record: doc.file + '#nutrition_per_100g/' + key, source_record: doc.file + '#nutrition_source', verified: true }));
+            // Household measures are serving metadata. Keep the per-100 g observation independent of a selected portion.
+            const {portions: _servingPortions, ...compositionSource} = src;
+            e.observations.push(observation({ nutrition_source: compositionSource, public_note: src.public_note, material_limitations: src.material_limitations, source_note: src.source_note, value, unit: nutrientLabels[key].unit, basis: src.basis, source_url: src.source_url || null, source_reference: src.source_reference || null, material, preparation: prep, record: doc.file + '#nutrition_per_100g/' + key, source_record: doc.file + '#nutrition_source', verified: true }));
         }
         for (const row of d.nutrition_supplementary_sources || []) {
             if (row.evidence_status === 'rejected' || row.evidence_status === 'unresolved' || row.analyte_scope === 'combined' || /\+/.test(row.label || ''))

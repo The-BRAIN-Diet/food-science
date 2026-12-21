@@ -2,9 +2,8 @@
 id: wasabi
 title: Wasabi
 sidebar_label: Wasabi
-description: >-
-  Pungent green condiment traditionally served with sushi and other Japanese
-  dishes.
+description: Raw wasabi rhizome containing pungent isothiocyanates.
+food_page_layout: integrated
 tags:
   - Food
   - Wasabi
@@ -46,35 +45,58 @@ main_image: /img/foods/wasabi/wasabi_medium.webp
 legacy_list_image: /img/foods/wasabi/wasabi_thumb.webp
 legacy_main_image: /img/foods/wasabi/wasabi_medium.webp
 ---
-## Overview
 
-Wasabi is a pungent green condiment traditionally made from the grated rhizome of the Wasabia japonica plant, although many commercial products outside Japan use horseradish, mustard, and colourings instead.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-In the BRAIN Diet context, it is used sparingly as a condiment alongside seafood and rice dishes, adding heat and volatile aromatics without substantially altering macronutrient balance.
+<FoodOverview>
+
+Grating fresh wasabi releases pungent compounds, including allyl isothiocyanate [[3]](#food-source-3). The composition table describes the raw rhizome. Prepared pastes may use horseradish and mustard, so check the ingredients if you want to distinguish them from grated wasabi.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Traditional wasabi is grated fresh and loses pungency quickly; tube or powder versions often blend horseradish, mustard, and colour.
-- Check ingredient lists if you need to differentiate true wasabi from horseradish-based preparations.
-
 ### Preparation
 
-- Use small amounts as a condiment with sushi, fish, and rice-based meals rather than as a primary ingredient.
+- Grate fresh wasabi just before serving and use a small amount as a condiment with rice or fish.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Wasabi" />
+<FoodRecipes tag="Wasabi" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Fresh wasabi adds a distinct cruciferous plant in small condiment portions."}]}>
+
+**Isothiocyanates in wasabi.** Researchers measured allyl isothiocyanate in the rhizomes of two wasabi cultivars [[3]](#food-source-3). The cited Nrf2 review focuses on sulforaphane and other activators [[1]](#food-source-1), while the quercetin review concerns a different class of compound [[2]](#food-source-2). These sources do not establish an effect from eating wasabi.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Isothiocyanates from cruciferous and related plants activate Nrf2-linked antioxidant pathways. Houghton et al. 2016. [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016)
+<span id="food-source-1" />
 
-[2] Sulfur-containing plant compounds contribute polyphenol and antioxidant bioactivity. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+[1] Reviews sulforaphane and other Nrf2 activators as mechanistic context. Houghton et al. 2016. [Sulforaphane and Other Nutrigenomic Nrf2 Activators: Can the Clinician’s Expectation Be Matched by the Reality?](/docs/papers/BRAIN-Diet-References#houghton_sulforaphane_2016)
+
+<span id="food-source-2" />
+
+[2] Reviews quercetin research as separate phytochemical context. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+
+<span id="food-source-3" />
+
+[3] Hara et al. (2003). [Changes in pungent components of two wasabi cultivars during the cultivation period](/docs/papers/BRAIN-Diet-References#wasabi_pungent_cultivars_2003). Measures how pungent components vary during cultivation.

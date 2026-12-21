@@ -3,6 +3,7 @@ id: tuna
 title: Tuna
 sidebar_label: Tuna
 description: Fish providing omega-3, niacin, selenium, and complete protein
+food_page_layout: integrated
 tags:
   - Food
   - Tuna
@@ -328,63 +329,102 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Tuna is a lean fish providing **omega-3 fatty acids** (primarily EPA and DHA), **vitamin B3 (niacin)**, **selenium**, and highly digestible protein. Marine long-chain omega-3s are a constituent of tuna flesh; reviews of those fatty acids in brain development and function provide constituent-level context rather than a tuna feeding trial [1]. Compared with oily fish such as salmon or mackerel, tuna is lower in total fat but still contributes marine omega-3s and micronutrients in relatively low-calorie portions.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, tuna is used as one component of a broader fish rotation rather than the sole marine protein source. Niacin-rich foods such as tuna contribute to NAD⁺-dependent metabolic pathways, while selenium participates in glutathione peroxidase and other antioxidant enzymes. Because larger tuna species can accumulate higher levels of mercury, emphasis is placed on choosing lower-trophic species and moderating frequency within an overall pattern that includes smaller oily fish like sardines and herring.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Tuna brings together protein, selenium and the marine omega-3 fats EPA and DHA. The raw bluefin sample also provides niacin, which helps cells release energy from food. The reference composition applies to raw bluefin. Species and products such as canned tuna can have different nutrient profiles [[1]](#food-source-1) [[3]](#food-source-3).
 
-- Highest protein among BRAIN Diet fish and seafood pages (per 100 g).
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+</FoodOverview>
 
-## Advanced Nutrition
+export const benefitServing = {grams: 85, preparation: 'Fish, tuna, fresh, bluefin, raw', portionSource: {kind: 'illustrative'}, observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g'},
+  "DHA": {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
+  "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+}}
 
-### Amino acids
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
 
-Tuna supplies cystine, which contributes to cysteine availability. This raw bluefin contains **250 mg per 100 g**, about **213 mg in 85 g (3 oz)**. On that raw weight it is a relatively rich cystine source.
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 250 mg cystine per 100 g, approximately 213 mg in an illustrative 85 g raw amount [[3]](#food-source-3).
+
+</FoodAminoAcidProfile>
+
+</FoodKeyNutritionalHighlights>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 85 g portion of bluefin, weighed raw before cooking, provides about 20 g protein, 757 mg DHA and 241 mg EPA. Vary fish choices across the week [[3]](#food-source-3).
+- **Pregnancy and planning pregnancy.** UK NHS advice limits tuna to two steaks (about 140 g each when cooked) or four medium cans a week because of mercury exposure [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Prefer smaller tuna species (such as skipjack) and products from fisheries with transparent sustainability and contaminant monitoring, as larger predatory tuna tend to accumulate more mercury.
-- When using canned tuna, choose products packed in water or high-quality oils without excessive sodium or additives.
-
 ### Preparation
 
-- Use gentle cooking methods (light searing, baking, steaming) to preserve moisture and omega-3 content; avoid repeated deep-frying or heavy charring.
-- Incorporate tuna into meals that also contain vegetables and whole grains, so it contributes lean protein, niacin, and selenium within a balanced plate rather than dominating total dietary fish intake.
+- Serve tuna with vegetables and whole grains. Choose a preparation that suits the cut and product.
 
-### Essential Amino Acid Profile
+### Sourcing
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+- Check the species and compare salt on canned products.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Tuna" />
+<FoodRecipes tag="Tuna" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} serving={benefitServing}
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM3-PM7::PM7-DIT-1", "BRS3-FM3-PM8::PM8-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  publicContributions={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "Tuna supplies all nine amino acids the body needs from food to make and renew proteins.",
+    "BRS1-FM3-PM7::PM7-DIT-1": "DHA is part of nerve-cell membranes, where cells receive and transmit signals.",
+    "BRS3-FM3-PM8::PM8-DIT-1": "EPA supplies material for signals the body can use as it winds down inflammation.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps enzymes limit oxidative damage in cells.",
+  }}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Tuna contributes preformed EPA and DHA alongside other fish in a varied marine-food pattern."}, {"pattern": "protein-diversity", "explanation": "Tuna contributes fish protein alongside other protein sources such as eggs and pulses."}]}>
+
+**Food form and evidence.** The USDA panel is for fresh raw bluefin [[3]](#food-source-3). The omega-3 review concerns the fats themselves rather than a tuna feeding trial [[1]](#food-source-1). The linked review discusses bioactive compounds in animal foods [[2]](#food-source-2).
+
+**Creatine in yellowfin loin.** The thawed, uncooked yellowfin loins in the regional comparison had mean creatine values of 485–571 mg per 100 g across the three groups. The range describes those means and cannot be used for a bluefin serving [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
+
+<span id="food-source-1" />
 
 [1] McNamara & Carlson (2006). [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Constituent-level review of long-chain omega-3 fatty acids in brain development and function; not a tuna feeding trial.
 
 <span id="food-source-2" />
 
-[2] [Kulczynski et al. (2019), Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99)
+[2] Kulczynski et al. (2019). [Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99)
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/173706/nutrients)
+[3] USDA FoodData Central (2019). [Raw bluefin tuna, FDC 173706](/docs/papers/BRAIN-Diet-References#usda_raw_bluefin_tuna_173706). Primary composition panel.
+
+<span id="food-source-4" />
+
+[4] NHS (2026). [Fish and shellfish](/docs/papers/BRAIN-Diet-References#nhs_tuna_mercury_advice). UK tuna guidance for pregnancy and planning pregnancy.
+
+<span id="food-source-5" />
+
+[5] Quaresma et al. (2026). [Yellowfin tuna loin composition](/docs/papers/BRAIN-Diet-References#quaresma_yellowfin_loin_2026). Table 5 reports region-specific creatine means in uncooked yellowfin loins.

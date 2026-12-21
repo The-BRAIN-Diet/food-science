@@ -257,14 +257,26 @@ The composition table describes raw sour cherries.
 
 ## References
 
-[1] <span id="food-source-1" />Losso et al. (2018). [Tart cherry juice and sleep in an insomnia pilot](/docs/papers/BRAIN-Diet-References#losso_pilot_2018).
+<span id="food-source-1" />
 
-[2] <span id="food-source-2" />Howatson et al. (2012). [Tart cherry concentrate, urinary melatonin metabolite and sleep](/docs/papers/BRAIN-Diet-References#howatson_tart_cherry_2012).
+[1] Losso et al. (2018). [Tart cherry juice and sleep in an insomnia pilot](/docs/papers/BRAIN-Diet-References#losso_pilot_2018). Pilot study of sour cherry juice in participants with insomnia.
 
-[3] <span id="food-source-3" />Pigeon et al. (2010). [Tart cherry juice blend and sleep in older adults with insomnia](https://pubmed.ncbi.nlm.nih.gov/20438325/).
+<span id="food-source-2" />
 
-[4] <span id="food-source-4" />Bell et al. (2016). [Montmorency tart cherry concentrate and recovery after prolonged intermittent exercise](https://pubmed.ncbi.nlm.nih.gov/27455316/). Tested concentrate in male footballers and measured recovery and inflammatory markers.
+[2] Howatson et al. (2012). [Tart cherry concentrate, urinary melatonin metabolite and sleep](/docs/papers/BRAIN-Diet-References#howatson_tart_cherry_2012). Tested concentrate and assessed urinary melatonin metabolite and sleep measures separately.
 
-[5] <span id="food-source-5" />Kirakosyan et al. (2009). [Polyphenol profiles of sour cherry varieties and products](/docs/papers/BRAIN-Diet-References#kirakosyan_tart_cherry_profiles_2009).
+<span id="food-source-3" />
 
-[6] <span id="food-source-6" />Burkhardt et al. (2001). [Melatonin measured in Montmorency and Balaton sour cherries](/docs/papers/BRAIN-Diet-References#burkhardt_tart_cherry_melatonin_2001).
+[3] Pigeon et al. (2010). [Tart cherry juice blend and sleep in older adults with insomnia](/docs/papers/BRAIN-Diet-References#pigeon_tart_cherry_sleep_2010). Tested a juice blend in older adults with insomnia.
+
+<span id="food-source-4" />
+
+[4] Bell et al. (2016). [Montmorency tart cherry concentrate and recovery after prolonged intermittent exercise](/docs/papers/BRAIN-Diet-References#bell_tart_cherry_exercise_2016). Tested concentrate in male footballers and measured recovery and inflammatory markers.
+
+<span id="food-source-5" />
+
+[5] Kirakosyan et al. (2009). [Polyphenol profiles of sour cherry varieties and products](/docs/papers/BRAIN-Diet-References#kirakosyan_tart_cherry_profiles_2009). Characterised polyphenols in selected sour cherry varieties and products.
+
+<span id="food-source-6" />
+
+[6] Burkhardt et al. (2001). [Melatonin measured in Montmorency and Balaton sour cherries](/docs/papers/BRAIN-Diet-References#burkhardt_tart_cherry_melatonin_2001). Measured melatonin in the two named sour cherry cultivars.

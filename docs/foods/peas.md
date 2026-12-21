@@ -2,7 +2,8 @@
 id: peas
 title: Peas
 sidebar_label: Peas
-description: 'Plant protein, fiber, and thiamine source'
+description: Green legume providing plant protein, fibre and thiamine.
+food_page_layout: integrated
 tags:
   - Food
   - Peas
@@ -157,54 +158,85 @@ substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
 ---
-## Overview
 
-Peas provide plant protein, prebiotic fiber, and thiamine (B1), supporting gut health, neurotransmitter synthesis, and mitochondrial function. Thiamine (B1): Pork, sunflower seeds, salmon, peas, rice, lentils.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, thiamine is essential for mitochondrial glucose metabolism in the brain leading to ATP production. Peas are part of the legume family with prebiotic benefits .
+<FoodOverview>
 
-## Key Nutritional Highlights
+Green peas provide plant protein, fibre and thiamine. Unlike many starchy side dishes, they are legumes, and their protein contributes lysine alongside the amino acids in grains. Their cell walls also contain arabinan, a type of fibre identified in developing pea seeds [[2]](#food-source-2) [[3]](#food-source-3) [[5]](#food-source-5).
 
-- Peas are part of the legume family with prebiotic benefits.
+</FoodOverview>
+
+export const benefitServing = {grams: 80, preparation: 'cooked green peas', portionSource: {kind: 'illustrative'}, observations: {}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try an illustrative 80 g cooked portion as a side dish or stir it into a grain dish. The composition table describes raw green peas. The cooked portion is a serving suggestion without a matched nutrient calculation here [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse legume intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with grains for complete amino acid profile; grain-legume complementarity improves essential amino-acid coverage
-
 ### Preparation
 
-- Can be consumed fresh, frozen, or dried; fresh peas have higher nutrient content
-- Soak dried peas to reduce phytates and improve mineral bioavailability
+- Cook fresh or frozen green peas according to the pack instructions. Green peas and dried split peas are different preparations for composition comparisons.
 
-### Essential Amino Acid Profile
+### Synergies
 
-Peas provide a strong plant protein source but are not a complete protein.
+- Serve peas with rice or other grains. Peas can add lysine, which tends to be limited in grain proteins [[5]](#food-source-5).
 
-Notable amino acids:
+</section>
 
-- Lysine
+<FoodRecipes tag="Peas" withHeading />
 
-Limiting amino acids:
-
-- Methionine and cysteine (DIAAS ~65–70)
-
-Protein pairing strategy:
-
-Peas are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Peas" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[]}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Green peas add a legume and its cell-wall fibres alongside the different fibres in grains, roots and leafy vegetables."}]}
+>
+
+**Pea-fibre arabinan.** The cell-wall study identified pectic arabinan in developing pea seeds [[3]](#food-source-3). A separate experiment tested a pea-fibre preparation in mice carrying defined human-derived gut microbial communities. Which microbes could use the fibre depended on the community and its competitors. The [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/#pm4-f1) applies to that preparation and experiment. It does not establish a dose or a human effect for cooked green peas [[4]](#food-source-4).
+
+**Spermidine source.** The linked food analysis supports occurrence. Concentration depends on the sample and preparation [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
+<span id="food-source-1" />
+
+[1] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Food composition analysis.
+
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2019). [Peas, green, raw, FDC 170419](/docs/papers/BRAIN-Diet-References#usda_raw_green_peas_170419). Raw edible-portion nutrient panel.
+
+<span id="food-source-3" />
+
+[3] McCartney et al. (2000). [Pectic polysaccharides in cell walls of developing pea cotyledons](/docs/papers/BRAIN-Diet-References#mccartney_pea_pectic_arabinan_2000). Detected cell-wall pectic arabinan using antibody probes.
+
+<span id="food-source-4" />
+
+[4] Patnode et al. (2019). [Interspecies Competition Impacts Targeted Manipulation of Human Gut Bacteria by Fiber-Derived Glycans](/docs/papers/BRAIN-Diet-References#patnode_interspecies_2019). Examined preparation-specific microbial fibre use in a defined animal model.
+
+<span id="food-source-5" />
+
+[5] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews plant protein adequacy and amino-acid complementarity.

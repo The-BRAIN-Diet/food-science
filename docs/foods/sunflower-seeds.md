@@ -3,6 +3,7 @@ id: sunflower-seeds
 title: Sunflower Seeds
 sidebar_label: Sunflower Seeds
 description: Thiamine source and sunflower lecithin precursor
+food_page_layout: integrated
 tags:
   - Food
   - Sunflower Seeds
@@ -357,51 +358,114 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Sunflower seeds provide thiamine (B1), vitamin E, and are the source of sunflower lecithin, supporting mitochondrial function and choline intake. Thiamine (B1): Pork, sunflower seeds, salmon, peas, rice, lentils. Thiamine is essential for mitochondrial glucose metabolism in the brain leading to ATP production. Vegans should ensure adequate choline intake (e.g., soy or sunflower lecithin, soy foods, quinoa, broccoli).
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-## Key Nutritional Highlights
+<FoodOverview>
 
-- Concentrated dietary thiamine source among commonly consumed seeds.
-- High vitamin E content supports lipid-phase antioxidant intake.
-- Frequently used as a practical precursor ingredient for sunflower lecithin products.
-- Protein remains lysine-limited, so amino-acid balance improves with legumes/grains.
+A small handful of dried sunflower kernels (30 g) provides about 10.6 mg of vitamin E, around 81–96% of the EFSA adult adequate intake. Vitamin E helps protect the fats in cell membranes. Sunflower kernels also supply thiamine, which helps cells use the energy in carbohydrates [[1]](#food-source-1) [[4]](#food-source-4).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 30, preparation: 'dried sunflower seed kernels', portionSource: {kind: 'illustrative'}, observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+- **Fat profile.** Linoleic acid, an essential omega-6 fat, accounts for about 6.9 g in the illustrated portion [[4]](#food-source-4).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The dried kernels provide tryptophan, leucine and other indispensable amino acids [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a small handful (about 30 g) of dried, unsalted kernels as a snack or spread it over a salad or bowl [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Part of diverse seed intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
+- Serve with beans or lentils. Pulses supply lysine, which complements plant proteins that are relatively low in this amino acid [[5]](#food-source-5).
 
-### Preparation
+</section>
 
-- Can be consumed raw or roasted; gentle roasting preserves nutrients
-- Supports mitochondrial function via thiamine; thiamine does not exist in a large brain "reservoir"; the CNS maintains small, tightly regulated intracellular pools that depend on continuous, transporter-mediated supply
-- Source of sunflower lecithin for choline support; vegans should ensure adequate choline intake (e.g., soy or sunflower lecithin, soy foods, quinoa, broccoli)
+<FoodRecipes tag="Sunflower Seeds" withHeading />
 
-### Essential Amino Acid Profile
-
-Sunflower Seeds provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
-
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Sunflower Seeds" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM5::PM5-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  additionalRelationshipIds={["BRS4-FM2-PM5::PM5-DIT-MN"]}
+  publicContributions={{
+  "BRS1-FM1-PM1::PM1-DIT-1": "Sunflower seed protein provides indispensable amino acids. These are building blocks we must get from food to make and renew the body’s proteins.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect fats in cell membranes from oxidation.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium is part of an enzyme that removes peroxides, helping to protect cells from oxidative damage.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
+  "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Sunflower kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}]}
+>
+
+**Kernels and lecithin.** The 30 g serving uses the dried seed panel [[4]](#food-source-4). A separate USDA assay reports choline contributed by phosphatidylcholine. It does not give the mass of intact phosphatidylcholine or the amount in a sunflower lecithin product [[6]](#food-source-6). The choline review provides wider dietary context [[2]](#food-source-2).
+
+**Spermidine.** The linked food analysis supports occurrence. The current record does not establish a matched serving amount or a food-specific biological effect [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Dhir et al. (2019). [Thiamine physiology and neuro-metabolic relevance](/docs/papers/BRAIN-Diet-References#dhir_neurological_2019). Abstract Enriching brain DHA is believed to be beneficial for the prevention and treatment of several neurological diseases, including Alzheimer’s disease.
+<span id="food-source-1" />
 
-[2] Derbyshire & Maes (2023). [Choline as a practical nutrient target in dietary patterns](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023)
+[1] Dhir et al. (2019). [Neurological, Psychiatric, and Biochemical Aspects of Thiamine Deficiency in Children and Adults](/docs/papers/BRAIN-Diet-References#dhir_neurological_2019). Describes thiamine’s role in carbohydrate metabolism.
 
-[3] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
+<span id="food-source-2" />
+
+[2] Derbyshire and Maes (2023). [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023). Narrative review covering the biology of choline and neurodevelopment.
+
+<span id="food-source-3" />
+
+[3] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence on polyamine occurrence and preparation.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Seeds, sunflower seed kernels, dried, FDC 170562](/docs/papers/BRAIN-Diet-References#usda_dried_sunflower_seeds_170562). Nutrient and amino-acid values for dried edible kernels.
+
+<span id="food-source-5" />
+
+[5] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews plant protein adequacy and amino-acid complementarity.
+
+<span id="food-source-6" />
+
+[6] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). The sunflower observation reports choline moiety; it is not an intact phosphatidylcholine mass.

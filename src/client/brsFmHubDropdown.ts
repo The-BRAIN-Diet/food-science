@@ -336,7 +336,13 @@ export function onRouteDidUpdate(): void {
   if (typeof document === 'undefined') return;
   resetHashStateForPathname();
   initBrsFmHubDropdowns();
-  openHubTargetFromHash();
+  const pathname = window.location.pathname;
+  const hash = readLocationHash();
+  requestAnimationFrame(() => {
+    if (window.location.pathname === pathname && readLocationHash() === hash && hash !== dismissedHash) {
+      openHubTargetFromHash(document, {force: true});
+    }
+  });
 }
 
 if (typeof document !== 'undefined') {

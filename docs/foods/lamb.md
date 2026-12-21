@@ -251,7 +251,7 @@ Pair lamb with lentils, vegetables and whole grains for variety and fibre.
 
 <span id="food-source-4" />
 
-[4] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Measured lipid oxidation and colour after adding plant extracts to cooked ground beef.
+[4] Ahn et al. (2007). [Effects of plant extracts on microbial growth, colour change and lipid oxidation in cooked beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Measured lipid oxidation and colour in cooked ground beef. The experiment did not test lamb.
 
 <span id="food-source-5" />
 

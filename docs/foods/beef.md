@@ -716,7 +716,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <span id="food-source-2" />
 
-[2] Ahn et al. (2007). [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Direct cooked-ground-beef experiment; effects depended on the plant extract and formulation tested.
+[2] Ahn et al. (2007). [Effects of plant extracts on microbial growth, colour change and lipid oxidation in cooked beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). Direct cooked-ground-beef experiment; effects depended on the plant extract and formulation tested.
 
 <span id="food-source-3" />
 

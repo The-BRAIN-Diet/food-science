@@ -86,7 +86,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 Avocado oil is a monounsaturated-fat culinary oil whose main fatty acid is **oleic acid** [[1]](#food-source-1). Composition varies with cultivar and processing, so it should not be treated as one fixed oil.
 
-Within the BRAIN Diet, it can help absorb carotenoids from salads and salsa [[2]](#food-source-2). Prefer whole avocado when fibre and potassium also matter. Fat quality, oil grade and the rest of the meal still matter more than isolated oil intake.
+Avocado oil can help the body absorb carotenoids from salads and salsa [[2]](#food-source-2). Prefer whole avocado when fibre and potassium also matter. Fat quality, oil grade and the rest of the meal still matter more than isolated oil intake.
 
 </FoodOverview>
 

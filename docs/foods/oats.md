@@ -63,6 +63,33 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 nutrition_supplementary_sources:
+  - key: protein_cooked_usda_173905
+    nutrient_id: "1003"
+    label: Protein (oatmeal cooked in water)
+    value: 2.54
+    unit: g
+    basis: per 100 g edible portion
+    evidence_material: "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 173905
+      food_name: "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt"
+    source_url: https://fdc.nal.usda.gov/food-details/173905/nutrients
+    source_reference: "#food-source-5"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1815072. The same record reports all nine indispensable amino acids."
+    portions:
+      - id: "93456"
+        measure: 1 cup
+        grams: 234
+        basis: edible portion
+        preparation: "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt"
+        source_reference: https://fdc.nal.usda.gov/food-details/173905/nutrients
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
   - key: cystine_cooked_mg
     label: Cystine (cooked oatmeal)
     value: 97
@@ -279,13 +306,22 @@ food_page_layout: integrated
 ---
 import NutritionTable from "@site/src/components/NutritionTable";
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
 Oats supply beta-glucan, a soluble fibre that thickens when it mixes with water. At sufficient amounts in a meal, this can slow glucose absorption and moderate the rise in blood glucose afterwards. Gut bacteria can also ferment some of this fibre. The amount and form of beta-glucan matter, so different oat products need not have the same effect.
 
 </FoodOverview>
+
+export const benefitServing = {
+  grams: 234,
+  preparation: "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+  portionSource: {kind: 'source-derived', record: 'usda-fdc:173905', portionId: '93456'},
+  observations: {
+    'Indispensable amino-acid supply': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'protein_cooked_usda_173905'),
+  },
+}
 
 <FoodPageLeadSections>
 
@@ -305,7 +341,7 @@ Oats contribute plant protein. Lysine is the lowest ratio to the 2013 pattern; c
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Dry grain and cooked oatmeal have separate panels. The cooked reference uses 234 g for a cup; use the cooked panel for that weight and dry values only for dry ingredient weights.
+- **Portions & frequency.** Dry grain and cooked oatmeal have separate panels. One cup of plain oats cooked in water weighs {benefitServing.grams} g. Use the cooked composition for that serving and the dry composition for dry ingredient weights [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
@@ -328,17 +364,6 @@ Oats contribute plant protein. Lysine is the lowest ratio to the 2013 pattern; c
 <FoodRecipes tag="Oats" withHeading />
 
 <FoodBenefitSummarySlot />
-
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Oats add beta-glucan fibre alongside the different fibres in pulses, vegetables and fruit."
-  },
-  {
-    "pattern": "protein-diversity",
-    "explanation": "Oats contribute grain protein, with a different amino-acid balance from pulses. Lentils or other lysine-rich foods can complement oats across the day."
-  }
-]} />
 
 ## Substances
 
@@ -368,6 +393,25 @@ A varied diet can provide complementary amino-acid profiles without requiring oa
 
 </FoodNutrition>
 
+<BiologicalContributions
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Oats add beta-glucan fibre alongside the different fibres in pulses, vegetables and fruit."
+  },
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Oats contribute grain protein, with a different amino-acid balance from pulses. Lentils or other lysine-rich foods can complement oats across the day."
+  }
+]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS1-FM1-PM1::PM1-DIT-1']}
+  summaryBenefits={{
+    'BRS1-FM1-PM1::PM1-DIT-1': 'A cup of plain cooked oats provides about 5.9 g of total protein and contributes all nine indispensable amino acids.',
+  }}
+/>
+
 ## References
 
 <span id="food-source-1" />
@@ -387,3 +431,8 @@ A varied diet can provide complementary amino-acid profiles without requiring oa
 <span id="food-source-4" />
 
 [4] EFSA NDA Panel (2025). [Beta-glucans from oats or barley and reduction of postprandial glycaemic responses](/docs/papers/BRAIN-Diet-References#efsa_oat_barley_beta_glucan_2025). The opinion addresses post-meal glucose responses under specified conditions; dose relative to available carbohydrate and food form affect the result.
+
+
+<span id="food-source-5" />
+
+[5] USDA Agricultural Research Service (2018). [Oats cooked in water, unenriched and without salt](/docs/papers/BRAIN-Diet-References#usda_sr_food_173905). SR Legacy composition for the cooked protein and amino-acid observations. Household row 93456 supplies the 234 g edible cup.

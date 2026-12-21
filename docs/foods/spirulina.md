@@ -5,6 +5,7 @@ fcir_cases:
 title: Spirulina
 sidebar_label: Spirulina
 description: Algae with pseudovitamin B12 (inactive) but other beneficial compounds
+food_page_layout: integrated
 tags:
   - Food
   - Spirulina
@@ -69,38 +70,59 @@ substance_relationships:
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
 ---
-## Overview
 
-Spirulina is a microalgae providing protein, antioxidants, and phycocyanin, but contains pseudovitamin B12 analogues that are inactive in humans. Spirulina has DIAAS 75-83, is methionine and lysine-limited, and contains some bioactive peptides.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, by contrast, spirulina is dominated by pseudovitamin B12 analogues, which are inactive in humans and therefore unsuitable as a primary B12 source. Nonetheless, both algae provide antioxidant and amino acid support [1].
+<FoodOverview>
+
+Dried spirulina contains protein and phycocyanin, the pigment that gives it a blue-green colour. It is usually used in small quantities. In the spirulina tablets tested, most of the B12-like material was pseudovitamin B12. Spirulina is therefore unsuitable as a reliable source of vitamin B12 [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Vitamin B12.** Use a reliable dietary or supplemental source of B12 independently of any spirulina use [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with grains/legumes for amino acid balance
-
 ### Preparation
 
-- Not suitable as primary B12 source (contains inactive analogues)
-- Provides other beneficial compounds
-- Available as powder, tablets, or capsules
+- Stir a little dried powder into yoghurt or a smoothie. The composition panel describes dried spirulina powder rather than a capsule or a formulated blend.
 
-### Essential Amino Acid Profile
+</section>
 
-Spirulina contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Spirulina" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Spirulina" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Vitamin B12 forms.** The cited work distinguishes active cobalamin from related compounds measured in algae. Results from other algae cannot be transferred to dried spirulina [[1]](#food-source-1). The primary spirulina analysis used tablets, so its compound proportions do not describe every powder or product [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Chlorella contains bioavailable, true vitamin B12 (cobalamin), confirmed in animal feeding trials, and may help close vegan nutrient gaps. By contrast, spirulina is dominated by pseudovitamin B12 analogues, which are inactive in humans and therefore unsuitable as a primary B12 source. Nonetheless, both algae provide antioxidant and amino acid support. Watanabe & Takenaka 2002. [Characterization and Bioavailability of Vitamin B12-Compounds from Edible Algae.](/docs/papers/BRAIN-Diet-References#watanabe_characterization_2002)
+<span id="food-source-1" />
+
+[1] Watanabe & Takenaka (2002). [Characterization and bioavailability of vitamin B12 compounds from edible algae](/docs/papers/BRAIN-Diet-References#watanabe_characterization_2002). Distinguishes cobalamin from related compounds in the materials studied.
+
+<span id="food-source-2" />
+
+[2] Watanabe et al. (1999). [Pseudovitamin B12 is the predominant cobamide of an algal health food, spirulina tablets](/docs/papers/BRAIN-Diet-References#watanabe_spirulina_tablets_1999). Primary analysis of the tested tablet products.

@@ -3,6 +3,7 @@ id: pumpkin-seeds
 title: Pumpkin Seeds
 sidebar_label: Pumpkin Seeds
 description: 'High zinc, tryptophan, and magnesium for neurotransmitter support'
+food_page_layout: integrated
 tags:
   - Food
   - Pumpkin Seeds
@@ -269,56 +270,91 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Pumpkin seeds are nutrient-dense seeds providing zinc, tryptophan, magnesium, and other minerals critical for neurotransmitter synthesis and antioxidant function. Pumpkin seeds have high zinc content for neurotransmitter modulation and are listed as sources for tryptophan, zinc, and glutamate synthesis. Plant zinc is less bioavailable due to phytates; soaking/sprouting helps improve bioavailability.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-## Key Nutritional Highlights
+<FoodOverview>
 
-- Dense source of zinc and iron relative to many commonly consumed nuts and seeds.
-- Higher protein density than many seed toppings used in similar serving sizes.
-- Notable tryptophan contribution among plant foods used in snacks and breakfast add-ins.
-- Phytate content can reduce apparent mineral bioavailability; soaking/sprouting can improve practical uptake.
+Pumpkin seed kernels provide around 9 g of plant protein and 178 mg of magnesium per small handful (30 g). They also supply iron and zinc. Magnesium helps cells use energy and regulate nerve signals, while the seed proteins provide amino acids including tryptophan and leucine [[2]](#food-source-2).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 30, preparation: 'dried pumpkin and squash seed kernels', portionSource: {kind: 'illustrative'}, observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+- **Fat profile.** Linoleic acid, an essential omega-6 fat, accounts for about 6.2 g in the illustrated portion [[2]](#food-source-2).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The dried kernels provide tryptophan, leucine and other indispensable amino acids [[2]](#food-source-2).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a small handful (about 30 g) of dried, unsalted kernels as a snack or spread it over a salad or bowl [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Soak to reduce phytates and improve mineral bioavailability; soaking and sprouting reduces phytates in legumes/grains, improving non-heme iron and zinc bioavailability
-- Pair with grains for complete amino acid profile; grain-legume complementarity improves essential amino-acid coverage
-- Pair with complex carbs for tryptophan-to-serotonin conversion; tryptophan + complex carbohydrates aid serotonin conversion to melatonin; examples include pumpkin seeds + oats
+- Serve with beans or lentils. Pulses supply lysine, which complements plant proteins that are relatively low in this amino acid [[1]](#food-source-1).
 
-### Preparation
+</section>
 
-- Plant zinc less bioavailable due to phytates; soaking/sprouting helps improve bioavailability
+<FoodRecipes tag="Pumpkin Seeds" withHeading />
 
-### Essential Amino Acid Profile
-
-Pumpkin seeds provide a good plant source of protein but are not a complete protein.
-
-Notable amino acids:
-
-- Tryptophan
-- Leucine
-
-Limiting amino acids:
-
-- Lysine
-
-Protein pairing strategy:
-
-Pumpkin seeds are notable for tryptophan and leucine but relatively low in lysine. Combining with grains or legumes helps create a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Pumpkin Seeds" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-2", "BRS4-FM1-PM1::PM1-DIT-1"]}
+  publicContributions={{
+    "BRS1-FM1-PM1::PM1-DIT-1": "The protein in pumpkin seeds provides indispensable amino acids, the building blocks we must get from food to make and renew the body’s proteins.",
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+    "BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage.",
+    "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work."
+  }}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Pumpkin seed kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}]}
+>
+
+**Composition and serving basis.** The calculations use USDA dried pumpkin and squash seed kernels. They do not describe kernels that have been soaked, sprouted, roasted or salted [[2]](#food-source-2).
+
+**Amino-acid provision.** Tryptophan and tyrosine are present in the dried kernels [[2]](#food-source-2). Their occurrence supports dietary provision. It does not show that eating the kernels changes brain serotonin or dopamine. The protein review supports complementarity across foods in the diet [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Mariotti & Gardner (2019). [Plant-protein adequacy, limiting amino acids, and practical complementarity](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019)
+<span id="food-source-1" />
+
+[1] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews protein adequacy and amino-acid complementarity across plant foods.
+
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2019). [Seeds, pumpkin and squash seed kernels, dried, FDC 170556](/docs/papers/BRAIN-Diet-References#usda_dried_pumpkin_seeds_170556). Nutrient and amino-acid values for dried edible kernels.

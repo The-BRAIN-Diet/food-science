@@ -2,7 +2,8 @@
 id: sardines
 title: Sardines
 sidebar_label: Sardines
-description: Small oily fish rich in EPA/DHA, CoQ10, and calcium
+description: Small oily fish providing EPA, DHA and vitamin B12; bone-in products provide calcium.
+food_page_layout: integrated
 tags:
   - Food
   - Sardines
@@ -324,59 +325,100 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Sardines are small oily fish eaten whole, providing long-chain omega-3 fatty acids **EPA** and **DHA**, **vitamin B12**, **selenium**, **calcium** from the softened bones, and highly digestible protein. Because canned sardines typically include the skeleton, they contribute meaningfully to both marine omega-3 intake and calcium alongside B12 and other micronutrients [1]. These intrinsic nutrients support neuronal membrane structure, mitochondrial bioenergetics, and red blood cell formation.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, sardines are treated as a **compact, shelf-stable oily fish** that can be used when fresh fish is less practical. Regular intake of oily fish rich in EPA and DHA is associated with reduced cardiovascular risk and may support aspects of cognitive and mood outcomes [1,2]. Compared with larger predatory fish, sardines sit low in the marine food chain and generally accumulate less mercury, which supports their use as a frequent marine omega-3 source in many dietary patterns
+<FoodOverview>
 
-## Key Nutritional Highlights
+Sardines bring together marine omega-3 fats and vitamin B12. Canned sardines with their soft bones also provide calcium, which helps maintain bones and supports muscle function. The composition here applies to Atlantic sardines canned in oil, drained and eaten with their bones [[5]](#food-source-5).
 
-- Highest total omega-3 among BRAIN Diet fish and seafood pages (per 100 g).
-- Provides complete, highly digestible protein.
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species.
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+</FoodOverview>
+
+export const benefitServing = {grams: 85, preparation: 'Atlantic sardines, canned in oil, drained solids with bone', portionSource: {kind: 'illustrative'}, observations: {
+  "DHA": {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g'},
+  "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+  "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 85 g drained portion of bone-in sardines provides about 402 mg EPA, 433 mg DHA, 325 mg calcium and 7.6 µg vitamin B12 [[5]](#food-source-5). Check the label when choosing boneless or differently packed products.
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Choose sardines from reputable brands and fisheries that publish sustainability and contaminant information; smaller pelagic species such as sardines typically show lower mercury levels than larger predatory fish.
-- Canned sardines packed in **extra-virgin olive oil** or water are preferable to those in refined oils or heavily sweetened sauces, to maintain a healthier overall fat profile.
-
 ### Preparation
 
-- Sardines can be eaten directly from the can or lightly warmed; avoid prolonged high-temperature frying or charring that can oxidize lipids.
-- When tolerated, consuming the **bones together with the fillet** maximizes calcium intake from the food; combining sardines with vegetables and whole grains helps integrate this dense source of omega-3s into balanced meals.
+- Serve drained sardines with vegetables, beans or wholegrain toast. Keep the soft bones if you want the calcium from the bone-in product.
 
-## Recipes
+### Synergies
 
-<FoodRecipes tag="Sardines" />
+<FoodAminoAcidProfile details={frontMatter}>
 
-### Essential Amino Acid Profile
+The USDA profile describes the drained, bone-in sardines used here [[5]](#food-source-5). Serve them with beans or whole grains to vary the protein sources in the meal.
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+</FoodAminoAcidProfile>
 
-<NutritionTable details={frontMatter} />
+</section>
+
+<FoodRecipes tag="Sardines" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM3-PM7::PM7-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1", "BRS2-FM1-PM1::PM1-DIT-4", "BRS3-FM3-PM8::PM8-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  publicContributions={{
+  "BRS1-FM3-PM7::PM7-DIT-1": "DHA forms part of nerve-cell membranes, where proteins help cells send and receive signals.",
+  "BRS1-FM1-PM1::PM1-DIT-1": "Sardines supply all nine amino acids the body must get from food. Cells use them to make and renew proteins.",
+  "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate to recycle homocysteine into methionine. This supports methylation, which cells use to regulate many of their processes.",
+  "BRS3-FM3-PM8::PM8-DIT-1": "The body can use EPA to make signals involved in winding down inflammation.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
+}}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Bone-in canned sardines add EPA and DHA alongside calcium, complementing marine foods whose bones are not eaten."}, {"pattern": "protein-diversity", "explanation": "Sardines supply fish protein that can be used alongside beans or grains in a meal."}]}
+>
+
+**Product form and research scope.** The USDA figures apply to the edible drained solids with bones [[5]](#food-source-5). The CoQ10 literature provides separate product data [[4]](#food-source-4). The cited DHA trial used a supplement, while the reviews discuss omega-3 biology and protein quality [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The trial does not establish the same cognitive effect from sardines.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Because canned sardines typically include the skeleton, they contribute meaningfully to both marine omega-3 intake and calcium alongside B12 and other micronutrients. McNamara & Carlson 2006. [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+<span id="food-source-1" />
 
-[2] DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
+[1] Reviews long-chain omega-3 fats and brain function. McNamara & Carlson 2006. [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
 
-[3] Compared with larger predatory fish, sardines sit low in the marine food chain and generally accumulate less mercury, which supports their use as a frequent marine omega-3 source in many dietary patterns. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-2" />
+
+[2] Tests supplemental DHA in healthy adults. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
+
+<span id="food-source-3" />
+
+[3] Explains assessment of dietary protein quality. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 
 <span id="food-source-4" />
 
-[4] [Pravst, Zmitek and Zmitek (2010), Coenzyme Q10 Contents in Foods and Fortification Strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb)
+[4] Pravst et al. (2010). [Coenzyme Q10 contents in foods and fortification strategies](/docs/papers/BRAIN-Diet-References#food_composition_909fffb6dabb). Reviews CoQ10 amounts in tested food samples.
 
 <span id="food-source-5" />
 
-[5] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/175139/nutrients)
+[5] USDA FoodData Central (2019). [Fish, sardine, Atlantic, canned in oil, drained solids with bone, FDC 175139](/docs/papers/BRAIN-Diet-References#usda_seafood_175139). Source of the preparation-specific composition panel.

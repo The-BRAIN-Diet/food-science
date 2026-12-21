@@ -2,7 +2,8 @@
 id: watercress
 title: Watercress
 sidebar_label: Watercress
-description: 'Peppery brassica salad leaf providing vitamin C, vitamin K and carotenoids'
+description: Brassica salad leaf providing vitamin C, vitamin K and carotenoids.
+food_page_layout: integrated
 tags:
   - Food
   - Watercress
@@ -168,36 +169,80 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
 substance_review_candidates: []
 ---
-## Overview
 
-Watercress is a peppery brassica salad leaf providing **vitamin C**, **vitamin K**, and **beta-carotene**. The composition table reports lutein and zeaxanthin together; a separate zeaxanthin amount is not established. It also forms **isothiocyanates** from glucosinolates when the leaf is chewed or otherwise disrupted [1].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it adds crucifer diversity to mixed salads rather than acting as a concentrated isothiocyanate supplement. Eating it raw preserves plant myrosinase; boiling reduces conversion [1]. Dietary fat in the same meal supports carotenoid absorption [2].
+<FoodOverview>
+
+Watercress provides vitamin C, vitamin K and beta-carotene [[3]](#food-source-3). It also contains glucosinolates, which can form isothiocyanates when chewing breaks open the leaf and brings them into contact with a plant enzyme [[1]](#food-source-1).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 30, preparation: 'raw watercress', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 30 g salad portion provides about 13 mg vitamin C and 75 µg vitamin K [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with a fat-containing dressing so carotenoids from the leaf are absorbed more effectively [2].
-- Include among other brassicas when the aim is glucosinolate diversity rather than a single crucifer.
-
 ### Preparation
 
-- Use raw in salads, removing only coarse stems. Uncooked watercress yields substantially more isothiocyanate uptake than watercress boiled long enough to deactivate myrosinase [1].
-- Do not treat watercress as interchangeable with lettuce; it is a brassica, not a chicory or cos leaf.
+- Use washed watercress in salads.
 
-## Recipes
+### Synergies
 
-<FoodRecipes tag="Watercress" />
+- An oil-based dressing adds fat to the meal. The cited absorption trial studied mixed salads with avocado or avocado oil [[2]](#food-source-2).
 
-<NutritionTable details={frontMatter} />
+</section>
+
+<FoodRecipes tag="Watercress" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  publicContributions={{
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Watercress adds a leafy crucifer to a mix of salad vegetables, pulses and grains."}]}
+>
+
+**Watercress preparation and isothiocyanates.** A small human study measured isothiocyanate metabolites in urine after participants ate raw or cooked watercress. Raw leaves retained plant myrosinase; boiling inactivated it. The two comparisons used different intake denominators, so their urinary recovery percentages should not be read as a direct ratio of absorption [[1]](#food-source-1). The nutrient table reports a combined lutein and zeaxanthin value for raw watercress [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Getahun & Chung (1999). [Conversion of glucosinolates to isothiocyanates in humans after ingestion of cooked watercress](/docs/papers/BRAIN-Diet-References#getahun_watercress_1999). After cooked watercress with deactivated myrosinase, urinary isothiocyanate conjugates accounted for 1.2–7.3% of ingested glucosinolates; after uncooked watercress, excretion ranged from 17.2–77.7% of ingested isothiocyanates.
+<span id="food-source-1" />
+
+[1] Getahun & Chung (1999). [Conversion of glucosinolates to isothiocyanates in humans after ingestion of cooked watercress](/docs/papers/BRAIN-Diet-References#getahun_watercress_1999). Measures urinary isothiocyanate metabolites after two different watercress preparations.
+
+<span id="food-source-2" />
 
 [2] Unlu et al. (2005). [Carotenoid Absorption from Salad and Salsa by Humans Is Enhanced by the Addition of Avocado or Avocado Oil](/docs/papers/BRAIN-Diet-References#unlu_carotenoid_2005). Adding avocado fruit or avocado oil to salad increased human absorption of α-carotene, β-carotene and lutein versus the same salad without added lipid.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Watercress, raw, FDC 170068](/docs/papers/BRAIN-Diet-References#usda_leaf_170068). Source of the raw edible-portion nutrient panel.

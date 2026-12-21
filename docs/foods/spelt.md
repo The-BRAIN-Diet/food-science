@@ -2,7 +2,8 @@
 id: spelt
 title: Spelt
 sidebar_label: Spelt
-description: Ancient wheat with high asparagine for optimized Maillard products
+description: Wheat grain providing fibre and plant protein.
+food_page_layout: integrated
 tags:
   - Food
   - Spelt
@@ -91,48 +92,61 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Spelt is an ancient wheat variety providing high asparagine and fiber, making it ideal for sourdough bread with optimized Maillard reaction products (MRPs).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, whole Spelt Flour has high asparagine + fibre; substrate for Maillard; better MRPs than white flour - ↑ Melanoidin precursors; ↑ antioxidant MRPs.
+<FoodOverview>
+
+Whole spelt is a type of wheat that supplies fibre and plant protein. Its protein has relatively little lysine, an indispensable amino acid that pulses can contribute to the same diet. The composition table describes uncooked grain [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Coeliac disease.** Spelt is wheat and contains gluten [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of functional bread strategy
-
 ### Preparation
 
-- Best used in sourdough fermentation
-- Higher nutrient content than refined wheat
-- Supports optimized MRP formation
+- Cook whole spelt kernels for salads or grain bowls, or use spelt flour in baking.
 
-### Essential Amino Acid Profile
+</section>
 
-Spelt provides a useful plant protein source but are not a complete protein.
+<FoodRecipes tag="Spelt" withHeading />
 
-Notable amino acids:
-
-- Methionine (relatively higher than in legumes)
-
-Limiting amino acids:
-
-- Lysine (typical of grains)
-
-Protein pairing strategy:
-
-Grains such as spelt are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Spelt" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+Pair spelt with lentils or chickpeas for a complementary mix of amino acids.
+
+</FoodAminoAcidProfile>
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Spelt adds a wheat grain option alongside other cereals and pulses."}, {"pattern": "protein-diversity", "explanation": "Whole spelt contributes cereal protein. Pulses supply lysine, which complements the amino-acid profile of grain proteins."}]}></BiologicalContributions>
 
 ## References
+
+<span id="food-source-1" />
+
+[1] USDA FoodData Central (2019). [Spelt, uncooked, SR Legacy, FDC 169745](/docs/papers/BRAIN-Diet-References#usda_spelt_169745). Source of the whole-grain composition values.
+
+<span id="food-source-2" />
+
+[2] NHS (2023). [Coeliac disease treatment](/docs/papers/BRAIN-Diet-References#nhs_coeliac_diet). Identifies spelt as a form of wheat to avoid on a gluten-free diet for coeliac disease.

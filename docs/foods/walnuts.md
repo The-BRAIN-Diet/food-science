@@ -4,7 +4,8 @@ fcir_cases:
   - FCIR-004
 title: Walnuts
 sidebar_label: Walnuts
-description: 'ALA omega-3, polyphenols, and ellagitannins for urolithin A production'
+description: Tree nut providing alpha-linolenic acid, magnesium, copper and ellagitannins.
+food_page_layout: integrated
 tags:
   - Food
   - Walnuts
@@ -240,51 +241,108 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
 
-Walnuts provide plant-based omega-3 (ALA), polyphenols, and ellagitannins that can be converted to urolithin A by gut bacteria, supporting mitochondrial health and cognitive function. The Green Mediterranean Diet study showed greater visceral adipose tissue loss that tracked with higher total plasma polyphenols and with the microbiome-derived markers urolithin A (via ellagitannins: walnuts/pomegranate).
+import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, walnuts are part of the Mediterranean diet pattern and support BDNF expression through exercise and polyphenol synergy [1].
+<FoodOverview>
 
-## Key Nutritional Highlights
+English walnuts provide about 2.7 g of alpha-linolenic acid (ALA) per small handful (30 g). ALA is an essential omega-3 fat from plants. Walnuts also contain ellagitannins, a family of polyphenols that gut microbes can help convert into urolithins [[2]](#food-source-2) [[3]](#food-source-3).
 
-- Walnuts are part of the Mediterranean diet pattern and support BDNF expression through exercise and polyphenol synergy.
+</FoodOverview>
+
+export const benefitServing = {grams: 30, preparation: 'English walnut kernels (USDA 170187)', portionSource: {kind: 'illustrative'}, observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a small handful (about 30 g) in porridge, yoghurt or a salad. The portion provides about 47 mg magnesium and 0.48 mg copper in the English walnut reference panel [[2]](#food-source-2).
+- **Walnut allergy.** If you have a walnut allergy, check labels and ask about walnuts in prepared foods such as cakes, sauces and mixed nuts [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with other omega-3 sources for optimal DHA status (conversion from ALA is limited)
-- Higher polyphenol intake and microbial diversity increase urolithin A production from ellagitannins
+- Serve with lentils or beans in a salad for complementary plant proteins. Pulses supply lysine, which tends to be limited in nuts [[5]](#food-source-5).
 
-### Sourcing
+</section>
 
-- Prefer fresh, well-sealed walnuts (or vacuum-packed) to reduce oxidation; rancidity risk increases with heat, light, and long storage.
+<FoodRecipes tag="Walnuts" withHeading />
 
-### Preparation
-
-- Best consumed raw to preserve omega-3s and prevent oxidation
-- Soaking may improve digestibility and reduce antinutrients
-
-### Essential Amino Acid Profile
-
-Walnuts provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
-
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Walnuts" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS4-FM2-PM5::PM5-DIT-MN"]}
+  publicContributions={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
+  "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
+}}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Walnuts add a tree nut alongside other plant foods such as pulses, whole grains and vegetables."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Walnut kernels add ellagitannins alongside other families of polyphenols from fruit and vegetables."
+  }
+]}
+>
+
+**Walnut composition and ALA.** The calculations use USDA’s English walnut entry. It does not specify roasting or another preparation. The ALA value follows the walnut-specific interpretation in the composition record [[2]](#food-source-2). ALA is distinct from the long-chain omega-3 fats EPA and DHA.
+
+**Ellagitannins and dietary patterns.** The kernel analysis establishes occurrence without a serving amount [[3]](#food-source-3). Ellagitannins can release ellagic acid, which some gut microbes can turn into urolithins. This [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f1) refers to a different food matrix and does not establish a urolithin exposure from a walnut portion. In DIRECT-PLUS, both Mediterranean-diet groups received 28 g/day of walnuts. The green Mediterranean group had greater visceral fat loss, but the study compared whole diets and cannot attribute that difference to walnuts [[1]](#food-source-1).
+
+**Choline source.** The supplementary phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
+
+</BiologicalContributions>
 
 ## References
 
-[1] The Green Mediterranean Diet study showed greater visceral adipose tissue loss that tracked with higher total plasma polyphenols and with the microbiome-derived markers urolithin A (via ellagitannins: walnuts/pomegranate). Zelicha & Kloting 2022. [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022)
+<span id="food-source-1" />
 
+[1] Zelicha et al. (2022). [The effect of high-polyphenol Mediterranean diet on visceral adiposity: the DIRECT PLUS randomized controlled trial](/docs/papers/BRAIN-Diet-References#zelicha_effect_2022). A whole-diet trial with walnuts in both Mediterranean diet arms.
+
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2019). [Nuts, walnuts, English, FDC 170187](/docs/papers/BRAIN-Diet-References#usda_english_walnuts_170187). Edible English walnut kernel reference panel.
+
+<span id="food-source-3" />
+
+[3] Regueiro et al. (2014). [Comprehensive identification of walnut polyphenols by liquid chromatography coupled to linear ion trap–Orbitrap mass spectrometry](/docs/papers/BRAIN-Diet-References#regueiro_walnut_polyphenols_2014). Identifies ellagitannins in kernel extracts.
+
+<span id="food-source-4" />
+
+[4] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Includes identification of walnuts in foods.
+
+<span id="food-source-5" />
+
+[5] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews the complementary roles of plant protein sources.
+
+<span id="food-source-6" />
+
+[6] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety.

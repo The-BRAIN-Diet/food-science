@@ -5,6 +5,8 @@ for(const brs of ['BRS1','BRS2','BRS3','BRS4','BRS5','BRS6','BRS-X']) {
  const r=spawnSync(process.execPath,['scripts/generate-input-substance-food.mjs','--brs',brs],{stdio:'inherit',env});
  if(r.status!==0)process.exit(r.status||1);
 }
+const verifiedFoodExplorer = spawnSync(process.execPath, ['scripts/build-verified-food-explorer.mjs'], {stdio:'inherit'});
+if (verifiedFoodExplorer.status !== 0) process.exit(verifiedFoodExplorer.status || 1);
 const s=spawnSync(process.execPath,['scripts/generate-food-strategy-rollup.mjs'],{stdio:'inherit',env});
 if(s.status!==0)process.exit(s.status||1);
 

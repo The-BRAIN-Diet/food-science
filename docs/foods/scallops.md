@@ -2,7 +2,8 @@
 id: scallops
 title: Scallops
 sidebar_label: Scallops
-description: Lean shellfish rich in creatine, taurine, and vitamin B12
+description: Lean bivalve shellfish providing protein, vitamin B12 and selenium.
+food_page_layout: integrated
 tags:
   - Food
   - Scallops
@@ -167,61 +168,97 @@ substance_relationships:
 substance_review_candidates:
   - Creatine
 ---
-import NutritionTable from "@site/src/components/NutritionTable";
 
-## Overview
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Scallops are lean bivalve shellfish providing highly digestible **protein**, **vitamin B12**, **selenium**, **zinc**, and **magnesium**, together with animal-food sources of **creatine** and **taurine** that are emphasised in the BRAIN Diet protein rotation [1,2]. At roughly 66 kcal and 13.5 g protein per 100 g, they add mitochondrial-relevant amino compounds and micronutrient cofactors without the higher fat load of many red-meat or oily-fish portions [1].
+<FoodOverview>
 
-Within the BRAIN Diet framework, scallops function as a **lean marine protein** alongside cod, tuna, and oily fish — useful when meals already contain adequate fat from olive oil, nuts, eggs, or dairy but still need complete protein [1,3]. They complement plant-forward plates built around vegetables and whole grains, supplying protein without a large fat contribution.
+Scallops provide protein with little fat, alongside vitamin B12 and selenium [[4]](#food-source-4). The raw mixed-species record contains about 12 g protein per 100 g. Taurine has also been reported in raw scallops, although that separate source does not establish an amount for this composition record [[3]](#food-source-3).
 
-## Key Nutritional Highlights
+</FoodOverview>
 
-- Lean shellfish (~66 kcal per 100 g) with **13.5 g protein** and low fat — see nutrition table [1].
-- Shellfish such as scallops are commonly grouped with clams and mussels among dietary **taurine** sources in the framework [2].
-- Provides **vitamin B12** and **selenium**, supporting one-carbon and antioxidant enzyme contexts relevant to neural tissues [1,2].
-- Complete, highly digestible animal protein with strong indispensable amino-acid coverage [1].
+export const benefitServing = {grams: 100, preparation: 'mixed-species scallops, weighed raw before cooking', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 100 g of edible scallop, weighed raw before cooking, contains about 12 g protein, 1.4 µg vitamin B12 and 13 µg selenium [[4]](#food-source-4).
+- **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Sourcing
-
-- Choose scallops from reputable suppliers with transparent harvest or aquaculture practices and routine monitoring for biotoxins and contaminants.
-- Wild sea scallops from well-managed fisheries can be a relatively low-impact seafood choice when sourced responsibly; check regional sustainability guidance where available.
-- Like many lower-fat shellfish options, scallops are generally consumed as part of a **varied seafood pattern** rather than as a daily protein anchor.
-
 ### Preparation
 
-- Cook gently — light searing, steaming, or brief baking — to preserve texture and avoid toughening the protein.
-- Pair with vegetable-rich sides and whole grains so lean shellfish protein, B12, and trace minerals sit within a balanced meal matrix.
-- Avoid heavy charring or repeated high-heat frying that adds unnecessary oxidised fat load to an otherwise lean food.
+- Serve cooked scallops with vegetables and whole grains.
 
-### Essential Amino Acid Profile
+### Synergies
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability [1].
+<FoodAminoAcidProfile details={frontMatter}>
 
-## Recipes
+Scallops add shellfish protein to meals based on grains or pulses. The raw record establishes total protein; the amino-acid table requires a separate complete profile for that material.
 
-<FoodRecipes tag="Scallops" />
+</FoodAminoAcidProfile>
 
-<NutritionTable details={frontMatter} />
+</section>
+
+<FoodRecipes tag="Scallops" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4", "BRS3-FM2-PM4::PM4-DIT-1"]}
+  publicContributions={{
+  "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 works with folate to recycle homocysteine into methionine. This supports methylation, which cells use to regulate many of their processes.",
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
+}}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Adds a lean shellfish protein option alongside oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Scallops add a lean shellfish protein alongside the plant proteins in a meal."}]}
+>
+
+**Taurine and composition.** The taurine review compiles observations on different foods and discusses a possible cardiovascular role [[2]](#food-source-2) [[3]](#food-source-3). It does not show a cardiovascular effect from eating scallops. The USDA panel is a separate raw mixed-species record [[4]](#food-source-4). The FAO report explains protein quality assessment [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Lean shellfish protein with vitamin B12, selenium, and trace minerals at low energy density. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
 
-[2] Shellfish including scallops are emphasised among dietary taurine sources within the BRAIN Diet protein landscape. Wójcik & Koenig 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
+[1] Explains assessment of dietary protein quality. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-2" />
+
+[2] Reviews the literature on taurine and cardiovascular outcomes. Wójcik & Koenig 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
 
 
 
 <span id="food-source-3" />
 
-[3] [The potential protective effects of taurine on coronary heart disease (2009)](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16)
+[3] Taurine review (2009). [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#food_composition_d8e1ccc9fc16). Lists raw scallops in the food-source summary.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174220/nutrients)
+[4] USDA FoodData Central (2019). [Mollusks, scallop, mixed species, raw, FDC 174220](/docs/papers/BRAIN-Diet-References#usda_seafood_174220). Source of the preparation-specific composition panel.
+
+<span id="food-source-5" />
+
+[5] US FDA (2024). [Selecting and serving fresh and frozen seafood safely](/docs/papers/BRAIN-Diet-References#fda_cook_shellfish_safely). Describes safe handling and cooking of shrimp and scallops.

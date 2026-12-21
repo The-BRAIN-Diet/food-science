@@ -2,9 +2,7 @@
 id: oysters
 title: Oysters
 sidebar_label: Oysters
-description: >-
-  Highest zinc content among common foods; unique source of phospholipid-bound
-  omega-3s; accepted by some vegans (ostroveganism)
+description: Shellfish providing zinc, vitamin B12 and the long-chain omega-3 fats EPA and DHA.
 tags:
   - Food
   - Oysters
@@ -65,56 +63,59 @@ nutrition_source:
   database: USDA FoodData Central
   food_name: Mollusks, oyster, eastern, wild, raw
   fdc_id: 171978
+  portions:
+    - id: "89667"
+      measure: 6 medium
+      grams: 84
+      basis: edible portion
+      preparation: "Mollusks, oyster, eastern, wild, raw"
+      source_reference: https://fdc.nal.usda.gov/food-details/171978/nutrients
   retrieval_method: SR Legacy bulk (April 2018)
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 nutrition_supplementary_sources:
-  - key: epa_mg
-    label: EPA
+  - key: epa_cooked_usda_174250
+    label: "EPA (cooked Pacific oysters)"
+    substance_id: epa-eicosapentaenoic-acid
     value: 876
     unit: mg
-    notes: >-
-      Species and cooking method shift long-chain omega-3 totals; values are
-      indicative.
-    source_note: >-
-      EPA varies widely by species and preparation. USDA FoodData Central for
-      "Mollusks, oyster, Pacific, cooked, moist heat" (FDC 174250; via
-      MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2)
-      implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters
-      (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per
-      100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an
-      indicative range.
-    public_note: >-
-      FDC 1742 supports this source-specific measurement. See technical
-      provenance for food form and measurement details.
-    source_group: >-
-      FDC 1742 supports this source-specific measurement. See technical
-      provenance for food form and measurement details.
-    source_url: https://tools.myfooddata.com/nutrition-facts/174250/wt2
-    source_reference: '#food-source-3'
-  - key: dha_mg
-    label: DHA
+    basis: per 100 g edible portion
+    evidence_material: "Mollusks, oyster, Pacific, cooked, moist heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 174250
+      food_name: "Mollusks, oyster, Pacific, cooked, moist heat"
+    source_url: https://fdc.nal.usda.gov/food-details/174250/nutrients
+    source_reference: "#food-source-3"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1843337."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record."
+  - key: dha_cooked_usda_174250
+    label: "DHA (cooked Pacific oysters)"
+    substance_id: dha-docosahexaenoic-acid
     value: 500
     unit: mg
-    notes: >-
-      Often comparable to EPA in Pacific species; check species-specific
-      compositional tables.
-    source_note: >-
-      DHA varies widely by species and preparation. USDA FoodData Central for
-      "Mollusks, oyster, Pacific, cooked, moist heat" (FDC 174250; via
-      MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2)
-      implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters
-      (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per
-      100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an
-      indicative range.
-    public_note: >-
-      FDC 1742 supports this source-specific measurement. See technical
-      provenance for food form and measurement details.
-    source_group: >-
-      FDC 1742 supports this source-specific measurement. See technical
-      provenance for food form and measurement details.
-    source_url: https://tools.myfooddata.com/nutrition-facts/174250/wt2
-    source_reference: '#food-source-3'
+    basis: per 100 g edible portion
+    evidence_material: "Mollusks, oyster, Pacific, cooked, moist heat"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 174250
+      food_name: "Mollusks, oyster, Pacific, cooked, moist heat"
+    source_url: https://fdc.nal.usda.gov/food-details/174250/nutrients
+    source_reference: "#food-source-3"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1843335."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record."
   - key: phosphatidylcholine_qual
     label: Phosphatidylcholine
     status: Present — quantity not established
@@ -248,16 +249,29 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4926063/
     source_reference: '#food-source-4'
 substance_review_candidates: []
+safety_priority: true
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
 Zinc is a distinctive feature of oysters. It supports immune defences and helps proteins and enzymes involved in normal cell signalling work. Oysters also provide vitamin B12, which helps maintain the insulation around nerve fibres. Zinc and B12 vary by species and preparation, so the figures for one type cannot be assumed for another.
 
 </FoodOverview>
+
+export const benefitServing = {
+  grams: 84,
+  preparation: 'Mollusks, oyster, eastern, wild, raw',
+  portionSource: {kind: 'source-derived', record: 'usda-fdc:171978', portionId: '89667'},
+  observations: {
+    Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+    'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+    Zinc: {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+    Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+  },
+}
 
 <FoodPageLeadSections>
 
@@ -275,7 +289,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** The USDA raw Eastern oyster record gives six medium oysters as 84 g edible flesh. That weight applies to the raw Eastern product, separate from cooked Pacific oysters [[3]](#food-source-3) [[5]](#food-source-5).
+- **Portions & frequency.** Six medium raw wild Eastern oysters weigh about {benefitServing.grams} g without their shells and provide about 33 mg of zinc. This example exceeds the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to eat a portion of this size [[5]](#food-source-5) [[7]](#food-source-7).
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
 
@@ -302,13 +316,6 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "marine-foods",
-    "explanation": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -318,6 +325,35 @@ This food provides a complete essential amino acid profile typical of animal pro
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "complementaryWhenCovered": true,
+    "explanation": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."
+  }
+]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={[
+    'BRS1-FM1-PM3::PM3-DIT-1',
+    'BRS2-FM1-PM1::PM1-DIT-4',
+    'BRS3-FM2-PM4::PM4-DIT-2',
+    'BRS3-FM2-PM4::PM4-DIT-1',
+  ]}
+  consolidateByPm
+  supportingPms={{
+    'BRS2-FM1-PM1::PM1-DIT-4': ['BRS2-FM1-PM4'],
+    'BRS3-FM2-PM4::PM4-DIT-1': ['BRS3-FM2-PM5', 'BRS3-FM2-PM6'],
+  }}
+  summaryBenefits={{
+    'BRS1-FM1-PM3::PM3-DIT-1': 'Iron helps an enzyme make L-DOPA, the starting material for dopamine and other nerve-cell messengers.',
+    'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to turn homocysteine back into methionine. This lets cells reuse the building blocks they need for normal function.',
+    'BRS3-FM2-PM4::PM4-DIT-2': 'Zinc helps hold the shape of an antioxidant enzyme that protects cells by converting a reactive oxygen compound into a form other enzymes can clear. The percentage uses the highest EFSA adult population reference intake for zinc.',
+    'BRS3-FM2-PM4::PM4-DIT-1': 'Selenium helps enzymes clear peroxides, which can damage cells when they accumulate.',
+  }}
+/>
 
 ## References
 
@@ -332,7 +368,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <span id="food-source-3" />
 
-[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The inherited secondary display points to cooked Pacific oysters. Its EPA record is separate from the raw Eastern oyster panel. [Original secondary display](https://tools.myfooddata.com/nutrition-facts/174250/wt2).
+[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The USDA record reports EPA and DHA for moist-heat cooked Pacific oysters. Its 85 g measure is three ounces of the edible cooked product. [USDA composition record](https://fdc.nal.usda.gov/food-details/174250/nutrients).
 
 <span id="food-source-4" />
 
@@ -345,3 +381,8 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-6" />
 
 [6] US Centers for Disease Control and Prevention (2026). [Preventing Vibrio Infection](/docs/papers/BRAIN-Diet-References#cdc_vibrio_prevention). US guidance on raw oyster infection risk and thorough cooking.
+
+
+<span id="food-source-7" />
+
+[7] European Food Safety Authority (2025). [Overview of tolerable upper intake levels](/docs/papers/BRAIN-Diet-References#efsa_ul_summary_2025). Table 1 lists the European adult zinc upper level for habitual total intake, including food and supplements.

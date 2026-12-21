@@ -275,13 +275,25 @@ nutrition_amino_acid_profiles:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
 Mussels add vitamin B12 and iron to a meal alongside marine fats. B12 helps maintain myelin, which insulates nerve fibres, while iron helps red blood cells carry oxygen. Their combination of B12 and iron gives mussels a different nutritional role from oily fish, which are often chosen chiefly for their omega-3 fats.
 
 </FoodOverview>
+
+export const benefitServing = {
+  grams: 85,
+  preparation: 'Mollusks, mussel, blue, cooked, moist heat',
+  portionSource: {kind: 'source-derived', record: 'usda-fdc:174217', portionId: '93960'},
+  observations: {
+    'Indispensable amino-acid supply': {
+      value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-174217').protein_g,
+      unit: 'g protein',
+    },
+  },
+}
 
 <FoodPageLeadSections>
 
@@ -291,13 +303,15 @@ Mussels add vitamin B12 and iron to a meal alongside marine fats. B12 helps main
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+The cooked blue mussel profile records all nine indispensable amino acids [[5]](#food-source-5).
 
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Three ounces of cooked blue mussel meat ({benefitServing.grams} g without shells) provides about 20 g of protein. The raw composition panel uses a separate record [[5]](#food-source-5).
 
 - **Cooking.** The US CDC advises boiling live shellfish until they open, then boiling for another 3–5 minutes. Discard any that stay shut. Opening alone is not the endpoint [[4]](#food-source-4).
 
@@ -324,13 +338,6 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "marine-foods",
-    "explanation": "Blue mussels add bivalve diversity and provide B12 and iron alongside marine fats."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -340,6 +347,22 @@ This food provides a **complete essential amino acid profile** typical of animal
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "complementaryWhenCovered": true,
+    "explanation": "Blue mussels add bivalve diversity and provide B12 and iron alongside marine fats."
+  }
+]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS1-FM1-PM1::PM1-DIT-1']}
+  summaryBenefits={{
+    'BRS1-FM1-PM1::PM1-DIT-1': 'Cooked blue mussel protein supplies all nine amino acids that the body must obtain from food. Some provide building blocks for brain messengers.',
+  }}
+/>
 
 ## References
 
@@ -361,4 +384,4 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <span id="food-source-5" />
 
-[5] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174217). Separate cooked blue mussel material; raw composition must not be scaled to cooked grams.
+[5] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174217). Source for the cooked protein and amino-acid profile. Household row 93960 supplies the 85 g portion of edible cooked mussel meat.

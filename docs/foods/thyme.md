@@ -2,7 +2,8 @@
 id: thyme
 title: Thyme
 sidebar_label: Thyme
-description: Thymol-rich culinary herb with antioxidant and antimicrobial polyphenols
+description: Culinary herb whose volatile compounds include thymol and carvacrol.
+food_page_layout: integrated
 tags:
   - Food
   - Thyme
@@ -158,53 +159,58 @@ nutrition_value_reviews:
       preparation and denominator. Presence citations do not independently
       verify this amount.
 ---
-## Overview
 
-Thyme (*Thymus vulgaris*) is an aromatic Mediterranean culinary herb in the mint family (Lamiaceae). Its biological identity is defined less by bulk macronutrients than by concentrated phenolic monoterpenes — principally **thymol** and **carvacrol** — alongside notable **vitamin C**, **iron**, and **manganese** in preparation-specific studies [1].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-In the BRAIN Diet framework, thyme is used as a **polyphenol-rich seasoning herb** rather than a staple food. Review-level evidence supports antioxidant and antimicrobial activity of thyme essential oils and their main constituents, and thyme-containing plant extracts can limit lipid oxidation in cooked meat systems — a practical reason to include it in rubs and marinades [1][2]. Real-world intake is portion-limited: typical culinary amounts deliver far less than the per-100 g micronutrient totals above, and concentrated thyme-oil products should not be equated with normal dietary herb use [1].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Thyme contains aromatic compounds such as thymol and carvacrol. Their concentrations vary with the type of thyme and how it is processed [[1]](#food-source-1). Fresh thyme contains iron and vitamin C, but a pinch contributes little compared with the amounts shown per 100 g.
 
-- Thymol and carvacrol are the defining volatile phenolics linked to thyme’s antioxidant and antimicrobial profile in food-science reviews [1].
-- Fresh thyme is unusually vitamin C– and iron-dense on a per-100 g basis, though usual serving sizes are small.
-- Thyme-containing plant extracts can reduce lipid oxidation in cooked ground meat, supporting its use alongside other polyphenol herbs in cooking [2].
-- Composition varies widely by chemotype, cultivar, and drying — dried thyme is far more concentrated per gram than fresh leaf [1].
-- Culinary thyme contributes polyphenol diversity within mixed herb-and-spice patterns rather than acting as a standalone therapeutic dose [1].
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Combine with **rosemary, oregano, and garlic** in rubs and marinades to increase polyphenol diversity and may help limit oxidative changes during cooking of meat and poultry [2].
-- Part of a diverse herb-and-spice strategy alongside other Lamiaceae and Apiaceae herbs used across Mediterranean-style cooking.
-
 ### Preparation
 
-- **Fresh vs dried:** fresh and dried thyme have different compositions; adjust amounts accordingly in recipes.
-- Add during **marinades or toward the end of cooking** when preserving volatile aroma and phenolic content matters.
-- Avoid equating **culinary herb amounts** with **thyme essential-oil supplements** — the latter are far more concentrated and not interchangeable with food-form thyme [1].
+- Use fresh or dried thyme in marinades, soups or rubs. Adjust the amount when substituting one form for the other.
 
-### Essential Amino Acid Profile
+</section>
 
-Thyme contributes modest plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Thyme" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Thyme" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Thyme adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
+
+**Thyme herb and concentrated preparations.** Food-science research describes antioxidant and antimicrobial activity of thyme essential oils under laboratory conditions [[1]](#food-source-1). The EMA assessment covers specified herbal preparations [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Thymus species provide thymol- and carvacrol-rich essential oils with antioxidant and antimicrobial properties relevant to food preservation and culinary use. Salehi et al. 2019. [Thymus spp. plants — Food applications and phytopharmacy properties](/docs/papers/BRAIN-Diet-References#salehi_thymus_food_applications_2019)
 
-[2] Plant extracts including thyme can reduce lipid oxidation in cooked ground beef. Ahn & Grün 2007. [Effects of plant extracts on lipid oxidation and colour of cooked ground beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007)
+<span id="food-source-2" />
+
+[2] Ahn et al. (2007). [Effects of plant extracts on microbial growth, colour change and lipid oxidation in cooked beef](/docs/papers/BRAIN-Diet-References#ahn_plant_extracts_beef_2007). The experiment studied grape seed, pine bark and rosemary extracts. It did not test thyme.
 
 <span id="food-source-3" />
 
-[3] [EMA assessment report, Thymus vulgaris / zygis herba](https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-thymus-vulgaris-l-vulgaris-zygis-l-herba_en.pdf)
+[3] European Medicines Agency (2014). [EMA assessment report, Thymus vulgaris / zygis herba](/docs/papers/BRAIN-Diet-References#ema_thyme_herba_assessment). Assessment of specified thyme herbal preparations.

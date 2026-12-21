@@ -2,7 +2,8 @@
 id: tomatoes
 title: Tomatoes
 sidebar_label: Tomatoes
-description: 'Lycopene, vitamin C, and food matrix effects on absorption'
+description: Red fruit providing lycopene and vitamin C.
+food_page_layout: integrated
 tags:
   - Food
   - Tomatoes
@@ -150,44 +151,94 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 ---
-## Overview
 
-Tomatoes provide lycopene (carotenoid), vitamin C, and demonstrate food matrix effects where cooking and fat pairing enhance carotenoid absorption. The bioaccessibility of carotenoids in vegetables is remarkably low—lycopene in canned and fresh tomatoes is less than 1%.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, prolonged cooking increases access to lycopene in tomatoes where cell walls need to be broken down. Practical pairings include spinach + eggs, tomatoes + olive oil, salad + oil.
+<FoodOverview>
+
+Red tomatoes contain lycopene, one of the pigments that gives them their colour, alongside vitamin C. Preparation affects how much lycopene becomes available for absorption. Human studies have measured different blood responses to fresh tomato, tomato paste and tomatoes cooked with olive oil [[1]](#food-source-1) [[4]](#food-source-4) [[5]](#food-source-5).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 120, preparation: 'raw red tomatoes', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try about 120 g of raw red tomatoes as a side or in a salad. In the USDA record, that portion provides about 16 mg of vitamin C and 3.1 mg of lycopene [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with fat (olive oil) for enhanced absorption; co-consuming a small amount of unsaturated fat improves micelle formation and chylomicron packaging, increasing carotenoid and fat-soluble vitamin absorption
-- Pair with iron-rich plant foods for enhanced absorption; eat your beans with vitamin C-rich foods (e.g., tomatoes, peppers, citrus) to enhance iron absorption
-- Practical pairings: spinach + eggs, tomatoes + olive oil, salad + oil
+- Serve tomatoes with beans or lentils. Vitamin C can improve the absorption of non-haem iron in a mixed meal [[2]](#food-source-2).
+- Use olive oil in a tomato sauce or dressing. The tomato and salad studies tested particular recipes and measured carotenoid exposure [[1]](#food-source-1) [[3]](#food-source-3) [[4]](#food-source-4).
 
-### Preparation
+</section>
 
-- Cooking breaks down cell walls and increases lycopene bioavailability; prolonged cooking increases access to lycopene in tomatoes where cell walls need to be broken down
-- Canned tomatoes may have higher lycopene due to processing
+<FoodRecipes tag="Tomatoes" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Tomatoes" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects the fats in cell membranes from oxidation."}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Tomatoes add a fruit used as a vegetable, alongside the different plant foods in pulses, roots and leafy greens."}]}
+>
+
+**Measured lycopene exposure from tomato preparations.** Fielding et al. compared tomatoes cooked with and without extra virgin olive oil over five days and measured plasma lycopene. Gärtner et al. compared tomato paste with fresh tomato using the same added corn oil and equal lycopene doses. The paste produced a greater post-meal chylomicron lycopene response. The food-level practice applies to lycopene exposure in the tested preparations [[1]](#food-source-1) [[4]](#food-source-4).
+
+**Choline assay.** The supplemental USDA observation reports choline moiety. It does not report intact phosphatidylcholine mass [[6]](#food-source-6).
+
+</BiologicalContributions>
 
 ## References
 
-[1] The bioaccessibility of carotenoids in vegetables is remarkably low—lycopene in canned and fresh tomatoes is less than 1%. Fielding & Rowley 2005. [Increases in plasma lycopene concentration after consumption of tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005)
+<span id="food-source-1" />
 
-### Measured lycopene exposure from tomato preparations
+[1] Fielding et al. (2005). [Increases in plasma lycopene concentration after consumption of tomatoes cooked with olive oil](/docs/papers/BRAIN-Diet-References#fielding_increases_2005). Human feeding study comparing tomatoes cooked with or without extra virgin olive oil.
 
-In the tested protocols, cooking tomatoes with olive oil increased plasma lycopene, and tomato paste produced a greater postprandial chylomicron lycopene response than an equal-lycopene fresh-tomato meal with the same added corn oil. The approved food-level practice is limited to lycopene exposure in the tested preparations. [Fielding et al.](https://apjcn.qdu.edu.cn/14_2_8.pdf) · [Gärtner et al.](https://ajcn.nutrition.org/article/S0002-9165%2823%2917891-9/fulltext)
+<span id="food-source-2" />
 
+[2] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human mixed-meal evidence on non-haem iron absorption.
 
-[2] Eat your beans with vitamin C-rich foods (e.g., tomatoes, peppers, citrus) to enhance iron absorption; vitamin C significantly improves non-heme iron absorption by reducing ferric to ferrous iron. Hallberg & Brune 1989. [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989)
+<span id="food-source-3" />
 
-[3] Co-consuming a small amount of unsaturated fat with polyphenol-rich foods improves micelle formation and chylomicron packaging, increasing carotenoid absorption [Kindel et al. 2010](/docs/papers/BRAIN-Diet-References#kindel_mechanism_2010). Brown & Ferruzzi 2004. [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings as measured with electrochemical detection](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004)
+[3] Brown et al. (2004). [Carotenoid bioavailability is higher from salads ingested with full-fat than with fat-reduced salad dressings](/docs/papers/BRAIN-Diet-References#brown_carotenoid_2004). Human mixed-salad study.
+
+<span id="food-source-4" />
+
+[4] Gärtner et al. (1997). [Lycopene is more bioavailable from tomato paste than from fresh tomatoes](/docs/papers/BRAIN-Diet-References#gartner_tomato_paste_1997). Human comparison of tomato preparations at equal lycopene dose and added corn oil.
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central (2019). [Tomatoes, red, ripe, raw, year round average, FDC 170457](/docs/papers/BRAIN-Diet-References#usda_raw_tomatoes_170457). Raw edible-portion nutrient panel.
+
+<span id="food-source-6" />
+
+[6] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety.
+
+<span id="food-source-7" />
+
+[7] Kindel et al. (2010). [The mechanism of the formation and secretion of chylomicrons](/docs/papers/BRAIN-Diet-References#kindel_mechanism_2010). Provides background on the absorption and transport of dietary lipids.

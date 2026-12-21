@@ -4,9 +4,8 @@ fcir_cases:
   - FCIR-014
 title: Reishi Mushroom
 sidebar_label: Reishi Mushroom
-description: >-
-  Medicinal mushroom with polysaccharides supporting vitality, stress
-  modulation, and immune balance
+description: Fungal fruiting body containing polysaccharides.
+food_page_layout: integrated
 tags:
   - Food
   - Reishi Mushroom
@@ -65,41 +64,48 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Reishi mushroom (Ganoderma lucidum), known in China as Ling Zhi, is a medicinal mushroom with a long-standing reputation as a tonic for vitality. Unlike stimulants such as caffeine, Reishi works quietly and cumulatively, supporting the foundations of energy, resilience, and emotional steadiness.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, modern research links these effects largely to its polysaccharides, alongside other bioactive compounds that help modulate stress and immune balance—key influences on long-term vitality. Traditionally reserved for emperors and scholars, Reishi is valued not for quick stimulation but for its ability to restore depleted reserves and support recovery and balance.
+<FoodOverview>
 
-## Food Context
+Studies of reishi (*Ganoderma lucidum*) have isolated polysaccharides, including beta-glucans, from its fruiting body [[3]](#food-source-3). An isolated fraction characterises the compounds researchers recovered under specific laboratory conditions. It does not tell us how much a cup of reishi infusion contains.
 
-### Sourcing
+</FoodOverview>
 
-- Store in a cool, dry place away from light to preserve bioactive compounds
+<FoodPageLeadSections>
+</FoodPageLeadSections>
 
-### Preparation
+<FoodRecipes tag="Reishi Mushroom" withHeading />
 
-- Available as dried mushroom, powder, extract, or tea
-- Extracts may provide more concentrated bioactive compounds than whole dried mushrooms
-- Can be consumed as tea, added to soups, or taken as a supplement
-- Traditional use emphasizes cumulative, long-term benefits rather than immediate effects
-
-## Recipes
-
-<FoodRecipes tag="Reishi Mushroom" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Isolated reishi polysaccharides.** The review brings together studies of selected fungal preparations and compounds [[3]](#food-source-3). The other historical references cover mushroom vitamin D [[1]](#food-source-1) and quercetin [[2]](#food-source-2), respectively. Neither supplies reishi-specific evidence for claims about energy or stress.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Reishi supplies fungal polysaccharides studied for immune-modulating properties. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+<span id="food-source-1" />
 
-[2] Mushroom polyphenols and triterpenes contribute antioxidant nutraceutical mechanisms. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
+[1] Reviews mushroom vitamin D in dietary guidance. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+
+<span id="food-source-2" />
+
+[2] Reviews quercetin research. Boots et al. 2008. [Health effects of quercetin: From antioxidant to nutraceutical](/docs/papers/BRAIN-Diet-References#boots_health_2008)
 
 <span id="food-source-3" />
 
-[3] [A Systematic Review on Polysaccharides from Fungal Traditional Chinese Medicine (2023)](/docs/papers/BRAIN-Diet-References#food_composition_c029f537d0a3)
+[3] Fungal polysaccharides review (2023). [A systematic review on the research progress on polysaccharides from fungal traditional Chinese medicine](/docs/papers/BRAIN-Diet-References#food_composition_c029f537d0a3). Reviews characterised polysaccharides, including isolates from reishi fruiting bodies.

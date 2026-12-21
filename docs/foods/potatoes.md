@@ -3,6 +3,7 @@ id: potatoes
 title: Potatoes
 sidebar_label: Potatoes
 description: Starchy vegetable providing resistant starch when cooled
+food_page_layout: integrated
 tags:
   - Food
   - Potatoes
@@ -156,44 +157,91 @@ substance_relationships:
     material_limitations: "Preparation and service temperature change the assay. A generic potato portion is not this result."
 substance_review_candidates: []
 ---
-## Overview
 
-Potatoes provide complex carbohydrates, potassium, vitamin B6, and vitamin C. Their functional profile changes meaningfully by preparation and variety: cooked-then-cooled potatoes increase resistant starch through retrogradation, while purple potato varieties contribute anthocyanins (including C3G-related compounds; [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) backbone) that are relevant to polyphenol-focused dietary patterns.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-In practical terms, potatoes can serve both glycaemic stability and polyphenol diversity goals when used intentionally: cooling after cooking supports resistant starch formation and lower post-prandial glycaemic response, and including purple varieties broadens anthocyanin exposure.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Potatoes supply starch, potassium and vitamin C. How they are prepared also changes how much of their starch resists digestion. In a laboratory analysis, the potatoes tested contained more resistant starch after chilling than when served hot [[3]](#food-source-3) [[4]](#food-source-4).
 
-- Their functional profile changes meaningfully by preparation and variety: cooked-then-cooled potatoes increase resistant starch through retrogradation, while purple potato varieties contribute anthocyanins (including C3G-related compound… [2]
-- In practical terms, potatoes can serve both glycaemic stability and polyphenol diversity goals when used intentionally: cooling after cooking supports resistant starch formation and lower post-prandial glycaemic response, and including p…
+</FoodOverview>
+
+export const benefitServing = {grams: 150, preparation: 'cooked potatoes', portionSource: {kind: 'illustrative'}, observations: {}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. The USDA table describes raw flesh and skin. Use it to compare raw ingredients; the cooked portion has no matched nutrient calculation here [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Cook, cool, and optionally reheat potatoes to increase resistant starch (retrogradation) while retaining practical meal use.
-- Cooled starch structures are associated with a lower glycaemic response versus freshly cooked hot potato servings.
-- Resistant starch supports gut fermentation patterns linked to butyrate production and broader microbiome resilience.
+- Boil until tender for a potato salad, or roast and serve warm.
 
-### Variety-Specific Properties
+### Food Preservation
 
-- Purple potato varieties provide anthocyanins (including C3G-related compounds; [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin) backbone), adding a polyphenol dimension beyond standard white/yellow potatoes.
-- Anthocyanin-rich potato inclusion can be used as part of a broader strategy for color-diverse polyphenol intake.
+- For cooked potatoes you plan to serve cold, refrigerate within two hours and eat within 48 hours or freeze, in line with UK Food Standards Agency guidance [[5]](#food-source-5).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Potatoes" />
+<FoodRecipes tag="Potatoes" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={[]}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Potatoes add a starchy tuber alongside the different food matrices of pulses, grains and leafy vegetables."}]}
+>
+
+**Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
+
+**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
+
+**Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Cooled potatoes provide resistant starch that supports beneficial gut microbiota fermentation. Zhou et al. 2015. [The importance of GLP‐1 and PYY in resistant starch's effect on body fat in mice](/docs/papers/BRAIN-Diet-References#zhou_importance_2015)
+<span id="food-source-1" />
 
-[2] Resistant starch fermentation produces short-chain fatty acids relevant to gut–brain signalling. Fan et al. 2019. [SCFA producing bacteria shape the subtype of ADHD in children](/docs/papers/BRAIN-Diet-References#fan_scfa_2019)
+[1] Zhou et al. (2015). [The importance of GLP-1 and PYY in resistant starch’s effect on body fat in mice](/docs/papers/BRAIN-Diet-References#zhou_importance_2015). An animal study of resistant starch.
 
-[3] <span id="food-source-3" />Raatz et al. (2016). [Resistant starch analysis of commonly consumed potatoes: Content varies by cooking method and service temperature but not by variety](https://doi.org/10.1016/j.foodchem.2016.03.120). Moisture-corrected resistant starch was 2.2–5.4 g per 100 g across the baked and boiled, hot, chilled, and reheated potatoes tested.
+<span id="food-source-2" />
+
+[2] Fan et al. (2019). [SCFA producing bacteria shape the subtype of ADHD in children](/docs/papers/BRAIN-Diet-References#fan_scfa_2019). Microbiota research in children.
+
+<span id="food-source-3" />
+
+[3] Raatz et al. (2016). [Resistant starch analysis of commonly consumed potatoes](/docs/papers/BRAIN-Diet-References#raatz_potato_resistant_starch_2016). Analysed potatoes by cooking method and serving temperature.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Potatoes, flesh and skin, raw](/docs/papers/BRAIN-Diet-References#usda_root_170026). Raw edible-portion nutrient panel.
+
+<span id="food-source-5" />
+
+[5] UK Food Standards Agency (2017). [How to chill, freeze and defrost food safely](/docs/papers/BRAIN-Diet-References#fsa_cool_leftovers). UK advice on storing cooked leftovers, first published in 2017.
+
+<span id="food-source-6" />
+
+[6] Piñeros-Niño et al. (2017). [Hydroxycinnamic acids in cooked potato tubers](/docs/papers/BRAIN-Diet-References#pineros_nino_potato_cqa_2017). Compared the tested cooked Phureja genotypes.

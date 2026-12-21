@@ -2,7 +2,8 @@
 id: rosemary
 title: Rosemary
 sidebar_label: Rosemary
-description: Focus, antioxidant, and neuroprotective effects
+description: Culinary herb containing the phenolic diterpenes carnosic acid and carnosol.
+food_page_layout: integrated
 tags:
   - Food
   - Rosemary
@@ -181,49 +182,62 @@ nutrition_value_reviews:
       preparation and denominator. Presence citations do not independently
       verify this amount.
 ---
-## Overview
 
-Rosemary is an aromatic culinary herb (Salvia rosmarinus) with a polyphenol- and diterpene-rich profile. Alongside micronutrients, its key bioactive identity is commonly attributed to carnosic acid and carnosol, lipophilic phenolic diterpenes that account for much of rosemary extract antioxidant activity in experimental systems [1].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-In the BRAIN Diet framework, rosemary is best used as a concentrated flavor-and-bioactive herb rather than a bulk food. Mechanistic and preclinical data support antioxidant and redox-modulating actions, with additional anti-inflammatory and anti-cancer pathway signals reported for carnosol in review-level synthesis, but human clinical outcome data remain limited; composition is also highly variable across cultivar, harvest conditions, and processing, so practical interpretation should emphasize food-form context (fresh herb vs standardized extract) [1,2,3].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Rosemary stands out among culinary herbs for two fat-soluble compounds, carnosic acid and carnosol. Both contribute to the antioxidant activity seen in laboratory tests of rosemary constituents [[1]](#food-source-1). A pinch used in cooking adds these compounds in small, variable amounts [[2]](#food-source-2).
 
-- Carnosic acid and carnosol are major rosemary diterpenes linked to much of extract antioxidant activity in vitro [1].
-- Quantitative fresh-leaf datasets report wide concentration ranges for these bioactives, indicating strong variability by plant material and handling [2].
-- Carnosol has broad anti-inflammatory and anti-cancer mechanistic evidence in preclinical models, but this should not be interpreted as proven clinical efficacy in humans [3].
-- Rosemary has useful micronutrient density per 100 g, but culinary portions are typically small, so real-world intake is dose-limited by serving size.
-- Evidence for tissue availability exists (including transport/metabolite detection), but robust human dose-response bioavailability data remain limited [2].
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Use rosemary within mixed herb/spice patterns to increase antioxidant phytochemical diversity across meals.
-
 ### Preparation
 
-- Add near the end of cooking when possible to help preserve heat-labile phenolics.
-- For supplements/extracts, prefer products standardized to carnosic acid/carnosol content when dose consistency is required.
+- Add rosemary to beans, roast vegetables or marinades. Add some towards the end of cooking if you want a more pronounced aroma.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Rosemary" />
+<FoodRecipes tag="Rosemary" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Rosemary adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
+
+**Fresh leaves and extracts.** Analyses of fresh rosemary leaves found substantial variation in carnosic acid and carnosol. Laboratory work on antioxidant activity and preclinical work on carnosol concern the compounds or extracts tested [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The EMA assessment concerns specified herbal preparations [[4]](#food-source-4).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Carnosic acid and carnosol are major rosemary diterpenes linked to much of extract antioxidant activity in vitro. Aruoma & Halliwell 1992. [Antioxidant and pro-oxidant properties of active rosemary constituents: carnosol and carnosic acid](/docs/papers/BRAIN-Diet-References#aruoma_antioxidant_pro-oxidant_rosemary_1992)
 
+<span id="food-source-2" />
+
 [2] Quantitative fresh-leaf datasets report wide concentration ranges for these bioactives, indicating strong variability by plant material and handling. Paloukopoulou & Karioti 2022. [A validated method for determination of carnosic acid and carnosol in fresh rosemary foliage](/docs/papers/BRAIN-Diet-References#paloukopoulou_validated_carnosic_carnosol_rosemary_2022)
+
+<span id="food-source-3" />
 
 [3] Carnosol has broad anti-inflammatory and anti-cancer mechanistic evidence in preclinical models, but this should not be interpreted as proven clinical efficacy in humans. Johnson et al. 2011. [Carnosol: A promising anti-cancer and anti-inflammatory agent](/docs/papers/BRAIN-Diet-References#johnson_carnosol_anti-cancer_2011)
 
 <span id="food-source-4" />
 
-[4] [EMA (2024), Rosmarinus officinalis folium assessment report](https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-rosmarinus-officinalis-l-aetheroleum-rosmarinus-officinalis-l-folium-revision-1_en.pdf)
+[4] EMA (2024). [EMA (2024), Rosmarinus officinalis folium assessment report](/docs/papers/BRAIN-Diet-References#ema_rosemary_assessment_2024). Assessment of specified rosemary herbal preparations.
