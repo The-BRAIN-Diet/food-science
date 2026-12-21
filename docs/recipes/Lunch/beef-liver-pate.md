@@ -214,7 +214,7 @@ These estimates use the [USDA raw beef liver record](/docs/foods/liver/#food-sou
 | Folate | {Math.round(liverAmount('folate_ug'))} µg | {liverReference('folate_ug')} |
 | Choline | {Math.round(liverAmount('choline_mg'))} mg | {liverReference('choline_mg')} |
 | Iron | {liverAmount('iron_mg').toFixed(2)} mg | {liverReference('iron_mg')} |
-| Vitamin A | {Math.round(liverAmount('vitamin_a_rae_ug')).toLocaleString('en-GB')} µg RAE | {liverReference('vitamin_a_rae_ug', liverRetinol)} from retinol |
+| Vitamin A | {Math.round(liverAmount('vitamin_a_rae_ug')).toLocaleString('en-GB')} µg RAE | {liverReference('vitamin_a_re_ug', liverRetinol)} from retinol |
 
 ## Nutritional Guidance & Safety
 
