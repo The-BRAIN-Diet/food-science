@@ -81,7 +81,7 @@ function property(object, name) {
   return object?.properties?.find(p => !p.computed && (p.key?.name ?? p.key?.value) === name)?.value;
 }
 
-function importedStudyIds(root, nodes, localName) {
+function importedStudyRecords(root, nodes, localName) {
   const declaration = nodes.find(node => node.type === 'ImportDeclaration' &&
     node.specifiers.some(specifier => specifier.type === 'ImportDefaultSpecifier' && specifier.local.name === localName));
   const moduleName = declaration?.source.value;
@@ -93,6 +93,7 @@ function importedStudyIds(root, nodes, localName) {
     .flatMap(statement => [...statement.declarationList.declarations]);
   const initOf = name => declarations.find(item => item.name.getText(source) === name)?.initializer;
   const exported = source.statements.find(ts.isExportAssignment)?.expression;
+  let overlay = [];
   let array = exported && ts.isIdentifier(exported) ? initOf(exported.text) : exported;
   if (array && ts.isCallExpression(array) && ts.isPropertyAccessExpression(array.expression) &&
       array.expression.name.text === 'map' && ts.isIdentifier(array.expression.expression)) {
@@ -102,15 +103,23 @@ function importedStudyIds(root, nodes, localName) {
     if (!body || !ts.isObjectLiteralExpression(body) || mapper.parameters.length !== 1 ||
         !body.properties.some(prop => ts.isSpreadAssignment(prop) &&
           prop.expression.getText(source) === mapper.parameters[0].name.getText(source)) ||
-        body.properties.some(prop => prop.name?.getText(source) === 'id')) return undefined;
+        body.properties.some(prop => prop.name?.getText(source) === 'id') ||
+        body.properties.filter(ts.isSpreadAssignment).length !== 1) return undefined;
+    overlay = body.properties.filter(ts.isPropertyAssignment);
+    if (overlay.some(prop => ['url','reference'].includes(prop.name?.getText(source)) &&
+        !(ts.isStringLiteral(prop.initializer) || /^\d+$/.test(prop.initializer.getText(source))))) return undefined;
     array = initOf(array.expression.expression.text);
   }
   if (array && ts.isAsExpression(array)) array = array.expression;
   if (!array || !ts.isArrayLiteralExpression(array)) return undefined;
   return array.elements.map(row => {
-    const id = ts.isObjectLiteralExpression(row) && row.properties.find(prop =>
-      ts.isPropertyAssignment(prop) && prop.name.getText(source) === 'id');
-    return id && ts.isStringLiteral(id.initializer) ? id.initializer.text : undefined;
+    if (!ts.isObjectLiteralExpression(row) || row.properties.some(ts.isSpreadAssignment)) return {};
+    const field = name => [...row.properties,...overlay].filter(prop=>ts.isPropertyAssignment(prop) &&
+      (prop.name.text ?? prop.name.getText(source))===name).at(-1)?.initializer;
+    const id = field('id'), url = field('url'), ref = field('reference');
+    if ((url && !ts.isStringLiteral(url)) || (ref && !ts.isNumericLiteral(ref))) return {};
+    return {id:id && ts.isStringLiteral(id) ? id.text : undefined,
+      links:[url?.text,ref ? '#food-source-'+ref.text : null].filter(Boolean)};
   });
 }
 
@@ -128,10 +137,17 @@ function readPage(raw, root) {
   const benefitKeys = object => (object?.properties ?? []).map(p => p.key?.value ?? p.key?.name);
   const summaryBenefits = attr('summaryBenefits');
   const publicBenefitIds = benefitKeys(attr('publicContributions'));
-  const importedIds = studiesNode?.type === 'Identifier'
-    ? importedStudyIds(root, children.flatMap(n => n.data?.estree?.body ?? []), studiesNode.name)
+  const imported = studiesNode?.type === 'Identifier'
+    ? importedStudyRecords(root, children.flatMap(n => n.data?.estree?.body ?? []), studiesNode.name)
     : undefined;
-  const studyIds = importedIds ?? (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
+  const studyIds = imported?.map(record=>record.id) ?? (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
+  const studyDestinations = Object.fromEntries(imported ? imported.filter(record=>record.id).map(record=>[record.id,record.links]) : (studiesNode?.elements ?? []).flatMap(row => {
+    const id = property(row,'id')?.value;
+    const url = property(row,'url')?.value;
+    const reference = property(row,'reference')?.value;
+    const links = [url,Number.isInteger(reference) ? '#food-source-' + reference : null].filter(Boolean);
+    return id && links.length ? [[id,links]] : [];
+  }));
   const summaryIds = (summariesNode?.properties ?? []).map(p => p.key?.value ?? p.key?.name);
   const declarations = children.flatMap(n => n.data?.estree?.body ?? [])
     .flatMap(n => n.declaration?.declarations ?? []);
@@ -148,14 +164,26 @@ function readPage(raw, root) {
     const mainKey = value?.object?.object?.name === 'frontMatter' &&
       value.object.property?.name === 'nutrition_per_100g' ? value.property?.name : undefined;
     const selector = observation?.arguments?.[0];
-    const predicate = selector?.body;
-    const sourceKey = observation?.callee?.object?.object?.name === 'frontMatter' &&
+    const matches = [];
+    function recordTests(node) {
+      if (node?.type === 'LogicalExpression' && node.operator === '&&') {
+        return recordTests(node.left) && recordTests(node.right);
+      }
+      const lhs = node?.left;
+      if (node?.operator !== '===' || lhs?.type !== 'MemberExpression' || lhs.computed ||
+          lhs.object?.name !== selector?.params?.[0]?.name || node.right?.type !== 'Literal' ||
+          !['key','source_url','source_reference','material','evidence_material','preparation','basis'].includes(lhs.property?.name) ||
+          matches.some(([key])=>key===lhs.property.name)) return false;
+      matches.push([lhs.property.name,node.right.value]);
+      return true;
+    }
+    const sourceSelector = observation?.callee?.object?.object?.name === 'frontMatter' &&
       observation.callee.object.property?.name === 'nutrition_supplementary_sources' &&
       observation.callee.property?.name === 'find' && selector?.type === 'ArrowFunctionExpression' &&
-      predicate?.operator === '===' && predicate.left?.object?.name === selector.params?.[0]?.name &&
-      predicate.left?.property?.name === 'key' ? predicate.right?.value : undefined;
+      recordTests(selector.body) && matches.some(([key])=>key==='key') ? Object.fromEntries(matches) : undefined;
+    const sourceKey = sourceSelector?.key;
     return [entry.key?.value ?? entry.key?.name, {
-      mainKey, sourceKey, value: mainKey ? data.nutrition_per_100g?.[mainKey] : value?.value,
+      mainKey, sourceKey, ...(sourceSelector ? {sourceSelector} : {}), value: mainKey ? data.nutrition_per_100g?.[mainKey] : value?.value,
     }];
   }));
   const portion = content.match(/^\s*- \*\*Portions & frequency\.\*\*([^\n]+)/m)?.[1];
@@ -163,7 +191,7 @@ function readPage(raw, root) {
   const grams = property(declared, 'grams')?.value ?? Number(guidanceGrams);
   return {
     data, principals, additional, benefitIds: summaryBenefits ? benefitKeys(summaryBenefits) : publicBenefitIds,
-    publicBenefitIds, usesExplicitSummary: Boolean(summaryBenefits), studyIds, summaryIds, grams,
+    publicBenefitIds, usesExplicitSummary: Boolean(summaryBenefits), studyIds, studyDestinations, summaryIds, grams,
     hasAuthoredServing: Boolean(staticServing && attr('serving')?.name === 'benefitServing' &&
       property(declared, 'grams')?.type === 'Literal' &&
       (!guidanceGrams || portion.includes('{benefitServing.grams}') || Number(guidanceGrams) === grams)),
@@ -176,7 +204,7 @@ function readPage(raw, root) {
     preparation: property(declared, 'preparation')?.value ?? portion,
     unsupported: (selectedNode && selectedNode.type !== 'ArrayExpression')
       || (additionalNode && additionalNode.type !== 'ArrayExpression')
-      || (studiesNode && studiesNode.type !== 'ArrayExpression' && !importedIds)
+      || (studiesNode && studiesNode.type !== 'ArrayExpression' && !imported)
       || (summariesNode && summariesNode.type !== 'ObjectExpression')
       || [...principals, ...additional, ...studyIds, ...summaryIds].some(x => typeof x !== 'string'),
   };
@@ -281,7 +309,7 @@ function compositionPortionIdentity(record) {
   return fdcId ? `usda-fdc:${fdcId}` : record?.record_id;
 }
 
-function portionSourceMatches(page, slug, record, material, reviewedPair) {
+export function portionSourceMatches(page, slug, record, material, reviewedPair) {
   const provenance = page.portionSource;
   if (!provenance) return frozenPortionPages.has(slug);
   if (provenance.kind === 'illustrative') return Object.keys(provenance).length === 1;
@@ -301,6 +329,13 @@ function portionSourceMatches(page, slug, record, material, reviewedPair) {
     portion.basis === 'edible portion' && portion.grams === page.grams &&
     servingPreparationMatches(portion.preparation, material, reviewedPair) &&
     servingPreparationMatches(page.preparation, portion.preparation));
+}
+
+export function resolveServingSupplementary(records, observation) {
+  const selector = observation?.sourceSelector ?? (observation?.sourceKey ? {key:observation.sourceKey} : null);
+  if (!selector) return null;
+  const matches = (records ?? []).filter(record=>Object.entries(selector).every(([key,value])=>record[key]===value));
+  return matches.length === 1 ? matches[0] : null;
 }
 
 function selectedServingAssessment(relationship, page, slug) {
@@ -332,8 +367,8 @@ function selectedServingAssessment(relationship, page, slug) {
       page.content.includes(inline.citation) && portionSourceMatches(page, slug)) {
     return foodServingAssessment(name, authored, page.grams);
   }
-  const observation = page.data.nutrition_supplementary_sources?.find(record => record.key === authored?.sourceKey);
-  const material = observation?.evidence_material ?? observation?.preparation_state;
+  const observation = resolveServingSupplementary(page.data.nutrition_supplementary_sources,authored);
+  const material = observation?.evidence_material ?? observation?.material ?? observation?.preparation_state;
   if (observation?.substance_id === relationship.foods[0]?.substance_id &&
       observation?.evidence_status === 'supported' && observation.verified === true &&
       (observation.source_url || observation.source_reference) && observation.basis === 'per 100 g edible portion' &&
