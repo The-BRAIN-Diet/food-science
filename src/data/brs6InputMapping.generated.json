@@ -3175,6 +3175,114 @@
       "fm": "BRS6(FM4)",
       "pm": "BRS6-FM4-PM8",
       "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        },
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F19"
+        ],
+        "citation_keys": [
+          "allaire_compared_2016",
+          "baril_gravel_dha_canola_2015",
+          "gammelmark_fish_oil_adiponectin_2012",
+          "rausch_omega3_adipokines_2021"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
+      ],
+      "missing_ontology_edge": "oysters → dha-docosahexaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM4)",
+      "pm": "BRS6-FM4-PM8",
+      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
       "dietary_input": "Ellagitannins",
       "type": "B",
       "classification": "derived",
@@ -3401,6 +3509,91 @@
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "oysters",
+      "target_entity": "dha-docosahexaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "dha-docosahexaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 500,
+            "high": 500,
+            "display": "500 mg"
+          },
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM4-PM8"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains dha-docosahexaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
     }
   ],
   "pattern_candidates": [],
@@ -7739,32 +7932,6 @@
               "low": 136,
               "high": 136,
               "display": "136 mg"
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "range": null,
-              "material": "Mollusks, oyster, eastern, wild, raw",
-              "preparation": "raw",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 500,
-              "high": 500,
-              "display": "500 mg"
             }
           ],
           "presence_records": [
@@ -7777,22 +7944,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "presence_status": "qualitative",
-              "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
             }
           ],
           "qualification": [],
@@ -7811,6 +7962,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
@@ -8275,10 +8427,170 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "oysters",
+          "food_title": "Oysters",
+          "food_page": "/docs/foods/oysters",
+          "food_record": "docs/foods/oysters.md",
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            },
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "coverage_warnings": [
+        "Oysters → DHA (Docosahexaenoic Acid) [Mollusks, oyster, Pacific, cooked, moist heat; cooked]: food ontology link pending."
+      ]
     },
     {
       "operation": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
@@ -14311,32 +14623,6 @@
           "low": 136,
           "high": 136,
           "display": "136 mg"
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "range": null,
-          "material": "Mollusks, oyster, eastern, wild, raw",
-          "preparation": "raw",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "verified": true,
-          "nutrition_value_reviews": [],
-          "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "rank_eligible": false,
-          "comparison_group": null,
-          "low": 500,
-          "high": 500,
-          "display": "500 mg"
         }
       ],
       "presence_records": [
@@ -14349,22 +14635,6 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "presence_status": "qualitative",
-          "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
         }
       ],
       "qualification": []
@@ -14414,6 +14684,91 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "oysters",
+      "food_title": "Oysters",
+      "food_page": "/docs/foods/oysters",
+      "food_record": "docs/foods/oysters.md",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -19891,7 +20246,8 @@
       "shared_pools": [],
       "sources": [
         "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw",
-        "oysters::magnesium::mollusks oyster eastern wild raw::raw"
+        "oysters::magnesium::mollusks oyster eastern wild raw::raw",
+        "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
       ]
     },
     {
@@ -21199,9 +21555,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 180,
+    "food_source_materials": 181,
     "quantified_observations": 170,
-    "qualitative_materials": 18,
+    "qualitative_materials": 19,
     "gaps": 9,
     "conflicts": 0
   }
