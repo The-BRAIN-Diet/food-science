@@ -157,14 +157,38 @@ DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA 
     }
   ]}
   studyTopics={{
+    'algal-oil-dha-membranes': 'DHA',
     'algal-oil-epa-resolution': 'EPA',
-    'algal-oil-epa-epea': 'EPA',
   }}
   studySummaries={{
-    "algal-oil-epa-resolution": "EPA is a building block for signals that help bring inflammation to a close. This contribution applies to EPA-containing algal oils.",
-    "algal-oil-epa-epea": "The body can use EPA from EPA-containing algal oils to make EPEA, a lipid involved in cell signalling.",
+    'algal-oil-dha-membranes': 'DHA is a structural fat in nerve-cell membranes. Algal oils that contain DHA provide it without fish. The amount varies by product.',
+    'algal-oil-epa-resolution': 'Algal oils with documented EPA supply a building block for signals involved in resolving inflammation and for EPEA, a lipid involved in cell signalling.',
   }}
   rows={[
+    {
+      id: 'algal-oil-dha-membranes',
+      brs: '1',
+      heading: 'Neurotransmitter regulation',
+      preview: 'DHA provision',
+      context: '',
+      kind: 'Substance',
+      title: 'DHA from algal oils with documented DHA',
+      target: 'BRS1–FM3–PM7',
+      url: '/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation',
+      contribution: 'DHA provides a structural constituent of neuronal membrane phospholipids.',
+      status: 'Admitted dietary input · Type A · Formulation-dependent · Unranked',
+      evidence: <><a href="#food-source-1">[1]</a>{' '}<a href="#food-source-2">[2]</a></>,
+      detail: <dl>
+        <dt>Input</dt><dd>DHA from authorised algal-oil formulations with documented DHA.</dd>
+        <dt>Input type</dt><dd>Type A dietary provision.</dd>
+        <dt>Biological role</dt><dd>DHA is incorporated into neuronal membrane phospholipids.</dd>
+        <dt>Evidence source</dt><dd>
+          <a href="/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation#pm7-f1">PM7-F1</a> · <a href="/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation#pm7-f2">PM7-F2</a> · <a href="/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation#pm7-f3">PM7-F3</a> · <a href="/docs/papers/BRAIN-Diet-References#mcnamara_role_2006">McNamara and Carlson (2006)</a> · <a href="/docs/papers/BRAIN-Diet-References#patrick_role_2019">Patrick (2019)</a> · <a href="/docs/papers/BRAIN-Diet-References#liu_higher_2014">Liu et al. (2014)</a> · <a href="#food-source-1">EU specification [1]</a> · <a href="#food-source-2">Arterburn et al. (2008) [2]</a>
+        </dd>
+        <dt>Limitation</dt><dd>The capsule comparison measured DHA in plasma and red blood cells, without measuring brain uptake or clinical effects. DHA content varies by product, so this unranked contribution has no general per-serving amount.</dd>
+        <dt>Dietary input</dt><dd>Admitted DHA provision for neuronal membrane incorporation.</dd>
+      </dl>,
+    },
     {
       id: 'algal-oil-epa-resolution',
       brs: '3',
@@ -175,39 +199,18 @@ DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA 
       title: 'EPA from EPA-containing algal oil',
       target: 'BRS3–FM3–PM8',
       url: '/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance',
-      contribution: "EPA is a building block for signals that help bring inflammation to a close. This contribution applies to EPA-containing algal oils.",
-      status: 'Admitted dietary input · Type A · Formulation-dependent · Unranked',
+      contribution: 'EPA supplies precursors for specialised pro-resolving mediators and the signalling lipid EPEA.',
+      status: 'Admitted dietary inputs · Formulation-dependent · Unranked',
       evidence: <><a href="#food-source-1">[1]</a>{' '}<a href="#food-source-5">[5]</a></>,
       detail: <dl>
         <dt>Input</dt><dd>EPA from formulations with documented EPA.</dd>
-        <dt>Input type</dt><dd>Type A substrate provision.</dd>
-        <dt>Biological role</dt><dd>EPA is a building block for signals that help bring inflammation to a close.</dd>
-        <dt>Evidence source</dt><dd><a href="/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance#pm8-f1">PM8-F1</a> · <a href="/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance#pm8-f2">PM8-F2</a> · <a href="#food-source-1">EU specification [1]</a> · <a href="#food-source-5">EFSA formulation assessment [5]</a></dd>
-        <dt>Limitation</dt><dd>EPA content depends on the product. DHA-only oils are outside this EPA relationship. This unranked contribution has no general per-serving amount.</dd>
-        <dt>Dietary input</dt><dd>Admitted EPA provision for the linked mechanism.</dd>
-      </dl>,
-    },
-    {
-      id: 'algal-oil-epa-epea',
-      brs: 'X',
-      accent: 'ecs',
-      heading: 'Cross-BRS mechanisms',
-      preview: 'EPA provision',
-      context: '',
-      kind: 'Substance',
-      title: 'EPA from EPA-containing algal oil',
-      target: 'BRS-X · ECS PM2',
-      url: '/docs/biological-targets/brs-x/ecs/fm1/brs-x-ecs-pm2-omega-3-derived-endocannabinoidome-signalling',
-      contribution: "The body can use EPA from EPA-containing algal oils to make EPEA, a lipid involved in cell signalling.",
-      status: 'Admitted dietary input · Type A · Formulation-dependent · Unranked',
-      evidence: <><a href="#food-source-1">[1]</a>{' '}<a href="#food-source-5">[5]</a></>,
-      detail: <dl>
-        <dt>Input</dt><dd>EPA from formulations with documented EPA.</dd>
-        <dt>Input type</dt><dd>Type A substrate provision.</dd>
-        <dt>Biological role</dt><dd>The body can use EPA from EPA-containing algal oils to make EPEA, a lipid involved in cell signalling.</dd>
-        <dt>Evidence source</dt><dd><a href="/docs/biological-targets/brs-x/ecs/fm1/brs-x-ecs-pm2-omega-3-derived-endocannabinoidome-signalling#pm2-f2">PM2-F2</a> · <a href="#food-source-1">EU specification [1]</a> · <a href="#food-source-5">EFSA formulation assessment [5]</a></dd>
-        <dt>Limitation</dt><dd>EPA content depends on the product. DHA-only oils are outside this EPA relationship. This unranked contribution has no general per-serving amount.</dd>
-        <dt>Dietary input</dt><dd>Admitted EPA provision for the linked mechanism.</dd>
+        <dt>Input type</dt><dd>Direct substrate provision for BRS3–FM3–PM8 and Type A precursor provision for the endocannabinoid system’s PM2.</dd>
+        <dt>Biological role</dt><dd>EPA supplies a precursor for specialised pro-resolving mediators and for EPEA.</dd>
+        <dt>Evidence source</dt><dd>
+          <a href="/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance#pm8-f1">PM8-F1</a> · <a href="/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance#pm8-f2">PM8-F2</a> · <a href="/docs/biological-targets/brs-x/ecs/fm1/brs-x-ecs-pm2-omega-3-derived-endocannabinoidome-signalling#pm2-f2">ECS PM2-F2</a> · <a href="/docs/papers/BRAIN-Diet-References#serhan_resolvins_2011">Serhan et al. (2011)</a> · <a href="/docs/papers/BRAIN-Diet-References#barden_short-term_2014">Barden et al. (2014)</a> · <a href="/docs/papers/BRAIN-Diet-References#pu_fatty_acid_ethanolamides_2016">Pu et al. (2016)</a> · <a href="/docs/papers/BRAIN-Diet-References#yang_omega3_endocannabinoids_2019">Yang et al. (2019)</a> · <a href="#food-source-1">EU specification [1]</a> · <a href="#food-source-5">EFSA formulation assessment [5]</a>
+        </dd>
+        <dt>Limitation</dt><dd>EPA content depends on the product. DHA-only oils are outside this EPA relationship. The evidence supports precursor provision. Effects on inflammation, neuronal EPEA production and clinical outcomes remain unestablished for these oils. This unranked contribution has no general per-serving amount.</dd>
+        <dt>Dietary input</dt><dd>Admitted EPA provision for both linked mechanisms.</dd>
       </dl>,
     },
   ]}

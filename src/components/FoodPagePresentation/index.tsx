@@ -395,7 +395,7 @@ function SelectedFoodEvidence({relationships, serving, consolidatedRelationships
     {relationships.map(relationship => {
       const id = foodSupplyAnchor(relationship.id);
       collectAnchor(id);
-      const supporting = consolidatedRelationships?.get(relationship.pm) ?? [];
+      const supporting = consolidatedRelationships?.get(relationship.id) ?? [];
       return <section key={id} id={id}>
         <h4>{relationship.input}</h4>
         {serving && <ServingProvision relationship={relationship} serving={serving} />}
@@ -640,7 +640,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         input.brs === relationship.brs && !principalPms.has(input.pm) &&
         supportingPms[relationship.id]?.includes(input.pm));
       if (!related.length) continue;
-      consolidatedRelationships.set(relationship.pm, related);
+      consolidatedRelationships.set(relationship.id, related);
       related.forEach(input => principalPms.add(input.pm));
 
     }
