@@ -103,6 +103,23 @@ Use Lucide React through the shared [PlatformIcons registry](../src/components/P
 
 Keep visible labels on navigation and heading icons. Treat those icons as decorative for assistive technology. Give an icon-only control an accessible name on the button or link and expose state on the control where relevant. Keep native keyboard and disclosure behaviour. Use Beef Liver and Beef Liver Pâté as the paired references before migrating further surfaces.
 
+### Constituent dietary pattern icons
+
+Use the shared `DietaryPatternIcon` with the canonical Blueprint pattern ID. The shared Dietary Pattern Contributions renderer places the icon immediately before the linked pattern title. The generated food presentation supplies the same pattern ID used for the title and BRS relevance, so food records need no icon configuration. Use the same registry for future recipe, menu, Blueprint, Wheel and training views.
+
+| Blueprint ID | Icon |
+|---|---|
+| `protein-diversity` | Lucide Blocks |
+| `marine-foods` | Lucide Fish |
+| `plant-diversity` | Lucide Sprout |
+| `one-carbon-and-phospholipid-support` | Lucide Network |
+| `antioxidant-network-support` | Lucide Shield Check |
+| `fermented-foods--provisional` | Fermentation jar in the Lucide outline style |
+| `mitochondrial-nutrient-complementarity` | Lucide Battery Charging |
+| `polyphenol-rich-foods` | Lucide Grape |
+
+Use 22 px, a 1.75 stroke and the surrounding text colour in both themes. Keep the existing linked text and BRS colour indicators.
+
 ### Food safety-priority placement
 
 The food-page schema defines the default reading sequence and the explicit `safety_priority` exception. Move existing guidance ahead of Key Nutritional Highlights only for a documented food-specific decision. Preserve heading anchors, logical reading order and normal keyboard navigation on desktop and mobile. The override applies only to food presentation.

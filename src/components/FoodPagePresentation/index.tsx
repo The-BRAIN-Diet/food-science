@@ -20,7 +20,7 @@ import scopes from '../../data/inputMappingScopes.mjs';
 import {foodDietaryRelationships} from '../../lib/foodDietaryProjection.mjs';
 import {constituentPattern, type PatternContribution} from '../../data/constituentPatternHealth';
 import './styles.css';
-import {PlatformIcon, type PlatformIconName} from '../PlatformIcons';
+import {DietaryPatternIcon, PlatformIcon, type PlatformIconName} from '../PlatformIcons';
 
 export const FoodHeroMedia = createContext<ReactNode>(null);
 
@@ -520,7 +520,7 @@ function PatternContributionsBlock({patterns}: {patterns: readonly PatternContri
         const title = name.replace(/\b[a-z]/g, (letter, index) =>
           /^(and|of|the|in|for)\b/.test(name.slice(index)) && index > 0 ? letter : letter.toUpperCase());
         return <li key={contribution.pattern}>
-          <strong><a href={href}>{title}</a></strong>
+          <strong><a href={href}><DietaryPatternIcon patternId={contribution.pattern} />{title}</a></strong>
           {contribution.alternativeDhaProvision && <small>Alternative DHA provision</small>}
           <p>{contribution.explanation}</p>
           {contribution.qualification && <small>{contribution.qualification}</small>}
