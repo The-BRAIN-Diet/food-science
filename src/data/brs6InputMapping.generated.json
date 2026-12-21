@@ -2913,6 +2913,61 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F19"
+        ],
+        "citation_keys": [
+          "allaire_compared_2016",
+          "baril_gravel_dha_canola_2015",
+          "gammelmark_fish_oil_adiponectin_2012",
+          "rausch_omega3_adipokines_2021"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM4)",
+      "pm": "BRS6-FM4-PM8",
+      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -3351,7 +3406,7 @@
   "pattern_candidates": [],
   "scope": "BRS6",
   "schema_version": 4,
-  "source_revision": 1797261077147.3496,
+  "source_revision": 0,
   "pilot_pms": [
     "BRS6-FM1-PM1",
     "BRS6-FM1-PM2",
@@ -7833,6 +7888,126 @@
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
           "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
           "substance_id": "dha-docosahexaenoic-acid",
           "food_id": "salmon",
@@ -8096,126 +8271,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Fish, tuna, fresh, bluefin, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "DHA (Docosahexaenoic Acid)"
-        },
-        {
-          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
-          "substance_id": "dha-docosahexaenoic-acid",
-          "food_id": "salmon",
-          "food_title": "Salmon",
-          "food_page": "/docs/foods/salmon",
-          "food_record": "docs/foods/salmon.md",
-          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-          "preparation": "cooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "range": null,
-              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation": "cooked",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "nutrition_value_reviews": [
-                {
-                  "title": "Astaxanthin amount: citation attachment pending",
-                  "substance_id": "astaxanthin",
-                  "section": "Bioactive compounds",
-                  "correction_status": "pending",
-                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
-                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
-                }
-              ],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "comparison_group": null,
-              "low": 1457,
-              "high": 1457,
-              "display": "1457 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
-            },
-            {
-              "key": "dha_cooked_usda_175168",
-              "label": "DHA (cooked salmon)",
-              "substance_id": "dha-docosahexaenoic-acid",
-              "value": 1457,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
-              "preparation_state": "cooked",
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "fdc_id": 175168,
-                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
-              },
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
-              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
-              "limitations": null
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/salmon.md#substance_relationships/DHA",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
-              "source_reference": "#food-source-6",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -15698,6 +15753,110 @@
       "qualification": []
     },
     {
+      "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 1457,
+          "high": 1457,
+          "display": "1457 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
       "substance_id": "dha-docosahexaenoic-acid",
       "food_id": "salmon",
@@ -16771,7 +16930,7 @@
       "id": "tart-cherry::magnesium::cherries sour red raw::raw",
       "substance_id": "magnesium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -20170,6 +20329,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "salmon::magnesium::fish salmon atlantic farmed raw::raw"
       ]
@@ -20528,7 +20688,7 @@
     },
     {
       "food_id": "tart-cherry",
-      "title": "Tart Cherry",
+      "title": "Sour Cherries (Tart Cherries)",
       "page": "/docs/foods/tart-cherry",
       "substance_ids": [
         "magnesium"
@@ -21039,9 +21199,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 179,
-    "quantified_observations": 169,
-    "qualitative_materials": 17,
+    "food_source_materials": 180,
+    "quantified_observations": 170,
+    "qualitative_materials": 18,
     "gaps": 9,
     "conflicts": 0
   }

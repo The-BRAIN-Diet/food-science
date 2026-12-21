@@ -1,0 +1,129 @@
+{
+  "version": 2,
+  "historicalBaseline": "c55b3e6d9615d80e320db40c0d83f992cea6347f",
+  "referenceRevisions": {
+    "blueberries": "cfda9a2855ec57b9cd8572ee686df70c8317e06e",
+    "kimchi": "cfda9a2855ec57b9cd8572ee686df70c8317e06e",
+    "brussels-sprouts": "cfda9a2855ec57b9cd8572ee686df70c8317e06e",
+    "algal-oil": "5563d3e20db43121b8937f049ae37cb2f25b66eb",
+    "rice": "cfda9a2855ec57b9cd8572ee686df70c8317e06e",
+    "almonds": "5563d3e20db43121b8937f049ae37cb2f25b66eb",
+    "bananas": "5563d3e20db43121b8937f049ae37cb2f25b66eb",
+    "anchovies": "5563d3e20db43121b8937f049ae37cb2f25b66eb"
+  },
+  "referenceContracts": {
+    "blueberries": {
+      "blob": "b3b67ecd30318aeb95662b39cbf43a19a81183ab",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "plant-diversity",
+        "antioxidant-network-support",
+        "polyphenol-rich-foods"
+      ]
+    },
+    "kimchi": {
+      "blob": "8f955064a8a5cd06cae3dc2047faf95feed48450",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "fermented-foods--provisional",
+        "plant-diversity"
+      ]
+    },
+    "brussels-sprouts": {
+      "blob": "e497fc997ecec1e1994fb79a27a7981a87bb0c85",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "plant-diversity",
+        "antioxidant-network-support",
+        "one-carbon-and-phospholipid-support"
+      ]
+    },
+    "algal-oil": {
+      "blob": "c570f87682432094a47408d50506af8648904e35",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "marine-foods"
+      ]
+    },
+    "rice": {
+      "blob": "49e49d63a08c726b05914d0d84be73ebe7d5b3f1",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": []
+    },
+    "almonds": {
+      "blob": "422f39f42e80e5ccfc835e3dac4c7c9671d1f65a",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "protein-diversity",
+        "plant-diversity",
+        "antioxidant-network-support",
+        "one-carbon-and-phospholipid-support"
+      ]
+    },
+    "bananas": {
+      "blob": "4ba28064663265aa47ae7acb8d6f205c49e6d4cf",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "plant-diversity",
+        "one-carbon-and-phospholipid-support"
+      ]
+    },
+    "anchovies": {
+      "blob": "d6c79221e4805c6aa512349af2868239e4ab7699",
+      "components": [
+        "FoodOverview",
+        "FoodPageLeadSections",
+        "FoodNutrition",
+        "BiologicalContributions",
+        "FoodBenefitSummarySlot"
+      ],
+      "patterns": [
+        "marine-foods",
+        "protein-diversity",
+        "antioxidant-network-support"
+      ]
+    }
+  }
+}

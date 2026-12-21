@@ -95,6 +95,7 @@ function importedStudyRecords(root, nodes, localName) {
     .flatMap(statement => [...statement.declarationList.declarations]);
   const initOf = name => declarations.find(item => item.name.getText(source) === name)?.initializer;
   const exported = source.statements.find(ts.isExportAssignment)?.expression;
+  let overlay = [];
   let array = exported && ts.isIdentifier(exported) ? initOf(exported.text) : exported;
   if (array && ts.isCallExpression(array) && ts.isPropertyAccessExpression(array.expression) &&
       array.expression.name.text === 'map' && ts.isIdentifier(array.expression.expression)) {
@@ -106,15 +107,21 @@ function importedStudyRecords(root, nodes, localName) {
           prop.expression.getText(source) === mapper.parameters[0].name.getText(source)) ||
         body.properties.some(prop => prop.name?.getText(source) === 'id') ||
         body.properties.filter(ts.isSpreadAssignment).length !== 1) return undefined;
+    overlay = body.properties.filter(ts.isPropertyAssignment);
+    if (overlay.some(prop => ['url','reference'].includes(prop.name?.getText(source)) &&
+        !(ts.isStringLiteral(prop.initializer) || /^\d+$/.test(prop.initializer.getText(source))))) return undefined;
     array = initOf(array.expression.expression.text);
   }
   if (array && ts.isAsExpression(array)) array = array.expression;
   if (!array || !ts.isArrayLiteralExpression(array)) return undefined;
   return array.elements.map(row => {
     if (!ts.isObjectLiteralExpression(row) || row.properties.some(ts.isSpreadAssignment)) return {};
-    const id = row.properties.find(prop => ts.isPropertyAssignment(prop) &&
-      (prop.name.text ?? prop.name.getText(source)) === 'id')?.initializer;
-    return {id: id && ts.isStringLiteral(id) ? id.text : undefined};
+    const field = name => [...row.properties,...overlay].filter(prop=>ts.isPropertyAssignment(prop) &&
+      (prop.name.text ?? prop.name.getText(source))===name).at(-1)?.initializer;
+    const id = field('id'), url = field('url'), ref = field('reference');
+    if ((url && !ts.isStringLiteral(url)) || (ref && !ts.isNumericLiteral(ref))) return {};
+    return {id:id && ts.isStringLiteral(id) ? id.text : undefined,
+      links:[url?.text,ref ? '#food-source-'+ref.text : null].filter(Boolean)};
   });
 }
 
@@ -136,6 +143,13 @@ function readPage(raw, root) {
     ? importedStudyRecords(root, children.flatMap(n => n.data?.estree?.body ?? []), studiesNode.name)
     : undefined;
   const studyIds = imported?.map(record=>record.id) ?? (studiesNode?.elements ?? []).map(row => property(row, 'id')?.value);
+  const studyDestinations = Object.fromEntries(imported ? imported.filter(record=>record.id).map(record=>[record.id,record.links]) : (studiesNode?.elements ?? []).flatMap(row => {
+    const id = property(row,'id')?.value;
+    const url = property(row,'url')?.value;
+    const reference = property(row,'reference')?.value;
+    const links = [url,Number.isInteger(reference) ? '#food-source-' + reference : null].filter(Boolean);
+    return id && links.length ? [[id,links]] : [];
+  }));
   const summaryIds = (summariesNode?.properties ?? []).map(p => p.key?.value ?? p.key?.name);
   const declarations = children.flatMap(n => n.data?.estree?.body ?? [])
     .flatMap(n => n.declaration?.declarations ?? []);
@@ -190,7 +204,7 @@ function readPage(raw, root) {
   const grams = property(declared, 'grams')?.value ?? Number(guidanceGrams);
   return {
     data, principals, additional, benefitIds: summaryBenefits ? benefitKeys(summaryBenefits) : publicBenefitIds,
-    publicBenefitIds, usesExplicitSummary: Boolean(summaryBenefits), studyIds, summaryIds, grams,
+    publicBenefitIds, usesExplicitSummary: Boolean(summaryBenefits), studyIds, studyDestinations, summaryIds, grams,
     hasAuthoredServing: Boolean(staticServing && attr('serving')?.name === 'benefitServing' &&
       property(declared, 'grams')?.type === 'Literal' &&
       (!guidanceGrams || portion.includes('{benefitServing.grams}') || Number(guidanceGrams) === grams)),

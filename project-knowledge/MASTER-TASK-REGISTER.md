@@ -6,6 +6,7 @@ The register tracks work across agents and worktrees. [Project context](../PROJE
 
 | Task | Status | Complete instructions and evidence |
 |---|---|---|
+| FOOD-CORRECTIVE-RECONCILIATION | Draft #284 reconciled with dormant #283 infrastructure. | Preserve scoped catalogue corrections and protected study-destination checks. Verify exact build and independent review before any release. Netlify builds remain stopped. |
 | FOOD-PATTERN-ICONS | Implementation on corrective draft #284. | Owner approved eight monochrome icons from the shared registry. Verify desktop, mobile, both themes and preservation of scientific data. Submit exact diff and renders for independent review. Keep #283 pinned and previews suppressed. |
 | FOOD-SELECTION-GATE | Independent source PASS, 18 December 2026. | GPT accepted 67 A–F foods and 748 dispositions, with 47 of 47 flagged relationships resolved. Reviewed principal rows now form the omission baseline. See the [audit](../review/food-health-benefit-a-f-audit.md). |
 | FOOD-GI | Source closeout, 18 December 2026. | Independent review confirmed 65 dispositions and five principal contributions. Both final attribution edits completed and targeted checks passed. See the [G–I review](../review/food-gi-review.md). Publication pending owner approval. |

@@ -1,0 +1,78 @@
+# Inactive review copy. A separately authorised integration can install it.
+name: Protected food acceptance and Netlify draft handoff
+on:
+  workflow_dispatch:
+    inputs:
+      candidate-sha:
+        required: true
+        type: string
+      approval-run-id:
+        required: true
+        type: string
+      upload-draft:
+        description: Upload verified files to an unpublished Netlify draft
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  actions: read
+jobs:
+  guard:
+    if: github.ref == 'refs/heads/main' && github.ref_protected
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate immutable inputs
+        env:
+          CANDIDATE: ${{ inputs.candidate-sha }}
+          APPROVAL_RUN: ${{ inputs.approval-run-id }}
+        run: |
+          [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$APPROVAL_RUN" =~ ^[0-9]+$ ]]
+  verify:
+    needs: guard
+    uses: ./.github/workflows/food-page-acceptance.yml
+    with:
+      candidate-sha: ${{ inputs.candidate-sha }}
+      approval-run-id: ${{ inputs.approval-run-id }}
+  netlify-draft:
+    if: inputs.upload-draft
+    needs: verify
+    environment: netlify-verified-draft
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci --ignore-scripts
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.candidate-sha }}
+          path: candidate-source
+          persist-credentials: false
+      - name: Resolve verified candidate tree
+        id: candidate
+        env:
+          CANDIDATE: ${{ inputs.candidate-sha }}
+        run: |
+          test "$(git -C candidate-source rev-parse HEAD)" = "$CANDIDATE"
+          echo "tree=$(git -C candidate-source rev-parse HEAD^{tree})" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          name: food-page-publication-artifact
+          path: ${{ runner.temp }}/food-upload
+          run-id: ${{ inputs.approval-run-id }}
+          github-token: ${{ github.token }}
+      - name: Submit only the verified files to a Netlify draft
+        env:
+          NETLIFY_ISOLATED_SITE_NAME: ${{ vars.NETLIFY_ISOLATED_SITE_NAME }}
+          NETLIFY_SITE_ID: ${{ vars.NETLIFY_SITE_ID }}
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          VERIFIED_BUILD_DIGEST: ${{ needs.verify.outputs.verified-build-digest }}
+          FOOD_UPLOAD_ROUTING_DIGEST: ${{ vars.FOOD_UPLOAD_ROUTING_DIGEST }}
+          FOOD_UPLOAD_DIRECTORY: ${{ runner.temp }}/food-upload
+          FOOD_UPLOAD_CANDIDATE_TREE: ${{ steps.candidate.outputs.tree }}
+        run: node scripts/netlify-verified-upload.mjs

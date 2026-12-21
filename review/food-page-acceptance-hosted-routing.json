@@ -1,0 +1,887 @@
+{
+  "revision": "9c122d87ec9579089dcb4462840720d792306a29",
+  "deploy": "6b28146f9b053982f9882539",
+  "method": "Single GET per exact path or representative wildcard path. No redirect following. Rule numbers use source order. A matching response for overlapping rules does not establish which rule fired.",
+  "probes": [
+    {
+      "rule": 1,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/therapeutic-areas",
+      "expectedStatus": 404,
+      "expectedTarget": "/404.html",
+      "observedStatus": 404,
+      "observedLocation": "",
+      "match": true
+    },
+    {
+      "rule": 1,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/therapeutic-areas",
+      "expectedStatus": 404,
+      "expectedTarget": "/404.html",
+      "observedStatus": 404,
+      "observedLocation": "",
+      "match": true
+    },
+    {
+      "rule": 2,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/therapeutic-areas/routing-audit-example",
+      "expectedStatus": 404,
+      "expectedTarget": "/404.html",
+      "observedStatus": 404,
+      "observedLocation": "",
+      "match": true
+    },
+    {
+      "rule": 2,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/therapeutic-areas/routing-audit-example",
+      "expectedStatus": 404,
+      "expectedTarget": "/404.html",
+      "observedStatus": 404,
+      "observedLocation": "",
+      "match": true
+    },
+    {
+      "rule": 3,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks/neuroeshot-roe",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 3,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks/neuroeshot-roe",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 4,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks/neuroeshot-roe/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 4,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks/neuroeshot-roe/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 5,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/drinks/neuroeshot-roe",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 5,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/drinks/neuroeshot-roe",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 6,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/drinks/neuroeshot-roe/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 6,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/drinks/neuroeshot-roe/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/neuroeshot-roe/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/neuroeshot-roe/",
+      "match": true
+    },
+    {
+      "rule": 7,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Breakfast",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/breakfast/",
+      "match": true
+    },
+    {
+      "rule": 7,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Breakfast",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/breakfast/",
+      "match": true
+    },
+    {
+      "rule": 8,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Breakfast/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/breakfast/",
+      "match": true
+    },
+    {
+      "rule": 8,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Breakfast/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/breakfast/",
+      "match": true
+    },
+    {
+      "rule": 9,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Breakfast/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/breakfast/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 9,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Breakfast/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/breakfast/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 10,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Breakfast/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/breakfast/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 10,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Breakfast/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/breakfast/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/breakfast/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 11,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Lunch",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/lunch/",
+      "match": true
+    },
+    {
+      "rule": 11,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Lunch",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/lunch/",
+      "match": true
+    },
+    {
+      "rule": 12,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Lunch/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/lunch/",
+      "match": true
+    },
+    {
+      "rule": 12,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Lunch/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/lunch/",
+      "match": true
+    },
+    {
+      "rule": 13,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Lunch/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/lunch/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 13,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Lunch/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/lunch/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 14,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Lunch/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/lunch/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 14,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Lunch/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/lunch/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/lunch/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 15,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Dinner",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/dinner/",
+      "match": true
+    },
+    {
+      "rule": 15,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Dinner",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/dinner/",
+      "match": true
+    },
+    {
+      "rule": 16,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Dinner/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/dinner/",
+      "match": true
+    },
+    {
+      "rule": 16,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Dinner/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/dinner/",
+      "match": true
+    },
+    {
+      "rule": 17,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Dinner/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/dinner/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 17,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Dinner/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/dinner/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 18,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Dinner/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/dinner/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 18,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Dinner/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/dinner/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/dinner/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 19,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/drinks/",
+      "match": true
+    },
+    {
+      "rule": 19,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/drinks/",
+      "match": true
+    },
+    {
+      "rule": 20,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/drinks/",
+      "match": true
+    },
+    {
+      "rule": 20,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/drinks/",
+      "match": true
+    },
+    {
+      "rule": 21,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/drinks/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 21,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/drinks/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 22,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Drinks/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/drinks/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 22,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Drinks/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/drinks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/drinks/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 23,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Snacks",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/",
+      "match": true
+    },
+    {
+      "rule": 23,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Snacks",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/",
+      "match": true
+    },
+    {
+      "rule": 24,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Snacks/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/",
+      "match": true
+    },
+    {
+      "rule": 24,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Snacks/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/",
+      "match": true
+    },
+    {
+      "rule": 25,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Snacks/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 25,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Snacks/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 26,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Snacks/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/snacks/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 26,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Snacks/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/snacks/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/snacks/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 27,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Side-dishes",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/",
+      "match": true
+    },
+    {
+      "rule": 27,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Side-dishes",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/",
+      "match": true
+    },
+    {
+      "rule": 28,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Side-dishes/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/",
+      "match": true
+    },
+    {
+      "rule": 28,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Side-dishes/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/",
+      "match": true
+    },
+    {
+      "rule": 29,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Side-dishes/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 29,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Side-dishes/routing-audit-example/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/routing-audit-example//",
+      "match": false
+    },
+    {
+      "rule": 30,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/recipes/Side-dishes/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 30,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/recipes/Side-dishes/routing-audit-example",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/routing-audit-example/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/routing-audit-example/",
+      "match": true
+    },
+    {
+      "rule": 31,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/foods/lupin-beans",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/foods/lupins/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/foods/lupins/",
+      "match": true
+    },
+    {
+      "rule": 31,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/foods/lupin-beans",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/foods/lupins/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/foods/lupins/",
+      "match": true
+    },
+    {
+      "rule": 32,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/foods/lupin-beans/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/foods/lupins/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/foods/lupins/",
+      "match": true
+    },
+    {
+      "rule": 32,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/foods/lupin-beans/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/foods/lupins/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/foods/lupins/",
+      "match": true
+    },
+    {
+      "rule": 33,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/beta-glucan",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/beta-glucans/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/beta-glucans/",
+      "match": true
+    },
+    {
+      "rule": 33,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/beta-glucan",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/beta-glucans/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/beta-glucans/",
+      "match": true
+    },
+    {
+      "rule": 34,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/beta-glucan/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/beta-glucans/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/beta-glucans/",
+      "match": true
+    },
+    {
+      "rule": 34,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/beta-glucan/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/beta-glucans/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/beta-glucans/",
+      "match": true
+    },
+    {
+      "rule": 35,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/folate",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/vitamin-b9/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/vitamin-b9/",
+      "match": true
+    },
+    {
+      "rule": 35,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/folate",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/vitamin-b9/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/vitamin-b9/",
+      "match": true
+    },
+    {
+      "rule": 36,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/folate/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/vitamin-b9/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/vitamin-b9/",
+      "match": true
+    },
+    {
+      "rule": 36,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/folate/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/vitamin-b9/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/vitamin-b9/",
+      "match": true
+    },
+    {
+      "rule": 37,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/diterpene",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/terpene/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/terpene/",
+      "match": true
+    },
+    {
+      "rule": 37,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/diterpene",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/terpene/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/terpene/",
+      "match": true
+    },
+    {
+      "rule": 38,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/diterpene/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/terpene/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/terpene/",
+      "match": true
+    },
+    {
+      "rule": 38,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/diterpene/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/terpene/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/terpene/",
+      "match": true
+    },
+    {
+      "rule": 39,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/flavanone",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/flavonoid/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/flavonoid/",
+      "match": true
+    },
+    {
+      "rule": 39,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/flavanone",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/flavonoid/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/flavonoid/",
+      "match": true
+    },
+    {
+      "rule": 40,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/flavanone/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/flavonoid/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/flavonoid/",
+      "match": true
+    },
+    {
+      "rule": 40,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/flavanone/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/flavonoid/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/flavonoid/",
+      "match": true
+    },
+    {
+      "rule": 41,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/nucleoside",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/uridine/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/uridine/",
+      "match": true
+    },
+    {
+      "rule": 41,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/nucleoside",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/uridine/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/uridine/",
+      "match": true
+    },
+    {
+      "rule": 42,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/nucleoside/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/uridine/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/tags/uridine/",
+      "match": true
+    },
+    {
+      "rule": 42,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/nucleoside/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/tags/uridine/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/tags/uridine/",
+      "match": true
+    },
+    {
+      "rule": 43,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/roast",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "match": true
+    },
+    {
+      "rule": 43,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/roast",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "match": true
+    },
+    {
+      "rule": 44,
+      "host": "https://thebraindiet.org",
+      "path": "/docs/tags/roast/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "observedStatus": 301,
+      "observedLocation": "https://thebraindiet.org/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "match": true
+    },
+    {
+      "rule": 44,
+      "host": "https://6b28146f9b053982f9882539--food-science.netlify.app",
+      "path": "/docs/tags/roast/",
+      "expectedStatus": 301,
+      "expectedTarget": "/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "observedStatus": 301,
+      "observedLocation": "https://6b28146f9b053982f9882539--food-science.netlify.app/docs/recipes/side-dishes/saffron-roast-potatoes/",
+      "match": true
+    }
+  ]
+}

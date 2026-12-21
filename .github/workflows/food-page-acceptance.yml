@@ -1,0 +1,116 @@
+name: Food page acceptance
+on:
+  workflow_call:
+    inputs:
+      candidate-sha:
+        required: true
+        type: string
+      approval-run-id:
+        required: true
+        type: string
+      review-mode:
+        type: string
+        default: fresh
+    outputs:
+      verified-build-digest:
+        value: ${{ jobs.verify.outputs.build-digest }}
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    outputs:
+      build-digest: ${{ steps.acceptance.outputs.build-digest }}
+    env:
+      FOOD_ACCEPTANCE_REVIEW_MODE: ${{ inputs.review-mode }}
+      FOOD_ACCEPTANCE_RECEIPT_DIR: ${{ runner.temp }}/food-build-receipt
+      FOOD_ACCEPTANCE_BASELINE_APPROVAL_DIR: ${{ runner.temp }}/food-review-baseline
+      FOOD_ACCEPTANCE_BASELINE_ARTIFACT_DIR: ${{ runner.temp }}/food-build-baseline
+      FOOD_ACCEPTANCE_BUILD_PUBLIC_KEY: ${{ vars.FOOD_ACCEPTANCE_BUILD_PUBLIC_KEY }}
+      FOOD_ACCEPTANCE_APPROVAL_DIR: ${{ runner.temp }}/food-approval
+      FOOD_ACCEPTANCE_BUILD_DIR: ${{ runner.temp }}/food-build
+      FOOD_ACCEPTANCE_PUBLISHED_BUILD_DIR: ${{ runner.temp }}/food-published-baseline
+      FOOD_ACCEPTANCE_PUBLISHED_BUILD_DIGEST: ${{ vars.FOOD_ACCEPTANCE_PUBLISHED_BUILD_DIGEST }}
+      FOOD_ACCEPTANCE_PUBLISHED_REVISION: ${{ vars.FOOD_ACCEPTANCE_PUBLISHED_REVISION }}
+      FOOD_ACCEPTANCE_PLAYWRIGHT: ${{ runner.temp }}/food-browser/node_modules/playwright/index.mjs
+      FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY: ${{ vars.FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ vars.FOOD_ACCEPTANCE_TRUSTED_VERIFIER_SHA }}
+          path: verifier
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Require an explicitly pinned trusted verifier
+        env:
+          TRUSTED_SHA: ${{ vars.FOOD_ACCEPTANCE_TRUSTED_VERIFIER_SHA }}
+        run: |
+          test "$(git -C verifier rev-parse HEAD)" = "$TRUSTED_SHA"
+          test -n "$FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY"
+          case "$FOOD_ACCEPTANCE_REVIEW_MODE" in fresh|reuse) ;; *) exit 1 ;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.candidate-sha }}
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install only protected verifier dependencies
+        working-directory: verifier
+        run: |
+          npm ci --ignore-scripts
+          npm install --prefix "$RUNNER_TEMP/food-browser" --ignore-scripts --no-save playwright@1.58.2
+          "$RUNNER_TEMP/food-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - uses: actions/download-artifact@v4
+        if: inputs.review-mode == 'fresh'
+        with:
+          name: food-page-independent-approval
+          path: ${{ env.FOOD_ACCEPTANCE_APPROVAL_DIR }}
+          run-id: ${{ inputs.approval-run-id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: food-page-publication-artifact
+          path: ${{ env.FOOD_ACCEPTANCE_BUILD_DIR }}
+          run-id: ${{ inputs.approval-run-id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: inputs.review-mode == 'reuse'
+        with:
+          name: food-page-build-receipt
+          path: ${{ env.FOOD_ACCEPTANCE_RECEIPT_DIR }}
+          run-id: ${{ inputs.approval-run-id }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: inputs.review-mode == 'reuse'
+        with:
+          name: food-page-independent-approval
+          path: ${{ env.FOOD_ACCEPTANCE_BASELINE_APPROVAL_DIR }}
+          run-id: ${{ vars.FOOD_ACCEPTANCE_REVIEW_BASELINE_RUN_ID }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        if: inputs.review-mode == 'reuse'
+        with:
+          name: food-page-publication-artifact
+          path: ${{ env.FOOD_ACCEPTANCE_BASELINE_ARTIFACT_DIR }}
+          run-id: ${{ vars.FOOD_ACCEPTANCE_REVIEW_BASELINE_RUN_ID }}
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: food-page-published-baseline
+          path: ${{ env.FOOD_ACCEPTANCE_PUBLISHED_BUILD_DIR }}
+          run-id: ${{ vars.FOOD_ACCEPTANCE_PUBLISHED_RUN_ID }}
+          github-token: ${{ github.token }}
+      - name: Replay required interactions on the exact publication artifact
+        working-directory: candidate
+        run: node ../verifier/scripts/replay-food-publication.mjs
+      - name: Verify the exact candidate and publication artifact
+        id: acceptance
+        working-directory: candidate
+        env:
+          CANDIDATE_SHA: ${{ inputs.candidate-sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+          node ../verifier/scripts/accept-food-pages.mjs > "$RUNNER_TEMP/food-verdict.json"
+          jq -er '"build-digest=" + .buildDigest' "$RUNNER_TEMP/food-verdict.json" >> "$GITHUB_OUTPUT"
+          cat "$RUNNER_TEMP/food-verdict.json"
