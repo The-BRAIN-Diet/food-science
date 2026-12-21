@@ -3,15 +3,16 @@ import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {fileURLToPath} from 'node:url';
-import {readApproval,assertRendered} from './lib/food-page-approval.mjs';
+import {assertRendered} from './lib/food-page-approval.mjs';
 import {inspectEffectiveBuild,assertProductionScope} from './lib/food-artifact-policy.mjs';
+import {readFoodApprovalForCandidate} from './lib/food-review-reuse.mjs';
 import {assertBuiltRoster} from './lib/food-release-inventory.mjs';
 
 const fixture = process.argv.includes('--fixture');
 const candidateTree=execFileSync('git',['rev-parse','HEAD^{tree}'],{encoding:'utf8'}).trim();
 const {FOOD_ACCEPTANCE_APPROVAL_DIR:directory,FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY:key,
   FOOD_ACCEPTANCE_BUILD_DIR:artifact}=process.env;
-const bundle=readApproval(directory,key,candidateTree);
+const bundle=readFoodApprovalForCandidate({candidate:process.cwd(),candidateTree,artifact,directory,key,fixture});
 const {approval}=bundle;
 if (approval.scope !== (fixture ? 'fixture' : 'production')) throw Error('FP-01: approval scope does not match the protected invocation');
 if (bundle.mode !== 'inspected-artifact') throw Error('FP-12: URL-mode browser evidence is diagnostic only');

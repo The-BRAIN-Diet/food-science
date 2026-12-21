@@ -5,7 +5,8 @@ import {assertProductionScope, patternIdsProtected} from './lib/food-artifact-po
 import {fileURLToPath} from 'node:url';
 import {requiredReferences, inspectBuild, assertBuiltRoster, sourceInventory, historicalProseIssues, evidenceIdentity, inventoryIssues, renderedInventoryIssues} from './lib/food-release-inventory.mjs';
 import {isDeepStrictEqual} from 'node:util';
-import {digest, readApproval, assertRendered, assertRoster, panelIssues} from './lib/food-page-approval.mjs';
+import {digest, assertRendered, assertRoster, panelIssues} from './lib/food-page-approval.mjs';
+import {readFoodApprovalForCandidate} from './lib/food-review-reuse.mjs';
 import {foodRecord, acceptanceIssues} from './lib/food-page-acceptance.mjs';
 import {runCanonicalValidation, runCitationIntegrityValidation, getFoodSlugs} from './lib/food-page-validation.mjs';
 import {selectionInventory, runHealthBenefitSelectionValidation} from './lib/food-benefit-selection.mjs';
@@ -57,8 +58,11 @@ for (const [slug, revision] of Object.entries(config.referenceRevisions)) {
   if (!isDeepStrictEqual(actual,contract)) throw Error('FP-01: approved reference pin mismatch: ' + slug);
 }
 if (!diagnostics && git(['status','--porcelain']).trim()) throw Error('FP-02: candidate checkout is not clean');
-const bundle = diagnostics ? null : readApproval(
-  process.env.FOOD_ACCEPTANCE_APPROVAL_DIR, process.env.FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY, candidateTree);
+const bundle = diagnostics ? null : readFoodApprovalForCandidate({
+  candidate: root, candidateTree, artifact: process.env.FOOD_ACCEPTANCE_BUILD_DIR,
+  directory: process.env.FOOD_ACCEPTANCE_APPROVAL_DIR, key: process.env.FOOD_ACCEPTANCE_REVIEW_PUBLIC_KEY,
+  fixture: process.argv.includes('--fixture'),
+});
 const review = bundle?.approval;
 let build;
 if (bundle) {

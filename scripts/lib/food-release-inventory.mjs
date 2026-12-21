@@ -43,7 +43,8 @@ function inspectBuildFiles(directory, candidateTree, historical) {
     const refresh = /<meta(?=[^>]*\bhttp-equiv=["']refresh["'])[^>]*\bcontent=["']\s*0\s*;\s*url=([^"']+)["'][^>]*>/i.exec(html);
     if (refresh) redirects.set(route[1],refresh[1].trim());
   }
-  return {routes, redirects, fileCount: files.length, digest:digest(JSON.stringify(files.sort().map(file => [file,digest(read(file))])))};
+  const fileDigests = new Map(files.sort().map(file => [file, digest(read(file))]));
+  return {routes, redirects, fileDigests, fileCount: files.length, digest: digest(JSON.stringify([...fileDigests]))};
 }
 
 export function inspectBuild(directory, candidateTree) {

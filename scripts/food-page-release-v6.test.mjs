@@ -141,6 +141,43 @@ test('paired production run verifies selected relationship, imported study, exac
   assert.deepEqual(verdict.pages.map(page=>page.status),['PASS','PASS']);
   assert.equal(verdict.buildDigest,replayResult.buildDigest);
   t.diagnostic(JSON.stringify({replay:replayResult,source:verdict}));
+  const reuseSource = path.join(dir,'reuse-source');
+  const reuseArtifact = path.join(dir,'reuse-artifact');
+  const receiptDir = path.join(dir,'build-receipt');
+  await run('git',['clone','--quiet','--shared',cwd,reuseSource]);
+  const reuseGit = (...args) => execFileSync('git',args,{cwd:reuseSource,encoding:'utf8'}).trim();
+  reuseGit('config','user.name','Review fixture');
+  reuseGit('config','user.email','fixture@example.invalid');
+  await fs.mkdir(path.join(reuseSource,'docs/recipes'),{recursive:true});
+  await fs.writeFile(path.join(reuseSource,'docs/recipes/fixture.md'),'# Isolated recipe fixture\n');
+  reuseGit('add','docs/recipes/fixture.md');
+  reuseGit('commit','-qm','Recipe-only fixture');
+  const firstSha = reuseGit('rev-parse','HEAD');
+  const reuseTree = reuseGit('rev-parse','HEAD^{tree}');
+  reuseGit('commit','--allow-empty','-qm','Refreshed merge SHA, identical tree');
+  assert.notEqual(reuseGit('rev-parse','HEAD'),firstSha);
+  assert.equal(reuseGit('rev-parse','HEAD^{tree}'),reuseTree);
+
+  await fs.cp(artifact,reuseArtifact,{recursive:true});
+  await fs.writeFile(path.join(reuseArtifact,'food-page-acceptance-build.json'),JSON.stringify({candidateTree:reuseTree}));
+  await fs.mkdir(path.join(reuseArtifact,'docs/recipes/fixture'),{recursive:true});
+  await fs.writeFile(path.join(reuseArtifact,'docs/recipes/fixture/index.html'),'<h1>Isolated recipe fixture</h1>');
+  const reuseBuild = inspectEffectiveBuild(reuseArtifact,reuseSource,reuseTree);
+  const builder = generateKeyPairSync('ed25519');
+  const receipt = Buffer.from(JSON.stringify({version:1,purpose:'food-review-reuse-build',governance:'PASS',
+    baselineRevision:revision,baselineDigest:build.digest,candidateTree:reuseTree,buildDigest:reuseBuild.digest}));
+  await fs.mkdir(receiptDir);
+  await fs.writeFile(path.join(receiptDir,'build.json'),receipt);
+  await fs.writeFile(path.join(receiptDir,'build.sig'),sign(null,receipt,builder.privateKey));
+  const reuseEnv = {...env,FOOD_ACCEPTANCE_REVIEW_MODE:'reuse',FOOD_ACCEPTANCE_BUILD_DIR:reuseArtifact,
+    FOOD_ACCEPTANCE_BASELINE_APPROVAL_DIR:approvalDir,FOOD_ACCEPTANCE_BASELINE_ARTIFACT_DIR:artifact,
+    FOOD_ACCEPTANCE_RECEIPT_DIR:receiptDir,FOOD_ACCEPTANCE_BUILD_PUBLIC_KEY:builder.publicKey.export({format:'pem',type:'spki'})};
+  for (const script of ['replay-food-publication.mjs','accept-food-pages.mjs']) {
+    const {stdout} = await run(process.execPath,[path.join(root,'scripts',script)],{cwd:reuseSource,env:reuseEnv});
+    assert.equal(JSON.parse(stdout).buildDigest,reuseBuild.digest);
+  }
+  t.diagnostic('Both production commands accepted unchanged food review on the refreshed recipe-only fixture and exact build '+reuseBuild.digest);
+
   assert.deepEqual(parsed['gate-mussel'].page.studyDestinations['gate-mussel-evidence'],[importedDestination,'#food-source-1']);
   assert(parsed['gate-mussel'].page.principals.includes(relationshipId));
   const actual=parsed['gate-mussel'], signed=approvedFoods['gate-mussel'].inventory;
