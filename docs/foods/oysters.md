@@ -330,7 +330,7 @@ export const oysterOmega3Keys = ['epa_mg', 'dha_mg', 'epa_cooked_usda_174250', '
 export const oysterOmega3Records = [
   {label: 'Eastern, raw', reference: '#food-source-5', epa: frontMatter.nutrition_per_100g.epa_mg, dha: frontMatter.nutrition_per_100g.dha_mg},
   {label: 'Pacific, raw', reference: '#food-source-8', epa: 438, dha: 250},
-  {label: 'Pacific, cooked', reference: '#food-source-3',
+  {label: 'Pacific, cooked (USDA estimate)', reference: '#food-source-3',
     epa: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['epa_mg', 'epa_cooked_usda_174250'].includes(row.key)).value,
     dha: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['dha_mg', 'dha_cooked_usda_174250'].includes(row.key)).value},
 ]
@@ -341,7 +341,9 @@ export const oysterNutritionDisplay = {
   nutrition_supplementary_sources: frontMatter.nutrition_supplementary_sources.filter(row => !oysterOmega3Keys.includes(row.key)),
 }
 
-export const oysterOmega3BarScale = 280 / 1400
+export const oysterOmega3ChartRecords = oysterOmega3Records.slice(0, 2)
+
+export const oysterOmega3BarScale = 280 / 700
 
 <FoodNutrition>
 
@@ -349,7 +351,7 @@ export const oysterOmega3BarScale = 280 / 1400
 
 ### EPA and DHA across oyster records
 
-Amounts are in mg per 100 g of edible oyster flesh.
+Amounts are in mg per 100 g of edible oyster flesh. The Pacific cooked figure is a USDA estimate. The cooked EPA and DHA entries have zero data points, so the table does not show a measured effect of cooking [[3]](#food-source-3) [[8]](#food-source-8).
 
 <table>
   <thead><tr><th scope="col">USDA oyster record</th><th scope="col">EPA</th><th scope="col">DHA</th><th scope="col">EPA + DHA</th></tr></thead>
@@ -364,11 +366,11 @@ Amounts are in mg per 100 g of edible oyster flesh.
 </table>
 
 <figure className="scientific-lesson-concept-chart">
-  <figcaption>EPA and DHA in each USDA record (mg per 100 g edible portion)</figcaption>
-  <svg viewBox="0 0 474 155" role="img" aria-labelledby="oyster-omega3-title oyster-omega3-desc" fontSize="13">
-    <title id="oyster-omega3-title">EPA and DHA across oyster records</title>
-    <desc id="oyster-omega3-desc">{oysterOmega3Records.map(({label, epa, dha}) => label + ': ' + epa + ' mg EPA and ' + dha + ' mg DHA').join('. ')}</desc>
-    {oysterOmega3Records.map(({label, epa, dha}, index) => {
+  <figcaption>EPA and DHA in the two raw USDA records (mg per 100 g edible portion)</figcaption>
+  <svg viewBox="0 0 474 120" role="img" aria-labelledby="oyster-omega3-title oyster-omega3-desc" fontSize="13">
+    <title id="oyster-omega3-title">EPA and DHA in the raw Eastern and Pacific oyster records</title>
+    <desc id="oyster-omega3-desc">{oysterOmega3ChartRecords.map(({label, epa, dha}) => label + ': ' + epa + ' mg EPA and ' + dha + ' mg DHA').join('. ')}</desc>
+    {oysterOmega3ChartRecords.map(({label, epa, dha}, index) => {
       const y = 10 + index * 36;
       const epaWidth = epa * oysterOmega3BarScale;
       const dhaWidth = dha * oysterOmega3BarScale;
@@ -379,14 +381,14 @@ Amounts are in mg per 100 g of edible oyster flesh.
         <text x={132 + epaWidth + dhaWidth} y={y + 15} fill="currentColor">{(epa + dha).toLocaleString('en-GB')}</text>
       </g>;
     })}
-    <rect x="124" y="126" width="13" height="13" fill="var(--ifm-color-primary)" />
-    <text x="143" y="137" fill="currentColor">EPA</text>
-    <rect x="189" y="126" width="13" height="13" fill="currentColor" opacity="0.45" />
-    <text x="208" y="137" fill="currentColor">DHA</text>
+    <rect x="124" y="90" width="13" height="13" fill="var(--ifm-color-primary)" />
+    <text x="143" y="101" fill="currentColor">EPA</text>
+    <rect x="189" y="90" width="13" height="13" fill="currentColor" opacity="0.45" />
+    <text x="208" y="101" fill="currentColor">DHA</text>
   </svg>
 </figure>
 
-The USDA records describe specific oyster forms. Cooked Pacific oysters have a higher concentration per 100 g in these records. The figures alone cannot establish how cooking changes the amount of omega-3 in an individual oyster.
+**Comparison by oyster.** USDA lists one medium Pacific oyster as 50 g raw or 25 g cooked. Both reference entries give about 344 mg of EPA and DHA combined per medium oyster [[3]](#food-source-3) [[8]](#food-source-8). These are database household measures. The cooked estimate does not establish how much omega-3 an oyster retains during cooking.
 
 </FoodNutrition>
 
@@ -435,7 +437,7 @@ The USDA records describe specific oyster forms. Cooked Pacific oysters have a h
 
 <span id="food-source-3" />
 
-[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The USDA record reports EPA and DHA for moist-heat cooked Pacific oysters. Its 85 g measure is three ounces of the edible cooked product. [USDA composition record](https://fdc.nal.usda.gov/food-details/174250/nutrients).
+[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The cooked EPA and DHA rows (1843337 and 1843335) have zero data points. The SR28 report describes zero-point values as calculated or estimated. USDA household row 94021 uses 25 g for one medium cooked Pacific oyster. [USDA SR28 table and data-point note](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf#page=700).
 
 <span id="food-source-4" />
 
@@ -456,4 +458,4 @@ The USDA records describe specific oyster forms. Cooked Pacific oysters have a h
 
 <span id="food-source-8" />
 
-[8] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, raw, FDC 174219](/docs/papers/BRAIN-Diet-References#usda_sr_food_174219). SR Legacy composition for the raw edible portion.
+[8] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, raw, FDC 174219](/docs/papers/BRAIN-Diet-References#usda_sr_food_174219). SR Legacy composition for the raw edible portion. EPA and DHA rows 1841300 and 1841298 each report two data points. Household row 93962 lists 50 g for one medium raw Pacific oyster.
