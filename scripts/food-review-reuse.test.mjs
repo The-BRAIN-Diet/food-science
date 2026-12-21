@@ -19,7 +19,8 @@ test('scope is conservative for mixed, scientific, shared assets and changed foo
   const recipeSource = 'docs/recipes/lunch/example.md';
   const check = (sourceChanges, build = candidate) =>
     assertFoodReviewReusable({sourceChanges, baseline, candidate: build});
-  assert.doesNotThrow(() => check([recipeSource, 'README.md']));
+  assert.doesNotThrow(() => check([recipeSource, 'README.md'], baseline));
+  assert.throws(() => check([recipeSource]), /linked HTML unavailable/);
   assert.throws(() => check([recipeSource, 'docs/foods/apples.md']), /source change/);
   assert.throws(() => check([recipeSource, 'docs/biological-targets/brs1/pm.md']), /source change/);
   assert.throws(() => check([recipeSource, 'src/components/RecipeCard.tsx']), /source change/);
@@ -58,8 +59,8 @@ test('protected receipt and prior food approval carry forward across identical m
   const baselineArtifact = path.join(temp, 'baseline');
   for (const [dir, tree, html] of [[artifact, candidateTree, 'new'], [baselineArtifact, baselineTree, 'old']]) {
     write(dir, 'food-page-acceptance-build.json', JSON.stringify({candidateTree: tree}));
-    write(dir, 'docs/foods/apples/index.html', 'unchanged');
-    write(dir, 'docs/recipes/lunch/example/index.html', html);
+    write(dir, 'docs/foods/apples/index.html', '<a href="/docs/recipes/lunch/example/#preparation">Recipe</a>');
+    write(dir, 'docs/recipes/lunch/example/index.html', '<h2 id="preparation">' + html + '</h2>');
   }
   const baselineDigest = inspectBuild(baselineArtifact, baselineTree).digest;
   const buildDigest = inspectBuild(artifact, candidateTree).digest;
@@ -89,6 +90,23 @@ test('protected receipt and prior food approval carry forward across identical m
   git('commit', '--allow-empty', '-qm', 'Refreshed merge SHA, identical tree');
   assert.notEqual(git('rev-parse', 'HEAD'), initialSha);
   assert.equal(reuse().approval.candidateTree, candidateTree);
+
+  const recipePage = 'docs/recipes/lunch/example/index.html';
+  const signCurrentBuild = () => signRecord(receiptDir, 'build',
+    {...receipt, buildDigest: inspectBuild(artifact, candidateTree).digest}, builder.privateKey);
+  fs.rmSync(path.join(artifact, recipePage));
+  signCurrentBuild();
+  assert.throws(reuse, /Fresh food review required: linked page is missing/);
+  write(artifact, recipePage, '<h2 id="different">Changed anchor</h2>');
+  signCurrentBuild();
+  assert.throws(reuse, /Fresh food review required: linked anchor is missing/);
+  write(artifact, recipePage, '<meta http-equiv="refresh" content="0; url=/other/"><h2 id="preparation">Moved</h2>');
+  signCurrentBuild();
+  assert.throws(reuse, /Fresh food review required: linked page identity cannot be verified/);
+  write(artifact, recipePage, '<h2 id="preparation">new</h2>');
+  signRecord(receiptDir, 'build', receipt, builder.privateKey);
+  assert.equal(reuse().approval.buildDigest, buildDigest);
+
 
   const workflow = yaml.load(fs.readFileSync(new URL('../review/food-page-required-merge-check.yml', import.meta.url), 'utf8'));
   const output = path.join(temp, 'output');

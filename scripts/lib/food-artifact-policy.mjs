@@ -12,7 +12,7 @@ export const patternIdsProtected = [
   'plant-diversity','polyphenol-rich-foods','protein-diversity',
 ];
 
-function redirectRules(candidate, artifact, protectedRules) {
+export function redirectRules(candidate, artifact, protectedRules) {
   const netlify = path.join(candidate,'netlify.toml');
   const text=protectedRules ?? (fs.existsSync(netlify) ? fs.readFileSync(netlify,'utf8') : '');
   const sections=text.split(/^\s*\[\[redirects\]\]\s*$/m).slice(1);
