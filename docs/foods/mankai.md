@@ -93,7 +93,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -126,6 +126,14 @@ Mankai is a cultivated duckweed studied as a source of plant protein. A human fe
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Cultivated Mankai and post-meal amino acids.** In an equal-protein meal comparison in 36 men, researchers measured blood amino acids after meals containing Mankai, soft cheese or peas. Several indispensable amino acids rose after Mankai. The branched-chain amino-acid response was larger after cheese [[1]](#food-source-1). The test meal does not establish a usual serving for other duckweed products.
+
+**Iron.** The cited composition work identifies iron in freshwater plant samples [[3]](#food-source-3). The known roles of iron in [catecholamine synthesis](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation) and [cellular energy production](/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function) do not establish the amount provided by a serving of Mankai.
+
+</BiologicalContributions>
 
 ## References
 

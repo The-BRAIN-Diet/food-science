@@ -2,9 +2,7 @@
 id: mushrooms
 title: White/Button Mushroom
 sidebar_label: White/Button Mushroom
-description: >-
-  Agaricus bisporus — canonical entry for white/button, cremini, chestnut (UK),
-  and portobello; niacin and UV-exposed vitamin D
+description: Cultivated mushrooms providing niacin, riboflavin and selenium.
 tags:
   - Food
   - Vegan
@@ -53,6 +51,28 @@ nutrition_source:
 main_image: /img/foods/mushrooms/mushrooms_medium.webp
 legacy_list_image: /img/foods/mushrooms/mushrooms_thumb.webp
 legacy_main_image: /img/foods/mushrooms/mushrooms_medium.webp
+nutrition_supplementary_sources:
+  - key: selenium_cooked_usda_169252
+    label: "Selenium (boiled white mushrooms)"
+    substance_id: selenium
+    value: 11.9
+    unit: "µg"
+    basis: per 100 g edible portion
+    evidence_material: "Mushrooms, white, cooked, boiled, drained, without salt"
+    preparation_state: cooked
+    nutrition_source:
+      database: USDA FoodData Central
+      fdc_id: 169252
+      food_name: "Mushrooms, white, cooked, boiled, drained, without salt"
+    source_url: https://fdc.nal.usda.gov/food-details/169252/nutrients
+    source_reference: "#food-source-3"
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1427548."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Separate boiled-mushroom observation for the illustrative cooked portion."
 substance_relationships:
   - substance: Selenium
     relationship: contains
@@ -85,57 +105,94 @@ substance_relationships:
     source_url: 'https://fdc.nal.usda.gov/food-details/169251/nutrients'
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
+food_page_layout: integrated
 ---
-## Overview
 
-**White/button mushroom** (*Agaricus bisporus*) is the BRAIN Diet’s **canonical generic entry** for this species. The same fungus is sold under several market names that reflect **maturity and cap colour**, not a different species:
+import {BiologicalContributions, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodNutrition, FoodOverview, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-```
-White / Button Mushroom
-        ↓
-Cremini Mushroom
-        ↓
-Chestnut Mushroom (UK)
-        ↓
-Portobello Mushroom
-```
+<FoodOverview>
 
-Use this page when a recipe, shopping list, or matrix entry says “mushrooms” without a species qualifier and you mean the common cultivated table mushroom—not shiitake, oyster, maitake, or other species (each has its own food page).
+White button mushrooms provide niacin and riboflavin, two B vitamins that help cells release energy from food. They also supply selenium, which the body uses in enzymes that protect cells from oxidative damage [[2]](#food-source-2) [[3]](#food-source-3).
 
-Nutritionally, *A. bisporus* is a low-calorie food with useful **niacin (vitamin B3)** for NAD⁺ synthesis and mitochondrial support. **UV-exposed** white/button mushrooms can provide **vitamin D₂ (ergocalciferol)**; ordinary supermarket specimens are often low in vitamin D unless labelled or treated for UV exposure [Starck et al. 2024](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+</FoodOverview>
+
+export const benefitServing = {grams: 75, preparation: 'boiled white mushrooms, drained, without salt', portionSource: {kind: 'illustrative'}, observations: {
+  Selenium: frontMatter.nutrition_supplementary_sources.find(record => record.key === 'selenium_cooked_usda_169252'),
+}}
+
+<FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Vitamin D depends on UV exposure.** The USDA reference for ordinary raw white mushrooms contains little vitamin D. UV-treated mushrooms are a distinct source and should be identified from the product label [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Around 75 g of boiled, drained mushrooms is a practical side portion. In the matched USDA record it provides about 8.9 µg of selenium, or 13% of the EFSA adult adequate intake [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
+
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Market names and maturity
+### Sourcing
 
-- **White / button** — youngest, closed cap; mildest flavour; typical for salads and quick sautéing.
-- **Cremini** — immature brown-capped stage; firmer texture and deeper flavour than white buttons.
-- **Chestnut (UK)** — regional name for the same brown-capped immature stage as cremini.
-- **Portobello** — mature, fully opened cap; larger and meatier; often grilled or stuffed.
-
-Macro- and micronutrient values shift slightly with maturity and water content, but for diet planning they are treated as **one species** with this page as the reference.
-
-### Synergies
-
-- Include in diverse plant food rotation; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with other mushroom species (shiitake, oyster, maitake, etc.) when the goal is breadth of fungal polysaccharides and culinary variety—not as substitutes for *A. bisporus*
+- **Market names.** White button, cremini, chestnut and portobello are common forms of *Agaricus bisporus*. Cap colour and maturity distinguish the market forms. The quantitative panels on this page refer specifically to white mushrooms.
 
 ### Preparation
 
-- **Vitamin D:** choose **UV-exposed** or UV-treated mushrooms when vitamin D intake from food is a priority; cooking and storage of UV-treated mushrooms retain much of the vitamin D₂ formed [Starck et al. 2024](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
-- Cooking can improve digestibility and palatability; avoid charring at very high heat
-- Portobello caps are often used as a plant-forward swap for burger buns or meaty centre-of-plate portions
+- Sauté sliced button mushrooms or grill larger portobello caps. Use the named cooking method when interpreting the boiled composition record.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Mushrooms" />
+<FoodBenefitSummarySlot />
 
-<NutritionTable details={frontMatter} />
+<FoodRecipes tag="Mushrooms" withHeading />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS3-FM2-PM4::PM4-DIT-1']}
+  consolidateByPm
+  supportingPms={{
+    'BRS3-FM2-PM4::PM4-DIT-1': ['BRS3-FM2-PM5', 'BRS3-FM2-PM6'],
+  }}
+  summaryBenefits={{
+    'BRS3-FM2-PM4::PM4-DIT-1': 'Selenium helps antioxidant enzymes clear peroxides, which can damage cell components if they accumulate.',
+  }}
+  patternContributions={[
+    {
+      "pattern": "mitochondrial-nutrient-complementarity",
+      "explanation": "White mushrooms add niacin and riboflavin alongside foods supplying minerals and other nutrients needed for cellular energy production."
+    },
+  ]}
+/>
 
 ## References
 
-[1] UV-exposed mushrooms as a source of vitamin D. Starck & Cassettari 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+<span id="food-source-1" />
+
+[1] Starck & Cassettari (2024). [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024). Discusses UV-exposed mushrooms as a source of vitamin D and variation with preparation and storage.
+
+<span id="food-source-2" />
+
+[2] USDA Agricultural Research Service (2018). [Mushrooms, white, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_169251). The primary composition panel is for the raw edible portion.
+
+<span id="food-source-3" />
+
+[3] USDA Agricultural Research Service (2018). [Mushrooms, white, cooked, boiled, drained, without salt](/docs/papers/BRAIN-Diet-References#usda_sr_food_169252). The separate cooked record is the basis for the illustrative selenium portion.

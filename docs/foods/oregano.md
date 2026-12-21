@@ -106,7 +106,7 @@ substance_relationships:
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -131,13 +131,6 @@ Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmar
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Culinary oregano adds an herb to a varied plant diet, typically in small seasoning quantities."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -147,6 +140,20 @@ Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmar
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Culinary oregano adds an herb to a varied plant diet, typically in small seasoning quantities."
+  }
+]}
+>
+
+**Phosphatidylcholine in dried oregano.** USDA measured the choline portion of phosphatidylcholine, rather than the mass of the intact molecule [[4]](#food-source-4). Dietary phosphatidylcholine can supply choline for [acetylcholine synthesis](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). The measurement does not establish a nutritionally significant contribution from a pinch of oregano. The oregano extract experiments concern the compounds detected in the tested extract [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
@@ -162,3 +169,8 @@ Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmar
 <span id="food-source-3" />
 
 [3] Mateus et al. (2024). [Beyond Thymol and Carvacrol: Phenolic Profiles and Antioxidant Capacity of Portuguese Oregano and Thyme](/docs/papers/BRAIN-Diet-References#mateus_oregano_thyme_2024). Identifies rosmarinic acid and luteolin in dried common oregano extracts. The generic USDA oregano record does not specify a species.
+
+
+<span id="food-source-4" />
+
+[4] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety of phosphatidylcholine in dried oregano.

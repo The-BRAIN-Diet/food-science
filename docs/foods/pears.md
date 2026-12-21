@@ -2,7 +2,8 @@
 id: pears
 title: Pears
 sidebar_label: Pears
-description: Whole fruit providing fibre, natural sugars and pectin
+description: Whole fruit providing fibre, natural sugars and pectin.
+food_page_layout: integrated
 eaa_profile_applicable: false
 tags:
   - Food
@@ -154,29 +155,63 @@ nutrition_source:
   last_checked: '2026-11-09'
 substance_review_candidates: []
 ---
-## Overview
 
-Pears are a whole fruit eaten fresh, poached or baked. The edible flesh provides fibre and natural sugars [1]. Bartlett pears contain pectin; the balance of pectic fractions changes as the fruit ripens, and this page does not give a per-100 g pectin amount [2].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+
+<FoodOverview>
+
+Pears provide fibre, including pectin, a soluble fibre. In Bartlett pears, researchers found that the proportions of different pectin fractions change as the fruit ripens [[2]](#food-source-2). The USDA table measures total fibre in raw pears [[1]](#food-source-1).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 150 g edible portion of raw pear provides about 4.7 g fibre [[1]](#food-source-1).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Eat ripe fruit fresh, or poach or bake it.
-- Leave the skin on when tolerated.
+- Eat ripe pears fresh or poach them. Keep the skin on if you enjoy the texture.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Pears" />
+<FoodRecipes tag="Pears" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  consolidateByPm
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Whole pears add a different mix of fruit fibres, including pectin, alongside vegetables, pulses and grains."}]}
+>
+
+**Pear fibre and pectin.** The raw pear panel and the Bartlett ripening experiment measure different things [[1]](#food-source-1) [[2]](#food-source-2). Pear pectin can be considered in the context of [microbial fermentation](/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling). The Bartlett study did not use purified citrus pectin and does not establish a pectin dose or a fermentation outcome for this serving.
+
+</BiologicalContributions>
 
 ## References
 
-[1] USDA Agricultural Research Service (2019). [Pears, raw](https://fdc.nal.usda.gov/food-details/169118/nutrients). FoodData Central SR Legacy record for raw pears, the per-100 g composition source for this page.
+<span id="food-source-1" />
+
+[1] USDA FoodData Central (2019). [Pears, raw, FDC 169118](/docs/papers/BRAIN-Diet-References#usda_fruit_169118). Source of the raw edible-portion nutrient panel.
+
+<span id="food-source-2" />
 
 [2] Miura, Haginuma & Mizuta (1963). [Quality of pectin in pears, with special reference to the changes during maturation and subsequent after-ripening in Bartlett pears](/docs/papers/BRAIN-Diet-References#miura_bartlett_pear_pectin_1963). Measured water-soluble pectin, protopectin and other pectic fractions in Bartlett pears. The fractions changed with maturity and after-ripening and are not a per-100 g pectin amount for this page.

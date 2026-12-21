@@ -3,6 +3,7 @@ id: seaweed
 title: Seaweed
 sidebar_label: Seaweed
 description: Iodine, EPA (in red algae), magnesium, and trace minerals
+food_page_layout: integrated
 tags:
   - Food
   - Seaweed
@@ -93,44 +94,71 @@ composition_withdrawn:
 nutrition_unavailable: true
 substance_review_candidates: []
 ---
-## Overview
 
-Seaweed provides iodine, EPA (in red algae), glycolipids, magnesium, and fiber, supporting thyroid function and brain health.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, seaweed can be added to soups, stews, or salads and provides trace amounts of creatine (e.g., nori) and taurine.
+<FoodOverview>
+
+Edible seaweeds can provide iodine, which the thyroid uses to make hormones. The amount depends strongly on the species and product. The composition notes describe several kinds of seaweed, so they cannot give an iodine amount for a generic serving [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Iodine.** Kelp, including some kombu, can contain enough iodine for even small amounts to contribute substantially. Check the species and any declared iodine content, especially if you eat seaweed regularly or take iodine supplements [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse plant food strategy
-
 ### Preparation
 
-- Can be added to soups, stews, or salads
-- Important for iodine intake (especially for plant-based diets)
-- Low bioavailable EPA; consider algal oil for direct DHA
+- Use edible seaweed as a seasoning in soups or salads.
 
-### Essential Amino Acid Profile
+### Sourcing
 
-Seaweed contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+- Check the species and any iodine information on the label when comparing products.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Seaweed" />
+<FoodRecipes tag="Seaweed" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Species and form.** The review describes iodine, fibre and different lipid compounds across seaweeds [[3]](#food-source-3). Reports of B12 compounds depend on the material examined [[2]](#food-source-2). The DHA comparison tested algal-oil capsules and cooked salmon, so it cannot establish DHA provision from a serving of seaweed [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Seaweed is a primary dietary iodine source supporting thyroid hormone synthesis. Arterburn et al. 2008. [Algal-oil capsules and cooked salmon: nutritionally equivalent sources of docosahexaenoic acid](/docs/papers/BRAIN-Diet-References#arterburn_algal_2008)
+<span id="food-source-1" />
+
+[1] Arterburn et al. (2008). [Algal-oil capsules and cooked salmon: nutritionally equivalent sources of docosahexaenoic acid](/docs/papers/BRAIN-Diet-References#arterburn_algal_2008)
+
+<span id="food-source-2" />
 
 [2] Marine algae contribute variable B12 analogues and should be interpreted cautiously for cobalamin status. Watanabe et al. 2002. [Characterization and Bioavailability of Vitamin B12-Compounds from Edible Algae.](/docs/papers/BRAIN-Diet-References#watanabe_characterization_2002)
 
 <span id="food-source-3" />
 
-[3] [Seaweed bioactives: A comprehensive review of nutritional and functional roles (2026)](/docs/papers/BRAIN-Diet-References#food_composition_fd2ab56d3fe8)
+[3] Composition review (2026). [Seaweed bioactives: A comprehensive review of nutritional and functional roles (2026)](/docs/papers/BRAIN-Diet-References#food_composition_fd2ab56d3fe8)
+
+<span id="food-source-4" />
+
+[4] ANSES (2018). [Seaweed consumption and excess iodine intake](/docs/papers/BRAIN-Diet-References#anses_seaweed_iodine_2018). French food safety assessment for seaweed foods and supplements.

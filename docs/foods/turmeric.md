@@ -3,6 +3,7 @@ id: turmeric
 title: Turmeric
 sidebar_label: Turmeric
 description: Curcumin source; pair with black pepper and fat for absorption
+food_page_layout: integrated
 tags:
   - Food
   - Turmeric
@@ -169,44 +170,58 @@ nutrition_value_reviews:
       preparation and denominator. Presence citations do not independently
       verify this amount.
 ---
-## Overview
 
-Turmeric is the whole spice (dried and ground root of the Curcuma longa plant) that contains many bioactive compounds, including curcumin (the most well-known polyphenol), demethoxycurcumin, bisdemethoxycurcumin, turmerones (fat-soluble compounds), and essential oils. Only 2–6% of turmeric powder is curcumin. Curcumin is responsible for most of turmeric's anti-inflammatory and neuroprotective effects.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, absorption is enhanced by pairing with black pepper (piperine) and fat. Therapeutic doses typically use 500–1000 mg/day curcumin with piperine.
+<FoodOverview>
+
+Turmeric contains a family of yellow pigments called curcuminoids, including curcumin. These compounds have been studied in concentrated preparations. Their amounts in a spoonful of the ground spice are uncertain, and extract findings do not establish the same effects for culinary turmeric [[1]](#food-source-1) [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair with black pepper (piperine) for up to 2000% increased bioavailability
-- Pair with fat and heat for enhanced absorption
-- Part of culinary spice strategy
-
 ### Preparation
 
-- Can be used in therapeutic doses when needed
+- Use ground turmeric in a pulse dish, soup or marinade. Black pepper can be used for flavour.
 
-### Essential Amino Acid Profile
+</section>
 
-Turmeric contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Turmeric" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Turmeric" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Turmeric adds a ground rhizome to meals containing other plant foods, such as pulses and vegetables."}]}>
+
+**Extract and absorption studies.** Research on specific extracts addresses their own formulations and doses [[1]](#food-source-1). The piperine experiment tested measured doses of isolated curcumin and piperine rather than a turmeric-and-pepper meal [[2]](#food-source-2). The composition review describes several curcuminoids and volatile compounds [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Curcumin from turmeric is studied for anti-inflammatory and neuroprotective mechanisms. Goozee et al. 2016. [Examining the effects of a special Turmeric extract on cognition: a systematic review](/docs/papers/BRAIN-Diet-References#goozee_examining_2016)
+<span id="food-source-1" />
 
-[2] Piperine markedly increases curcumin bioavailability when turmeric is paired with black pepper. Shoba et al. 1998. [Influence of Piperine on the Pharmacokinetics of Curcumin in Animals and Human Volunteers](/docs/papers/BRAIN-Diet-References#shoba_influence_1998)
+[1] Goozee et al. (2016). [Examining the potential clinical value of curcumin in the prevention and diagnosis of Alzheimer’s disease](/docs/papers/BRAIN-Diet-References#goozee_examining_2016)
+
+<span id="food-source-2" />
+
+[2] Shoba et al. (1998). [Influence of Piperine on the Pharmacokinetics of Curcumin in Animals and Human Volunteers](/docs/papers/BRAIN-Diet-References#shoba_influence_1998)
 
 <span id="food-source-3" />
 
-[3] [Ahmad et al. (2020), Biochemistry, Safety, Pharmacological Activities, and Clinical Applications of Turmeric: A Mechanistic Review](/docs/papers/BRAIN-Diet-References#food_composition_3badc3bb450f)
+[3] Ahmad et al. (2020). [Biochemistry, Safety, Pharmacological Activities, and Clinical Applications of Turmeric: A Mechanistic Review](/docs/papers/BRAIN-Diet-References#food_composition_3badc3bb450f)

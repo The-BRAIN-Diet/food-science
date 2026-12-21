@@ -2,9 +2,8 @@
 id: vinegar-pickles
 title: Vinegar Pickles
 sidebar_label: Vinegar Pickles
-description: >-
-  Acid preservation in vinegar brine — acetic acid exposure, shelf stability,
-  and distinct biology from lacto-fermented vegetables
+description: Vegetables preserved in vinegar brine, typically providing sodium and acetic acid.
+food_page_layout: integrated
 tags:
   - Food
   - Vinegar Pickles
@@ -154,88 +153,78 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
 
-**Vinegar pickles** are plant foods preserved by **acidification in a vinegar-based brine** rather than by extended **lacto-fermentation**. The BRAIN Diet treats them as a distinct category from [Fermented Vegetables](./fermented-vegetables.md) (sauerkraut, kimchi, and similar), which rely on salt, lactic acid bacteria, and often deliver live cultures and fermentation-derived metabolites. This page describes the **preservation chemistry and plausible biological relevance of vinegar pickling** — not specific vegetable types or recipes.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-For acetic acid as a condiment or meal modifier, see also [Vinegar](./vinegar.md).
+<FoodOverview>
 
-### Acid preservation using vinegar
+Vinegar pickles get their acidity from [acetic acid](/docs/substances/bioactive-compounds/acetic-acid) in the brine. A dill cucumber pickle can add a substantial amount of sodium in a small portion. The amounts depend on the product, and the reference dill-pickle record does not quantify acetic acid [[4]](#food-source-4) [[5]](#food-source-5).
 
-Preservation depends on lowering the pH of the food matrix with **acetic acid** from vinegar (often combined with salt and sometimes sugar). At sufficiently low pH, growth of spoilage organisms and pathogens is suppressed, allowing stable storage at ambient or refrigerated temperatures after processing. Commercial products are frequently **heat-processed or pasteurized**, which further limits microbial activity.
+</FoodOverview>
 
-### Minimal microbial fermentation
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
 
-Unlike lacto-fermented vegetables, vinegar pickles are **not primarily a probiotic food**. Any brief fermentation before acidification is secondary to the **added acid** that defines the product. Pasteurized shelf-stable jars in particular should be assumed to carry **little or no live fermentative flora**, in contrast to unpasteurized sauerkraut or kimchi discussed on [Fermented Vegetables](./fermented-vegetables.md).
+- **Portions & frequency.** A small 30 g side of the reference dill pickles provides about 243 mg of sodium. Check the label when comparing products, particularly if you are limiting sodium [[5]](#food-source-5).
 
-### Acetic acid exposure
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
 
-The functional acid in vinegar pickles is **[acetic acid](/docs/substances/bioactive-compounds/acetic-acid)**. When consumed, acetic acid from the brine and absorbed pickle matrix contributes to **dietary acetic acid load** at the meal level. The USDA dill-pickle record does not report that amount [4]. This is mechanistically distinct from the **lactic acid** and microbial metabolites produced during vegetable fermentation, though both pathways lower pH and alter flavour.
-
-### Shelf-life extension
-
-Acidification extends shelf-life by creating an environment unfavourable to most bacteria and moulds. Refrigeration after opening remains important for quality and safety, especially for reduced-salt or lightly acidified home preparations.
-
-### Texture and flavour changes
-
-Acid and salt alter **cell structure and water activity**, producing the characteristic crisp-tart profile of vinegar-brined products. Heat processing, brine strength, and storage time further change texture (softening) and perceived acidity. These are culinary and matrix effects rather than neuroactive endpoints in themselves, but they influence how pickles are used — typically as **condiments or small sides**, not bulk vegetable servings.
-
-## Potential Biological Relevance
-
-### Acetic acid and glycaemic response
-
-Acetic acid from vinegar has been studied as a **meal-level modifier of glucose appearance**. In people with insulin resistance or type 2 diabetes, vinegar taken with a high-carbohydrate meal improved insulin sensitivity and reduced post-prandial glycaemia [Johnston et al. 2004](/docs/papers/BRAIN-Diet-References#johnston_2004_14694010). That evidence underpins BRAIN Diet glycaemic strategies that include vinegar and acidic foods alongside protein, fibre, and meal sequencing — see [BRS6-FM1-PM1 Glucose Appearance Kinetics](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics) and [BRS6(FM1) Glycaemic–Insulin Stability](/docs/biological-targets/brs6/fm1/brs6-fm1-glycaemic-insulin-stability-and-cognitive-energy-availability).
-
-Vinegar pickles deliver acetic acid **within the food matrix and brine**, so portion size, brine consumption, and total meal composition determine exposure. In vitro work on apple vinegar also reports **α-glucosidase and α-amylase inhibition** and polyphenol-associated antioxidant activity [Ousaaid et al. 2022](/docs/papers/BRAIN-Diet-References#ousaaid_nutritional_2022); extrapolation to whole pickle products should be cautious because brine composition and processing differ.
-
-### Reduced fermentation-derived metabolites compared with fermented vegetables
-
-Lacto-fermented vegetables can contribute **live microbes, organic acids, and downstream gut-derived metabolites** (including short-chain fatty acids such as butyrate and acetate produced from fibre fermentation in the colon) that are central to the BRAIN Diet’s fermented-food strategy. Wastyk et al. 2021 is fermented-food dietary-pattern evidence, not a vinegar-pickle trial [Wastyk et al. 2021](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021).
-
-**Vinegar pickles should not be substituted for fermented vegetables** when the goal is probiotic exposure, GABA-associated fermentation pathways, or broad fermentation-derived postbiotic support. They may still contribute **dietary acetic acid** at the meal, but not the same live-culture or extended fermentation metabolite profile as sauerkraut, kimchi, or kefir.
-
-### Potential sodium burden depending on preparation
-
-Commercial dill-style vinegar pickles are often **high in sodium** (illustrative USDA record: ~809 mg sodium per 100 g for “pickles, cucumber, dill or kosher dill”). Salt is used for flavour, texture, and preservation alongside acid. For people monitoring blood pressure or total sodium intake, **portion size, rinsing, and label comparison** (including reduced-sodium products) matter more than for fresh vegetables. Sweet pickle styles add **sugar** as well as salt, shifting the metabolic context of the meal.
-
-### Preservation of some phytochemicals
-
-Acidification and reduced pH can **slow oxidative degradation** of some plant compounds compared with unprocessed produce, though heat processing and long storage may still reduce heat-sensitive vitamins. Polyphenols and other phytochemicals from the starting plant material may persist in the edible portion and brine to varying degrees depending on processing time, temperature, and acidity. Vinegar itself can carry **polyphenols** (especially in less-refined vinegars) [Ousaaid et al. 2022](/docs/papers/BRAIN-Diet-References#ousaaid_nutritional_2022). Quantitative phytochemical retention is product-specific; the nutrition table above reflects a common commercial proxy, not all pickle styles.
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Serving suggestions
 
-- Use as a **low-volume acidic condiment** within meals that already include protein, fibre, and diverse plants — consistent with glycaemic-modulation patterns that pair vinegar with carbohydrate-containing foods [Johnston et al. 2004](/docs/papers/BRAIN-Diet-References#johnston_2004_14694010)
-- Combine with [Fermented Vegetables](./fermented-vegetables.md) in the diet when both **acetic acid at the meal** and **lacto-fermentation benefits** are desired — they are complementary categories, not interchangeable
+- Serve a few slices with sandwiches or alongside beans and greens for acidity and crunch.
 
 ### Sourcing
 
-- Prefer labels with transparent brine ingredients (vinegar type, salt, added sugar)
-- Choose reduced-sodium varieties when sodium intake is a priority
+- Check the ingredients for added sugar and whether the vegetables were fermented. See [Fermented Vegetables](/docs/foods/fermented-vegetables) for the different process of lactic fermentation. Vinegar acidification alone does not establish that the product contains live cultures [[3]](#food-source-3).
 
-### Preparation
+</section>
 
-- Rinse or drain if sodium is a concern
-- Refrigerate after opening
-- Do not assume unpasteurized probiotic content unless explicitly labelled and handled accordingly
+<FoodRecipes tag="Vinegar Pickles" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Vinegar Pickles" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+<span id="acetic-acid-exposure" />
+<span id="acetic-acid-and-glycaemic-response" />
+
+**Vinegar studies and pickle portions.** Johnston et al. tested vinegar with a high-carbohydrate meal and measured short-term insulin sensitivity [[1]](#food-source-1). Apple-vinegar enzyme assays were performed in vitro [[2]](#food-source-2). Neither establishes an effect for a serving of vinegar pickles, whose acetic acid content is unquantified. The [Vinegar food page](/docs/foods/vinegar) describes vinegar used with meals. The framework’s pages on [glucose appearance kinetics](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics) and [glycaemic–insulin stability](/docs/biological-targets/brs6/fm1/brs6-fm1-glycaemic-insulin-stability-and-cognitive-energy-availability) explain the biological context. Fermented-food dietary research concerns a different exposure [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Johnston et al. (2004). [Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes.](/docs/papers/BRAIN-Diet-References#johnston_2004_14694010). Vinegar improves insulin sensitivity to a high-carbohydrate meal.
+
+<span id="food-source-2" />
 
 [2] Ousaaid et al. (2022). [The Nutritional and Antioxidant Potential of Artisanal and Industrial Apple Vinegars and Their Ability to Inhibit Key Enzymes Related to Type 2 Diabetes In Vitro](/docs/papers/BRAIN-Diet-References#ousaaid_nutritional_2022). Apple vinegar polyphenols, antioxidant activity, and in vitro α-glucosidase/α-amylase inhibition.
 
+<span id="food-source-3" />
+
 [3] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). Gut microbiota–targeted diets and fermented-food context.
 
+<span id="food-source-4" />
+
 [4] U.S. Food and Drug Administration (1995). [CPG Sec 525.825 Vinegar, Definitions - Adulteration with Vinegar Eels](/docs/papers/BRAIN-Diet-References#fda_cpg_525_825_vinegar_1995). Acetic acid is the acid of cider vinegar. The 4 g/100 mL figure applies to the vinegar, not to a measured pickle portion.
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central (2019). [Pickles, cucumber, dill or kosher dill, SR Legacy, FDC 168558](/docs/papers/BRAIN-Diet-References#usda_dill_pickles_168558). Source for the composition panel and sodium estimate.

@@ -163,7 +163,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodPatternSummary, FoodKeyNutriti
 
 Aubergine (eggplant) is a low-calorie vegetable with two distinct polyphenol identities. Purple peel contains **nasunin**, an anthocyanin whose parent aglycone is [Delphinidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/delphinidin) [[1]](#food-source-1). The flesh — including white cultivars without purple pigment — is rich in **chlorogenic acid** [[2]](#food-source-2).
 
-Within the BRAIN Diet, aubergine adds fibre and polyphenol variety. Cultivar and cooking change how much chlorogenic acid is retained [[3]](#food-source-3). Nasunin is a peel pigment, not a fat-soluble carotenoid, and is not interchangeable with free delphinidin.
+Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how much chlorogenic acid is retained [[3]](#food-source-3). Nasunin is a peel pigment, not a fat-soluble carotenoid, and is not interchangeable with free delphinidin.
 
 </FoodOverview>
 

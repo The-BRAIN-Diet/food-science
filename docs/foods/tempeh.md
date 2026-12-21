@@ -5,6 +5,7 @@ fcir_cases:
 title: Tempeh
 sidebar_label: Tempeh
 description: Fermented soy providing probiotics and enhanced nutrient bioavailability
+food_page_layout: integrated
 tags:
   - Food
   - Tempeh
@@ -290,60 +291,121 @@ substance_card_captions:
   Spermidine: Occurs directly in this food; a product-specific amount is not established.
 substance_review_candidates: []
 ---
-## Overview
 
-Tempeh is fermented soy providing live probiotics, enhanced nutrient bioavailability, and isoflavones, supporting gut health and neurotransmitter synthesis. Fermented Foods: Sauerkraut, kimchi, kefir, miso, kombucha, tempeh provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, tempeh: Fermented soybeans, high in protein and probiotics. Fermentation improves digestibility and nutrient bioavailability [1].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Tempeh is made by fermenting soybeans, which remain visible in the finished food. The USDA tempeh record provides about 20 g of plant protein per 100 g, alongside iron, magnesium and phosphorus. The food is fermented, but this alone does not establish a probiotic effect [[6]](#food-source-6) [[7]](#food-source-7).
 
-- Fermentation improves digestibility and nutrient bioavailability.
+</FoodOverview>
+
+export const benefitServing = {grams: 100, preparation: 'Tempeh (USDA 174272)', portionSource: {kind: 'illustrative'}, observations: {
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+}}
+
+<FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a 100 g portion sliced into a bowl or stir-fry. The figures refer to the USDA sample named “Tempeh”. That record does not specify a cooking method, and the USDA archive lists cooked tempeh separately [[6]](#food-source-6).
+- **Soya allergy.** Tempeh contains soya. If you have a soya allergy, check labels and ask about ingredients in prepared dishes [[8]](#food-source-8).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of fermented foods rotation; fermented foods provide live microbes + postbiotic peptides; improved SCFA pools; vagal signaling
-- Supports gut microbiome diversity; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-
 ### Preparation
 
-- Fermentation improves digestibility and nutrient bioavailability; lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels
-- Can be cooked various ways; gentle cooking preserves probiotics
+- Slice or crumble tempeh. Follow the packet instructions for cooking and storage.
 
-### Essential Amino Acid Profile
+### Synergies
 
-Tempeh provide a relatively complete plant protein (higher in lysine than most grains). Pairing with grains or other legumes still supports dietary variety and amino acid balance.
+- Add tempeh to a bowl of grains and vegetables as a fermented soy protein option [[6]](#food-source-6) [[7]](#food-source-7).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Tempeh" />
+<FoodRecipes tag="Tempeh" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6", "BRS4-FM2-PM5::PM5-DIT-MN"]}
+  publicContributions={{
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work.",
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
+  "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria while cells produce energy."
+}}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Tempeh adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."
+  },
+  {
+    "pattern": "fermented-foods--provisional",
+    "explanation": "Tempeh adds fermented soybeans to meals that would otherwise use unfermented pulses or grains."
+  }
+]}
+>
+
+**Fermentation and composition.** A food can be fermented without a defined live microbial dose or a demonstrated probiotic effect. The reference composition measures the food, not live microbes or a gut effect [[6]](#food-source-6) [[7]](#food-source-7). The bacterial vitamin-production review does not establish the vitamin content of this tempeh. The USDA value for vitamin B12 is small and should not be counted on to meet B12 needs [[1]](#food-source-1) [[6]](#food-source-6).
+
+**Soy constituents.** The analytical records concern specific samples or preparations. They do not establish a product-specific dose or a food-level effect for genistein or spermidine [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Part of fermented foods strategy; fermentation goes further: lactic acid bacteria acidify the medium, activating microbial and endogenous phytases, while also increasing B-vitamin levels. LeBlanc & Laiño 2011. [B-Group vitamin production by lactic acid bacteria - current knowledge and potential applications: Vitamin production by LAB](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011)
+<span id="food-source-1" />
+
+[1] LeBlanc et al. (2011). [B-group vitamin production by lactic acid bacteria](/docs/papers/BRAIN-Diet-References#leblanc_b-group_2011). General fermentation research, not a result for the represented tempeh.
+
+<span id="food-source-2" />
 
 [2] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
 
 <span id="food-source-3" />
 
-[3] [NTP-CERHR Expert Panel Report on Genistein (2006)](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b)
+[3] NTP-CERHR (2006). [Expert Panel Report on Genistein](/docs/papers/BRAIN-Diet-References#food_composition_16903d08234b). Includes soy-food composition data.
 
 <span id="food-source-4" />
 
-[4] [Plant-based nutrition for healthcare professionals (2017), Table 2](/docs/papers/BRAIN-Diet-References#food_composition_ef7ae3829e4e)
+[4] Hever and Cronise (2017). [Plant-based nutrition for healthcare professionals, Table 2](/docs/papers/BRAIN-Diet-References#food_composition_ef7ae3829e4e). Provides dietary and food-composition context.
 
 <span id="food-source-5" />
 
-[5] [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
+[5] Muñoz-Esparza et al. (2021). [Composition evidence for spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0). Cross-reference to the analytical study at [2].
 
 <span id="food-source-6" />
 
-[6] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/174272/nutrients)
+[6] USDA FoodData Central (2019). [Tempeh, FDC 174272](/docs/papers/BRAIN-Diet-References#usda_tempeh_174272). Composition of the named tempeh entry.
+
+<span id="food-source-7" />
+
+[7] Marco et al. (2021). [ISAPP consensus statement on fermented foods](/docs/papers/BRAIN-Diet-References#marco_fermented_foods_2021). Distinguishes fermented food from an evidenced probiotic product.
+
+<span id="food-source-8" />
+
+[8] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Technical guidance on identifying soya ingredients.

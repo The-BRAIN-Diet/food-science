@@ -2,7 +2,8 @@
 id: turkey
 title: Turkey
 sidebar_label: Turkey
-description: High tryptophan and niacin for serotonin synthesis and NAD+ production
+description: Poultry providing protein, niacin and other B vitamins.
+food_page_layout: integrated
 tags:
   - Food
   - Turkey
@@ -243,51 +244,93 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Turkey provides amino acids including **tryptophan** (a serotonin precursor) together with **niacin (vitamin B3)**, supporting mood-related pathways and mitochondrial energy production. Tryptophan can also be routed through the kynurenine pathway toward NAD⁺ synthesis, while niacin supports NAD⁺ availability via the salvage pathway. Turkey is also commonly used as a higher-tyrosine animal food in breakfast contexts to support catecholamine neurotransmitter synthesis.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, turkey can be used as a pragmatic way to support niacin intake and amino-acid availability while keeping meals plant-forward via vegetable- and legume-based sides. Carbohydrate co-consumption can influence amino-acid competition at transporters (Trp:LNAA ratio); this is meal-pattern evidence, not a turkey feeding trial [1]. Gentler cooking helps limit heat-derived compounds while maintaining palatability.
+<FoodOverview>
 
-## Key Nutritional Highlights
+An 85 g portion of roasted turkey breast provides about 26 g of protein in the USDA record. The meat supplies all nine indispensable amino acids. Turkey also contains niacin and other B vitamins; amounts differ by cut and preparation [[2]](#food-source-2) [[3]](#food-source-3).
 
-- Highest protein among BRAIN Diet meat and organ pages (per 100 g).
-- Provides a complete, highly digestible protein source.
-- Typically contributes B vitamins and selenium with lower heme-iron density than red meat.
-- Usually lower in saturated fat than many fatty red-meat cuts when skin and visible fat are limited.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Processing level matters: minimally processed cuts differ from cured or deli-style products.
+</FoodOverview>
+
+export const benefitServing = {grams: 85, preparation: 'Turkey, whole, breast, meat only, cooked, roasted', portionSource: {kind: 'source-derived', record: 'usda-fdc:171496', portionId: '88856'}, observations: {
+  "Indispensable amino-acid supply": {
+    value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-171496').protein_g,
+    unit: "g protein",
+  },
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The reference meat supplies indispensable amino acids [[3]](#food-source-3).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** About 85 g of cooked breast makes a protein portion with vegetables, pulses or grains. The weight corresponds to the USDA 3 oz serving of roasted meat without skin [[3]](#food-source-3).
+- **Cooking.** Cook thoroughly. The Food Standards Agency gives 70°C for two minutes at the centre, or an equivalent time and temperature [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
+### Sourcing
 
-- Pair with complex carbohydrates to enhance tryptophan-to-serotonin conversion; pair tryptophan-rich proteins with moderate carbs to increase Trp:LNAA ratio
-- Best consumed midday or evening for calming effect; timing midday or evening for calming effect
-- High-tyrosine protein (eggs, tofu, turkey) for morning meals to support dopamine synthesis
+- Choose fresh cuts for these comparisons. Cured, smoked or deli products have distinct composition and preparation.
 
-### Preparation
+</section>
 
-- Gentle cooking preserves tryptophan and prevents formation of advanced glycation end products (AGEs)
+<FoodRecipes tag="Turkey" withHeading />
 
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-Notable amino acids:
-
-- Tryptophan
-
-## Recipes
-
-<FoodRecipes tag="Turkey" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
+  publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "Turkey protein supplies the indispensable amino acids the body needs to make and renew its own proteins."}}
+  patternContributions={[{"pattern": "protein-diversity", "explanation": "Turkey adds a different animal protein alongside fish, eggs and legumes in a varied diet."}]}
+>
+
+**Cooked and raw records.** The protein row uses the roasted breast amino-acid profile and its own 85 g household measure. The main composition table describes whole turkey, meat only, raw. Its vitamin and mineral figures are not used to calculate the roasted-breast serving [[2]](#food-source-2) [[3]](#food-source-3).
+
+**Amino-acid provision and dietary effects.** Tryptophan and tyrosine have biological roles as precursors. Their presence does not establish a calming effect or a time of day when eating turkey improves neurotransmitter signalling. Amino-acid competition for transport depends on the wider meal [[1]](#food-source-1) [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Fernstrom et al. (2013). [Large neutral amino acids and brain neurochemistry](/docs/papers/BRAIN-Diet-References#fernstrom_lnna_2013). Meal-pattern evidence: large-neutral-amino-acid balance affects tryptophan uptake into the brain; not a turkey feeding trial.
+<span id="food-source-1" />
+
+[1] Fernstrom (2013). [Large neutral amino acids and brain neurochemistry](/docs/papers/BRAIN-Diet-References#fernstrom_lnna_2013). Reviews amino-acid transport and competition at the blood–brain barrier.
+
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2019). [Turkey, whole, meat only, raw, FDC 171480](/docs/papers/BRAIN-Diet-References#usda_raw_turkey_171480). Raw whole-bird meat-only composition.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Turkey, whole, breast, meat only, cooked, roasted, FDC 171496](/docs/papers/BRAIN-Diet-References#usda_roasted_turkey_breast_171496). Cooked breast amino acids and verified household measure.
+
+<span id="food-source-4" />
+
+[4] Food Standards Agency (2017). [Cooking your food](/docs/papers/BRAIN-Diet-References#fsa_cook_pork_poultry). Guidance on cooking poultry thoroughly.

@@ -510,8 +510,6 @@ nutrition_amino_acid_profiles:
 import NutritionTable from '@site/src/components/NutritionTable';
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
-<span id="overview" />
-
 <FoodOverview hasScience>
 
 Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
@@ -520,11 +518,17 @@ DHA is part of the membranes that surround nerve cells. EPA is one of the fats t
 
 </FoodOverview>
 
-export const benefitServing = {grams: 110, preparation: 'dry-heat cooked farmed Atlantic salmon', observations: Object.fromEntries(
-  [['DHA', 'dha'], ['EPA', 'epa'], ['Vitamin B12 (cobalamin)', 'vitamin_b12'], ['Selenium', 'selenium']].map(([label, key]) => [
-    label, frontMatter.nutrition_supplementary_sources.find(source => source.key === key + '_cooked_usda_175168'),
-  ]),
-)}
+export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, farmed, cooked, dry heat', portionSource: {kind: 'source-derived', record: 'usda-fdc:175168', portionId: '95788'}, observations: {
+  'DHA': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'dha_cooked_usda_175168'),
+  'EPA': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'epa_cooked_usda_175168'),
+  'Vitamin B12 (cobalamin)': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'vitamin_b12_cooked_usda_175168'),
+  'Selenium': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'selenium_cooked_usda_175168'),
+  'Indispensable amino-acid supply': {
+    value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-175168').protein_g,
+    unit: 'g protein',
+  },
+}}
+
 
 <FoodPageLeadSections>
 
@@ -657,4 +661,4 @@ export const benefitServing = {grams: 110, preparation: 'dry-heat cooked farmed 
 
 <span id="food-source-7" />
 
-[7] Park et al. (2010). [Astaxanthin supplementation and markers of oxidative stress in healthy young women](https://pubmed.ncbi.nlm.nih.gov/20205737/). Randomised, double-blind, placebo-controlled trial with 42 participants.
+[7] Park et al. (2010). [Astaxanthin supplementation and markers of oxidative stress in healthy young women](/docs/papers/BRAIN-Diet-References#park_astaxanthin_trial_2010). Randomised, double-blind, placebo-controlled trial with 42 participants.

@@ -1,6 +1,6 @@
 # Food-page editorial standard
 
-**Version 1.0 · Fact → Why → Relevance**
+**Version 1.1 · Fact → Why → Relevance**
 
 This is the canonical authoring and editorial acceptance standard for new and revised food pages. Use it with the [food-page schema](food-page-schema.md), which governs structure and rendering. Migration instructions must reference both documents. Record batch-specific findings and decisions in the applicable review record.
 
@@ -8,11 +8,34 @@ The ten reference pages signed off at local revision `5563d3e20db43121b8937f049a
 
 ## Editorial rules
 
-Lead with what makes the food nutritionally distinctive. Explain the constituent or characteristic, what it does and why that matters physiologically or in everyday eating. Prioritise established brain relevance where the evidence supports it. A sentence or a short group of connected sentences can complete the explanation.
+Lead with the food and state its distinctive nutritional contribution directly. Omit stock lead-ins such as “Within the BRAIN Diet”. Use the BRAIN name only where it identifies a specific framework, dietary pattern or method the reader needs to understand. Explain the constituent or characteristic, what it does and why that matters physiologically or in everyday eating. Prioritise established brain relevance where the evidence supports it. A sentence or a short group of connected sentences can complete the explanation.
 
 Use UK English for an interested general reader. Prefer recognisable edible portions and unrounded EFSA adult AI or PRI calculations, rounded for display. Label illustrative weights and verify source-derived household measures against the exact food record. Use comparisons only when their denominator, preparation and reference are supported.
 
 Distinguish composition, normal physiological function, experimental mechanisms and measured effects of eating a food. Keep clinically or practically material qualifications with the claim. Put detailed methods and product provenance in the relevant supporting section. Preserve the existing admission, SEC, pattern and ranking rules. Route genuinely new, plausible propositions through the existing Proposed workflow.
+
+## Nutritional Guidance & Safety
+
+Write around a choice the reader can make about portion, frequency, product, preparation or how the food fits into a meal or wider diet. Start with the food-specific property that informs the choice. Explain its significance at a realistic serving or in the preparation under discussion, then give the practical implication where the evidence supports one. Use **Portions & frequency** as the first ordinary bullet when portion or frequency adds value. Where an applicable dietary reference exists, contextualise a verified, preparation-matched serving quantity against it when the comparison helps the reader understand the contribution or trade-off. Use the canonical nutritional reference model and identify the authority, population and reference type. Preserve applicable sex-specific differences. Calculate before rounding. Distinguish nutritional adequacy references from upper and safe intake levels. Omit a percentage when the reference is unavailable, inapplicable or adds little to the decision.
+
+Draw on BRAIN's integrated evidence to select the nutritional context that matters for that choice. Choose quantities that help the reader recognise the food’s distinctive strengths or put a modest contribution in context. Where a modest contribution matters to the decision, explain how foods in the wider diet can complement it. A measured amount can be omitted when it adds no useful guidance. A familiar nutrient function earns space when it helps explain the decision. Describe nutritional pairing in Guidance when it informs adequacy, diversity, meal balance or a trade-off. Keep pairing for flavour or texture, culinary serving ideas and ordinary preparation in Food Context. Complementary provision of nutrients, fibre or bioactives can be explained from the foods' contributions. Claims about an added biological effect or clinical benefit require evidence for the combined meal.
+
+Keep distinctive nutritional observations in Key Nutritional Highlights, qualified biological explanations in Health Benefits, and broader pattern rationale in Dietary Pattern Contributions. A verified fact or quantity may appear in more than one section when it serves a distinct purpose in each. Give the explanation one home. Keep essential precautions, including safety-critical preparation, direct, visible, proportionate and attributed to the appropriate authority and population. Omit guidance that adds no meaningful choice or precaution.
+
+### Nutritional guidance reference examples
+
+These are authoring examples. Use the linked composition or guidance basis and check applicability before adapting them to another food or preparation.
+
+| Editorial purpose | Reference example | Source basis |
+| --- | --- | --- |
+| Strengths, modest contributions and dietary complementarity | An 80 g portion of whole blueberries provides about 1.9 g of fibre (8% of the EFSA adult adequate intake). Combine blueberries with oats, nuts or seeds to bring several fibre sources into one meal. Blueberries make a modest contribution to vitamin C intake (7.8 mg, or 7–8% of the EFSA adult population reference intakes). Include richer sources such as strawberries or oranges elsewhere in the diet, and rotate berries to diversify polyphenol intake. | [USDA raw blueberries, FDC 171711](https://fdc.nal.usda.gov/food-details/171711/nutrients), [EFSA fibre](https://doi.org/10.2903/j.efsa.2010.1462) [EFSA vitamin C](https://doi.org/10.2903/j.efsa.2013.3418), [USDA raw strawberries](https://fdc.nal.usda.gov/food-details/167762/nutrients) and [USDA raw oranges](https://fdc.nal.usda.gov/food-details/169097/nutrients) |
+| Nutrient density and portion scale | A small handful of raw almonds (28 g) provides about 7.2 mg of vitamin E (55–65% of the EFSA adult adequate intakes). Pair it with vitamin C-rich fruit to bring together different antioxidant nutrients in a snack. | [USDA raw almonds, FDC 170567](https://fdc.nal.usda.gov/food-details/170567/nutrients) and [EFSA vitamin E](https://doi.org/10.2903/j.efsa.2015.4149) |
+| Interpreting a quantity | A 60 g portion of boiled, drained asparagus provides about 89 µg of dietary folate equivalents, around 27% of the EFSA adult population reference intake. | [USDA cooked asparagus, FDC 168390](https://fdc.nal.usda.gov/food-details/168390/nutrients) and [EFSA adult references](https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf) |
+| Product substitution | A 244 g cup of the reference whole milk provides about 7.7 g of protein. When choosing a plant drink as an alternative, compare protein and check which micronutrients have been added. | [USDA vitamin-D-fortified whole milk, FDC 171265](https://fdc.nal.usda.gov/food-details/171265/nutrients) |
+| Nutritional trade-off | A 30 g portion of cabbage kimchi provides about 149 mg of sodium in the USDA reference. If you eat it regularly, compare labels and consider the other salty foods in the meal. | [USDA cabbage kimchi, FDC 170392](https://fdc.nal.usda.gov/food-details/170392/nutrients) |
+| Product selection | If salt intake matters to you, compare labels on smoked or cured salmon, or choose fresh, uncured salmon. | [Salmon guidance](../docs/foods/salmon.md) |
+| Portion, frequency and safety | Keep beef liver portions small, around 30 g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. The UK NHS advises eating liver no more than once a week and avoiding liver during pregnancy. | [USDA raw beef liver, FDC 169451](https://fdc.nal.usda.gov/food-details/169451/nutrients) and [NHS vitamin A guidance](https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/) |
+| Whole-meal balance and direct safety advice | A 150 g serving of brown basmati boiled in unsalted water provides about 0.86 mg of manganese (29% of the EFSA adult adequate intake), compared with 0.30 mg (10%) for white basmati prepared the same way. Pulses and vegetables can add fibre to a meal based on white rice. **Leftovers.** The UK Food Standards Agency advises cooling cooked rice promptly, ideally within an hour. Refrigerate it and eat it within 24 hours. Reheat it only once and ensure it is steaming throughout. | [CoFID 2021, foods 11-867 and 11-858](https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid), [EFSA manganese](https://doi.org/10.2903/j.efsa.2013.3419) and [UK Food Standards Agency](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker) |
 
 ## Good and excellent examples
 
@@ -34,15 +57,21 @@ A fact alone, such as “Bananas contain resistant starch” or “Almonds are r
 
 ## Editorial acceptance checklist
 
+- Does the Overview lead with the food’s distinctive contribution and use the BRAIN name only when it identifies something the reader needs to understand?
+
 - Does each sentence or connected group communicate a specific, supported and useful fact?
 - Does the page explain why each major fact matters, through to physiological purpose or practical relevance?
 - Have we prioritised relevant brain biology where established?
 - Are amounts in human-scale portions, with the exact source, food form and EFSA denominator where applicable?
 - Are comparisons supported, and are separate evidence levels and preparation states clear?
-- Is the writing natural, concise and free of repeated claims?
+- Is the writing natural and concise? Does any reused fact or amount serve a distinct purpose without repeating its explanation?
+- Does Guidance help the reader make a food-specific dietary choice? Are the figures and the biological context relevant to that choice? Does the wording communicate the relative significance of each contribution and explain useful complementarity where relevant?
+- Does each pairing belong where its purpose is clearest, and are claims about the combined meal supported at the level stated?
+- Where a quantity is presented, does an applicable dietary reference help explain its significance? Check the serving calculation, preparation basis, authority, reference type, population and applicable sex-specific differences. Keep adequacy and safety comparisons distinct and justify omissions during editorial review.
+- Are safety-critical preparation instructions visible in Guidance and attributed to the relevant authority and population?
 - Are essential safety and population qualifications visible in their appropriate section?
 - Does the page preserve admission decisions, pattern boundaries, rankings and evidence links?
 
-The Overview carries distinctive identity and essential qualifications. Highlights add new nutritional insight. Guidance covers portions, frequency and safety. Food Context covers choosing, preparing, storing and pairing. Recipes make the food practical. Health Benefits and Dietary Pattern Contributions have separate evidential roles. Nutrition and Explore the Evidence carry technical provenance and study detail.
+The Overview carries distinctive identity and essential qualifications. Highlights add new nutritional insight. Guidance covers dietary choices, nutritional pairings and safety. Food Context covers culinary selection, preparation, storage and serving ideas. Recipes make the food practical. Health Benefits and Dietary Pattern Contributions have separate evidential roles. Nutrition and Explore the Evidence carry technical provenance and study detail.
 
 For batch acceptance, retain exact original and proposed wording, link supporting evidence, record quantity and preparation logic, explain what changed or moved, and distinguish unresolved evidence from an accepted disposition. Verify the exact candidate at desktop and mobile widths before final presentation sign-off.

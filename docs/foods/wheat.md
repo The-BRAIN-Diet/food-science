@@ -3,6 +3,7 @@ id: wheat
 title: Wheat
 sidebar_label: Wheat
 description: 'Whole grain providing B vitamins, fiber, and minerals'
+food_page_layout: integrated
 tags:
   - Food
   - Wheat
@@ -123,34 +124,26 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Wheat, especially in less-refined forms, provides complex carbohydrates, fibre, and minerals such as magnesium, iron, and zinc [2]. It can contribute useful B-vitamin intake and remains a widely used staple that can support dietary energy needs in many meal patterns.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
-From a protein perspective, wheat is best understood as a grain protein that is typically lysine-limited rather than complete on its own [1,2]. In the BRAIN Diet framework, wheat-based foods are most useful when paired with legumes across meals to improve essential amino-acid balance while maintaining practical dietary variety [1,2].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Wheat, especially in less-refined forms, provides complex carbohydrates, fibre, and minerals such as magnesium, iron, and zinc [[2]](#food-source-2). It can contribute useful B-vitamin intake and remains a widely used staple that can support dietary energy needs in many meal patterns.
+
+From a protein perspective, wheat is best understood as a grain protein that is typically lysine-limited rather than complete on its own [[1]](#food-source-1) [[2]](#food-source-2). Pairing wheat-based foods with legumes across meals can improve essential amino-acid balance and add dietary variety [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
 
 - Widely consumed staple grain with meaningful B-vitamin and mineral contribution when less refined.
 - Nutritional profile changes markedly with refinement level and product type.
-- Grain protein is lysine-limited, so amino-acid balance improves when paired with legumes [1,2].
+- Grain protein is lysine-limited, so amino-acid balance improves when paired with legumes [[1]](#food-source-1) [[2]](#food-source-2).
 - Food-matrix effects differ between whole-kernel/flour products and highly processed wheat foods.
 
-## Food Context
-
-### Synergies
-
-- Pair wheat with legumes (e.g. lentils, chickpeas, beans) to improve essential amino-acid balance at meal/day level [1,2].
-
-### Sourcing
-
-- Choose less-refined and whole-grain wheat products where tolerated, as they generally retain more fibre and micronutrients than highly refined forms.
-
-### Preparation
-
-- Use minimally processed forms and avoid excessive refinement to preserve fibre and micronutrient density.
-
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Wheat provides a useful plant protein source but is not a complete protein.
 
@@ -166,18 +159,55 @@ Protein pairing strategy:
 
 Grains such as wheat are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Wheat" />
+</FoodKeyNutritionalHighlights>
+</FoodPageLeadSections>
 
-<NutritionTable details={frontMatter} />
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Synergies
+
+- Pair wheat with legumes (e.g. lentils, chickpeas, beans) to improve essential amino-acid balance at meal/day level [[1]](#food-source-1) [[2]](#food-source-2).
+
+### Sourcing
+
+- Choose less-refined and whole-grain wheat products where tolerated, as they generally retain more fibre and micronutrients than highly refined forms.
+
+### Preparation
+
+- Use minimally processed forms and avoid excessive refinement to preserve fibre and micronutrient density.
+
+</section>
+
+<FoodRecipes tag="Wheat" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole wheat adds a cereal grain alongside pulses, vegetables and other grains."},{"pattern":"protein-diversity","explanation":"Wheat provides cereal protein. Pulses provide lysine, which complements wheat’s amino-acid profile."}]}>
+
+The amino-acid comparison concerns grain proteins. The composition panel describes hard red winter wheat, so quantities for a specific cooked wheat dish cannot be inferred.
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] FAO (2013). [Protein quality evaluation framework (DIAAS)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-2" />
 
 [2] Mariotti & Gardner (2019). [Plant-protein adequacy, limiting amino acids, and practical complementarity](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Wheat, especially in less-refined forms, provides complex carbohydrates, fibre, and minerals such as magnesium, iron, and zinc.

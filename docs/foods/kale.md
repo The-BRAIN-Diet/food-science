@@ -346,7 +346,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 export const benefitServing = {grams: 50, preparation: "raw kale", observations: {
   "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
-  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: "\u00b5g RAE"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, vitaminAReferenceFdcId: 168421, unit: "\u00b5g RAE"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
   "Vitamin B2": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
 

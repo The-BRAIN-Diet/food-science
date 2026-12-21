@@ -2,7 +2,8 @@
 id: pistachios
 title: Pistachios
 sidebar_label: Pistachios
-description: CoQ10 plant source and healthy fats
+description: Nuts providing unsaturated fats, fibre and plant protein.
+food_page_layout: integrated
 tags:
   - Food
   - Pistachios
@@ -142,47 +143,54 @@ substance_relationships:
     source_reference: '#food-source-1'
 substance_review_candidates: []
 ---
-## Overview
 
-Pistachios provide CoQ10 (plant source), healthy fats, and protein, supporting mitochondrial function and antioxidant defenses. Coenzyme Q10 (CoQ10): Organ meats (heart, liver), oily fish (sardines, mackerel), beef, Spinach, broccoli, pistachios, olive oil (lower amounts).
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, coQ10 supports mitochondrial electron transport and antioxidant protection for neurons.
+<FoodOverview>
+
+Pistachios provide unsaturated fats, fibre and plant protein. Coenzyme Q10 (CoQ10) has also been measured in pistachio kernels, with amounts varying among the samples tested [[1]](#food-source-1). The amount reported for a roasted portion comes from a separate source [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse nut intake; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with other CoQ10 sources for optimal mitochondrial support
-
 ### Preparation
 
-- Can be consumed raw or roasted; gentle roasting preserves nutrients
-- Supports mitochondrial function via CoQ10; CoQ10 deficiency leads to reduced ATP production and mitochondrial dysfunction
+- Add raw or roasted pistachios to salads or grain dishes, or serve them as a snack.
 
-### Essential Amino Acid Profile
+</section>
 
-Pistachios provide plant protein but are not a complete protein; lysine is typically limiting for nuts and seeds.
+<FoodRecipes tag="Pistachios" withHeading />
 
-Protein pairing strategy:
-
-Pair with legumes or grains to complete essential amino acid coverage.
-
-## Recipes
-
-<FoodRecipes tag="Pistachios" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."}, {"pattern": "protein-diversity", "explanation": "Pistachios add nut protein alongside other sources such as beans and lentils."}]}>
+
+**CoQ10 in kernels and roasted pistachios.** The kernel analysis establishes occurrence in named samples [[1]](#food-source-1). The Linus Pauling Institute lists approximately 0.6 mg in a 28 g portion of roasted pistachios [[2]](#food-source-2). The roasted observation does not supply a value for the raw composition panel.
+
+</BiologicalContributions>
 
 ## References
 
-
 <span id="food-source-1" />
 
-[1] [Nano-Liquid Chromatography for Coenzyme Q10 in Pistachio Samples (2023)](/docs/papers/BRAIN-Diet-References#food_composition_cbbabe8383bc)
+[1] Pistachio kernel analysis (2023). [Nano-Liquid Chromatography for Coenzyme Q10 in Pistachio Samples (2023)](/docs/papers/BRAIN-Diet-References#food_composition_cbbabe8383bc). Measures CoQ10 in named pistachio samples rather than in the USDA raw panel.
 
-[2] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.6 mg coenzyme Q10 per 1 oz roasted pistachio nuts. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the raw pistachio panel on this page. <span id="food-source-2"></span>
+<span id="food-source-2" />
+
+[2] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.6 mg coenzyme Q10 per 1 oz roasted pistachio nuts. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the raw pistachio panel on this page.

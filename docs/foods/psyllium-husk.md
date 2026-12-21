@@ -2,9 +2,8 @@
 id: psyllium-husk
 title: Psyllium Husk
 sidebar_label: Psyllium Husk
-description: >-
-  Concentrated soluble fibre source for meal-level glycaemic buffering and
-  digestive regularity
+description: Concentrated seed-husk fibre that thickens when mixed with water.
+food_page_layout: integrated
 tags:
   - Food
   - Psyllium Husk
@@ -29,41 +28,59 @@ main_image: /img/foods/psyllium-husk/psyllium-husk_medium.webp
 legacy_list_image: /img/foods/psyllium-husk/psyllium-husk_thumb.webp
 legacy_main_image: /img/foods/psyllium-husk/psyllium-husk_medium.webp
 ---
-## Overview
 
-Psyllium husk is a concentrated, fibre-dominant food ingredient derived from Plantago seed husks and used primarily for its high soluble fibre content. Its nutritional identity is defined by very high **dietary fibre** with minimal fat and protein contribution, making it a functional matrix additive rather than a standalone energy source.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, psyllium is most useful as a meal-structure tool to increase viscous fibre load and support slower post-prandial glucose appearance when added to otherwise low-fibre meals. It is best interpreted as a dose-sensitive adjunct food ingredient that supports glycaemic buffering and digestive regularity rather than as a replacement for whole-food fibre diversity
+<FoodOverview>
 
-## Key Nutritional Highlights
+Psyllium husk is a concentrated source of fibre. Its soluble fibre absorbs water and forms a gel, so a small amount can thicken a mixture. It adds fibre to a meal while contributing little protein or fat.
 
-- Extremely high fibre density per 100 g relative to most whole foods.
-- Adds viscosity and bulk with negligible sugar contribution.
-- Functions mainly as a functional ingredient rather than a primary macronutrient source.
-- Works best alongside whole-food fibre diversity, not as a sole fibre strategy.
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Mix with liquid.** Follow the product’s mixing directions and avoid swallowing the dry powder. Psyllium swells with water [[2]](#food-source-2).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pairs well with mixed meals containing starches and refined carbohydrates where extra viscous fibre is needed for better meal-level glycaemic buffering.
-- Can be combined with legumes, oats, vegetables, and seeds to strengthen total-fibre meal architecture.
-
 ### Preparation
 
-- Hydrate with adequate liquid and distribute across meals to improve tolerance and practicality.
-- Introduce gradually to reduce gastrointestinal discomfort during adaptation.
+- Use psyllium as a thickener where a recipe calls for it.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Psyllium Husk" />
+<FoodRecipes tag="Psyllium Husk" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Dietary fibre evidence.** The cited synthesis compares higher and lower fibre intakes across a range of diets and foods. It does not establish a glycaemic effect for this psyllium product or a given recipe [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
-[1] It is best interpreted as a dose-sensitive adjunct food ingredient that supports glycaemic buffering and digestive regularity rather than as a replacement for whole-food fibre diversity. Reynolds & Mann 2019. [Dietary fibre and cardiometabolic outcomes meta-analysis](/docs/papers/BRAIN-Diet-References#reynolds_2019_30638909)
+<span id="food-source-1" />
+
+[1] Synthesises outcomes across higher and lower dietary fibre intakes. Reynolds & Mann 2019. [Dietary fibre and cardiometabolic outcomes meta-analysis](/docs/papers/BRAIN-Diet-References#reynolds_2019_30638909)
+
+<span id="food-source-2" />
+
+[2] NHS (2026). [Ispaghula husk](/docs/papers/BRAIN-Diet-References#nhs_ispaghula_husk). UK guidance for medicinal ispaghula emphasises taking it with water.

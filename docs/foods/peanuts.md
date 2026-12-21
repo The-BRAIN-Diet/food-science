@@ -2,7 +2,8 @@
 id: peanuts
 title: Peanuts
 sidebar_label: Peanuts
-description: 'Niacin, resveratrol, and plant protein for NAD+ and mitochondrial support'
+description: Legume kernels providing plant protein, unsaturated fats, niacin and folate.
+food_page_layout: integrated
 tags:
   - Food
   - Peanuts
@@ -341,55 +342,116 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Peanuts provide niacin (B3) for NAD+ synthesis, resveratrol (polyphenol), and plant protein supporting mitochondrial function and antioxidant networks. Niacin (Vitamin B₃): Directly converted to NAD+ via salvage pathway; food sources include chicken, turkey, tuna, salmon, mushrooms, peanuts, whole grains.
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodBenefitSummarySlot, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, niacin-rich foods (e.g., salmon, chicken breast, turkey, peanuts, and mushrooms) support NAD+ availability, glutathione synthesis, and mitochondrial health .
+<FoodOverview>
 
-## Key Nutritional Highlights
+A small handful of peanuts (30 g, weighed raw) provides about 7.7 g of plant protein and 3.6 mg of niacin as measured in the USDA record. Cells use niacin to make coenzymes that help release energy from food. Peanuts are legumes, with a nutrient profile that also includes unsaturated fats and folate [[2]](#food-source-2) [[5]](#food-source-5).
 
-- Niacin-rich foods (e.g., salmon, chicken breast, turkey, peanuts, and mushrooms) support NAD+ availability, glutathione synthesis, and mitochondrial health.
+</FoodOverview>
+
+export const benefitServing = {grams: 30, preparation: 'raw peanuts', portionSource: {kind: 'illustrative'}, observations: {
+  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+  "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg'},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+- **Fat profile.** Linoleic acid, an essential omega-6 fat, accounts for about 4.7 g in the illustrative raw portion [[2]](#food-source-2).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The peanut panel records lysine, leucine and several other indispensable amino acids [[2]](#food-source-2).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Try a small handful as a snack or chopped over a bowl. The 30 g figures use raw peanuts; roasting and added salt can change the panel [[2]](#food-source-2).
+- **Peanut allergy.** If you have a peanut allergy, check labels for peanuts and ask about them in prepared foods. Groundnut is another name for peanut [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Part of diverse plant protein strategy; dietary diversity (≥30 plant foods per week) supports microbial richness and resilience
-- Pair with grains for complete amino acid profile; grain-legume complementarity improves essential amino-acid coverage
+- Serve with whole grains for variety in plant proteins. Grains and legumes can complement each other’s amino-acid profiles across the diet [[3]](#food-source-3).
 
-### Preparation
+</section>
 
-- Choose dry-roasted or raw over oil-roasted to preserve nutrients and avoid excess omega-6
-- Soak to reduce phytates and improve mineral bioavailability
+<FoodRecipes tag="Peanuts" withHeading />
 
-### Essential Amino Acid Profile
-
-Peanuts provide a strong plant protein source but are not a complete protein.
-
-Notable amino acids:
-
-- Lysine
-
-Limiting amino acids:
-
-- Methionine and cysteine (DIAAS ~65–70)
-
-Protein pairing strategy:
-
-Peanuts are rich in lysine but relatively low in sulfur-containing amino acids. Combining with grains such as rice, oats, or barley helps create a more balanced essential amino acid profile.
-
-## Recipes
-
-<FoodRecipes tag="Peanuts" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM5::PM5-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  additionalRelationshipIds={["BRS4-FM2-PM5::PM5-DIT-MN"]}
+  publicContributions={{
+  "BRS1-FM1-PM1::PM1-DIT-1": "Peanut protein provides indispensable amino acids, the building blocks we must get from food to make and renew the body’s proteins.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine into methionine, helping cells carry out methylation reactions that regulate their activity.",
+  "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect fats in cell membranes from oxidation.",
+  "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme neutralise a reactive form of oxygen, limiting damage to cells.",
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
+  "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Peanuts add a legume eaten as a kernel alongside the different plant foods in grains, leafy greens and roots."}]}
+>
+
+**Raw and roasted composition.** This serving calculation uses raw peanut kernels [[2]](#food-source-2). The cited CoQ10 table compiles a separate estimate of about 0.8 mg per ounce of roasted peanuts [[1]](#food-source-1). It does not establish a raw-kernel value.
+
+**Choline source.** The separate phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 0.8 mg coenzyme Q10 per 1 oz roasted peanuts. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a roasted serving, not the raw peanut panel on this page. <span id="food-source-1"></span>
+<span id="food-source-1" />
 
+[1] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Compiled evidence for CoQ10 in roasted peanuts.
+
+<span id="food-source-2" />
+
+[2] USDA FoodData Central (2019). [Peanuts, all types, raw, FDC 172430](/docs/papers/BRAIN-Diet-References#usda_raw_peanuts_172430). Raw edible-kernel composition.
+
+<span id="food-source-3" />
+
+[3] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews the complementary roles of plant protein sources.
+
+<span id="food-source-4" />
+
+[4] Food Standards Agency (2026). [Food allergen labelling and information requirements](/docs/papers/BRAIN-Diet-References#fsa_sesame_allergen_labelling). Includes identification of peanuts and foods containing them.
+
+<span id="food-source-5" />
+
+[5] EFSA (2014). [Scientific opinion on dietary reference values for niacin](/docs/papers/BRAIN-Diet-References#efsa_niacin_drv_2014). Explains the role and reference basis for niacin.
+
+<span id="food-source-6" />
+
+[6] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety.

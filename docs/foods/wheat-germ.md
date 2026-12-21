@@ -5,6 +5,7 @@ sidebar_label: Wheat Germ
 description: >-
   The wheat-kernel embryo, used as a concentrated grain ingredient; contains
   spermidine.
+food_page_layout: integrated
 tags:
   - Food
   - Wheat Germ
@@ -55,25 +56,23 @@ legacy_list_image: /img/foods/wheat-germ/wheat-germ_thumb.webp
 legacy_main_image: /img/foods/wheat-germ/wheat-germ_medium.webp
 nutrition_supplementary_sources:
   - key: vitamin_e_qual
-    label: Vitamin E
-    status: Present — quantity not established
-    amount_display: Present
-    source_note: >-
-      USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain
-      (FDC 173896). Verified positive vitamin_e_mg=15.99 in local original SR
-      Legacy record. Qualitative presence only; the source preparation is
-      retained and no value transferred to a different panel.
-    public_note: >-
-      Vitamin E is documented in toasted wheat germ; content depends on
-      preparation.
-    source_group: usda-presence-173896
-    public_display: internal-only
-    omit_substance_card: false
-    evidence_status: supported
-    presence_status: presence_supported_amount_unavailable
+    label: Vitamin E (plain toasted wheat germ)
+    substance_id: vitamin-e
+    value: 15.99
+    unit: mg
+    basis: per 100 g edible portion
+    evidence_material: "Cereals ready-to-eat, wheat germ, toasted, plain"
+    preparation_state: toasted
+    source_reference: "#food-source-4"
     source_url: https://fdc.nal.usda.gov/food-details/173896/nutrients
-    notes: Cereals ready-to-eat, wheat germ, toasted, plain
-    source_reference: '#food-source-4'
+    source_note: "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value."
+    public_note: "Separate plain toasted wheat germ record. The main panel describes crude wheat germ."
+    evidence_status: supported
+    presence_status: presence_and_amount_supported
+    verified: true
+    rank_eligible: false
+    exclude_from_recipe_sum: true
+    unranked_reason: "Preparation-specific observation for the illustrative toasted serving."
   - key: choline_qual
     label: Choline
     status: Present — quantity not established
@@ -255,19 +254,24 @@ substance_card_captions:
 substance_review_candidates: []
 ---
 
-## Overview
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Wheat germ is the embryo fraction of the wheat kernel, commonly sprinkled into breakfast bowls or added to baking. It contains spermidine, a polyamine measured at relatively high levels in the wheat-germ samples examined in a food-composition study [3].
+<FoodOverview>
+
+Wheat germ is the embryo fraction of the wheat kernel, commonly sprinkled into breakfast bowls or added to baking. It contains spermidine, a polyamine measured at relatively high levels in the wheat-germ samples examined in a food-composition study [[3]](#food-source-3).
 
 It is a concentrated ingredient rather than a staple meal base. Whole wheat germ, wheat-germ oil and spermidine-rich extracts are different products; evidence from an extract cannot be assumed to apply to a spoonful of the food.
 
-## Food Context
+</FoodOverview>
 
-### Preparation
+export const benefitServing = {grams: 14, preparation: 'Cereals ready-to-eat, wheat germ, toasted, plain', portionSource: {kind: 'illustrative'}, observations: {
+  'Vitamin E': frontMatter.nutrition_supplementary_sources.find(record => record.key === 'vitamin_e_qual'),
+}}
 
-Use the germ itself when the intended ingredient is wheat germ; oil and concentrated extracts have different composition. Add it to porridge, yoghurt or baking, following the product’s storage instructions.
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
 
-### Essential Amino Acid Profile
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
 Wheat Germ provides a useful plant protein source but is not a complete protein.
 
@@ -283,31 +287,70 @@ Protein pairing strategy:
 
 Grains such as wheat germ are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
 
-## Recipes
+</FoodAminoAcidProfile>
 
-<FoodRecipes tag="Wheat Germ" />
+</FoodKeyNutritionalHighlights>
+<NutritionalGuidanceAndSafety>
 
-<NutritionTable details={frontMatter} />
+- **Portions & frequency.** A 14 g sprinkle of plain toasted wheat germ is roughly two tablespoons and provides about 2.2 mg vitamin E (17–20% of the EFSA adult adequate intake). The estimate uses the toasted record [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
+
+## Food Context
+
+### Preparation
+
+Use the germ itself when the intended ingredient is wheat germ; oil and concentrated extracts have different composition. Add it to porridge, yoghurt or baking, following the product’s storage instructions.
+
+</section>
+
+<FoodRecipes tag="Wheat Germ" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} serving={benefitServing}
+  principalRelationshipIds={["BRS3-FM2-PM5::PM5-DIT-1"]}
+  publicContributions={{"BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps stop a chain of reactions that can damage the fats in cell membranes."}}
+  patternContributions={[{"pattern":"plant-diversity","explanation":"Wheat germ adds a different part of the cereal kernel alongside other grains, pulses and seeds."}]}>
+
+**Spermidine and betaine measurements.** Spermidine occurrence was measured in the samples studied [[3]](#food-source-3) [[5]](#food-source-5). The betaine sources describe toasted germ and report different values. The main panel represents crude germ [[4]](#food-source-4) [[6]](#food-source-6).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Derbyshire & Maes (2023). [Choline as a practical nutrient target in dietary patterns](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023). Background evidence retained for the choline relationship.
 
+<span id="food-source-2" />
+
 [2] Packer et al. (1997). [Vitamin E antioxidant network context](/docs/papers/BRAIN-Diet-References#packer_vitamin_1997). Background evidence retained for the vitamin E relationship.
+
+<span id="food-source-3" />
 
 [3] Muñoz-Esparza et al. (2021). [Occurrence of Polyamines in Foods and the Influence of Cooking Processes](/docs/papers/BRAIN-Diet-References#munoz_esparza_food_polyamines_2021). Analytical evidence for spermidine occurrence; food type and preparation affect composition.
 
 <span id="food-source-4" />
 
-[4] [USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)](https://fdc.nal.usda.gov/food-details/173896/nutrients)
+[4] USDA FoodData Central (2019). [Wheat germ, toasted, plain (FDC 173896)](/docs/papers/BRAIN-Diet-References#usda_toasted_wheat_germ_173896). Toasted germ panel, distinct from crude germ.
 
 <span id="food-source-5" />
 
-[5] [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
+[5] Muñoz-Esparza et al. (2021). [Composition evidence for Spermidine](/docs/papers/BRAIN-Diet-References#food_composition_ab43fb9a34b0)
 
 <span id="food-source-6" />
 

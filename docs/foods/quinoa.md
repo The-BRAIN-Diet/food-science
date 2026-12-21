@@ -3,6 +3,7 @@ id: quinoa
 title: Quinoa
 sidebar_label: Quinoa
 description: 'Pseudograin with magnesium, iron, and balanced plant protein'
+food_page_layout: integrated
 tags:
   - Food
   - Quinoa
@@ -367,56 +368,111 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 ---
-## Overview
 
-Quinoa is a nutrient-dense pseudograin that provides complex carbohydrates, fibre, and a substantial plant-protein contribution, alongside magnesium, iron, zinc, folate, and choline [2]. It is naturally gluten-free and can be a useful grain alternative for people who avoid wheat-based staples.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Quinoa seeds naturally contain bitter saponins in the outer coating, so rinsing before cooking improves taste and palatability; many modern commercial products are pre-washed, but a brief rinse is still practical in home cooking [3]. Within the BRAIN Diet framework, quinoa works well as a rotating whole-grain/pseudograin option that supports mineral intake, fibre intake, and overall diet diversity
+<FoodOverview>
 
-## Key Nutritional Highlights
+Quinoa is a seed used like a grain. A cup of cooked quinoa (185 g) provides about 8 g of plant protein, including lysine, an indispensable amino acid that tends to be limited in cereal proteins [[2]](#food-source-2) [[4]](#food-source-4).
 
-- Highest folate among BRAIN Diet grain and pseudograin pages (per 100 g).
-- Provides complex carbohydrates for meal energy and dietary pattern flexibility.
-- Typically contributes more fibre and micronutrients than refined grain products.
-- Plant-protein quality is useful but context-dependent; amino-acid complementarity can improve coverage.
-- Naturally low in saturated fat.
-- Processing and preparation methods (refining, fermentation, soaking/rinsing, cooking) influence tolerance and nutrient availability.
+</FoodOverview>
+
+export const benefitServing = {
+  grams: 185,
+  preparation: 'Quinoa, cooked',
+  portionSource: {kind: 'source-derived', record: 'usda-fdc:168917', portionId: '83990'},
+  observations: {
+    'Indispensable amino-acid supply': {
+      value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-168917').protein_g,
+      unit: 'g protein',
+    },
+  },
+}
+
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+
+- **Cooked and uncooked measurements.** The amino-acid profile below comes from USDA’s cooked quinoa record. The main nutrient panel shows uncooked quinoa, whose per-100 g values should not be used for a cooked serving [[3]](#food-source-3) [[4]](#food-source-4).
+
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+The cooked profile contains all nine indispensable amino acids. It shows nutrient composition, with no adjustment for digestibility [[1]](#food-source-1) [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Use a cup of cooked quinoa (185 g) as the grain portion in a bowl or salad, or divide it when serving as a side. The cup weight comes from the same USDA cooked record as the protein value [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair quinoa with legumes (e.g. lentils, chickpeas, beans) to improve overall essential amino-acid balance at meal/day level [1,2].
-
 ### Preparation
 
-- Rinse before cooking to reduce residual saponin bitterness (even when labeled pre-washed).
-- Use gentle boiling/steaming and avoid overcooking to preserve texture and improve practical meal adherence.
+- Follow the packet directions. Rinse first if the product calls for it.
 
-### Essential Amino Acid Profile
+### Synergies
 
-Quinoa provides a strong plant-protein profile and is often described as relatively balanced for a pseudograin, but amino-acid complementarity with legumes still improves practical coverage [1,2].
+- Use cooked quinoa alongside lentils or chickpeas for variety in plant proteins [[2]](#food-source-2).
 
-Notable amino acids:
+</section>
 
-- Lysine
+<FoodRecipes tag="Quinoa" withHeading />
 
-Protein pairing strategy:
-
-Combine quinoa with legumes (e.g. lentils, chickpeas, beans) to support a more robust essential amino-acid pattern across meals [1,2].
-
-## Recipes
-
-<FoodRecipes tag="Quinoa" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+**DHA under review.** The uncooked USDA record contains a DHA observation that still needs independent confirmation. It is withheld from this nutrient panel and from the DHA rankings [[3]](#food-source-3).
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
+  publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "Quinoa supplies the indispensable amino acids the body needs to make and renew its own proteins."}}
+  patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Quinoa adds a seed eaten as a grain alongside other staples, vegetables and pulses."}
+  ]}
+>
+
+**Serving provenance.** USDA assigns 185 g to one cup in its cooked record. The amino-acid profile uses that cooked material. The uncooked mineral panel does not supply a cooked-serving percentage here [[3]](#food-source-3) [[4]](#food-source-4).
+
+**Betaine and fatty-acid records.** USDA’s separate betaine measurement used one sample identified as uncooked through the food-record crosswalk. It is not a cooked-portion value [[5]](#food-source-5).
+
+</BiologicalContributions>
 
 ## References
 
-[1] FAO (2013). [Protein quality evaluation framework (DIAAS)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
 
-[2] Mariotti & Gardner (2019). [Plant-protein adequacy, limiting amino acids, and practical complementarity](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Within the BRAIN Diet framework, quinoa works well as a rotating whole-grain/pseudograin option that supports mineral intake, fibre intake, and overall diet diversity.
+[1] FAO (2013). [Dietary protein quality evaluation in human nutrition](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Describes the digestibility-adjusted framework for protein quality.
+
+<span id="food-source-2" />
+
+[2] Mariotti and Gardner (2019). [Dietary Protein and Amino Acids in Vegetarian Diets—A Review](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Reviews amino-acid adequacy and complementarity in plant-based diets.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Quinoa, uncooked, FDC 168874](/docs/papers/BRAIN-Diet-References#usda_quinoa_uncooked_168874). Uncooked edible-portion nutrient panel.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Quinoa, cooked, FDC 168917](/docs/papers/BRAIN-Diet-References#usda_quinoa_cooked_168917). Cooked protein and amino-acid data and the household cup weight.
+
+<span id="food-source-5" />
+
+[5] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Separate quinoa betaine result, verified against the USDA food identifier.

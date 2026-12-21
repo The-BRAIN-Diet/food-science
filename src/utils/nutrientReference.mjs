@@ -154,7 +154,7 @@ const EFSA_ADULT_REFERENCES = {
   folate_ug: {targets: [330], basis: "pri"},
   choline_mg: {targets: [400], basis: "ai"},
   iron_mg: {targets: [16, 11], basis: "pri"},
-  vitamin_a_rae_ug: {targets: [750, 650], basis: "pri"},
+  vitamin_a_re_ug: {targets: [750, 650], basis: "pri"},
   copper_mg: {targets: [1.6, 1.3], basis: "ai"},
   selenium_ug: {targets: [70], basis: "ai"},
   magnesium_mg: {targets: [350, 300], basis: "ai"},

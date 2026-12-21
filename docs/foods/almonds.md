@@ -332,13 +332,11 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Almonds are a nutrient-dense source of **vitamin E**, magnesium, fibre, unsaturated fats and plant protein. Human feeding studies suggest that substituting almonds for refined snack foods can improve blood-lipid and post-meal glucose responses while supporting satiety [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-
-Within a BRAIN-aligned pattern, almonds are a practical whole-food snack or meal component. Their protein is relatively low in lysine, so almonds should contribute to a varied protein pattern rather than be treated as a complete protein source [[4]](#food-source-4).
+A small handful of raw almonds (28 g) provides **more than half the EFSA adult adequate intake for vitamin E** (about 55–65%, or 7.2 mg). Vitamin E helps protect the fats in cell membranes. Almonds also provide unsaturated fats, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7).
 
 </FoodOverview>
 
-export const benefitServing = {grams: 28, preparation: 'plain almonds', observations: {
+export const benefitServing = {grams: 28, preparation: 'raw almonds', portionSource: {kind: 'illustrative'}, observations: {
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Copper': {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
@@ -351,9 +349,7 @@ export const benefitServing = {grams: 28, preparation: 'plain almonds', observat
 
 <FoodKeyNutritionalHighlights>
 
-- Rich in **vitamin E**, magnesium, fibre and unsaturated fats.
-- Substituting almonds for refined snacks may support healthier blood-lipid and post-meal glucose responses [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-- A practical whole-food snack that can support satiety [[3]](#food-source-3).
+- **A useful snack swap.** Trials comparing almonds with other snacks measured blood lipids, post-meal glucose or fullness. Findings apply to the snacks and amounts tested [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 - Almond protein is relatively low in lysine; include varied protein sources, particularly legumes [[4]](#food-source-4).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
@@ -366,7 +362,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small handful of plain almonds, about {benefitServing.grams} g, provides unsaturated fats, fibre and vitamin E.
+- **Portions & frequency.** A small handful of raw almonds, about {benefitServing.grams} g, provides unsaturated fats, fibre and vitamin E.
 
 </NutritionalGuidanceAndSafety>
 
@@ -414,6 +410,10 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
     {
       "pattern": "antioxidant-network-support",
       "explanation": "Almonds provide vitamin E alongside foods that provide vitamin C and other nutrients involved in antioxidant defence."
+    },
+    {
+      "pattern": "one-carbon-and-phospholipid-support",
+      "explanation": "Almonds contribute riboflavin for enzymes that process folate. Lentils supply folate to the same set of pathways."
     }
   ]}
   foodId={frontMatter.id}
@@ -455,3 +455,8 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 <span id="food-source-6" />
 
 [6] Taylor et al. (2018). [The effects of ‘activating’ almonds on consumer acceptance and gastrointestinal tolerance](/docs/papers/BRAIN-Diet-References#taylor_activating_almonds_2018). 30 g/day soaked almonds did not improve gastrointestinal tolerance or acceptance; whole soaked almonds had higher phytate than unsoaked (563 vs 531 mg/100 g).
+
+
+<span id="food-source-7" />
+
+[7] USDA Agricultural Research Service (2018). [Almonds, FoodData Central record 170567](/docs/papers/BRAIN-Diet-References#usda_almonds_170567). The source of the raw almond vitamin E, unsaturated fat, fibre and protein figures.

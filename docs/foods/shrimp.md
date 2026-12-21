@@ -2,7 +2,8 @@
 id: shrimp
 title: Shrimp
 sidebar_label: Shrimp
-description: Seafood providing protein and minerals
+description: Shellfish providing protein, selenium and vitamin B12.
+food_page_layout: integrated
 tags:
   - Food
   - Shrimp
@@ -137,55 +138,93 @@ substance_relationships:
     presence_status: presence_and_amount_supported
 substance_review_candidates: []
 ---
-## Overview
 
-Shrimp are shellfish that provide **selenium**, **iodine**, **vitamin B12**, and other trace minerals, together with highly digestible protein. These nutrients support neurotransmitter synthesis, antioxidant enzyme systems, and thyroid function within a broader seafood rotation [1].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, as with other shellfish, sourcing and preparation influence both safety and sustainability, so shrimp are best used as one component of a varied marine protein pattern rather than a sole staple [2].
+<FoodOverview>
 
-## Key Nutritional Highlights
+Shrimp provide lean protein, selenium and vitamin B12. Selenium is used in enzymes that protect cells from oxidative damage. The composition table describes a raw, mixed-species USDA record that may include moisture-retaining additives, which matters when comparing sodium with a particular product [[4]](#food-source-4).
 
-- Provides complete, highly digestible protein. [1]
-- Commonly contributes selenium, iodine, and vitamin B12, though levels vary by species. [2]
-- EPA/DHA content is highly species-dependent; oily fish are usually higher than lean fish or shellfish.
-- Often lower in saturated fat than many fatty red-meat patterns when minimally processed.
-- Nutritional profile and risk context depend on processing method (fresh vs salted/smoked/cured).
+</FoodOverview>
+
+export const benefitServing = {grams: 100, preparation: 'mixed-species shrimp, weighed raw before cooking', portionSource: {kind: 'illustrative'}, observations: {
+  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 100 g of edible shrimp, weighed raw before cooking, contains about 14 g protein and 30 µg selenium in the USDA record. The same record reports 566 mg sodium, so compare product labels [[4]](#food-source-4).
+- **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse seafood intake
-
-### Sourcing
-
-- Sustainable when sourced responsibly
-
 ### Preparation
 
-- Best prepared with gentle cooking
-- Supports protein and mineral goals
+- Add cooked shrimp to a vegetable stir-fry or serve with rice and greens.
 
-### Essential Amino Acid Profile
+### Synergies
 
-This food provides a complete essential amino acid profile typical of animal proteins.
+<FoodAminoAcidProfile details={frontMatter}>
 
-## Recipes
+Shrimp can complement plant protein from peas or beans in a mixed meal. The raw record establishes total protein; the amino-acid table requires a separate complete profile for that material.
 
-<FoodRecipes tag="Shrimp" />
+</FoodAminoAcidProfile>
 
-<NutritionTable details={frontMatter} />
+</section>
+
+<FoodRecipes tag="Shrimp" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-1"]}
+  publicContributions={{
+  "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
+}}
+  patternContributions={[{"pattern": "marine-foods", "explanation": "Adds a lean shellfish protein option alongside oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Shrimp supply shellfish protein that complements pulses or grains in a meal."}]}
+>
+
+**Raw shrimp and canned shrimp.** The main panel describes raw mixed-species shrimp [[4]](#food-source-4). The separate betaine measurement concerns canned shrimp and cannot be carried across to the raw panel [[3]](#food-source-3). The omega-3 review and protein cohort study provide wider context, without determining a shrimp-specific dietary effect [[1]](#food-source-1) [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Seafood including shellfish contributes EPA and DHA relevant to neuronal membrane composition. McNamara & Carlson 2006. [Role of omega-3 fatty acids in brain development and function: Potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+<span id="food-source-1" />
 
-[2] Shellfish provides complete highly digestible protein with key micronutrients. Gao et al. 2022. [Protein intake from different sources and cognitive decline over 9 years in community-dwelling older adults](/docs/papers/BRAIN-Diet-References#gao_protein_2022)
+[1] Reviews long-chain omega-3 fats and brain function. McNamara & Carlson 2006. [Role of omega-3 fatty acids in brain development and function: Potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+
+<span id="food-source-2" />
+
+[2] Observational study of protein sources and cognitive change in older adults. Gao et al. 2022. [Protein intake from different sources and cognitive decline over 9 years in community-dwelling older adults](/docs/papers/BRAIN-Diet-References#gao_protein_2022)
 
 <span id="food-source-3" />
 
 [3] Zeisel et al. (2003). [Concentrations of Choline-Containing Compounds and Betaine in Common Foods](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003). Table 1, corrected by the [erratum](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003_erratum), reports 245.99 mg betaine per 100 g of canned shrimp, NDB 15152. The other nutrients on this page are raw mixed-species shrimp.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture), FDC 174210](/docs/papers/BRAIN-Diet-References#usda_seafood_174210). Source of the preparation-specific composition panel.
+
+<span id="food-source-5" />
+
+[5] US FDA (2024). [Selecting and serving fresh and frozen seafood safely](/docs/papers/BRAIN-Diet-References#fda_cook_shellfish_safely). Describes safe handling and cooking of shrimp and scallops.

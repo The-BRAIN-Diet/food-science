@@ -2,9 +2,7 @@
 id: early-harvest-olive-oil
 title: Olive Oil (Early Harvest)
 sidebar_label: Olive Oil (Early Harvest)
-description: >-
-  Premium extra virgin olive oil with enhanced CoQ10, oleuropein, and polyphenol
-  content from early harvest timing
+description: Extra virgin olive oil pressed from early-harvest olives, with predominantly monounsaturated fat and variable phenolic content.
 tags:
   - Food
   - Olive Oil (Early Harvest)

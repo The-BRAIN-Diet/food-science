@@ -2,7 +2,7 @@
 id: mackerel
 title: Mackerel
 sidebar_label: Mackerel
-description: Oily fish rich in EPA/DHA, CoQ10, taurine, and vitamin D
+description: Oily fish providing the long-chain omega-3 fats EPA and DHA, vitamin D and protein.
 tags:
   - Food
   - Mackerel
@@ -61,6 +61,13 @@ nutrition_source:
   database: USDA FoodData Central
   food_name: Fish, mackerel, Atlantic, raw
   fdc_id: 175119
+  portions:
+    - id: "95677"
+      measure: 1 fillet
+      grams: 112
+      basis: edible portion
+      preparation: "Fish, mackerel, Atlantic, raw"
+      source_reference: https://fdc.nal.usda.gov/food-details/175119/nutrients
   retrieval_method: SR Legacy bulk (April 2018)
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
@@ -220,13 +227,23 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodPatternSummary, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
 Atlantic mackerel supplies two marine omega-3 fats with different roles. DHA is a building block of nerve-cell membranes, where cells receive and send signals. EPA can be used to make lipid signals involved in regulating inflammation. The raw Atlantic mackerel record contains about 1.40 g DHA and 0.90 g EPA per 100 g.
 
 </FoodOverview>
+
+export const benefitServing = {
+  grams: 112,
+  preparation: 'Fish, mackerel, Atlantic, raw',
+  portionSource: {kind: 'source-derived', record: 'usda-fdc:175119', portionId: '95677'},
+  observations: {
+    DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
+    EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+  },
+}
 
 <FoodPageLeadSections>
 
@@ -244,7 +261,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** One USDA raw Atlantic mackerel fillet is 112 g edible weight. On that raw basis it provides about 1.57 g DHA and 1.01 g EPA. These figures do not represent a cooked or smoked serving [[5]](#food-source-5).
+- **Portions & frequency.** For a fillet weighed before cooking, the USDA example uses {benefitServing.grams} g edible raw Atlantic mackerel. This provides about 1.57 g DHA and 1.01 g EPA on the raw-weight basis. Cooked and smoked mackerel use separate composition records [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
@@ -261,7 +278,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 ### Preparation
 
-- Prefer gentle or moist-heat cooking methods (baking, steaming, stewing) to help preserve EPA/DHA and reduce lipid oxidation compared with intense high-temperature pan-frying or grilling.
+- Bake, steam or stew the fillet.
 - Use mackerel in modest portions within meals that also contain vegetables and whole grains, so the oily fish contributes marine omega-3s and B12 without dominating total energy or saturated fat intake.
 
 </section>
@@ -269,13 +286,6 @@ This food provides a **complete essential amino acid profile** typical of animal
 <FoodRecipes tag="Mackerel" withHeading />
 
 <FoodBenefitSummarySlot />
-
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "marine-foods",
-    "explanation": "Atlantic mackerel is an oily finfish source of DHA and EPA. It adds a different species and fat profile to a seafood rotation."
-  }
-]} />
 
 ## Substances
 
@@ -286,6 +296,27 @@ This food provides a **complete essential amino acid profile** typical of animal
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  patternContributions={[
+  {
+    "pattern": "marine-foods",
+    "complementaryWhenCovered": true,
+    "explanation": "Atlantic mackerel is an oily finfish source of DHA and EPA. It adds a different species and fat profile to a seafood rotation."
+  }
+]}
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1', 'BRS3-FM3-PM8::PM8-DIT-1']}
+  consolidateByPm
+  supportingPms={{
+    'BRS1-FM3-PM7::PM7-DIT-1': ['BRS1-FM5-PM12'],
+  }}
+  summaryBenefits={{
+    'BRS1-FM3-PM7::PM7-DIT-1': 'DHA forms part of the fats in nerve-cell membranes, where proteins that carry signals sit.',
+    'BRS3-FM3-PM8::PM8-DIT-1': 'EPA provides a starting material for signals that help regulate and resolve inflammation.',
+  }}
+/>
 
 ## References
 
@@ -308,4 +339,4 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <span id="food-source-5" />
 
-[5] USDA Agricultural Research Service (2018). [Fish, mackerel, Atlantic, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_175119). Matches the raw Atlantic mackerel composition panel; cooked and cured forms are separate.
+[5] USDA Agricultural Research Service (2018). [Fish, mackerel, Atlantic, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_175119). Matches the raw Atlantic mackerel composition panel. Household row 95677 supplies the 112 g edible fillet used for the raw-weight comparison. Cooked and cured forms are separate.

@@ -4,7 +4,8 @@ fcir_cases:
   - FCIR-011
 title: Sunflower Lecithin
 sidebar_label: Sunflower Lecithin
-description: Choline source alternative to soy lecithin
+description: Sunflower-derived mixture of lipids containing phosphatidylcholine.
+food_page_layout: integrated
 tags:
   - Food
   - Sunflower Lecithin
@@ -99,37 +100,60 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Sunflower lecithin provides choline for phosphatidylcholine synthesis, offering a soy-free alternative for those avoiding soy.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, vegans should ensure adequate choline intake (e.g., soy or sunflower lecithin, soy foods, quinoa, broccoli) to support phosphatidylcholine synthesis and downstream LPC-DHA transport for brain delivery.
+<FoodOverview>
+
+Sunflower lecithin is the phospholipid-rich fraction separated during sunflower oil processing. It includes phosphatidylcholine, which contains bound choline. EFSA reports different phosphatidylcholine proportions for liquid and de-oiled products [[3]](#food-source-3). The previous sunflower oil values do not describe this ingredient.
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Preparation
 
-- Available as supplement
-- Soy-free alternative to soy lecithin
-- Important for vegan choline intake
-- Supports phospholipid-bound omega-3 strategy
+- Use the form the recipe specifies. Sunflower lecithin is an alternative ingredient to soy lecithin in recipes that use an emulsifier.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Sunflower Lecithin" />
+<FoodRecipes tag="Sunflower Lecithin" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}>
+
+**Composition and biological role.** EFSA’s composition data identify phosphatidylcholine in tested sunflower lecithins. Choline calculated from phosphatidylcholine is not a measurement of free choline. No representative per-100 g panel or serving-level estimate is established here [[3]](#food-source-3).
+
+Choline supplies a building block for [acetylcholine](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). Membrane phospholipids are relevant to [synaptic structure](/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity), and some choline can be converted to betaine for [one-carbon metabolism](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation). The reviews discuss these systems [[1]](#food-source-1) [[2]](#food-source-2). They do not establish greater DHA delivery to the brain from eating this lecithin.
+
+</BiologicalContributions>
 
 ## References
 
-[1] Sunflower lecithin provides phosphatidylcholine for choline intake in plant-based diets. Derbyshire & Maes 2023. [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023)
+<span id="food-source-1" />
 
-[2] Adequate choline supports neurotransmitter synthesis and membrane integrity. Halder & Lal 2021. [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021)
+[1] Reviews choline and neurodevelopmental research. Derbyshire & Maes 2023. [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023)
+
+<span id="food-source-2" />
+
+[2] Reviews the cholinergic system. Halder & Lal 2021. [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021)
 
 <span id="food-source-3" />
 
-[3] [EFSA (2017), Re-evaluation of lecithins (E 322) as a food additive](/docs/papers/BRAIN-Diet-References#food_composition_831b815cb332)
+[3] EFSA (2017). [Re-evaluation of lecithins (E 322) as a food additive](/docs/papers/BRAIN-Diet-References#food_composition_831b815cb332). Distinguishes commercial lecithin forms and reports phospholipid composition and calculated choline release.

@@ -194,24 +194,24 @@ nutrition_supplementary_sources:
     rank_eligible: true
     public_display: "table"
     evidence_status: "supported"
+eaa_profile_applicable: false
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodBenefitSummarySlot, NutritionalGuidanceAndSafety, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, a complete protein, **niacin**, **selenium**, and useful **calcium**, together with a high **sodium** load from curing [[1]](#food-source-1).
+Anchovies are a small oily fish most often eaten as canned, drained fillets. That form provides long-chain omega-3 fatty acids **EPA** and **DHA**, protein, **niacin**, **selenium**, and useful **calcium**, together with sodium from curing [[3]](#food-source-3).
 
 Within a BRAIN-aligned pattern they are a compact, shelf-stable marine omega-3 seasoning and protein rather than a large fillet portion. Typical salad or dressing amounts are small; the composition values reflect the drained canned record rather than an assumed fresh fish [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodOverview>
 
-export const benefitServing = {grams: 15, preparation: 'canned anchovies, drained', observations: {
+export const benefitServing = {grams: 15, preparation: 'canned anchovies, drained', portionSource: {kind: 'illustrative'}, observations: {
   DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
-  "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
 
 }}
 
@@ -219,19 +219,13 @@ export const benefitServing = {grams: 15, preparation: 'canned anchovies, draine
 
 <FoodKeyNutritionalHighlights>
 
-- **Marine omega-3s.** Drained canned anchovies provide EPA and DHA alongside protein and selenium. [[1]](#food-source-1)
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-</FoodAminoAcidProfile>
+- **Marine omega-3s.** A 15 g portion of canned, drained fillets provides about 114 mg EPA and 194 mg DHA [[3]](#food-source-3).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. Curing contributes sodium, so taste the dish before adding salt.
+- **Portions & frequency.** Use about {benefitServing.grams} g of drained fillets as a seasoning. This portion provides about 550 mg sodium, so taste the dish before adding salt [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 
@@ -305,3 +299,8 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-2" />
 
 [2] Stonehouse et al. (2013). [DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013). Labelled DHA context: this is a DHA-capsule trial in healthy young adults, not an anchovy feeding trial.
+
+
+<span id="food-source-3" />
+
+[3] USDA Agricultural Research Service (2018). [European anchovy, canned in oil, drained solids](/docs/papers/BRAIN-Diet-References#usda_anchovy_drained_174183). FoodData Central record 174183 supports the EPA, DHA, sodium and selenium amounts for the illustrative 15 g drained portion.

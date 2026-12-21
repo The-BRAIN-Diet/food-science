@@ -63,7 +63,8 @@ export function projectFoodPresentation(root, docs) {
   const patternIndex = Object.fromEntries(blueprint.map(({id, name, connections}) =>
     [id, {name, connections, href: '/dietary-pattern-blueprint#' + id}]));
   const code = ['package-lock.json', 'src/plugin/category-listing/food-presentation-artifact.mjs',
-    'src/utils/foodServingProjection.mjs', 'src/utils/recipeNutritionCalculate.mjs'].map(file =>
+    'src/utils/foodServingProjection.mjs', 'src/utils/usda-vitamin-a-components.mjs',
+    'src/utils/nutrientReference.mjs', 'src/utils/recipeNutritionCalculate.mjs'].map(file =>
     hash(fs.readFileSync(path.join(root, file))));
   const dependencies = hash(JSON.stringify([2, code, selections, patternIndex]));
   const dir = path.join(root, '.brain-build-cache/presentation');

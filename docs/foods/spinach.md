@@ -3,6 +3,7 @@ id: spinach
 title: Spinach
 sidebar_label: Spinach
 description: 'Leafy green rich in iron, magnesium, folate, and carotenoids'
+food_page_layout: integrated
 tags:
   - Food
   - Spinach
@@ -467,45 +468,117 @@ substance_card_captions:
     100 g, not this raw panel.
 substance_review_candidates: []
 ---
-## Overview
 
-Spinach is a nutrient-dense leafy green vegetable providing folate, magnesium, iron, potassium, carotenoids, nitrate compounds, fibre, and a range of polyphenolic phytochemicals. Lutein has been measured separately in spinach. Zeaxanthin presence is supported as a trace, and a separate zeaxanthin amount is not established; the table reports lutein and zeaxanthin together [4]. Within the BRAIN Diet framework, spinach is valued as a high-coverage food supporting multiple Biological Regulatory Systems, including methylation (folate), neurotransmitter regulation (iron and magnesium), mitochondrial and metabolic function (magnesium, nitrate, and antioxidant compounds), and oxidative-stress resilience through its diverse phytonutrient content.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Spinach is also one of the richest dietary sources of oxalate. While most individuals tolerate normal dietary oxalate exposure without difficulty, boiling reduces soluble oxalate far more than steaming and can improve mineral bioavailability, which matters most for people with a history of calcium oxalate kidney stones or other oxalate-related sensitivities. For most healthy individuals, the nutritional benefits of spinach are likely to outweigh concerns regarding oxalate content.
+<FoodOverview>
+
+Spinach provides folate and beta-carotene, which the body can convert into vitamin A. It also supplies lutein, one of the pigments found in the macula of the eye. The USDA table gives lutein and zeaxanthin as a combined amount, while a separate analysis identified lutein as the predominant one in the spinach tested [[4]](#food-source-4) [[6]](#food-source-6).
+
+</FoodOverview>
+
+export const benefitServing = {grams: 50, preparation: 'raw spinach', portionSource: {kind: 'illustrative'}, observations: {
+  "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg"},
+  "Vitamin C": {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: "mg"},
+  "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+  "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
+  "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+  "Vitamin B2": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+  "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+  "Vitamin A": {value: frontMatter.nutrition_per_100g.vitamin_a_rae_ug, unit: 'µg RAE', vitaminAReferenceFdcId: 168462},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 50 g portion of raw spinach provides about 97 µg of folate, around 29% of the EFSA adult population reference intake [[6]](#food-source-6).
+
+- **Warfarin.** UK NHS guidance advises keeping vitamin K intake consistent if you take warfarin. Discuss significant changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with vitamin C sources (citrus, bell peppers) to enhance non-haem iron absorption; Hallberg 1989 is mixed-meal iron-absorption evidence, not a spinach trial [Hallberg et al. 1989](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989)
-- Pair with fat (olive oil, avocado) for carotenoid absorption
+- Pair raw spinach with peppers or citrus. Vitamin C can improve the absorption of non-haem iron in a mixed meal [[3]](#food-source-3).
 
 ### Preparation
 
-- Boiling markedly reduced soluble oxalate content by 30–87% and was more effective than steaming (5–53%) across the vegetables tested, which included spinach [Chai and Liebman 2005](/docs/papers/BRAIN-Diet-References#chai_effect_2005). Soluble oxalate lost during boiling or steaming was recovered in the cooking water (approximately 100%), so discard that water when the aim is to lower oxalate load. Baking, used only for potatoes in the same study, produced no oxalate loss.
-- [Oxalate](/docs/substances/bioactive-compounds/oxalate) can bind calcium. Soluble-oxalate loss into discarded boiling water is a composition result, not by itself a measured improvement in human mineral absorption [1]
-- Oxalate can influence mitochondrial and redox biology in experimental cell models; this is mechanistic context rather than spinach-feeding evidence, and relevance to typical dietary intakes remains uncertain [Chaiyarit and Thongboonkerd 2020](/docs/papers/BRAIN-Diet-References#chaiyarit_mitochondrial_2020).
+- If you have been advised to reduce oxalate intake, boiling spinach and discarding the water can reduce soluble oxalate. The study measured oxalate in the vegetables and cooking water [[1]](#food-source-1).
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Spinach" />
+<FoodRecipes tag="Spinach" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS5-FM1-PM1::PM1-DIT-4", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-4", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  publicContributions={{
+  "BRS5-FM1-PM1::PM1-DIT-4": "The body can convert beta-carotene from spinach into vitamin A, which helps maintain the protective cells lining the intestine.",
+  "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 to recycle homocysteine into methionine. This helps cells carry out methylation reactions that regulate their activity.",
+  "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects the fats in cell membranes from oxidation.",
+  "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps an antioxidant enzyme protect mitochondria as cells produce energy.",
+  "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling."
+}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Spinach adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}]}
+>
+
+**Oxalate and cooking.** Across the vegetables tested, boiling reduced soluble oxalate by 30–87%, compared with 5–53% for steaming. Spinach was among the foods tested. The study did not measure mineral absorption or kidney stone outcomes [[1]](#food-source-1). Experimental work on oxalate and mitochondrial function concerns cell models and cannot establish an effect from eating spinach [[2]](#food-source-2).
+
+**Betaine and folate measurements.** Betaine supplies a chemical group used to recycle homocysteine into methionine through the [betaine-dependent pathway](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation/). The corrected paper reports about 337 mg per 50 g of its raw spinach, while USDA reports about 51 mg per 50 g for its raw sample. These distinct results do not give a single representative serving value. The cooked and frozen values concern separate preparations [[5]](#food-source-5) [[6]](#food-source-6). The supplementary records also distinguish form-specific 5-methyltetrahydrofolate assays from total folate. Those results should not be added together.
+
+**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[6]](#food-source-6) [[7]](#food-source-7).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Boiling markedly reduced soluble oxalate content by 30–87% and was more effective than steaming (5–53%); oxalate lost in cooking was recovered in the cooking water (approximately 100%). Chai & Liebman 2005. [Effect of Different Cooking Methods on Vegetable Oxalate Content](/docs/papers/BRAIN-Diet-References#chai_effect_2005)
+
+<span id="food-source-2" />
 
 [2] Oxalate can influence mitochondrial and redox biology in experimental cell models; this is mechanistic context rather than spinach-feeding evidence. Chaiyarit & Thongboonkerd 2020. [Mitochondrial Dysfunction and Kidney Stone Disease](/docs/papers/BRAIN-Diet-References#chaiyarit_mitochondrial_2020)
 
+<span id="food-source-3" />
+
 [3] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human mixed-meal iron-absorption series: phytate inhibits non-haem iron absorption; ascorbic acid can counteract that inhibition. Mixed-meal evidence, not a trial of this food.
+
+<span id="food-source-4" />
 
 [4] Sommerburg et al. (1998). [Fruits and vegetables that are sources for lutein and zeaxanthin: the macular pigment in human eyes](/docs/papers/BRAIN-Diet-References#sommerburg_lutein_zeaxanthin_1998). Spinach lutein was 47 mol% of carotenoids, and zeaxanthin in the green vegetables they grouped with spinach was only a trace.
 
 <span id="food-source-5" />
 
 [5] Zeisel et al. (2003). [Concentrations of Choline-Containing Compounds and Betaine in Common Foods](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003). Table 1, corrected by the [erratum](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003_erratum), reports 674.52 mg betaine per 100 g of raw spinach and 725.41 mg per 100 g of cooked spinach. The nutrition row uses the raw value. USDA Release 2 later reports 110–130 mg per 100 g for frozen spinach.
+
+<span id="food-source-6" />
+
+[6] USDA FoodData Central (2019). [Spinach, raw, FDC 168462](/docs/papers/BRAIN-Diet-References#usda_leaf_168462). Raw edible-portion nutrient panel.
+
+<span id="food-source-7" />
+
+[7] EFSA (2015). [Dietary reference values for vitamin A](/docs/papers/BRAIN-Diet-References#efsa_vitamin_a_drv_2015). Conversion factors for calculating retinol equivalents.

@@ -2,7 +2,8 @@
 id: raspberries
 title: Raspberries
 sidebar_label: Raspberries
-description: Polyphenol-rich berries with fiber
+description: Berries providing fibre, vitamin C and anthocyanin pigments.
+food_page_layout: integrated
 tags:
   - Food
   - Raspberries
@@ -169,41 +170,78 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 ---
-## Overview
 
-Raspberries provide polyphenols—chiefly [Cyanidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin)-based anthocyanins with [Pelargonidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/pelargonidin) as a secondary backbone—plus fiber and vitamin C, supporting antioxidant networks and gut health.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, berries are mentioned as polyphenol-rich foods and are part of the Mediterranean diet pattern.
+<FoodOverview>
 
-## Key Nutritional Highlights
+Raspberries provide fibre and vitamin C [[4]](#food-source-4). They also contain anthocyanins, the pigments that give red raspberries their colour. Analyses of raw raspberries identify both cyanidin- and pelargonidin-derived compounds [[3]](#food-source-3).
 
-- Raspberries provide polyphenols, fiber, and vitamin C, supporting antioxidant networks and gut health. [1]
-- Raspberries provide polyphenols, fiber, and vitamin C, supporting antioxidant networks and gut health.
+</FoodOverview>
+
+export const benefitServing = {grams: 80, preparation: 'raw raspberries', portionSource: {kind: 'illustrative'}, observations: {
+  'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
+}}
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 80 g portion of raw raspberries provides about 5.2 g fibre and 21 mg vitamin C [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of diverse berry intake
-
 ### Preparation
 
-- Best consumed fresh or frozen
-- Supports antioxidant networks
-- High fiber supports gut health
+- Serve fresh or frozen berries with oats or natural yoghurt, or add them to a fruit salad.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Raspberries" />
+<FoodRecipes tag="Raspberries" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."}}
+  consolidateByPm
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Raspberries add a fibre-rich berry alongside other fruit, pulses and grains."}, {"pattern": "polyphenol-rich-foods", "explanation": "Raspberry anthocyanins add a different pigment profile to polyphenols from cocoa, tea and other berries."}]}
+>
+
+**Raspberry composition and study scope.** The USDA flavonoid data describe the pigments in raw raspberries as anthocyanidin equivalents [[3]](#food-source-3). That does not establish a separate amount of free cyanidin or pelargonidin. The cited blueberry review and high-flavonoid diet studies do not establish a raspberry-specific cognitive effect [[1]](#food-source-1) [[2]](#food-source-2).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Berry polyphenol interventions show cognitive benefits in systematic review contexts. Hein et al. 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+<span id="food-source-1" />
 
-[2] High-flavonoid fruit intake is linked to cognitive improvements and BDNF-related endpoints. Neshatdoust et al. 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+[1] Reviews blueberry studies on cognitive performance. Hein et al. 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+
+<span id="food-source-2" />
+
+[2] Assesses the effects of diets with different flavonoid intakes. Neshatdoust et al. 2016. [High-flavonoid intake induces cognitive improvements linked to changes in serum brain-derived neurotrophic factor: Two randomised, controlled trials](/docs/papers/BRAIN-Diet-References#neshatdoust_high-flavonoid_2016)
+
+<span id="food-source-3" />
+
+[3] Haytowitz et al. (2018). [USDA flavonoid database, release 3.3](/docs/papers/BRAIN-Diet-References#batchc_usda_flavonoids_2018). Reports anthocyanidins as equivalents for sampled raw raspberries.
+
+<span id="food-source-4" />
+
+[4] USDA FoodData Central (2019). [Raspberries, raw, FDC 167755](/docs/papers/BRAIN-Diet-References#usda_fruit_167755). Source of the raw edible-portion nutrient panel.

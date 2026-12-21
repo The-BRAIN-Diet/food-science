@@ -307,7 +307,7 @@ export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw 
   'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
   Copper: {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   Iron: {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
-  'Vitamin A': {value: 4948, unit: 'µg'}, // Measured retinol in the raw USDA comparator below.
+  'Vitamin A': {value: 4948, unit: 'µg', vitaminAForm: 'retinol'}, // Measured retinol in the raw USDA comparator below.
 }}
 
 <span id="overview-continued" />

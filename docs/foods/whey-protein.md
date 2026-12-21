@@ -2,7 +2,8 @@
 id: whey-protein
 title: Whey Protein
 sidebar_label: Whey Protein
-description: High-quality protein with nicotinamide riboside and complete amino acids
+description: Milk-derived protein powder providing indispensable amino acids.
+food_page_layout: integrated
 tags:
   - Food
   - Whey Protein
@@ -44,7 +45,6 @@ nutrition_source:
   retrieval_method: SR Legacy bulk (April 2018)
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
-complementary_pairings: Grains and legumes for balanced essential amino acid profile.
 main_image: /img/foods/whey-protein/whey-protein_medium.webp
 legacy_list_image: /img/foods/whey-protein/whey-protein_thumb.webp
 legacy_main_image: /img/foods/whey-protein/whey-protein_medium.webp
@@ -80,44 +80,63 @@ substance_relationships:
     source_reference: '#food-source-3'
 substance_review_candidates: []
 ---
-## Overview
 
-Whey protein provides high-quality complete protein (DIAAS 118-122) and nicotinamide riboside, an efficient NAD+ precursor supporting mitochondrial function.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, whey protein isolate has DIAAS 118–122 with no limiting amino acids, high leucine content, and supports BDNF and neurotransmitter synthesis.
+<FoodOverview>
+
+Whey protein is a concentrated milk-derived protein that provides the indispensable amino acids, including leucine. Leucine helps signal to muscle cells that amino acids are available for building proteins [[2]](#food-source-2). Whey concentrates and isolates vary in composition, so check the label for the amount of protein per scoop [[3]](#food-source-3).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Milk ingredient.** Whey comes from milk. Check the ingredient and allergen label before use.
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Part of protein strategy for brain health
-
 ### Preparation
 
-- Can be used as supplement or in smoothies
-- High-quality protein source
-- Supports mitochondrial NAD+ availability
+- Stir whey protein powder into yoghurt, oats or a smoothie. Use the product label to judge the amount of protein added.
 
-### Essential Amino Acid Profile
+</section>
 
-Whey Protein contribute plant protein. Pair with complementary protein sources (e.g. grains and legumes) for a balanced essential amino acid profile.
+<FoodRecipes tag="Whey Protein" withHeading />
 
-## Recipes
-
-<FoodRecipes tag="Whey Protein" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "protein-diversity", "explanation": "Whey adds a dairy protein source alongside proteins from foods such as pulses, grains, eggs or fish."}]}>
+
+**Protein quality and composition.** The FAO report explains how protein quality is assessed [[1]](#food-source-1). The leucine review addresses mechanisms of muscle protein synthesis [[2]](#food-source-2). The whey composition review reports leucine on a per-25 g protein basis for specific concentrate and isolate products, which is not the same as 25 g of powder [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Whey protein isolate scores among the highest DIAAS values for essential amino-acid quality. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+<span id="food-source-1" />
 
-[2] Leucine-rich whey protein acutely stimulates muscle protein synthesis via mTOR signalling. Norton & Layman 2006. [Leucine regulates translation initiation of protein synthesis in skeletal muscle after exercise](/docs/papers/BRAIN-Diet-References#norton_leucine_2006)
+[1] Defines the DIAAS method for evaluating protein quality. FAO 2013. [Dietary Protein Quality Evaluation in Human Nutrition: Report of an FAO Expert Consultation](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+
+<span id="food-source-2" />
+
+[2] Reviews how leucine regulates muscle protein synthesis. Norton & Layman 2006. [Leucine regulates translation initiation of protein synthesis in skeletal muscle after exercise](/docs/papers/BRAIN-Diet-References#norton_leucine_2006)
 
 <span id="food-source-3" />
 
-[3] [Practical applications of whey protein (2021)](/docs/papers/BRAIN-Diet-References#food_composition_94f0e9232198)
+[3] Whey protein review (2021). [Practical applications of whey protein](/docs/papers/BRAIN-Diet-References#food_composition_94f0e9232198). Compares amino acids in concentrate and isolate using a protein-mass basis.

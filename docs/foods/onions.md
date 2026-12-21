@@ -2,7 +2,7 @@
 id: onions
 title: Onions
 sidebar_label: Onions
-description: 'Inulin prebiotic, quercetin, and glutathione precursors'
+description: 'Allium vegetable containing fermentable carbohydrates and quercetin compounds.'
 tags:
   - Food
   - Onions
@@ -247,7 +247,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -262,32 +262,15 @@ White onions contain fermentable carbohydrates that gut bacteria can use. Fermen
 
 ## Food Context
 
-### Synergies
-
-- The white-onion oligosaccharide record is not an inulin amount and not a butyrate yield [3]
-- Pair with other allium vegetables for synergistic effects
-
 ### Preparation
 
-- Can be consumed raw or cooked; cooking may enhance some compounds
-- Sulphur-containing vegetables that provide glutathione precursors (e.g., broccoli, Brussels sprouts, garlic, onions) support antioxidant defenses
+- Serve sliced white onion raw for a sharper flavour or cook it to soften its flavour and texture.
 
 </section>
 
 <FoodRecipes tag="Onions" withHeading />
 
 <FoodBenefitSummarySlot />
-
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Onions add allium fructans alongside other fermentable fibres from grains and pulses."
-  },
-  {
-    "pattern": "polyphenol-rich-foods",
-    "explanation": "Onion quercetin compounds complement the different polyphenols found in berries and greens."
-  }
-]} />
 
 ## Substances
 
@@ -298,6 +281,26 @@ White onions contain fermentable carbohydrates that gut bacteria can use. Fermen
 <NutritionTable details={frontMatter} />
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Onions add allium fructans alongside other fermentable fibres from grains and pulses."
+  },
+  {
+    "pattern": "polyphenol-rich-foods",
+    "explanation": "Onion quercetin compounds complement the different polyphenols found in berries and greens."
+  }
+]}
+>
+
+**Carbohydrate identity.** Analysis of white onion identified oligosaccharides [[3]](#food-source-3). It did not establish an inulin amount or estimate how much butyrate gut bacteria would produce from a serving.
+
+**Vitamin C and phosphatidylcholine.** Vitamin C participates in [noradrenaline synthesis](/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation) and [vitamin E recycling](/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling). The USDA onion phosphatidylcholine record measures the choline portion of the molecule [[4]](#food-source-4). The [acetylcholine](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation) links describe the roles of choline derived from dietary phospholipids. The onion record does not quantify intact phosphatidylcholine in a serving.
+
+</BiologicalContributions>
 
 ## References
 
@@ -314,3 +317,8 @@ White onions contain fermentable carbohydrates that gut bacteria can use. Fermen
 <span id="food-source-3" />
 
 [3] Jovanovic-Malinovska et al. (2014). [Oligosaccharide profile in fruits and vegetables as sources of prebiotics and functional foods](/docs/papers/BRAIN-Diet-References#jovanovic_malinovska_food_oligosaccharides_2014). White onion is named for fructooligosaccharides and raffinose-family oligosaccharides. The 2.24 ± 0.092 g per 100 g fresh weight figure is not separated by class.
+
+
+<span id="food-source-4" />
+
+[4] Patterson et al. (2008). [USDA Database for the Choline Content of Common Foods, Release 2](/docs/papers/BRAIN-Diet-References#patterson_choline_2008). Reports the choline moiety of phosphatidylcholine in raw onion.

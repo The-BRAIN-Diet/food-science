@@ -3,6 +3,7 @@ id: pork
 title: Pork
 sidebar_label: Pork
 description: Thiamine, creatine, and zinc
+food_page_layout: integrated
 tags:
   - Food
   - Pork
@@ -214,68 +215,102 @@ nutrition_supplementary_sources:
     notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
 ---
-## Overview
 
-Pork is a widely consumed animal food that is particularly notable for **thiamine (vitamin B1)**, **zinc**, and creatine, alongside other B vitamins and minerals. Thiamine is required for mitochondrial carbohydrate metabolism and ATP production, while zinc supports synaptic signalling and antioxidant enzyme systems [1]. Creatine contributes to phosphocreatine buffering and ATP recycling in excitable tissues [2].
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
-Within the BRAIN Diet framework, pork is best treated as a rotational animal-food option used for targeted micronutrients rather than as a default centrepiece at every meal. Choosing minimally processed cuts and using gentler cooking methods helps preserve thiamine and reduces formation of heat-derived compounds, while still capturing the nutrient-density advantages of the food
+<FoodOverview>
 
-## Key Nutritional Highlights
+Fresh pork loin provides thiamine, which helps cells use energy from carbohydrates. In the USDA record, an illustrative 120 g raw edible portion contains about 1.08 mg thiamine and 24 g protein. These figures describe the fresh loin, including separable fat, before cooking [[1]](#food-source-1) [[4]](#food-source-4).
 
-- Provides a complete, highly digestible protein source.
-- Rich in bioavailable heme iron, zinc, and vitamin B12 compared with many plant foods.
-- Contributes creatine and related muscle-derived compounds relevant to cellular energy metabolism.
-- Contains no dietary fibre, so meals are usually more balanced with vegetables, legumes, or whole grains.
-- Processed versions (e.g. cured, smoked, deli-style) are associated with less favorable health outcomes.
+</FoodOverview>
 
-## Advanced Nutrition
+export const benefitServing = {grams: 120, preparation: 'raw pork loin, weighed before cooking', portionSource: {kind: 'illustrative'}, observations: {
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+}}
 
-### Amino acids
+<FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
 
-Pork supplies cystine, which contributes to cysteine availability. This raw loin contains **248 mg per 100 g**, about **290 mg in the 117 g chop yield**. On that raw weight it is a relatively rich cystine source.
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
+The reference meat supplies indispensable amino acids [[4]](#food-source-4).
+
+</FoodAminoAcidProfile>
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** Allow around 120 g of edible loin per person, weighed raw before cooking. Serve with vegetables or pulses [[4]](#food-source-4).
+- **Cooking.** Cook thoroughly. The Food Standards Agency gives 70°C for two minutes at the centre, or an equivalent time and temperature [[5]](#food-source-5).
+
+</NutritionalGuidanceAndSafety>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
-### Synergies
-
-- Pair pork with vitamin C–rich vegetables and polyphenol-rich herbs/spices to build a more plant-forward meal.
-
 ### Sourcing
 
-- Prefer minimally processed cuts over heavily cured or ultra-processed pork products.
-- Choose producers with transparent handling and food-safety practices.
+- Choose fresh cuts for these comparisons. Cured, smoked or deli products have distinct composition and preparation.
 
-### Preparation
+</section>
 
-- Use gentler methods (braising, stewing, lower-temperature roasting) to help preserve thiamine, which is sensitive to heat and loss into cooking liquids.
-- Avoid frequent high-temperature charring; treat pork as one component of a broader dietary pattern.
+<FoodRecipes tag="Pork" withHeading />
 
-### Essential Amino Acid Profile
-
-This food provides a complete essential amino acid profile typical of animal proteins.
-
-## Recipes
-
-<FoodRecipes tag="Pork" />
-
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  consolidateByPm
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-2"]}
+  publicContributions={{"BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage."}}
+  patternContributions={[{"pattern": "protein-diversity", "explanation": "Pork adds a different animal protein alongside fish, eggs and legumes in a varied diet."}]}
+>
+
+**Cut-specific creatine and carnitine.** Creatine helps buffer the supply of ATP during changes in energy demand. The measured result concerns raw longissimus muscle, a different material from the whole loin with separable lean and fat in the USDA panel [[4]](#food-source-4) [[6]](#food-source-6). The review of creatine supplementation did not test a pork portion [[2]](#food-source-2). Reported carnitine concerns its own pork sample and assay [[7]](#food-source-7).
+
+**Cystine.** The raw loin panel contains 248 mg per 100 g, or about 298 mg in 120 g before cooking [[4]](#food-source-4).
+
+</BiologicalContributions>
 
 ## References
 
-[1] Thiamine is required for mitochondrial carbohydrate metabolism and ATP production, while zinc supports synaptic signalling and antioxidant enzyme systems. Dhir & Tarasenko 2019. [Thiamine and brain mitochondrial metabolism](/docs/papers/BRAIN-Diet-References#dhir_neurological_2019)
+<span id="food-source-1" />
 
-[2] Creatine contributes to phosphocreatine buffering and ATP recycling in excitable tissues. Avgerinos & Spyrou 2018. [Creatine supplementation and cognitive performance](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018)
+[1] Dhir et al. (2019). [Neurological, Psychiatric, and Biochemical Aspects of Thiamine Deficiency in Children and Adults](/docs/papers/BRAIN-Diet-References#dhir_neurological_2019). Reviews thiamine’s role in metabolism.
+
+<span id="food-source-2" />
+
+[2] Avgerinos et al. (2018). [Effects of creatine supplementation on cognitive function of healthy individuals](/docs/papers/BRAIN-Diet-References#avgerinos_creatine_2018). Review of supplement trials.
 
 <span id="food-source-3" />
 
-[3] [Kulczynski et al. (2019), Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99)
+[3] Kulczyński et al. (2019). [Characteristics of Selected Antioxidative and Bioactive Compounds in Meat and Animal Origin Products](/docs/papers/BRAIN-Diet-References#food_composition_8249db9abe99). Reports source-specific compounds across several cuts and animal foods.
 
 <span id="food-source-4" />
 
-[4] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/167818/nutrients)
+[4] USDA FoodData Central (2019). [Pork, fresh, loin, whole, separable lean and fat, raw, FDC 167818](/docs/papers/BRAIN-Diet-References#usda_raw_pork_loin_167818). Raw edible loin panel.
+
+<span id="food-source-5" />
+
+[5] Food Standards Agency (2017). [Cooking your food](/docs/papers/BRAIN-Diet-References#fsa_cook_pork_poultry). Guidance on cooking pork thoroughly.
+
+<span id="food-source-6" />
+
+[6] Mora et al. (2008). [Contents of creatine, creatinine and carnosine in porcine muscles of different metabolic types](/docs/papers/BRAIN-Diet-References#mora_porcine_muscles_2008). Measured creatine and related compounds in specific pork muscles.
+
+<span id="food-source-7" />
+
+[7] Furusho et al. (2026). [Measurement of free carnitine in foods](/docs/papers/BRAIN-Diet-References#furusho_carnitine_2026). Analytical result from a specific pork sample.

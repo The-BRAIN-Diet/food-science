@@ -399,11 +399,11 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodPageLeadSections, FoodPatternSummary} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Half a cup of boiled mature soybeans (86 g) provides about 41 mg choline and 46 µg folate, around 10% and 14% of their respective EFSA adult reference values. The body uses choline to make phosphatidylcholine, an important component of cell membranes. Folate helps transfer small carbon units needed for DNA synthesis and methylation. Soybeans also provide plant protein and isoflavones.
+Half a cup of boiled mature soybeans (86 g) provides about 41 mg of choline and 46 µg of folate, approximately 10% and 14% of their respective EFSA adult reference values. Both nutrients contribute to one-carbon metabolism, while choline also supports the synthesis of phosphatidylcholine, a major component of cell membranes. Soybeans combine these nutritional contributions with plant protein and naturally occurring isoflavones.
 
 </FoodOverview>
 
@@ -449,21 +449,6 @@ Mature soybeans provide a relatively complete plant protein (higher in lysine th
 
 <FoodBenefitSummarySlot />
 
-<FoodPatternSummary contributions={[
-  {
-    "pattern": "protein-diversity",
-    "explanation": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."
-  },
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."
-  },
-  {
-    "pattern": "one-carbon-and-phospholipid-support",
-    "explanation": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."
-  }
-]} />
-
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -495,6 +480,30 @@ The default serving-form panel uses [USDA FDC 174271](https://fdc.nal.usda.gov/f
 </details>
 
 </FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[
+  {
+    "pattern": "protein-diversity",
+    "explanation": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."
+  },
+  {
+    "pattern": "plant-diversity",
+    "explanation": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."
+  },
+  {
+    "pattern": "one-carbon-and-phospholipid-support",
+    "explanation": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."
+  }
+]}
+>
+
+**Cooked and raw soybean evidence.** The 86 g cooked example uses the boiled whole-soybean panel, whereas the ranked source and the underlying nutrient observations use raw mature soybeans [[7]](#food-source-7) [[8]](#food-source-8). Choline can supply material for [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). Folate participates in [one-carbon transfer](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation). The cooked amounts come from the cooked panel.
+
+**Isoflavones and polyamines.** Isolated genistein studies do not establish an effect of an ordinary serving of cooked soybeans [[5]](#food-source-5). The spermidine composition work concerns the food forms measured, so it does not supply an amount for this serving [[3]](#food-source-3).
+
+</BiologicalContributions>
 
 ## References
 

@@ -320,10 +320,6 @@ Cook until soft. Soaking and germination affect phytate and oligosaccharides in 
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<AdvancedNutrition tabOnly>
-
 ### Amino acids
 
 Lentils supply cystine, which contributes to cysteine availability. Representative composition values are **118 mg per 100 g of boiled lentils**, or approximately **234 mg in a 198 g cooked cup**. Dry lentils contain approximately **322 mg per 100 g**; this is an ingredient-weight comparison, not a cooked serving.
@@ -336,7 +332,7 @@ In the studied cooked whole green and split red lentils, **methionine plus cyste
 
 The study measured protein digestibility in rats, so its digestibility-adjusted scores are not direct measurements of adult-human dietary adequacy. A varied diet can provide complementary amino-acid profiles without requiring lentils and grains to be eaten in the same meal [1,2].
 
-</AdvancedNutrition>
+</FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}

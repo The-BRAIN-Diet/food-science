@@ -93,9 +93,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Algal oil is a vegetarian source of the long-chain omega-3 DHA, produced from cultivated microalgae. Most commonly available algal oils are designed primarily to provide DHA, while their EPA content is often absent or comparatively low. Separate formulations supplying both EPA and DHA are also available, so the product label is needed to determine the actual amount provided [[1]](#food-source-1) [[3]](#food-source-3).
-
-Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3 oils, particularly where direct DHA intake is required within a vegetarian or vegan dietary pattern.
+Algal oil from cultivated microalgae provides preformed DHA without fish. DHA is part of brain and retinal cell membranes. Some oils are formulated mainly for DHA, while others provide both DHA and EPA. Check the product label for the amounts of each [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -103,7 +101,7 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 <FoodKeyNutritionalHighlights>
 
-- **DHA** is the principal long-chain omega-3 in typical authorised algal oils [[1]](#food-source-1).
+- **DHA** is the principal long-chain omega-3 in DHA-rich formulations [[1]](#food-source-1).
 - **EPA** is formulation-specific and is not assumed to be present in DHA-focused oils [[1]](#food-source-1).
 
 </FoodKeyNutritionalHighlights>
@@ -138,7 +136,7 @@ Within the BRAIN Diet, algal oil provides an alternative to fish-derived omega-3
 
 ## Substances
 
-DHA is the principal identity constituent of typical authorised algal oils and is supported by the DHA-rich specification rows. EPA is shown only as a formulation-specific substance, supported by the combined EPA/DHA row; it is not assumed to be present in meaningful amounts in DHA-focused oils.
+DHA is the main long-chain omega-3 in the DHA-rich formulations shown here. EPA is shown only as a formulation-specific substance, supported by the combined EPA/DHA row; it is not assumed to be present in meaningful amounts in DHA-focused oils.
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 

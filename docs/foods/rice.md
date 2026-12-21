@@ -57,6 +57,38 @@ complementary_pairings: >-
   Lentils, chickpeas, or other legumes for complete essential amino acid
   profile.
 nutrition_supplementary_sources:
+  - key: manganese_cofid_11_867
+    label: Manganese (cooked brown basmati)
+    substance_id: manganese
+    value: 0.57
+    unit: mg
+    basis: per 100 g edible portion
+    verified: true
+    evidence_status: supported
+    material: cooked brown basmati rice
+    preparation: Boiled in unsalted water
+    record_id: cofid:11-867
+    source_reference: '#food-source-4'
+    source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+    rank_eligible: false
+    public_display: internal
+    exclude_from_recipe_sum: true
+  - key: magnesium_cofid_11_867
+    label: Magnesium (cooked brown basmati)
+    substance_id: magnesium
+    value: 44
+    unit: mg
+    basis: per 100 g edible portion
+    verified: true
+    evidence_status: supported
+    material: cooked brown basmati rice
+    preparation: Boiled in unsalted water
+    record_id: cofid:11-867
+    source_reference: '#food-source-4'
+    source_url: https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid
+    rank_eligible: false
+    public_display: internal
+    exclude_from_recipe_sum: true
   - key: resistant_starch_reheated_white_rice
     label: Resistant starch
     substance_id: resistant-starch
@@ -210,9 +242,9 @@ Rice is a staple carbohydrate. Brown rice retains the bran and germ, while white
 
 </FoodOverview>
 
-export const benefitServing = {grams: 150, preparation: 'cooked brown basmati rice', observations: {
-  Manganese: {value: 0.57, unit: 'mg'},
-  Magnesium: {value: 44, unit: 'mg'},
+export const benefitServing = {grams: 150, preparation: 'cooked brown basmati rice', portionSource: {kind: 'illustrative'}, observations: {
+  Manganese: frontMatter.nutrition_supplementary_sources.find(record => record.key === 'manganese_cofid_11_867' && record.record_id === 'cofid:11-867'),
+  Magnesium: frontMatter.nutrition_supplementary_sources.find(record => record.key === 'magnesium_cofid_11_867' && record.record_id === 'cofid:11-867'),
 }}
 
 <FoodPageLeadSections>

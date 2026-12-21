@@ -5,6 +5,7 @@ sidebar_label: Radicchio
 description: >-
   Bitter red chicory leaf; lutein and zeaxanthin are reported together, with
   vitamin K
+food_page_layout: integrated
 tags:
   - Food
   - Radicchio
@@ -118,44 +119,66 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 ---
-## Overview
 
-Radicchio is a bitter red chicory leaf used in mixed salads for colour and contrast. The composition table reports 8,832 µg lutein plus zeaxanthin per 100 g. A separate lutein amount and a separate zeaxanthin amount are not established for this leaf. It also supplies **vitamin K**.
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
-Within a BRAIN-aligned pattern it is included as a distinctive salad chicory rather than as a generic lettuce substitute. Dietary fat in the same meal supports absorption of those carotenoids [1,2].
+<FoodOverview>
+
+Raw radicchio provides vitamin K and the carotenoids lutein and zeaxanthin. The USDA record reports about 8.8 mg of the two carotenoids combined per 100 g [[3]](#food-source-3). Both pigments occur in the macula, the part of the retina used for detailed central vision [[2]](#food-source-2).
+
+</FoodOverview>
+
+<FoodPageLeadSections>
+</FoodPageLeadSections>
+
+<section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
 
 ### Synergies
 
-- Pair with a fat-containing dressing so carotenoids from the leaf are absorbed more effectively [1].
-- The bitter flavour is useful against creamy or sweet dressings; it is not a reason to cook the leaf as if it were a root chicory.
+- Serve sliced radicchio with a dressing containing oil or alongside avocado. A human mixed-salad study found higher lutein absorption with added avocado or avocado oil [[1]](#food-source-1).
 
 ### Preparation
 
-- Use raw, finely sliced. Do not substitute chicory greens or witloof (Belgian endive) for radicchio; those are different foods.
-- Thorough drying helps dressings coat the cut surfaces.
+- Slice raw radicchio finely for salads. Dry the leaves before dressing them.
 
-## Recipes
+</section>
 
-<FoodRecipes tag="Radicchio" />
+<FoodRecipes tag="Radicchio" withHeading />
 
-<NutritionTable details={frontMatter} />
+<FoodBenefitSummarySlot />
 
 ## Substances
 
-<FoodSubstancesFromTable details={frontMatter} />
+<FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
+
+<FoodNutrition>
+
+<NutritionTable details={frontMatter} />
+
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Radicchio brings a red chicory leaf to meals alongside other leafy vegetables, pulses and grains."}]}>
+
+**Radicchio carotenoids.** The USDA result is a combined value for raw radicchio [[3]](#food-source-3). A separate experiment identified lutein and zeaxanthin in the Indigo cultivar under defined growing conditions [[4]](#food-source-4). The individual results from that cultivar do not establish individual amounts in the USDA record. The mixed-salad absorption study did not isolate radicchio [[1]](#food-source-1).
+
+</BiologicalContributions>
 
 ## References
 
+<span id="food-source-1" />
+
 [1] Unlu et al. (2005). [Carotenoid Absorption from Salad and Salsa by Humans Is Enhanced by the Addition of Avocado or Avocado Oil](/docs/papers/BRAIN-Diet-References#unlu_carotenoid_2005). Adding avocado fruit or avocado oil to salad increased human absorption of α-carotene, β-carotene and lutein versus the same salad without added lipid.
+
+<span id="food-source-2" />
 
 [2] Johnson (2014). [Role of lutein and zeaxanthin in visual and cognitive function throughout the lifespan](/docs/papers/BRAIN-Diet-References#johnson_role_2014). This review is not a radicchio feeding trial. The table on this page reports lutein and zeaxanthin as one sum.
 
 <span id="food-source-3" />
 
-[3] [USDA SR Legacy April 2018](https://fdc.nal.usda.gov/food-details/168564/nutrients)
+[3] USDA FoodData Central (2019). [Radicchio, raw, SR Legacy, FDC 168564](/docs/papers/BRAIN-Diet-References#usda_radicchio_168564). Source for vitamin K and the combined lutein and zeaxanthin amount.
 
 <span id="food-source-4" />
 
-[4] [Influence of UV radiation-absorbing foils on metabolites in lettuce cultivars (2023)](/docs/papers/BRAIN-Diet-References#food_composition_4d6d5ad0c096)
+[4] Lettuce cultivar study (2023). [Influence of UV radiation-absorbing foils on secondary plant metabolites in three lettuce cultivars](/docs/papers/BRAIN-Diet-References#food_composition_4d6d5ad0c096). Identifies lutein and zeaxanthin in the radicchio-type Indigo cultivar.
