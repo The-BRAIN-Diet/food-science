@@ -3728,61 +3728,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "apples",
-      "food_title": "Apples",
-      "food_material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/apples.md#substance_relationships/Pectin",
-          "evidence": "Liu et al. (2023)",
-          "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-          "source_reference": null,
-          "citation_keys": [
-            "liu_apple_pectin_2023"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F1"
-        ],
-        "citation_keys": [
-          "pascale_potential_2022",
-          "bang_pectin_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM2)",
-      "pm": "BRS5-FM2-PM5",
-      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
-      "dietary_input": "Pectin",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "pectin",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "lemon",
       "food_title": "Lemon",
       "food_material": "Meyer lemon flavedo, albedo, membrane and juice sacs recovered after juice extraction",
@@ -3979,6 +3924,61 @@
       "limitations": [
         "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established.",
         "Qualitative supply only; retain cultivar, fraction and food-matrix variation. No per-100-g pectin amount inferred from total fibre; whole fruit is not purified citrus pectin."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM5",
+      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
+      "dietary_input": "Pectin",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "pectin",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "apples",
+      "food_title": "Apples",
+      "food_material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/apples.md#substance_relationships/Pectin",
+          "evidence": "Liu et al. (2023)",
+          "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+          "source_reference": null,
+          "citation_keys": [
+            "liu_apple_pectin_2023"
+          ],
+          "relationship_type": "contains",
+          "presence_status": "presence_supported_amount_unavailable",
+          "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1"
+        ],
+        "citation_keys": [
+          "pascale_potential_2022",
+          "bang_pectin_2018"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established."
       ],
       "missing_ontology_edge": null
     },
@@ -13700,77 +13700,6 @@
       "food_target_mapping": "verified",
       "food_targets": [
         {
-          "id": "apples::pectin::peel flesh and core from thirteen apple cultivars extracted as analytical fractions::raw",
-          "substance_id": "pectin",
-          "food_id": "apples",
-          "food_title": "Apples",
-          "food_page": "/docs/foods/apples",
-          "food_record": "docs/foods/apples.md",
-          "material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": "Plant cell-wall pectin",
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [],
-          "presence_records": [
-            {
-              "record": "docs/foods/apples.md#substance_relationships/Pectin",
-              "evidence": "Liu et al. (2023)",
-              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-              "source_reference": null,
-              "citation_keys": [
-                "liu_apple_pectin_2023"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
-            },
-            {
-              "key": "pectin_qual",
-              "evidence_status": "supported",
-              "presence_status": "supported-qualitative",
-              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-              "source_reference": "#food-source-5",
-              "label": "Pectin",
-              "status": "Present — quantity not established",
-              "amount_display": "Present — quantity not established",
-              "public_display": "table",
-              "notes": "Soluble cell-wall polysaccharide; cultivar and extraction method vary.",
-              "source_note": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
-              "public_note": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
-              "source_group": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
-              "record": "docs/foods/apples.md#nutrition_supplementary_sources/pectin_qual",
-              "evidence": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
-              "limitations": "Soluble cell-wall polysaccharide; cultivar and extraction method vary."
-            }
-          ],
-          "qualification": [],
-          "food_delivery_notes": "Cultivar, fruit part and extraction affect analytical fractions. Qualitative presence in apple cell walls. No per-100 g pectin amount is established. This is not a standardised pectin dose.",
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/apples.md#substance_relationships/Pectin",
-              "evidence": "Liu et al. (2023)",
-              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-              "source_reference": null,
-              "citation_keys": [
-                "liu_apple_pectin_2023"
-              ],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "display_material_context": true,
-          "substance_title": "Pectin"
-        },
-        {
           "id": "lemon::pectin::meyer lemon flavedo albedo membrane and juice sacs recovered after juice extraction::raw",
           "substance_id": "pectin",
           "food_id": "lemon",
@@ -14004,6 +13933,77 @@
           "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
           "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Pectin"
+        },
+        {
+          "id": "apples::pectin::peel flesh and core from thirteen apple cultivars extracted as analytical fractions::raw",
+          "substance_id": "pectin",
+          "food_id": "apples",
+          "food_title": "Apples",
+          "food_page": "/docs/foods/apples",
+          "food_record": "docs/foods/apples.md",
+          "material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": "Plant cell-wall pectin",
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/apples.md#substance_relationships/Pectin",
+              "evidence": "Liu et al. (2023)",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": null,
+              "citation_keys": [
+                "liu_apple_pectin_2023"
+              ],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+            },
+            {
+              "key": "pectin_qual",
+              "evidence_status": "supported",
+              "presence_status": "supported-qualitative",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": "#food-source-5",
+              "label": "Pectin",
+              "status": "Present — quantity not established",
+              "amount_display": "Present — quantity not established",
+              "public_display": "table",
+              "notes": "Soluble cell-wall polysaccharide; cultivar and extraction method vary.",
+              "source_note": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
+              "public_note": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
+              "source_group": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
+              "record": "docs/foods/apples.md#nutrition_supplementary_sources/pectin_qual",
+              "evidence": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
+              "limitations": "Soluble cell-wall polysaccharide; cultivar and extraction method vary."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cultivar, fruit part and extraction affect analytical fractions. Qualitative presence in apple cell walls. No per-100 g pectin amount is established. This is not a standardised pectin dose.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/apples.md#substance_relationships/Pectin",
+              "evidence": "Liu et al. (2023)",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": null,
+              "citation_keys": [
+                "liu_apple_pectin_2023"
+              ],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Pectin"
         }
       ],

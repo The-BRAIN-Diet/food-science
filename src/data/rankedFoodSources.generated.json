@@ -471,7 +471,7 @@
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-k2.md": "a28876abfac9fe7dd1bb4f0fdc67cee1754987f29f3c06dcc50e7f933c329c05",
     "registry/substances.json": "b679c03a27a27f91f1425639828813c5d7c3d2f0e30ebee7dc24eba6fe066b15",
     "scripts/generate-ranked-food-sources.mjs": "f0681467189dbaf4bb9082ecf1ff8f7c4be0cd2b650c3c48165deea2f3b818e2",
-    "scripts/lib/input-substance-food.mjs": "8c2ff8fc60e401ae12de1aa5a64f9b828f41960c770dd033c2d6befd229089d9",
+    "scripts/lib/input-substance-food.mjs": "45d0de669162c2ee5ed0cf147d0ccc2cbf238bdbbf96c57d09a97db4be3512a0",
     "scripts/lib/ranked-publication-sources.mjs": "4b6826bf930e6d64bf9659522aa54a37bdcd28200e74e76816fcec3fdb8bde5c",
     "scripts/lib/shared-reference-attribution.mjs": "8aad3982993fa02a68711d80139be0770b95d58f9ee44b49436241f1ff7d5b11",
     "src/data/nutritionTableMapping.ts": "64533382ab26b8a958b0ab4e1b10d0861615baa5f38be5ff7493ebee72dc0ff1",

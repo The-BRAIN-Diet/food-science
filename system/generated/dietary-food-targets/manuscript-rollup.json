@@ -132512,61 +132512,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "apples",
-      "food_title": "Apples",
-      "food_material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/apples.md#substance_relationships/Pectin",
-          "evidence": "Liu et al. (2023)",
-          "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-          "source_reference": null,
-          "citation_keys": [
-            "liu_apple_pectin_2023"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F1"
-        ],
-        "citation_keys": [
-          "pascale_potential_2022",
-          "bang_pectin_2018"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS5",
-      "fm": "BRS5(FM2)",
-      "pm": "BRS5-FM2-PM5",
-      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
-      "dietary_input": "Pectin",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "pectin",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "lemon",
       "food_title": "Lemon",
       "food_material": "Meyer lemon flavedo, albedo, membrane and juice sacs recovered after juice extraction",
@@ -132763,6 +132708,61 @@
       "limitations": [
         "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established.",
         "Qualitative supply only; retain cultivar, fraction and food-matrix variation. No per-100-g pectin amount inferred from total fibre; whole fruit is not purified citrus pectin."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS5",
+      "fm": "BRS5(FM2)",
+      "pm": "BRS5-FM2-PM5",
+      "biological_mechanism": "Maintain short-chain fatty acid production and signalling that supports gut barrier and brain communication.",
+      "dietary_input": "Pectin",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "pectin",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "apples",
+      "food_title": "Apples",
+      "food_material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/apples.md#substance_relationships/Pectin",
+          "evidence": "Liu et al. (2023)",
+          "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+          "source_reference": null,
+          "citation_keys": [
+            "liu_apple_pectin_2023"
+          ],
+          "relationship_type": "contains",
+          "presence_status": "presence_supported_amount_unavailable",
+          "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1"
+        ],
+        "citation_keys": [
+          "pascale_potential_2022",
+          "bang_pectin_2018"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pectin structure, purified preparation, donor community and enriched culture medium affect interpretation. Pascale is secondary synthesis; Bang is bounded primary culture evidence. Whole apples are not equivalent to the tested citrus preparation; no human brain or clinical benefit is established."
       ],
       "missing_ontology_edge": null
     },
