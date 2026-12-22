@@ -1,6 +1,5 @@
 import {FoodHeroMedia} from '@site/src/components/FoodPagePresentation';
 import {IconPageScope} from '@site/src/components/PlatformIcons';
-import FoodDietaryRelationships from '@site/src/components/FoodDietaryRelationships';
 import AminoAcidComposition from '@site/src/components/AminoAcidComposition';
 import React, {useLayoutEffect, useRef, type ReactNode} from "react"
 import clsx from "clsx"
@@ -267,7 +266,6 @@ export default function DocItemContent({children}: Props): ReactNode {
             </IconPageScope.Provider>
         </FoodHeroMedia.Provider>
         {!integratedFood && <AminoAcidComposition frontMatter={frontMatter} />}
-        {!integratedFood && metadata.permalink.includes("/foods/") && <FoodDietaryRelationships foodId={String(frontMatter.id || "")} title={metadata.title} />}
         {isSubstanceDoc && <SubstanceMatrix tag={String(frontMatter.id)} substanceId={String(frontMatter.id)} canonicalOnly />}
         {pmId && <TherapeuticAreaPmLinks pmId={pmId} />}
       </DocUtilityBar>

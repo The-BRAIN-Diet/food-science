@@ -49,6 +49,10 @@ module.exports = async function myPlugin(context, options) {
           .map(doc => [doc.permalink, doc])).values()];
         const {projectRecipePresentation} = await import('./recipe-presentation-artifact.mjs');
         const normalizedDocs = docs.map(doc => ({...doc, permalink: siteRelativePermalink(doc.permalink)}));
+        if (version === allVersions[0]) {
+          const {registerPatternPages} = await import('./dietary-pattern-pages.mjs');
+          await registerPatternPages(context.siteDir, normalizedDocs, actions);
+        }
         const projection = projectRecipePresentation(context.siteDir, normalizedDocs, foods);
         await createData('recipe-presentation.json', JSON.stringify(projection));
         const {projectFoodPresentation} = await import('./food-presentation-artifact.mjs');

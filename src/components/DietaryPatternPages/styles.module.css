@@ -1,0 +1,22 @@
+.content {max-width: 76rem;}
+.content section {margin-block: 2rem;}
+.title {margin-top: 1.25rem;}
+.title, .cardTitle {display: flex; align-items: baseline; gap: .55rem;}
+.title :global(.platform-icon), .cardTitle :global(.platform-icon) {flex: none; align-self: center;}
+.summary {font-size: 1.15rem; line-height: 1.6;}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+.card {padding: 1.15rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .75rem;}
+.card p {margin-bottom: 0;}
+.tableWrap {overflow-x: auto;}
+.overlap {display: table; width: 100%; margin-bottom: .65rem;}
+.overlap td {text-align: center;}
+.overlap th {white-space: normal;}
+.foods {list-style: none; padding: 0;}
+.foods li {padding-block: .85rem; border-top: 1px solid var(--ifm-color-emphasis-200);}
+.foods h3 {margin-bottom: .35rem; font-size: 1.05rem;}
+.foods p {margin: 0 0 .25rem;}
+.qualification {color: var(--ifm-color-emphasis-700); font-size: .9rem;}

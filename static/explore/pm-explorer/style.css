@@ -27,3 +27,13 @@ body.day-mode #detail{background:#fff;color:#172338;border-color:#9baec5;box-sha
 #verified-food a { text-decoration: underline; }
 #verified-food section { display: block; height: auto; overflow: visible; padding: 0; }
 header #back[hidden], header #foodJump[hidden] { display: none; }
+
+body:has(#verified-food:not([hidden])) {height: auto; overflow: auto}
+#verified-food .scientific-matrix th:first-child {width: 26%}
+#verified-food .scientific-matrix th:last-child {width: 45%}
+#verified-food .scientific-matrix :is(th, td):last-child {text-align: start}
+#verified-food .scientific-matrix details {border: 0; padding: 0}
+#verified-food .scientific-matrix section {margin-inline-start: 0}
+@media (max-width: 600px) {
+  #verified-food .scientific-matrix :is(th, td) {padding: .6rem .35rem}
+}

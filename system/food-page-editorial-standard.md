@@ -59,6 +59,8 @@ A fact alone, such as “Bananas contain resistant starch” or “Almonds are r
 
 ## Editorial acceptance checklist
 
+- Verify that Health Benefits stops at six distinct contributions. Place qualifying nutritional overflow in Advanced and keep the same evidence and serving conventions. Link only when qualifying overflow exists. Other verified and proposed relationships do not count towards this total.
+
 - Does the Overview lead with the food’s distinctive contribution and use the BRAIN name only when it identifies something the reader needs to understand?
 
 - Does each sentence or connected group communicate a specific, supported and useful fact?
