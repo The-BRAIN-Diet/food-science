@@ -2837,5 +2837,86 @@
         }
       ]
     }
+  },
+  "apples": {
+    "sourceSha256": "fe4eca020c16a7a8791aea74debe847dd1b4076c7beea5ac2d9058ca77107ddc",
+    "reviewRevision": "924eef20a8f43b4fac806958450c3dc5b79f6cfd",
+    "reviewReference": "https://chatgpt.com/c/6b2aa2ac-7784-83ed-9958-5038e12ca23b",
+    "bindingScope": "listed-inputs",
+    "bindings": {
+      "BRS5-FM2-PM5::PM5-DIT-3": [
+        {
+          "id": "apples::pectin::peel flesh and core from thirteen apple cultivars extracted as analytical fractions::raw",
+          "substance_id": "pectin",
+          "food_id": "apples",
+          "food_title": "Apples",
+          "food_page": "/docs/foods/apples",
+          "food_record": "docs/foods/apples.md",
+          "material": "Peel, flesh and core from thirteen apple cultivars, extracted as analytical fractions",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": "Plant cell-wall pectin",
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [],
+          "presence_records": [
+            {
+              "record": "docs/foods/apples.md#substance_relationships/Pectin",
+              "evidence": "Liu et al. (2023)",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": null,
+              "citation_keys": [
+                "liu_apple_pectin_2023"
+              ],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+            },
+            {
+              "key": "pectin_qual",
+              "evidence_status": "supported",
+              "presence_status": "supported-qualitative",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": "#food-source-5",
+              "label": "Pectin",
+              "status": "Present — quantity not established",
+              "amount_display": "Present — quantity not established",
+              "public_display": "table",
+              "notes": "Soluble cell-wall polysaccharide; cultivar and extraction method vary.",
+              "source_note": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
+              "public_note": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
+              "source_group": "Liu et al. 2023 supports this qualitative constituent record. See technical provenance for food form and measurement details.",
+              "record": "docs/foods/apples.md#nutrition_supplementary_sources/pectin_qual",
+              "evidence": "Liu et al. 2023 isolated pectin from 13 apple cultivars (peel, flesh and core) as alcohol-insoluble, water-soluble and chelating-soluble fractions. Yields and structure varied widely by cultivar. USDA SR Legacy (Apples, raw, with skin; FDC 171688) reports total fibre 2.4 g/100 g and does not quantify pectin. Extracted-fraction yields are not converted into a USDA-style per-100 g number for this record.",
+              "limitations": "Soluble cell-wall polysaccharide; cultivar and extraction method vary."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "Cultivar, fruit part and extraction affect analytical fractions. Qualitative presence in apple cell walls. No per-100 g pectin amount is established. This is not a standardised pectin dose.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/apples.md#substance_relationships/Pectin",
+              "evidence": "Liu et al. (2023)",
+              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
+              "source_reference": null,
+              "citation_keys": [
+                "liu_apple_pectin_2023"
+              ],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "Liu et al. (2023) isolated pectin from thirteen apple cultivars. USDA reports total fibre and does not give a per-100 g pectin amount. Whole fruit is not purified citrus pectin and is not the tested apple-pectin preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "display_material_context": true,
+          "substance_title": "Pectin"
+        }
+      ]
+    }
   }
 }

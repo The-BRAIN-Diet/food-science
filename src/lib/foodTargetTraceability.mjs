@@ -45,8 +45,11 @@ export function projectFoodTargets({relationships=[],substances={},research=[],f
    }
   }
   const reconciled=reconcileFoodTargets(targets);
-  const scopedFoods = reconciled.foods.filter(food =>
-    food.mapping_status !== 'verified' || !Object.hasOwn(reviewedTargets, food.food_id));
+  const scopedFoods = reconciled.foods.filter(food => {
+    const review = Object.hasOwn(reviewedTargets, food.food_id) && reviewedTargets[food.food_id];
+    return food.mapping_status !== 'verified' || !review ||
+      (review.bindingScope === 'listed-inputs' && !Object.hasOwn(review.bindings, r.id));
+  });
   for (const [foodId, review] of Object.entries(reviewedTargets)) {
     const approved = review.bindings[r.id];
     if (!approved) continue;
