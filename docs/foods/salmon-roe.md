@@ -346,7 +346,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Even a garnish-sized spoonful of salted chum salmon roe ({benefitServing.grams} g) supplies more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461), with about {Math.round(omega3Serving.amountMg)} mg EPA plus DHA. It also provides about 7 µg vitamin B12 and adds about 137 mg sodium [[8]](#food-source-8). Compare product labels for salt.
+- **Portions & frequency.** Even a garnish-sized spoonful of salted chum salmon roe ({benefitServing.grams} g) supplies more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461), with about {Math.round(omega3Serving.amountMg)} mg EPA plus DHA. It also provides about 7 µg vitamin B12 (176% of the EFSA adult adequate intake) and adds about 137 mg sodium [[8]](#food-source-8), around 7% of the 2 g/day EFSA considers safe and adequate for adults [[9]](#food-source-9). Compare product labels for salt.
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -373,6 +373,8 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <NutritionTable details={frontMatter} />
 
+**Lipid form and research scope.** The piglet study compared two labelled DHA preparations, and the transport review describes pathways for different forms of DHA [[1]](#food-source-1) [[2]](#food-source-2). Neither measured brain uptake after eating salmon roe. Other sources identify astaxanthin in crude salmon roe oil and phosphatidylcholine in salmon roe. A separate extension guide describes curing [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5). The public serving values come from the separate MEXT salted chum roe record [[8]](#food-source-8).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -391,12 +393,8 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
     'BRS3-FM3-PM8::PM8-DIT-1': 'The body can use EPA to make signals involved in winding down inflammation.',
     'BRS3-FM2-PM6::PM6-DIT-2': 'Vitamin E helps protect fats in cell membranes from oxidative damage.',
   }}
-  patternContributions={[{"pattern":"marine-foods","explanation":"A small portion of marine roe adds EPA and DHA alongside the long-chain omega-3 fats supplied by oily fish and other marine foods."}]}
->
-
-**Lipid form and research scope.** The piglet study compared two labelled DHA preparations, and the transport review describes pathways for different forms of DHA [[1]](#food-source-1) [[2]](#food-source-2). Neither measured brain uptake after eating salmon roe. Other sources identify astaxanthin in crude salmon roe oil and phosphatidylcholine in salmon roe. A separate extension guide describes curing [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5). The public serving values come from the separate MEXT salted chum roe record [[8]](#food-source-8).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "marine-foods", "explanation": "A small portion of marine roe adds EPA and DHA alongside the long-chain omega-3 fats supplied by oily fish and other marine foods."}, {"pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true, "explanation": "Salmon roe provides phosphatidylcholine in the same food as marine omega-3 fats. Folate-rich greens and pulses bring complementary resources for one-carbon metabolism."}]}
+></BiologicalContributions>
 
 ## References
 
@@ -423,3 +421,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 <span id="food-source-8" />
 
 [8] MEXT (2023). [Standard tables of food composition, food 10140, salted chum salmon roe (ikura)](/docs/papers/BRAIN-Diet-References#mext_ikura_10140). Source of the composition and fatty-acid values per 100 g edible portion.
+
+<span id="food-source-9" />
+
+[9] EFSA NDA Panel (2019). [Dietary Reference Values for sodium](/docs/papers/BRAIN-Diet-References#efsa_drv_sodium_2019). Adult safe-and-adequate intake of 2 g per day.

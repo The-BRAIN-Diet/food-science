@@ -223,7 +223,7 @@ export const benefitServing = {grams: 15, preparation: 'tahini from roasted and 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try about 15 g in a dressing or stirred into hummus. In the USDA roasted-kernel paste, that portion provides about 64 mg calcium, 110 mg phosphorus and 0.24 mg copper [[9]](#food-source-9).
+- **Portions & frequency.** A spoonful of the USDA roasted-kernel tahini (15 g) supplies about 110 mg phosphorus (20% of the EFSA adult adequate intake) and 0.24 mg copper (15–19%). Calcium is more variable across sesame products because the hull contributes much of it. Add tahini to a pulse-based meal for its seed-derived fats and minerals [[9]](#food-source-9).
 - **Sesame allergy.** Tahini is sesame paste. If you have a sesame allergy, check labels and ask whether sauces, dressings or hummus contain tahini or other sesame ingredients [[3]](#food-source-3) [[10]](#food-source-10).
 
 </NutritionalGuidanceAndSafety>
@@ -260,6 +260,8 @@ export const benefitServing = {grams: 15, preparation: 'tahini from roasted and 
 
 <NutritionTable details={frontMatter} />
 
+**Lignans and the tested preparation.** A rat feeding study measured lignans and their metabolites after different sesame preparations, including tahini. The USDA table refers to a separate roasted-kernel product [[8]](#food-source-8) [[9]](#food-source-9). The plant-diversity study concerns whole diets [[7]](#food-source-7).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -271,13 +273,7 @@ export const benefitServing = {grams: 15, preparation: 'tahini from roasted and 
     {"pattern": "plant-diversity", "explanation": "Tahini adds sesame in a ground form alongside pulses, vegetables and whole grains. Tahini and whole sesame come from the same plant."},
     {"pattern": "polyphenol-rich-foods", "explanation": "Tahini adds sesame lignans alongside the different polyphenols in fruit and vegetables. Lignan amounts depend on the seed and preparation."}
   ]}
->
-
-**Tahini and lignan research.** An experiment in rats measured lignans and their metabolites in blood after diets containing different sesame preparations, including tahini. The experiment does not establish a human effect or a composition figure for commercial tahini [[8]](#food-source-8). The analytical results apply to the preparation studied. The USDA table refers to a separate roasted-kernel product [[9]](#food-source-9).
-
-**Plant diversity context.** The cited research relates self-reported whole-diet plant diversity to microbial patterns. It does not test tahini individually or establish an intake threshold [[7]](#food-source-7).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

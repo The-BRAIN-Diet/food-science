@@ -84,3 +84,33 @@ test('cooked household measure cannot support a raw oyster observation', async (
   assert.equal(servingPreparationMatches('cooked, moist heat','Mollusks, oyster, eastern, wild, raw'), false);
   assert.equal(servingPreparationMatches('raw','Mollusks, oyster, eastern, wild, raw'), true);
 });
+
+test('render acceptance requires reviewed evidence counterpart and Substance destinations', async () => {
+  const {assertRendered, viewports} = await import('./lib/food-page-approval.mjs');
+  const contract = {
+    sections: ['overview', 'biological-exploration'],
+    heroLinks: ['#biological-exploration'],
+    evidenceLinks: [],
+    evidenceCounterparts: ['food-supply-example'],
+    substanceLinks: ['/docs/substances/nutrients/example'],
+  };
+  const rendered = Object.fromEntries(Object.entries(viewports).map(([view, viewport]) => [view, {
+    passed: true,
+    capture: 'food-' + view + '.png',
+    viewport,
+    sections: contract.sections,
+    heroLinks: contract.heroLinks,
+    evidenceLinks: [],
+    evidenceCounterparts: contract.evidenceCounterparts,
+    substanceLinks: contract.substanceLinks,
+    visibleText: [],
+  }]));
+  const capture = () => Buffer.from('89504e470d0a1a0a', 'hex');
+  assertRendered('food', contract, rendered, capture);
+  assert.throws(() => assertRendered('food', contract, {
+    ...rendered, mobile: {...rendered.mobile, substanceLinks: []},
+  }, capture), /failed functional acceptance/);
+  assert.throws(() => assertRendered('food', contract, {
+    ...rendered, desktop: {...rendered.desktop, evidenceCounterparts: ['food-supply-other']},
+  }, capture), /failed functional acceptance/);
+});

@@ -106,7 +106,8 @@ Edible seaweeds can provide iodine, which the thyroid uses to make hormones. The
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Iodine.** Kelp, including some kombu, can contain enough iodine for even small amounts to contribute substantially. Check the species and any declared iodine content, especially if you eat seaweed regularly or take iodine supplements [[4]](#food-source-4).
+- **Excess iodine.** Kelp such as kombu can contain enough iodine to make regular intake excessive, especially when combined with seaweed supplements. Regular excess can disrupt thyroid function and may affect the heart or kidneys. Check the species and any iodine amount on the label [[4]](#food-source-4).
+- **Who should take particular care.** France’s food safety agency ANSES advises people with thyroid disorders, heart disease or kidney failure and those taking iodine-containing medicines or lithium to avoid seaweed foods and supplements unless medically advised. Seek medical advice before using these products during pregnancy or breastfeeding. ANSES advises caution for children and advises against using seaweed to correct iodine deficiency [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -137,13 +138,11 @@ Edible seaweeds can provide iodine, which the thyroid uses to make hormones. The
 
 <NutritionTable details={frontMatter} />
 
+**Species and materials.** Reviews describe different fibre, iodine and B12 compounds across seaweeds. Research comparing salmon with algal-oil capsules cannot establish DHA provision from edible seaweed [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Species and form.** The review describes iodine, fibre and different lipid compounds across seaweeds [[3]](#food-source-3). Reports of B12 compounds depend on the material examined [[2]](#food-source-2). The DHA comparison tested algal-oil capsules and cooked salmon, so it cannot establish DHA provision from a serving of seaweed [[1]](#food-source-1).
-
-</BiologicalContributions>
+<BiologicalContributions patternContributions={[{"pattern": "marine-foods", "explanation": "Edible seaweed adds marine fibres and species-dependent minerals such as iodine alongside the protein and long-chain omega-3 fats supplied by fish and bivalves."}]} foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 

@@ -146,6 +146,20 @@ export const ADULT_REFERENCE_INTAKE = Object.fromEntries(
 export const EFSA_ADULT_REFERENCE_SOURCE = "https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf"
 
 const EFSA_ADULT_REFERENCES = {
+  calcium_mg: {
+    targets: [1000, 950],
+    basis: "pri",
+    unit: "mg/day",
+    populations: ["adults aged 18–24", "adults aged 25 and over"],
+    source: "https://doi.org/10.2903/j.efsa.2015.4101",
+  },
+  sodium_mg: {
+    basis: "safe-and-adequate",
+    safeAndAdequate: 2000,
+    unit: "mg/day",
+    population: "adults",
+    source: "https://doi.org/10.2903/j.efsa.2019.5778",
+  },
   epa_dha_mg: {
     targets: [250],
     basis: "ai",
@@ -179,7 +193,7 @@ export function efsaAdultReference(key) {
 
 export function efsaAdultComparison(key, amount) {
   const ref = EFSA_ADULT_REFERENCES[key]
-  if (!ref || typeof amount !== "number" || !Number.isFinite(amount)) return null
+  if (!ref?.targets?.length || typeof amount !== "number" || !Number.isFinite(amount)) return null
   return {basis: ref.basis, percentages: ref.targets.map((target) => (amount / target) * 100)}
 }
 

@@ -224,7 +224,7 @@ export const benefitServing = {grams: 80, preparation: 'raw strawberries', porti
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 80 g portion of raw strawberries provides about 47 mg vitamin C and 1.6 g fibre [[5]](#food-source-5).
+- **Portions & frequency.** An illustrative 80 g portion of raw strawberries provides about 47 mg vitamin C (43–50% of the EFSA adult population reference intakes). Serve the berries with oats or alongside pulses in a meal to pair vitamin C with a source of plant iron [[5]](#food-source-5) [[6]](#food-source-6).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -251,6 +251,8 @@ export const benefitServing = {grams: 80, preparation: 'raw strawberries', porti
 
 <NutritionTable details={frontMatter} />
 
+**Strawberry pigments and study scope.** The strawberry analyses distinguish pigment composition from changes during extraction and processing [[3]](#food-source-3) [[4]](#food-source-4). The cited cognitive review is about blueberries. The other study tested higher-flavonoid diets and did not isolate the effect of eating strawberries [[1]](#food-source-1) [[2]](#food-source-2).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -259,18 +261,14 @@ export const benefitServing = {grams: 80, preparation: 'raw strawberries', porti
   principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
   publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."}}
   consolidateByPm
-  patternContributions={[{"pattern": "plant-diversity", "explanation": "Strawberries add a whole-fruit option with a different fibre and nutrient mix from grains and pulses."}, {"pattern": "polyphenol-rich-foods", "explanation": "Pelargonidin-derived pigments in strawberries complement the different anthocyanin profiles found in other berries."}]}
->
-
-**Strawberry pigments and study scope.** The strawberry analyses distinguish pigment composition from changes during extraction and processing [[3]](#food-source-3) [[4]](#food-source-4). The cited cognitive review is about blueberries. The other study tested higher-flavonoid diets and did not isolate the effect of eating strawberries [[1]](#food-source-1) [[2]](#food-source-2).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Strawberries add a whole-fruit option with a different fibre and nutrient mix from grains and pulses."}, {"pattern": "polyphenol-rich-foods", "explanation": "Pelargonidin-derived pigments in strawberries complement the different anthocyanin profiles found in other berries."}, {"pattern": "antioxidant-network-support", "complementaryWhenCovered": true, "explanation": "Strawberries are a useful source of vitamin C alongside nuts and seeds that supply vitamin E. These vitamins have complementary roles in antioxidant defence."}]}
+></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews blueberry studies on cognitive performance. Hein et al. 2019. [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019)
+[1] Hein et al. (2019). [Systematic Review of the Effects of Blueberry on Cognitive Performance as We Age](/docs/papers/BRAIN-Diet-References#hein_systematic_2019). Reviews blueberry studies on cognitive performance.
 
 <span id="food-source-2" />
 
@@ -287,3 +285,7 @@ export const benefitServing = {grams: 80, preparation: 'raw strawberries', porti
 <span id="food-source-5" />
 
 [5] USDA FoodData Central (2019). [Strawberries, raw, FDC 167762](/docs/papers/BRAIN-Diet-References#usda_fruit_167762). Source of the raw edible-portion nutrient panel.
+
+<span id="food-source-6" />
+
+[6] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human meal evidence on phytate and ascorbic acid.

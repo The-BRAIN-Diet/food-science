@@ -1409,7 +1409,7 @@
       "Pyridoxal 5′-phosphate (PLP; active vitamin B6 cofactor)"
     ],
     "inchikey": "NGVDGCNFYWLIFO-UHFFFAOYSA-N",
-    "list_image": "/img/icons/nutrient.svg"
+    "list_image": "/img/icons/nutrients.svg"
   },
   "methylcobalamin": {
     "path": "nutrients/micronutrients/vitamins/vitamin-b12.md",
@@ -1518,7 +1518,7 @@
       "amino-acid-class"
     ],
     "inchikey": "",
-    "list_image": "/img/icons/nutrient.svg",
+    "list_image": "/img/icons/nutrients.svg",
     "constituent_ids": [
       "histidine",
       "isoleucine",

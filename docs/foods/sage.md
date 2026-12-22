@@ -44,15 +44,21 @@ legacy_list_image: /img/foods/sage/sage_thumb.webp
 legacy_main_image: /img/foods/sage/sage_medium.webp
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Sage contains plant compounds that researchers have examined for their effects on enzymes involved in nerve signalling. Human studies used specific sage preparations to investigate attention, memory and mood [[1]](#food-source-1) [[2]](#food-source-2). Sage used as a seasoning contributes relatively little to daily fibre or protein intake because the amounts used are small.
+Culinary sage supplies aromatic plant compounds in seasoning-sized amounts. Researchers have tested sage preparations on tasks involving attention and memory, partly because some constituents can interact with enzymes involved in nerve signalling. The human studies used an extract or measured capsules of dried leaf [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **The preparations tested.** One study used a sage extract in older adults. Another assessed acute mood and task performance after capsules containing 300 or 600 mg of dried sage leaf [[1]](#food-source-1) [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -79,11 +85,7 @@ Sage contains plant compounds that researchers have examined for their effects o
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Sage adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
-
-**Tested sage preparations.** Scholey et al. tested a sage extract in older volunteers [[1]](#food-source-1). Kennedy et al. gave healthy adults capsules containing 300 or 600 mg of dried sage leaf and assessed mood and performance [[2]](#food-source-2). The trials report acute responses to the preparations studied.
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Sage adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}></BiologicalContributions>
 
 ## References
 
@@ -93,4 +95,4 @@ Sage contains plant compounds that researchers have examined for their effects o
 
 <span id="food-source-2" />
 
-[2] Tests acute responses to capsules containing dried sage leaf. Kennedy et al. 2006. [Effects of cholinesterase inhibiting sage (Salvia officinalis) on mood, anxiety and performance on a psychological stressor battery](/docs/papers/BRAIN-Diet-References#kennedy_sage_mood_2006)
+[2] Kennedy et al. (2006). [Effects of cholinesterase inhibiting sage (Salvia officinalis) on mood, anxiety and performance on a psychological stressor battery](/docs/papers/BRAIN-Diet-References#kennedy_sage_mood_2006). Tests acute responses to capsules containing dried sage leaf.

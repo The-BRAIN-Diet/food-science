@@ -39,6 +39,7 @@ function dependencies(root) {
     relative('package-lock.json'),
     relative('scripts/generate-ranked-food-sources.mjs'),
     relative('system/food-target-research.json'),
+    relative('system/reviewed-food-targets.json'),
     relative('system/dietary-input-historical-baseline.json'),
     relative('system/dietary-input-identity-reconciliations.json'),
     relative('system/ranked-food-publication-sources.json'),

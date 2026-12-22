@@ -156,7 +156,7 @@ export const benefitServing = {grams: 150, preparation: 'cooked sweet potatoes',
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try an illustrative 150 g cooked portion alongside pulses or another protein source. The raw USDA panel cannot give a reliable nutrient total for that cooked portion [[3]](#food-source-3).
+- **Portions & frequency.** Use cooked sweet potato as the starchy part of a meal alongside pulses or another protein source. Adding a little oil or another fat-containing food makes it easier to absorb fat-soluble carotenoids. The cited human study tested mixed salads [[2]](#food-source-2).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -187,6 +187,8 @@ export const benefitServing = {grams: 150, preparation: 'cooked sweet potatoes',
 
 <NutritionTable details={frontMatter} />
 
+**Carotenoid units.** Beta-carotene measures the pigment itself. The separate vitamin A activity value expresses the estimated vitamin A contribution of the raw sample. The two numbers cannot be added [[3]](#food-source-3).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -195,11 +197,7 @@ export const benefitServing = {grams: 150, preparation: 'cooked sweet potatoes',
   consolidateByPm
   principalRelationshipIds={[]}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Sweet potato adds a starchy root alongside the different fibres and plant foods in pulses, whole grains and greens."}]}
->
-
-**Carotenoid evidence.** The USDA raw panel reports beta-carotene and vitamin A activity as separate measures with different units [[3]](#food-source-3). The review of lutein and zeaxanthin provides context on those particular pigments [[1]](#food-source-1). The salad dressing study tested mixed salads rather than a sweet potato serving [[2]](#food-source-2).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

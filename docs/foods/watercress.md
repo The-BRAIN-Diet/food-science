@@ -185,7 +185,7 @@ export const benefitServing = {grams: 30, preparation: 'raw watercress', portion
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 30 g salad portion provides about 13 mg vitamin C and 75 µg vitamin K [[3]](#food-source-3).
+- **Portions & frequency.** A 30 g portion of raw watercress provides about 13 mg vitamin C (12–14% of EFSA adult population reference intakes) and 75 µg vitamin K, just over the 70 µg adult adequate intake. Use it as one of several leafy greens and keep your usual portions consistent if you take warfarin [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -216,6 +216,8 @@ export const benefitServing = {grams: 30, preparation: 'raw watercress', portion
 
 <NutritionTable details={frontMatter} />
 
+**Watercress preparation and isothiocyanates.** A small human study measured isothiocyanate metabolites in urine after participants ate raw or cooked watercress. Raw leaves retained plant myrosinase; boiling inactivated it. The two comparisons used different intake denominators, so their urinary recovery percentages should not be read as a direct ratio of absorption [[1]](#food-source-1). The nutrient table reports a combined lutein and zeaxanthin value for raw watercress [[3]](#food-source-3).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -227,11 +229,7 @@ export const benefitServing = {grams: 30, preparation: 'raw watercress', portion
   "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."
 }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Watercress adds a leafy crucifer to a mix of salad vegetables, pulses and grains."}]}
->
-
-**Watercress preparation and isothiocyanates.** A small human study measured isothiocyanate metabolites in urine after participants ate raw or cooked watercress. Raw leaves retained plant myrosinase; boiling inactivated it. The two comparisons used different intake denominators, so their urinary recovery percentages should not be read as a direct ratio of absorption [[1]](#food-source-1). The nutrient table reports a combined lutein and zeaxanthin value for raw watercress [[3]](#food-source-3).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 
@@ -246,3 +244,11 @@ export const benefitServing = {grams: 30, preparation: 'raw watercress', portion
 <span id="food-source-3" />
 
 [3] USDA FoodData Central (2019). [Watercress, raw, FDC 170068](/docs/papers/BRAIN-Diet-References#usda_leaf_170068). Source of the raw edible-portion nutrient panel.
+
+<span id="food-source-4" />
+
+[4] Cambridge University Hospitals NHS Foundation Trust (2025). [Dietary advice for patients taking warfarin](/docs/papers/BRAIN-Diet-References#cuh_warfarin_diet). UK advice on maintaining a consistent intake of vitamin K-rich foods.
+
+<span id="food-source-5" />
+
+[5] EFSA NDA Panel (2017). [Dietary Reference Values for vitamin K](/docs/papers/BRAIN-Diet-References#efsa_drv_vitamin_k_2017). The adult adequate intake for vitamin K is 70 µg/day.

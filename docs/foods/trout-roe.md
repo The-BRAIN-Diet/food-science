@@ -117,7 +117,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Rainbow trout roe contains the long-chain omega-3 fats EPA and DHA and the phospholipid phosphatidylcholine [[3]](#food-source-3) [[4]](#food-source-4). Studies of individual roe products establish their presence. A mixed-species roe panel cannot tell you how much a particular trout product supplies.
+Rainbow trout roe contains **DHA and EPA** as well as phosphatidylcholine, a lipid that helps form cell membranes. The studies identify these fats in specific trout roe products [[3]](#food-source-3) [[4]](#food-source-4). A product-specific label or analysis is needed to compare its omega-3 provision with other roe or fish.
 
 </FoodOverview>
 
@@ -150,25 +150,21 @@ Rainbow trout roe contains the long-chain omega-3 fats EPA and DHA and the phosp
 
 <NutritionTable details={frontMatter} />
 
+**Roe products studied.** The rainbow trout measurements concern specific products and storage conditions. They do not provide a representative amount of EPA, DHA, choline or vitamin B12 for a serving. Experimental work on DHA transport compared specific lipid forms in a separate setting [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Species and preparation.** The rainbow trout studies examined specific products and storage conditions [[3]](#food-source-3) [[4]](#food-source-4). The former USDA mixed-species proxy was withdrawn. The qualitative evidence does not establish a representative amount of EPA, DHA, choline or vitamin B12 for a serving.
-
-**DHA and lipid form.** The transport review and neonatal piglet experiment concern specific DHA forms [[1]](#food-source-1) [[2]](#food-source-2). They do not measure DHA delivery to the brain after eating trout roe.
-
-</BiologicalContributions>
+<BiologicalContributions patternContributions={[{"pattern": "marine-foods", "explanation": "Rainbow trout roe provides EPA and DHA alongside phospholipids. It complements leaner seafood, with the amount depending on the roe product."}, {"pattern": "one-carbon-and-phospholipid-support", "explanation": "The phosphatidylcholine in trout roe adds a lipid-bound source of choline alongside folate-rich vegetables and pulses."}]} foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews DHA transport mechanisms and lipid forms. Patrick 2019. [Role of phosphatidylcholine-DHA and LPC-DHA in brain transport](/docs/papers/BRAIN-Diet-References#patrick_role_2019)
+[1] Patrick (2019). [Role of phosphatidylcholine-DHA and LPC-DHA in brain transport](/docs/papers/BRAIN-Diet-References#patrick_role_2019). Reviews DHA transport mechanisms and lipid forms.
 
 <span id="food-source-2" />
 
-[2] Compares labelled DHA given in two lipid forms in neonatal piglets. Liu et al. 2014. [Higher efficacy of phospholipid omega-3 for brain DHA accretion (porcine model)](/docs/papers/BRAIN-Diet-References#liu_higher_2014)
+[2] Liu et al. (2014). [Higher efficacy of phospholipid omega-3 for brain DHA accretion (porcine model)](/docs/papers/BRAIN-Diet-References#liu_higher_2014). Compares labelled DHA given in two lipid forms in neonatal piglets.
 
 <span id="food-source-3" />
 

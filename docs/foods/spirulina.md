@@ -109,13 +109,11 @@ Dried spirulina contains protein and phycocyanin, the pigment that gives it a bl
 
 <NutritionTable details={frontMatter} />
 
+**Vitamin B12 forms.** The analysis that distinguished active B12 from related compounds tested tablets. The proportions it measured do not describe every powder or batch [[1]](#food-source-1) [[2]](#food-source-2).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Vitamin B12 forms.** The cited work distinguishes active cobalamin from related compounds measured in algae. Results from other algae cannot be transferred to dried spirulina [[1]](#food-source-1). The primary spirulina analysis used tablets, so its compound proportions do not describe every powder or product [[2]](#food-source-2).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 

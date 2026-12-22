@@ -67,15 +67,22 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Vinegar’s main acid is [acetic acid](/docs/substances/bioactive-compounds/acetic-acid). In human research, vinegar consumed with a high-carbohydrate meal was tested for short-term changes in insulin sensitivity [[1]](#food-source-1). The USDA composition panel for cider vinegar does not give a measured acetic acid amount [[4]](#food-source-4).
+Vinegar’s main acid is [acetic acid](/docs/substances/bioactive-compounds/acetic-acid). Small human studies found that adding vinegar to a starchy meal changed the immediate glucose and insulin response. This finding applies to the tested meals and tells us little about long-term blood glucose control [[1]](#food-source-1) [[5]](#food-source-5).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
+<NutritionalGuidanceAndSafety>
+
+- **Use in meals.** Add a splash to a bean salad or dressing for acidity. Culinary amounts vary, and the human studies do not establish a general daily dose [[1]](#food-source-1) [[5]](#food-source-5).
+- **Delayed stomach emptying.** In a small study of people with type 1 diabetes and gastroparesis, cider vinegar slowed stomach emptying further. Ask your care team before using vinegar to manage blood sugar if you have gastroparesis [[6]](#food-source-6).
+
+</NutritionalGuidanceAndSafety>
+
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -100,13 +107,35 @@ Vinegar’s main acid is [acetic acid](/docs/substances/bioactive-compounds/acet
 
 <NutritionTable details={frontMatter} />
 
+The cider-vinegar nutrient panel does not quantify the acetic acid delivered by a serving [[4]](#food-source-4).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Vinegar with a high-carbohydrate meal.** The [PM finding](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics#pm1-f6) reports a separate bread-meal comparison by Liljeberg and Björck. Johnston et al. studied insulin sensitivity after a high-carbohydrate meal [[1]](#food-source-1). The separate research on meal glycaemic index and sleep onset did not test vinegar [[2]](#food-source-2).
-
-</BiologicalContributions>
+<BiologicalContributions
+  foodId={frontMatter.id}
+  patternContributions={[{"pattern": "fermented-foods", "explanation": "Cider vinegar adds acetic acid made during fermentation. Used in a dressing, it brings a different fermentation product to a meal from the cultured dairy or fermented vegetables served alongside it. Live cultures depend on processing and are not assumed.", "sourceReferences": [3]}]}
+  studyTopics={{'vinegar-bread-meal': 'Vinegar with a bread meal'}}
+  studySummaries={{'vinegar-bread-meal': 'Blood glucose and insulin rose less after the bread meal with vinegar in a small study of healthy adults. The finding applies to the tested meal and its immediate aftermath.'}}
+  rows={[{
+    id: 'vinegar-bread-meal',
+    brs: '6',
+    heading: 'Metabolic regulation',
+    preview: 'Acute response to a tested meal',
+    context: '',
+    kind: 'Food',
+    title: 'Vinegar with a bread meal',
+    target: 'BRS6–FM1–PM1',
+    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics#pm1-f6',
+    contribution: 'In ten healthy volunteers, adding vinegar lowered acute glucose and insulin responses to the matched bread meal.',
+    status: 'Contextual food-level evidence · acute meal comparison',
+    reference: 5,
+    detail: <dl>
+      <dt>What was tested</dt><dd>Bread meals with and without vinegar in randomised order in ten healthy volunteers.</dd>
+      <dt>What was measured</dt><dd>Relative glycaemic and insulin indices were 64 and 65 with vinegar. The paracetamol response was lower and served as an indirect gastric-emptying marker.</dd>
+      <dt>Limits</dt><dd>The comparison did not measure glucose appearance directly or assess long-term outcomes. Johnston et al. studied a separate high-carbohydrate meal <a href="#food-source-1">[1]</a>. The cited meal study on sleep did not test vinegar <a href="#food-source-2">[2]</a>. The gastroparesis pilot is a distinct adverse-context finding <a href="#food-source-6">[6]</a>.</dd>
+    </dl>,
+  }]}
+/>
 
 ## References
 
@@ -120,8 +149,16 @@ Vinegar’s main acid is [acetic acid](/docs/substances/bioactive-compounds/acet
 
 <span id="food-source-3" />
 
-[3] U.S. Food and Drug Administration (1995). [CPG Sec 525.825 Vinegar, Definitions - Adulteration with Vinegar Eels](/docs/papers/BRAIN-Diet-References#fda_cpg_525_825_vinegar_1995). US labelling guidance describes an acidity convention of 4 g acetic acid per 100 mL.
+[3] U.S. Food and Drug Administration (1995). [CPG Sec 525.825 Vinegar, Definitions - Adulteration with Vinegar Eels](/docs/papers/BRAIN-Diet-References#fda_cpg_525_825_vinegar_1995). US labelling guidance describes cider vinegar as the product of successive alcoholic and acetic fermentations of apple juice. It gives an acidity convention of 4 g acetic acid per 100 mL.
 
 <span id="food-source-4" />
 
 [4] USDA FoodData Central (2019). [Vinegar, cider, SR Legacy, FDC 173469](/docs/papers/BRAIN-Diet-References#usda_cider_vinegar_173469). Source of the composition panel. The nutrient record does not report an acetic acid assay.
+
+<span id="food-source-5" />
+
+[5] Liljeberg and Björck (1998). [Delayed gastric emptying rate may explain improved glycaemia in healthy subjects to a starchy meal with added vinegar](/docs/papers/BRAIN-Diet-References#liljeberg_vinegar_emptying_1998). Acute matched bread-meal comparison.
+
+<span id="food-source-6" />
+
+[6] Hlebowicz et al. (2007). [Effect of apple cider vinegar on delayed gastric emptying in patients with type 1 diabetes mellitus](/docs/papers/BRAIN-Diet-References#hlebowicz_vinegar_gastroparesis_2007). Pilot study in people with diabetic gastroparesis.

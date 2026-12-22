@@ -97,7 +97,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Whole spelt is a type of wheat that supplies fibre and plant protein. Its protein has relatively little lysine, an indispensable amino acid that pulses can contribute to the same diet. The composition table describes uncooked grain [[1]](#food-source-1).
+Whole spelt is a form of wheat that supplies fibre along with plant protein. Its protein has relatively little lysine, one of the amino acids we need to obtain from food. Pulses can contribute lysine across the same diet [[1]](#food-source-1).
 
 </FoodOverview>
 

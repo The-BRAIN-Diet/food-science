@@ -349,7 +349,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** One small drained serving of bone-in Atlantic sardines ({benefitServing.grams} g) provides around {Math.round(omega3Serving.amountMg)} mg of EPA and DHA, more than three times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). Eating the soft bones also provides about 325 mg calcium. Choose bone-in sardines if you want both contributions.
+- **Portions & frequency.** One small drained serving of bone-in Atlantic sardines ({benefitServing.grams} g) provides around {Math.round(omega3Serving.amountMg)} mg of EPA and DHA, more than three times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). Eating the soft bones also provides about 325 mg of calcium, roughly a third of the EFSA adult population reference intake. Choose bone-in sardines when you want both contributions [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -384,6 +384,8 @@ The USDA profile describes the drained, bone-in sardines used here [[5]](#food-s
 
 <NutritionTable details={frontMatter} />
 
+**Product form and research scope.** The USDA figures apply to the edible drained solids with bones [[5]](#food-source-5). The CoQ10 literature provides separate product data [[4]](#food-source-4). The cited DHA trial used a supplement, while the reviews discuss omega-3 biology and protein quality [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The trial does not establish the same cognitive effect from sardines.
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -399,21 +401,17 @@ The USDA profile describes the drained, bone-in sardines used here [[5]](#food-s
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
 }}
   patternContributions={[{"pattern": "marine-foods", "explanation": "Bone-in canned sardines add EPA and DHA alongside calcium, complementing marine foods whose bones are not eaten."}, {"pattern": "protein-diversity", "explanation": "Sardines supply fish protein that can be used alongside beans or grains in a meal."}]}
->
-
-**Product form and research scope.** The USDA figures apply to the edible drained solids with bones [[5]](#food-source-5). The CoQ10 literature provides separate product data [[4]](#food-source-4). The cited DHA trial used a supplement, while the reviews discuss omega-3 biology and protein quality [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The trial does not establish the same cognitive effect from sardines.
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews long-chain omega-3 fats and brain function. McNamara & Carlson 2006. [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+[1] McNamara & Carlson (2006). [Omega-3 fatty acids in brain development, function, and psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Reviews long-chain omega-3 fats and brain function.
 
 <span id="food-source-2" />
 
-[2] Tests supplemental DHA in healthy adults. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
+[2] Stonehouse et al. (2013). [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013). Tests supplemental DHA in healthy adults.
 
 <span id="food-source-3" />
 

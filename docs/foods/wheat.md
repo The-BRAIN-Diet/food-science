@@ -125,43 +125,32 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Wheat, especially in less-refined forms, provides complex carbohydrates, fibre, and minerals such as magnesium, iron, and zinc [[2]](#food-source-2). It can contribute useful B-vitamin intake and remains a widely used staple that can support dietary energy needs in many meal patterns.
-
-From a protein perspective, wheat is best understood as a grain protein that is typically lysine-limited rather than complete on its own [[1]](#food-source-1) [[2]](#food-source-2). Pairing wheat-based foods with legumes across meals can improve essential amino-acid balance and add dietary variety [[1]](#food-source-1) [[2]](#food-source-2).
+Whole wheat retains the bran and germ, so it typically provides more fibre than refined wheat flour. The grain’s protein is relatively low in lysine, an indispensable amino acid that pulses can supply across the diet [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
 
-- Widely consumed staple grain with meaningful B-vitamin and mineral contribution when less refined.
-- Nutritional profile changes markedly with refinement level and product type.
-- Grain protein is lysine-limited, so amino-acid balance improves when paired with legumes [[1]](#food-source-1) [[2]](#food-source-2).
-- Food-matrix effects differ between whole-kernel/flour products and highly processed wheat foods.
-
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Wheat provides a useful plant protein source but is not a complete protein.
-
-Notable amino acids:
-
-- Methionine (relatively higher than in legumes)
-
-Limiting amino acids:
-
-- Lysine (typical of grains)
-
-Protein pairing strategy:
-
-Grains such as wheat are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
+A 40 g dry amount of hard red winter wheat provides about 5 g of protein. It contributes cereal protein to the meal alongside lysine-rich pulses [[2]](#food-source-2) [[3]](#food-source-3).
 
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** An illustrative 40 g of dry whole wheat, weighed before cooking, contributes about 4.9 g fibre (20% of the EFSA adult adequate intake) and 50 mg magnesium (14–17%). Use the dry amount to plan a grain bowl with lentils or beans. A cooked portion of the same weight would have a different nutrient content [[3]](#food-source-3).
+
+- **Coeliac disease.** This wheat ingredient contains gluten. Choose a suitable gluten-free grain or ingredient if you have coeliac disease [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -194,13 +183,11 @@ Grains such as wheat are relatively higher in methionine but lysine-limited. Com
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole wheat adds a cereal grain alongside pulses, vegetables and other grains."},{"pattern":"protein-diversity","explanation":"Wheat provides cereal protein. Pulses provide lysine, which complements wheat’s amino-acid profile."}]}>
-
 The amino-acid comparison concerns grain proteins. The composition panel describes hard red winter wheat, so quantities for a specific cooked wheat dish cannot be inferred.
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole wheat adds a cereal grain alongside pulses, vegetables and other grains."},{"pattern":"protein-diversity","explanation":"Wheat provides cereal protein. Pulses provide lysine, which complements wheat’s amino-acid profile."}]}></BiologicalContributions>
 
 ## References
 
@@ -211,3 +198,11 @@ The amino-acid comparison concerns grain proteins. The composition panel describ
 <span id="food-source-2" />
 
 [2] Mariotti & Gardner (2019). [Plant-protein adequacy, limiting amino acids, and practical complementarity](/docs/papers/BRAIN-Diet-References#mariotti_dietary_2019). Wheat, especially in less-refined forms, provides complex carbohydrates, fibre, and minerals such as magnesium, iron, and zinc.
+
+<span id="food-source-3" />
+
+[3] USDA FoodData Central (2019). [Wheat, hard red winter (FDC 168890)](/docs/papers/BRAIN-Diet-References#usda_wheat_hard_red_winter_168890). Dry edible grain composition used for the illustrative ingredient weight.
+
+<span id="food-source-4" />
+
+[4] NHS (2023). [Coeliac disease treatment](/docs/papers/BRAIN-Diet-References#nhs_coeliac_diet). UK guidance on gluten-containing grains and alternatives.

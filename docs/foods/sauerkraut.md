@@ -125,14 +125,14 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Sauerkraut begins with cabbage and salt. During fermentation, bacteria turn some of the cabbage sugars into lactic acid. The cabbage still provides fibre, and the final salt content varies by product. The composition panel describes canned sauerkraut with its liquid. An unpasteurised product may retain live cultures [[4]](#food-source-4).
+Fermentation changes both the flavour and composition of cabbage. Lactic acid bacteria turn some of its sugars into organic acids, while the cabbage still supplies fibre. Unpasteurised sauerkraut may retain live cultures, and the amount of salt varies by product [[4]](#food-source-4) [[5]](#food-source-5).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Salt.** Use sauerkraut as an accompaniment and compare labels when choosing between products. The canned sample in the composition table contains 661 mg sodium per 100 g [[5]](#food-source-5).
+- **Salt.** Use sauerkraut as an accompaniment and compare labels when choosing between products. A small 30 g side of the canned sauerkraut with liquid in the composition table contains about 200 mg sodium, around 10% of the 2 g/day EFSA considers safe and adequate for adults [[6]](#food-source-6). Use the label for a different product or a drained serving [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -163,23 +163,21 @@ Sauerkraut begins with cabbage and salt. During fermentation, bacteria turn some
 
 <NutritionTable details={frontMatter} />
 
+**Menaquinones vary by product.** Measurements in specific fermented samples cannot establish the amount in a commercial serving. A trial of a mixed fermented-food diet and a separate probiotic supplement trial also studied different exposures [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "fermented-foods", "explanation": "Salt fermentation changes the cabbage\u2019s sugars into organic acids. Check the product form before assuming it retains live cultures."}]}>
-
-**Fermented-food trials and composition.** Wastyk et al. studied a diet containing several fermented foods, so the results cannot be assigned to sauerkraut alone [[1]](#food-source-1). The separate probiotic trial tested a different intervention [[2]](#food-source-2). The menaquinone evidence concerns specific fermented samples and cannot establish the amount in every commercial product [[3]](#food-source-3).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "fermented-foods", "explanation": "Salt fermentation changes the cabbage\u2019s sugars into organic acids. Check the product form before assuming it retains live cultures."}]}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Studies a diet containing several types of fermented food. Wastyk et al. 2021. [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021)
+[1] Wastyk et al. (2021). [Gut-microbiota-targeted diets modulate human immune status](/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021). Studies a diet containing several types of fermented food.
 
 <span id="food-source-2" />
 
-[2] Tests early probiotic supplementation as a separate intervention. Pärtty et al. 2015. [A possible link between early probiotic intervention and the risk of neuropsychiatric disorders later in childhood: a randomized trial](/docs/papers/BRAIN-Diet-References#partty_possible_2015)
+[2] Pärtty et al. (2015). [A possible link between early probiotic intervention and the risk of neuropsychiatric disorders later in childhood: a randomized trial](/docs/papers/BRAIN-Diet-References#partty_possible_2015). Tests early probiotic supplementation as a separate intervention.
 
 <span id="food-source-3" />
 
@@ -192,3 +190,7 @@ Sauerkraut begins with cabbage and salt. During fermentation, bacteria turn some
 <span id="food-source-5" />
 
 [5] USDA FoodData Central (2019). [Sauerkraut, canned, solids and liquids, FDC 169279](/docs/papers/BRAIN-Diet-References#usda_sauerkraut_169279). Source of the composition panel and sodium amount.
+
+<span id="food-source-6" />
+
+[6] EFSA NDA Panel (2019). [Dietary Reference Values for sodium](/docs/papers/BRAIN-Diet-References#efsa_drv_sodium_2019). Adult safe-and-adequate intake of 2 g per day.

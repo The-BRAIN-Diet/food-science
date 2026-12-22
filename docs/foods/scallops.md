@@ -175,7 +175,7 @@ import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview>
 
-Scallops provide protein with little fat, alongside vitamin B12 and selenium [[4]](#food-source-4). The raw mixed-species record contains about 12 g protein per 100 g. Taurine has also been reported in raw scallops, although that separate source does not establish an amount for this composition record [[3]](#food-source-3).
+Scallops offer a lean seafood protein with vitamin B12 and selenium. Vitamin B12 helps maintain the insulation around nerve fibres. They also supply phosphorus, which cells need to make ATP, their immediate source of usable energy [[4]](#food-source-4).
 
 </FoodOverview>
 
@@ -189,7 +189,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Scallops suit meals where you want a lean seafood protein. About {benefitServing.grams} g weighed before cooking provides roughly 12 g protein and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, about two-fifths of the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). Oily fish can provide a larger omega-3 contribution on other days.
+- **Portions & frequency.** Scallops suit meals where you want a lean seafood protein. About {benefitServing.grams} g weighed before cooking provides roughly 12 g protein, 334 mg phosphorus (61% of the EFSA adult adequate intake) and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, about two-fifths of the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). Oily fish can provide a larger omega-3 contribution on other days.
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
@@ -225,6 +225,8 @@ Scallops add shellfish protein to meals based on grains or pulses. The raw recor
 
 <NutritionTable details={frontMatter} />
 
+**Taurine and composition.** The taurine review compiles observations on different foods and discusses a possible cardiovascular role [[2]](#food-source-2) [[3]](#food-source-3). It does not show a cardiovascular effect from eating scallops. The USDA panel is a separate raw mixed-species record [[4]](#food-source-4). The FAO report explains protein quality assessment [[1]](#food-source-1).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -237,11 +239,7 @@ Scallops add shellfish protein to meals based on grains or pulses. The raw recor
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
 }}
   patternContributions={[{"pattern": "marine-foods", "explanation": "Scallops add lean shellfish protein and some EPA and DHA to a rotation that includes richer omega-3 sources such as oily fish."}, {"pattern": "protein-diversity", "explanation": "Scallops add a lean shellfish protein alongside the plant proteins in a meal."}]}
->
-
-**Taurine and composition.** The taurine review compiles observations on different foods and discusses a possible cardiovascular role [[2]](#food-source-2) [[3]](#food-source-3). It does not show a cardiovascular effect from eating scallops. The USDA panel is a separate raw mixed-species record [[4]](#food-source-4). The FAO report explains protein quality assessment [[1]](#food-source-1).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 
@@ -251,7 +249,7 @@ Scallops add shellfish protein to meals based on grains or pulses. The raw recor
 
 <span id="food-source-2" />
 
-[2] Reviews the literature on taurine and cardiovascular outcomes. Wójcik & Koenig 2010. [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010)
+[2] Wójcik & Koenig (2010). [The potential protective effects of taurine on coronary heart disease](/docs/papers/BRAIN-Diet-References#wojcik_potential_2010). Reviews the literature on taurine and cardiovascular outcomes.
 
 
 

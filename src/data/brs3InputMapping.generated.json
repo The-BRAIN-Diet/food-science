@@ -20525,6 +20525,76 @@
           "display_material_context": true,
           "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
           "substance_title": "Selenium"
+        },
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65.0,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65.0,
+              "high": 65.0
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
         }
       ],
       "food_target_reconciliations": [
@@ -23133,6 +23203,76 @@
               "limitations": "Documented in whole wheat; content varies among whole grains."
             }
           ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "zinc",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_zinc",
+              "label": "Zinc",
+              "substance_id": "zinc",
+              "value": 16.67,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814373",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "16.67 mg",
+              "low": 16.67,
+              "high": 16.67
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
           "delivery": "direct-input-source",
           "substance_title": "Zinc"
         }
@@ -26366,6 +26506,76 @@
           "delivery": "direct-input-source",
           "material_equivalence_status": "not-applicable",
           "ontology_relationship_status": "missing-context-edge",
+          "substance_title": "Manganese"
+        },
+        {
+          "id": "wheat-germ::manganese::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "manganese",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_manganese",
+              "label": "Manganese",
+              "substance_id": "manganese",
+              "value": 19.956,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814359",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "19.956 mg",
+              "low": 19.956,
+              "high": 19.956
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
           "substance_title": "Manganese"
         }
       ],
@@ -30805,54 +31015,6 @@
           "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
         },
         {
-          "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified",
-          "substance_id": "vitamin-e",
-          "food_id": "wheat-germ",
-          "food_title": "Wheat Germ",
-          "food_page": "/docs/foods/wheat-germ",
-          "food_record": "docs/foods/wheat-germ.md",
-          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [],
-          "presence_records": [
-            {
-              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
-              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
-              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "display_material_context": true,
-          "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
-        },
-        {
           "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::toasted",
           "substance_id": "vitamin-e",
           "food_id": "wheat-germ",
@@ -30904,101 +31066,40 @@
           ],
           "presence_records": [
             {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
-              "source_reference": "#food-source-4",
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "limitations": null
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
             }
           ],
-          "qualification": [],
-          "mapping_status": "research-supported-provisional",
+          "qualification": [
+            "USDA SR Legacy food-nutrient row 1814406, derived composition using a concentration adjustment. Separate plain toasted germ record."
+          ],
+          "mapping_status": "verified",
           "relationship": "contains",
           "evidence": [
             {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
-              "source_reference": "#food-source-4",
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "range": null,
-              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation": "toasted",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "nutrition_value_reviews": [],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "comparison_group": null,
-              "low": 15.99,
-              "high": 15.99,
-              "display": "15.99 mg"
-            },
-            {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
               "source_reference": "#food-source-4",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
+              "citation_keys": [],
+              "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "limitations": null
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
             }
           ],
           "delivery": "direct-input-source",
-          "material_equivalence_status": "review-required",
-          "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
-          "material_equivalence_reason": "Preparation equivalence is not established.",
           "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Wheat Germ → Vitamin E (Tocopherols/Tocotrienols) [Cereals ready-to-eat, wheat germ, toasted, plain; toasted]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
-      ]
+      "coverage_warnings": []
     },
     {
       "operation": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
@@ -33100,6 +33201,76 @@
           "ontology_relationship_status": "missing-context-edge",
           "display_material_context": true,
           "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "Selenium"
+        },
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65.0,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65.0,
+              "high": 65.0
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
           "substance_title": "Selenium"
         }
       ],
@@ -36294,54 +36465,6 @@
           "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
         },
         {
-          "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified",
-          "substance_id": "vitamin-e",
-          "food_id": "wheat-germ",
-          "food_title": "Wheat Germ",
-          "food_page": "/docs/foods/wheat-germ",
-          "food_record": "docs/foods/wheat-germ.md",
-          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [],
-          "presence_records": [
-            {
-              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
-              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
-              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "display_material_context": true,
-          "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
-        },
-        {
           "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::toasted",
           "substance_id": "vitamin-e",
           "food_id": "wheat-germ",
@@ -36393,101 +36516,40 @@
           ],
           "presence_records": [
             {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
-              "source_reference": "#food-source-4",
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "limitations": null
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
             }
           ],
-          "qualification": [],
-          "mapping_status": "research-supported-provisional",
+          "qualification": [
+            "USDA SR Legacy food-nutrient row 1814406, derived composition using a concentration adjustment. Separate plain toasted germ record."
+          ],
+          "mapping_status": "verified",
           "relationship": "contains",
           "evidence": [
             {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
-              "source_reference": "#food-source-4",
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
-              "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "range": null,
-              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation": "toasted",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "nutrition_value_reviews": [],
-              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "comparison_group": null,
-              "low": 15.99,
-              "high": 15.99,
-              "display": "15.99 mg"
-            },
-            {
-              "key": "vitamin_e_qual",
-              "label": "Vitamin E (plain toasted wheat germ)",
-              "substance_id": "vitamin-e",
-              "value": 15.99,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-              "preparation_state": "toasted",
               "source_reference": "#food-source-4",
-              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-              "evidence_status": "supported",
+              "citation_keys": [],
+              "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
-              "verified": true,
-              "rank_eligible": false,
-              "exclude_from_recipe_sum": true,
-              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-              "limitations": null
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
             }
           ],
           "delivery": "direct-input-source",
-          "material_equivalence_status": "review-required",
-          "ontology_relationship_status": "material-equivalence-review",
           "display_material_context": true,
-          "material_equivalence_reason": "Preparation equivalence is not established.",
           "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": [
-        "Wheat Germ → Vitamin E (Tocopherols/Tocotrienols) [Cereals ready-to-eat, wheat germ, toasted, plain; toasted]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
-      ]
+      "coverage_warnings": []
     },
     {
       "operation": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
@@ -37447,6 +37509,82 @@
           ],
           "delivery": "precursor-source",
           "substance_title": "Vitamin B2 (Riboflavin)"
+        },
+        {
+          "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b2",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b2",
+              "label": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "value": 2.017,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757571",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.017 mg",
+              "low": 2.017,
+              "high": 2.017,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B2"
         }
       ],
       "food_target_reconciliations": [],
@@ -39601,6 +39739,76 @@
           "ontology_relationship_status": "missing-context-edge",
           "display_material_context": true,
           "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "Selenium"
+        },
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65.0,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65.0,
+              "high": 65.0
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
           "substance_title": "Selenium"
         }
       ],

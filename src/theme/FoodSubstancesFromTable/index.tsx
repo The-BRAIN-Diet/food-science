@@ -60,7 +60,16 @@ function DocItemImage({doc}: {doc: Document}) {
   const isSubstance = doc.permalink.includes("/substances/")
   const inchikey = doc.frontMatter.inchikey as string | undefined
   const inchiImage = doc.frontMatter.inchi_image as string | undefined
-  const listImage = doc.frontMatter.list_image as string | undefined
+  const classFallback = doc.frontMatter.identity_type === 'defined-substrate-class'
+    ? '/img/icons/nutrients.svg' : '/img/icons/ingredients.svg'
+  const authoredImage = doc.frontMatter.list_image as string | undefined
+  const listImage = doc.frontMatter.identity_type === 'defined-substrate-class' ||
+    authoredImage === '/img/icons/nutrient.svg'
+    ? '/img/icons/nutrients.svg' : authoredImage
+  const useFallback = (event: React.SyntheticEvent<HTMLImageElement>) => {
+    const image = event.currentTarget
+    if (image.getAttribute('src') !== classFallback) image.src = classFallback
+  }
   const ionNotation = doc.frontMatter.ion_notation as string | undefined
   const ionMatch = ionNotation?.match(/^([A-Za-z]+)(\d*[+-])$/)
   const ionBase = ionMatch?.[1] ?? ionNotation
@@ -77,11 +86,11 @@ function DocItemImage({doc}: {doc: Document}) {
               {ionCharge ? <sup>{ionCharge}</sup> : null}
             </span>
           ) : isSubstance && inchiImage ? (
-            <img src={inchiImage} alt="Chemical structure" className={styles.articleImage} />
+            <img src={inchiImage} alt="Chemical structure" className={styles.articleImage} onError={useFallback} />
           ) : isSubstance && inchikey ? (
-            <InChIImage inchikey={inchikey} fallback={listImage} className={styles.articleImage} />
+            <InChIImage inchikey={inchikey} fallback={listImage || classFallback} className={styles.articleImage} />
           ) : (
-            <img src={listImage || "/img/icons/ingredients.svg"} className={styles.articleImage} />
+            <img src={listImage || classFallback} alt="" className={styles.articleImage} onError={useFallback} />
           )}
         </div>
         <div className={styles.right}>

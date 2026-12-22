@@ -134,25 +134,21 @@ Sunflower lecithin is the phospholipid-rich fraction separated during sunflower 
 
 <NutritionTable details={frontMatter} />
 
+**Phosphatidylcholine and choline.** EFSA describes the proportions of phosphatidylcholine in tested liquid and de-oiled lecithins. Choline calculated from those proportions is bound choline. The data do not establish a representative serving amount or demonstrate that eating lecithin increases DHA delivery to the brain [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Composition and biological role.** EFSA’s composition data identify phosphatidylcholine in tested sunflower lecithins. Choline calculated from phosphatidylcholine is not a measurement of free choline. No representative per-100 g panel or serving-level estimate is established here [[3]](#food-source-3).
-
-Choline supplies a building block for [acetylcholine](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). Membrane phospholipids are relevant to [synaptic structure](/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity), and some choline can be converted to betaine for [one-carbon metabolism](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation). The reviews discuss these systems [[1]](#food-source-1) [[2]](#food-source-2). They do not establish greater DHA delivery to the brain from eating this lecithin.
-
-</BiologicalContributions>
+<BiologicalContributions patternContributions={[{"pattern": "one-carbon-and-phospholipid-support", "explanation": "Sunflower lecithin contributes phosphatidylcholine alongside the folate provided by whole plant foods. The proportion of phosphatidylcholine depends on whether the lecithin is liquid or de-oiled."}]} foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews choline and neurodevelopmental research. Derbyshire & Maes 2023. [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023)
+[1] Derbyshire & Maes (2023). [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023). Reviews choline and neurodevelopmental research.
 
 <span id="food-source-2" />
 
-[2] Reviews the cholinergic system. Halder & Lal 2021. [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021)
+[2] Halder & Lal (2021). [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021). Reviews the cholinergic system.
 
 <span id="food-source-3" />
 

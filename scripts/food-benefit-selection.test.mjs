@@ -63,8 +63,9 @@ test('verified amino-acid provision and Chickpea potassium recover overflow with
   const aminoAcidId = 'BRS1-FM1-PM1::PM1-DIT-1';
   const potassiumId = 'BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM';
   const inventory = selectionInventory(fileURLToPath(root), foodsDir, ['beef', 'chickpeas', 'eggs', 'butter']);
-  assert.deepEqual(inventory.beef.page.additional, [aminoAcidId]);
-  assert.deepEqual(inventory.chickpeas.page.additional, [aminoAcidId, potassiumId]);
+  const phosphorusId = 'BRS4-FM1-PM1::PM1-DIT-6';
+  assert.deepEqual(inventory.beef.page.additional, [aminoAcidId, phosphorusId]);
+  assert.deepEqual(inventory.chickpeas.page.additional, [aminoAcidId, potassiumId, phosphorusId]);
   for (const {contributions, invalidAdditional} of [inventory.beef, inventory.chickpeas]) {
     assert.equal(new Map(contributions).get(aminoAcidId), 'selected-additional');
     assert.deepEqual(invalidAdditional, []);
@@ -532,4 +533,44 @@ test('Tempeh serving stays bound to the named USDA panel, separate from cooked t
     fs.writeFileSync(file, mutation);
     assert.ok(gaps().some(row => row.input === 'Magnesium'));
   }
+});
+
+test('explicit additional contributions stay in Advanced even with fewer than six principal rows', async () => {
+  const {partitionFoodBenefits} = await import('../src/utils/dietaryPatternNavigation.mjs');
+  const iron = {relationship: {id: 'iron'}};
+  const magnesium = {relationship: {id: 'magnesium'}};
+  const study = {study: {id: 'scoped-study'}};
+  assert.deepEqual(partitionFoodBenefits([iron, magnesium], [study], ['magnesium']), {
+    principal: [iron, study], overflow: [magnesium],
+  });
+});
+
+test('excess authored study selections fail the six-row principal limit', () => {
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'food-study-count-'));
+  try {
+    const studies = Array.from({length: 7}, (_, index) => ({id: `test-study-${index}`}));
+    const summaries = Object.fromEntries(studies.map(row => [row.id, 'Scoped educational explanation.']));
+    fs.writeFileSync(path.join(temp, 'rice.md'), `---\nid: rice\nfood_page_layout: integrated\n---\n<BiologicalContributions rows={${JSON.stringify(studies)}} studySummaries={${JSON.stringify(summaries)}} />\n`);
+    const result = runHealthBenefitSelectionValidation(temp, 'rice');
+    assert.ok(result[0].issues.some(issue => issue.includes('at most six distinct principal')));
+  } finally {
+    fs.rmSync(temp, {recursive: true, force: true});
+  }
+});
+
+test('EFSA calcium compares both adult age groups while sodium remains safe-and-adequate context', async () => {
+  const {efsaAdultReference, efsaAdultComparison, referenceFor} = await import('../src/utils/nutrientReference.mjs');
+  const calcium = efsaAdultReference('calcium_mg');
+  assert.deepEqual(calcium.targets, [1000, 950]);
+  assert.deepEqual(calcium.populations, ['adults aged 18–24', 'adults aged 25 and over']);
+  assert.deepEqual(efsaAdultComparison('calcium_mg', 177.6), {
+    basis: 'pri',
+    percentages: [177.6 / 1000 * 100, 177.6 / 950 * 100],
+  });
+  const sodium = efsaAdultReference('sodium_mg');
+  assert.equal(sodium.basis, 'safe-and-adequate');
+  assert.equal(sodium.safeAndAdequate, 2000);
+  assert.equal(sodium.ul, undefined);
+  assert.equal(efsaAdultComparison('sodium_mg', 176.25), null);
+  assert.equal(referenceFor('calcium_mg').basis, 'rda');
 });

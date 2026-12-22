@@ -48,15 +48,21 @@ legacy_list_image: /img/foods/saffron/saffron_thumb.webp
 legacy_main_image: /img/foods/saffron/saffron_medium.webp
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Saffron’s crocins give food its golden colour, and safranal contributes to its aroma. Water and oil extract different compounds from the threads [[5]](#food-source-5). As saffron is typically used by the pinch, its mineral content per 100 g is of limited practical relevance.
+The golden colour saffron gives a dish comes from **crocins**, water-soluble pigments that disperse when the threads are steeped. Other compounds, including the aromatic safranal, behave differently in water and oil [[5]](#food-source-5). A culinary pinch is useful for colour and flavour. Research on saffron products for mood or attention used specific preparations and exposures [[1]](#food-source-1) [[4]](#food-source-4).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Study preparations.** Trials of saffron extracts and specific constituents address their own exposures. The pilot ADHD study used a medicinal dose, separate from a culinary pinch [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+
+</FoodKeyNutritionalHighlights>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -83,11 +89,7 @@ Saffron’s crocins give food its golden colour, and safranal contributes to its
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "A pinch of saffron adds another botanical ingredient to dishes built around grains, beans or vegetables."}]}>
-
-**Culinary saffron and studied preparations.** Research on depression and mood examined specific saffron products or constituents [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The pilot ADHD study tested a defined medicinal dose [[4]](#food-source-4). The findings apply to the preparations and doses assessed.
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "A pinch of saffron adds another botanical ingredient to dishes built around grains, beans or vegetables."}]}></BiologicalContributions>
 
 ## References
 

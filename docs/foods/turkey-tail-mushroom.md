@@ -107,7 +107,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Turkey tail (*Trametes versicolor*) is a tough bracket fungus with beta-glucans in its fruiting body. Researchers measured them in dried material [[3]](#food-source-3). That assay cannot establish the amount in an infusion or identify its beta-glucan content with the composition of a commercial extract.
+Turkey tail (*Trametes versicolor*) has a tough fruiting body containing beta-glucans, carbohydrates that form part of fungal cell walls [[3]](#food-source-3). A dried fruiting body, an infusion and a purified mushroom preparation expose the body to different materials. The cited measurements describe dried material.
 
 </FoodOverview>
 
@@ -126,23 +126,21 @@ Turkey tail (*Trametes versicolor*) is a tough bracket fungus with beta-glucans 
 
 <NutritionTable details={frontMatter} />
 
+**What the measurement covers.** The study measured beta-glucans in dried fruiting bodies and did not quantify the separate preparations PSK and PSP. Work on other mushrooms or yeast-derived beta-glucans cannot establish a dietary effect for turkey tail [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Fruiting-body beta-glucans.** The study measured beta-glucans per dry mass [[3]](#food-source-3). PSK and PSP are distinct preparations discussed in the wider literature; the assay gives no separate amounts for them. The vitamin D review [[1]](#food-source-1) and yeast beta-glucan trial [[2]](#food-source-2) do not establish dietary effects of turkey tail.
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews mushroom vitamin D in dietary guidance. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+[1] Starck et al. (2024). [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024). Reviews mushroom vitamin D in dietary guidance.
 
 <span id="food-source-2" />
 
-[2] Tests a yeast beta-glucan and multivitamin preparation. Lacasa et al. 2023. [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023)
+[2] Lacasa et al. (2023). [Yeast Beta-Glucan Supplementation with Multivitamins Attenuates Cognitive Impairments in Individuals with Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Randomized, Double-Blind, Placebo-Controlled Trial](/docs/papers/BRAIN-Diet-References#lacasa_yeast_2023). Tests a yeast beta-glucan and multivitamin preparation.
 
 <span id="food-source-3" />
 

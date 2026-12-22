@@ -354,14 +354,14 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 250 mg cystine per 100 g, approximately 213 mg in an illustrative 85 g raw amount [[3]](#food-source-3).
+Raw bluefin supplies all nine indispensable amino acids [[3]](#food-source-3). The detailed profile below is a separate USDA record for canned light tuna in water, drained. Use the bluefin record for the 85 g raw bluefin serving described here.
 
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A modest bluefin portion ({benefitServing.grams} g weighed before cooking) provides about 20 g protein and {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, about four times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) in the raw bluefin record [[3]](#food-source-3). Vary fish choices across the week and check the species. Other tuna products can differ in omega-3 content and mercury exposure.
+- **Portions & frequency.** A modest bluefin portion ({benefitServing.grams} g weighed before cooking) provides about 20 g protein, 8.0 µg vitamin B12 (about twice the EFSA adult adequate intake) and {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, about four times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) in the raw bluefin record [[3]](#food-source-3). Vary fish choices across the week and check the species. Other tuna products can differ in omega-3 content and mercury exposure.
 - **Pregnancy and planning pregnancy.** UK NHS advice limits tuna to two steaks (about 140 g each when cooked) or four medium cans a week because of mercury exposure [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
@@ -393,6 +393,10 @@ Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 
 
 <NutritionTable details={frontMatter} />
 
+**Food form and evidence.** The USDA panel is for fresh raw bluefin [[3]](#food-source-3). The omega-3 review concerns the fats themselves rather than a tuna feeding trial [[1]](#food-source-1). The linked review discusses bioactive compounds in animal foods [[2]](#food-source-2).
+
+**Creatine in yellowfin loin.** The thawed, uncooked yellowfin loins in the regional comparison had mean creatine values of 485–571 mg per 100 g across the three groups. The range describes those means and cannot be used for a bluefin serving [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions foodId={frontMatter.id} serving={benefitServing}
@@ -404,10 +408,6 @@ Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 
     "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps enzymes limit oxidative damage in cells.",
   }}
   patternContributions={[{"pattern": "marine-foods", "explanation": "Tuna contributes preformed EPA and DHA alongside other fish in a varied marine-food pattern."}, {"pattern": "protein-diversity", "explanation": "Tuna contributes fish protein alongside other protein sources such as eggs and pulses."}]}>
-
-**Food form and evidence.** The USDA panel is for fresh raw bluefin [[3]](#food-source-3). The omega-3 review concerns the fats themselves rather than a tuna feeding trial [[1]](#food-source-1). The linked review discusses bioactive compounds in animal foods [[2]](#food-source-2).
-
-**Creatine in yellowfin loin.** The thawed, uncooked yellowfin loins in the regional comparison had mean creatine values of 485–571 mg per 100 g across the three groups. The range describes those means and cannot be used for a bluefin serving [[5]](#food-source-5).
 
 </BiologicalContributions>
 

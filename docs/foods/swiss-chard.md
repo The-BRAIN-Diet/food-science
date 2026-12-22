@@ -265,7 +265,7 @@ export const benefitServing = {grams: 50, preparation: 'raw swiss chard', portio
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 50 g portion of raw leaves provides about 415 µg vitamin K and 41 mg magnesium. The composition figures apply to the raw leaves [[3]](#food-source-3).
+- **Portions & frequency.** An illustrative 50 g portion of raw leaves provides about 415 µg vitamin K and 41 mg magnesium (12–14% of the EFSA adult adequate intakes for magnesium). The vitamin K content makes consistency particularly relevant for people taking warfarin [[3]](#food-source-3).
 
 - **Warfarin.** UK NHS guidance advises keeping vitamin K intake consistent if you take warfarin. Discuss significant changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
 
@@ -298,6 +298,10 @@ export const benefitServing = {grams: 50, preparation: 'raw swiss chard', portio
 
 <NutritionTable details={frontMatter} />
 
+**Folate and carotenoid measurements.** The USDA total-folate result and the form-specific 5-methyltetrahydrofolate assay are from separate records. The latter used heat as part of the extraction method and is not a cooked serving result [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5). The combined lutein and zeaxanthin amount should not be reported as a separate amount of either pigment.
+
+**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[3]](#food-source-3) [[6]](#food-source-6).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -310,13 +314,7 @@ export const benefitServing = {grams: 50, preparation: 'raw swiss chard', portio
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling."
 }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Swiss Chard adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}]}
->
-
-**Folate and carotenoid measurements.** The USDA total-folate result and the form-specific 5-methyltetrahydrofolate assay are from separate records. The latter used heat as part of the extraction method and is not a cooked serving result [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5). The combined lutein and zeaxanthin amount should not be reported as a separate amount of either pigment.
-
-**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[3]](#food-source-3) [[6]](#food-source-6).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

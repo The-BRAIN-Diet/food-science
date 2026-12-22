@@ -403,7 +403,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Half a cup of boiled mature soybeans (86 g) provides about 41 mg of choline and 46 µg of folate, approximately 10% and 14% of their respective EFSA adult reference values. Both nutrients contribute to one-carbon metabolism, while choline also supports the synthesis of phosphatidylcholine, a major component of cell membranes. Soybeans combine these nutritional contributions with plant protein and naturally occurring isoflavones.
+Half a cup of boiled mature soybeans (86 g) provides about 41 mg of choline and 46 µg of folate, approximately 10% and 14% of their respective EFSA adult reference values. Both nutrients contribute to one-carbon metabolism, while choline also supports the synthesis of phosphatidylcholine, a major component of cell membranes. Soybeans combine these nutritional contributions with plant protein and naturally occurring isoflavones [[8]](#food-source-8) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -412,8 +412,7 @@ Half a cup of boiled mature soybeans (86 g) provides about 41 mg of choline and 
 <FoodKeyNutritionalHighlights>
 
 - **Genistein** and related soy isoflavones are studied for neuroinflammatory and metabolic pathways [1].
-- High **plant-protein** density with favourable digestibility for a legume; pair with grains for methionine balance [2].
-- Provides **choline**, tryptophan, tyrosine, and B vitamins relevant to neurotransmitter synthesis.
+- **Protein and fibre in one portion.** Half a cup of boiled mature soybeans provides about 16 g of protein and 5 g of fibre. Soy protein contributes lysine, which complements cereals across the diet [[8]](#food-source-8).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -425,7 +424,7 @@ Mature soybeans provide a relatively complete plant protein (higher in lysine th
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 86 g half-cup is derived from the 172 g cup for boiled mature soybeans without salt. Use the boiled panel for this portion [[8]](#food-source-8).
+- **Portions & frequency.** In the 86 g cooked portion, about 4.4 mg of iron represents 28–40% of EFSA adult population reference intakes before differences in absorption. Try adding tomatoes or peppers to the meal because their vitamin C helps the body absorb iron from plant foods [[8]](#food-source-8) [[9]](#food-source-9).
 
 </NutritionalGuidanceAndSafety>
 
@@ -479,31 +478,14 @@ The default serving-form panel uses [USDA FDC 174271](https://fdc.nal.usda.gov/f
 
 </details>
 
+**Comparing soybean preparations.** The 86 g cooked portion uses the boiled whole-soybean panel, whereas the ranked source uses raw mature beans. The spermidine observations apply to the individual food forms measured, and studies of isolated genistein do not establish a biological effect from the cooked portion [[3]](#food-source-3) [[5]](#food-source-5) [[7]](#food-source-7) [[8]](#food-source-8).
+
 </FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  patternContributions={[
-  {
-    "pattern": "protein-diversity",
-    "explanation": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."
-  },
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."
-  },
-  {
-    "pattern": "one-carbon-and-phospholipid-support",
-    "explanation": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."
-  }
-]}
->
-
-**Cooked and raw soybean evidence.** The 86 g cooked example uses the boiled whole-soybean panel, whereas the ranked source and the underlying nutrient observations use raw mature soybeans [[7]](#food-source-7) [[8]](#food-source-8). Choline can supply material for [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). Folate participates in [one-carbon transfer](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation). The cooked amounts come from the cooked panel.
-
-**Isoflavones and polyamines.** Isolated genistein studies do not establish an effect of an ordinary serving of cooked soybeans [[5]](#food-source-5). The spermidine composition work concerns the food forms measured, so it does not supply an amount for this serving [[3]](#food-source-3).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "protein-diversity", "explanation": "Cooked mature soybeans add lysine-rich legume protein alongside grain proteins."}, {"pattern": "plant-diversity", "explanation": "Cooked whole soybeans add legume fibre alongside cereal and vegetable fibres."}, {"pattern": "one-carbon-and-phospholipid-support", "explanation": "A half cup of boiled mature soybeans provides choline and folate alongside other one-carbon nutrients from vegetables, eggs and legumes."}, {"pattern": "polyphenol-rich-foods", "explanation": "Whole soybeans provide isoflavones, a family of polyphenols distinct from the anthocyanins in berries and the phenolic acids in coffee and grains."}]}
+></BiologicalContributions>
 
 ## References
 
@@ -540,3 +522,7 @@ The default serving-form panel uses [USDA FDC 174271](https://fdc.nal.usda.gov/f
 <span id="food-source-8" />
 
 [8] USDA Agricultural Research Service (2018). [Soybeans, mature cooked, boiled, without salt](/docs/papers/BRAIN-Diet-References#usda_sr_food_174271). Household row 94059 lists a 172 g cup; the 86 g example is half that weight. Nutrient values are from boiled beans.
+
+<span id="food-source-9" />
+
+[9] Hallberg et al. (1989). [Iron absorption in man: ascorbic acid and dose-dependent inhibition by phytate](/docs/papers/BRAIN-Diet-References#hallberg_iron_1989). Human meal evidence on phytate and ascorbic acid.

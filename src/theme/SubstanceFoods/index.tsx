@@ -121,10 +121,22 @@ export default function SubstanceFoods({ tag, directOnly = false, emptyRelatedEx
 
   if (substance.identity_type === 'defined-substrate-class') {
     const sources = uniqueFoods.flatMap(food => resolveAggregateFoodSources(food.frontMatter, substance, food.permalink));
+    const materialSpecificFoods = uniqueFoods.flatMap(doc => {
+      if (doc.frontMatter.retired_identity || sources.some(source => source.food_page === doc.permalink)) return [];
+      const edges = canonicalFoodRelationships(doc.frontMatter).filter(edge =>
+        edge.substance_id === substance.id && edge.evidence_status === 'supported' &&
+        ['contains', 'direct-food-occurrence'].includes(edge.relationship) &&
+        edge.requires_supplementary_key && edge.evidence_material && edge.source_url);
+      return edges.length ? [{doc, edge: edges[0], edges}] : [];
+    });
     return <div className="bok-tag-list">{['plant','animal'].map(group => {
       const rows = sources.filter(s=>s.food_group===group).sort((a,b)=>b.aggregate_composition.eaa_g-a.aggregate_composition.eaa_g).slice(0,10);
       return <details key={group}><summary>{group==='plant'?'Plant-based':'Animal-based'} — {rows.length} composition-derived sources</summary>{rows.length?<AggregateSourceTable sources={rows}/>:<p>No complete, same-record constituent profile is available. Missing measurements do not mean nutrient absence.</p>}</details>;
-    })}</div>;
+    })}
+    {materialSpecificFoods.length > 0 && <details>
+      <summary>Other preparation-specific sources</summary>
+      {materialSpecificFoods.map(relationship => <DocItemImage key={relationship.doc.permalink} relationship={relationship} />)}
+    </details>}</div>;
   }
   const substanceFoods: FoodRelationship[] = []
   for (const food of uniqueFoods) {

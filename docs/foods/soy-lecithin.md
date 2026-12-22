@@ -111,25 +111,21 @@ Soy lecithin is a mixture of lipids separated during soybean oil processing. It 
 
 <NutritionTable details={frontMatter} />
 
+**Choline and lipid form.** The USDA soybean lecithin oil entry and EFSA profiles describe different source materials. The reported USDA choline value is a different measurement from the mass of phosphatidylcholine. Choline can be used to make acetylcholine and membrane phospholipids, but the cited reviews do not establish greater DHA delivery to the brain after eating soy lecithin [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Composition and biological role.** The soybean lecithin oil entry and EFSA’s phospholipid profiles describe different source materials. The USDA choline value should not be read as a phosphatidylcholine measurement [[3]](#food-source-3) [[4]](#food-source-4).
-
-Choline supplies a building block for [acetylcholine](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). Membrane phospholipids are relevant to [synaptic structure](/docs/biological-targets/brs1/fm5/brs1-fm5-pm12-synaptic-structural-plasticity), and some choline can be converted to betaine for [one-carbon metabolism](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation). The reviews discuss these systems [[1]](#food-source-1) [[2]](#food-source-2). They do not establish greater DHA delivery to the brain from eating this lecithin.
-
-</BiologicalContributions>
+<BiologicalContributions patternContributions={[{"pattern": "one-carbon-and-phospholipid-support", "explanation": "Soy lecithin contributes phospholipids such as phosphatidylcholine. Its lipid-bound choline complements the folate supplied by greens or pulses, with amounts depending on the lecithin product."}]} foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews choline and neurodevelopmental research. Derbyshire & Maes 2023. [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023)
+[1] Derbyshire & Maes (2023). [The Role of Choline in Neurodevelopmental Disorders—A Narrative Review Focusing on ASC, ADHD and Dyslexia](/docs/papers/BRAIN-Diet-References#derbyshire_role_2023). Reviews choline and neurodevelopmental research.
 
 <span id="food-source-2" />
 
-[2] Reviews the cholinergic system. Halder & Lal 2021. [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021)
+[2] Halder & Lal (2021). [Cholinergic System and Its Therapeutic Importance in Inflammation and Autoimmunity](/docs/papers/BRAIN-Diet-References#halder_cholinergic_2021). Reviews the cholinergic system.
 
 <span id="food-source-3" />
 

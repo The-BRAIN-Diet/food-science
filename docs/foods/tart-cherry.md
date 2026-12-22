@@ -137,7 +137,7 @@ import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, Nutrit
 
 <FoodOverview hasScience deemphasizeTitleQualifier>
 
-Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries. Their red colour comes from anthocyanin pigments, part of the range of polyphenols they contain. Sour cherry juice and concentrates have attracted scientific interest for their potential effects on sleep, inflammation and exercise recovery, although findings vary according to the preparation, dose and population studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4).
+Sour cherries contain **anthocyanins**, pigments that also occur in other red and purple fruits. Whole cherries supply fibre, whereas juice and concentrate change the exposure to fibre, sugars and polyphenols. Sleep studies examined specific sour cherry drinks or blends, so the results apply to the preparations and amounts studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -147,13 +147,12 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 - **Polyphenol diversity.** Anthocyanins give sour cherries their red colour. The fruit also contains other polyphenols, including flavonols, and the mix varies with the variety and product [[5]](#food-source-5).
 - **Naturally occurring melatonin.** Melatonin helps signal biological night in humans and has been measured in Montmorency and Balaton cherries. Its presence in the fruit leaves open whether eating whole cherries affects sleep [[6]](#food-source-6).
-- **Fibre and vitamin C.** Whole sour cherries provide both, whilst juice and concentrate can have different nutritional profiles.
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small handful of pitted sour cherries is a practical portion. The whole fruit provides fibre.
+- **Portions & frequency.** An illustrative 80 g portion of pitted raw sour cherries supplies about 8 mg of vitamin C (7–8% of the EFSA adult population reference intakes). Choose whole fruit for its fibre and include a higher-vitamin-C fruit elsewhere if that is a priority [[7]](#food-source-7).
 - **Juice and concentrate.** Check the label for added sugar and follow the dilution instructions for concentrates. The sleep studies tested specific drinks and amounts, so they cannot tell us whether a serving of whole cherries has the same effects [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
@@ -178,11 +177,11 @@ Sour cherries (*Prunus cerasus*) have a more acidic flavour than sweet cherries.
 
 </section>
 
-<FoodBenefitSummarySlot />
-
 ## Recipes
 
 <FoodRecipes tag="Tart Cherry" />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
@@ -196,7 +195,7 @@ The composition table describes raw sour cherries.
 
 </FoodNutrition>
 
-<BiologicalContributions
+<BiologicalContributions patternContributions={[{"pattern": "plant-diversity", "explanation": "Whole sour cherries bring a fruit matrix with fibre alongside oats or nuts. Juices and concentrates deliver a different mix of compounds."}, {"pattern": "polyphenol-rich-foods", "explanation": "Sour cherries provide anthocyanins including cyanidin derivatives, adding a different profile alongside other berries and fruits."}]}
   foodId={frontMatter.id}
   studyTopics={{
     'tart-cherry-circadian-pm3': 'Melatonin and the body clock',
@@ -278,3 +277,7 @@ The composition table describes raw sour cherries.
 <span id="food-source-6" />
 
 [6] Burkhardt et al. (2001). [Melatonin measured in Montmorency and Balaton sour cherries](/docs/papers/BRAIN-Diet-References#burkhardt_tart_cherry_melatonin_2001). Measured melatonin in the two named sour cherry cultivars.
+
+<span id="food-source-7" />
+
+[7] USDA FoodData Central (2019). [Cherries, sour, red, raw, FDC 173954](/docs/papers/BRAIN-Diet-References#usda_sour_cherries_173954). Composition for the edible raw fruit.

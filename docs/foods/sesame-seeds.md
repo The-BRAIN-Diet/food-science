@@ -327,7 +327,7 @@ The seed protein supplies indispensable amino acids, with relatively little lysi
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try about 15 g of whole dried sesame scattered over a meal. This provides about 53 mg magnesium and 2.2 mg iron. These figures describe the nutrients present in the seeds [[12]](#food-source-12).
+- **Portions & frequency.** Try about 15 g of whole dried sesame scattered over a meal. This provides about 53 mg magnesium (15–18% of the EFSA adult adequate intakes) and 0.61 mg copper (38–47%). The hull of whole sesame also contributes calcium. Use the appropriate values when choosing hulled seeds or tahini [[12]](#food-source-12).
 - **Sesame allergy.** If you have a sesame allergy, check labels and ask about sesame in foods such as bread, dressings and hummus. Tahini is sesame paste, and sesame oil is also a sesame product [[5]](#food-source-5) [[14]](#food-source-14).
 
 </NutritionalGuidanceAndSafety>
@@ -359,6 +359,10 @@ The seed protein supplies indispensable amino acids, with relatively little lysi
 
 <NutritionTable details={frontMatter} />
 
+**Sesame lignan intervention.** In the crossover trial, 25 g/day of the tested sesame for five weeks increased urinary enterolignans. The trial reported no changes in the measured blood lipids, blood pressure, inflammatory markers or F2-isoprostanes [[3]](#food-source-3). Its dose is distinct from the 15 g composition example.
+
+**Measurements and food form.** The dried-seed panel does not quantify the separate lignans or spermidine in a matched serving [[2]](#food-source-2) [[9]](#food-source-9) [[10]](#food-source-10) [[11]](#food-source-11). The compiled CoQ10 value is for an ounce of roasted sesame and should be read separately [[13]](#food-source-13). The carotenoid absorption study tested dressings on salad, and the plant-diversity microbiome study was observational [[7]](#food-source-7) [[8]](#food-source-8).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -372,13 +376,7 @@ The seed protein supplies indispensable amino acids, with relatively little lysi
   "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work."
 }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Sesame adds a seed food alongside pulses, vegetables and whole grains. Whole seeds and tahini are forms of the same plant."}, {"pattern": "polyphenol-rich-foods", "explanation": "Sesame adds lignans such as sesamin and sesamolin alongside the different polyphenols in fruit and vegetables. Lignan content varies with the seed and preparation."}]}
->
-
-**Sesame lignan intervention.** In the crossover trial, 25 g/day of the tested sesame for five weeks increased urinary enterolignans. The trial reported no changes in the measured blood lipids, blood pressure, inflammatory markers or F2-isoprostanes [[3]](#food-source-3). Its dose is distinct from the 15 g composition example.
-
-**Measurements and food form.** The dried-seed panel does not quantify the separate lignans or spermidine in a matched serving [[2]](#food-source-2) [[9]](#food-source-9) [[10]](#food-source-10) [[11]](#food-source-11). The compiled CoQ10 value is for an ounce of roasted sesame and should be read separately [[13]](#food-source-13). The carotenoid absorption study tested dressings on salad, and the plant-diversity microbiome study was observational [[7]](#food-source-7) [[8]](#food-source-8).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

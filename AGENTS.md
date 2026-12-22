@@ -8,6 +8,12 @@ Read the root [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md) at the beginning of every
 
 Persist new owner instructions in the Master Task Register before implementation. Update task status during implementation and at handover, with the current revision, evidence and remaining work. Preserve outstanding instructions until explicitly completed or withdrawn. Read [CURRENT-HANDOFF.md](CURRENT-HANDOFF.md) and verify the Git worktree and sources before resuming. Keep approved decisions, proposals and incomplete work distinct.
 
+## Food evidence and editorial selection
+
+- Preserve the complete verified food–PM inventory and provide shared food-specific Biology Explorer access whenever that inventory exists.
+- Apply the existing food-page editorial gate, including the unrounded 10% adult EFSA threshold and the separate evidence route for inputs without a reference value. Show at most six principal rows, then qualifying spillover in Advanced. Group supporting PMs by substance.
+- Link to the same counted Advanced matrix from Health Benefits and Explore the Evidence when overflow qualifies. Verify exact evidence destinations in both directions. Keep mechanism-only content out of Nutritional Composition and verify canonical Substance links and imagery.
+
 ## External email on the owner's behalf
 
 - Show the owner the full draft before sending any external email on their behalf. Include the recipients, subject, complete message and any attachments. Wait for explicit approval of that draft before sending, even if the owner initially asked you to send the email. If the draft changes after approval, show the revised draft and obtain approval again.

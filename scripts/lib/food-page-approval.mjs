@@ -38,6 +38,12 @@ export function validContract(contract) {
     Array.isArray(contract.heroLinks) && new Set(contract.heroLinks).size === contract.heroLinks.length &&
     contract.heroLinks.every(link => link.startsWith('#') && contract.sections.includes(link.slice(1))) &&
     Array.isArray(contract.evidenceLinks) &&
+    (contract.evidenceCounterparts === undefined || Array.isArray(contract.evidenceCounterparts) &&
+      new Set(contract.evidenceCounterparts).size === contract.evidenceCounterparts.length &&
+      contract.evidenceCounterparts.every(id => typeof id === 'string' && /^[a-z0-9-]+$/.test(id))) &&
+    (contract.substanceLinks === undefined || Array.isArray(contract.substanceLinks) &&
+      new Set(contract.substanceLinks).size === contract.substanceLinks.length &&
+      contract.substanceLinks.every(href => typeof href === 'string' && /^\/docs\/substances\/[a-z0-9/-]+$/.test(href))) &&
     contract.sections.includes('biological-exploration') === contract.heroLinks.includes('#biological-exploration') &&
     (!contract.evidenceLinks.length || contract.sections.includes('biological-exploration')) &&
     (contract.visibleText ?? []).every(check => contract.sections.includes(check.section) &&
@@ -59,6 +65,8 @@ export function assertRendered(slug, contract, rendered, readArtifact) {
         !isDeepStrictEqual(row.evidenceLinks, [...new Set(contract.evidenceLinks)].sort()) ||
         !isDeepStrictEqual(row.visibleText, contract.visibleText ?? []) ||
         !isDeepStrictEqual(row.citations ?? [], contract.citations ?? []) ||
+        !isDeepStrictEqual(row.evidenceCounterparts, contract.evidenceCounterparts) ||
+        !isDeepStrictEqual(row.substanceLinks, contract.substanceLinks && [...contract.substanceLinks].sort()) ||
         !isDeepStrictEqual(row.populatedSections ?? [], contract.populatedSections ?? [])) {
       throw Error('FP-12: missing or failed functional acceptance: ' + slug + ' ' + view);
     }

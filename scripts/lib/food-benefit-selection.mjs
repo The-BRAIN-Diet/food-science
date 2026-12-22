@@ -7,6 +7,7 @@ import {unified} from 'unified';
 import remarkParse from 'remark-parse';
 import remarkMdx from 'remark-mdx';
 import {foodDietaryRelationships} from '../../src/lib/foodDietaryProjection.mjs';
+import {uniqueFoodSummaryInputs} from '../../src/utils/dietaryPatternNavigation.mjs';
 import {efsaAdultReference} from '../../src/utils/nutrientReference.mjs';
 import {benefitReferenceKeys, foodServingAssessment, foodServingReferenceKey} from '../../src/utils/foodServingProjection.mjs';
 
@@ -273,6 +274,7 @@ const reviewedInlineServing = {
 // This list records food-specific source decisions. It does not authorise other forms.
 const saltedIkuraMaterial = 'Chum salmon (Oncorhynchus keta), salted roe (ikura)';
 const reviewedPanelPairs = {
+  'whey-protein': ['of the USDA reference whey-based powder', 'Beverages, Protein powder whey based', 173180],
   tempeh: ["Tempeh (USDA 174272)", "Tempeh", 174272],
   walnuts: ["English walnut kernels (USDA 170187)", "Nuts, walnuts, english", 170187],
   parsley: ["fresh parsley, raw", "Parsley, fresh", 170416],
@@ -527,7 +529,9 @@ export function selectionInventory(root, foodsDir, slugs) {
       (assessment ? assessment.eligibility !== 'threshold-review'
         : !['threshold-review', 'amino-acid-provision-review'].includes(candidateReason(r, page, slug, ranked, new Set()))))
       .map(([r]) => r);
-    return [slug, {page, contributions, belowPrincipalThreshold, invalidAdditional, unverifiedProvision, principalServingGaps}];
+    const principalCount = uniqueFoodSummaryInputs(relationships.filter(row => page.principals.includes(row.id) &&
+      page.benefitIds.includes(row.id))).length + new Set(page.summaryIds).size;
+    return [slug, {page, contributions, belowPrincipalThreshold, invalidAdditional, unverifiedProvision, principalServingGaps, principalCount}];
   }));
 }
 
@@ -550,10 +554,11 @@ export function runHealthBenefitSelectionValidation(foodsDir = 'docs/foods', slu
   });
   const scope = slug ? [slug] : [...new Set([...completed, ...Object.keys(ledger.foods), ...Object.keys(accepted.foods)])];
   const inventory = selectionInventory(root, foodsDir, scope);
-  return Object.entries(inventory).flatMap(([name, {page, contributions, belowPrincipalThreshold, invalidAdditional, unverifiedProvision, principalServingGaps}]) => {
+  return Object.entries(inventory).flatMap(([name, {page, contributions, belowPrincipalThreshold, invalidAdditional, unverifiedProvision, principalServingGaps, principalCount}]) => {
     if (page.data.food_page_layout !== 'integrated' && !ledger.foods[name]) return [];
     const issues = unverifiedProvision.map(id => `Qualitative provision row lacks its supporting source relationship or composition record: ${id}.`);
     if (!ledger.foods[name]) issues.push('Health Benefits dispositions are missing.');
+    if (principalCount > 6) issues.push('Health Benefits allows at most six distinct principal nutrient and study rows. Keep further studies in Explore the Evidence.');
     const currentPrincipals = contributions.filter(([, reason]) =>
       reason === 'selected-nutrient' || reason === 'selected-additional' || reason === 'selected-study').map(([id]) => id);
     issues.push(...acceptedPrincipalIssues(name, currentPrincipals, accepted));
