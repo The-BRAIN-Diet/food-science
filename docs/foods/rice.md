@@ -59,6 +59,7 @@ complementary_pairings: >-
 nutrition_supplementary_sources:
   - key: manganese_cofid_11_867
     label: Manganese (cooked brown basmati)
+    source_note: CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.
     substance_id: manganese
     value: 0.57
     unit: mg
@@ -75,6 +76,7 @@ nutrition_supplementary_sources:
     exclude_from_recipe_sum: true
   - key: magnesium_cofid_11_867
     label: Magnesium (cooked brown basmati)
+    source_note: CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.
     substance_id: magnesium
     value: 44
     unit: mg
@@ -315,8 +317,8 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. It provides fibre and magnesium [[4]](#food-source-4).
-- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion above. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
+- **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. That portion of brown basmati provides about 66 mg of magnesium, around 19–22% of the EFSA adult adequate intakes, compared with about 9 mg in the same weight of white basmati [[4]](#food-source-4).
+- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion. Pair either with pulses and vegetables for additional fibre [[4]](#food-source-4).
 - **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
 - **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
 
@@ -407,6 +409,9 @@ These entries report total dietary fibre. In a separate study, chilled and rehea
     "BRS6-FM1-PM3::PM3-DIT-RECOVERY-RESISTANT-STARCH": {"robertson_resistant_starch_clamp_2005":[{"findingId":"PM3-F5","label":"Robertson et al. (2005)"}],"bodinham_resistant_starch_diabetes_2014":[{"findingId":"PM3-F5","label":"Bodinham et al. (2014)"}]},
   }}
   serving={benefitServing}
+  patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Brown basmati adds a whole grain whose bran provides fibre alongside the different plant tissues in beans and leafy vegetables.", "complementaryWhenCovered": true}
+  ]}
   foodId={frontMatter.id}
   summaryBenefits={{
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and noradrenaline.',

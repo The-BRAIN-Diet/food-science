@@ -225,7 +225,7 @@ export const benefitServing = {grams: 60, preparation: 'raw romaine lettuce', po
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 60 g salad portion provides about 82 µg folate and 62 µg vitamin K [[4]](#food-source-4).
+- **Portions & frequency.** A 60 g salad portion provides about 82 µg of folate, around a quarter of the EFSA adult population reference intake, and 62 µg of vitamin K. Use it as the leafy part of a meal with beans, eggs or fish [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

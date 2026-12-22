@@ -262,7 +262,7 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 100 g portion of raw arils provides about 4 g fibre and 10 mg vitamin C [[4]](#food-source-4). The nutrient figures describe the raw fruit rather than juice.
+- **Portions & frequency.** A 100 g portion of raw arils provides about 4 g of fibre (16% of the EFSA adult adequate intake) and 10 mg of vitamin C (about 9–11% of the adult population reference intakes) [[4]](#food-source-4). Choose the arils when you want the fibre of the whole edible fruit.
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

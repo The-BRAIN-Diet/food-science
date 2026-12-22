@@ -140,7 +140,7 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 5 g of fresh parsley provides about 82 µg vitamin K and 7 mg vitamin C [[3]](#food-source-3).
+- **Portions & frequency.** A small 5 g garnish of fresh parsley provides about 82 µg of vitamin K. Sprinkling it over beans or vegetables adds this nutrient in an ordinary culinary amount [[3]](#food-source-3). The same garnish provides about 7 mg of vitamin C, roughly 6–7% of the EFSA adult population reference intakes [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

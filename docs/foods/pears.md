@@ -167,7 +167,7 @@ Pears provide fibre, including pectin, a soluble fibre. In Bartlett pears, resea
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 150 g edible portion of raw pear provides about 4.7 g fibre [[1]](#food-source-1).
+- **Portions & frequency.** A 150 g edible portion of raw pear provides about 4.7 g of fibre, close to a fifth of the EFSA adult adequate intake. Serve it whole or sliced to keep the fibrous flesh in the portion [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

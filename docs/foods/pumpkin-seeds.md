@@ -300,7 +300,7 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a small handful (about 30 g) of dried, unsalted kernels as a snack or spread it over a salad or bowl [[2]](#food-source-2).
+- **Portions & frequency.** A small handful of dried kernels (30 g) provides about 178 mg of magnesium, around 51–59% of the EFSA adult adequate intakes. Choose unsalted kernels if you want to add them to a meal without adding more salt [[2]](#food-source-2).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

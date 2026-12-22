@@ -186,7 +186,7 @@ export const benefitServing = {grams: 80, preparation: 'raw raspberries', portio
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 80 g portion of raw raspberries provides about 5.2 g fibre and 21 mg vitamin C [[4]](#food-source-4).
+- **Portions & frequency.** An 80 g portion of raw raspberries provides about 5.2 g of fibre, around a fifth of the EFSA adult adequate intake, and 21 mg of vitamin C, around 19–22% of the adult population reference intakes. Add them to porridge or plain yoghurt to increase the fibre in the meal [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
