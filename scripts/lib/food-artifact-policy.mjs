@@ -7,7 +7,7 @@ import {inspectBuild,inspectHistoricalBuild,assertBuiltRoster} from './food-rele
 import {historicalRevision} from './food-prior-production-provenance.mjs';
 
 export const patternIdsProtected = [
-  'antioxidant-network-support','fermented-foods--provisional','marine-foods',
+  'antioxidant-network-support','fermented-foods','marine-foods',
   'mitochondrial-nutrient-complementarity','one-carbon-and-phospholipid-support',
   'plant-diversity','polyphenol-rich-foods','protein-diversity',
 ];

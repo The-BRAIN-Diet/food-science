@@ -1,0 +1,200 @@
+// Independent educational synthesis. Food and BRS records remain authoritative for their respective claims.
+export const patternKnowledge = {
+  'mitochondrial-nutrient-complementarity': {
+    summary: "Energy metabolism needs a steady supply of several resources, each with a different job.",
+    rationale: [
+      "How do cells keep supplying energy as demand changes? The BRS4 electron-transport record describes how riboflavin-derived cofactors and iron-containing proteins contribute to the transfer of electrons that drives ATP synthesis. ATP supplies energy for work such as maintaining the ion gradients that nerve cells use to signal. [1]",
+      "Making ATP continuously and buffering demand briefly are different tasks. A diet can supply different resources for these tasks, while tissues also make and regulate some of their own compounds. This pattern examines coverage of those complementary roles and leaves effects on physiological reserve to be tested. [1] [2]",
+    ],
+    complementarity: "Riboflavin supplies cofactors and iron is used in proteins that move electrons. Coenzyme Q10 also participates in electron transport. Carnitine helps transport long-chain fatty acids into mitochondria [3]. Creatine buffers short-term ATP demand [2]. A varied diet can provide several of these resources, while tissue uptake and endogenous synthesis influence what is available to cells. [1] [2]",
+    evidence: [
+      "Creatine illustrates the gap between what a person eats and what can be measured in a tissue. Solis and colleagues found similar creatine concentrations in one brain region in healthy vegetarians and omnivores. In a separate supplementation study, changes in muscle phosphocreatine exceeded those in brain phosphocreatine. A high-dose trial during acute sleep deprivation reported improvements in selected metabolic and cognitive measures. [4] [5] [6]",
+    ],
+    distinction: "Antioxidant Network Support considers how cells limit oxidative damage to the machinery that produces energy [7]. This pattern focuses on producing and buffering ATP. Protein Diversity intersects through amino-acid precursors used to make creatine, while One-Carbon and Phospholipid Support intersects through the methyl group used in that synthesis. [2]",
+    limits: "A short-term intervention under sleep deprivation leaves habitual needs and the effects of individual food choices open. How much tissue reserves buffer changes in intake depends on the nutrient, tissue and physiological demand. [4] [5] [6]",
+    references: [
+      ["BRS4–FM1–PM1: electron transport chain function", "/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function"],
+      ['BRS4–FM1–PM3 · Creatine and phosphocreatine buffering', '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer'],
+      ["BRS4–FM3–PM6 · Carnitine-mediated long-chain fatty acid transport", "/docs/biological-targets/brs4/fm3/brs4-fm3-pm6-carnitine-mediated-fat-transport"],
+      ['Solis et al. (2014) · Brain creatine in vegetarians and omnivores', 'https://doi.org/10.1017/S0007114513003802'],
+      ['Solis et al. (2017) · Muscle and brain phosphocreatine responses', 'https://doi.org/10.1152/japplphysiol.00248.2017'],
+      ['Gordji-Nejad et al. (2024) · Creatine during sleep deprivation', '/docs/papers/BRAIN-Diet-References#gordji-nejad_creatine_sleep_2024'],
+      ["BRS4–FM2–PM5 · Mitochondrial redox integrity", "/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity"],
+    ],
+  },
+  'protein-diversity': {
+    summary: "Protein sources differ in amino acid provision, accompanying nutrients and how they are produced.",
+    rationale: [
+      "How can protein choices together supply the indispensable amino acids needed for normal regulation? Protein foods differ in the proportions of amino acids they provide. Lysine is relatively limited in many grains and more abundant in many pulses, so the two can complement each other across the diet. [1]",
+      "The BRS1 amino-acid availability record distinguishes providing indispensable amino acids from changing neurotransmitter output. Some amino acids also serve as neurotransmitter precursors. Their access to the brain depends partly on competition with other amino acids for transport, so a food’s protein content alone cannot predict a signalling effect. [2] [3]",
+    ],
+    complementarity: "Beans, grains, nuts and seeds broaden the plant protein portfolio and bring different fibre and mineral profiles. Fish can add long-chain omega-3s alongside protein. Edible organs can contribute concentrated micronutrients, with nutritional trade-offs specific to each organ and portion. [4]",
+    evidence: [
+      "Vogliano and colleagues profiled 443 foods and matched environmental data for 388. The analysis found variation within food groups as well as across them. Legumes, whole grains, nuts, seeds and mushrooms compared favourably on some measures, while animal-derived foods varied substantially. [5]",
+      "Studies of edible co-products identify uses for nutrient-dense parts of animals already raised for food. Environmental comparisons depend on the production system, how impacts are allocated to each product and what the co-product displaces. [6] [4]",
+    ],
+    distinction: "Plant Diversity values the fibres and plant tissues in grains and pulses, while Protein Diversity asks what their amino-acid profiles contribute together. Marine Foods values EPA and DHA alongside the protein in fish and bivalves. Methionine supplies a precursor for S-adenosylmethionine in One-Carbon and Phospholipid Support [7]. Glycine, glutamate and cysteine are substrates for glutathione synthesis in Antioxidant Network Support [8].",
+    limits: "The profiling study compares foods rather than testing a diet in people. Clinical effects of greater protein-source diversity remain open. [5]",
+    references: [
+      ['FAO (2013) · Dietary protein quality evaluation in human nutrition', 'https://www.fao.org/4/i3124e/i3124e.pdf'],
+      ["BRS1–FM1–PM1: amino acid availability and prioritisation", "/docs/biological-targets/brs1/fm1/brs1-fm1-pm1-amino-acid-availability-and-prioritisation"],
+      ['BRS1–FM1–PM2 · Competition for amino-acid transport', '/docs/biological-targets/brs1/fm1/brs1-fm1-pm2-lat1-competitive-transport-modulation'],
+      ['Latoch et al. (2024) · Edible offal', '/docs/papers/BRAIN-Diet-References#latoch_edible_2024'],
+      ['Vogliano et al. (2026) · Protein quality and environmental sustainability across foods', 'https://doi.org/10.1038/s41538-026-01161-3'],
+      ['Al-Zohairi et al. (2023) · Utilisation of edible co-products', 'https://doi.org/10.1016/j.spc.2023.03.005'],
+      ["BRS2–FM1–PM3 · S-adenosylmethionine synthesis", "/docs/biological-targets/brs2/fm1/brs2-fm1-pm3-same-synthesis"],
+      ["BRS2–FM2–PM6: glutathione synthesis", "/docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis"],
+    ],
+  },
+  'plant-diversity': {
+    summary: "Plant foods bring different fibres, micronutrients and bioactive compounds into the same diet.",
+    rationale: [
+      "Which plant food structures and fibres give gut microbes different resources? BRS5 follows fibre availability and the production of short-chain fatty acids. Butyrate can fuel cells lining the colon, which helps explain why the fate of a fermentable fibre matters beyond its contribution to total fibre intake. [1] [2]",
+      "Different plant tissues bring different substrates, minerals and bioactive compounds into the diet. A range of plant foods can broaden what is available to the gut and the rest of the body. Responses to individual substrates vary, and a count of plant foods cannot predict which microbial products will form. [3]",
+    ],
+    complementarity: "Pulses and grains can supply substrates that differ from those in fruit, vegetables and nuts. Some survive digestion and become available to microbes in the large intestine. Which products form depends on the substrate and the microbiota already present. [1] [3]",
+    evidence: [
+      "Baxter and colleagues compared three fermentable fibres in humans and observed differences in short-chain fatty acid responses by substrate and individual. That result supports a focus on which fibres are present as well as how much is consumed. [3]",
+      "USDA FoodData Central provides standard composition information. Specialist resources such as Phenol-Explorer and work to expand the Australian food composition database help characterise plant compounds missing from conventional tables. [4] [5]",
+    ],
+    distinction: "Polyphenol-Rich Foods tracks specific compounds and their metabolites within the broader variety of plant tissues and nutrients [4]. Fermented Foods tracks changes before eating, while Plant Diversity includes substrates available for fermentation in the gut [1] [6]. Grains and legumes can also complement each other as protein sources under Protein Diversity [7].",
+    limits: "Human fibre studies test particular substrates. The effect of simply increasing the number of plant foods remains uncertain. Incomplete composition measurements also limit comparisons across varieties and preparations. [3]",
+    references: [
+      ["BRS5–KC1 · Fermentable fibre availability", "/docs/biological-targets/brs5/kc/brs5-kc1-fermentable-fibre-availability"],
+      ["BRS5–FM2–PM5 · SCFA production and signalling", "/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling"],
+      ['Baxter et al. (2019) · Human responses to three fermentable fibres', '/docs/papers/BRAIN-Diet-References#baxter_fermentable_fibers_2019'],
+      ['Neveu et al. (2010) · Phenol-Explorer', '/docs/papers/BRAIN-Diet-References#neveu_phenol-explorer_2010'],
+      ['Gamage et al. (2026) · Expanding an Australian food composition database for polyphenols', 'https://research.bond.edu.au/en/publications/expansion-of-an-australian-food-composition-database-to-estimate-/'],
+      ["Wastyk et al. (2021) · Fermented-food and high-fibre dietary interventions", "/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021"],
+      ["FAO (2013) · Dietary protein quality evaluation", "https://www.fao.org/4/i3124e/i3124e.pdf"],
+    ],
+  },
+  'marine-foods': {
+    summary: "Marine foods vary in their long-chain omega-3s, the forms that carry those fats and the other nutrients they supply.",
+    rationale: [
+      "How can marine sources contribute to neuronal membrane maintenance and the regulation of inflammatory signals? BRS1 tracks incorporation of DHA into neuronal membrane lipids. BRS3 tracks pathways that use fatty acids, including EPA and DHA, to make signalling molecules involved in inflammatory responses and their resolution. [1] [2]",
+      "Finfish, roe, bivalves and algal products supply different amounts and forms of these fatty acids and differ in companion nutrients. Considering those differences helps identify where one source can complement another. Blood DHA measurements and evidence on molecular transport answer different questions from whether one food delivers more DHA to the brain. [3] [4] [5]",
+    ],
+    complementarity: "Salmon roe can supply phosphatidylcholine alongside long-chain omega-3 fats [6]. Bivalves, including mussels, oysters and clams, contribute protein and nutrients such as vitamin B12, zinc and iron [7] [8]. Algal oil can provide preformed DHA, and EPA depends on formulation [9]. Edible seaweeds can contribute fibres and minerals, with composition varying by species and preparation [10].",
+    evidence: [
+      "Arterburn and colleagues found comparable delivery of DHA to plasma and red blood cells from the tested algal-oil capsules and cooked salmon over two weeks. [5] DHA can be carried in triglycerides or phospholipids in food. Digestion and metabolism release and repackage fatty acids before they circulate. Nguyen and colleagues identified MFSD2A at the blood–brain barrier and showed in cell experiments that it transports DHA carried by lysophosphatidylcholine. [3] Umhau and colleagues used an intravenous tracer to estimate incorporation of circulating unesterified DHA in the human brain. [4] The capsule–salmon study measured DHA in blood. Which food form delivers more DHA to the brain remains unestablished.",
+      "Malcorps and colleagues measured edible yield and fatty acid profiles across different processing co-products. [11] Higgins and colleagues measured nitrogen and phosphorus in oysters at two Chesapeake Bay farms and used those measurements to estimate removal through harvest. [12] Gephart and colleagues documented gaps in the representation of aquatic foods in environmental assessments. Their comparison reflects the production groups and environmental pressures they could quantify. [13]",
+      "Hulatt and colleagues measured EPA and protein in dried biomass from a specific Nannochloropsis strain grown in photobioreactors. [14] Khemiri and colleagues tested biomass from two microalgae, including Chlamydomonas, in gluten-free bread and assessed the resulting composition and texture. [15] One study characterised a cultured ingredient and the other tested a specific use in food.",
+    ],
+    distinction: "Roe links Marine Foods to One-Carbon and Phospholipid Support through membrane lipids. Marine Foods follows the fatty acids and forms in which foods supply them, while One-Carbon and Phospholipid Support follows the donors and cofactors used in endogenous phosphatidylcholine synthesis [16]. Fish and bivalves also supply amino acids for Protein Diversity, and bivalve iron can contribute to the electron-transfer machinery considered in Mitochondrial Nutrient Complementarity [7] [8] [17].",
+    limits: "Results from one algal product or a dried biomass sample cannot be generalised across species or commercial oils. Food use depends on species-specific safety, regulatory authorisation and availability. Whether a formulation that includes bivalves or algal products can meet particular nutritional goals depends on what the rest of the diet supplies. [10] [9]",
+    references: [
+      ["BRS1–FM3–PM7 · Neuronal membrane DHA incorporation", "/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation"],
+      ["BRS3–FM3–PM8 · Eicosanoid and SPM balance", "/docs/biological-targets/brs3/fm3/brs3-fm3-pm8-eicosanoid-spm-balance"],
+      ['Nguyen et al. (2014) · Transport of DHA in a specific molecular form', '/docs/papers/BRAIN-Diet-References#nguyen_mfsd2a_transporter_dha_2014'],
+      ['Umhau et al. (2009) · Human brain DHA incorporation', '/docs/papers/BRAIN-Diet-References#umhau_brain_docosahexaenoic_2009'],
+      ['Arterburn et al. (2008) · Algal capsules and salmon', '/docs/papers/BRAIN-Diet-References#arterburn_algal_2008'],
+      ["Salmon Roe · Phosphatidylcholine and fatty acid composition", "/docs/foods/salmon-roe/"],
+      ["Oysters · Preparation-specific composition", "/docs/foods/oysters/"],
+      ["Mussels · Preparation-specific composition", "/docs/foods/mussels/"],
+      ['Algal Oil · Formulation-specific DHA and EPA', '/docs/foods/algal-oil/'],
+      ['Cherry et al. (2019) · Edible seaweed composition and safety', 'https://doi.org/10.1093/nutrit/nuy066'],
+      ['Malcorps et al. (2021) · Aquaculture processing co-products', 'https://doi.org/10.3389/fsufs.2021.720595'],
+      ['Higgins et al. (2011) · Nutrient removal through oyster harvest', 'https://pubmed.ncbi.nlm.nih.gov/21488516/'],
+      ['Gephart et al. (2021) · Environmental performance of aquatic foods', 'https://doi.org/10.1038/s41586-021-03889-2'],
+      ['Hulatt et al. (2017) · Fatty acids and protein in cultivated Nannochloropsis', 'https://doi.org/10.1371/journal.pone.0170440'],
+      ['Khemiri et al. (2020) · Microalgal biomass as a bread ingredient', 'https://doi.org/10.1016/j.algal.2020.101998'],
+      ["BRS2–FM3–PM7 · Phosphatidylcholine formation", "/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation"],
+      ["BRS4–FM1–PM1 · Electron transport chain function", "/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function"],
+    ],
+  },
+  'one-carbon-and-phospholipid-support': {
+    summary: "Different foods supply complementary resources for methyl-group transfer and membrane lipid synthesis.",
+    rationale: [
+      "How does the diet supply complementary resources for transferring methyl groups and renewing membrane lipids? In BRS2, folate and vitamin B12 work together in one route that recycles homocysteine into methionine. Methionine can then supply methyl groups through S-adenosylmethionine. Choline can supply a precursor for phosphatidylcholine, a major membrane lipid. [1] [2]",
+      "Each food supplies a different part of these pathways. Considering folate, B12, methionine, choline and betaine together explains why coverage across foods matters. Tissue-specific regulation determines how those resources are used. [1] [2]",
+    ],
+    complementarity: "Leafy greens and legumes can provide folate, while marine foods can provide B12. Choline can come from egg yolks or prepared soy foods, and beetroot can contribute betaine [3]. These foods vary in which pathway resources they offer and whether they fit a person’s dietary choices. [1] [2]",
+    evidence: [
+      "Folate and vitamin B12 participate in converting homocysteine to methionine. Betaine can support a separate remethylation route via betaine–homocysteine methyltransferase in certain tissues [3]. Methionine helps supply methyl groups, while choline can contribute to phosphatidylcholine, a major membrane lipid. [1] [2]",
+    ],
+    distinction: "Protein Diversity overlaps through methionine, an indispensable amino acid that can supply methyl groups. Endogenous creatine synthesis uses a methyl group from S-adenosylmethionine, linking this pattern to the short-term ATP buffering explored in Mitochondrial Nutrient Complementarity. Marine Foods overlaps through provision of phospholipids and the fatty acids they carry. [2] [4]",
+    limits: "Composition shows what the diet can supply. Changes in methylation flux, methyl-donor status and neuronal membrane production need measurements in the appropriate tissue or study context. [1] [2]",
+    references: [
+      ['Folate and B12-dependent remethylation', '/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation'],
+      ['Phosphatidylcholine formation', '/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation'],
+      ["BRS2–FM1–PM2 · Betaine/BHMT remethylation", "/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation"],
+      ['BRS4–FM1–PM3 · Endogenous creatine synthesis and ATP buffering', '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer'],
+    ],
+  },
+  'antioxidant-network-support': {
+    summary: "Antioxidant defences draw on food constituents with different roles in membranes, enzyme systems and recycling.",
+    rationale: [
+      "How do cells keep reactive molecules within a range compatible with signalling and protect membranes when oxidative demands change? BRS3 distinguishes peroxide clearance by enzymes, interruption of lipid oxidation by vitamin E and recycling of antioxidants. The selenium-dependent glutathione peroxidase finding illustrates how a mineral supports an enzyme that removes peroxides. [1] [2] [3]",
+      "These defences use different dietary resources. Selenium provision and the amino acids used to make glutathione support different parts of peroxide clearance, and vitamin E and vitamin C have complementary roles in lipid protection and recycling. This pattern considers those linked roles without assuming a measured benefit from combining particular foods. [2] [3] [4] [5]",
+    ],
+    complementarity: "Almonds and seeds can supply vitamin E, while citrus can supply vitamin C. Vitamin E helps limit chain reactions in membrane lipids [2], and vitamin C can take part in antioxidant recycling [3]. Animal depletion evidence separately links selenium to phospholipid-peroxidase activity [6]. Foods elsewhere in the diet can provide amino acids for glutathione synthesis and minerals used in antioxidant enzyme systems. [2] [3] [4]",
+    evidence: [
+      "Cardoso and colleagues randomised 31 older adults with mild cognitive impairment and low selenium status. Twenty completed the six-month pilot. One nut daily from the tested batch was associated with a greater increase in red blood cell glutathione peroxidase activity than in controls [7]. The tested nut supplied an estimated 289 µg/day, above EFSA’s adult upper intake level of 255 µg/day from all sources [8]. The trial measured a blood enzyme outcome and did not measure neuronal or membrane-specific protection.",
+      "In a two-week crossover trial, Bruno and colleagues found that vitamin C supplementation, compared with placebo, slowed the disappearance of labelled plasma alpha- and gamma-tocopherol in smokers by 25% and 45%, respectively. The study detected no significant effect on those rates in nonsmokers. This supports a specific interaction under the conditions studied. [9]",
+      "At the five-year assessment, Sureda and colleagues reported higher plasma superoxide dismutase and catalase activity in both Mediterranean diet groups, supplemented with extra-virgin olive oil or nuts, compared with the low-fat group. They detected no differences attributable to the diets in the oxidative damage markers they measured. [10] In a separate one-year PREDIMED trial in women with metabolic syndrome, Mitjavila and colleagues found that urinary 8-oxo-dG, a marker of oxidative DNA damage, decreased in all three groups. The reduction was greater in both Mediterranean diet groups than in the low-fat group. [11]",
+    ],
+    distinction: "Protein Diversity overlaps through amino acids used to make glutathione. Mitochondrial Nutrient Complementarity follows ATP production, while this pattern follows protection of the machinery that makes it [12]. Polyphenol-Rich Foods tracks individual compounds and metabolites, whose effects on redox regulation depend on the exposure and evidence. [1] [2] [4]",
+    limits: "Biochemical work, a supplement trial in smokers and whole-diet studies address different questions. Their results leave the effects of specific food pairings and the clinical effects of the BRAIN pattern open. [9] [10] [11]",
+    references: [
+      ["BRS3–FM2–PM4 · Selenium and peroxide clearance", "/docs/biological-targets/brs3/fm2/brs3-fm2-pm4-ros-generation-vs-clearance-balance#pm4-f3"],
+      ["BRS3–FM2–PM5: lipid peroxidation control", "/docs/biological-targets/brs3/fm2/brs3-fm2-pm5-lipid-peroxidation-control#pm5-f1"],
+      ["BRS3–FM2–PM6: antioxidant network recycling", "/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling"],
+      ["BRS2–FM2–PM6: glutathione synthesis", "/docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis"],
+      ['Packer et al. (1995) · Antioxidant function and regeneration', 'https://doi.org/10.1016/0891-5849(95)00017-R'],
+      ["BRS3–FM2–PM5-F3 · Selenium-dependent phospholipid-peroxidase capacity", "/docs/biological-targets/brs3/fm2/brs3-fm2-pm5-lipid-peroxidation-control#pm5-f3"],
+      ["Cardoso et al. (2016) · Brazil nut pilot trial", "https://pubmed.ncbi.nlm.nih.gov/25567069/"],
+      ["EFSA (2023) · Adult upper intake level for selenium", "https://doi.org/10.2903/j.efsa.2023.7704"],
+      ['Bruno et al. (2006) · Vitamin C and tocopherol retention in smokers', '/docs/papers/BRAIN-Diet-References#bruno_retention_2006'],
+      ['Sureda et al. (2016) · Antioxidant enzyme activity in PREDIMED', 'https://pubmed.ncbi.nlm.nih.gov/27600061/'],
+      ['Mitjavila et al. (2013) · Oxidative damage markers in PREDIMED', 'https://pubmed.ncbi.nlm.nih.gov/22999065/'],
+      ["BRS4–FM2–PM5 · Mitochondrial redox integrity", "/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity"],
+    ],
+  },
+  'fermented-foods': {
+    summary: "Fermentation changes a food before it is eaten, with results that depend on the food and process.",
+    rationale: [
+      "Could foods transformed by microbes before eating affect how the gut microbiota and immune system interact? BRS5 examines the gut barrier as the interface between microbes, their products and host defences. Fermentation can change the molecules a food delivers and, depending on processing, whether it contains live cultures. [1]",
+      "Cultured dairy, fermented soy and fermented vegetables begin with different materials and deliver different exposures. That makes food type and processing central to evaluating their possible roles. Human findings from mixed fermented-food diets cannot establish effects for individual products. [2]",
+    ],
+    complementarity: "Fermented vegetables, cultured dairy and fermented soy can add different food matrices to a diet. Ingredients, storage and processing influence the live cultures and fermentation products present in a serving. Salt also varies across products. [2]",
+    evidence: [
+      "Wastyk and colleagues compared diets higher in fermented foods or fibre in healthy adults. The fermented-food arm showed increased microbial diversity and decreases in selected circulating inflammatory markers. The primary cytokine response score and immune-cell signalling capacity after ex vivo stimulation showed no significant change in either arm [2]. The BRS5 microbial ecology and BRS3 cytokine records assess these separate outcomes [3] [4].",
+    ],
+    distinction: "Fermented cabbage can contribute both the plant tissue considered in Plant Diversity and fermentation products specific to this pattern. BRS5 also considers fermentation of fibres after eating, a separate source of microbial products. Fermented soy can overlap with Protein Diversity through the protein and amino acids it supplies, as illustrated by tempeh [5].",
+    limits: "The study used a mixture of fermented foods, with 18 analysed adults per arm and no habitual-diet control arm. Results for individual products, preparations and habitual intakes remain uncertain. [2]",
+    references: [
+      ["BRS5–FM1 · Gut barrier and immune interface", "/docs/biological-targets/brs5/fm1/brs5-fm1-gut-barrier-integrity-and-immune-interface"],
+      ['Wastyk et al. (2021) · Fermented-food and high-fibre dietary interventions', '/docs/papers/BRAIN-Diet-References#wastyk_gut-microbiota-targeted_2021'],
+      ["BRS5–FM2–PM4 · Microbial ecological turnover", "/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection"],
+      ["BRS3–FM3–PM7 · Cytokine network modulation", "/docs/biological-targets/brs3/fm3/brs3-fm3-pm7-cytokine-network-modulation"],
+      ["Tempeh · Composition and protein provision", "/docs/foods/tempeh/"],
+    ],
+  },
+  'polyphenol-rich-foods': {
+    summary: "Plant foods differ in the polyphenols they contain and in the compounds that can be formed after eating them.",
+    rationale: [
+      "Which plant compounds and microbial products can be studied in relation to regulation? The BRS5 polyphenol biotransformation record follows how particular compounds are changed after eating. For example, some gut microbes convert ellagitannin-derived compounds into urolithins, so eating the same food can lead to different exposures. [1]",
+      "Sources rich in different polyphenol families can broaden the compounds available for metabolism. This pattern focuses on compound identity, transformation and exposure because those determine which biological findings can plausibly apply. [2] [1]",
+    ],
+    complementarity: "Berries can contribute anthocyanins, while other plant foods provide families such as flavonols, chlorogenic acids and ellagitannins. Combining sources can broaden the range of compounds consumed. Which metabolites become available also depends on the person and the food preparation. [2]",
+    evidence: [
+      "In the EUROLIVE crossover trial, participants consumed 25 mL a day of each tested olive oil for three weeks. Circulating oxidised LDL declined as the phenolic content of the tested oils increased. This supports a role for the tested exposure in the BRS3 rationale and leaves clinical outcomes and effects of other polyphenol-rich foods unestablished [3].",
+      "Gut microbes can turn ellagitannin-derived compounds into urolithins. In a crossover trial of pomegranate extract in adults with overweight or obesity, González-Sarrías and colleagues identified different urolithin profiles, including participants with no detectable production at baseline. Some of these participants produced urolithins after the extract. This illustrates how the same tested extract can lead to different metabolite exposures. [4]",
+      "Databases such as Phenol-Explorer allow comparisons where compounds have been measured. Sparse analytical coverage limits those comparisons, especially when ranking foods with very different coverage. [2]",
+    ],
+    distinction: "Plant Diversity considers plant tissues, fibres and nutrient profiles in addition to polyphenols. Antioxidant Network Support considers the coordinated defences that handle reactive molecules. A berry can contribute in more than one way, and the olive-oil study illustrates a measured oxidation marker for one phenolic exposure [3]. That endpoint differs from the vitamin E recycling and enzyme dependencies examined in Antioxidant Network Support [5].",
+    limits: "A finding for an isolated constituent, administered metabolite or concentrated preparation applies to the exposure studied. The effects of combining particular whole-food sources and the clinical effects of the overall pattern remain uncertain. [4]",
+    references: [
+      ['Polyphenol biotransformation and microbial metabolites', '/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation'],
+      ['Neveu et al. (2010) · Phenol-Explorer composition database', '/docs/papers/BRAIN-Diet-References#neveu_phenol-explorer_2010'],
+      ["Covas et al. (2006) · EUROLIVE olive oil crossover trial", "https://doi.org/10.7326/0003-4819-145-5-200609050-00006"],
+      ['González-Sarrías et al. (2017) · Pomegranate extract and individual urolithin profiles', 'https://pubmed.ncbi.nlm.nih.gov/27879044/'],
+      ["BRS3–FM2–PM6 · Antioxidant network recycling", "/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling"],
+    ],
+  },
+};
+
+export const patternOrder = Object.keys(patternKnowledge);
+
+export const relevanceExplanation = 'The labels describe a pattern’s biological relevance. Evidence strength and demonstrated dietary effects are assessed separately.';

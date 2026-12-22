@@ -178,9 +178,9 @@ Try it with fruit, oats and nuts.
     "explanation": "Greek yoghurt supplies milk protein as an option alongside pulses, nuts, eggs and fish."
   },
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Yoghurt adds a fermented dairy food alongside other fermented foods. Check the product for live cultures.",
-    "qualification": "Food classification. The fermented-food pattern remains provisional."
+    "qualification": "Food classification applies to cultured yoghurt. Live cultures depend on the product and processing."
   }
 ]}
 />

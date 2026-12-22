@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {acceptanceIssues} from './lib/food-page-acceptance.mjs';
 
 const patternIds = ['marine-foods','protein-diversity','plant-diversity','one-carbon-and-phospholipid-support',
-  'antioxidant-network-support','mitochondrial-nutrient-complementarity','polyphenol-rich-foods','fermented-foods--provisional'];
+  'antioxidant-network-support','mitochondrial-nutrient-complementarity','polyphenol-rich-foods','fermented-foods'];
 
 function control() {
   const raw = `---

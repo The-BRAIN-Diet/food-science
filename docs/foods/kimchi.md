@@ -174,9 +174,9 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
   foodId={frontMatter.id}
   patternContributions={[
     {
-      "pattern": "fermented-foods--provisional",
+      "pattern": "fermented-foods",
       "explanation": "Kimchi complements other fermented foods by adding fermentation-derived compounds and, depending on processing and storage, live microbes.",
-      "qualification": "Pattern evidence is provisional. The best combination and frequency remain unestablished."
+      "qualification": "The best combination and frequency of fermented foods remain unestablished."
     },
     {
       "pattern": "plant-diversity",

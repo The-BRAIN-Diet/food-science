@@ -25,7 +25,7 @@ const targets = {
       {food: 'coffee', foodName: 'Coffee', substance: 'chlorogenic-acids', substanceName: 'Chlorogenic acids', source: '/docs/foods/coffee'},
     ],
   },
-  'fermented-foods--provisional': {
+  'fermented-foods': {
     substances: 'acetic-acid',
     foods: 'cheddar-cheese miso parmesan-cheese sauerkraut sourdough-bread tempeh vinegar vinegar-pickles',
   },

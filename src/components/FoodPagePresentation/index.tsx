@@ -487,7 +487,8 @@ function PatternSystemLinks({contribution, displayName}: {contribution: PatternC
 
 function PatternContributionsBlock({patterns}: {patterns: readonly PatternContribution[]}) {
   useEffect(() => {
-    const id = window.location.hash.slice(1);
+    const fragment = window.location.hash.slice(1);
+    const id = fragment === 'dietary-pattern-fermented-foods--provisional' ? patternFoodAnchor('fermented-foods') : fragment;
     if (!patterns.some(({pattern}) => patternFoodAnchor(pattern) === id)) return;
     // The food card mounts in a portal after the initial fragment navigation.
     const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
@@ -502,6 +503,7 @@ function PatternContributionsBlock({patterns}: {patterns: readonly PatternContri
         const title = name.replace(/\b[a-z]/g, (letter, index) =>
           /^(and|of|the|in|for)\b/.test(name.slice(index)) && index > 0 ? letter : letter.toUpperCase());
         return <li key={contribution.pattern} id={patternFoodAnchor(contribution.pattern)}>
+          {contribution.pattern === 'fermented-foods' && <span id="dietary-pattern-fermented-foods--provisional" aria-hidden="true" />}
           <strong><a href={href}><DietaryPatternIcon patternId={contribution.pattern} />{title}</a></strong>
           {contribution.alternativeDhaProvision && <small>Alternative DHA provision</small>}
           <p>{contribution.explanation}</p>

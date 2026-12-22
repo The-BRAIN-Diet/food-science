@@ -165,7 +165,7 @@ Sauerkraut begins with cabbage and salt. During fermentation, bacteria turn some
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "fermented-foods--provisional", "explanation": "Salt fermentation changes the cabbage\u2019s sugars into organic acids. Check the product form before assuming it retains live cultures."}]}>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "fermented-foods", "explanation": "Salt fermentation changes the cabbage\u2019s sugars into organic acids. Check the product form before assuming it retains live cultures."}]}>
 
 **Fermented-food trials and composition.** Wastyk et al. studied a diet containing several fermented foods, so the results cannot be assigned to sauerkraut alone [[1]](#food-source-1). The separate probiotic trial tested a different intervention [[2]](#food-source-2). The menaquinone evidence concerns specific fermented samples and cannot establish the amount in every commercial product [[3]](#food-source-3).
 

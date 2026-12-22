@@ -339,8 +339,8 @@
     ]
   },
   {
-    "id": "fermented-foods--provisional",
-    "name": "Fermented foods — provisional",
+    "id": "fermented-foods",
+    "name": "Fermented Foods",
     "substances": "Fermentation-derived compounds and microbial exposures that vary by product and processing.",
     "foods": "Fermented dairy and vegetables represented in the mixed-food evidence. Kefir, yoghurt and fermented vegetables are illustrative choices with product-specific boundaries.",
     "targetSubstances": [
