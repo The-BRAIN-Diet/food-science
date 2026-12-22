@@ -4,7 +4,7 @@ slug: /recipes/lunch/spaghetti-puttanesca-white-beans
 title: "Spaghetti alla Puttanesca with White Beans"
 description: "White beans make this punchy tomato, olive and anchovy pasta a substantial supper."
 servings: 4
-list_image: /img/foods/tomatoes/tomatoes_thumb.webp
+list_image: /img/recipes/spaghetti-puttanesca-white-beans/spaghetti-puttanesca-white-beans_thumb.webp
 tags:
   - "Recipe"
   - "Lunch"
@@ -109,7 +109,7 @@ recipe_ingredients:
 
 import {RecipeOverview} from "@site/src/components/FoodPagePresentation";
 
-<RecipeOverview>
+<RecipeOverview image="/img/recipes/spaghetti-puttanesca-white-beans/spaghetti-puttanesca-white-beans_medium.webp" imageAlt="Tomato spaghetti with white beans, olives and capers">
 
 White beans make this punchy tomato, olive and anchovy pasta a substantial supper.
 
