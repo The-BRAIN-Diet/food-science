@@ -19,7 +19,7 @@ export const dietaryPatternIcons: Readonly<Partial<Record<string, LucideIcon>>> 
   'plant-diversity': Sprout,
   'one-carbon-and-phospholipid-support': Network,
   'antioxidant-network-support': ShieldCheck,
-  'fermented-foods--provisional': FermentationJar,
+  'fermented-foods': FermentationJar,
   'mitochondrial-nutrient-complementarity': BatteryCharging,
   'polyphenol-rich-foods': Grape,
 };

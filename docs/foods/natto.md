@@ -208,7 +208,7 @@ Natto provide a relatively complete plant protein (higher in lysine than most gr
 
 <FoodPatternSummary contributions={[
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Natto adds whole soybeans fermented with bacteria to a varied diet. This contribution depends on the fermented preparation."
   }
 ]} />

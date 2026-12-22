@@ -597,6 +597,7 @@ A serving of beef combines protein with vitamin B12, iron and zinc. Beef also co
 </FoodOverview>
 
 export const benefitServing = {grams: 100, preparation: 'ground beef, weighed raw before cooking', observations: {
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Zinc': {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
   'Selenium': {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
@@ -662,7 +663,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 </FoodNutrition>
 
 <BiologicalContributions
-  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
+  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6"]}
   foodId={frontMatter.id}
   studyTopics={{'beef-creatine-energy-buffering': 'Creatine'}}
   studySummaries={{'beef-creatine-energy-buffering': 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
@@ -699,6 +700,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
   ]}
   serving={benefitServing}
   summaryBenefits={{
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
 
     "BRS5-FM1-PM1::PM1-DIT-5": "Zinc supports maintenance of the intestinal barrier. The percentage uses the highest adult EFSA reference, which varies with dietary phytate.",

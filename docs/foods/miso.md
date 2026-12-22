@@ -202,7 +202,7 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
   foodId={frontMatter.id}
   patternContributions={[
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."
   }
 ]}

@@ -19,6 +19,7 @@ import useBrokenLinks from '@docusaurus/useBrokenLinks';
 import scopes from '../../data/inputMappingScopes.mjs';
 import {foodDietaryRelationships} from '../../lib/foodDietaryProjection.mjs';
 import {constituentPattern, type PatternContribution} from '../../data/constituentPatternHealth';
+import {patternFoodAnchor, uniqueFoodSummaryInputs, visiblePatternContributions} from '../../utils/dietaryPatternNavigation.mjs';
 import './styles.css';
 import {DietaryPatternIcon, PlatformIcon, type PlatformIconName} from '../PlatformIcons';
 
@@ -441,14 +442,15 @@ function ServingProvision({relationship, serving, showQuantity = true}: {
     : <><strong>{percent}%</strong> <small>{basis}</small></>;
 }
 
-function ServingBenefitRow({relationship, serving, benefit}: {
+function ServingBenefitRow({relationship, serving, benefit, evidencePage = ''}: {
+  evidencePage?: string;
   relationship: VerifiedFoodRelationship;
   serving: BenefitServing;
   benefit: ReactNode;
 }) {
   const name = relationship.input === 'Indispensable amino-acid supply' ? 'Protein and indispensable amino acids' : relationship.input;
   const brs = relationship.brs.replace(/^BRS-?/, '');
-  const evidenceHref = '#' + foodSupplyAnchor(relationship.id);
+  const evidenceHref = evidencePage + '#' + foodSupplyAnchor(relationship.id);
   const systemHref = BRAIN_SYSTEMS.find(system => system.id === 'BRS' + brs)?.href
     ?? '/docs/biological-targets/cross-system-regulation';
   return <tr key={relationship.id} data-brs={brs}>
@@ -484,6 +486,14 @@ function PatternSystemLinks({contribution, displayName}: {contribution: PatternC
 }
 
 function PatternContributionsBlock({patterns}: {patterns: readonly PatternContribution[]}) {
+  useEffect(() => {
+    const fragment = window.location.hash.slice(1);
+    const id = fragment === 'dietary-pattern-fermented-foods--provisional' ? patternFoodAnchor('fermented-foods') : fragment;
+    if (!patterns.some(({pattern}) => patternFoodAnchor(pattern) === id)) return;
+    // The food card mounts in a portal after the initial fragment navigation.
+    const frame = requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+    return () => cancelAnimationFrame(frame);
+  }, [patterns]);
   return <section className="food-benefit-pattern-block food-layout-context-panel" aria-labelledby="dietary-pattern-contributions">
     <h3 id="dietary-pattern-contributions"><PlatformIcon name="dietaryPatterns" />Dietary Pattern Contributions</h3>
     <p>The BRAIN Framework identifies eight evidence-informed dietary patterns through its investigation of the biological mechanisms underlying brain health. These patterns highlight how different foods can complement one another within the broader dietary architecture.</p>
@@ -492,7 +502,8 @@ function PatternContributionsBlock({patterns}: {patterns: readonly PatternContri
         const {name, href} = constituentPattern(contribution.pattern);
         const title = name.replace(/\b[a-z]/g, (letter, index) =>
           /^(and|of|the|in|for)\b/.test(name.slice(index)) && index > 0 ? letter : letter.toUpperCase());
-        return <li key={contribution.pattern}>
+        return <li key={contribution.pattern} id={patternFoodAnchor(contribution.pattern)}>
+          {contribution.pattern === 'fermented-foods' && <span id="dietary-pattern-fermented-foods--provisional" aria-hidden="true" />}
           <strong><a href={href}><DietaryPatternIcon patternId={contribution.pattern} />{title}</a></strong>
           {contribution.alternativeDhaProvision && <small>Alternative DHA provision</small>}
           <p>{contribution.explanation}</p>
@@ -525,7 +536,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
     const afterRecipes = page?.querySelector<HTMLElement>('[data-food-benefits-after-recipes]');
     setSlot(afterRecipes ?? fallback);
   }, []);
-  const [expanded, setExpanded] = useState(false);
+  const {metadata} = useDoc();
   const selected = rows.filter(row => summaries[row.id])
     .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
   const servingRows = serving ? relationships.filter(relationship => benefits?.[relationship.id]) : [];
@@ -537,33 +548,22 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
     ...servingRows.filter(relationship => additionalIds.has(relationship.id)).map(asServingRow),
   ];
   const represented = new Set(eligibleRows.filter(entry => 'relationship' in entry).map(entry => 'BRS' + entry.brs));
-  const patterns = patternContributions.filter(contribution => {
-    const principal = constituentPattern(contribution.pattern).connections.filter(entry => entry.relevance === 'principal');
-    return contribution.complementaryWhenCovered || !principal.length || principal.some(entry => !represented.has(entry.brs));
-  });
-  const visibleRows = (expanded ? eligibleRows : eligibleRows.slice(0, 6))
-    .sort((a, b) => a.brs.localeCompare(b.brs, undefined, {numeric: true}));
-  const additional = Math.max(0, eligibleRows.length - 6);
+  const patterns = visiblePatternContributions(patternContributions, represented,
+    id => constituentPattern(id).connections);
+  const bySystem = (a: typeof eligibleRows[number], b: typeof eligibleRows[number]) =>
+    a.brs.localeCompare(b.brs, undefined, {numeric: true});
+  const visibleRows = eligibleRows.slice(0, 6).sort(bySystem);
+  const overflow = eligibleRows.slice(6).filter(entry => 'relationship' in entry).sort(bySystem);
   if (!slot || (!eligibleRows.length && !patterns.length)) return null;
 
-  const healthBenefits = <>
-    <header className="food-layout-context-panel">
-      <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
-      <p>The nutritional contributions described below form part of broader dietary support for the six Biological Regulatory Systems identified in the BRAIN Framework. Their significance should be understood within this comprehensive biological context rather than as isolated effects of individual foods.</p>
-      {selected.length > 0 && <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
-        : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>}
-      {serving && servingRows.length > 0 && <>
-        <p><strong>{serving.grams} g</strong> {serving.preparation}.</p>
-        <p><FoodReferenceNote /></p>
-      </>}
-    </header>
-    <table className="food-benefit-underlay">
+  const matrix = (entries: typeof eligibleRows, evidencePage = '') =>
+    <table className="food-benefit-underlay scientific-matrix">
       <thead><tr><th scope="col">Biological focus</th><th scope="col">Why it matters</th><th scope="col">Per serving</th></tr></thead>
-      <tbody>{visibleRows.map(entry => {
+      <tbody>{entries.map(entry => {
         if ('relationship' in entry && serving) {
           const {relationship} = entry;
           return <ServingBenefitRow key={relationship.id} relationship={relationship}
-            serving={serving} benefit={benefits?.[relationship.id]} />;
+            serving={serving} evidencePage={evidencePage} benefit={benefits?.[relationship.id]} />;
         }
         if (!('study' in entry)) return null;
         const row = entry.study;
@@ -584,18 +584,45 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
           <td />
         </tr>;
       })}</tbody>
-    </table>
-    {additional > 0 && <button type="button" className="food-benefit-more" aria-expanded={expanded}
-      onClick={() => setExpanded(current => !current)}>
-      {expanded ? 'Show fewer biological contributions' : `Show more biological contributions (+${additional})`}
-    </button>}
+    </table>;
+
+  const healthBenefits = <>
+    <header className="food-layout-context-panel">
+      <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
+      <p>The nutritional contributions described below form part of broader dietary support for the six Biological Regulatory Systems identified in the BRAIN Framework. Their significance should be understood within this comprehensive biological context rather than as isolated effects of individual foods.</p>
+      {selected.length > 0 && <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
+        : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>}
+      {serving && servingRows.length > 0 && <>
+        <p><strong>{serving.grams} g</strong> {serving.preparation}.</p>
+        <p><FoodReferenceNote /></p>
+      </>}
+    </header>
+    {matrix(visibleRows)}
+    {overflow.length > 0 && <Link className="food-benefit-more"
+      to={metadata.permalink + '?' + ADVANCED_QUERY_PARAM + '=1#additional-nutritional-contributions'}>
+      Explore {overflow.length} additional nutritional {overflow.length === 1 ? 'contribution' : 'contributions'}
+    </Link>}
   </>;
-  return createPortal(<div className="food-benefit-preview">
-    {eligibleRows.length > 0 && <section className="food-benefit-card" aria-labelledby="food-benefit-summary">
-      {healthBenefits}
-    </section>}
-    {patterns.length > 0 && <PatternContributionsBlock patterns={patterns} />}
-  </div>, slot);
+  return <>
+    {createPortal(<div className="food-benefit-preview">
+      {visibleRows.length > 0 && <section className="food-benefit-card" aria-labelledby="food-benefit-summary">
+        {healthBenefits}
+      </section>}
+      {patterns.length > 0 && <PatternContributionsBlock patterns={patterns} />}
+    </div>, slot)}
+    {overflow.length > 0 && <AdvancedNutrition tabOnly>
+      <div className="food-benefit-preview">
+        <section className="food-benefit-card" aria-labelledby="additional-nutritional-contributions">
+          <header className="food-layout-context-panel">
+            <h2 id="additional-nutritional-contributions">Additional nutritional contributions</h2>
+            {serving && <p><strong>{serving.grams} g</strong> {serving.preparation}.</p>}
+            <p><FoodReferenceNote /></p>
+          </header>
+          {matrix(overflow, metadata.permalink)}
+        </section>
+      </div>
+    </AdvancedNutrition>}
+  </>;
 }
 
 export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof FoodBiologicalContributions>[0] & {
@@ -621,7 +648,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   foodId: string;
   children?: ReactNode;
 }) {
-  const {metadata} = useDoc();
   const relationships = foodDietaryRelationships(scopes, foodId);
   const selectionIds = [...(principalRelationshipIds ?? []), ...additionalRelationshipIds];
   const byId = new Map(relationships.map(relationship => [relationship.id, relationship]));
@@ -629,13 +655,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
     const relationship = byId.get(id);
     return relationship ? [relationship] : [];
   });
-  const uniqueInputs = new Set<string>();
-  const summaryRelationships = selected.filter(relationship => {
-    const key = relationship.substance_page || relationship.input;
-    if (uniqueInputs.has(key)) return false;
-    uniqueInputs.add(key);
-    return true;
-  });
+  const summaryRelationships = uniqueFoodSummaryInputs(selected);
   const consolidatedRelationships = consolidateByPm && supportingPms
     ? new Map<string, VerifiedFoodRelationship[]>() : undefined;
   const principalPms = new Set(selected.map(relationship => relationship.pm));
@@ -660,17 +680,11 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         ? [[relationship.id, publicContributions[relationship.id]]] : [])),
     ...summaryBenefits,
   } : publicContributions;
-  const hasEvidence = Boolean(rows.length || relationships.length || Children.toArray(children).length);
+  const hasEvidence = Boolean(rows.length || selected.length || Children.toArray(children).length);
   return <>
     <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics} patternContributions={patternContributions}
       relationships={summaryRelationships} serving={serving} benefits={benefits}
       additionalRelationshipIds={additionalRelationshipIds} />
-    {hasEvidence && <AdvancedNutrition tabOnly>
-      <p id="all-food-relationships">
-        <Link to={metadata.permalink + '#nutritional-composition'}>Nutritional Composition</Link>
-        {' · '}<Link to={metadata.permalink + '#biological-exploration'}>Explore the Evidence</Link>
-      </p>
-    </AdvancedNutrition>}
     {hasEvidence && <FoodDisclosure id="biological-exploration" icon="science" title="Explore the Evidence" preview={
       rows.length > 0 && <span className="food-layout-brs-preview">{rows.slice(0, 6).map((row, index) =>
         <React.Fragment key={row.id}>
@@ -679,9 +693,6 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         </React.Fragment>
       )}</span>
     }>
-      {relationships.length > 0 && <p><a href={`/explore/pm-explorer/?verifiedFood=${encodeURIComponent(foodId)}`}>
-        Explore verified relationships for {metadata.title} in Biology Explorer
-      </a></p>}
       {rows.map(row => <EvidenceGroup key={row.id} row={row} food />)}
       {children}
       {selected.length > 0 && <SelectedFoodEvidence relationships={selected} serving={serving}

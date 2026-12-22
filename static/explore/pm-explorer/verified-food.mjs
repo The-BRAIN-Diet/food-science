@@ -27,30 +27,37 @@ function text(parent, value) {
   if (content) add(parent, 'p', content);
 }
 
-function show(food) {
+function show(food, systemsIndex) {
   document.title = `${food.title} · Verified biological relationships`;
   root.replaceChildren();
-  link(add(root, 'p'), `Back to ${food.title} evidence`, `/docs/foods/${food.id}#biological-exploration`);
+  link(add(root, 'p'), `Back to ${food.title}`, `/docs/foods/${food.id}/`);
   add(root, 'h1', `${food.title} · Verified biological relationships`);
   text(root, `${food.relationships.length} verified relationships. Each record applies to the food form shown. Dietary provision does not establish a clinical effect.`);
   const systems = new Map();
-  const mechanisms = new Map();
   for (const row of food.relationships) {
-    if (!systems.has(row.brs)) {
+    const subsystem = row.brs === 'BRS-X' ? row.pm_page?.match(/\/brs-x\/([^/]+)/)?.[1] : null;
+    const systemId = subsystem ? `BRS-X/${subsystem}` : row.brs;
+    if (!systems.has(systemId)) {
       const section = add(root, 'section');
-      add(section, 'h2', row.brs);
-      systems.set(row.brs, section);
+      const system = systemsIndex.find(item => item.id === systemId);
+      const label = subsystem ? `BRS-X(${subsystem === 'ecs' ? 'ECS' : subsystem[0].toUpperCase() + subsystem.slice(1)})` : systemId;
+      add(section, 'h2', [label, system?.name].filter(Boolean).join(' · '));
+      const table = add(section, 'table');
+      table.className = 'scientific-matrix';
+      const headings = add(add(table, 'thead'), 'tr');
+      for (const title of ['Substance', 'Mechanism', 'Evidence']) {
+        add(headings, 'th', title).scope = 'col';
+      }
+      systems.set(systemId, {body: add(table, 'tbody'), system});
     }
-    const group = systems.get(row.brs);
-    const key = `${row.brs}/${row.pm}`;
-    if (!mechanisms.has(key)) {
-      const section = add(group, 'section');
-      link(add(section, 'h3'), row.pm, row.pm_page);
-      mechanisms.set(key, section);
-    }
-    const entry = add(mechanisms.get(key), 'details');
+    const {body, system} = systems.get(systemId);
+    const line = add(body, 'tr');
+    if (system?.color) line.style.setProperty('--brs-accent-identity', system.color);
+    add(line, 'td', row.input);
+    link(add(line, 'td'), row.pm, row.pm_page);
+    const entry = add(add(line, 'td'), 'details');
     entry.dataset.relationshipId = row.id;
-    add(entry, 'summary', row.input);
+    add(entry, 'summary', 'Evidence and food forms');
     text(entry, [row.inputType, row.type && `Type ${row.type}`, row.classification].filter(Boolean).join(' · '));
     text(entry, row.biological_role);
     text(entry, row.limitation);
@@ -93,7 +100,8 @@ try {
   if (!response.ok) throw new Error('Food relationships unavailable');
   const food = await response.json();
   if (food.id !== id) throw new Error('Food identity mismatch');
-  show(food);
+  const {systems} = await fetch('pm-sources.json').then(response => response.json());
+  show(food, systems);
 } catch {
   root.replaceChildren();
   add(root, 'h1', 'Verified biological relationships');

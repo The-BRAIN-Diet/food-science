@@ -1,3 +1,4 @@
+import {patternDetailPath} from '../utils/dietaryPatternNavigation.mjs';
 import blueprint from '../../static/explore/food-wheel/two-ring/constituent-patterns.json';
 
 export type PatternContribution = {
@@ -14,6 +15,6 @@ export function constituentPattern(id: PatternContribution['pattern']) {
   return {
     name: entry.name,
     connections: entry.connections,
-    href: '/dietary-pattern-blueprint#' + entry.id,
+    href: patternDetailPath(entry.id),
   };
 }

@@ -1,0 +1,46 @@
+:is(.food-benefit-preview table, table.scientific-matrix) {
+  display: table;
+  margin-block-start: 0;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border: 0;
+  color: var(--ifm-font-color-base, inherit);
+}
+
+:is(.food-benefit-preview table, table.scientific-matrix) tr,
+:is(.food-benefit-preview table, table.scientific-matrix) th,
+:is(.food-benefit-preview table, table.scientific-matrix) td {
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+
+:is(.food-benefit-preview table, table.scientific-matrix) tr {
+  border-bottom: 1px solid var(--food-benefit-separator, color-mix(in srgb, currentColor 14%, transparent));
+}
+
+:is(.food-benefit-preview table, table.scientific-matrix) tbody tr:last-child {border-bottom: 0}
+:is(.food-benefit-preview table, table.scientific-matrix) th,
+:is(.food-benefit-preview table, table.scientific-matrix) td {
+  padding: .9rem .65rem;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+:is(.food-benefit-preview table, table.scientific-matrix) th {font-weight: 500}
+:is(.food-benefit-preview table, table.scientific-matrix) th:first-child {width: 29%}
+:is(.food-benefit-preview table, table.scientific-matrix) th:last-child {width: 22%}
+:is(.food-benefit-preview table, table.scientific-matrix) :is(th, td):last-child {text-align: right}
+:is(.food-benefit-preview table, table.scientific-matrix) td:first-child {position: relative; padding-inline-start: .8rem}
+:is(.food-benefit-preview table, table.scientific-matrix) td:first-child::before {
+  content: '';
+  position: absolute;
+  inset-block: .95rem;
+  inset-inline-start: 0;
+  width: 3px;
+  background: var(--brs-accent-identity, transparent);
+}
+
+.scientific-matrix summary {cursor: pointer}
+.scientific-matrix td details > :last-child {margin-bottom: 0}

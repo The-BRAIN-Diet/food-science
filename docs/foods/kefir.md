@@ -131,7 +131,7 @@ Check the label for added sugars and live cultures if those matter to you.
   foodId={frontMatter.id}
   patternContributions={[
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Kefir adds a fermented dairy drink alongside other fermented foods. Its composition and live cultures are product-specific."
   }
 ]}

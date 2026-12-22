@@ -1,3 +1,5 @@
+@import '../../../static/css/scientific-matrix.css';
+
 .food-layout-food-hero {
   container: food-hero / inline-size;
   display: grid;
@@ -228,49 +230,6 @@
   border-block-end: 1px solid var(--ifm-color-emphasis-500);
 }
 
-.food-benefit-preview table {
-  display: table;
-  margin-block-start: 0;
-  width: 100%;
-  table-layout: fixed;
-  border-collapse: collapse;
-  border: 0;
-  color: var(--ifm-font-color-base);
-}
-
-.food-benefit-preview table tr,
-.food-benefit-preview table th,
-.food-benefit-preview table td {
-  border: 0;
-  background: transparent;
-  color: inherit;
-}
-
-.food-benefit-preview table tr {
-  border-bottom: 1px solid var(--food-benefit-separator);
-}
-
-.food-benefit-preview table tbody tr:last-child {border-bottom: 0}
-.food-benefit-preview table th,
-.food-benefit-preview table td {
-  padding: .9rem .65rem;
-  text-align: left;
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-.food-benefit-preview table th {font-weight: 500}
-.food-benefit-preview th:first-child {width: 29%}
-.food-benefit-preview th:last-child {width: 22%}
-.food-benefit-preview table :is(th, td):last-child {text-align: right}
-.food-benefit-preview td:first-child {position: relative; padding-inline-start: .8rem}
-.food-benefit-preview td:first-child::before {
-  content: '';
-  position: absolute;
-  inset-block: .95rem;
-  inset-inline-start: 0;
-  width: 3px;
-  background: var(--brs-accent-identity, transparent);
-}
 .food-benefit-preview td:first-child strong {font-weight: 500}
 .food-benefit-preview td:first-child small {
   display: block;
@@ -343,7 +302,7 @@
   white-space: nowrap;
 }
 
-.food-benefit-more {margin: .75rem; background: transparent; color: inherit; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .5rem; padding: .5rem .75rem; cursor: pointer}
+.food-benefit-more {display: inline-block; margin: .75rem; background: transparent; color: inherit; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .5rem; padding: .5rem .75rem; cursor: pointer}
 .food-layout-per-serving:empty {display: none}
 @media (max-width: 600px) {
   .food-layout-per-serving:not(:empty)::before {content: 'Per serving: '; font-weight: 700}

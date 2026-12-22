@@ -382,6 +382,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 50, preparation: "chickpeas, weighed dry before cooking", observations: {
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
@@ -466,7 +467,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 </FoodNutrition>
 
 <BiologicalContributions
-  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM"]}
+  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS4-FM1-PM1::PM1-DIT-6"]}
   foodId={frontMatter.id}
   patternContributions={[
   {
@@ -487,6 +488,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
   principalRelationshipIds={["BRS1-FM1-PM4::PM4-DIT-4", "BRS2-FM1-PM1::PM1-DIT-2", "BRS3-FM2-PM4::PM4-DIT-4", 'BRS1-FM1-PM3::PM3-DIT-3', "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM1-PM3::PM3-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+  "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
     "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps nerves and muscles transmit electrical signals.",
 

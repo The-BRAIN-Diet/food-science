@@ -114,7 +114,7 @@ Use the shared `DietaryPatternIcon` with the canonical Blueprint pattern ID. The
 | `plant-diversity` | Lucide Sprout |
 | `one-carbon-and-phospholipid-support` | Lucide Network |
 | `antioxidant-network-support` | Lucide Shield Check |
-| `fermented-foods--provisional` | Fermentation jar in the Lucide outline style |
+| `fermented-foods` | Fermentation jar in the Lucide outline style |
 | `mitochondrial-nutrient-complementarity` | Lucide Battery Charging |
 | `polyphenol-rich-foods` | Lucide Grape |
 

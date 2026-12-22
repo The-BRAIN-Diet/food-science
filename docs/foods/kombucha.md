@@ -80,7 +80,7 @@ Use the label to compare plain and flavoured products and follow storage instruc
   foodId={frontMatter.id}
   patternContributions={[
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Kombucha adds a fermented tea beverage to the pattern. Fermentation conditions and subsequent processing affect the product."
   }
 ]}

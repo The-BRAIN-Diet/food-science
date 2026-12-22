@@ -16,6 +16,26 @@ Distinguish composition, normal physiological function, experimental mechanisms 
 
 Read the complete food page before editing. Consider what a new finding or corrected serving changes across the Overview, Highlights, Guidance & Safety, Food Context, Health Benefits, Dietary Pattern Contributions, composition and evidence. Resolve contradictions, outdated interpretations and missed significance within the scope of the change. Use a shared reference where appropriate, and let the food's distinctive contribution, trade-offs and practical uses determine the guidance. Independent review assesses the coherence of the complete revised page alongside the changed lines and their evidence.
 
+## Independent dietary pattern knowledge base
+
+Write the eight dietary pattern pages as independent educational syntheses of published scientific evidence. Give each page a distinct question and narrative, then explain the pattern’s rationale, constituent diversity, nutritional complementarity, overlaps, limits and emerging research. Cite the studies or governing evidence records that support the explanation. Combine sections where that avoids repetition.
+
+Explain the Blueprint’s origins in the investigation of ADHD and related brain disorders, and use allostasis to explain why complementary nutritional provision merits investigation. Give each pattern its own regulatory question. Ground the answer in canonical BRS and PM records and published literature, connecting the biological operation, its nutritional dependencies and what different foods can provide. Explain distinctive scope and overlap through specific substrates, cofactors, food matrices or processes. Preserve the distinction between biochemical dependencies, food provision, measured dietary effects and hypotheses. An allostatic rationale alone cannot establish improved adaptive capacity or clinical efficacy. Write independent educational narratives and preserve the unpublished manuscript’s original arguments, methods and propositions.
+
+Use canonical food records for food-specific composition, preparation and documented pattern contributions. Synthesise what foods contribute together and link back to examples in the catalogue. Use canonical BRS and PM records for admitted relationships and evidence status. Pattern relevance labels describe where a pattern connects with a system. Assess evidence strength and dietary effects separately. Qualify findings by product, preparation and exposure, and require separate scientific justification before changing the canonical BRS assignments.
+
+All eight constituent patterns have equal standing in the BRAIN dietary architecture. Their establishment draws on evidence for constituent foods, nutritional resources and mechanisms, together with a rationale for combining complementary resources. Distinguish three levels:
+
+- **Constituent evidence** concerns individual foods, nutrients, bioactive compounds and biological mechanisms.
+- **Pattern rationale** explains why complementary nutritional resources belong together.
+- **Pattern efficacy** concerns measured physiological or clinical effects of adherence to the pattern itself.
+
+Recognition does not require demonstrated efficacy as an independent dietary intervention. Explain differences in evidence strength, maturity and coverage in each pattern’s rationale and limitations. The individual and combined contributions of the patterns remain open to empirical investigation.
+
+Consider discoveries from food-page research for existing patterns, BRS and PMs, nutritional complementarity and the eventual Diet Wheel. Use the existing Proposed workflow for a plausible unresolved biological relationship. Distinguish provision from measured effect, biochemical dependence from demonstrated dietary modulation, and hypotheses from established findings.
+
+The unpublished BRAIN manuscript owns its original integrated argument, methodology and research propositions. The website may cite the same literature while developing its own narrative and examples. Avoid reproducing or closely paraphrasing manuscript prose, and keep public explanations grounded in cited evidence. New food and pattern findings may inform the manuscript through explicit author-led synthesis. Prose does not synchronise automatically in either direction.
+
 ## Nutritional Guidance & Safety
 
 Write around a choice the reader can make about portion, frequency, product, preparation or how the food fits into a meal or wider diet. Start with the food-specific property that informs the choice. Explain its significance at a realistic serving or in the preparation under discussion, then give the practical implication where the evidence supports one. Use **Portions & frequency** as the first ordinary bullet when portion or frequency adds value. Where an applicable dietary reference exists, contextualise a verified, preparation-matched serving quantity against it when the comparison helps the reader understand the contribution or trade-off. Use the canonical nutritional reference model and identify the authority, population and reference type. Preserve applicable sex-specific differences. Calculate before rounding. Distinguish nutritional adequacy references from upper and safe intake levels. Omit a percentage when the reference is unavailable, inapplicable or adds little to the decision.
@@ -58,6 +78,8 @@ These are authoring examples. Use the linked composition or guidance basis and c
 A fact alone, such as “Bananas contain resistant starch” or “Almonds are rich in vitamin E”, leaves the reader without context. Use the strongest warranted explanation, with qualifiers where the evidence requires them.
 
 ## Editorial acceptance checklist
+
+- Verify that Health Benefits stops at six distinct contributions. Place qualifying nutritional overflow in Advanced and keep the same evidence and serving conventions. Link only when qualifying overflow exists. Other verified and proposed relationships do not count towards this total.
 
 - Does the Overview lead with the food’s distinctive contribution and use the BRAIN name only when it identifies something the reader needs to understand?
 

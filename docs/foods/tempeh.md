@@ -364,7 +364,7 @@ export const benefitServing = {grams: 100, preparation: 'Tempeh (USDA 174272)', 
     "explanation": "Tempeh adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."
   },
   {
-    "pattern": "fermented-foods--provisional",
+    "pattern": "fermented-foods",
     "explanation": "Tempeh adds fermented soybeans to meals that would otherwise use unfermented pulses or grains."
   }
 ]}

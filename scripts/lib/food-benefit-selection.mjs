@@ -59,7 +59,7 @@ const preparationClass = text => {
 };
 
 export const dispositionReasons = {
-  'selected-additional': ['Health Benefits disclosure', 'Authored qualifying contribution shown with Show more biological contributions.'],
+  'selected-additional': ['Advanced nutritional contributions', 'Authored qualifying nutrient contribution beyond the six-row principal matrix.'],
   'amino-acid-provision-review': ['Advanced', 'Verify meaningful serving-level protein provision and explain any decision to omit the mapped indispensable amino-acid class.'],
   'selected-nutrient': ['Principal', 'Existing authored nutrient selection under the serving or verified provision route.'],
   'selected-study': ['Principal', 'Existing scoped study or composition-linked biological explanation, with an empty serving cell.'],
