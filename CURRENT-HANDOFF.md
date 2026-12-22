@@ -1,3 +1,7 @@
+## Current cumulative preview — P–R review
+
+The authoritative [localhost:4300](http://127.0.0.1:4300/) artifact is built from `e411d5b7e74113b79d0385c7b4900db71084c7d4`. Artifact tree manifest SHA-256 `ed4f5382d0fdec10936212876a7923c7db8111955c3435f1876087fa12cda564`. All 19 P–R routes served exact validated HTML following atomic promotion. The 19 pages passed desktop and mobile viewport and interaction checks. Technical validation is complete; independent editorial acceptance remains pending. All ranks, SEC records, scientific admissions, recipes, patterns, S–U, V–Z and five Codex oils remain in the cumulative build. The Crab and Salmon Roe preparation checks are recorded PASS / PASS. No push or publication.
+
 **29 November 2026 — BRS Hypothesis EXECs and start of PM scoring.** The owner approved the revised packet. The local review checkout implements the approved Stage 2A/2B guidance, the PM1-H1 Key Constraints render and all eight dispositions and Limitation updates. [Implementation verification](review/hypothesis-execs-2026-11-29/implementation.md) records admission and projection checks. [BRS1–FM1–PM1 scoring](review/hypothesis-execs-2026-11-29/pm-scoring-start.md) starts with F5. Existing scores, admissions and SEC registry history remain in force.
 
 **16 November 2026 — PR246 caffeine governance and link repairs:** [report](review/circadian-caffeine-2026-11-16/governance-repair/report.md). 105/105 focused tests; 67 PM governance checks pass. PM8 label and PM1 same-origin audit link verified locally. QC suspended; no merge/deployment.
