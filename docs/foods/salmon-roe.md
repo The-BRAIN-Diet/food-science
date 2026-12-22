@@ -181,6 +181,7 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
     evidence_source: 'Phospholipids of Animal and Marine Origin: Structure and Function (2018)'
     evidence_material: salmon roe
+    preparation_state: null
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/
     source_reference: '#food-source-5'
   - substance: EPA
@@ -228,6 +229,7 @@ substance_relationships:
     presence_status: presence_supported_amount_unavailable
     evidence_source: 'Phospholipids of Animal and Marine Origin: Structure and Function (2018)'
     evidence_material: salmon roe
+    preparation_state: null
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/
     description: >-
       Contains choline bound in phosphatidylcholine; a separate total-choline

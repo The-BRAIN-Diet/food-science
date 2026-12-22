@@ -1,6 +1,9 @@
 import {structuredEvidence, reconcileFoodTargets, verifiedFoodTarget} from './foodTargetReconciliation.mjs';
 import {assessAdmission,evidencePresent,canonicalSection} from './dietaryInputGovernance.mjs';
 export const FOOD_MAPPING_STATES=['verified','research-supported-provisional','unresolved'];
+// The PM4 citrus-pectin decision permits only preparation-qualified bindings.
+// Ordinary food pectin occurrences remain available to other inputs and Substance views.
+export const requiresReviewedFoodTargets = id => id === 'BRS5-FM2-PM4::PM4-DIT-2';
 const unique=xs=>[...new Set(xs)];
 const visible=e=>!['internal-only','excluded-error','substance-only'].includes(e.public_display)&&e.evidence_status!=='rejected';
 const key=t=>JSON.stringify([t.food_id,t.substance_id,t.relationship||'contains',t.material||'',t.preparation||'']);
@@ -26,7 +29,7 @@ export function projectFoodTargets({relationships=[],substances={},research=[],f
   const supplyId=r.scientific_assessment?.canonical_substance_id||r.substance_id;
   const targets=[];
   const compositionContext=scientificStatus!=='admitted'&&r.dietary_input===false&&r.relationship_type?.claim_ceiling==='hypothesis-candidate'&&supplyId&&identities[supplyId];
-  if((scientificStatus==='admitted'||compositionContext)&&supplyId&&identities[supplyId]) {
+  if(!requiresReviewedFoodTargets(r.id)&&(scientificStatus==='admitted'||compositionContext)&&supplyId&&identities[supplyId]) {
    const existing=foodSources.filter(f=>f.substance_id===supplyId);
    for(const f of existing) {
     const structured=structuredEvidence(f);

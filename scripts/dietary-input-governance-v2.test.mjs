@@ -56,3 +56,22 @@ test('rendered labels accept a sentence-ending period but reject different names
  const other=[];validateInputGovernance(data,other,{content:'#### 3.1.1 Dietary Inputs\n- Theobromine. Explanation'});
  assert.ok(other.some(i=>i.code==='rendered_input_unassessed'));
 });
+
+test('citrus-pectin PM rejects generic food occurrence while preserving a separate pectin input', () => {
+ const pectin = {id: 'pectin', title: 'Pectin'};
+ const pm4 = {...r, id: 'BRS5-FM2-PM4::PM4-DIT-2', input: 'Citrus pectin',
+  input_type: 'substrate', substance_id: pectin.id, scientific_assessment: undefined, historical_admission: true};
+ const pm5 = {...pm4, id: 'BRS5-FM2-PM5::PM5-DIT-3', input: 'Pectin'};
+ const apple = {...research, food_id: 'apples', substance_id: pectin.id,
+  presence_records: [{record: 'docs/foods/apples.md#substance_relationships/Pectin',
+   evidence: 'Fixture apple pectin occurrence', source_url: research.evidence.sources[0]}]};
+ const result = projectFoodTargets({relationships: [pm4, pm5],
+  substances: {pectin}, foodSources: [apple]});
+ assert.equal(result.relationships[0].scientific_admission, 'admitted');
+ assert.deepEqual(result.relationships[0].food_targets, []);
+ assert.equal(result.relationships[1].food_targets[0].food_id, 'apples');
+ const qualified = {...apple, food_id: 'fixture-citrus-pectin', mapping_status: 'verified'};
+ const withReviewed = projectFoodTargets({relationships: [pm4], substances: {pectin},
+  reviewedTargets: {[qualified.food_id]: {bindings: {[pm4.id]: [qualified]}}}});
+ assert.equal(withReviewed.relationships[0].food_targets[0].food_id, qualified.food_id);
+});
