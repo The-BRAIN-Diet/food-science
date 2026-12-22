@@ -106,7 +106,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Oregano | 2 | iron; magnesium; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3 | BRS4(KC2) |
 | Oyster Mushroom | 5 | copper; iron; magnesium; phosphorus; manganese; zinc; selenium; vitamin-b2 | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
 | Oysters | 7 | tyrosine; iron; selenium; zinc; magnesium; phosphorus; copper; manganese; vitamin-b2; vitamin-e | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
-| Parmesan Cheese | 7 | tyrosine; vitamin-e; copper; manganese; vitamin-b2; iron; magnesium; phosphorus; zinc; selenium | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
+| Parmesan Cheese | 7 | tyrosine; phosphorus; vitamin-b2; selenium; zinc; vitamin-e; copper; manganese; iron; magnesium | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
 | Parsley | 7 | vitamin-e; zinc; iron; magnesium; phosphorus; copper; manganese; vitamin-b2; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Peanuts | 7 | magnesium; phosphorus; copper; manganese; zinc; vitamin-e; coq10; vitamin-b2; iron; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Pears | 7 | iron; magnesium; phosphorus; zinc; copper; manganese; selenium; vitamin-b2; vitamin-e; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |

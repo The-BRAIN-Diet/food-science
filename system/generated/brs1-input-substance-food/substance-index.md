@@ -31,7 +31,7 @@ Generated from the same authoritative records as the PM disclosures. The preview
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (23)</summary>
+<summary>All mapped food sources (24)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -46,6 +46,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Milk](http://localhost:3000/docs/foods/milk) | Milk, whole, 3.25% milkfat, with added vitamin D — whole milk | 1.447 g (per 100 g edible portion) | docs/foods/milk.md#nutrition_amino_acid_profiles/usda-sr-171265; docs/foods/milk.md#nutrition_amino_acid_profiles/usda-sr-171265 |
 | [Mussels](http://localhost:3000/docs/foods/mussels) | Mollusks, mussel, blue, cooked, moist heat — cooked | 8.67 g (per 100 g edible portion) | docs/foods/mussels.md#nutrition_amino_acid_profiles/usda-sr-174217; docs/foods/mussels.md#nutrition_amino_acid_profiles/usda-sr-174217 |
 | [Oats](http://localhost:3000/docs/foods/oats) | Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt — cooked | 1.005 g (per 100 g edible portion) | docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905; docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905 |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard — hard Parmesan, edible cheese | 17.169 g (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848; docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848 |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, dry-roasted, without salt — dry-roasted | 7.369 g (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806; docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806 |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 11.205 g (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_amino_acid_profiles/usda-sr-170556; docs/foods/pumpkin-seeds.md#nutrition_amino_acid_profiles/usda-sr-170556 |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 1.433 g (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_amino_acid_profiles/usda-sr-168917; docs/foods/quinoa.md#nutrition_amino_acid_profiles/usda-sr-168917 |
@@ -847,7 +848,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oranges](http://localhost:3000/docs/foods/oranges) | Oranges, raw, all commercial varieties — raw | 0.04 mg (per 100 g edible portion) | docs/foods/oranges.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 0.349 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 0.09 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/vitamin_b2_mg |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg; docs/foods/parmesan-cheese.md#substance_relationships/Vitamin%20B2%20(riboflavin) |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 0.098 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/vitamin_b2_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 0.135 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.026 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/vitamin_b2_mg |
@@ -1602,7 +1603,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Onions](http://localhost:3000/docs/foods/onions) | Onions, raw — raw | 4 mg (per 100 g edible portion) | docs/foods/onions.md#nutrition_per_100g/sodium_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 18 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/sodium_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 85 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/sodium_mg |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 1175 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 1175 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg; docs/foods/parmesan-cheese.md#substance_relationships/Sodium |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 56 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/sodium_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 18 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/sodium_mg |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 1 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/sodium_mg |

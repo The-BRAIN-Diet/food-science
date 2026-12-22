@@ -178,7 +178,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oregano](http://localhost:3000/docs/foods/oregano) | Spices, oregano, dried — dried | 4.5 µg (per 100 g edible portion) | docs/foods/oregano.md#nutrition_per_100g/selenium_ug |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 2.6 µg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/selenium_ug |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 19.7 µg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/selenium_ug; docs/foods/oysters.md#substance_relationships/Selenium |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 22.5 µg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 22.5 µg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug; docs/foods/parmesan-cheese.md#substance_relationships/Selenium |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 0.1 µg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/selenium_ug |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 7.2 µg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/selenium_ug |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.1 µg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/selenium_ug |
@@ -332,7 +332,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oregano](http://localhost:3000/docs/foods/oregano) | Spices, oregano, dried — dried | 2.69 mg (per 100 g edible portion) | docs/foods/oregano.md#nutrition_per_100g/zinc_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 0.77 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/zinc_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 39.3 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/zinc_mg; docs/foods/oysters.md#substance_relationships/Zinc |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 2.75 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 2.75 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg; docs/foods/parmesan-cheese.md#substance_relationships/Zinc |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 1.07 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/zinc_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 3.27 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/zinc_mg; docs/foods/peanuts.md#substance_relationships/Zinc |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.1 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/zinc_mg |
@@ -1182,7 +1182,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oranges](http://localhost:3000/docs/foods/oranges) | Oranges, raw, all commercial varieties — raw | 0.04 mg (per 100 g edible portion) | docs/foods/oranges.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 0.349 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 0.09 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/vitamin_b2_mg |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg; docs/foods/parmesan-cheese.md#substance_relationships/Vitamin%20B2%20(riboflavin) |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 0.098 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/vitamin_b2_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 0.135 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.026 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/vitamin_b2_mg |

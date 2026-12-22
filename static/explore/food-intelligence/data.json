@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "canonical_snapshot": "bffa8620225440bbada5f25b6154d12841afd116b72bf4e50edcecd6659ea218",
+  "canonical_snapshot": "0901206da9da9c38abc3fcb4fa863f349692bee46a3395a54588b7ddfb4a454c",
   "source_file": "static/explore/pm-explorer/pm-sources.json",
-  "source_sha256": "76b1976aae5c8fdc4c77371e6cad28573316d5ccf410c883ef1b63987b4e9e77",
+  "source_sha256": "0e261396cfd3c2e17ef5b8d1900a2747b54551c9a530e28d2c95550634f0ced9",
   "foods": [
     {
       "id": "chicken",
@@ -358,7 +358,6 @@
       "tags": [
         "Food",
         "Parmesan Cheese",
-        "Vegetarian",
         "Calcium",
         "Vitamin K2",
         "Tyrosine"

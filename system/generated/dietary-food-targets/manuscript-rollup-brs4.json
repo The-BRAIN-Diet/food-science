@@ -5558,6 +5558,59 @@
     {
       "brs": "BRS4",
       "fm": "BRS4(FM1)",
+      "pm": "BRS4-FM1-PM1",
+      "biological_mechanism": "Sustain efficient electron transport so mitochondria generate ATP without excessive electron leakage.",
+      "dietary_input": "Phosphorus",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "phosphorus",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_material": "Cheese, parmesan, hard",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Phosphorus",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Phosphorus in Cheese, parmesan, hard."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "vercellino_respiratory_chain_2022",
+          "rroji_phosphate_2022"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This establishes the substrate requirement and the dietary supply route. Food phosphorus values do not measure mitochondrial phosphate delivery. The sources do not show increased ATP production or cognitive benefit from extra dietary phosphorus when status is adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS4",
+      "fm": "BRS4(FM1)",
       "pm": "BRS4-FM1-PM10",
       "biological_mechanism": "Maintain endogenous Coenzyme Q synthesis, maturation and pool availability to support mitochondrial electron transfer and cellular redox functions.",
       "dietary_input": "Tyrosine",
@@ -6761,76 +6814,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_material": "Cheese, parmesan, hard",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-          "source_reference": "#food-source-3",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM10-F1"
-        ],
-        "citation_keys": [
-          "banh_coq_2021"
-        ]
-      },
-      "preparation": null,
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "to": "coq10",
-          "process": "Tyrosine-derived headgroup carbon enters CoQ10 through 4-HPP, HPDL-associated 4-HMA and 4-HB formation followed by prenylation and COQ maturation; this is a net precursor relationship, not an assertion that all intervening human enzymes are assigned.",
-          "dependencies": [
-            "Functional headgroup and COQ machinery",
-            "Mevalonate-derived isoprenoid tail",
-            "Tissue substrate access"
-          ],
-          "limitations": "Capacity admission only: no CoQ-specific intake target, rate limitation under adequate nutrition, increased synthesis from extra intake, mitochondrial delivery or clinical benefit is established. Endogenous phenylalanine conversion is an alternative source; the full human intervening enzyme sequence remains incompletely assigned.",
-          "evidence": {
-            "statement": "Human-cell isotope tracing and genetic rescue support net tyrosine contribution; no dietary conversion yield is assumed.",
-            "sources": [
-              "https://doi.org/10.1038/s41586-021-03865-w"
-            ]
-          },
-          "from": "tyrosine"
-        }
-      ],
-      "limitations": [
-        "Capacity admission only: no CoQ-specific intake target, rate limitation under adequate nutrition, increased synthesis from extra intake, mitochondrial delivery or clinical benefit is established. Endogenous phenylalanine conversion is an alternative source; the full human intervening enzyme sequence remains incompletely assigned."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS4",
-      "fm": "BRS4(FM1)",
-      "pm": "BRS4-FM1-PM10",
-      "biological_mechanism": "Maintain endogenous Coenzyme Q synthesis, maturation and pool availability to support mitochondrial electron transfer and cellular redox functions.",
-      "dietary_input": "Tyrosine",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "tyrosine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "pork",
       "food_title": "Pork",
       "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
@@ -7560,6 +7543,76 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "to": "coq10",
+          "process": "Tyrosine-derived headgroup carbon enters CoQ10 through 4-HPP, HPDL-associated 4-HMA and 4-HB formation followed by prenylation and COQ maturation; this is a net precursor relationship, not an assertion that all intervening human enzymes are assigned.",
+          "dependencies": [
+            "Functional headgroup and COQ machinery",
+            "Mevalonate-derived isoprenoid tail",
+            "Tissue substrate access"
+          ],
+          "limitations": "Capacity admission only: no CoQ-specific intake target, rate limitation under adequate nutrition, increased synthesis from extra intake, mitochondrial delivery or clinical benefit is established. Endogenous phenylalanine conversion is an alternative source; the full human intervening enzyme sequence remains incompletely assigned.",
+          "evidence": {
+            "statement": "Human-cell isotope tracing and genetic rescue support net tyrosine contribution; no dietary conversion yield is assumed.",
+            "sources": [
+              "https://doi.org/10.1038/s41586-021-03865-w"
+            ]
+          },
+          "from": "tyrosine"
+        }
+      ],
+      "limitations": [
+        "Capacity admission only: no CoQ-specific intake target, rate limitation under adequate nutrition, increased synthesis from extra intake, mitochondrial delivery or clinical benefit is established. Endogenous phenylalanine conversion is an alternative source; the full human intervening enzyme sequence remains incompletely assigned."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS4",
+      "fm": "BRS4(FM1)",
+      "pm": "BRS4-FM1-PM10",
+      "biological_mechanism": "Maintain endogenous Coenzyme Q synthesis, maturation and pool availability to support mitochondrial electron transfer and cellular redox functions.",
+      "dietary_input": "Tyrosine",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "tyrosine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_material": "Cheese, parmesan, hard",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_supported_amount_unavailable",
+          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM10-F1"
+        ],
+        "citation_keys": [
+          "banh_coq_2021"
+        ]
+      },
+      "preparation": null,
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -28687,6 +28740,7 @@
         {
           "key": "manganese_cofid_11_867",
           "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "manganese",
           "value": 0.57,
           "unit": "mg",
@@ -28705,12 +28759,35 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "comparison_group": null,
           "low": 0.57,
           "high": 0.57,
           "display": "0.57 mg"
+        },
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "pm_evidence": {

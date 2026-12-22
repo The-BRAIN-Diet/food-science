@@ -123,7 +123,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oregano](http://localhost:3000/docs/foods/oregano) | Spices, oregano, dried — dried | 2.69 mg (per 100 g edible portion) | docs/foods/oregano.md#nutrition_per_100g/zinc_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 0.77 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/zinc_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 39.3 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/zinc_mg; docs/foods/oysters.md#substance_relationships/Zinc |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 2.75 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 2.75 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg; docs/foods/parmesan-cheese.md#substance_relationships/Zinc |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 1.07 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/zinc_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 3.27 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/zinc_mg; docs/foods/peanuts.md#substance_relationships/Zinc |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.1 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/zinc_mg |

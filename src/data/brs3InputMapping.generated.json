@@ -5773,6 +5773,7 @@
         {
           "key": "manganese_cofid_11_867",
           "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "manganese",
           "value": 0.57,
           "unit": "mg",
@@ -5791,12 +5792,35 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "comparison_group": null,
           "low": 0.57,
           "high": 0.57,
           "display": "0.57 mg"
+        },
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -17551,6 +17575,7 @@
           {
             "key": "manganese_cofid_11_867",
             "label": "Manganese (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "substance_id": "manganese",
             "value": 0.57,
             "unit": "mg",
@@ -17569,12 +17594,35 @@
             "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
             "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
             "nutrition_value_reviews": [],
-            "limitations": null,
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
             "comparison_group": null,
             "low": 0.57,
             "high": 0.57,
             "display": "0.57 mg"
+          },
+          {
+            "key": "manganese_cofid_11_867",
+            "label": "Manganese (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "manganese",
+            "value": 0.57,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
           }
         ]
       ],
@@ -26758,6 +26806,7 @@
             {
               "key": "manganese_cofid_11_867",
               "label": "Manganese (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "manganese",
               "value": 0.57,
               "unit": "mg",
@@ -26776,7 +26825,7 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "comparison_group": null,
               "low": 0.57,
@@ -26788,6 +26837,7 @@
             {
               "key": "manganese_cofid_11_867",
               "label": "Manganese (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "manganese",
               "value": 0.57,
               "unit": "mg",
@@ -26803,7 +26853,7 @@
               "public_display": "internal",
               "exclude_from_recipe_sum": true,
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
-              "evidence": null,
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "presence_status": "qualitative",
               "limitations": null
             }
@@ -26815,6 +26865,7 @@
             {
               "key": "manganese_cofid_11_867",
               "label": "Manganese (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "manganese",
               "value": 0.57,
               "unit": "mg",
@@ -26833,12 +26884,35 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
               "comparison_group": null,
               "low": 0.57,
               "high": 0.57,
               "display": "0.57 mg"
+            },
+            {
+              "key": "manganese_cofid_11_867",
+              "label": "Manganese (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "manganese",
+              "value": 0.57,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
             }
           ],
           "delivery": "direct-input-source",
@@ -82606,6 +82680,180 @@
       "qualification": []
     },
     {
+      "id": "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
+      "substance_id": "vitamin-b2",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cheese, parmesan, hard",
+            "fdc_id": 170848,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 0.332,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
+          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 0.332,
+          "high": 0.332,
+          "display": "0.332 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Vitamin%20B2%20(riboflavin)",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Vitamin B2 (riboflavin) in Cheese, parmesan, hard."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "parmesan-cheese::selenium::cheese parmesan hard::unspecified",
+      "substance_id": "selenium",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cheese, parmesan, hard",
+            "fdc_id": 170848,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 22.5,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug",
+          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 0.0225,
+          "high": 0.0225,
+          "display": "22.5 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Selenium in Cheese, parmesan, hard."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "parmesan-cheese::zinc::cheese parmesan hard::unspecified",
+      "substance_id": "zinc",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cheese, parmesan, hard",
+            "fdc_id": 170848,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 2.75,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg",
+          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 2.75,
+          "high": 2.75,
+          "display": "2.75 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Zinc in Cheese, parmesan, hard."
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "parmesan-cheese::vitamin-e::cheese parmesan hard::unspecified",
       "substance_id": "vitamin-e",
       "food_id": "parmesan-cheese",
@@ -82747,53 +82995,6 @@
       "qualification": []
     },
     {
-      "id": "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
-      "substance_id": "vitamin-b2",
-      "food_id": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_page": "/docs/foods/parmesan-cheese",
-      "food_record": "docs/foods/parmesan-cheese.md",
-      "material": "Cheese, parmesan, hard",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cheese, parmesan, hard",
-            "fdc_id": 170848,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 0.332,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
-          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 0.332,
-          "high": 0.332,
-          "display": "0.332 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
       "id": "parmesan-cheese::iron::cheese parmesan hard::unspecified",
       "substance_id": "iron",
       "food_id": "parmesan-cheese",
@@ -82882,100 +83083,6 @@
           "low": 44,
           "high": 44,
           "display": "44 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "parmesan-cheese::zinc::cheese parmesan hard::unspecified",
-      "substance_id": "zinc",
-      "food_id": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_page": "/docs/foods/parmesan-cheese",
-      "food_record": "docs/foods/parmesan-cheese.md",
-      "material": "Cheese, parmesan, hard",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cheese, parmesan, hard",
-            "fdc_id": 170848,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 2.75,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg",
-          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/zinc_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 2.75,
-          "high": 2.75,
-          "display": "2.75 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "parmesan-cheese::selenium::cheese parmesan hard::unspecified",
-      "substance_id": "selenium",
-      "food_id": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_page": "/docs/foods/parmesan-cheese",
-      "food_record": "docs/foods/parmesan-cheese.md",
-      "material": "Cheese, parmesan, hard",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cheese, parmesan, hard",
-            "fdc_id": 170848,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 22.5,
-          "unit": "µg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug",
-          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/selenium_ug",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 0.0225,
-          "high": 0.0225,
-          "display": "22.5 µg"
         }
       ],
       "presence_records": [],
@@ -89099,6 +89206,7 @@
         {
           "key": "manganese_cofid_11_867",
           "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "manganese",
           "value": 0.57,
           "unit": "mg",
@@ -89117,7 +89225,7 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
           "comparison_group": null,
           "low": 0.57,
@@ -89129,6 +89237,7 @@
         {
           "key": "manganese_cofid_11_867",
           "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "manganese",
           "value": 0.57,
           "unit": "mg",
@@ -89144,7 +89253,7 @@
           "public_display": "internal",
           "exclude_from_recipe_sum": true,
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
-          "evidence": null,
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "presence_status": "qualitative",
           "limitations": null
         }
@@ -89171,6 +89280,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -89189,7 +89299,7 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "comparison_group": null,
           "low": 44,
@@ -89201,6 +89311,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -89216,7 +89327,7 @@
           "public_display": "internal",
           "exclude_from_recipe_sum": true,
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
-          "evidence": null,
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "presence_status": "qualitative",
           "limitations": null
         }
@@ -110391,14 +110502,14 @@
       "title": "Parmesan Cheese",
       "page": "/docs/foods/parmesan-cheese",
       "substance_ids": [
+        "vitamin-b2",
+        "selenium",
+        "zinc",
         "vitamin-e",
         "copper",
         "manganese",
-        "vitamin-b2",
         "iron",
-        "magnesium",
-        "zinc",
-        "selenium"
+        "magnesium"
       ],
       "unique_dietary_inputs": [
         "selenium",
@@ -110418,14 +110529,14 @@
       ],
       "shared_pools": [],
       "sources": [
+        "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
+        "parmesan-cheese::selenium::cheese parmesan hard::unspecified",
+        "parmesan-cheese::zinc::cheese parmesan hard::unspecified",
         "parmesan-cheese::vitamin-e::cheese parmesan hard::unspecified",
         "parmesan-cheese::copper::cheese parmesan hard::unspecified",
         "parmesan-cheese::manganese::cheese parmesan hard::unspecified",
-        "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
         "parmesan-cheese::iron::cheese parmesan hard::unspecified",
-        "parmesan-cheese::magnesium::cheese parmesan hard::unspecified",
-        "parmesan-cheese::zinc::cheese parmesan hard::unspecified",
-        "parmesan-cheese::selenium::cheese parmesan hard::unspecified"
+        "parmesan-cheese::magnesium::cheese parmesan hard::unspecified"
       ]
     },
     {

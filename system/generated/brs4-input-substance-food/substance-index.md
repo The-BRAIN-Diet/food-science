@@ -291,7 +291,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oranges](http://localhost:3000/docs/foods/oranges) | Oranges, raw, all commercial varieties — raw | 0.04 mg (per 100 g edible portion) | docs/foods/oranges.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 0.349 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/vitamin_b2_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 0.09 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/vitamin_b2_mg |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 0.332 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg; docs/foods/parmesan-cheese.md#substance_relationships/Vitamin%20B2%20(riboflavin) |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 0.098 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/vitamin_b2_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 0.135 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.026 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/vitamin_b2_mg |
@@ -584,7 +584,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oranges](http://localhost:3000/docs/foods/oranges) | Oranges, raw, all commercial varieties — raw | 14 mg (per 100 g edible portion) | docs/foods/oranges.md#nutrition_per_100g/phosphorus_mg |
 | [Oyster Mushroom](http://localhost:3000/docs/foods/oyster-mushroom) | Mushrooms, oyster, raw — raw | 120 mg (per 100 g edible portion) | docs/foods/oyster-mushroom.md#nutrition_per_100g/phosphorus_mg |
 | [Oysters](http://localhost:3000/docs/foods/oysters) | Mollusks, oyster, eastern, wild, raw — raw | 97 mg (per 100 g edible portion) | docs/foods/oysters.md#nutrition_per_100g/phosphorus_mg |
-| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 694 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/phosphorus_mg |
+| [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard | 694 mg (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_per_100g/phosphorus_mg; docs/foods/parmesan-cheese.md#substance_relationships/Phosphorus |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 58 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/phosphorus_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 376 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/phosphorus_mg; docs/foods/peanuts.md#substance_relationships/Phosphorus |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 12 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/phosphorus_mg |

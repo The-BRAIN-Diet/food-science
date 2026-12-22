@@ -34758,80 +34758,6 @@
           "substance_title": "Tyrosine"
         },
         {
-          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
-          "substance_id": "tyrosine",
-          "food_id": "parmesan-cheese",
-          "food_title": "Parmesan Cheese",
-          "food_page": "/docs/foods/parmesan-cheese",
-          "food_record": "docs/foods/parmesan-cheese.md",
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cheese, parmesan, hard",
-                "fdc_id": 170848,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 1.995,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cheese, parmesan, hard",
-              "preparation": null,
-              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 1995,
-              "high": 1995,
-              "display": "1.995 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "delivery": "precursor-source",
-          "substance_title": "Tyrosine"
-        },
-        {
           "id": "pork::tyrosine::pork fresh loin whole separable lean and fat raw::raw",
           "substance_id": "tyrosine",
           "food_id": "pork",
@@ -35643,6 +35569,80 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1613333, nutrient 1218; Based on physical composition; Derived from analytical data; Known physical composition. Data points: 0. Exact database food: Turkey, whole, meat only, raw. Amount applies per 100 g edible portion of this recorded material, not a different species, cut or preparation. Total food tyrosine is not free supplemental L-tyrosine, absorbed dose or clinical effect."
+            }
+          ],
+          "delivery": "precursor-source",
+          "substance_title": "Tyrosine"
+        },
+        {
+          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
+          "substance_id": "tyrosine",
+          "food_id": "parmesan-cheese",
+          "food_title": "Parmesan Cheese",
+          "food_page": "/docs/foods/parmesan-cheese",
+          "food_record": "docs/foods/parmesan-cheese.md",
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cheese, parmesan, hard",
+                "fdc_id": 170848,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 1.995,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cheese, parmesan, hard",
+              "preparation": null,
+              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 1995,
+              "high": 1995,
+              "display": "1.995 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
             }
           ],
           "delivery": "precursor-source",
@@ -83380,7 +83380,7 @@
           "input": "Indispensable amino-acid supply",
           "substance_id": "indispensable-amino-acids",
           "assessment": "versioned-assessment",
-          "food_count": 23
+          "food_count": 24
         },
         {
           "atom_id": "BRS1-FM1-PM1::PM1-DIT-4",
@@ -86936,7 +86936,7 @@
           "input": "Phosphorus",
           "substance_id": "phosphorus",
           "assessment": "versioned-assessment",
-          "food_count": 22
+          "food_count": 23
         }
       ],
       "existing_dietary_yes": [

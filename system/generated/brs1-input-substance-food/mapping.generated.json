@@ -3176,6 +3176,137 @@
       "fm": "BRS1(FM1)",
       "pm": "BRS1-FM1-PM1",
       "biological_mechanism": "Ensure meal-level protein supply delivers the amino-acid foundation neurotransmitter pathways depend on.",
+      "dietary_input": "Indispensable amino-acid supply",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "indispensable-amino-acids",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_material": "Cheese, parmesan, hard",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "evidence": "Sum of nine separately reported indispensable amino acids in the same USDA food record; not inferred from total protein.",
+          "projection_kind": "constituent-composition",
+          "constituent_ids": [
+            "histidine",
+            "isoleucine",
+            "leucine",
+            "lysine",
+            "methionine",
+            "phenylalanine",
+            "threonine",
+            "tryptophan",
+            "valine"
+          ],
+          "profile": {
+            "id": "usda-sr-170848",
+            "material": "Cheese, parmesan, hard",
+            "preparation": "hard Parmesan, edible cheese",
+            "food_group": "animal",
+            "basis": "per 100 g edible portion",
+            "unit": "g",
+            "source": {
+              "database": "USDA FoodData Central SR Legacy",
+              "fdc_id": 170848,
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+            },
+            "protein_g": 35.75,
+            "protein_source_row_id": "1559168",
+            "amino_acids": {
+              "histidine": {
+                "value": 1.384,
+                "source_row_id": "1559184",
+                "nutrient_id": "1221"
+              },
+              "isoleucine": {
+                "value": 1.894,
+                "source_row_id": "1559178",
+                "nutrient_id": "1212"
+              },
+              "leucine": {
+                "value": 3.452,
+                "source_row_id": "1559179",
+                "nutrient_id": "1213"
+              },
+              "lysine": {
+                "value": 3.306,
+                "source_row_id": "1559180",
+                "nutrient_id": "1214"
+              },
+              "methionine": {
+                "value": 0.958,
+                "source_row_id": "1559161",
+                "nutrient_id": "1215"
+              },
+              "phenylalanine": {
+                "value": 1.922,
+                "source_row_id": "1559162",
+                "nutrient_id": "1217"
+              },
+              "threonine": {
+                "value": 1.317,
+                "source_row_id": "1559160",
+                "nutrient_id": "1211"
+              },
+              "tryptophan": {
+                "value": 0.482,
+                "source_row_id": "1559159",
+                "nutrient_id": "1210"
+              },
+              "valine": {
+                "value": 2.454,
+                "source_row_id": "1559182",
+                "nutrient_id": "1219"
+              }
+            },
+            "portion": {
+              "label": "1 oz",
+              "source_row_id": "87387",
+              "source_grams": 28.35,
+              "multiplier": 1
+            },
+            "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+            "rank_eligible": false
+          }
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "mariotti_dietary_2019",
+          "moughan_diaas_2024"
+        ]
+      },
+      "preparation": "hard Parmesan, edible cheese",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Protein-quality scoring and vegetarian-diet amino-acid coverage do not establish that increasing protein raises brain monoamine synthesis or improves attention or mood. The indispensable set includes phenylalanine; tyrosine is not an indispensable amino acid.",
+        "Sum of nine amino acids per 100 g of the stated edible form. Water content differs between foods; portions are illustrative. This is not digestible amino-acid content, a protein-quality score, a complete-meal requirement or a PM intervention dose."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM1",
+      "biological_mechanism": "Ensure meal-level protein supply delivers the amino-acid foundation neurotransmitter pathways depend on.",
       "dietary_input": "Tyrosine",
       "type": "A",
       "classification": "direct",
@@ -4122,61 +4253,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_material": "Cheese, parmesan, hard",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-          "source_reference": "#food-source-3",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F3",
-          "PM1-F5"
-        ],
-        "citation_keys": [
-          "matthews_phenylalanine_2007",
-          "aquili_role_2020",
-          "stage2-ref-pm1-extrusion2024"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Dietary supply to a circulating pool is distinct from brain transport, catecholamine synthesis or clinical benefit. A small human study found higher plasma tyrosine during protein-containing meals and after a large tyrosine supplement; it does not define ordinary-food efficacy or a need for extra tyrosine when supply is adequate. Tyrosine is not an indispensable amino acid."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS1",
-      "fm": "BRS1(FM1)",
-      "pm": "BRS1-FM1-PM1",
-      "biological_mechanism": "Ensure meal-level protein supply delivers the amino-acid foundation neurotransmitter pathways depend on.",
-      "dietary_input": "Tyrosine",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "tyrosine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "pork",
       "food_title": "Pork",
       "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
@@ -4759,6 +4835,61 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary supply to a circulating pool is distinct from brain transport, catecholamine synthesis or clinical benefit. A small human study found higher plasma tyrosine during protein-containing meals and after a large tyrosine supplement; it does not define ordinary-food efficacy or a need for extra tyrosine when supply is adequate. Tyrosine is not an indispensable amino acid."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM1",
+      "biological_mechanism": "Ensure meal-level protein supply delivers the amino-acid foundation neurotransmitter pathways depend on.",
+      "dietary_input": "Tyrosine",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "tyrosine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_material": "Cheese, parmesan, hard",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_supported_amount_unavailable",
+          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F3",
+          "PM1-F5"
+        ],
+        "citation_keys": [
+          "matthews_phenylalanine_2007",
+          "aquili_role_2020",
+          "stage2-ref-pm1-extrusion2024"
+        ]
+      },
+      "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -12530,60 +12661,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_material": "Cheese, parmesan, hard",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-          "source_reference": "#food-source-3",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1",
-          "PM3-F13"
-        ],
-        "citation_keys": [
-          "fanet_tetrahydrobioterin_2021",
-          "fernstrom_lnna_2013"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Substrate necessity does not establish that additional dietary tyrosine increases brain dopamine or improves a functional or clinical outcome."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS1",
-      "fm": "BRS1(FM1)",
-      "pm": "BRS1-FM1-PM3",
-      "biological_mechanism": "Maintain appropriately regulated dopamine synthesis, storage, release, receptor signalling, reuptake and metabolism across changing functional demand.",
-      "dietary_input": "Tyrosine",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "tyrosine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "pork",
       "food_title": "Pork",
       "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
@@ -13155,6 +13232,60 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Substrate necessity does not establish that additional dietary tyrosine increases brain dopamine or improves a functional or clinical outcome."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS1",
+      "fm": "BRS1(FM1)",
+      "pm": "BRS1-FM1-PM3",
+      "biological_mechanism": "Maintain appropriately regulated dopamine synthesis, storage, release, receptor signalling, reuptake and metabolism across changing functional demand.",
+      "dietary_input": "Tyrosine",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "tyrosine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_material": "Cheese, parmesan, hard",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_supported_amount_unavailable",
+          "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1",
+          "PM3-F13"
+        ],
+        "citation_keys": [
+          "fanet_tetrahydrobioterin_2021",
+          "fernstrom_lnna_2013"
+        ]
+      },
+      "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -16286,6 +16417,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -16304,12 +16436,35 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "comparison_group": null,
           "low": 44,
           "high": 44,
           "display": "44 mg"
+        },
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -28672,6 +28827,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -28690,12 +28846,35 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "comparison_group": null,
           "low": 44,
           "high": 44,
           "display": "44 mg"
+        },
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -45688,6 +45867,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -45706,12 +45886,35 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "comparison_group": null,
           "low": 44,
           "high": 44,
           "display": "44 mg"
+        },
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -52132,6 +52335,7 @@
           {
             "key": "magnesium_cofid_11_867",
             "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "substance_id": "magnesium",
             "value": 44,
             "unit": "mg",
@@ -52150,18 +52354,42 @@
             "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "nutrition_value_reviews": [],
-            "limitations": null,
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "comparison_group": null,
             "low": 44,
             "high": 44,
             "display": "44 mg"
+          },
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
           }
         ],
         [
           {
             "key": "magnesium_cofid_11_867",
             "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "substance_id": "magnesium",
             "value": 44,
             "unit": "mg",
@@ -52180,18 +52408,42 @@
             "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "nutrition_value_reviews": [],
-            "limitations": null,
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "comparison_group": null,
             "low": 44,
             "high": 44,
             "display": "44 mg"
+          },
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
           }
         ],
         [
           {
             "key": "magnesium_cofid_11_867",
             "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "substance_id": "magnesium",
             "value": 44,
             "unit": "mg",
@@ -52210,12 +52462,35 @@
             "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "nutrition_value_reviews": [],
-            "limitations": null,
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
             "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
             "comparison_group": null,
             "low": 44,
             "high": 44,
             "display": "44 mg"
+          },
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
           }
         ]
       ],
@@ -60341,6 +60616,297 @@
           "relationship": "contains",
           "delivery": "direct-input-source",
           "substance_title": "Indispensable amino acids"
+        },
+        {
+          "id": "parmesan-cheese::indispensable-amino-acids::usda-sr-170848",
+          "substance_id": "indispensable-amino-acids",
+          "food_id": "parmesan-cheese",
+          "food_title": "Parmesan Cheese",
+          "food_page": "/docs/foods/parmesan-cheese",
+          "food_record": "docs/foods/parmesan-cheese.md",
+          "material": "Cheese, parmesan, hard",
+          "preparation": "hard Parmesan, edible cheese",
+          "food_group": "animal",
+          "relationship": "constituent-composition",
+          "projection_kind": "constituent-composition",
+          "aggregate_composition": {
+            "profile": {
+              "id": "usda-sr-170848",
+              "material": "Cheese, parmesan, hard",
+              "preparation": "hard Parmesan, edible cheese",
+              "food_group": "animal",
+              "basis": "per 100 g edible portion",
+              "unit": "g",
+              "source": {
+                "database": "USDA FoodData Central SR Legacy",
+                "fdc_id": 170848,
+                "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+              },
+              "protein_g": 35.75,
+              "protein_source_row_id": "1559168",
+              "amino_acids": {
+                "histidine": {
+                  "value": 1.384,
+                  "source_row_id": "1559184",
+                  "nutrient_id": "1221"
+                },
+                "isoleucine": {
+                  "value": 1.894,
+                  "source_row_id": "1559178",
+                  "nutrient_id": "1212"
+                },
+                "leucine": {
+                  "value": 3.452,
+                  "source_row_id": "1559179",
+                  "nutrient_id": "1213"
+                },
+                "lysine": {
+                  "value": 3.306,
+                  "source_row_id": "1559180",
+                  "nutrient_id": "1214"
+                },
+                "methionine": {
+                  "value": 0.958,
+                  "source_row_id": "1559161",
+                  "nutrient_id": "1215"
+                },
+                "phenylalanine": {
+                  "value": 1.922,
+                  "source_row_id": "1559162",
+                  "nutrient_id": "1217"
+                },
+                "threonine": {
+                  "value": 1.317,
+                  "source_row_id": "1559160",
+                  "nutrient_id": "1211"
+                },
+                "tryptophan": {
+                  "value": 0.482,
+                  "source_row_id": "1559159",
+                  "nutrient_id": "1210"
+                },
+                "valine": {
+                  "value": 2.454,
+                  "source_row_id": "1559182",
+                  "nutrient_id": "1219"
+                }
+              },
+              "portion": {
+                "label": "1 oz",
+                "source_row_id": "87387",
+                "source_grams": 28.35,
+                "multiplier": 1
+              },
+              "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+              "rank_eligible": false
+            },
+            "protein_g": 35.75,
+            "eaa_g": 17.169,
+            "portion_grams": 28.35,
+            "portion_eaa_g": 4.867,
+            "portion_protein_g": 10.135
+          },
+          "presence_records": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "evidence": "Sum of nine separately reported indispensable amino acids in the same USDA food record; not inferred from total protein.",
+              "projection_kind": "constituent-composition",
+              "constituent_ids": [
+                "histidine",
+                "isoleucine",
+                "leucine",
+                "lysine",
+                "methionine",
+                "phenylalanine",
+                "threonine",
+                "tryptophan",
+                "valine"
+              ],
+              "profile": {
+                "id": "usda-sr-170848",
+                "material": "Cheese, parmesan, hard",
+                "preparation": "hard Parmesan, edible cheese",
+                "food_group": "animal",
+                "basis": "per 100 g edible portion",
+                "unit": "g",
+                "source": {
+                  "database": "USDA FoodData Central SR Legacy",
+                  "fdc_id": 170848,
+                  "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+                },
+                "protein_g": 35.75,
+                "protein_source_row_id": "1559168",
+                "amino_acids": {
+                  "histidine": {
+                    "value": 1.384,
+                    "source_row_id": "1559184",
+                    "nutrient_id": "1221"
+                  },
+                  "isoleucine": {
+                    "value": 1.894,
+                    "source_row_id": "1559178",
+                    "nutrient_id": "1212"
+                  },
+                  "leucine": {
+                    "value": 3.452,
+                    "source_row_id": "1559179",
+                    "nutrient_id": "1213"
+                  },
+                  "lysine": {
+                    "value": 3.306,
+                    "source_row_id": "1559180",
+                    "nutrient_id": "1214"
+                  },
+                  "methionine": {
+                    "value": 0.958,
+                    "source_row_id": "1559161",
+                    "nutrient_id": "1215"
+                  },
+                  "phenylalanine": {
+                    "value": 1.922,
+                    "source_row_id": "1559162",
+                    "nutrient_id": "1217"
+                  },
+                  "threonine": {
+                    "value": 1.317,
+                    "source_row_id": "1559160",
+                    "nutrient_id": "1211"
+                  },
+                  "tryptophan": {
+                    "value": 0.482,
+                    "source_row_id": "1559159",
+                    "nutrient_id": "1210"
+                  },
+                  "valine": {
+                    "value": 2.454,
+                    "source_row_id": "1559182",
+                    "nutrient_id": "1219"
+                  }
+                },
+                "portion": {
+                  "label": "1 oz",
+                  "source_row_id": "87387",
+                  "source_grams": 28.35,
+                  "multiplier": 1
+                },
+                "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+                "rank_eligible": false
+              }
+            }
+          ],
+          "observations": [
+            {
+              "id": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+              "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+              "verified": true,
+              "value": 17.169,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "display": "17.169 g",
+              "low": 17169,
+              "high": 17169,
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "rank_eligible": false,
+              "comparison_group": "nine-EAA::as-eaten-100g",
+              "material": "Cheese, parmesan, hard",
+              "preparation": "hard Parmesan, edible cheese"
+            }
+          ],
+          "qualification": [],
+          "limitations": "Sum of nine amino acids per 100 g of the stated edible form. Water content differs between foods; portions are illustrative. This is not digestible amino-acid content, a protein-quality score, a complete-meal requirement or a PM intervention dose.",
+          "mapping_status": "verified",
+          "evidence": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "evidence": "Sum of nine separately reported indispensable amino acids in the same USDA food record; not inferred from total protein.",
+              "projection_kind": "constituent-composition",
+              "constituent_ids": [
+                "histidine",
+                "isoleucine",
+                "leucine",
+                "lysine",
+                "methionine",
+                "phenylalanine",
+                "threonine",
+                "tryptophan",
+                "valine"
+              ],
+              "profile": {
+                "id": "usda-sr-170848",
+                "material": "Cheese, parmesan, hard",
+                "preparation": "hard Parmesan, edible cheese",
+                "food_group": "animal",
+                "basis": "per 100 g edible portion",
+                "unit": "g",
+                "source": {
+                  "database": "USDA FoodData Central SR Legacy",
+                  "fdc_id": 170848,
+                  "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+                },
+                "protein_g": 35.75,
+                "protein_source_row_id": "1559168",
+                "amino_acids": {
+                  "histidine": {
+                    "value": 1.384,
+                    "source_row_id": "1559184",
+                    "nutrient_id": "1221"
+                  },
+                  "isoleucine": {
+                    "value": 1.894,
+                    "source_row_id": "1559178",
+                    "nutrient_id": "1212"
+                  },
+                  "leucine": {
+                    "value": 3.452,
+                    "source_row_id": "1559179",
+                    "nutrient_id": "1213"
+                  },
+                  "lysine": {
+                    "value": 3.306,
+                    "source_row_id": "1559180",
+                    "nutrient_id": "1214"
+                  },
+                  "methionine": {
+                    "value": 0.958,
+                    "source_row_id": "1559161",
+                    "nutrient_id": "1215"
+                  },
+                  "phenylalanine": {
+                    "value": 1.922,
+                    "source_row_id": "1559162",
+                    "nutrient_id": "1217"
+                  },
+                  "threonine": {
+                    "value": 1.317,
+                    "source_row_id": "1559160",
+                    "nutrient_id": "1211"
+                  },
+                  "tryptophan": {
+                    "value": 0.482,
+                    "source_row_id": "1559159",
+                    "nutrient_id": "1210"
+                  },
+                  "valine": {
+                    "value": 2.454,
+                    "source_row_id": "1559182",
+                    "nutrient_id": "1219"
+                  }
+                },
+                "portion": {
+                  "label": "1 oz",
+                  "source_row_id": "87387",
+                  "source_grams": 28.35,
+                  "multiplier": 1
+                },
+                "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+                "rank_eligible": false
+              }
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Indispensable amino acids"
         }
       ],
       "food_target_reconciliations": [],
@@ -61710,80 +62276,6 @@
           "substance_title": "Tyrosine"
         },
         {
-          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
-          "substance_id": "tyrosine",
-          "food_id": "parmesan-cheese",
-          "food_title": "Parmesan Cheese",
-          "food_page": "/docs/foods/parmesan-cheese",
-          "food_record": "docs/foods/parmesan-cheese.md",
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cheese, parmesan, hard",
-                "fdc_id": 170848,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 1.995,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cheese, parmesan, hard",
-              "preparation": null,
-              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 1995,
-              "high": 1995,
-              "display": "1.995 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Tyrosine"
-        },
-        {
           "id": "pork::tyrosine::pork fresh loin whole separable lean and fat raw::raw",
           "substance_id": "tyrosine",
           "food_id": "pork",
@@ -62595,6 +63087,80 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1613333, nutrient 1218; Based on physical composition; Derived from analytical data; Known physical composition. Data points: 0. Exact database food: Turkey, whole, meat only, raw. Amount applies per 100 g edible portion of this recorded material, not a different species, cut or preparation. Total food tyrosine is not free supplemental L-tyrosine, absorbed dose or clinical effect."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Tyrosine"
+        },
+        {
+          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
+          "substance_id": "tyrosine",
+          "food_id": "parmesan-cheese",
+          "food_title": "Parmesan Cheese",
+          "food_page": "/docs/foods/parmesan-cheese",
+          "food_record": "docs/foods/parmesan-cheese.md",
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cheese, parmesan, hard",
+                "fdc_id": 170848,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 1.995,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cheese, parmesan, hard",
+              "preparation": null,
+              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 1995,
+              "high": 1995,
+              "display": "1.995 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
             }
           ],
           "delivery": "direct-input-source",
@@ -69824,80 +70390,6 @@
           "substance_title": "Tyrosine"
         },
         {
-          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
-          "substance_id": "tyrosine",
-          "food_id": "parmesan-cheese",
-          "food_title": "Parmesan Cheese",
-          "food_page": "/docs/foods/parmesan-cheese",
-          "food_record": "docs/foods/parmesan-cheese.md",
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Cheese, parmesan, hard",
-                "fdc_id": 170848,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 1.995,
-              "unit": "g",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Cheese, parmesan, hard",
-              "preparation": null,
-              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
-              "rank_eligible": true,
-              "comparison_group": "edible::unspecified",
-              "low": 1995,
-              "high": 1995,
-              "display": "1.995 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_supported_amount_unavailable",
-              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Tyrosine"
-        },
-        {
           "id": "pork::tyrosine::pork fresh loin whole separable lean and fat raw::raw",
           "substance_id": "tyrosine",
           "food_id": "pork",
@@ -70709,6 +71201,80 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1613333, nutrient 1218; Based on physical composition; Derived from analytical data; Known physical composition. Data points: 0. Exact database food: Turkey, whole, meat only, raw. Amount applies per 100 g edible portion of this recorded material, not a different species, cut or preparation. Total food tyrosine is not free supplemental L-tyrosine, absorbed dose or clinical effect."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Tyrosine"
+        },
+        {
+          "id": "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
+          "substance_id": "tyrosine",
+          "food_id": "parmesan-cheese",
+          "food_title": "Parmesan Cheese",
+          "food_page": "/docs/foods/parmesan-cheese",
+          "food_record": "docs/foods/parmesan-cheese.md",
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Cheese, parmesan, hard",
+                "fdc_id": 170848,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 1.995,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Cheese, parmesan, hard",
+              "preparation": null,
+              "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/tyrosine_g",
+              "rank_eligible": true,
+              "comparison_group": "edible::unspecified",
+              "low": 1995,
+              "high": 1995,
+              "display": "1.995 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/parmesan-cheese.md#substance_relationships/Tyrosine",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_supported_amount_unavailable",
+              "limitations": "USDA FoodData Central reports tyrosine in Cheese, parmesan, hard."
             }
           ],
           "delivery": "direct-input-source",
@@ -75076,6 +75642,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -75094,7 +75661,7 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
@@ -75106,6 +75673,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -75121,7 +75689,7 @@
               "public_display": "internal",
               "exclude_from_recipe_sum": true,
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
-              "evidence": null,
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "presence_status": "qualitative",
               "limitations": null
             }
@@ -75133,6 +75701,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -75151,12 +75720,35 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
               "high": 44,
               "display": "44 mg"
+            },
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
             }
           ],
           "delivery": "direct-input-source",
@@ -88660,6 +89252,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -88678,7 +89271,7 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
@@ -88690,6 +89283,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -88705,7 +89299,7 @@
               "public_display": "internal",
               "exclude_from_recipe_sum": true,
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
-              "evidence": null,
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "presence_status": "qualitative",
               "limitations": null
             }
@@ -88717,6 +89311,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -88735,12 +89330,35 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
               "high": 44,
               "display": "44 mg"
+            },
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
             }
           ],
           "delivery": "direct-input-source",
@@ -109207,6 +109825,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -109225,7 +109844,7 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
@@ -109237,6 +109856,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -109252,7 +109872,7 @@
               "public_display": "internal",
               "exclude_from_recipe_sum": true,
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
-              "evidence": null,
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "presence_status": "qualitative",
               "limitations": null
             }
@@ -109264,6 +109884,7 @@
             {
               "key": "magnesium_cofid_11_867",
               "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "substance_id": "magnesium",
               "value": 44,
               "unit": "mg",
@@ -109282,12 +109903,35 @@
               "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "nutrition_value_reviews": [],
-              "limitations": null,
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
               "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
               "comparison_group": null,
               "low": 44,
               "high": 44,
               "display": "44 mg"
+            },
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
             }
           ],
           "delivery": "direct-input-source",
@@ -113609,6 +114253,11 @@
       "row_id": "BRS1-FM1-PM1::PM1-DIT-1::oats::indispensable-amino-acids::usda-sr-173905",
       "relationship_id": "BRS1-FM1-PM1::PM1-DIT-1",
       "food_source_id": "oats::indispensable-amino-acids::usda-sr-173905"
+    },
+    {
+      "row_id": "BRS1-FM1-PM1::PM1-DIT-1::parmesan-cheese::indispensable-amino-acids::usda-sr-170848",
+      "relationship_id": "BRS1-FM1-PM1::PM1-DIT-1",
+      "food_source_id": "parmesan-cheese::indispensable-amino-acids::usda-sr-170848"
     },
     {
       "row_id": "BRS1-FM1-PM1::PM1-DIT-1::peanuts::indispensable-amino-acids::usda-sr-173806",
@@ -134896,6 +135545,7 @@
         "milk::indispensable-amino-acids::usda-sr-171265",
         "mussels::indispensable-amino-acids::usda-sr-174217",
         "oats::indispensable-amino-acids::usda-sr-173905",
+        "parmesan-cheese::indispensable-amino-acids::usda-sr-170848",
         "peanuts::indispensable-amino-acids::usda-sr-173806",
         "pumpkin-seeds::indispensable-amino-acids::usda-sr-170556",
         "quinoa::indispensable-amino-acids::usda-sr-168917",
@@ -189135,6 +189785,122 @@
       "qualification": []
     },
     {
+      "id": "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
+      "substance_id": "vitamin-b2",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cheese, parmesan, hard",
+            "fdc_id": 170848,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 0.332,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
+          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 0.332,
+          "high": 0.332,
+          "display": "0.332 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Vitamin%20B2%20(riboflavin)",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Vitamin B2 (riboflavin) in Cheese, parmesan, hard."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "parmesan-cheese::sodium::cheese parmesan hard::unspecified",
+      "substance_id": "sodium",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": null,
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "food_name": "Cheese, parmesan, hard",
+            "fdc_id": 170848,
+            "retrieval_method": "SR Legacy bulk (April 2018)",
+            "basis": "per 100 g edible portion",
+            "last_checked": "2026-08-15"
+          },
+          "value": 1175,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "source_url": null,
+          "source_reference": null,
+          "material": "Cheese, parmesan, hard",
+          "preparation": null,
+          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg",
+          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
+          "verified": true,
+          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg",
+          "rank_eligible": true,
+          "comparison_group": "edible::unspecified",
+          "low": 1175,
+          "high": 1175,
+          "display": "1175 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Sodium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Sodium in Cheese, parmesan, hard."
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "parmesan-cheese::choline::cheese parmesan hard::unspecified",
       "substance_id": "choline",
       "food_id": "parmesan-cheese",
@@ -189182,53 +189948,6 @@
       "qualification": []
     },
     {
-      "id": "parmesan-cheese::sodium::cheese parmesan hard::unspecified",
-      "substance_id": "sodium",
-      "food_id": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_page": "/docs/foods/parmesan-cheese",
-      "food_record": "docs/foods/parmesan-cheese.md",
-      "material": "Cheese, parmesan, hard",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cheese, parmesan, hard",
-            "fdc_id": 170848,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 1175,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg",
-          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/sodium_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 1175,
-          "high": 1175,
-          "display": "1175 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
       "id": "parmesan-cheese::copper::cheese parmesan hard::unspecified",
       "substance_id": "copper",
       "food_id": "parmesan-cheese",
@@ -189270,53 +189989,6 @@
           "low": 0.032,
           "high": 0.032,
           "display": "0.032 mg"
-        }
-      ],
-      "presence_records": [],
-      "qualification": []
-    },
-    {
-      "id": "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
-      "substance_id": "vitamin-b2",
-      "food_id": "parmesan-cheese",
-      "food_title": "Parmesan Cheese",
-      "food_page": "/docs/foods/parmesan-cheese",
-      "food_record": "docs/foods/parmesan-cheese.md",
-      "material": "Cheese, parmesan, hard",
-      "preparation": null,
-      "species": null,
-      "product": null,
-      "edible_part": null,
-      "chemical_form": null,
-      "food_matrix": null,
-      "preparation_effects": null,
-      "absorption_evidence": null,
-      "observations": [
-        {
-          "nutrition_source": {
-            "database": "USDA FoodData Central",
-            "food_name": "Cheese, parmesan, hard",
-            "fdc_id": 170848,
-            "retrieval_method": "SR Legacy bulk (April 2018)",
-            "basis": "per 100 g edible portion",
-            "last_checked": "2026-08-15"
-          },
-          "value": 0.332,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "source_url": null,
-          "source_reference": null,
-          "material": "Cheese, parmesan, hard",
-          "preparation": null,
-          "record": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
-          "source_record": "docs/foods/parmesan-cheese.md#nutrition_source",
-          "verified": true,
-          "id": "docs/foods/parmesan-cheese.md#nutrition_per_100g/vitamin_b2_mg",
-          "rank_eligible": true,
-          "comparison_group": "edible::unspecified",
-          "low": 0.332,
-          "high": 0.332,
-          "display": "0.332 mg"
         }
       ],
       "presence_records": [],
@@ -189603,6 +190275,205 @@
       ],
       "presence_records": [],
       "qualification": []
+    },
+    {
+      "id": "parmesan-cheese::indispensable-amino-acids::usda-sr-170848",
+      "substance_id": "indispensable-amino-acids",
+      "food_id": "parmesan-cheese",
+      "food_title": "Parmesan Cheese",
+      "food_page": "/docs/foods/parmesan-cheese",
+      "food_record": "docs/foods/parmesan-cheese.md",
+      "material": "Cheese, parmesan, hard",
+      "preparation": "hard Parmesan, edible cheese",
+      "food_group": "animal",
+      "relationship": "constituent-composition",
+      "projection_kind": "constituent-composition",
+      "aggregate_composition": {
+        "profile": {
+          "id": "usda-sr-170848",
+          "material": "Cheese, parmesan, hard",
+          "preparation": "hard Parmesan, edible cheese",
+          "food_group": "animal",
+          "basis": "per 100 g edible portion",
+          "unit": "g",
+          "source": {
+            "database": "USDA FoodData Central SR Legacy",
+            "fdc_id": 170848,
+            "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+          },
+          "protein_g": 35.75,
+          "protein_source_row_id": "1559168",
+          "amino_acids": {
+            "histidine": {
+              "value": 1.384,
+              "source_row_id": "1559184",
+              "nutrient_id": "1221"
+            },
+            "isoleucine": {
+              "value": 1.894,
+              "source_row_id": "1559178",
+              "nutrient_id": "1212"
+            },
+            "leucine": {
+              "value": 3.452,
+              "source_row_id": "1559179",
+              "nutrient_id": "1213"
+            },
+            "lysine": {
+              "value": 3.306,
+              "source_row_id": "1559180",
+              "nutrient_id": "1214"
+            },
+            "methionine": {
+              "value": 0.958,
+              "source_row_id": "1559161",
+              "nutrient_id": "1215"
+            },
+            "phenylalanine": {
+              "value": 1.922,
+              "source_row_id": "1559162",
+              "nutrient_id": "1217"
+            },
+            "threonine": {
+              "value": 1.317,
+              "source_row_id": "1559160",
+              "nutrient_id": "1211"
+            },
+            "tryptophan": {
+              "value": 0.482,
+              "source_row_id": "1559159",
+              "nutrient_id": "1210"
+            },
+            "valine": {
+              "value": 2.454,
+              "source_row_id": "1559182",
+              "nutrient_id": "1219"
+            }
+          },
+          "portion": {
+            "label": "1 oz",
+            "source_row_id": "87387",
+            "source_grams": 28.35,
+            "multiplier": 1
+          },
+          "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+          "rank_eligible": false
+        },
+        "protein_g": 35.75,
+        "eaa_g": 17.169,
+        "portion_grams": 28.35,
+        "portion_eaa_g": 4.867,
+        "portion_protein_g": 10.135
+      },
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "evidence": "Sum of nine separately reported indispensable amino acids in the same USDA food record; not inferred from total protein.",
+          "projection_kind": "constituent-composition",
+          "constituent_ids": [
+            "histidine",
+            "isoleucine",
+            "leucine",
+            "lysine",
+            "methionine",
+            "phenylalanine",
+            "threonine",
+            "tryptophan",
+            "valine"
+          ],
+          "profile": {
+            "id": "usda-sr-170848",
+            "material": "Cheese, parmesan, hard",
+            "preparation": "hard Parmesan, edible cheese",
+            "food_group": "animal",
+            "basis": "per 100 g edible portion",
+            "unit": "g",
+            "source": {
+              "database": "USDA FoodData Central SR Legacy",
+              "fdc_id": 170848,
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients"
+            },
+            "protein_g": 35.75,
+            "protein_source_row_id": "1559168",
+            "amino_acids": {
+              "histidine": {
+                "value": 1.384,
+                "source_row_id": "1559184",
+                "nutrient_id": "1221"
+              },
+              "isoleucine": {
+                "value": 1.894,
+                "source_row_id": "1559178",
+                "nutrient_id": "1212"
+              },
+              "leucine": {
+                "value": 3.452,
+                "source_row_id": "1559179",
+                "nutrient_id": "1213"
+              },
+              "lysine": {
+                "value": 3.306,
+                "source_row_id": "1559180",
+                "nutrient_id": "1214"
+              },
+              "methionine": {
+                "value": 0.958,
+                "source_row_id": "1559161",
+                "nutrient_id": "1215"
+              },
+              "phenylalanine": {
+                "value": 1.922,
+                "source_row_id": "1559162",
+                "nutrient_id": "1217"
+              },
+              "threonine": {
+                "value": 1.317,
+                "source_row_id": "1559160",
+                "nutrient_id": "1211"
+              },
+              "tryptophan": {
+                "value": 0.482,
+                "source_row_id": "1559159",
+                "nutrient_id": "1210"
+              },
+              "valine": {
+                "value": 2.454,
+                "source_row_id": "1559182",
+                "nutrient_id": "1219"
+              }
+            },
+            "portion": {
+              "label": "1 oz",
+              "source_row_id": "87387",
+              "source_grams": 28.35,
+              "multiplier": 1
+            },
+            "limitations": "The listed amino acids are compositional amounts. The USDA reference ounce and the separate illustrative 15 g grated topping are different portions.",
+            "rank_eligible": false
+          }
+        }
+      ],
+      "observations": [
+        {
+          "id": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "verified": true,
+          "value": 17.169,
+          "unit": "g",
+          "basis": "per 100 g edible portion",
+          "display": "17.169 g",
+          "low": 17169,
+          "high": 17169,
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "rank_eligible": false,
+          "comparison_group": "nine-EAA::as-eaten-100g",
+          "material": "Cheese, parmesan, hard",
+          "preparation": "hard Parmesan, edible cheese"
+        }
+      ],
+      "qualification": [],
+      "limitations": "Sum of nine amino acids per 100 g of the stated edible form. Water content differs between foods; portions are illustrative. This is not digestible amino-acid content, a protein-quality score, a complete-meal requirement or a PM intervention dose."
     },
     {
       "id": "parsley::vitamin-b9::parsley fresh::unspecified",
@@ -198262,6 +199133,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -198280,7 +199152,7 @@
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "nutrition_value_reviews": [],
-          "limitations": null,
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
           "comparison_group": null,
           "low": 44,
@@ -198292,6 +199164,7 @@
         {
           "key": "magnesium_cofid_11_867",
           "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "substance_id": "magnesium",
           "value": 44,
           "unit": "mg",
@@ -198307,7 +199180,7 @@
           "public_display": "internal",
           "exclude_from_recipe_sum": true,
           "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
-          "evidence": null,
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
           "presence_status": "qualitative",
           "limitations": null
         }
@@ -227522,18 +228395,20 @@
       "page": "/docs/foods/parmesan-cheese",
       "substance_ids": [
         "tyrosine",
-        "choline",
-        "sodium",
-        "copper",
         "vitamin-b2",
+        "sodium",
+        "choline",
+        "copper",
         "vitamin-b9",
         "iron",
         "magnesium",
         "potassium",
         "vitamin-b5",
-        "vitamin-b6"
+        "vitamin-b6",
+        "indispensable-amino-acids"
       ],
       "unique_dietary_inputs": [
+        "indispensable-amino-acids",
         "tyrosine",
         "iron",
         "vitamin-b6",
@@ -227546,7 +228421,7 @@
         "sodium",
         "potassium"
       ],
-      "unique_input_coverage": 11,
+      "unique_input_coverage": 12,
       "biological_reach": 11,
       "connected_pms": [
         "BRS1-FM1-PM1",
@@ -227567,16 +228442,17 @@
       ],
       "sources": [
         "parmesan-cheese::tyrosine::cheese parmesan hard::unspecified",
-        "parmesan-cheese::choline::cheese parmesan hard::unspecified",
-        "parmesan-cheese::sodium::cheese parmesan hard::unspecified",
-        "parmesan-cheese::copper::cheese parmesan hard::unspecified",
         "parmesan-cheese::vitamin-b2::cheese parmesan hard::unspecified",
+        "parmesan-cheese::sodium::cheese parmesan hard::unspecified",
+        "parmesan-cheese::choline::cheese parmesan hard::unspecified",
+        "parmesan-cheese::copper::cheese parmesan hard::unspecified",
         "parmesan-cheese::vitamin-b9::cheese parmesan hard::unspecified",
         "parmesan-cheese::iron::cheese parmesan hard::unspecified",
         "parmesan-cheese::magnesium::cheese parmesan hard::unspecified",
         "parmesan-cheese::potassium::cheese parmesan hard::unspecified",
         "parmesan-cheese::vitamin-b5::cheese parmesan hard::unspecified",
-        "parmesan-cheese::vitamin-b6::cheese parmesan hard::unspecified"
+        "parmesan-cheese::vitamin-b6::cheese parmesan hard::unspecified",
+        "parmesan-cheese::indispensable-amino-acids::usda-sr-170848"
       ]
     },
     {
@@ -231582,9 +232458,9 @@
     },
     "unique_dietary_substances": 19,
     "unique_shared_pools": 2,
-    "food_source_materials": 1617,
-    "quantified_observations": 1572,
-    "qualitative_materials": 97,
+    "food_source_materials": 1618,
+    "quantified_observations": 1573,
+    "qualitative_materials": 98,
     "gaps": 13,
     "conflicts": 0
   }

@@ -13728,6 +13728,126 @@
           "kind": "documented-composition"
         },
         {
+          "food_id": "parmesan-cheese",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Phosphorus in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "vitamin-b2",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Vitamin B2 (riboflavin)",
+              "substance_id": "vitamin-b2",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Vitamin B2 (riboflavin) in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Selenium in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "zinc",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Zinc",
+              "substance_id": "zinc",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Zinc in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Vitamin B12 (cobalamin)",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Vitamin B12 (cobalamin) in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "sodium",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Sodium",
+              "substance_id": "sodium",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Sodium in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
           "food_id": "parsley",
           "substance_id": "vitamin-b9",
           "provenance": {
@@ -30211,6 +30331,33 @@
               "kind": "food",
               "title": "Oysters",
               "href": "/docs/foods/oysters",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "parmesan-cheese",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/parmesan-cheese.md",
+              "relationship": {
+                "substance": "Vitamin B12 (cobalamin)",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "description": "USDA FoodData Central reports Vitamin B12 (cobalamin) in Cheese, parmesan, hard.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA SR Legacy April 2018",
+                "evidence_material": "Cheese, parmesan, hard",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+                "presence_status": "presence_and_amount_supported",
+                "source_reference": "#food-source-3"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "parmesan-cheese",
+              "kind": "food",
+              "title": "Parmesan Cheese",
+              "href": "/docs/foods/parmesan-cheese",
               "aliases": []
             }
           },

@@ -107,7 +107,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Oregano | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Oyster Mushroom | 6 | copper; iron; magnesium; manganese; zinc; selenium; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Oysters | 9 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; iron; selenium; zinc; magnesium; copper; manganese; vitamin-b2; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
-| Parmesan Cheese | 7 | vitamin-e; copper; manganese; vitamin-b2; iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Parmesan Cheese | 7 | vitamin-b2; selenium; zinc; vitamin-e; copper; manganese; iron; magnesium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Parsley | 8 | vitamin-c; vitamin-e; zinc; iron; magnesium; copper; manganese; vitamin-b2; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Peanuts | 7 | magnesium; copper; manganese; zinc; vitamin-e; vitamin-b2; iron; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Pears | 8 | iron; magnesium; zinc; copper; manganese; selenium; vitamin-c; vitamin-b2; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
