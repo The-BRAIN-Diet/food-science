@@ -159,7 +159,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Wasabi | 5 | zinc; vitamin-b2; iron; magnesium; phosphorus; copper; manganese | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
 | Watercress | 7 | zinc; selenium; copper; manganese; iron; magnesium; phosphorus; vitamin-e; vitamin-b2; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Watermelon | 7 | arginine; iron; magnesium; phosphorus; copper; manganese; vitamin-b2; zinc; selenium; vitamin-e | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Wheat Germ | 7 | vitamin-e; vitamin-b2; iron; magnesium; phosphorus; copper; manganese; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Wheat Germ | 7 | arginine; manganese; phosphorus; magnesium; selenium; zinc; vitamin-e; vitamin-b2; iron; copper | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Wheat | 7 | magnesium; iron; zinc; vitamin-e; vitamin-b2; phosphorus; copper; manganese; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Whey Protein | 4 | iron; magnesium; phosphorus; copper; vitamin-b2; zinc; selenium | BRS4-FM1-PM1; BRS4-FM1-PM10 | BRS4(KC2) |
+| Whey Protein | 4 | phosphorus; vitamin-b2; magnesium; iron; copper; zinc; selenium | BRS4-FM1-PM1; BRS4-FM1-PM10 | BRS4(KC2) |
 | Whole Grains | 1 | magnesium; iron; zinc | BRS4-FM1-PM1; BRS4-FM1-PM10 | BRS4(KC2) |

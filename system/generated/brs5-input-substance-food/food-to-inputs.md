@@ -141,7 +141,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Sweet Potatoes | 3 | vitamin-a; linoleic-acid; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Swiss Chard | 3 | magnesium; vitamin-a; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tahini | 3 | linoleic-acid; vitamin-a; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Tart Cherry | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Sour Cherries (Tart Cherries) | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tempeh | 2 | linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Thyme | 3 | zinc; linoleic-acid; magnesium; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tofu | 3 | linoleic-acid; magnesium; glutamine; glutamate; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |

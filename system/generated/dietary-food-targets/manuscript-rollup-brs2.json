@@ -1378,6 +1378,72 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": null,
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "lentils",
       "food_title": "Lentils",
       "food_material": "Lentils, raw",
@@ -2368,6 +2434,331 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "asparagus",
+      "food_title": "Asparagus",
+      "food_material": "Asparagus, cooked, boiled, drained",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "asparagus_cooked_folate_168390",
+          "label": "Folate (cooked, boiled and drained)",
+          "substance_id": "vitamin-b9",
+          "value": 149,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Asparagus, cooked, boiled, drained",
+          "preparation_state": "boiled and drained",
+          "source_reference": "#food-source-3",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+          "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "rank_eligible": false,
+          "public_display": "table",
+          "nutrition_panel_eligible": true,
+          "range": null,
+          "material": "Asparagus, cooked, boiled, drained",
+          "preparation": "boiled and drained",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "source_record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "id": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "149 µg DFE"
+        },
+        {
+          "key": "asparagus_cooked_folate_168390",
+          "label": "Folate (cooked, boiled and drained)",
+          "substance_id": "vitamin-b9",
+          "value": 149,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Asparagus, cooked, boiled, drained",
+          "preparation_state": "boiled and drained",
+          "source_reference": "#food-source-3",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+          "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "rank_eligible": false,
+          "public_display": "table",
+          "nutrition_panel_eligible": true,
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "evidence": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "boiled and drained",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": "asparagus → vitamin-b9 [Asparagus, cooked, boiled, drained; boiled and drained]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        },
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-b9 [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "edamame",
+      "food_title": "Edamame",
+      "food_material": "Edamame, frozen, prepared",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        },
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "frozen, prepared",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -2412,6 +2803,72 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "toasted",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -2941,7 +3398,7 @@
           "froese_vitamin_2019"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -3570,6 +4027,72 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b12",
+          "to": "methylcobalamin",
+          "process": "Absorbed cobalamin undergoes intracellular processing to methylcobalamin used by methionine synthase.",
+          "dependencies": [],
+          "limitations": "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary cobalamin is absorbed and processed intracellularly to the methylcobalamin cofactor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -3795,6 +4318,72 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b12",
+          "to": "methylcobalamin",
+          "process": "Absorbed cobalamin undergoes intracellular processing to methylcobalamin used by methionine synthase.",
+          "dependencies": [],
+          "limitations": "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary cobalamin is absorbed and processed intracellularly to the methylcobalamin cofactor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B12",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -4778,6 +5367,93 @@
     {
       "brs": "BRS2",
       "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B2",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "wolthers_msr_flavins_2007"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b2",
+          "to": "flavin-mononucleotide",
+          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
+          "dependencies": [
+            "Functional RFK",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
+          "evidence": {
+            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
+              "https://www.rhea-db.org/rhea/14357"
+            ]
+          }
+        },
+        {
+          "from": "flavin-mononucleotide",
+          "to": "flavin-adenine-dinucleotide",
+          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
+          "dependencies": [
+            "Functional FLAD1 FAD synthase",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
+          "evidence": {
+            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
+              "https://www.rhea-db.org/rhea/17237"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Foundational human-enzyme cofactor provenance supports capacity; it is not a measurement of dietary riboflavin-induced remethylation flux, brain methylation or benefit above adequacy. FMN is also required; FAD is the endpoint of the displayed activation chain, not its sole functional cofactor."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
       "pm": "BRS2-FM1-PM2",
       "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
       "dietary_input": "Betaine",
@@ -4941,64 +5617,6 @@
         ]
       },
       "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Supplemental betaine lowers plasma homocysteine in healthy adults, but that change does not measure tissue BHMT activity or show a clinical benefit. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Betaine",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "betaine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "wheat-germ",
-      "food_title": "Wheat Germ",
-      "food_material": "Wheat germ, crude",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/wheat-germ.md#substance_relationships/Betaine",
-          "evidence": null,
-          "source_url": null,
-          "source_reference": null,
-          "citation_keys": [
-            "zeisel_choline_betaine_2003",
-            "zeisel_choline_betaine_2003_erratum"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "Zeisel et al. (2003) Table 1, corrected by the erratum, reports 1,395 mg betaine per 100 g in toasted wheat germ. USDA Release 2 later reports 410 mg per 100 g for that toasted form. This page’s other nutrients are crude wheat germ, so the toasted figure is a related preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F1",
-          "PM2-IC1"
-        ],
-        "citation_keys": [
-          "evans_betaine_2002",
-          "breksa_zinc_1999",
-          "olthof_low_2003"
-        ]
-      },
-      "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -5592,12 +6210,22 @@
       "food_target": "wheat-germ",
       "food_title": "Wheat Germ",
       "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-      "material_equivalence_status": "review-required",
-      "material_equivalence_reason": "Preparation equivalence is not established.",
-      "ontology_relationship_status": "material-equivalence-review",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
       "reconciled_sources": [],
-      "mapping_status": "research-supported-provisional",
+      "mapping_status": "verified",
       "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "evidence": "Zeisel et al. (2003), corrected Table 1",
+          "source_url": "https://doi.org/10.1093/jn/133.5.1302",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration."
+        },
         {
           "key": "betaine_usda_review01_08084",
           "label": "Betaine",
@@ -6226,7 +6854,7 @@
           "evans_betaine_2002"
         ]
       },
-      "preparation": "salted",
+      "preparation": null,
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -6702,14 +7330,14 @@
       "mapping_status": "verified",
       "food_evidence": [
         {
-          "record": "docs/foods/wheat-germ.md#substance_relationships/Choline",
-          "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "evidence": "USDA FoodData Central SR Legacy",
           "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "Choline is documented in toasted wheat germ; a separate raw-germ amount is unavailable."
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
         }
       ],
       "pm_evidence": {
@@ -6723,7 +7351,78 @@
           "evans_betaine_2002"
         ]
       },
-      "preparation": null,
+      "preparation": "toasted",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "choline",
+          "to": "betaine",
+          "process": "Choline oxidation supplies betaine upstream of BHMT.",
+          "dependencies": [],
+          "limitations": "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved. Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. The enzyme evidence uses purified or recombinant human protein, not intact human metabolism. Loss of activity after removing zinc ligands does not show that dietary zinc usually limits the enzyme. The review statement that the pathway is independent of folate and vitamin B12 is not a new flux experiment. Quantitative claims in that review about choline deficiency and liver methionine were not re-checked in the primary animal papers. Purified, stable human choline dehydrogenase has been difficult to obtain, so some catalytic detail is inferred from related enzymes and from tissue activity rather than from a complete human kinetic characterisation. The reviews do not show that raising choline intake increases BHMT flux in people.",
+          "evidence": {
+            "statement": "Dietary precursor that can be oxidised to betaine, the methyl-donor substrate for BHMT",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#obeid_metabolic_2013",
+              "docs/papers/BRAIN-Diet-References#salvi_choline_2013",
+              "docs/papers/BRAIN-Diet-References#evans_betaine_2002"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Choline",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "choline",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2",
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "obeid_metabolic_2013",
+          "salvi_choline_2013",
+          "evans_betaine_2002"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -7375,7 +8074,7 @@
           "breksa_zinc_1999"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -8542,6 +9241,59 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "evans_betaine_2002",
+          "breksa_zinc_1999"
+        ]
+      },
+      "preparation": "toasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -10806,6 +11558,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        },
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -10850,6 +11696,180 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -13211,6 +14231,61 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "lentils",
       "food_title": "Lentils",
       "food_material": "Lentils, raw",
@@ -14036,6 +15111,298 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "asparagus",
+      "food_title": "Asparagus",
+      "food_material": "Asparagus, cooked, boiled, drained",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "asparagus_cooked_folate_168390",
+          "label": "Folate (cooked, boiled and drained)",
+          "substance_id": "vitamin-b9",
+          "value": 149,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Asparagus, cooked, boiled, drained",
+          "preparation_state": "boiled and drained",
+          "source_reference": "#food-source-3",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+          "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "rank_eligible": false,
+          "public_display": "table",
+          "nutrition_panel_eligible": true,
+          "range": null,
+          "material": "Asparagus, cooked, boiled, drained",
+          "preparation": "boiled and drained",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "source_record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "id": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "149 µg DFE"
+        },
+        {
+          "key": "asparagus_cooked_folate_168390",
+          "label": "Folate (cooked, boiled and drained)",
+          "substance_id": "vitamin-b9",
+          "value": 149,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Asparagus, cooked, boiled, drained",
+          "preparation_state": "boiled and drained",
+          "source_reference": "#food-source-3",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+          "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "rank_eligible": false,
+          "public_display": "table",
+          "nutrition_panel_eligible": true,
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "evidence": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "boiled and drained",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": "asparagus → vitamin-b9 [Asparagus, cooked, boiled, drained; boiled and drained]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "comparison_group": null,
+          "low": null,
+          "high": null,
+          "display": "60 µg DFE"
+        },
+        {
+          "key": "vitamin-b9_cooked_usda_169971",
+          "label": "Folate (boiled Brussels sprouts)",
+          "substance_id": "vitamin-b9",
+          "value": 60,
+          "unit": "µg DFE",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-b9 [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "edamame",
+      "food_title": "Edamame",
+      "food_material": "Edamame, frozen, prepared",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "range": null,
+          "material": "Edamame, frozen, prepared",
+          "preparation": "frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "verified": true,
+          "nutrition_value_reviews": [],
+          "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "low": 0.311,
+          "high": 0.311,
+          "display": "311 µg"
+        },
+        {
+          "key": "usda_168411_vitamin_b9",
+          "label": "Folate",
+          "substance_id": "vitamin-b9",
+          "value": 311,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Edamame, frozen, prepared",
+          "preparation_state": "frozen, prepared",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+          "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "public_display": "table",
+          "exclude_from_recipe_sum": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": true,
+          "comparison_group": "edible::frozen, prepared",
+          "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+          "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+          "source_reference": null,
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "frozen, prepared",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -14516,7 +15883,7 @@
           "collaboration_lowering_1998"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -15010,6 +16377,60 @@
         ]
       },
       "preparation": "salted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Added vitamin B12 can lower blood homocysteine further after folic acid. That is a concentration result, not a measured cycle-rate response."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Vitamin%20B12",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "cooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -24918,6 +26339,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        },
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -24962,6 +26477,180 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -25719,7 +27408,7 @@
           "bockmann_choline_supplements_2023"
         ]
       },
-      "preparation": "salted",
+      "preparation": null,
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -26065,14 +27754,14 @@
       "mapping_status": "verified",
       "food_evidence": [
         {
-          "record": "docs/foods/wheat-germ.md#substance_relationships/Choline",
-          "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "evidence": "USDA FoodData Central SR Legacy",
           "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
-          "limitations": "Choline is documented in toasted wheat germ; a separate raw-germ amount is unavailable."
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
         }
       ],
       "pm_evidence": {
@@ -26083,7 +27772,59 @@
           "bockmann_choline_supplements_2023"
         ]
       },
-      "preparation": null,
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Choline",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "choline",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -27917,7 +29658,7 @@
           "bockmann_choline_supplements_2023"
         ]
       },
-      "preparation": "salted",
+      "preparation": null,
       "delivery": "precursor-source",
       "conversion_pathway": [
         {

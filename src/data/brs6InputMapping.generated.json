@@ -1992,6 +1992,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        },
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -2036,6 +2130,76 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -3464,6 +3628,80 @@
   ],
   "cursor_queue": [
     {
+      "source_entity": "amaranth",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "comparison_group": null,
+            "low": 65,
+            "high": 65,
+            "display": "65 mg"
+          },
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "nori",
       "target_entity": "magnesium",
       "relationship_type": "material-equivalence-review",
@@ -3507,6 +3745,56 @@
         "BRS6-FM1-PM3"
       ],
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "rice",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": null,
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "comparison_group": null,
+            "low": 44,
+            "high": 44,
+            "display": "44 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
     },
@@ -3822,6 +4110,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -5539,6 +5828,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -6352,6 +6642,142 @@
           "substance_title": "Magnesium"
         },
         {
+          "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+          "substance_id": "magnesium",
+          "food_id": "amaranth",
+          "food_title": "Amaranth",
+          "food_page": "/docs/foods/amaranth",
+          "food_record": "docs/foods/amaranth.md",
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            },
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
+        },
+        {
           "id": "nori::magnesium::purple laver porphyra spp dried toasted::dried",
           "substance_id": "magnesium",
           "food_id": "nori",
@@ -6431,11 +6857,123 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Magnesium"
+        },
+        {
+          "id": "rice::magnesium::cooked brown basmati rice::raw",
+          "substance_id": "magnesium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": null,
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
         }
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
-        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
+        "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
     {
@@ -9282,6 +9820,80 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Amaranth grain, uncooked."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+      "substance_id": "magnesium",
+      "food_id": "amaranth",
+      "food_title": "Amaranth",
+      "food_page": "/docs/foods/amaranth",
+      "food_record": "docs/foods/amaranth.md",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -15804,6 +16416,78 @@
       "qualification": []
     },
     {
+      "id": "rice::magnesium::cooked brown basmati rice::raw",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": null,
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "romaine-lettuce::magnesium::lettuce cos or romaine raw::raw",
       "substance_id": "magnesium",
       "food_id": "romaine-lettuce",
@@ -18162,6 +18846,91 @@
       "qualification": []
     },
     {
+      "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "magnesium",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "comparison_group": null,
+          "low": 320,
+          "high": 320,
+          "display": "320 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "wheat-germ::magnesium::wheat germ crude::unspecified",
       "substance_id": "magnesium",
       "food_id": "wheat-germ",
@@ -18262,6 +19031,37 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Wheat, hard red winter."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+      "substance_id": "magnesium",
+      "food_id": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_page": "/docs/foods/whey-protein",
+      "food_record": "docs/foods/whey-protein.md",
+      "material": "Beverages, Protein powder whey based",
+      "preparation": "Beverages, Protein powder whey based",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
         }
       ],
       "qualification": []
@@ -18403,7 +19203,8 @@
       ],
       "shared_pools": [],
       "sources": [
-        "amaranth::magnesium::amaranth grain uncooked::uncooked"
+        "amaranth::magnesium::amaranth grain uncooked::uncooked",
+        "amaranth::magnesium::amaranth grain cooked::cooked"
       ]
     },
     {
@@ -20558,7 +21359,8 @@
       "sources": [
         "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
         "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
-        "rice::magnesium::rice white long grain regular raw unenriched::raw"
+        "rice::magnesium::rice white long grain regular raw unenriched::raw",
+        "rice::magnesium::cooked brown basmati rice::raw"
       ]
     },
     {
@@ -21371,6 +22173,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::magnesium::wheat germ crude::unspecified"
       ]
     },
@@ -21411,6 +22214,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
         "whey-protein::magnesium::beverages protein powder whey based::unspecified"
       ]
     },
@@ -21555,9 +22359,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 181,
-    "quantified_observations": 170,
-    "qualitative_materials": 19,
+    "food_source_materials": 185,
+    "quantified_observations": 173,
+    "qualitative_materials": 23,
     "gaps": 9,
     "conflicts": 0
   }

@@ -1992,6 +1992,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        },
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -2036,6 +2130,76 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -2913,6 +3077,61 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F19"
+        ],
+        "citation_keys": [
+          "allaire_compared_2016",
+          "baril_gravel_dha_canola_2015",
+          "gammelmark_fish_oil_adiponectin_2012",
+          "rausch_omega3_adipokines_2021"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM4)",
+      "pm": "BRS6-FM4-PM8",
+      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -3120,6 +3339,114 @@
       "fm": "BRS6(FM4)",
       "pm": "BRS6-FM4-PM8",
       "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        },
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F19"
+        ],
+        "citation_keys": [
+          "allaire_compared_2016",
+          "baril_gravel_dha_canola_2015",
+          "gammelmark_fish_oil_adiponectin_2012",
+          "rausch_omega3_adipokines_2021"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The DHA-specific increase in circulating adiponectin was observed at a high supplemental dose of 2.7 g/day DHA for ten weeks. Whether customary dietary intakes produce a comparable response remains unknown. The enriched-canola-oil trial supplied about 3.5 g DHA per 3,000 kcal of the study diet. The lower-dose fish-oil trial used 1.1 g/day total marine omega-3 and did not isolate DHA’s effect. These circulating hormone results do not establish adipose secretion, receptor sensitivity, clinical benefit or an effective dose from food."
+      ],
+      "missing_ontology_edge": "oysters → dha-docosahexaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM4)",
+      "pm": "BRS6-FM4-PM8",
+      "biological_mechanism": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
       "dietary_input": "Ellagitannins",
       "type": "B",
       "classification": "derived",
@@ -3301,6 +3628,80 @@
   ],
   "cursor_queue": [
     {
+      "source_entity": "amaranth",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "comparison_group": null,
+            "low": 65,
+            "high": 65,
+            "display": "65 mg"
+          },
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "nori",
       "target_entity": "magnesium",
       "relationship_type": "material-equivalence-review",
@@ -3346,12 +3747,147 @@
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "rice",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": null,
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "comparison_group": null,
+            "low": 44,
+            "high": 44,
+            "display": "44 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "oysters",
+      "target_entity": "dha-docosahexaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "dha-docosahexaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 500,
+            "high": 500,
+            "display": "500 mg"
+          },
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM4-PM8"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains dha-docosahexaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
     }
   ],
   "pattern_candidates": [],
   "scope": "BRS6",
   "schema_version": 4,
-  "source_revision": 1797261077147.3496,
+  "source_revision": 0,
   "pilot_pms": [
     "BRS6-FM1-PM1",
     "BRS6-FM1-PM2",
@@ -3574,6 +4110,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -5291,6 +5828,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -6104,6 +6642,142 @@
           "substance_title": "Magnesium"
         },
         {
+          "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+          "substance_id": "magnesium",
+          "food_id": "amaranth",
+          "food_title": "Amaranth",
+          "food_page": "/docs/foods/amaranth",
+          "food_record": "docs/foods/amaranth.md",
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            },
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
+        },
+        {
           "id": "nori::magnesium::purple laver porphyra spp dried toasted::dried",
           "substance_id": "magnesium",
           "food_id": "nori",
@@ -6183,11 +6857,123 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Magnesium"
+        },
+        {
+          "id": "rice::magnesium::cooked brown basmati rice::raw",
+          "substance_id": "magnesium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": null,
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
         }
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
-        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
+        "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
     {
@@ -7684,32 +8470,6 @@
               "low": 136,
               "high": 136,
               "display": "136 mg"
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "range": null,
-              "material": "Mollusks, oyster, eastern, wild, raw",
-              "preparation": "raw",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 500,
-              "high": 500,
-              "display": "500 mg"
             }
           ],
           "presence_records": [
@@ -7722,22 +8482,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "presence_status": "qualitative",
-              "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
             }
           ],
           "qualification": [],
@@ -7756,6 +8500,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
@@ -7827,6 +8572,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "Salted chum-salmon ikura contains 2,000 mg DHA per 100 g."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -8100,10 +8965,170 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "oysters",
+          "food_title": "Oysters",
+          "food_page": "/docs/foods/oysters",
+          "food_record": "docs/foods/oysters.md",
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            },
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "coverage_warnings": [
+        "Oysters → DHA (Docosahexaenoic Acid) [Mollusks, oyster, Pacific, cooked, moist heat; cooked]: food ontology link pending."
+      ]
     },
     {
       "operation": "Regulate adipose-derived endocrine signalling and local glucocorticoid responsiveness to communicate metabolic state and coordinate hormonal adaptation.",
@@ -8586,6 +9611,11 @@
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::amaranth::magnesium::amaranth grain uncooked::uncooked",
       "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
       "food_source_id": "amaranth::magnesium::amaranth grain uncooked::uncooked"
+    },
+    {
+      "row_id": "BRS6-FM1-PM3::PM3-DIT-1::amaranth::magnesium::amaranth grain cooked::cooked",
+      "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
+      "food_source_id": "amaranth::magnesium::amaranth grain cooked::cooked"
     },
     {
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::anchovies::magnesium::fish anchovy european canned in oil drained solids::canned",
@@ -9113,6 +10143,11 @@
       "food_source_id": "rice::magnesium::rice white long grain regular raw unenriched::raw"
     },
     {
+      "row_id": "BRS6-FM1-PM3::PM3-DIT-1::rice::magnesium::cooked brown basmati rice::raw",
+      "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
+      "food_source_id": "rice::magnesium::cooked brown basmati rice::raw"
+    },
+    {
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::romaine-lettuce::magnesium::lettuce cos or romaine raw::raw",
       "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
       "food_source_id": "romaine-lettuce::magnesium::lettuce cos or romaine raw::raw"
@@ -9298,6 +10333,11 @@
       "food_source_id": "watermelon::magnesium::watermelon raw::raw"
     },
     {
+      "row_id": "BRS6-FM1-PM3::PM3-DIT-1::wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+      "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
+      "food_source_id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted"
+    },
+    {
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::wheat-germ::magnesium::wheat germ crude::unspecified",
       "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
       "food_source_id": "wheat-germ::magnesium::wheat germ crude::unspecified"
@@ -9306,6 +10346,11 @@
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::wheat::magnesium::wheat hard red winter::unspecified",
       "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
       "food_source_id": "wheat::magnesium::wheat hard red winter::unspecified"
+    },
+    {
+      "row_id": "BRS6-FM1-PM3::PM3-DIT-1::whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+      "relationship_id": "BRS6-FM1-PM3::PM3-DIT-1",
+      "food_source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
     },
     {
       "row_id": "BRS6-FM1-PM3::PM3-DIT-1::whey-protein::magnesium::beverages protein powder whey based::unspecified",
@@ -9423,9 +10468,19 @@
       "food_source_id": "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw"
     },
     {
+      "row_id": "BRS6-FM4-PM8::PM8-DIT-12::oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "relationship_id": "BRS6-FM4-PM8::PM8-DIT-12",
+      "food_source_id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
+    },
+    {
       "row_id": "BRS6-FM4-PM8::PM8-DIT-12::salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
       "relationship_id": "BRS6-FM4-PM8::PM8-DIT-12",
       "food_source_id": "salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted"
+    },
+    {
+      "row_id": "BRS6-FM4-PM8::PM8-DIT-12::salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "relationship_id": "BRS6-FM4-PM8::PM8-DIT-12",
+      "food_source_id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked"
     },
     {
       "row_id": "BRS6-FM4-PM8::PM8-DIT-12::salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
@@ -9493,6 +10548,7 @@
       "food_source_ids": [
         "almonds::magnesium::nuts almonds::unspecified",
         "amaranth::magnesium::amaranth grain uncooked::uncooked",
+        "amaranth::magnesium::amaranth grain cooked::cooked",
         "anchovies::magnesium::fish anchovy european canned in oil drained solids::canned",
         "apples::magnesium::apples raw with skin includes foods for usdas food distribution program::raw",
         "asparagus::magnesium::asparagus raw::raw",
@@ -9598,6 +10654,7 @@
         "raspberries::magnesium::raspberries raw::raw",
         "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
         "rice::magnesium::rice white long grain regular raw unenriched::raw",
+        "rice::magnesium::cooked brown basmati rice::raw",
         "romaine-lettuce::magnesium::lettuce cos or romaine raw::raw",
         "rosemary::magnesium::rosemary fresh::unspecified",
         "saffron::magnesium::spices saffron::unspecified",
@@ -9635,8 +10692,10 @@
         "wasabi::magnesium::wasabi root raw::raw",
         "watercress::magnesium::watercress raw::raw",
         "watermelon::magnesium::watermelon raw::raw",
+        "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::magnesium::wheat germ crude::unspecified",
         "wheat::magnesium::wheat hard red winter::unspecified",
+        "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
         "whey-protein::magnesium::beverages protein powder whey based::unspecified",
         "whole-grains::magnesium::whole wheat grain::unspecified"
       ],
@@ -9646,6 +10705,7 @@
         "comparison_group": null,
         "source_ids": [
           "almonds::magnesium::nuts almonds::unspecified",
+          "amaranth::magnesium::amaranth grain cooked::cooked",
           "amaranth::magnesium::amaranth grain uncooked::uncooked",
           "anchovies::magnesium::fish anchovy european canned in oil drained solids::canned",
           "apples::magnesium::apples raw with skin includes foods for usdas food distribution program::raw",
@@ -9653,8 +10713,7 @@
           "aubergine::magnesium::eggplant raw::raw",
           "avocado::magnesium::avocados raw all commercial varieties::raw",
           "bananas::magnesium::bananas raw::raw",
-          "barley::magnesium::barley hulled::unspecified",
-          "beef::magnesium::beef ground 85 lean meat 15 fat raw includes foods for usdas food distribution program::raw"
+          "barley::magnesium::barley hulled::unspecified"
         ]
       }
     },
@@ -9719,7 +10778,9 @@
         "mackerel::dha-docosahexaenoic-acid::fish mackerel atlantic raw::raw",
         "mussels::dha-docosahexaenoic-acid::mollusks mussel blue raw::raw",
         "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw",
+        "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
         "salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "sardines::dha-docosahexaenoic-acid::fish sardine atlantic canned in oil drained solids with bone::canned",
         "scallops::dha-docosahexaenoic-acid::mollusks scallop mixed species raw::raw",
@@ -9943,6 +11004,80 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Amaranth grain, uncooked."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+      "substance_id": "magnesium",
+      "food_id": "amaranth",
+      "food_title": "Amaranth",
+      "food_page": "/docs/foods/amaranth",
+      "food_record": "docs/foods/amaranth.md",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -15284,32 +16419,6 @@
           "low": 136,
           "high": 136,
           "display": "136 mg"
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "range": null,
-          "material": "Mollusks, oyster, eastern, wild, raw",
-          "preparation": "raw",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "verified": true,
-          "nutrition_value_reviews": [],
-          "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "rank_eligible": false,
-          "comparison_group": null,
-          "low": 500,
-          "high": 500,
-          "display": "500 mg"
         }
       ],
       "presence_records": [
@@ -15322,22 +16431,6 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "presence_status": "qualitative",
-          "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
         }
       ],
       "qualification": []
@@ -15387,6 +16480,91 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "oysters",
+      "food_title": "Oysters",
+      "food_page": "/docs/foods/oysters",
+      "food_record": "docs/foods/oysters.md",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -16422,6 +17600,78 @@
       "qualification": []
     },
     {
+      "id": "rice::magnesium::cooked brown basmati rice::raw",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": null,
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "romaine-lettuce::magnesium::lettuce cos or romaine raw::raw",
       "substance_id": "magnesium",
       "food_id": "romaine-lettuce",
@@ -16721,6 +17971,110 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "MEXT Standard Tables of Food Composition in Japan (2023 supplement), food 10140 reports 95 mg magnesium per 100 g edible portion in Chum salmon (Oncorhynchus keta), salted roe (ikura)."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 1457,
+          "high": 1457,
+          "display": "1457 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -17799,7 +19153,7 @@
       "id": "tart-cherry::magnesium::cherries sour red raw::raw",
       "substance_id": "magnesium",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -18676,6 +20030,91 @@
       "qualification": []
     },
     {
+      "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "magnesium",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "comparison_group": null,
+          "low": 320,
+          "high": 320,
+          "display": "320 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "wheat-germ::magnesium::wheat germ crude::unspecified",
       "substance_id": "magnesium",
       "food_id": "wheat-germ",
@@ -18776,6 +20215,37 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Wheat, hard red winter."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+      "substance_id": "magnesium",
+      "food_id": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_page": "/docs/foods/whey-protein",
+      "food_record": "docs/foods/whey-protein.md",
+      "material": "Beverages, Protein powder whey based",
+      "preparation": "Beverages, Protein powder whey based",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
         }
       ],
       "qualification": []
@@ -18917,7 +20387,8 @@
       ],
       "shared_pools": [],
       "sources": [
-        "amaranth::magnesium::amaranth grain uncooked::uncooked"
+        "amaranth::magnesium::amaranth grain uncooked::uncooked",
+        "amaranth::magnesium::amaranth grain cooked::cooked"
       ]
     },
     {
@@ -20760,7 +22231,8 @@
       "shared_pools": [],
       "sources": [
         "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw",
-        "oysters::magnesium::mollusks oyster eastern wild raw::raw"
+        "oysters::magnesium::mollusks oyster eastern wild raw::raw",
+        "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
       ]
     },
     {
@@ -21071,7 +22543,8 @@
       "sources": [
         "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
         "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
-        "rice::magnesium::rice white long grain regular raw unenriched::raw"
+        "rice::magnesium::rice white long grain regular raw unenriched::raw",
+        "rice::magnesium::cooked brown basmati rice::raw"
       ]
     },
     {
@@ -21198,6 +22671,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "salmon::magnesium::fish salmon atlantic farmed raw::raw"
       ]
@@ -21556,7 +23030,7 @@
     },
     {
       "food_id": "tart-cherry",
-      "title": "Tart Cherry",
+      "title": "Sour Cherries (Tart Cherries)",
       "page": "/docs/foods/tart-cherry",
       "substance_ids": [
         "magnesium"
@@ -21883,6 +23357,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::magnesium::wheat germ crude::unspecified"
       ]
     },
@@ -21923,6 +23398,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
         "whey-protein::magnesium::beverages protein powder whey based::unspecified"
       ]
     },
@@ -22408,9 +23884,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 179,
-    "quantified_observations": 169,
-    "qualitative_materials": 17,
+    "food_source_materials": 185,
+    "quantified_observations": 173,
+    "qualitative_materials": 23,
     "gaps": 9,
     "conflicts": 0
   }

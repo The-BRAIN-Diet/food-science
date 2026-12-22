@@ -119,7 +119,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Saffron | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Sage | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Salmon Roe | 3 | epa-eicosapentaenoic-acid; dha-docosahexaenoic-acid; zinc | BRS-X(ECS-PM1); BRS-X(ECS-PM2); BRS-X(Hormones-PM5) |  |
-| Salmon | 3 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; zinc | BRS-X(ECS-PM1); BRS-X(ECS-PM2); BRS-X(Hormones-PM5) |  |
+| Salmon | 3 | epa-eicosapentaenoic-acid; dha-docosahexaenoic-acid; zinc | BRS-X(ECS-PM1); BRS-X(ECS-PM2); BRS-X(Hormones-PM5) |  |
 | Sardines | 3 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; zinc | BRS-X(ECS-PM1); BRS-X(ECS-PM2); BRS-X(Hormones-PM5) |  |
 | Sauerkraut | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Scallops | 3 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; zinc | BRS-X(ECS-PM1); BRS-X(ECS-PM2); BRS-X(Hormones-PM5) |  |
@@ -136,7 +136,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Sweet Potatoes | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Swiss Chard | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Tahini | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
-| Tart Cherry | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
+| Sour Cherries (Tart Cherries) | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Tempeh | 1 | genistein; zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Thyme | 1 | zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |
 | Tofu | 1 | genistein; zinc | BRS-X(ECS-PM1); BRS-X(Hormones-PM5) |  |

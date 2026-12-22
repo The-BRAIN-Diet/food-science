@@ -567,7 +567,7 @@
           "weydert_measurement_2010"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -1648,6 +1648,59 @@
       "fm": "BRS3(FM2)",
       "pm": "BRS3-FM2-PM4",
       "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
       "dietary_input": "Zinc",
       "type": "A",
       "classification": "direct",
@@ -2259,7 +2312,7 @@
           "weydert_measurement_2010"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -3404,6 +3457,58 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "toasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -5656,6 +5761,78 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "comparison_group": null,
+          "low": 0.57,
+          "high": 0.57,
+          "display": "0.57 mg"
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -5709,6 +5886,60 @@
         "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
       ],
       "missing_ontology_edge": "salmon-roe → manganese [Chum salmon (Oncorhynchus keta), salted roe (ikura); salted]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
     },
     {
       "brs": "BRS3",
@@ -8172,6 +8403,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "comparison_group": null,
+          "low": 2.1,
+          "high": 2.1,
+          "display": "2.1 mg"
+        },
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -8838,106 +9163,8 @@
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
+          "presence_status": "presence_and_amount_supported",
           "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F1"
-        ],
-        "citation_keys": [
-          "niki_vitamin_2014",
-          "traber_vitamin_2007"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Vitamin E breaks peroxyl-radical chains in membranes. That chemistry does not show that extra vitamin E lowers peroxidation in people. A prevention trial found more prostate cancers with 400 IU a day."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM5",
-      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
-      "dietary_input": "Vitamin E",
-      "type": null,
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-e",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "wheat-germ",
-      "food_title": "Wheat Germ",
-      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-      "material_equivalence_status": "review-required",
-      "material_equivalence_reason": "Preparation equivalence is not established.",
-      "ontology_relationship_status": "material-equivalence-review",
-      "reconciled_sources": [],
-      "mapping_status": "research-supported-provisional",
-      "food_evidence": [
-        {
-          "key": "vitamin_e_qual",
-          "label": "Vitamin E (plain toasted wheat germ)",
-          "substance_id": "vitamin-e",
-          "value": 15.99,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation_state": "toasted",
-          "source_reference": "#food-source-4",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-          "evidence_status": "supported",
-          "presence_status": "presence_and_amount_supported",
-          "verified": true,
-          "rank_eligible": false,
-          "exclude_from_recipe_sum": true,
-          "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-          "range": null,
-          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation": "toasted",
-          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "nutrition_value_reviews": [],
-          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "comparison_group": null,
-          "low": 15.99,
-          "high": 15.99,
-          "display": "15.99 mg"
-        },
-        {
-          "key": "vitamin_e_qual",
-          "label": "Vitamin E (plain toasted wheat germ)",
-          "substance_id": "vitamin-e",
-          "value": 15.99,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation_state": "toasted",
-          "source_reference": "#food-source-4",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-          "evidence_status": "supported",
-          "presence_status": "presence_and_amount_supported",
-          "verified": true,
-          "rank_eligible": false,
-          "exclude_from_recipe_sum": true,
-          "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -9365,7 +9592,7 @@
           "weitzel_selenium_phgpx_1990"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -10422,6 +10649,58 @@
         "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
       ],
       "missing_ontology_edge": "mushrooms → selenium [Mushrooms, white, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
     },
     {
       "brs": "BRS3",
@@ -12618,106 +12897,8 @@
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
+          "presence_status": "presence_and_amount_supported",
           "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F1"
-        ],
-        "citation_keys": [
-          "packer_direct_1979",
-          "niki_vitamin_2014"
-        ]
-      },
-      "preparation": null,
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Regeneration of the vitamin E radical is not a high-dose rule. A prevention trial found more prostate cancers with 400 IU of vitamin E a day."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM6",
-      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
-      "dietary_input": "Vitamin E",
-      "type": null,
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-e",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "wheat-germ",
-      "food_title": "Wheat Germ",
-      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-      "material_equivalence_status": "review-required",
-      "material_equivalence_reason": "Preparation equivalence is not established.",
-      "ontology_relationship_status": "material-equivalence-review",
-      "reconciled_sources": [],
-      "mapping_status": "research-supported-provisional",
-      "food_evidence": [
-        {
-          "key": "vitamin_e_qual",
-          "label": "Vitamin E (plain toasted wheat germ)",
-          "substance_id": "vitamin-e",
-          "value": 15.99,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation_state": "toasted",
-          "source_reference": "#food-source-4",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-          "evidence_status": "supported",
-          "presence_status": "presence_and_amount_supported",
-          "verified": true,
-          "rank_eligible": false,
-          "exclude_from_recipe_sum": true,
-          "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-          "range": null,
-          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation": "toasted",
-          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "nutrition_value_reviews": [],
-          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "comparison_group": null,
-          "low": 15.99,
-          "high": 15.99,
-          "display": "15.99 mg"
-        },
-        {
-          "key": "vitamin_e_qual",
-          "label": "Vitamin E (plain toasted wheat germ)",
-          "substance_id": "vitamin-e",
-          "value": 15.99,
-          "unit": "mg",
-          "basis": "per 100 g edible portion",
-          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-          "preparation_state": "toasted",
-          "source_reference": "#food-source-4",
-          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-          "evidence_status": "supported",
-          "presence_status": "presence_and_amount_supported",
-          "verified": true,
-          "rank_eligible": false,
-          "exclude_from_recipe_sum": true,
-          "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-          "limitations": null
         }
       ],
       "pm_evidence": {
@@ -13712,6 +13893,94 @@
       "fm": "BRS3(FM2)",
       "pm": "BRS3-FM2-PM6",
       "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin B2",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F2",
+          "PM6-F3"
+        ],
+        "citation_keys": [
+          "beutler_riboflavin_gr_1969"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b2",
+          "to": "flavin-mononucleotide",
+          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
+          "dependencies": [
+            "Functional RFK",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
+          "evidence": {
+            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
+              "https://www.rhea-db.org/rhea/14357"
+            ]
+          }
+        },
+        {
+          "from": "flavin-mononucleotide",
+          "to": "flavin-adenine-dinucleotide",
+          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
+          "dependencies": [
+            "Functional FLAD1 FAD synthase",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
+          "evidence": {
+            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
+              "https://www.rhea-db.org/rhea/17237"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Human red-cell enzyme evidence supports flavin-dependent capacity. It does not establish neuronal or whole-body recycling flux, benefit above adequacy, or equivalence between an ordinary food and a 5 mg/day supplement."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
       "dietary_input": "Selenium",
       "type": "A",
       "classification": "direct",
@@ -14115,7 +14384,7 @@
           "marcocci_selenium_thioredoxin_1997"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -15172,6 +15441,58 @@
         "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
       ],
       "missing_ontology_edge": "mushrooms → selenium [Mushrooms, white, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
     },
     {
       "brs": "BRS3",
@@ -17215,6 +17536,56 @@
       "verification_status": "pending-independent-verification"
     },
     {
+      "source_entity": "rice",
+      "target_entity": "manganese",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "manganese"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "manganese_cofid_11_867",
+            "label": "Manganese (cooked brown basmati)",
+            "substance_id": "manganese",
+            "value": 0.57,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": null,
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "comparison_group": null,
+            "low": 0.57,
+            "high": 0.57,
+            "display": "0.57 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS3-FM2-PM4"
+      ],
+      "missing_edge": "Rice → Manganese [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "salmon-roe",
       "target_entity": "manganese",
       "relationship_type": "contains",
@@ -17263,6 +17634,80 @@
       "verification_status": "pending-independent-verification"
     },
     {
+      "source_entity": "amaranth",
+      "target_entity": "iron",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "iron"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_iron",
+            "label": "Iron",
+            "substance_id": "iron",
+            "value": 2.1,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "comparison_group": null,
+            "low": 2.1,
+            "high": 2.1,
+            "display": "2.1 mg"
+          },
+          {
+            "key": "amaranth_cooked_iron",
+            "label": "Iron",
+            "substance_id": "iron",
+            "value": 2.1,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS3-FM2-PM4"
+      ],
+      "missing_edge": "Amaranth → Iron [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "nori",
       "target_entity": "iron",
       "relationship_type": "material-equivalence-review",
@@ -17306,141 +17751,6 @@
         "BRS3-FM2-PM4"
       ],
       "missing_edge": "Nori → Iron [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
-      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
-      "verification_status": "requires-material-equivalence-review"
-    },
-    {
-      "source_entity": "wheat-germ",
-      "target_entity": "vitamin-e",
-      "relationship_type": "material-equivalence-review",
-      "canonical_ids": {
-        "food": "wheat-germ",
-        "substance": "vitamin-e"
-      },
-      "candidate_food": "Wheat Germ",
-      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-      "preparation": "toasted",
-      "evidence": [
-        [
-          {
-            "key": "vitamin_e_qual",
-            "label": "Vitamin E (plain toasted wheat germ)",
-            "substance_id": "vitamin-e",
-            "value": 15.99,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_reference": "#food-source-4",
-            "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-            "evidence_status": "supported",
-            "presence_status": "presence_and_amount_supported",
-            "verified": true,
-            "rank_eligible": false,
-            "exclude_from_recipe_sum": true,
-            "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-            "range": null,
-            "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation": "toasted",
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "nutrition_value_reviews": [],
-            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "comparison_group": null,
-            "low": 15.99,
-            "high": 15.99,
-            "display": "15.99 mg"
-          },
-          {
-            "key": "vitamin_e_qual",
-            "label": "Vitamin E (plain toasted wheat germ)",
-            "substance_id": "vitamin-e",
-            "value": 15.99,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_reference": "#food-source-4",
-            "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-            "evidence_status": "supported",
-            "presence_status": "presence_and_amount_supported",
-            "verified": true,
-            "rank_eligible": false,
-            "exclude_from_recipe_sum": true,
-            "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "limitations": null
-          }
-        ],
-        [
-          {
-            "key": "vitamin_e_qual",
-            "label": "Vitamin E (plain toasted wheat germ)",
-            "substance_id": "vitamin-e",
-            "value": 15.99,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_reference": "#food-source-4",
-            "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-            "evidence_status": "supported",
-            "presence_status": "presence_and_amount_supported",
-            "verified": true,
-            "rank_eligible": false,
-            "exclude_from_recipe_sum": true,
-            "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-            "range": null,
-            "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation": "toasted",
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "nutrition_value_reviews": [],
-            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "comparison_group": null,
-            "low": 15.99,
-            "high": 15.99,
-            "display": "15.99 mg"
-          },
-          {
-            "key": "vitamin_e_qual",
-            "label": "Vitamin E (plain toasted wheat germ)",
-            "substance_id": "vitamin-e",
-            "value": 15.99,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_reference": "#food-source-4",
-            "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
-            "evidence_status": "supported",
-            "presence_status": "presence_and_amount_supported",
-            "verified": true,
-            "rank_eligible": false,
-            "exclude_from_recipe_sum": true,
-            "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
-            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
-            "limitations": null
-          }
-        ]
-      ],
-      "affected_pms": [
-        "BRS3-FM2-PM5",
-        "BRS3-FM2-PM6"
-      ],
-      "missing_edge": "Wheat Germ → Vitamin E (Tocopherols/Tocotrienols) [Cereals ready-to-eat, wheat germ, toasted, plain; toasted]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
     },
@@ -19008,14 +19318,14 @@
           "substance_title": "Selenium"
         },
         {
-          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "selenium",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -20540,7 +20850,7 @@
               "key": "usda_173896_selenium",
               "label": "Selenium",
               "substance_id": "selenium",
-              "value": 65.0,
+              "value": 65,
               "unit": "µg",
               "basis": "per 100 g edible portion",
               "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
@@ -20560,8 +20870,8 @@
               "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
               "preparation": "toasted",
               "display": "65.0 µg",
-              "low": 65.0,
-              "high": 65.0
+              "low": 65,
+              "high": 65
             }
           ],
           "presence_records": [
@@ -21569,14 +21879,14 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "zinc",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -25843,6 +26153,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Manganese"
         },
         {
@@ -26428,6 +26739,116 @@
           "substance_title": "Manganese"
         },
         {
+          "id": "rice::manganese::cooked brown basmati rice::raw",
+          "substance_id": "manganese",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "manganese_cofid_11_867",
+              "label": "Manganese (cooked brown basmati)",
+              "substance_id": "manganese",
+              "value": 0.57,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "comparison_group": null,
+              "low": 0.57,
+              "high": 0.57,
+              "display": "0.57 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "manganese_cofid_11_867",
+              "label": "Manganese (cooked brown basmati)",
+              "substance_id": "manganese",
+              "value": 0.57,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "evidence": null,
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "manganese_cofid_11_867",
+              "label": "Manganese (cooked brown basmati)",
+              "substance_id": "manganese",
+              "value": 0.57,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": null,
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+              "comparison_group": null,
+              "low": 0.57,
+              "high": 0.57,
+              "display": "0.57 mg"
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Manganese"
+        },
+        {
           "id": "salmon-roe::manganese::chum salmon oncorhynchus keta salted roe ikura::salted",
           "substance_id": "manganese",
           "food_id": "salmon-roe",
@@ -26583,6 +27004,7 @@
       "coverage_warnings": [
         "Chicory Root → Manganese: food ontology link pending.",
         "Nori → Manganese: food ontology link pending.",
+        "Rice → Manganese [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
         "Salmon Roe → Manganese: food ontology link pending."
       ]
     },
@@ -26884,6 +27306,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Iron"
         },
         {
@@ -30076,6 +30499,142 @@
           "substance_title": "Iron"
         },
         {
+          "id": "amaranth::iron::amaranth grain cooked::cooked",
+          "substance_id": "iron",
+          "food_id": "amaranth",
+          "food_title": "Amaranth",
+          "food_page": "/docs/foods/amaranth",
+          "food_record": "docs/foods/amaranth.md",
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "amaranth_cooked_iron",
+              "label": "Iron",
+              "substance_id": "iron",
+              "value": 2.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "comparison_group": null,
+              "low": 2.1,
+              "high": 2.1,
+              "display": "2.1 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "amaranth_cooked_iron",
+              "label": "Iron",
+              "substance_id": "iron",
+              "value": 2.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "amaranth_cooked_iron",
+              "label": "Iron",
+              "substance_id": "iron",
+              "value": 2.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "comparison_group": null,
+              "low": 2.1,
+              "high": 2.1,
+              "display": "2.1 mg"
+            },
+            {
+              "key": "amaranth_cooked_iron",
+              "label": "Iron",
+              "substance_id": "iron",
+              "value": 2.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Iron"
+        },
+        {
           "id": "nori::iron::purple laver porphyra spp dried toasted::dried",
           "substance_id": "iron",
           "food_id": "nori",
@@ -30159,6 +30718,7 @@
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
+        "Amaranth → Iron [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
         "Nori → Iron [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
@@ -31685,14 +32245,14 @@
           "substance_title": "Selenium"
         },
         {
-          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "selenium",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -33217,7 +33777,7 @@
               "key": "usda_173896_selenium",
               "label": "Selenium",
               "substance_id": "selenium",
-              "value": 65.0,
+              "value": 65,
               "unit": "µg",
               "basis": "per 100 g edible portion",
               "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
@@ -33237,8 +33797,8 @@
               "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
               "preparation": "toasted",
               "display": "65.0 µg",
-              "low": 65.0,
-              "high": 65.0
+              "low": 65,
+              "high": 65
             }
           ],
           "presence_records": [
@@ -37584,7 +38144,7 @@
           "mapping_status": "verified",
           "relationship": "contains",
           "delivery": "precursor-source",
-          "substance_title": "Vitamin B2"
+          "substance_title": "Vitamin B2 (Riboflavin)"
         }
       ],
       "food_target_reconciliations": [],
@@ -38223,14 +38783,14 @@
           "substance_title": "Selenium"
         },
         {
-          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "selenium",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -39755,7 +40315,7 @@
               "key": "usda_173896_selenium",
               "label": "Selenium",
               "substance_id": "selenium",
-              "value": 65.0,
+              "value": 65,
               "unit": "µg",
               "basis": "per 100 g edible portion",
               "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
@@ -39775,8 +40335,8 @@
               "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
               "preparation": "toasted",
               "display": "65.0 µg",
-              "low": 65.0,
-              "high": 65.0
+              "low": 65,
+              "high": 65
             }
           ],
           "presence_records": [
@@ -43651,6 +44211,154 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+      "substance_id": "magnesium",
+      "food_id": "amaranth",
+      "food_title": "Amaranth",
+      "food_page": "/docs/foods/amaranth",
+      "food_record": "docs/foods/amaranth.md",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "amaranth::iron::amaranth grain cooked::cooked",
+      "substance_id": "iron",
+      "food_id": "amaranth",
+      "food_title": "Amaranth",
+      "food_page": "/docs/foods/amaranth",
+      "food_record": "docs/foods/amaranth.md",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "comparison_group": null,
+          "low": 2.1,
+          "high": 2.1,
+          "display": "2.1 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -61994,14 +62702,14 @@
       "qualification": []
     },
     {
-      "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen",
+      "id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "substance_id": "selenium",
       "food_id": "crab",
       "food_title": "Crab",
       "food_page": "/docs/foods/crab",
       "food_record": "docs/foods/crab.md",
       "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "species": null,
       "product": null,
       "edible_part": null,
@@ -62025,14 +62733,14 @@
       "qualification": []
     },
     {
-      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "substance_id": "zinc",
       "food_id": "crab",
       "food_title": "Crab",
       "food_page": "/docs/foods/crab",
       "food_record": "docs/foods/crab.md",
       "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "species": null,
       "product": null,
       "edible_part": null,
@@ -88372,6 +89080,150 @@
       "qualification": []
     },
     {
+      "id": "rice::manganese::cooked brown basmati rice::raw",
+      "substance_id": "manganese",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "comparison_group": null,
+          "low": 0.57,
+          "high": 0.57,
+          "display": "0.57 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "evidence": null,
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "rice::magnesium::cooked brown basmati rice::raw",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": null,
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": null,
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "romaine-lettuce::zinc::lettuce cos or romaine raw::raw",
       "substance_id": "zinc",
       "food_id": "romaine-lettuce",
@@ -103652,6 +104504,346 @@
       "qualification": []
     },
     {
+      "id": "wheat-germ::manganese::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "manganese",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_manganese",
+          "label": "Manganese",
+          "substance_id": "manganese",
+          "value": 19.956,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814359",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "comparison_group": null,
+          "low": 19.956,
+          "high": 19.956,
+          "display": "19.956 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Manganese",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_manganese",
+          "label": "Manganese",
+          "substance_id": "manganese",
+          "value": 19.956,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814359",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "magnesium",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "comparison_group": null,
+          "low": 320,
+          "high": 320,
+          "display": "320 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "selenium",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_selenium",
+          "label": "Selenium",
+          "substance_id": "selenium",
+          "value": 65,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814408",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "comparison_group": null,
+          "low": 0.065,
+          "high": 0.065,
+          "display": "65 µg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_selenium",
+          "label": "Selenium",
+          "substance_id": "selenium",
+          "value": 65,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814408",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "zinc",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "comparison_group": null,
+          "low": 16.67,
+          "high": 16.67,
+          "display": "16.67 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified",
       "substance_id": "vitamin-e",
       "food_id": "wheat-germ",
@@ -103676,7 +104868,7 @@
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
+          "presence_status": "presence_and_amount_supported",
           "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
         }
       ],
@@ -104498,6 +105690,68 @@
       "qualification": []
     },
     {
+      "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+      "substance_id": "vitamin-b2",
+      "food_id": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_page": "/docs/foods/whey-protein",
+      "food_record": "docs/foods/whey-protein.md",
+      "material": "Beverages, Protein powder whey based",
+      "preparation": "Beverages, Protein powder whey based",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin%20B2",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+      "substance_id": "magnesium",
+      "food_id": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_page": "/docs/foods/whey-protein",
+      "food_record": "docs/foods/whey-protein.md",
+      "material": "Beverages, Protein powder whey based",
+      "preparation": "Beverages, Protein powder whey based",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "whey-protein::iron::beverages protein powder whey based::unspecified",
       "substance_id": "iron",
       "food_id": "whey-protein",
@@ -104988,7 +106242,9 @@
         "amaranth::zinc::amaranth grain uncooked::uncooked",
         "amaranth::selenium::amaranth grain uncooked::uncooked",
         "amaranth::vitamin-e::amaranth grain uncooked::uncooked",
-        "amaranth::vitamin-c::amaranth grain uncooked::uncooked"
+        "amaranth::vitamin-c::amaranth grain uncooked::uncooked",
+        "amaranth::magnesium::amaranth grain cooked::cooked",
+        "amaranth::iron::amaranth grain cooked::cooked"
       ]
     },
     {
@@ -106962,8 +108218,8 @@
       ],
       "shared_pools": [],
       "sources": [
-        "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen",
-        "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+        "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat",
+        "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
         "crab::iron::snow crab legs only frozen::frozen",
         "crab::magnesium::snow crab legs only frozen::frozen",
         "crab::zinc::snow crab legs only frozen::frozen",
@@ -109800,7 +111056,9 @@
         "rice::manganese::rice white long grain regular raw unenriched::raw",
         "rice::vitamin-b2::rice white long grain regular raw unenriched::raw",
         "rice::zinc::rice white long grain regular raw unenriched::raw",
-        "rice::selenium::rice white long grain regular raw unenriched::raw"
+        "rice::selenium::rice white long grain regular raw unenriched::raw",
+        "rice::manganese::cooked brown basmati rice::raw",
+        "rice::magnesium::cooked brown basmati rice::raw"
       ]
     },
     {
@@ -111437,14 +112695,14 @@
       "title": "Wheat Germ",
       "page": "/docs/foods/wheat-germ",
       "substance_ids": [
+        "manganese",
+        "magnesium",
+        "selenium",
+        "zinc",
         "vitamin-e",
         "vitamin-b2",
         "iron",
-        "magnesium",
-        "copper",
-        "manganese",
-        "zinc",
-        "selenium"
+        "copper"
       ],
       "unique_dietary_inputs": [
         "selenium",
@@ -111464,6 +112722,10 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::manganese::cereals ready to eat wheat germ toasted plain::toasted",
+        "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+        "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+        "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified",
         "wheat-germ::vitamin-b2::wheat germ crude::unspecified",
         "wheat-germ::iron::wheat germ crude::unspecified",
@@ -111522,10 +112784,10 @@
       "title": "Whey Protein",
       "page": "/docs/foods/whey-protein",
       "substance_ids": [
-        "iron",
-        "magnesium",
-        "copper",
         "vitamin-b2",
+        "magnesium",
+        "iron",
+        "copper",
         "zinc",
         "selenium"
       ],
@@ -111545,6 +112807,8 @@
       ],
       "shared_pools": [],
       "sources": [
+        "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+        "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
         "whey-protein::iron::beverages protein powder whey based::unspecified",
         "whey-protein::magnesium::beverages protein powder whey based::unspecified",
         "whey-protein::copper::beverages protein powder whey based::unspecified",
@@ -111728,9 +112992,9 @@
     },
     "unique_dietary_substances": 14,
     "unique_shared_pools": 1,
-    "food_source_materials": 1266,
-    "quantified_observations": 1219,
-    "qualitative_materials": 57,
+    "food_source_materials": 1276,
+    "quantified_observations": 1227,
+    "qualitative_materials": 67,
     "gaps": 5,
     "conflicts": 0
   }

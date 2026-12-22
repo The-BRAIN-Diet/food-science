@@ -2,6 +2,47 @@
   "manuscript_rows": [
     {
       "brs": "BRS-X",
+      "fm": "BRS-X(Circadian-FM1)",
+      "pm": "BRS-X(Circadian-FM1-PM1)",
+      "biological_mechanism": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+      "dietary_input": "Caffeine",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "caffeine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "unresolved"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": null,
+      "food_title": null,
+      "food_material": null,
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "unresolved",
+      "food_evidence": null,
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F4"
+        ],
+        "citation_keys": [
+          "burke_effects_2015"
+        ]
+      },
+      "preparation": null,
+      "delivery": null,
+      "conversion_pathway": [],
+      "limitations": [
+        "Five healthy adults after two weeks of caffeine abstinence; one human dose and timing. Capsules, not a tested coffee preparation. Phase delay is not reduced melatonin synthesis, universal harm, improved sleep or ADHD efficacy. No validated avoidance cutoff, chronic-use response or human dose-response curve. Bright-light plus caffeine was not significantly different from bright-light placebo (p=0.26)."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
       "fm": "BRS-X(ECS-FM1)",
       "pm": "BRS-X(ECS-PM1)",
       "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
@@ -616,7 +657,7 @@
           "magotti_nape_pld_2015"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -2254,6 +2295,58 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "kevala_synaptamide_precursors_2020"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -2443,6 +2536,111 @@
         "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        },
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "kevala_synaptamide_precursors_2020"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
+      ],
+      "missing_ontology_edge": "oysters → dha-docosahexaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     },
     {
       "brs": "BRS-X",
@@ -2939,6 +3137,59 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/EPA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2"
+        ],
+        "citation_keys": [
+          "pu_fatty_acid_ethanolamides_2016",
+          "yang_omega3_endocannabinoids_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "EPA (Eicosapentaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -3132,6 +3383,112 @@
         "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "EPA (Eicosapentaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 876,
+          "high": 876,
+          "display": "876 mg"
+        },
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2"
+        ],
+        "citation_keys": [
+          "pu_fatty_acid_ethanolamides_2016",
+          "yang_omega3_endocannabinoids_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
+      ],
+      "missing_ontology_edge": "oysters → epa-eicosapentaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     },
     {
       "brs": "BRS-X",
@@ -3725,7 +4082,7 @@
           "shaffer_androgen_dbd_2004"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -4834,11 +5191,182 @@
       "missing_ontology_edge": null
     }
   ],
-  "cursor_queue": [],
+  "cursor_queue": [
+    {
+      "source_entity": "oysters",
+      "target_entity": "dha-docosahexaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "dha-docosahexaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 500,
+            "high": 500,
+            "display": "500 mg"
+          },
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS-X(ECS-PM2)"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains dha-docosahexaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "oysters",
+      "target_entity": "epa-eicosapentaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "epa-eicosapentaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "epa_cooked_usda_174250",
+            "label": "EPA (cooked Pacific oysters)",
+            "substance_id": "epa-eicosapentaenoic-acid",
+            "value": 876,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 876,
+            "high": 876,
+            "display": "876 mg"
+          },
+          {
+            "key": "epa_cooked_usda_174250",
+            "label": "EPA (cooked Pacific oysters)",
+            "substance_id": "epa-eicosapentaenoic-acid",
+            "value": 876,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS-X(ECS-PM2)"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains epa-eicosapentaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    }
+  ],
   "pattern_candidates": [],
   "scope": "BRS-X",
   "schema_version": 4,
-  "source_revision": 1794679879854.0771,
+  "source_revision": 0,
   "pilot_pms": [
     "BRS-X(Circadian-FM1-PM1)",
     "BRS-X(Circadian-FM1-PM2)",
@@ -4857,6 +5385,107 @@
     "BRS-X(Hormones-PM7)"
   ],
   "relationships": [
+    {
+      "operation": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+      "scientific_assessment": {
+        "atom_id": "PM1-DIT-1",
+        "status": "admitted",
+        "type": "B",
+        "classification": "direct",
+        "operation": "Synchronise the central circadian clock with the external light–dark cycle through retinal light signals.",
+        "mechanism_engagement": {
+          "status": "established",
+          "statement": "Circadian phase modulation measured by subsequent melatonin onset; negative/disruptive direction at this evening exposure. Molecular mediation in humans remains unconfirmed.",
+          "sources": [
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ]
+        },
+        "dietary_exposure": {
+          "status": "established",
+          "statement": "Oral 2.9 mg/kg caffeine capsules, three hours before habitual bedtime; no ordinary beverage equivalence asserted.",
+          "sources": [
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ]
+        },
+        "food_target_research": {
+          "completed": true,
+          "sources_examined": [
+            "registry/substances.json",
+            "docs/substances/bioactive-compounds/alkaloids/caffeine.md",
+            "https://doi.org/10.1126/scitranslmed.aac5125"
+          ],
+          "sufficient_coverage_rationale": "Existing ontology identity and the recorded Burke 2015 capsule exposure were examined. This bounded admission concerns caffeine itself, not a specific coffee, tea or food preparation. No food-composition value, beverage equivalence, food-source edge or ranking is projected. The existing source coverage is sufficient for this capsule-specific relationship; any later food mapping requires its own preparation-specific composition evidence."
+        },
+        "reviewed_on": "2026-11-16",
+        "scope": "Owner-approved bounded disruptive regulation. Canonical caffeine identity resolved; no food or ranking projection.",
+        "canonical_substance_id": "caffeine"
+      },
+      "historical_admission": false,
+      "source_identity": null,
+      "id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "brs": "BRS-X",
+      "fm": "BRS-X(Circadian-FM1)",
+      "pm": "BRS-X(Circadian-FM1-PM1)",
+      "pm_page": "/docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment",
+      "input": "Caffeine",
+      "input_type": "regulatory modulator",
+      "relationship_type": {
+        "layer": "dietary-requirement",
+        "classification": "direct",
+        "mode": "state-regulation",
+        "addressability": "direct",
+        "claim_ceiling": "modulation-demonstrated"
+      },
+      "biological_role": "Oral caffeine (2.9 mg/kg), three hours before habitual bedtime, delayed subsequent dim-light melatonin onset by approximately 40 minutes relative to dim-light placebo.",
+      "dietary_input": true,
+      "dietary_input_note": "Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established.",
+      "dietary_input_flags": [],
+      "accounting": "A",
+      "accounting_label": "PM-owned dietary relationship",
+      "upstream": [],
+      "pool_references": [],
+      "members": [],
+      "substance_id": "caffeine",
+      "substance_page": "/docs/substances/bioactive-compounds/alkaloids/caffeine",
+      "identity_status": "resolved",
+      "network_activation": null,
+      "projection_status": null,
+      "source_record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx#dietary_input_traceability/PM1-DIT-1",
+      "evidence": {
+        "finding_ids": [
+          "PM1-F4"
+        ],
+        "citation_keys": [
+          "burke_effects_2015"
+        ]
+      },
+      "limitation": "Five healthy adults after two weeks of caffeine abstinence; one human dose and timing. Capsules, not a tested coffee preparation. Phase delay is not reduced melatonin synthesis, universal harm, improved sleep or ADHD efficacy. No validated avoidance cutoff, chronic-use response or human dose-response curve. Bright-light plus caffeine was not significantly different from bright-light placebo (p=0.26).",
+      "derived_target_atom_id": null,
+      "derived_target": null,
+      "qualification": "Owner-approved Type B — Regulation; negative/disruptive direction, bounded to tested exposure. Not a requirement or recommendation to consume caffeine. Ordinary-food efficacy is not established.",
+      "presentations": [
+        {
+          "label": "Caffeine — potential disruption of circadian timing",
+          "section": "3.1.1"
+        }
+      ],
+      "relationship_owner": "BRS-X(Circadian-FM1-PM1)",
+      "canonical_supply_owner": [],
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "admission_errors": [],
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "unresolved"
+      },
+      "food_target_mapping": "unresolved",
+      "food_targets": [],
+      "food_target_reconciliations": [],
+      "coverage_warnings": [
+        "Caffeine: Food ontology coverage unresolved."
+      ]
+    },
     {
       "operation": "Support the body's capacity to synthesise melatonin from serotonin through the availability of essential precursors and the activity of its biosynthetic enzymes.",
       "scientific_assessment": {
@@ -6091,14 +6720,14 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "zinc",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -8347,32 +8976,6 @@
               "low": 136,
               "high": 136,
               "display": "136 mg"
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "range": null,
-              "material": "Mollusks, oyster, eastern, wild, raw",
-              "preparation": "raw",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 500,
-              "high": 500,
-              "display": "500 mg"
             }
           ],
           "presence_records": [
@@ -8385,22 +8988,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-            },
-            {
-              "key": "dha_mg",
-              "label": "DHA",
-              "value": 500,
-              "unit": "mg",
-              "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-              "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-              "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "presence_status": "qualitative",
-              "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
             }
           ],
           "qualification": [],
@@ -8419,6 +9006,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "DHA (Docosahexaenoic Acid)"
         },
         {
@@ -8490,6 +9078,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "Salted chum-salmon ikura contains 2,000 mg DHA per 100 g."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 1457,
+              "high": 1457,
+              "display": "1457 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "dha_cooked_usda_175168",
+              "label": "DHA (cooked salmon)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 1457,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/DHA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -8763,10 +9471,170 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "DHA (Docosahexaenoic Acid)"
+        },
+        {
+          "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "food_id": "oysters",
+          "food_title": "Oysters",
+          "food_page": "/docs/foods/oysters",
+          "food_record": "docs/foods/oysters.md",
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 500,
+              "high": 500,
+              "display": "500 mg"
+            },
+            {
+              "key": "dha_cooked_usda_174250",
+              "label": "DHA (cooked Pacific oysters)",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "value": 500,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "DHA (Docosahexaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "coverage_warnings": [
+        "Oysters → DHA (Docosahexaenoic Acid) [Mollusks, oyster, Pacific, cooked, moist heat; cooked]: food ontology link pending."
+      ]
     },
     {
       "operation": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
@@ -9383,32 +10251,6 @@
               "low": 177,
               "high": 177,
               "display": "177 mg"
-            },
-            {
-              "key": "epa_mg",
-              "label": "EPA",
-              "value": 876,
-              "unit": "mg",
-              "notes": "Species and cooking method shift long-chain omega-3 totals; values are indicative.",
-              "source_note": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "range": null,
-              "material": "Mollusks, oyster, eastern, wild, raw",
-              "preparation": "raw",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-              "rank_eligible": false,
-              "comparison_group": null,
-              "low": 876,
-              "high": 876,
-              "display": "876 mg"
             }
           ],
           "presence_records": [
@@ -9421,22 +10263,6 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "USDA FoodData Central reports EPA in Mollusks, oyster, eastern, wild, raw."
-            },
-            {
-              "key": "epa_mg",
-              "label": "EPA",
-              "value": 876,
-              "unit": "mg",
-              "notes": "Species and cooking method shift long-chain omega-3 totals; values are indicative.",
-              "source_note": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-              "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-              "source_reference": "#food-source-3",
-              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-              "evidence": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-              "presence_status": "qualitative",
-              "limitations": "Species and cooking method shift long-chain omega-3 totals; values are indicative."
             }
           ],
           "qualification": [],
@@ -9455,6 +10281,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "EPA (Eicosapentaenoic Acid)"
         },
         {
@@ -9526,6 +10353,126 @@
               "relationship_type": "contains",
               "presence_status": "presence_and_amount_supported",
               "limitations": "Salted chum-salmon ikura contains 1,600 mg EPA per 100 g."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "EPA (Eicosapentaenoic Acid)"
+        },
+        {
+          "id": "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "food_id": "salmon",
+          "food_title": "Salmon",
+          "food_page": "/docs/foods/salmon",
+          "food_record": "docs/foods/salmon.md",
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "range": null,
+              "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation": "cooked",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "nutrition_value_reviews": [
+                {
+                  "title": "Astaxanthin amount: citation attachment pending",
+                  "substance_id": "astaxanthin",
+                  "section": "Bioactive compounds",
+                  "correction_status": "pending",
+                  "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+                  "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+                }
+              ],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "id": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "comparison_group": null,
+              "low": 690,
+              "high": 690,
+              "display": "690 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            },
+            {
+              "key": "epa_cooked_usda_175168",
+              "label": "EPA (cooked salmon)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 690,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 175168,
+                "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+              "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/salmon.md#substance_relationships/EPA",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           ],
           "delivery": "direct-input-source",
@@ -9799,10 +10746,170 @@
           ],
           "delivery": "direct-input-source",
           "substance_title": "EPA (Eicosapentaenoic Acid)"
+        },
+        {
+          "id": "oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "food_id": "oysters",
+          "food_title": "Oysters",
+          "food_page": "/docs/foods/oysters",
+          "food_record": "docs/foods/oysters.md",
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "epa_cooked_usda_174250",
+              "label": "EPA (cooked Pacific oysters)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 876,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 876,
+              "high": 876,
+              "display": "876 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "epa_cooked_usda_174250",
+              "label": "EPA (cooked Pacific oysters)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 876,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "epa_cooked_usda_174250",
+              "label": "EPA (cooked Pacific oysters)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 876,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "range": null,
+              "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation": "cooked",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "comparison_group": null,
+              "low": 876,
+              "high": 876,
+              "display": "876 mg"
+            },
+            {
+              "key": "epa_cooked_usda_174250",
+              "label": "EPA (cooked Pacific oysters)",
+              "substance_id": "epa-eicosapentaenoic-acid",
+              "value": 876,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+              "preparation_state": "cooked",
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 174250,
+                "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+              },
+              "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+              "source_reference": "#food-source-3",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+              "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+              "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "distinct",
+          "ontology_relationship_status": "missing-context-edge",
+          "display_material_context": true,
+          "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+          "substance_title": "EPA (Eicosapentaenoic Acid)"
         }
       ],
       "food_target_reconciliations": [],
-      "coverage_warnings": []
+      "coverage_warnings": [
+        "Oysters → EPA (Eicosapentaenoic Acid) [Mollusks, oyster, Pacific, cooked, moist heat; cooked]: food ontology link pending."
+      ]
     },
     {
       "operation": "Preserve endocannabinoid signalling duration by limiting FAAH-mediated degradation of anandamide and related NAEs.",
@@ -11350,14 +12457,14 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "zinc",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -13047,6 +14154,11 @@
   ],
   "rows": [
     {
+      "row_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1::gap",
+      "relationship_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "food_source_id": null
+    },
+    {
       "row_id": "BRS-X(Circadian-FM1-PM3)::PM3-DIT-1::pumpkin-seeds::tryptophan::seeds pumpkin and squash seed kernels dried::dried",
       "relationship_id": "BRS-X(Circadian-FM1-PM3)::PM3-DIT-1",
       "food_source_id": "pumpkin-seeds::tryptophan::seeds pumpkin and squash seed kernels dried::dried"
@@ -13312,9 +14424,9 @@
       "food_source_id": "corn::zinc::corn sweet yellow raw::raw"
     },
     {
-      "row_id": "BRS-X(ECS-PM1)::PM1-DIT-3::crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "row_id": "BRS-X(ECS-PM1)::PM1-DIT-3::crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "relationship_id": "BRS-X(ECS-PM1)::PM1-DIT-3",
-      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
     },
     {
       "row_id": "BRS-X(ECS-PM1)::PM1-DIT-3::crab::zinc::snow crab legs only frozen::frozen",
@@ -13807,6 +14919,11 @@
       "food_source_id": "watermelon::zinc::watermelon raw::raw"
     },
     {
+      "row_id": "BRS-X(ECS-PM1)::PM1-DIT-3::wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "relationship_id": "BRS-X(ECS-PM1)::PM1-DIT-3",
+      "food_source_id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted"
+    },
+    {
       "row_id": "BRS-X(ECS-PM1)::PM1-DIT-3::wheat-germ::zinc::wheat germ crude::unspecified",
       "relationship_id": "BRS-X(ECS-PM1)::PM1-DIT-3",
       "food_source_id": "wheat-germ::zinc::wheat germ crude::unspecified"
@@ -13907,9 +15024,19 @@
       "food_source_id": "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw"
     },
     {
+      "row_id": "BRS-X(ECS-PM2)::PM2-DIT-1::oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-1",
+      "food_source_id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
+    },
+    {
       "row_id": "BRS-X(ECS-PM2)::PM2-DIT-1::salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
       "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-1",
       "food_source_id": "salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted"
+    },
+    {
+      "row_id": "BRS-X(ECS-PM2)::PM2-DIT-1::salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-1",
+      "food_source_id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked"
     },
     {
       "row_id": "BRS-X(ECS-PM2)::PM2-DIT-1::salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
@@ -14017,9 +15144,19 @@
       "food_source_id": "oysters::epa-eicosapentaenoic-acid::mollusks oyster eastern wild raw::raw"
     },
     {
+      "row_id": "BRS-X(ECS-PM2)::PM2-DIT-2::oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-2",
+      "food_source_id": "oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
+    },
+    {
       "row_id": "BRS-X(ECS-PM2)::PM2-DIT-2::salmon-roe::epa-eicosapentaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
       "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-2",
       "food_source_id": "salmon-roe::epa-eicosapentaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted"
+    },
+    {
+      "row_id": "BRS-X(ECS-PM2)::PM2-DIT-2::salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "relationship_id": "BRS-X(ECS-PM2)::PM2-DIT-2",
+      "food_source_id": "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked"
     },
     {
       "row_id": "BRS-X(ECS-PM2)::PM2-DIT-2::salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed raw::raw",
@@ -14332,9 +15469,9 @@
       "food_source_id": "corn::zinc::corn sweet yellow raw::raw"
     },
     {
-      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-1::crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-1::crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-1",
-      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
     },
     {
       "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-1::crab::zinc::snow crab legs only frozen::frozen",
@@ -14827,6 +15964,11 @@
       "food_source_id": "watermelon::zinc::watermelon raw::raw"
     },
     {
+      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-1::wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-1",
+      "food_source_id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted"
+    },
+    {
       "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-1::wheat-germ::zinc::wheat germ crude::unspecified",
       "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-1",
       "food_source_id": "wheat-germ::zinc::wheat germ crude::unspecified"
@@ -15077,9 +16219,9 @@
       "food_source_id": "corn::zinc::corn sweet yellow raw::raw"
     },
     {
-      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR::crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR::crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR",
-      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+      "food_source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
     },
     {
       "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR::crab::zinc::snow crab legs only frozen::frozen",
@@ -15572,6 +16714,11 @@
       "food_source_id": "watermelon::zinc::watermelon raw::raw"
     },
     {
+      "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR::wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR",
+      "food_source_id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted"
+    },
+    {
       "row_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR::wheat-germ::zinc::wheat germ crude::unspecified",
       "relationship_id": "BRS-X(Hormones-PM5)::PM5-DIT-RECOVERY-ZINC-RECEPTOR",
       "food_source_id": "wheat-germ::zinc::wheat germ crude::unspecified"
@@ -15598,6 +16745,30 @@
     }
   ],
   "substances": [
+    {
+      "id": "caffeine",
+      "title": "Caffeine",
+      "aliases": [
+        "1,3,7-Trimethylxanthine",
+        1,
+        3,
+        "7-Trimethylxanthine"
+      ],
+      "page": "/docs/substances/bioactive-compounds/alkaloids/caffeine",
+      "record": "registry/substances.json#caffeine",
+      "exists": true,
+      "dietary_accounted": true,
+      "relationships": [
+        "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1"
+      ],
+      "food_source_ids": [],
+      "selection": {
+        "ranked": false,
+        "qualification": "No food-source mappings for this preparation.",
+        "comparison_group": null,
+        "source_ids": []
+      }
+    },
     {
       "id": "tryptophan",
       "title": "Tryptophan",
@@ -15749,7 +16920,7 @@
         "cod::zinc::fish cod atlantic raw::raw",
         "coffee::zinc::beverages coffee brewed breakfast blend::unspecified",
         "corn::zinc::corn sweet yellow raw::raw",
-        "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+        "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
         "crab::zinc::snow crab legs only frozen::frozen",
         "cranberries::zinc::cranberries raw::raw",
         "cucumber::zinc::cucumber with peel raw::raw",
@@ -15848,6 +17019,7 @@
         "wasabi::zinc::wasabi root raw::raw",
         "watercress::zinc::watercress raw::raw",
         "watermelon::zinc::watermelon raw::raw",
+        "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::zinc::wheat germ crude::unspecified",
         "wheat::zinc::wheat hard red winter::unspecified",
         "whey-protein::zinc::beverages protein powder whey based::unspecified",
@@ -15899,7 +17071,9 @@
         "mackerel::dha-docosahexaenoic-acid::fish mackerel atlantic raw::raw",
         "mussels::dha-docosahexaenoic-acid::mollusks mussel blue raw::raw",
         "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw",
+        "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
         "salmon-roe::dha-docosahexaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "sardines::dha-docosahexaenoic-acid::fish sardine atlantic canned in oil drained solids with bone::canned",
         "scallops::dha-docosahexaenoic-acid::mollusks scallop mixed species raw::raw",
@@ -15952,7 +17126,9 @@
         "mackerel::epa-eicosapentaenoic-acid::fish mackerel atlantic raw::raw",
         "mussels::epa-eicosapentaenoic-acid::mollusks mussel blue raw::raw",
         "oysters::epa-eicosapentaenoic-acid::mollusks oyster eastern wild raw::raw",
+        "oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
         "salmon-roe::epa-eicosapentaenoic-acid::chum salmon oncorhynchus keta salted roe ikura::salted",
+        "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed raw::raw",
         "sardines::epa-eicosapentaenoic-acid::fish sardine atlantic canned in oil drained solids with bone::canned",
         "scallops::epa-eicosapentaenoic-acid::mollusks scallop mixed species raw::raw",
@@ -19032,14 +20208,14 @@
       "qualification": []
     },
     {
-      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "substance_id": "zinc",
       "food_id": "crab",
       "food_title": "Crab",
       "food_page": "/docs/foods/crab",
       "food_record": "docs/foods/crab.md",
       "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "species": null,
       "product": null,
       "edible_part": null,
@@ -22091,32 +23267,6 @@
           "low": 136,
           "high": 136,
           "display": "136 mg"
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "range": null,
-          "material": "Mollusks, oyster, eastern, wild, raw",
-          "preparation": "raw",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "verified": true,
-          "nutrition_value_reviews": [],
-          "limitations": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "rank_eligible": false,
-          "comparison_group": null,
-          "low": 500,
-          "high": 500,
-          "display": "500 mg"
         }
       ],
       "presence_records": [
@@ -22129,22 +23279,6 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports DHA in Mollusks, oyster, eastern, wild, raw."
-        },
-        {
-          "key": "dha_mg",
-          "label": "DHA",
-          "value": 500,
-          "unit": "mg",
-          "notes": "Often comparable to EPA in Pacific species; check species-specific compositional tables.",
-          "source_note": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
-          "evidence": "DHA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~500 mg DHA per 100 g (0.425 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~193 mg DHA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "presence_status": "qualitative",
-          "limitations": "Often comparable to EPA in Pacific species; check species-specific compositional tables."
         }
       ],
       "qualification": []
@@ -22191,32 +23325,6 @@
           "low": 177,
           "high": 177,
           "display": "177 mg"
-        },
-        {
-          "key": "epa_mg",
-          "label": "EPA",
-          "value": 876,
-          "unit": "mg",
-          "notes": "Species and cooking method shift long-chain omega-3 totals; values are indicative.",
-          "source_note": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "range": null,
-          "material": "Mollusks, oyster, eastern, wild, raw",
-          "preparation": "raw",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-          "verified": true,
-          "nutrition_value_reviews": [],
-          "limitations": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-          "rank_eligible": false,
-          "comparison_group": null,
-          "low": 876,
-          "high": 876,
-          "display": "876 mg"
         }
       ],
       "presence_records": [
@@ -22229,22 +23337,6 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports EPA in Mollusks, oyster, eastern, wild, raw."
-        },
-        {
-          "key": "epa_mg",
-          "label": "EPA",
-          "value": 876,
-          "unit": "mg",
-          "notes": "Species and cooking method shift long-chain omega-3 totals; values are indicative.",
-          "source_note": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "public_note": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_group": "FDC 1742 supports this source-specific measurement. See technical provenance for food form and measurement details.",
-          "source_url": "https://tools.myfooddata.com/nutrition-facts/174250/wt2",
-          "source_reference": "#food-source-3",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
-          "evidence": "EPA varies widely by species and preparation. USDA FoodData Central for \"Mollusks, oyster, Pacific, cooked, moist heat\" (FDC 174250; via MyFoodData: https://tools.myfooddata.com/nutrition-facts/174250/wt2) implies ~876 mg EPA per 100 g (0.745 g per 85 g). European flat oysters (Ostrea edulis) in the Danish FRIDA database are lower (~171 mg EPA per 100 g raw; Food ID 163: https://frida.fooddata.dk/food/163). Use as an indicative range.",
-          "presence_status": "qualitative",
-          "limitations": "Species and cooking method shift long-chain omega-3 totals; values are indicative."
         }
       ],
       "qualification": []
@@ -22303,6 +23395,176 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports zinc in Mollusks, oyster, eastern, wild, raw."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "substance_id": "epa-eicosapentaenoic-acid",
+      "food_id": "oysters",
+      "food_title": "Oysters",
+      "food_page": "/docs/foods/oysters",
+      "food_record": "docs/foods/oysters.md",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 876,
+          "high": 876,
+          "display": "876 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "oysters",
+      "food_title": "Oysters",
+      "food_page": "/docs/foods/oysters",
+      "food_record": "docs/foods/oysters.md",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -23472,6 +24734,214 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "MEXT Standard Tables of Food Composition in Japan (2023 supplement), food 10140 reports 2.1 mg zinc per 100 g edible portion in Chum salmon (Oncorhynchus keta), salted roe (ikura)."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "epa-eicosapentaenoic-acid",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "epa_cooked_usda_175168",
+          "label": "EPA (cooked salmon)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 690,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 690,
+          "high": 690,
+          "display": "690 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/EPA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "epa_cooked_usda_175168",
+          "label": "EPA (cooked salmon)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 690,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/epa_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918229.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+      "substance_id": "dha-docosahexaenoic-acid",
+      "food_id": "salmon",
+      "food_title": "Salmon",
+      "food_page": "/docs/foods/salmon",
+      "food_record": "docs/foods/salmon.md",
+      "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "range": null,
+          "material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation": "cooked",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "source_record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "nutrition_value_reviews": [
+            {
+              "title": "Astaxanthin amount: citation attachment pending",
+              "substance_id": "astaxanthin",
+              "section": "Bioactive compounds",
+              "correction_status": "pending",
+              "description": "Retained researched estimate: 3.2 mg per 100 g. Original note: Literature estimate for farmed Atlantic salmon; carotenoid content varies by feed and species (e.g. Turujman et al., 1997; USDA does not report astaxanthin).",
+              "decision": "Retain the estimate while attaching its quantitative source and verifying preparation and denominator. Presence citations do not independently verify this amount."
+            }
+          ],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "id": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "comparison_group": null,
+          "low": 1457,
+          "high": 1457,
+          "display": "1457 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        },
+        {
+          "key": "dha_cooked_usda_175168",
+          "label": "DHA (cooked salmon)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 1457,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 175168,
+            "food_name": "Fish, salmon, Atlantic, farmed, cooked, dry heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific composition retained for recipe matching. The approved ranking uses the separate raw record.",
+          "record": "docs/foods/salmon.md#nutrition_supplementary_sources/dha_cooked_usda_175168",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1918227.",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -24863,7 +26333,7 @@
       "id": "tart-cherry::zinc::cherries sour red raw::raw",
       "substance_id": "zinc",
       "food_id": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_page": "/docs/foods/tart-cherry",
       "food_record": "docs/foods/tart-cherry.md",
       "material": "Cherries, sour, red, raw",
@@ -25901,6 +27371,91 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "zinc",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "comparison_group": null,
+          "low": 16.67,
+          "high": 16.67,
+          "display": "16.67 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -27144,7 +28699,7 @@
       ],
       "shared_pools": [],
       "sources": [
-        "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+        "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
         "crab::zinc::snow crab legs only frozen::frozen"
       ]
     },
@@ -28179,7 +29734,9 @@
       "sources": [
         "oysters::dha-docosahexaenoic-acid::mollusks oyster eastern wild raw::raw",
         "oysters::epa-eicosapentaenoic-acid::mollusks oyster eastern wild raw::raw",
-        "oysters::zinc::mollusks oyster eastern wild raw::raw"
+        "oysters::zinc::mollusks oyster eastern wild raw::raw",
+        "oysters::epa-eicosapentaenoic-acid::mollusks oyster pacific cooked moist heat::cooked",
+        "oysters::dha-docosahexaenoic-acid::mollusks oyster pacific cooked moist heat::cooked"
       ]
     },
     {
@@ -28616,8 +30173,8 @@
       "title": "Salmon",
       "page": "/docs/foods/salmon",
       "substance_ids": [
-        "dha-docosahexaenoic-acid",
         "epa-eicosapentaenoic-acid",
+        "dha-docosahexaenoic-acid",
         "zinc"
       ],
       "unique_dietary_inputs": [
@@ -28634,6 +30191,8 @@
       ],
       "shared_pools": [],
       "sources": [
+        "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
+        "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed cooked dry heat::cooked",
         "salmon::dha-docosahexaenoic-acid::fish salmon atlantic farmed raw::raw",
         "salmon::epa-eicosapentaenoic-acid::fish salmon atlantic farmed raw::raw",
         "salmon::zinc::fish salmon atlantic farmed raw::raw"
@@ -29006,7 +30565,7 @@
     },
     {
       "food_id": "tart-cherry",
-      "title": "Tart Cherry",
+      "title": "Sour Cherries (Tart Cherries)",
       "page": "/docs/foods/tart-cherry",
       "substance_ids": [
         "zinc"
@@ -29356,6 +30915,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::zinc::wheat germ crude::unspecified"
       ]
     },
@@ -29428,8 +30988,8 @@
     {
       "pm_id": "BRS-X(Circadian-FM1-PM1)",
       "record": "docs/biological-targets/brs-x/circadian/fm1/brs-x-circadian-fm1-pm1-light-dark-circadian-entrainment.mdx",
-      "accepted_relationships": 0,
-      "structured_atoms": 0
+      "accepted_relationships": 1,
+      "structured_atoms": 1
     },
     {
       "pm_id": "BRS-X(Circadian-FM1-PM2)",
@@ -29517,11 +31077,6 @@
     }
   ],
   "gaps": [
-    {
-      "kind": "no-structured-admissions",
-      "pm_id": "BRS-X(Circadian-FM1-PM1)",
-      "reason": "No structured accepted dietary inputs; narrative mentions are not admissions."
-    },
     {
       "kind": "no-structured-admissions",
       "pm_id": "BRS-X(Circadian-FM1-PM2)",
@@ -29668,6 +31223,12 @@
       "substance_id": "dha-docosahexaenoic-acid",
       "record": "docs/foods/quinoa.md#nutrition_value_reviews",
       "reason": "DHA observation: independent confirmation unresolved"
+    },
+    {
+      "kind": "mapping-gap",
+      "relationship_id": "BRS-X(Circadian-FM1-PM1)::PM1-DIT-1",
+      "input": "Caffeine",
+      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [],
@@ -29877,6 +31438,7 @@
     "docs/substances/bifidobacterium-longum.md",
     "docs/substances/bioactive-compounds/acetic-acid.md",
     "docs/substances/bioactive-compounds/alkaloids/berberine.md",
+    "docs/substances/bioactive-compounds/alkaloids/caffeine.md",
     "docs/substances/bioactive-compounds/alkaloids/l-dopa.md",
     "docs/substances/bioactive-compounds/alkaloids/l-theanine.md",
     "docs/substances/bioactive-compounds/beta-glucans.md",
@@ -29902,6 +31464,7 @@
     "docs/substances/bioactive-compounds/phytate.md",
     "docs/substances/bioactive-compounds/polyphenols/anthocyanins/cyanidin.md",
     "docs/substances/bioactive-compounds/polyphenols/anthocyanins/delphinidin.md",
+    "docs/substances/bioactive-compounds/polyphenols/anthocyanins/index.md",
     "docs/substances/bioactive-compounds/polyphenols/anthocyanins/malvidin.md",
     "docs/substances/bioactive-compounds/polyphenols/anthocyanins/pelargonidin.md",
     "docs/substances/bioactive-compounds/polyphenols/anthocyanins/peonidin.md",
@@ -29917,6 +31480,8 @@
     "docs/substances/bioactive-compounds/polyphenols/flavonols/kaempferol.md",
     "docs/substances/bioactive-compounds/polyphenols/flavonols/quercetin.md",
     "docs/substances/bioactive-compounds/polyphenols/isoflavones/genistein.md",
+    "docs/substances/bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acid.md",
+    "docs/substances/bioactive-compounds/polyphenols/phenolic-acids/chlorogenic-acids.md",
     "docs/substances/bioactive-compounds/polyphenols/phenolic-acids/ellagic-acid.md",
     "docs/substances/bioactive-compounds/polyphenols/phenolic-acids/hydroxytyrosol.md",
     "docs/substances/bioactive-compounds/polyphenols/phenolic-acids/tyrosol.md",
@@ -30019,25 +31584,25 @@
   ],
   "summary": {
     "dietary_input": {
-      "yes": 4,
+      "yes": 5,
       "no": 3,
       "unset": 10
     },
     "pms": 15,
-    "relationships": 17,
+    "relationships": 18,
     "accounting": {
-      "A": 7,
+      "A": 8,
       "B": 0,
       "C": 0,
       "D": 0,
       "E": 10,
       "unresolved": 0
     },
-    "unique_dietary_substances": 3,
+    "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 202,
-    "quantified_observations": 188,
-    "qualitative_materials": 16,
+    "food_source_materials": 207,
+    "quantified_observations": 191,
+    "qualitative_materials": 21,
     "gaps": 25,
     "conflicts": 0
   }

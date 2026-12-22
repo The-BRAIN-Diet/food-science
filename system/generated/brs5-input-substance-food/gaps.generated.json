@@ -90,6 +90,12 @@
       "relationship_id": "BRS5-FM1-PM1::PM1-KC1-UPSTREAM-1",
       "input": "FOS/GOS",
       "reason": "No supported canonical food-source record found."
+    },
+    {
+      "kind": "mapping-gap",
+      "relationship_id": "BRS5-FM2-PM4::PM4-DIT-2",
+      "input": "Citrus pectin",
+      "reason": "No supported canonical food-source record found."
     }
   ],
   "conflicts": [
