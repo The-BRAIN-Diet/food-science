@@ -227,6 +227,10 @@ export const benefitServing = {grams: 100, preparation: "herring, weighed raw be
   "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: "mg"},
 }}
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodOverview>
 
 Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and DHA alongside protein, vitamin B12 and selenium. Fresh, smoked and pickled herring have different nutritional profiles.
@@ -245,7 +249,7 @@ Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and D
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g fillet weighed raw provides about 709 mg EPA, 862 mg DHA, 13.7 µg vitamin B12, 36.5 µg selenium and 4.2 µg vitamin D in the reference panel. Check salt on the label when choosing cured or pickled herring.
+- **Portions & frequency.** A {benefitServing.grams} g Atlantic herring fillet, weighed raw, supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g of EPA and DHA combined, several times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). When choosing between fresh and preserved herring, check the salt content of smoked and pickled products.
 
 </NutritionalGuidanceAndSafety>
 
@@ -325,3 +329,7 @@ Bake fresh herring and serve it with vegetables and whole grains.
 [3] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013). Report on dietary protein quality and the DIAAS method.
 
 [4] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.3 mg coenzyme Q10 per 3 oz marinated herring. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a marinated serving, not the raw Atlantic herring panel on this page. <span id="food-source-4"></span>
+
+<span id="food-source-5" />
+
+[5] USDA FoodData Central (2018). [Fish, herring, Atlantic, raw, FDC 175116](/docs/papers/BRAIN-Diet-References#usda_sr_food_175116). EPA and DHA values are per 100 g edible raw fish.

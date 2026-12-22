@@ -17,7 +17,7 @@
 .food-layout-context-panel > h2:first-child {margin-top: 0}
 .food-layout-context-panel > :last-child {margin-bottom: 0}
 .food-layout-food-hero h1 {
-  font-size: clamp(3.2rem, 7vw, 5.5rem);
+  font-size: clamp(2.4rem, 9.5cqi, 5.5rem);
   line-height: 1;
   letter-spacing: -.06em;
   margin: 0 0 .85rem;
@@ -403,11 +403,11 @@
 .food-benefit-card > table :is(th, td) {padding-block: 1rem}
 
 /* Extra spacing between the Brussels sprouts pilot's top-level blocks. */
-.markdown:has(#food-benefit-summary-slot .food-benefit-card)
+.markdown:has(:is(#food-benefit-summary-slot, [data-food-benefits-after-recipes]) .food-benefit-card)
   > :is(.food-layout-food-hero, .food-layout-context-panel, .food-layout-practical, section[aria-labelledby="key-nutritional-highlights"]) {
   margin-block-end: 2.5rem;
 }
-.markdown:has(#food-benefit-summary-slot .food-benefit-card) > .food-layout-page-disclosure {
+.markdown:has(:is(#food-benefit-summary-slot, [data-food-benefits-after-recipes]) .food-benefit-card) > .food-layout-page-disclosure {
   margin-block-end: 2rem;
 }
 .food-benefit-preview:has(> .food-benefit-card) {margin-block: 2.5rem 3.5rem}
@@ -416,9 +416,12 @@
   background: white;
 }
 
-.markdown:has(#food-benefit-summary-slot .food-benefit-card) .food-layout-practical {
+.markdown:has(:is(#food-benefit-summary-slot, [data-food-benefits-after-recipes]) .food-benefit-card) .food-layout-practical {
   background: color-mix(in srgb, var(--ifm-font-color-base) 5%, var(--ifm-background-color));
 }
-[data-theme='dark'] .markdown:has(#food-benefit-summary-slot .food-benefit-card) .food-layout-practical {
+[data-theme='dark'] .markdown:has(:is(#food-benefit-summary-slot, [data-food-benefits-after-recipes]) .food-benefit-card) .food-layout-practical {
   background: color-mix(in srgb, var(--ifm-background-color) 94%, white);
 }
+
+.food-benefit-pattern-block strong + small {display: block}
+[data-food-benefits-after-recipes]:empty {display: none}

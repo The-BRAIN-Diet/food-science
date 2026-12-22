@@ -229,6 +229,8 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Atlantic mackerel supplies two marine omega-3 fats with different roles. DHA is a building block of nerve-cell membranes, where cells receive and send signals. EPA can be used to make lipid signals involved in regulating inflammation. The raw Atlantic mackerel record contains about 1.40 g DHA and 0.90 g EPA per 100 g.
@@ -245,6 +247,8 @@ export const benefitServing = {
   },
 }
 
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
@@ -253,7 +257,7 @@ export const benefitServing = {
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-This food provides a **complete essential amino acid profile** typical of animal proteins, with high digestibility and bioavailability.
+Atlantic mackerel provides all nine indispensable amino acids.
 
 </FoodAminoAcidProfile>
 
@@ -261,7 +265,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** For a fillet weighed before cooking, the USDA example uses {benefitServing.grams} g edible raw Atlantic mackerel. This provides about 1.57 g DHA and 1.01 g EPA on the raw-weight basis. Cooked and smoked mackerel use separate composition records [[5]](#food-source-5).
+- **Portions & frequency.** An Atlantic mackerel fillet is a concentrated source of marine omega-3s. The reference fillet ({benefitServing.grams} g edible weight before cooking) supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA and DHA combined, roughly ten times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). That makes it a substantial contribution in a varied seafood rotation. Use a matching record for fillets weighed after cooking or smoking.
 
 </NutritionalGuidanceAndSafety>
 
@@ -327,7 +331,7 @@ This food provides a **complete essential amino acid profile** typical of animal
 
 <span id="food-source-2" />
 
-[2] Its protein is highly digestible, and DIAAS data for similar oily fish indicate excellent indispensable amino acid coverage. FAO 2013. [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
+[2] FAO (2013). [Dietary protein quality evaluation in human nutrition (DIAAS report)](/docs/papers/BRAIN-Diet-References#fao_diaas_2013)
 
 <span id="food-source-3" />
 

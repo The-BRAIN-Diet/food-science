@@ -255,9 +255,11 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
-Zinc is a distinctive feature of oysters. It supports immune defences and helps proteins and enzymes involved in normal cell signalling work. Oysters also provide vitamin B12, which helps maintain the insulation around nerve fibres. Zinc and B12 vary by species and preparation, so the figures for one type cannot be assumed for another.
+Oysters combine marine omega-3 fats with unusually concentrated zinc and substantial vitamin B12. Zinc supports immune defences and vitamin B12 helps maintain the insulation around nerve fibres. EPA and DHA content differs by species and preparation, so the reference figures depend on which oysters you choose [[3]](#food-source-3) [[5]](#food-source-5) [[8]](#food-source-8).
 
 </FoodOverview>
 
@@ -270,14 +272,18 @@ export const benefitServing = {
     'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
     Zinc: {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
     Selenium: {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+    EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
+    DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
   },
 }
+
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
 
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
 
-- **Species and preparation.** The raw Eastern and cooked Pacific oyster records have separate mineral and fatty-acid values [[3]](#food-source-3) [[5]](#food-source-5).
+- **Marine omega-3s.** The USDA raw Pacific record reports more than twice the combined EPA and DHA per 100 g in the raw wild Eastern estimate. Species and preparation matter when comparing oyster records [[5]](#food-source-5) [[8]](#food-source-8).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -289,9 +295,11 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Six medium raw wild Eastern oysters weigh about {benefitServing.grams} g without their shells and provide about 33 mg of zinc. This example exceeds the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to eat a portion of this size [[5]](#food-source-5) [[7]](#food-source-7).
+- **Portions & frequency.** For six medium raw wild Eastern oysters ({benefitServing.grams} g edible flesh), USDA estimates about {Math.round(omega3Serving.amountMg)} mg of EPA and DHA combined, just over the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). The same portion provides about 33 mg of zinc, above the European adult upper level of 25 mg/day for habitual intake from all sources. Factor in zinc from other foods and supplements when deciding how often to have a portion this size [[7]](#food-source-7).
 
 - **Raw and cooked oysters.** Thorough cooking is the safer option. Approved sourcing reduces some risks but cannot eliminate Vibrio in raw oysters. People at higher risk of severe infection, including those with liver disease or weakened immunity, should avoid raw oysters [[6]](#food-source-6).
+
+- **Pregnancy.** UK NHS guidance advises avoiding raw oysters and other raw shellfish during pregnancy. Choose thoroughly cooked oysters [[9]](#food-source-9).
 
 </NutritionalGuidanceAndSafety>
 
@@ -320,9 +328,70 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
 
+export const oysterOmega3Keys = ['epa_mg', 'dha_mg', 'epa_cooked_usda_174250', 'dha_cooked_usda_174250']
+
+export const oysterOmega3Records = [
+  {label: 'Eastern, raw (USDA estimate)', chartLabel: 'Eastern, raw*', reference: '#food-source-5', epa: frontMatter.nutrition_per_100g.epa_mg, dha: frontMatter.nutrition_per_100g.dha_mg},
+  {label: 'Pacific, raw', reference: '#food-source-8', epa: 438, dha: 250},
+  {label: 'Pacific, cooked (USDA estimate)', reference: '#food-source-3',
+    epa: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['epa_mg', 'epa_cooked_usda_174250'].includes(row.key)).value,
+    dha: frontMatter.nutrition_supplementary_sources.find(row => row.source_reference === '#food-source-3' && ['dha_mg', 'dha_cooked_usda_174250'].includes(row.key)).value},
+]
+
+export const oysterNutritionDisplay = {
+  ...frontMatter,
+  nutrition_per_100g: Object.fromEntries(Object.entries(frontMatter.nutrition_per_100g).filter(([key]) => !oysterOmega3Keys.includes(key))),
+  nutrition_supplementary_sources: frontMatter.nutrition_supplementary_sources.filter(row => !oysterOmega3Keys.includes(row.key)),
+}
+
+export const oysterOmega3ChartRecords = oysterOmega3Records.slice(0, 2)
+
+export const oysterOmega3BarScale = 280 / 700
+
 <FoodNutrition>
 
-<NutritionTable details={frontMatter} />
+<NutritionTable details={oysterNutritionDisplay} />
+
+### EPA and DHA across oyster records
+
+Amounts are in mg per 100 g of edible oyster flesh. The raw wild Eastern and cooked Pacific EPA and DHA entries are USDA estimates with zero analytical data points. The raw Pacific entries have two data points each. These separate records do not measure changes caused by cooking [[3]](#food-source-3) [[5]](#food-source-5) [[8]](#food-source-8).
+
+<table>
+  <thead><tr><th scope="col">USDA oyster record</th><th scope="col">EPA</th><th scope="col">DHA</th><th scope="col">EPA + DHA</th></tr></thead>
+  <tbody>
+    {oysterOmega3Records.map(({label, reference, epa, dha}) => (
+      <tr key={label}>
+        <th scope="row"><a href={reference}>{label}</a></th>
+        <td>{epa}</td><td>{dha}</td><td>{(epa + dha).toLocaleString('en-GB')}</td>
+      </tr>
+    ))}
+  </tbody>
+</table>
+
+<figure className="scientific-lesson-concept-chart">
+  <figcaption>EPA and DHA in the two raw USDA records (mg per 100 g edible portion). *Eastern values are USDA estimates.</figcaption>
+  <svg viewBox="0 0 474 120" role="img" aria-labelledby="oyster-omega3-title oyster-omega3-desc" fontSize="13">
+    <title id="oyster-omega3-title">EPA and DHA in the raw Eastern and Pacific oyster records</title>
+    <desc id="oyster-omega3-desc">{oysterOmega3ChartRecords.map(({label, epa, dha}) => label + ': ' + epa + ' mg EPA and ' + dha + ' mg DHA').join('. ')}</desc>
+    {oysterOmega3ChartRecords.map(({label, chartLabel, epa, dha}, index) => {
+      const y = 10 + index * 36;
+      const epaWidth = epa * oysterOmega3BarScale;
+      const dhaWidth = dha * oysterOmega3BarScale;
+      return <g key={label}>
+        <text x="0" y={y + 15} fill="currentColor">{chartLabel ?? label}</text>
+        <rect x="124" y={y} width={epaWidth} height="20" fill="var(--ifm-color-primary)" />
+        <rect x={124 + epaWidth} y={y} width={dhaWidth} height="20" fill="currentColor" opacity="0.45" />
+        <text x={132 + epaWidth + dhaWidth} y={y + 15} fill="currentColor">{(epa + dha).toLocaleString('en-GB')}</text>
+      </g>;
+    })}
+    <rect x="124" y="90" width="13" height="13" fill="var(--ifm-color-primary)" />
+    <text x="143" y="101" fill="currentColor">EPA</text>
+    <rect x="189" y="90" width="13" height="13" fill="currentColor" opacity="0.45" />
+    <text x="208" y="101" fill="currentColor">DHA</text>
+  </svg>
+</figure>
+
+**Comparison by oyster.** USDA lists one medium Pacific oyster as 50 g raw or 25 g cooked. Both reference entries give about 344 mg of EPA and DHA combined per medium oyster [[3]](#food-source-3) [[8]](#food-source-8). These are database household measures. The cooked estimate does not establish how much omega-3 an oyster retains during cooking.
 
 </FoodNutrition>
 
@@ -331,27 +400,33 @@ This food provides a complete essential amino acid profile typical of animal pro
   {
     "pattern": "marine-foods",
     "complementaryWhenCovered": true,
-    "explanation": "Oysters bring a zinc-focused shellfish contribution alongside the EPA and DHA supplied by oily fish."
+    "explanation": "Oysters diversify marine food intake by providing EPA and DHA alongside particularly rich contributions of zinc and vitamin B12. They complement oily fish with a different mix of nutrients."
   }
 ]}
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={[
     'BRS1-FM1-PM3::PM3-DIT-1',
+    'BRS1-FM3-PM7::PM7-DIT-1',
     'BRS2-FM1-PM1::PM1-DIT-4',
     'BRS3-FM2-PM4::PM4-DIT-2',
     'BRS3-FM2-PM4::PM4-DIT-1',
+    'BRS3-FM3-PM8::PM8-DIT-1',
   ]}
   consolidateByPm
   supportingPms={{
+    'BRS1-FM3-PM7::PM7-DIT-1': ['BRS1-FM5-PM12'],
     'BRS2-FM1-PM1::PM1-DIT-4': ['BRS2-FM1-PM4'],
     'BRS3-FM2-PM4::PM4-DIT-1': ['BRS3-FM2-PM5', 'BRS3-FM2-PM6'],
+    'BRS3-FM3-PM8::PM8-DIT-1': ['BRS-X(ECS-PM2)'],
   }}
   summaryBenefits={{
+    'BRS1-FM3-PM7::PM7-DIT-1': 'DHA is a structural fat in nerve-cell membranes, where cells receive and send signals.',
     'BRS1-FM1-PM3::PM3-DIT-1': 'Iron helps an enzyme make L-DOPA, the starting material for dopamine and other nerve-cell messengers.',
     'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to turn homocysteine back into methionine. This lets cells reuse the building blocks they need for normal function.',
     'BRS3-FM2-PM4::PM4-DIT-2': 'Zinc helps hold the shape of an antioxidant enzyme that protects cells by converting a reactive oxygen compound into a form other enzymes can clear. The percentage uses the highest EFSA adult population reference intake for zinc.',
     'BRS3-FM2-PM4::PM4-DIT-1': 'Selenium helps enzymes clear peroxides, which can damage cells when they accumulate.',
+    'BRS3-FM3-PM8::PM8-DIT-1': 'EPA provides a building block for signalling molecules that help bring inflammation to a close.',
   }}
 />
 
@@ -368,7 +443,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <span id="food-source-3" />
 
-[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The USDA record reports EPA and DHA for moist-heat cooked Pacific oysters. Its 85 g measure is three ounces of the edible cooked product. [USDA composition record](https://fdc.nal.usda.gov/food-details/174250/nutrients).
+[3] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174250). The cooked EPA and DHA rows (1843337 and 1843335) have zero data points. The SR28 report describes zero-point values as calculated or estimated. USDA household row 94021 uses 25 g for one medium cooked Pacific oyster. [USDA SR28 table and data-point note](https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg15.pdf#page=700).
 
 <span id="food-source-4" />
 
@@ -376,7 +451,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <span id="food-source-5" />
 
-[5] USDA Agricultural Research Service (2018). [Mollusks, oyster, eastern, wild, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_171978). Matches the raw wild Eastern oyster headline composition panel.
+[5] USDA Agricultural Research Service (2018). [Mollusks, oyster, eastern, wild, raw](/docs/papers/BRAIN-Diet-References#usda_sr_food_171978). Matches the raw wild Eastern oyster headline composition panel. EPA (row 1655319) and DHA (row 1655315) have zero analytical data points and USDA derivation code RA, a recipe-based estimate.
 
 <span id="food-source-6" />
 
@@ -386,3 +461,11 @@ This food provides a complete essential amino acid profile typical of animal pro
 <span id="food-source-7" />
 
 [7] European Food Safety Authority (2025). [Overview of tolerable upper intake levels](/docs/papers/BRAIN-Diet-References#efsa_ul_summary_2025). Table 1 lists the European adult zinc upper level for habitual total intake, including food and supplements.
+
+<span id="food-source-8" />
+
+[8] USDA Agricultural Research Service (2018). [Mollusks, oyster, Pacific, raw, FDC 174219](/docs/papers/BRAIN-Diet-References#usda_sr_food_174219). SR Legacy composition for the raw edible portion. EPA and DHA rows 1841300 and 1841298 each report two data points. Household row 93962 lists 50 g for one medium raw Pacific oyster.
+
+<span id="food-source-9" />
+
+[9] NHS (2026). [Foods to avoid in pregnancy](/docs/papers/BRAIN-Diet-References#nhs_foods_to_avoid_in_pregnancy). UK guidance on raw and cooked shellfish.

@@ -161,9 +161,7 @@ import {FoodOverview, FoodBenefitSummarySlot, FoodPatternSummary, FoodKeyNutriti
 
 <FoodOverview>
 
-Aubergine (eggplant) is a low-calorie vegetable with two distinct polyphenol identities. Purple peel contains **nasunin**, an anthocyanin whose parent aglycone is [Delphinidin](/docs/substances/bioactive-compounds/polyphenols/anthocyanins/delphinidin) [[1]](#food-source-1). The flesh — including white cultivars without purple pigment — is rich in **chlorogenic acid** [[2]](#food-source-2).
-
-Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how much chlorogenic acid is retained [[3]](#food-source-3). Nasunin is a peel pigment, not a fat-soluble carotenoid, and is not interchangeable with free delphinidin.
+Aubergine offers different polyphenols in its skin and flesh. The purple peel contains **anthocyanins**, including nasunin in some varieties, while the flesh of both purple and white varieties can supply **chlorogenic acid** [[2]](#food-source-2) [[4]](#food-source-4) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -171,9 +169,7 @@ Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how muc
 
 <FoodKeyNutritionalHighlights>
 
-- Flesh is rich in **chlorogenic acid**, including white cultivars without purple peel [[2]](#food-source-2).
-- Purple peel contains **nasunin**, a delphinidin glycoside, not free delphinidin [[1]](#food-source-1).
-- Cooking and cultivar change how much chlorogenic acid is retained [[3]](#food-source-3).
+- **What the lab work found.** Isolated nasunin limited fat oxidation in laboratory assays. This helps explain research interest in purple aubergine peel. The tests did not measure a health effect from eating aubergine [[5]](#food-source-5).
 
 </FoodKeyNutritionalHighlights>
 
@@ -189,17 +185,10 @@ Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how muc
 
 ## Food Context
 
-<span id="synergies" />
-
-### Serving suggestions
-
-- Roasting or grilling with a modest amount of olive oil is ordinary culinary practice for flavour and texture. Nasunin is an anthocyanin, not a fat-soluble carotenoid, and dietary fat is not cited here as improving nasunin extraction or absorption.
-
 ### Preparation
 
-- Salting or resting sliced aubergine is optional; modern cultivars are often less bitter than older types. Pre-processing (cutting, blanching, salting) can reduce measured antioxidant capacity, more so in some purple fruit [[3]](#food-source-3).
-- Wet cooking (steaming, boiling, pressure cooking) can increase chlorogenic acid extractability; hot-air and sun-drying can almost deplete it. White and purple cultivars do not retain chlorogenic acid equally [[3]](#food-source-3).
-- Nutrient panels here are for raw flesh as in USDA reference data.
+- Roast or grill slices with a light brush of olive oil, then add garlic, herbs or lemon to taste.
+- Salt only if it helps the texture you want. Cutting, blanching and salting lowered laboratory measures of antioxidant capacity in the varieties studied. Some wet cooking methods increased extractability from the flesh [[3]](#food-source-3).
 
 </section>
 
@@ -208,7 +197,7 @@ Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how muc
 <FoodPatternSummary contributions={[
     {
       "pattern": "plant-diversity",
-      "explanation": "Aubergine adds a vegetable with a distinctive mix of peel and flesh polyphenols."
+      "explanation": "Aubergine adds soft vegetable fibre to meals with chickpeas and barley, which supply different fermentable carbohydrates."
     },
     {
       "pattern": "polyphenol-rich-foods",
@@ -248,3 +237,7 @@ Aubergine adds fibre and polyphenol variety. Cultivar and cooking change how muc
 <span id="food-source-4" />
 
 [4] Colak et al. (2022). [The Phenolics of Black and Purple versus White Eggplant Cultivars](/docs/papers/BRAIN-Diet-References#food_composition_deef1410143a). Supports the cultivar-specific phenolic composition note.
+
+<span id="food-source-5" />
+
+[5] Noda et al. (2000). [Antioxidant activity of nasunin, an anthocyanin in eggplant peels](/docs/papers/BRAIN-Diet-References#noda_nasunin_2000). Experimental antioxidant and lipid-peroxidation assays.

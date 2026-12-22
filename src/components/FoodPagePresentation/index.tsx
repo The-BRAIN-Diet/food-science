@@ -241,7 +241,7 @@ export function FoodStudyDetails({children}: {children: ReactNode}) {
 export type FoodEvidenceRow = {
   id: string;
   brs: string;
-  accent?: 'circadian';
+  accent?: 'circadian' | 'ecs';
   heading: string;
   preview: string;
   context: string;
@@ -337,20 +337,12 @@ type PmStudies = Readonly<Record<string, Readonly<Record<string, readonly {findi
 
 const FoodPmEvidence = createContext<PmStudies | undefined>(undefined);
 
-function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelationship}) {
+function FoodRelationshipSources({relationship}: {relationship: VerifiedFoodRelationship}) {
   const findings = relationship.evidence?.finding_ids ?? [];
   const citations = relationship.evidence?.citation_keys ?? [];
   const studyLinks = useContext(FoodPmEvidence)?.[relationship.id];
 
-  return <dl>
-    <dt>Input</dt>
-    <dd>{relationship.substance_page ? <a href={relationship.substance_page}>{relationship.input}</a> : relationship.input}</dd>
-    <dt>Input type</dt>
-    <dd>{[relationship.inputType, relationship.type && `Type ${relationship.type}`, relationship.classification].filter(Boolean).join(' · ') || 'See the linked mechanism.'}</dd>
-    <dt>Biological role</dt>
-    <dd>{relationship.biological_role || 'See the linked mechanism.'}</dd>
-    <dt>Evidence source</dt>
-    <dd>
+  return <>
       {findings.length ? findings.map((id, index) => <React.Fragment key={id}>
         {index > 0 && ', '}<a href={`${relationship.pm_page}#${id.toLowerCase()}`}>{id}</a>
       </React.Fragment>) : <a href={relationship.pm_page}>PM evidence</a>}
@@ -366,6 +358,20 @@ function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelat
           </FoodStudyDetails></>}
         </React.Fragment>;
       })}
+  </>;
+}
+
+function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelationship}) {
+  return <dl>
+    <dt>Input</dt>
+    <dd>{relationship.substance_page ? <a href={relationship.substance_page}>{relationship.input}</a> : relationship.input}</dd>
+    <dt>Input type</dt>
+    <dd>{[relationship.inputType, relationship.type && `Type ${relationship.type}`, relationship.classification].filter(Boolean).join(' · ') || 'See the linked mechanism.'}</dd>
+    <dt>Biological role</dt>
+    <dd>{relationship.biological_role || 'See the linked mechanism.'}</dd>
+    <dt>Evidence source</dt>
+    <dd>
+      <FoodRelationshipSources relationship={relationship} />
     </dd>
     <dt>Limitation</dt>
     <dd>{relationship.limitation || 'See the linked mechanism for evidence limits.'}</dd>
@@ -374,66 +380,33 @@ function FoodRelationshipDetail({relationship}: {relationship: VerifiedFoodRelat
   </dl>;
 }
 
-function groupFoodRelationshipsByPm(relationships: readonly VerifiedFoodRelationship[]) {
-  const groups = new Map<string, VerifiedFoodRelationship[]>();
-  for (const relationship of relationships) {
-    const group = groups.get(relationship.pm);
-    if (group) group.push(relationship);
-    else groups.set(relationship.pm, [relationship]);
-  }
-  return groups;
-}
-
-function CompositionEvidenceGroups({relationships, serving, consolidatedRelationships}: {
+function SelectedFoodEvidence({relationships, serving, consolidatedRelationships}: {
   serving?: BenefitServing;
   relationships: readonly VerifiedFoodRelationship[];
   consolidatedRelationships?: ReadonlyMap<string, readonly VerifiedFoodRelationship[]>;
 }) {
-  const groups = new Map<string, FoodEvidenceRow[]>();
-  const prefix = 'food-supply-';
-  for (const relationship of relationships) {
-    const brs = relationship.brs.replace(/^BRS-?/, '');
-    const evidence = <a href={relationship.pm_page}>PM evidence</a>;
-    const row: FoodEvidenceRow = {
-      id: prefix + relationship.id.replace(/[^a-z0-9-]+/gi, '-').toLowerCase(),
-      brs,
-      heading: '',
-      preview: '',
-      context: '',
-      kind: 'Substance',
-      title: relationship.input,
-      target: relationship.pm,
-      url: relationship.pm_page,
-      contribution: relationship.biological_role || '',
-      status: relationship.type ? `Admitted PM relationship · Type ${relationship.type}` : 'Admitted PM relationship',
-      evidence,
-      provision: serving && <ServingProvision relationship={relationship} serving={serving} />,
-      detail: consolidatedRelationships
-        ? (consolidatedRelationships.get(relationship.pm) ?? [relationship]).map(input =>
-          <section key={input.id} aria-label={input.input}>
-            <strong>{input.input} · <a href={input.pm_page}>{input.pm}</a></strong>
-            <FoodRelationshipDetail relationship={input} />
-          </section>)
-        : <FoodRelationshipDetail relationship={relationship} />,
-    };
-    const entries = groups.get(brs);
-    if (entries) entries.push(row);
-    else groups.set(brs, [row]);
-  }
-
-  if (!groups.size) return <p>No admitted composition-linked dietary relationships are recorded for this food.</p>;
-  return <section id="food-dietary-relationships" aria-label="BRS dietary relationship matrix">
+  const {collectAnchor} = useBrokenLinks();
+  collectAnchor('food-dietary-relationships');
+  return <section id="food-dietary-relationships" aria-label="Selected supporting evidence">
+    <h3>Selected supporting evidence</h3>
     {serving && relationships.some(({input}) =>
       foodServingProjection(input, serving.observations[input], serving.grams).percent !== null)
       && <p><FoodReferenceNote /></p>}
-    {Array.from(groups.entries()).sort(([first], [second]) => first.localeCompare(second)).map(([brs, entries]) =>
-      <details className="food-layout-science-group" key={brs} id={prefix + 'brs-' + brs.toLowerCase()}
-        data-brs={brs} data-food-disclosure="" open>
-        <summary className="food-layout-science-header"><strong>BRS{brs === 'X' ? '-X' : brs}</strong> · {biologicalSystemNames[brs] ?? biologicalSystemNames.X} · {entries.length} {entries.length === 1 ? 'relationship' : 'relationships'}</summary>
-        <EvidenceColumns food />
-        {entries.map(row => <EvidenceRow key={row.id} row={row} food />)}
-      </details>
-    )}
+    {relationships.map(relationship => {
+      const id = foodSupplyAnchor(relationship.id);
+      collectAnchor(id);
+      const supporting = consolidatedRelationships?.get(relationship.id) ?? [];
+      return <section key={id} id={id}>
+        <h4>{relationship.input}</h4>
+        {serving && <ServingProvision relationship={relationship} serving={serving} />}
+        {[relationship, ...supporting.filter(input => input.id !== relationship.id)].map(input =>
+          <div key={input.id}>
+            <p><a href={input.pm_page}>{input.pm}</a> · Admitted dietary relationship{input.type && ` · Type ${input.type}`}</p>
+            <p><FoodRelationshipSources relationship={input} /></p>
+            {input.limitation && <p>{input.limitation}</p>}
+          </div>)}
+      </section>;
+    })}
   </section>;
 }
 
@@ -546,7 +519,12 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
   additionalRelationshipIds?: readonly string[];
 }) {
   const [slot, setSlot] = useState<HTMLElement | null>(null);
-  useEffect(() => setSlot(document.getElementById('food-benefit-summary-slot')), []);
+  useEffect(() => {
+    const fallback = document.getElementById('food-benefit-summary-slot');
+    const page = fallback?.closest('.markdown');
+    const afterRecipes = page?.querySelector<HTMLElement>('[data-food-benefits-after-recipes]');
+    setSlot(afterRecipes ?? fallback);
+  }, []);
   const [expanded, setExpanded] = useState(false);
   const selected = rows.filter(row => summaries[row.id])
     .sort((first, second) => first.brs.localeCompare(second.brs, undefined, {numeric: true}));
@@ -593,6 +571,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
         const evidenceHref = '#' + row.id;
         const systemHref = row.accent === 'circadian'
           ? '/docs/biological-targets/brs-x/circadian/brs-x-circadian'
+          : row.accent === 'ecs' ? '/docs/biological-targets/brs-x/ecs/brs-x-ecs'
           : system?.href;
         return <tr key={row.id} data-brs={row.accent ?? row.brs}>
           <td><a href={evidenceHref}><strong>{topics?.[row.id] ?? row.preview}</strong></a>
@@ -657,16 +636,18 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
     uniqueInputs.add(key);
     return true;
   });
-  const consolidatedRelationships = consolidateByPm ? groupFoodRelationshipsByPm(relationships) : undefined;
+  const consolidatedRelationships = consolidateByPm && supportingPms
+    ? new Map<string, VerifiedFoodRelationship[]>() : undefined;
   const principalPms = new Set(selected.map(relationship => relationship.pm));
   if (consolidatedRelationships && supportingPms) {
     for (const relationship of selected) {
-      const group = consolidatedRelationships.get(relationship.pm);
       const related = relationships.filter(input =>
-        input.brs === relationship.brs && !principalPms.has(input.pm) &&
-        supportingPms[relationship.id]?.includes(input.pm));
-      if (!group || !related.length) continue;
-      group.push(...related);
+        !principalPms.has(input.pm) &&
+        supportingPms[relationship.id]?.includes(input.pm) &&
+        (input.brs === relationship.brs ||
+          Boolean(relationship.substance_page) && input.substance_page === relationship.substance_page));
+      if (!related.length) continue;
+      consolidatedRelationships.set(relationship.id, related);
       related.forEach(input => principalPms.add(input.pm));
 
     }
@@ -699,11 +680,11 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       )}</span>
     }>
       {relationships.length > 0 && <p><a href={`/explore/pm-explorer/?verifiedFood=${encodeURIComponent(foodId)}`}>
-        Explore all verified mechanisms
+        Explore verified relationships for {metadata.title} in Biology Explorer
       </a></p>}
       {rows.map(row => <EvidenceGroup key={row.id} row={row} food />)}
       {children}
-      {selected.length > 0 && <CompositionEvidenceGroups relationships={selected} serving={serving}
+      {selected.length > 0 && <SelectedFoodEvidence relationships={selected} serving={serving}
         consolidatedRelationships={consolidatedRelationships} />}
     </FoodDisclosure>}
   </>;

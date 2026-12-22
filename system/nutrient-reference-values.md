@@ -69,6 +69,16 @@ Vitamin B6 previously carried 1.7 mg and vitamin D 20 µg. Both were inherited f
 
 ---
 
+## EFSA adult EPA and DHA
+
+| Reference target | Field key | Adult daily value | Basis | Primary source |
+|---|---|---:|---|---|
+| EPA and DHA combined | `epa_dha_mg` | 250 mg | Adequate Intake | [EFSA NDA Panel (2010), Dietary Reference Values for fats](https://doi.org/10.2903/j.efsa.2010.1461) |
+
+Compare the sum of EPA and DHA from the same material, preparation and edible portion. A missing component stays unknown, and a total omega-3 value cannot substitute for measured EPA and DHA. The combined AI concerns habitual adult nutritional adequacy. It supplies neither an individual EPA or DHA target, an upper limit, nor an ADHD intervention dose. Food-page comparisons describe the contribution of the chosen portion without prescribing frequency.
+
+`efsaAdultEpaDhaComparison(epaMg, dhaMg)` exposes the combined comparison for future recipe, weekly menu and Marine Foods dietary pattern work. Give it complete matched amounts from the same serving or intake period. For a weekly menu, compare a complete seven-day total as a daily average. Keep EPA and DHA distinct in ingredient calculations, admitted mechanisms, rankings and source records. Pattern membership remains governed by the Blueprint.
+
 ## Where these live in code
 
 `src/utils/nutrientReference.mjs` is the single definition, carrying the value, basis, upper limit and the limit's applicability. `ADULT_REFERENCE_INTAKE` is derived from it for callers that only need the daily number, and both `NutritionTable` (per 100 g) and `RecipeNutrition` (per serving) read it, so one reference population governs every percentage the site publishes.

@@ -143,6 +143,10 @@ export const benefitServing = {grams: 85, preparation: "edible clam meat, weighe
   "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
 }}
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodOverview>
 
 Clams are lean shellfish that supply protein and vitamin B12. Species, edible portion and preparation determine how much a serving provides.
@@ -165,7 +169,7 @@ Clams supply all nine indispensable amino acids.
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** In the mixed-species record, 85 g edible meat weighed raw before cooking supplies about 9.6 µg vitamin B12. Use a matching cooked record for a portion weighed after cooking.
+- **Portions & frequency.** A portion of about {benefitServing.grams} g of mixed-species clam meat, weighed before cooking, is a substantial source of vitamin B12 (about 9.6 µg) and adds around {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, a little over a third of the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[2]](#food-source-2). Include other seafood, such as oily fish, for a larger omega-3 contribution across meals.
 - **Shellfish safety (US CDC guidance).** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
@@ -206,7 +210,7 @@ Clams supply all nine indispensable amino acids.
   patternContributions={[
   {
     "pattern": "marine-foods",
-    "explanation": "Clams add shellfish B12 and protein alongside fish and other marine foods."
+    "explanation": "Clams contribute B12 and shellfish protein, plus some EPA and DHA. Oily fish can complement them with a more concentrated source of marine omega-3s."
   },
   {
     "pattern": "protein-diversity",

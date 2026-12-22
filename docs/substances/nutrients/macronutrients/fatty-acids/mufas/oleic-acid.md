@@ -22,7 +22,7 @@ It is **not** interchangeable with the broader labels **MUFA** or **omega-9**:
 - **MUFA** is a class (one double bond). Palmitoleic acid (16:1) and other monounsaturated fatty acids are MUFAs that are not oleic acid.
 - **Omega-9** names the n-9 family, which also includes longer-chain n-9 fatty acids. Oleic acid is the main dietary n-9 fatty acid, not the family itself.
 
-Oleic acid is not an essential fatty acid. The body can synthesise it, but food oils still determine how much is eaten. Food pages should admit an Oleic Acid card only where oleic is a verified identity constituent with a rendered table row—not for every food that contains some MUFA.
+Oleic acid is a monounsaturated fat that the body can make. Oils such as olive and avocado oil add oleic acid to meals, where it contributes to the mix of fats we eat.
 
 ## Recipes
 

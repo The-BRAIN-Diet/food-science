@@ -277,9 +277,11 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
-Mussels add vitamin B12 and iron to a meal alongside marine fats. B12 helps maintain myelin, which insulates nerve fibres, while iron helps red blood cells carry oxygen. Their combination of B12 and iron gives mussels a different nutritional role from oily fish, which are often chosen chiefly for their omega-3 fats.
+Blue mussels combine marine omega-3s with protein, vitamin B12 and iron. B12 helps maintain the insulation around nerve fibres, while iron helps red blood cells carry oxygen. The omega-3 contribution is substantial in the cooked portion described below [[3]](#food-source-3) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -294,6 +296,8 @@ export const benefitServing = {
     },
   },
 }
+
+export const omega3Serving = foodEpaDhaServing(276, 506, benefitServing.grams);
 
 <FoodPageLeadSections>
 
@@ -311,7 +315,7 @@ The cooked blue mussel profile records all nine indispensable amino acids [[5]](
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Three ounces of cooked blue mussel meat ({benefitServing.grams} g without shells) provides about 20 g of protein. The raw composition panel uses a separate record [[5]](#food-source-5).
+- **Portions & frequency.** An {benefitServing.grams} g portion of cooked blue mussel meat combines about 20 g of protein with {Math.round(omega3Serving.amountMg)} mg of EPA and DHA, more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). The portion refers to the cooked meat without shells, as used in a main meal.
 
 - **Cooking.** The US CDC advises boiling live shellfish until they open, then boiling for another 3–5 minutes. Discard any that stay shut. Opening alone is not the endpoint [[4]](#food-source-4).
 
@@ -353,7 +357,7 @@ The cooked blue mussel profile records all nine indispensable amino acids [[5]](
   {
     "pattern": "marine-foods",
     "complementaryWhenCovered": true,
-    "explanation": "Blue mussels add bivalve diversity and provide B12 and iron alongside marine fats."
+    "explanation": "Blue mussels contribute EPA and DHA as well as B12 and iron, adding a different nutrient mix and a bivalve option to a seafood rotation."
   }
 ]}
   foodId={frontMatter.id}
@@ -384,4 +388,4 @@ The cooked blue mussel profile records all nine indispensable amino acids [[5]](
 
 <span id="food-source-5" />
 
-[5] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174217). Source for the cooked protein and amino-acid profile. Household row 93960 supplies the 85 g portion of edible cooked mussel meat.
+[5] USDA Agricultural Research Service (2018). [Mollusks, mussel, blue, cooked, moist heat](/docs/papers/BRAIN-Diet-References#usda_sr_food_174217). Source for the cooked protein and amino-acid profile, EPA (276 mg per 100 g, row 1841106) and DHA (506 mg per 100 g, row 1841104). Household row 93960 supplies the 85 g portion of edible cooked mussel meat.

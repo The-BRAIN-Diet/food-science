@@ -332,7 +332,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A small handful of raw almonds (28 g) provides **more than half the EFSA adult adequate intake for vitamin E** (about 55–65%, or 7.2 mg). Vitamin E helps protect the fats in cell membranes. Almonds also provide unsaturated fats, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7).
+A small handful of raw almonds (28 g) provides **more than half the EFSA daily vitamin E reference intake for adults** (about 55–65%, or 7.2 mg). Vitamin E helps protect the fats in cell membranes. Almonds also provide unsaturated fats, fibre and plant protein [[4]](#food-source-4) [[7]](#food-source-7) [[8]](#food-source-8).
 
 </FoodOverview>
 
@@ -349,8 +349,7 @@ export const benefitServing = {grams: 28, preparation: 'raw almonds', portionSou
 
 <FoodKeyNutritionalHighlights>
 
-- **A useful snack swap.** Trials comparing almonds with other snacks measured blood lipids, post-meal glucose or fullness. Findings apply to the snacks and amounts tested [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
-- Almond protein is relatively low in lysine; include varied protein sources, particularly legumes [[4]](#food-source-4).
+- **A useful snack swap.** Trials comparing almonds with other snacks have measured effects on blood lipids, post-meal glucose or fullness. Findings apply to the swaps studied [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -409,7 +408,8 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
     },
     {
       "pattern": "antioxidant-network-support",
-      "explanation": "Almonds provide vitamin E alongside foods that provide vitamin C and other nutrients involved in antioxidant defence."
+      "explanation": "Peppers, kiwifruit or oranges add vitamin C alongside almond vitamin E. Laboratory work shows vitamin C can help regenerate vitamin E.",
+      "qualification": "The chemical interaction has been measured in experiments. A combined meal effect has not been established."
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",
@@ -456,7 +456,10 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 
 [6] Taylor et al. (2018). [The effects of ‘activating’ almonds on consumer acceptance and gastrointestinal tolerance](/docs/papers/BRAIN-Diet-References#taylor_activating_almonds_2018). 30 g/day soaked almonds did not improve gastrointestinal tolerance or acceptance; whole soaked almonds had higher phytate than unsoaked (563 vs 531 mg/100 g).
 
-
 <span id="food-source-7" />
 
-[7] USDA Agricultural Research Service (2018). [Almonds, FoodData Central record 170567](/docs/papers/BRAIN-Diet-References#usda_almonds_170567). The source of the raw almond vitamin E, unsaturated fat, fibre and protein figures.
+[7] Packer, Slater & Willson (1979). [Direct observation of a free radical interaction between vitamin E and vitamin C](/docs/papers/BRAIN-Diet-References#packer_vitamin_ec_1979). Experiment demonstrating the chemical interaction.
+
+<span id="food-source-8" />
+
+[8] USDA (2018). [FoodData Central SR Legacy: almonds](/docs/papers/BRAIN-Diet-References#usda_almonds_170567). The raw almond record provides vitamin E, unsaturated fats, fibre and protein.

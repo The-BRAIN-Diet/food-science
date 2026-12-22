@@ -345,6 +345,10 @@ export const benefitServing = {grams: 85, preparation: 'Fish, tuna, fresh, bluef
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
 }}
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
 
@@ -357,7 +361,7 @@ Bluefin tuna provides all nine indispensable amino acids. The raw panel reports 
 </FoodKeyNutritionalHighlights>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 85 g portion of bluefin, weighed raw before cooking, provides about 20 g protein, 757 mg DHA and 241 mg EPA. Vary fish choices across the week [[3]](#food-source-3).
+- **Portions & frequency.** A modest bluefin portion ({benefitServing.grams} g weighed before cooking) provides about 20 g protein and {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, about four times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) in the raw bluefin record [[3]](#food-source-3). Vary fish choices across the week and check the species. Other tuna products can differ in omega-3 content and mercury exposure.
 - **Pregnancy and planning pregnancy.** UK NHS advice limits tuna to two steaks (about 140 g each when cooked) or four medium cans a week because of mercury exposure [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>

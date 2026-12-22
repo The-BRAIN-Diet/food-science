@@ -510,6 +510,8 @@ nutrition_amino_acid_profiles:
 import NutritionTable from '@site/src/components/NutritionTable';
 import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, FoodBenefitSummarySlot, FoodAminoAcidProfile, BiologicalContributions, FoodNutrition, FoodStudyDetails} from '@site/src/components/FoodPagePresentation';
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview hasScience>
 
 Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
@@ -530,6 +532,8 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 }}
 
 
+export const omega3Serving = foodEpaDhaServing(benefitServing.observations.EPA.value, benefitServing.observations.DHA.value, benefitServing.grams);
+
 <FoodPageLeadSections>
 
 <FoodKeyNutritionalHighlights>
@@ -542,8 +546,7 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of cooked salmon provides protein and the omega-3 fats EPA and DHA [[6]](#food-source-6).
-- **Omega-3s.** The EPA and DHA figures below use the cooked USDA record for farmed Atlantic salmon. Amounts vary with species and production [[6]](#food-source-6).
+- **Portions & frequency.** A small cooked fillet of farmed Atlantic salmon ({benefitServing.grams} g) provides complete protein and about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA plus DHA. That is more than seven times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[6]](#food-source-6), so even a modest salmon portion can make a substantial contribution across a varied week of meals.
 - **Choosing salmon.** If salt intake matters to you, compare labels on smoked or cured products, or choose fresh, uncured salmon.
 - **Mercury and pregnancy.** The US FDA and EPA list salmon among their lower-mercury fish choices. Follow local fish guidance during pregnancy and breastfeeding [[5]](#food-source-5).
 
@@ -586,6 +589,11 @@ export const benefitServing = {grams: 85, preparation: 'Fish, salmon, Atlantic, 
 </FoodNutrition>
 
 <BiologicalContributions
+  patternContributions={[{
+    pattern: "marine-foods",
+    complementaryWhenCovered: true,
+    explanation: "Farmed Atlantic salmon contributes EPA and DHA alongside protein and vitamin B12. Rotate it with shellfish, which can add different minerals, such as zinc from oysters.",
+  }]}
   pmStudies={{
     "BRS-X(ECS-PM2)::PM2-DIT-1": {"kevala_synaptamide_precursors_2020":[{"findingId":"PM2-F1","label":"Kevala et al. (2020)"}]},
     "BRS-X(ECS-PM2)::PM2-DIT-2": {"pu_fatty_acid_ethanolamides_2016":[{"findingId":"PM2-F2","label":"Pu et al. (2016)"}],"yang_omega3_endocannabinoids_2019":[{"findingId":"PM2-F2","label":"Yang et al. (2019)"}]},

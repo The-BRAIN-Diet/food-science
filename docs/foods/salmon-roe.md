@@ -326,6 +326,8 @@ substance_review_candidates: []
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
+
 <FoodOverview>
 
 Salted chum salmon roe, or ikura, provides the marine omega-3 fats EPA and DHA and a substantial amount of vitamin B12 even in a small garnish portion [[8]](#food-source-8). Salmon roe also contains choline as part of phosphatidylcholine, one of the fats that form cell membranes [[5]](#food-source-5). The ikura composition record gives the total EPA and DHA amounts but does not say how much of either is bound to phospholipids.
@@ -339,10 +341,12 @@ export const benefitServing = {grams: 15, preparation: 'Chum salmon (Oncorhynchu
   'Vitamin E': {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: 'mg'},
 }}
 
+export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.epa_mg, frontMatter.nutrition_per_100g.dha_mg, benefitServing.grams);
+
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 15 g garnish provides about 7 µg vitamin B12, 240 mg EPA, 300 mg DHA and 137 mg sodium from the salted ikura record [[8]](#food-source-8). Compare product labels, as the salt content can vary.
+- **Portions & frequency.** Even a garnish-sized spoonful of salted chum salmon roe ({benefitServing.grams} g) supplies more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461), with about {Math.round(omega3Serving.amountMg)} mg EPA plus DHA. It also provides about 7 µg vitamin B12 and adds about 137 mg sodium [[8]](#food-source-8). Compare product labels for salt.
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
