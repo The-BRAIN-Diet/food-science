@@ -1,0 +1,2841 @@
+{
+  "wheat-germ": {
+    "sourceSha256": "3f5b1fdd99ac6285581faf6f4abbce91487eacec2bb4dbb36635d0ed33d0bf12",
+    "reviewRevision": "868a19c2e3e2e0b6f06dad8a471cb141301a8a02",
+    "bindings": {
+      "BRS1-FM1-PM1::PM1-DIT-1": [
+        {
+          "id": "wheat-germ::indispensable-amino-acids::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "indispensable-amino-acids",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "eaa_usda_173896",
+              "label": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "value": 10.564,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "Sum of nine amino acids individually reported by FDC 173896; 1.47896 g per illustrative 14 g toasted portion. Sum is distinct from 29.1 g total protein per 100 g.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "10.564 g",
+              "low": 10564,
+              "high": 10564
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Sum of nine amino acids individually reported by FDC 173896; 1.47896 g per illustrative 14 g toasted portion. Sum is distinct from 29.1 g total protein per 100 g."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Sum of nine amino acids individually reported by FDC 173896; 1.47896 g per illustrative 14 g toasted portion. Sum is distinct from 29.1 g total protein per 100 g."
+            }
+          ],
+          "qualification": [
+            "Sum of nine amino acids individually reported by FDC 173896; 1.47896 g per illustrative 14 g toasted portion. Sum is distinct from 29.1 g total protein per 100 g."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Indispensable amino acids"
+        }
+      ],
+      "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": [
+        {
+          "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "magnesium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 320,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814355",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "320.0 mg",
+              "low": 320,
+              "high": 320
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS1-FM2-PM6::PM6-DIT-1": [
+        {
+          "id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "choline",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 178.6,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814339",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "178.6 mg",
+              "low": 178.6,
+              "high": 178.6
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS1-FM5-PM12::PM12-DIT-1": [
+        {
+          "id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "choline",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 178.6,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814339",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "178.6 mg",
+              "low": 178.6,
+              "high": 178.6
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS2-FM1-PM1::PM1-DIT-2": [
+        {
+          "id": "wheat-germ::vitamin-b9::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "vitamin-b9",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_vitamin-b9",
+              "label": "Vitamin B9",
+              "substance_id": "vitamin-b9",
+              "value": 352,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814340",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "352.0 µg",
+              "low": 352,
+              "high": 352
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B9"
+        }
+      ],
+      "BRS2-FM1-PM2::PM2-DIT-1": [
+        {
+          "id": "wheat-germ::betaine::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "betaine",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "betaine_qual",
+              "label": "Betaine",
+              "substance_id": "betaine",
+              "value": 1394.99,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://doi.org/10.1093/jn/133.5.1302",
+              "source_reference": "#food-source-6",
+              "source_note": "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "1394.99 mg",
+              "low": 1394.99,
+              "high": 1394.99
+            },
+            {
+              "key": "betaine_usda_review01_08084",
+              "label": "Betaine",
+              "substance_id": "betaine",
+              "value": 410,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "original_source_basis": "per 100 g food",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
+              "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
+              "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "verified": true,
+              "evidence_status": "supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::source-specific",
+              "composition_review_status": "author-approved-review-01",
+              "ndb_id": "08084",
+              "source_sample_count": 2,
+              "source_printed_page": 17,
+              "range": null,
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "nutrition_value_reviews": [],
+              "limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "low": 410,
+              "high": 410,
+              "display": "410 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+              "evidence": "Zeisel et al. (2003), corrected Table 1",
+              "source_url": "https://doi.org/10.1093/jn/133.5.1302",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration."
+            },
+            {
+              "key": "betaine_usda_review01_08084",
+              "label": "Betaine",
+              "substance_id": "betaine",
+              "value": 410,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "original_source_basis": "per 100 g food",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
+              "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
+              "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "verified": true,
+              "evidence_status": "supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::source-specific",
+              "composition_review_status": "author-approved-review-01",
+              "ndb_id": "08084",
+              "source_sample_count": 2,
+              "source_printed_page": 17,
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "evidence": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "source_reference": null,
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+              "evidence": "Zeisel et al. (2003), corrected Table 1",
+              "source_url": "https://doi.org/10.1093/jn/133.5.1302",
+              "source_reference": "#food-source-6",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration."
+            },
+            {
+              "key": "betaine_usda_review01_08084",
+              "label": "Betaine",
+              "substance_id": "betaine",
+              "value": 410,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "original_source_basis": "per 100 g food",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
+              "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
+              "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "verified": true,
+              "evidence_status": "supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::source-specific",
+              "composition_review_status": "author-approved-review-01",
+              "ndb_id": "08084",
+              "source_sample_count": 2,
+              "source_printed_page": 17,
+              "range": null,
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "nutrition_value_reviews": [],
+              "limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "low": 410,
+              "high": 410,
+              "display": "410 mg"
+            },
+            {
+              "key": "betaine_usda_review01_08084",
+              "label": "Betaine",
+              "substance_id": "betaine",
+              "value": 410,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "original_source_basis": "per 100 g food",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
+              "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
+              "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "verified": true,
+              "evidence_status": "supported",
+              "rank_eligible": true,
+              "comparison_group": "edible::source-specific",
+              "composition_review_status": "author-approved-review-01",
+              "ndb_id": "08084",
+              "source_sample_count": 2,
+              "source_printed_page": 17,
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
+              "evidence": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
+              "source_reference": null,
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [
+            "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Betaine"
+        }
+      ],
+      "BRS2-FM1-PM2::PM2-DIT-2": [
+        {
+          "id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "choline",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 178.6,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814339",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "178.6 mg",
+              "low": 178.6,
+              "high": 178.6
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS2-FM1-PM2::PM2-DIT-4": [
+        {
+          "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "zinc",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_zinc",
+              "label": "Zinc",
+              "substance_id": "zinc",
+              "value": 16.67,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814373",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "16.67 mg",
+              "low": 16.67,
+              "high": 16.67
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        }
+      ],
+      "BRS2-FM1-PM3::PM3-DIT-3": [
+        {
+          "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "magnesium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 320,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814355",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "320.0 mg",
+              "low": 320,
+              "high": 320
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS2-FM2-PM6::PM6-DIT-5": [
+        {
+          "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "magnesium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 320,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814355",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "320.0 mg",
+              "low": 320,
+              "high": 320
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS2-FM3-PM7::PM7-DIT-3": [
+        {
+          "id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "choline",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 178.6,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814339",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "178.6 mg",
+              "low": 178.6,
+              "high": 178.6
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS3-FM2-PM4::PM4-DIT-1": [
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65,
+              "high": 65
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        }
+      ],
+      "BRS3-FM2-PM4::PM4-DIT-2": [
+        {
+          "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "zinc",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_zinc",
+              "label": "Zinc",
+              "substance_id": "zinc",
+              "value": 16.67,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814373",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "16.67 mg",
+              "low": 16.67,
+              "high": 16.67
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        }
+      ],
+      "BRS3-FM2-PM4::PM4-DIT-4": [
+        {
+          "id": "wheat-germ::manganese::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "manganese",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_manganese",
+              "label": "Manganese",
+              "substance_id": "manganese",
+              "value": 19.956,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814359",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "19.956 mg",
+              "low": 19.956,
+              "high": 19.956
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Manganese"
+        }
+      ],
+      "BRS3-FM2-PM5::PM5-DIT-1": [
+        {
+          "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "vitamin-e",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin_e_qual",
+              "label": "Vitamin E (plain toasted wheat germ)",
+              "substance_id": "vitamin-e",
+              "value": 15.99,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_reference": "#food-source-4",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
+              "range": null,
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "comparison_group": null,
+              "low": 15.99,
+              "high": 15.99,
+              "display": "15.99 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "qualification": [
+            "USDA SR Legacy food-nutrient row 1814406, derived composition using a concentration adjustment. Separate plain toasted germ record."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "display_material_context": true,
+          "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
+        }
+      ],
+      "BRS3-FM2-PM5::PM5-DIT-RECOVERY-SELENIUM": [
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65,
+              "high": 65
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        }
+      ],
+      "BRS3-FM2-PM6::PM6-DIT-2": [
+        {
+          "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "vitamin-e",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin_e_qual",
+              "label": "Vitamin E (plain toasted wheat germ)",
+              "substance_id": "vitamin-e",
+              "value": 15.99,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_reference": "#food-source-4",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
+              "range": null,
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "comparison_group": null,
+              "low": 15.99,
+              "high": 15.99,
+              "display": "15.99 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "qualification": [
+            "USDA SR Legacy food-nutrient row 1814406, derived composition using a concentration adjustment. Separate plain toasted germ record."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "display_material_context": true,
+          "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
+        }
+      ],
+      "BRS3-FM2-PM6::PM6-DIT-RECOVERY-SELENIUM": [
+        {
+          "id": "wheat-germ::selenium::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "selenium",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_selenium",
+              "label": "Selenium",
+              "substance_id": "selenium",
+              "value": 65,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814408",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "65.0 µg",
+              "low": 65,
+              "high": 65
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Selenium"
+        }
+      ],
+      "BRS4-FM1-PM1::PM1-DIT-6": [
+        {
+          "id": "wheat-germ::phosphorus::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "phosphorus",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_phosphorus",
+              "label": "Phosphorus",
+              "substance_id": "phosphorus",
+              "value": 1146,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814356. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814356",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_phosphorus",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_phosphorus",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_phosphorus",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "1146.0 mg",
+              "low": 1146,
+              "high": 1146
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_phosphorus",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814356. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_phosphorus",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814356. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814356. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Phosphorus"
+        }
+      ],
+      "BRS4-FM2-PM5::PM5-DIT-E": [
+        {
+          "id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "vitamin-e",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "vitamin_e_qual",
+              "label": "Vitamin E (plain toasted wheat germ)",
+              "substance_id": "vitamin-e",
+              "value": 15.99,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_reference": "#food-source-4",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "public_note": "Separate plain toasted wheat germ record. The main panel describes crude wheat germ.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "unranked_reason": "Preparation-specific observation for the illustrative toasted serving.",
+              "range": null,
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1814406, nutrient 1109. The USDA entry is a derived composition value.",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+              "comparison_group": null,
+              "low": 15.99,
+              "high": 15.99,
+              "display": "15.99 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "qualification": [
+            "USDA SR Legacy food-nutrient row 1814406, derived composition using a concentration adjustment. Separate plain toasted germ record."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#substance_relationships/Vitamin%20E",
+              "evidence": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "display_material_context": true,
+          "substance_title": "Vitamin E (Tocopherols/Tocotrienols)"
+        }
+      ],
+      "BRS4-FM2-PM5::PM5-DIT-MN": [
+        {
+          "id": "wheat-germ::manganese::cereals ready to eat wheat germ toasted plain::toasted",
+          "substance_id": "manganese",
+          "food_id": "wheat-germ",
+          "food_title": "Wheat Germ",
+          "food_page": "/docs/foods/wheat-germ",
+          "food_record": "docs/foods/wheat-germ.md",
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "observations": [
+            {
+              "key": "usda_173896_manganese",
+              "label": "Manganese",
+              "substance_id": "manganese",
+              "value": 19.956,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1814359",
+              "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation": "toasted",
+              "display": "19.956 mg",
+              "low": 19.956,
+              "high": 19.956
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Manganese"
+        }
+      ]
+    }
+  },
+  "whey-protein": {
+    "sourceSha256": "ba20230ff9c754a7503721b7ea1e8fd337870f5a741491f88c08eaa9eb20270c",
+    "reviewRevision": "868a19c2e3e2e0b6f06dad8a471cb141301a8a02",
+    "bindings": {
+      "BRS1-FM1-PM1::PM1-DIT-1": [
+        {
+          "id": "whey-protein::indispensable-amino-acids::whey protein concentrate ingredient analysed by mathai et al 2017::as fed powder",
+          "substance_id": "indispensable-amino-acids",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Whey protein concentrate ingredient analysed by Mathai et al. (2017)",
+          "preparation": "as-fed powder",
+          "observations": [
+            {
+              "key": "mathai_wpc_indispensable-amino-acids",
+              "label": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "value": 40.19,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Whey protein concentrate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "source_note": "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "id": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+              "source_record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+              "material": "Whey protein concentrate ingredient analysed by Mathai et al. (2017)",
+              "preparation": "as-fed powder",
+              "display": "40.19 g",
+              "low": 40190,
+              "high": 40190
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+              "evidence": "Mathai et al. (2017), Table 1",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+              "evidence": "Mathai et al. (2017), Table 1",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+            }
+          ],
+          "qualification": [
+            "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Indispensable amino acids"
+        },
+        {
+          "id": "whey-protein::indispensable-amino-acids::whey protein isolate ingredient analysed by mathai et al 2017::as fed powder",
+          "substance_id": "indispensable-amino-acids",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Whey protein isolate ingredient analysed by Mathai et al. (2017)",
+          "preparation": "as-fed powder",
+          "observations": [
+            {
+              "key": "mathai_wpi_indispensable-amino-acids",
+              "label": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "value": 44.7,
+              "unit": "g",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Whey protein isolate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "source_note": "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "id": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+              "source_record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+              "material": "Whey protein isolate ingredient analysed by Mathai et al. (2017)",
+              "preparation": "as-fed powder",
+              "display": "44.7 g",
+              "low": 44700,
+              "high": 44700
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+              "evidence": "Mathai et al. (2017), Table 1",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+              "evidence": "Mathai et al. (2017), Table 1",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+            }
+          ],
+          "qualification": [
+            "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Indispensable amino acids"
+        }
+      ],
+      "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": [
+        {
+          "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "magnesium",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 195,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757557",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "195.0 mg",
+              "low": 195,
+              "high": 195,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS1-FM2-PM6::PM6-DIT-1": [
+        {
+          "id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "choline",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 224,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757604",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "224.0 mg",
+              "low": 224,
+              "high": 224,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS1-FM5-PM12::PM12-DIT-1": [
+        {
+          "id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "choline",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 224,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757604",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "224.0 mg",
+              "low": 224,
+              "high": 224,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS2-FM1-PM1::PM1-DIT-4": [
+        {
+          "id": "whey-protein::vitamin-b12::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b12",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b12",
+              "label": "Vitamin B12",
+              "substance_id": "vitamin-b12",
+              "value": 2.45,
+              "unit": "µg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757573",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b12_ug",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b12_ug",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.45 µg",
+              "low": 2.45,
+              "high": 2.45,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B12",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B12",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B12"
+        }
+      ],
+      "BRS2-FM1-PM1::PM1-DIT-RECOVERY-VITAMIN-B2": [
+        {
+          "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b2",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b2",
+              "label": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "value": 2.017,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757571",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.017 mg",
+              "low": 2.017,
+              "high": 2.017,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B2"
+        }
+      ],
+      "BRS2-FM1-PM2::PM2-DIT-2": [
+        {
+          "id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "choline",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 224,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757604",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "224.0 mg",
+              "low": 224,
+              "high": 224,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS2-FM1-PM3::PM3-DIT-3": [
+        {
+          "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "magnesium",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 195,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757557",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "195.0 mg",
+              "low": 195,
+              "high": 195,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS2-FM2-PM6::PM6-DIT-5": [
+        {
+          "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "magnesium",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 195,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757557",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/magnesium_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "195.0 mg",
+              "low": 195,
+              "high": 195,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        }
+      ],
+      "BRS2-FM3-PM7::PM7-DIT-3": [
+        {
+          "id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "choline",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_choline",
+              "label": "Choline",
+              "substance_id": "choline",
+              "value": 224,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757604",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/choline_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "224.0 mg",
+              "low": 224,
+              "high": 224,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Choline",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Choline"
+        }
+      ],
+      "BRS3-FM2-PM6::PM6-DIT-3": [
+        {
+          "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b2",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b2",
+              "label": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "value": 2.017,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757571",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.017 mg",
+              "low": 2.017,
+              "high": 2.017,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B2"
+        }
+      ],
+      "BRS4-FM1-PM1::PM1-DIT-3": [
+        {
+          "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b2",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b2",
+              "label": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "value": 2.017,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757571",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.017 mg",
+              "low": 2.017,
+              "high": 2.017,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B2"
+        }
+      ],
+      "BRS4-FM1-PM1::PM1-DIT-6": [
+        {
+          "id": "whey-protein::phosphorus::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "phosphorus",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_phosphorus",
+              "label": "Phosphorus",
+              "substance_id": "phosphorus",
+              "value": 1321,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757558. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757558",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/phosphorus_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/phosphorus_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "1321.0 mg",
+              "low": 1321,
+              "high": 1321,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Phosphorus",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757558. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Phosphorus",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757558. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757558. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "direct-input-source",
+          "substance_title": "Phosphorus"
+        }
+      ],
+      "BRS4-FM1-PM10::PM10-DIT-3": [
+        {
+          "id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based",
+          "substance_id": "vitamin-b2",
+          "food_id": "whey-protein",
+          "food_title": "Whey Protein",
+          "food_page": "/docs/foods/whey-protein",
+          "food_record": "docs/foods/whey-protein.md",
+          "material": "Beverages, Protein powder whey based",
+          "preparation": "Beverages, Protein powder whey based",
+          "observations": [
+            {
+              "key": "usda_173180_vitamin-b2",
+              "label": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "value": 2.017,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "source_note": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "verified": true,
+              "rank_eligible": false,
+              "exclude_from_recipe_sum": true,
+              "source_row_id": "1757571",
+              "id": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
+              "source_record": "docs/foods/whey-protein.md#nutrition_source",
+              "material": "Beverages, Protein powder whey based",
+              "preparation": "Beverages, Protein powder whey based",
+              "display": "2.017 mg",
+              "low": 2.017,
+              "high": 2.017,
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "fdc_id": 173180,
+                "food_name": "Beverages, Protein powder whey based",
+                "basis": "per 100 g edible portion"
+              }
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "evidence": [
+            {
+              "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+              "evidence": "USDA FoodData Central SR Legacy",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+            }
+          ],
+          "qualification": [
+            "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+          ],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "delivery": "precursor-source",
+          "substance_title": "Vitamin B2"
+        }
+      ]
+    }
+  }
+}

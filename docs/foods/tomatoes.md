@@ -168,7 +168,7 @@ export const benefitServing = {grams: 120, preparation: 'raw red tomatoes', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try about 120 g of raw red tomatoes as a side or in a salad. In the USDA record, that portion provides about 16 mg of vitamin C and 3.1 mg of lycopene [[5]](#food-source-5).
+- **Portions & frequency.** Try about 120 g of raw red tomatoes as a side or in a salad. In the USDA record, that portion provides about 16 mg of vitamin C (15–17% of EFSA adult population reference intakes) and 3.1 mg of lycopene. Use raw tomatoes with beans to bring vitamin C to a plant-iron source, or cook tomatoes with olive oil when lycopene absorption is the focus [[2]](#food-source-2) [[4]](#food-source-4) [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -181,6 +181,10 @@ export const benefitServing = {grams: 120, preparation: 'raw red tomatoes', port
 
 - Serve tomatoes with beans or lentils. Vitamin C can improve the absorption of non-haem iron in a mixed meal [[2]](#food-source-2).
 - Use olive oil in a tomato sauce or dressing. The tomato and salad studies tested particular recipes and measured carotenoid exposure [[1]](#food-source-1) [[3]](#food-source-3) [[4]](#food-source-4).
+
+**Measured lycopene exposure from tomato preparations.** Fielding et al. compared tomatoes cooked with and without extra virgin olive oil over five days and measured plasma lycopene. Gärtner et al. compared tomato paste with fresh tomato using the same added corn oil and equal lycopene doses. The paste produced a greater post-meal chylomicron lycopene response. The food-level practice applies to lycopene exposure in the tested preparations [[1]](#food-source-1) [[4]](#food-source-4).
+
+**Choline assay.** The supplemental USDA observation reports choline moiety. It does not report intact phosphatidylcholine mass [[6]](#food-source-6).
 
 </section>
 
@@ -205,13 +209,7 @@ export const benefitServing = {grams: 120, preparation: 'raw red tomatoes', port
   principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
   publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects the fats in cell membranes from oxidation."}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Tomatoes add a fruit used as a vegetable, alongside the different plant foods in pulses, roots and leafy greens."}]}
->
-
-**Measured lycopene exposure from tomato preparations.** Fielding et al. compared tomatoes cooked with and without extra virgin olive oil over five days and measured plasma lycopene. Gärtner et al. compared tomato paste with fresh tomato using the same added corn oil and equal lycopene doses. The paste produced a greater post-meal chylomicron lycopene response. The food-level practice applies to lycopene exposure in the tested preparations [[1]](#food-source-1) [[4]](#food-source-4).
-
-**Choline assay.** The supplemental USDA observation reports choline moiety. It does not report intact phosphatidylcholine mass [[6]](#food-source-6).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

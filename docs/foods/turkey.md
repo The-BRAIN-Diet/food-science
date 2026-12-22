@@ -272,7 +272,7 @@ The reference meat supplies indispensable amino acids [[3]](#food-source-3).
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About 85 g of cooked breast makes a protein portion with vegetables, pulses or grains. The weight corresponds to the USDA 3 oz serving of roasted meat without skin [[3]](#food-source-3).
+- **Portions & frequency.** A portion of about 85 g cooked breast provides roughly 26 g of protein. It contributes indispensable amino acids while leaving room in the meal for pulses or whole grains, which contribute fibre. This example uses the USDA record for roasted breast meat without skin [[3]](#food-source-3).
 - **Cooking.** Cook thoroughly. The Food Standards Agency gives 70°C for two minutes at the centre, or an equivalent time and temperature [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
@@ -300,6 +300,10 @@ The reference meat supplies indispensable amino acids [[3]](#food-source-3).
 
 <NutritionTable details={frontMatter} />
 
+**Cooked and raw records.** The protein row uses the roasted breast amino-acid profile and its own 85 g household measure. The main composition table describes whole turkey, meat only, raw. Its vitamin and mineral figures are not used to calculate the roasted-breast serving [[2]](#food-source-2) [[3]](#food-source-3).
+
+**Amino-acid provision and dietary effects.** Tryptophan and tyrosine have biological roles as precursors. Their presence does not establish a calming effect or a time of day when eating turkey improves neurotransmitter signalling. Amino-acid competition for transport depends on the wider meal [[1]](#food-source-1) [[3]](#food-source-3).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -309,13 +313,7 @@ The reference meat supplies indispensable amino acids [[3]](#food-source-3).
   principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
   publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "Turkey protein supplies the indispensable amino acids the body needs to make and renew its own proteins."}}
   patternContributions={[{"pattern": "protein-diversity", "explanation": "Turkey adds a different animal protein alongside fish, eggs and legumes in a varied diet."}]}
->
-
-**Cooked and raw records.** The protein row uses the roasted breast amino-acid profile and its own 85 g household measure. The main composition table describes whole turkey, meat only, raw. Its vitamin and mineral figures are not used to calculate the roasted-breast serving [[2]](#food-source-2) [[3]](#food-source-3).
-
-**Amino-acid provision and dietary effects.** Tryptophan and tyrosine have biological roles as precursors. Their presence does not establish a calming effect or a time of day when eating turkey improves neurotransmitter signalling. Amino-acid competition for transport depends on the wider meal [[1]](#food-source-1) [[3]](#food-source-3).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

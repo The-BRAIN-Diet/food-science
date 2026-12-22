@@ -164,7 +164,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Thyme contains aromatic compounds such as thymol and carvacrol. Their concentrations vary with the type of thyme and how it is processed [[1]](#food-source-1). Fresh thyme contains iron and vitamin C, but a pinch contributes little compared with the amounts shown per 100 g.
+Thymol and carvacrol help give thyme its characteristic aroma. The balance of these compounds varies with thyme variety and processing [[1]](#food-source-1). A pinch brings a different plant profile to meals. Laboratory research on concentrated thyme oils studies a different exposure from the herb used in cooking [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -195,11 +195,7 @@ Thyme contains aromatic compounds such as thymol and carvacrol. Their concentrat
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Thyme adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
-
-**Thyme herb and concentrated preparations.** Food-science research describes antioxidant and antimicrobial activity of thyme essential oils under laboratory conditions [[1]](#food-source-1). The EMA assessment covers specified herbal preparations [[3]](#food-source-3).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Thyme adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}></BiologicalContributions>
 
 ## References
 

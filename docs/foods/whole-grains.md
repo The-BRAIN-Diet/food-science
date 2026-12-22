@@ -68,43 +68,31 @@ nutrition_unavailable: true
 substance_review_candidates: []
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Whole grains retain all major kernel components (bran, germ, and endosperm), which preserves more fibre and micronutrients than highly refined grain products. In practice, this usually means higher intake of dietary fibre, B vitamins, and minerals within similar eating patterns.
-
-Whole grains provide different fibres depending on the grain and how it is processed. Grain proteins tend to be low in lysine, which pulses can supply [[1]](#food-source-1) [[2]](#food-source-2).
+Whole grains keep the bran, germ and endosperm together. Retaining those parts preserves the grain’s fibre and nutrients. The type of fibre still depends on the grain: oats and barley, for example, supply beta-glucan, a soluble fibre. The grain and preparation matter when choosing a serving.
 
 </FoodOverview>
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
 
-- Category-level food identity: grains that retain bran, germ, and endosperm.
-- Consistently higher fibre density than refined grain equivalents.
-- Higher likelihood of preserving B vitamins and minerals than refined grain patterns.
-- Grain protein remains lysine-limited, so amino-acid balance improves with legumes [[1]](#food-source-1) [[2]](#food-source-2).
-
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-Whole grains provide a useful plant protein source but are not a complete protein.
-
-Notable amino acids:
-
-- Methionine (relatively higher than in legumes)
-
-Limiting amino acids:
-
-- Lysine (typical of grains)
-
-Protein pairing strategy:
-
-Grains such as whole grains are relatively higher in methionine but lysine-limited. Combining with legumes (e.g. lentils, chickpeas) creates a more balanced essential amino acid profile.
+Cereal proteins tend to provide relatively little lysine. Pulses supply lysine and can complement whole grains across meals [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
+<NutritionalGuidanceAndSafety>
+
+- **Choosing a serving.** Choose the grain and preparation first. For example, 40 g of dry hard red winter wheat supplies about 4.9 g fibre (20% of the EFSA adult adequate intake) before cooking [[3]](#food-source-3). For porridge, use the separate [cooked oats](/docs/foods/oats/) record. Water uptake and grain type affect the amount in a weighed serving.
+- **Coeliac disease.** Wheat, barley and rye contain gluten even when whole. For alternatives, choose suitable gluten-free whole grains, such as brown rice or quinoa [[4]](#food-source-4).
+
+</NutritionalGuidanceAndSafety>
+
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -130,13 +118,11 @@ Grains such as whole grains are relatively higher in methionine but lysine-limit
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole oats, barley and wheat bring different grain fibres to a diet that also includes pulses and vegetables."},{"pattern":"protein-diversity","explanation":"Whole cereal grains can be paired with pulses, which contribute lysine to complement grain protein."}]}>
-
 The hard red winter wheat panel is a single composition example. Its quantities do not apply to all whole grains.
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern":"plant-diversity","explanation":"Whole oats, barley and wheat bring different grain fibres to a diet that also includes pulses and vegetables."},{"pattern":"protein-diversity","explanation":"Whole cereal grains can be paired with pulses, which contribute lysine to complement grain protein."}]}></BiologicalContributions>
 
 ## References
 
@@ -151,3 +137,7 @@ The hard red winter wheat panel is a single composition example. Its quantities 
 <span id="food-source-3" />
 
 [3] USDA FoodData Central (2019). [Wheat, hard red winter (FDC 168890)](/docs/papers/BRAIN-Diet-References#usda_wheat_hard_red_winter_168890). Illustrative grain composition panel.
+
+<span id="food-source-4" />
+
+[4] NHS (2023). [Coeliac disease treatment](/docs/papers/BRAIN-Diet-References#nhs_coeliac_diet). UK guidance on which grains contain gluten and on suitable alternatives.

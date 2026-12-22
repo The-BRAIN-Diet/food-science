@@ -391,7 +391,7 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a small handful (about 30 g) of dried, unsalted kernels as a snack or spread it over a salad or bowl [[4]](#food-source-4).
+- **Portions & frequency.** Choose unsalted kernels for a snack or salad topping. A small 30 g handful supplies around 98 mg magnesium (28–33% of the EFSA adult adequate intakes) alongside the vitamin E described above. Alternate with other nuts and seeds for a different mix of fats and minerals [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -418,6 +418,10 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 
 <NutritionTable details={frontMatter} />
 
+**Kernels and lecithin.** The 30 g serving uses the dried seed panel [[4]](#food-source-4). A separate USDA assay reports choline contributed by phosphatidylcholine. It does not give the mass of intact phosphatidylcholine or the amount in a sunflower lecithin product [[6]](#food-source-6). The choline review provides wider dietary context [[2]](#food-source-2).
+
+**Spermidine.** The linked food analysis supports occurrence. The current record does not establish a matched serving amount or a food-specific biological effect [[3]](#food-source-3).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -435,14 +439,8 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
   "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
   "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
 }}
-  patternContributions={[{"pattern": "plant-diversity", "explanation": "Sunflower kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}]}
->
-
-**Kernels and lecithin.** The 30 g serving uses the dried seed panel [[4]](#food-source-4). A separate USDA assay reports choline contributed by phosphatidylcholine. It does not give the mass of intact phosphatidylcholine or the amount in a sunflower lecithin product [[6]](#food-source-6). The choline review provides wider dietary context [[2]](#food-source-2).
-
-**Spermidine.** The linked food analysis supports occurrence. The current record does not establish a matched serving amount or a food-specific biological effect [[3]](#food-source-3).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Sunflower kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}, {"pattern": "antioxidant-network-support", "complementaryWhenCovered": true, "explanation": "Sunflower kernels contribute vitamin E to meals that also contain vitamin C from peppers or citrus. Those nutrients support different parts of the antioxidant network."}]}
+></BiologicalContributions>
 
 ## References
 

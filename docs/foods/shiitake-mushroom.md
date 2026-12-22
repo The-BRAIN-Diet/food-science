@@ -134,23 +134,21 @@ Shiitake (*Lentinula edodes*) provides niacin, which the body uses to make coenz
 
 <NutritionTable details={frontMatter} />
 
+**Beta-glucan measurements.** The amount depends on which part of the mushroom was sampled. Dry-mass assays do not give a cooked serving amount; the niacin figure comes from the raw USDA record [[3]](#food-source-3) [[4]](#food-source-4).
+
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Shiitake composition.** Beta-glucan measurements depend on the material tested, including which parts of the mushroom were sampled [[3]](#food-source-3). Dry-mass assays do not give a cooked serving amount. The USDA record separately documents niacin in raw shiitake [[4]](#food-source-4). The broader reviews concern mushroom vitamin D [[1]](#food-source-1) and dietary neurotransmitters [[2]](#food-source-2).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews mushroom vitamin D in dietary guidance. Starck et al. 2024. [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024)
+[1] Starck et al. (2024). [Mushrooms: a food-based solution to vitamin D deficiency to include in dietary guidelines](/docs/papers/BRAIN-Diet-References#starck_mushrooms_2024). Reviews mushroom vitamin D in dietary guidance.
 
 <span id="food-source-2" />
 
-[2] Reviews dietary neurotransmitters. Briguglio et al. 2018. [Dietary Neurotransmitters: A Narrative Review on Current Knowledge](/docs/papers/BRAIN-Diet-References#briguglio_dietary_2018)
+[2] Briguglio et al. (2018). [Dietary Neurotransmitters: A Narrative Review on Current Knowledge](/docs/papers/BRAIN-Diet-References#briguglio_dietary_2018). Reviews dietary neurotransmitters.
 
 <span id="food-source-3" />
 

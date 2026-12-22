@@ -514,9 +514,7 @@ import {foodEpaDhaServing} from '@site/src/utils/foodServingProjection.mjs';
 
 <FoodOverview hasScience>
 
-Salmon is an oily fish that brings two kinds of nourishment to a meal. Its protein supplies all nine indispensable amino acids, and its fat supplies the long-chain omega-3s **EPA** and **DHA**. Salmon also provides **vitamin B12** and **selenium**, which the body uses in methylation and antioxidant defence, respectively [[4]](#food-source-4).
-
-DHA is part of the membranes that surround nerve cells. EPA is one of the fats the body can use to make signals involved in winding down inflammation. The Health Benefits section links these roles to the underlying mechanisms.
+Atlantic salmon supplies **DHA**, a structural fat in nerve-cell membranes, and **EPA**, a starting material for some signals involved in resolving inflammation. Its protein provides all nine indispensable amino acids. The cooked farmed salmon record also provides vitamin B12 for one-carbon metabolism and selenium for antioxidant enzymes [[4]](#food-source-4) [[6]](#food-source-6).
 
 </FoodOverview>
 

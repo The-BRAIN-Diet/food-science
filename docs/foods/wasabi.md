@@ -50,7 +50,7 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Grating fresh wasabi releases pungent compounds, including allyl isothiocyanate [[3]](#food-source-3). The composition table describes the raw rhizome. Prepared pastes may use horseradish and mustard, so check the ingredients if you want to distinguish them from grated wasabi.
+Grating fresh wasabi brings plant enzymes into contact with compounds in the rhizome, releasing pungent isothiocyanates. Researchers measured allyl isothiocyanate in two cultivars. Use the ingredients list to distinguish a paste made from wasabi from one based on horseradish and mustard [[3]](#food-source-3).
 
 </FoodOverview>
 
@@ -79,13 +79,11 @@ Grating fresh wasabi releases pungent compounds, including allyl isothiocyanate 
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Fresh wasabi adds a distinct cruciferous plant in small condiment portions."}]}>
-
 **Isothiocyanates in wasabi.** Researchers measured allyl isothiocyanate in the rhizomes of two wasabi cultivars [[3]](#food-source-3). The cited Nrf2 review focuses on sulforaphane and other activators [[1]](#food-source-1), while the quercetin review concerns a different class of compound [[2]](#food-source-2). These sources do not establish an effect from eating wasabi.
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Fresh wasabi adds a distinct cruciferous plant in small condiment portions."}]}></BiologicalContributions>
 
 ## References
 

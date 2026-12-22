@@ -158,14 +158,14 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Vinegar pickles get their acidity from [acetic acid](/docs/substances/bioactive-compounds/acetic-acid) in the brine. A dill cucumber pickle can add a substantial amount of sodium in a small portion. The amounts depend on the product, and the reference dill-pickle record does not quantify acetic acid [[4]](#food-source-4) [[5]](#food-source-5).
+Vinegar pickles get their sharp flavour from [acetic acid](/docs/substances/bioactive-compounds/acetic-acid) in the brine. A few cucumber slices can bring noticeable sodium to a meal because the brine also contains salt. The amount depends on the product [[4]](#food-source-4) [[5]](#food-source-5).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small 30 g side of the reference dill pickles provides about 243 mg of sodium. Check the label when comparing products, particularly if you are limiting sodium [[5]](#food-source-5).
+- **Portions & frequency.** A 30 g side of the reference dill pickles contains about 243 mg sodium, around 12% of the 2 g/day EFSA considers safe and adequate for adults. Compare labels or use a few slices for acidity when the rest of the meal already contains salty ingredients [[5]](#food-source-5) [[6]](#food-source-6).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -196,16 +196,14 @@ Vinegar pickles get their acidity from [acetic acid](/docs/substances/bioactive-
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id}>
-
 <span id="acetic-acid-exposure" />
 <span id="acetic-acid-and-glycaemic-response" />
 
-**Vinegar studies and pickle portions.** Johnston et al. tested vinegar with a high-carbohydrate meal and measured short-term insulin sensitivity [[1]](#food-source-1). Apple-vinegar enzyme assays were performed in vitro [[2]](#food-source-2). Neither establishes an effect for a serving of vinegar pickles, whose acetic acid content is unquantified. The [Vinegar food page](/docs/foods/vinegar) describes vinegar used with meals. The framework’s pages on [glucose appearance kinetics](/docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics) and [glycaemic–insulin stability](/docs/biological-targets/brs6/fm1/brs6-fm1-glycaemic-insulin-stability-and-cognitive-energy-availability) explain the biological context. Fermented-food dietary research concerns a different exposure [[3]](#food-source-3).
+**Vinegar studies and pickle portions.** Johnston et al. tested vinegar with a high-carbohydrate meal and measured short-term insulin sensitivity [[1]](#food-source-1). Apple-vinegar enzyme assays were performed in vitro [[2]](#food-source-2). Neither establishes an effect for a serving of vinegar pickles, whose acetic acid content is unquantified. The [Vinegar food page](/docs/foods/vinegar) describes vinegar used with meals. Fermented-food dietary research concerns a different exposure [[3]](#food-source-3).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}></BiologicalContributions>
 
 ## References
 
@@ -228,3 +226,7 @@ Vinegar pickles get their acidity from [acetic acid](/docs/substances/bioactive-
 <span id="food-source-5" />
 
 [5] USDA FoodData Central (2019). [Pickles, cucumber, dill or kosher dill, SR Legacy, FDC 168558](/docs/papers/BRAIN-Diet-References#usda_dill_pickles_168558). Source for the composition panel and sodium estimate.
+
+<span id="food-source-6" />
+
+[6] EFSA NDA Panel (2019). [Dietary Reference Values for sodium](/docs/papers/BRAIN-Diet-References#efsa_drv_sodium_2019). Adult safe-and-adequate intake of 2 g per day.

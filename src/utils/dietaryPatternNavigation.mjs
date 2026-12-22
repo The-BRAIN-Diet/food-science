@@ -25,3 +25,11 @@ export function visiblePatternContributions(contributions, represented, connecti
       principal.some(entry => !represented.has(entry.brs));
   });
 }
+
+export function partitionFoodBenefits(servingRows, studyRows, additionalRelationshipIds = []) {
+  const additional = new Set(additionalRelationshipIds);
+  return {
+    principal: [...servingRows.filter(row => !additional.has(row.relationship.id)), ...studyRows],
+    overflow: servingRows.filter(row => additional.has(row.relationship.id)),
+  };
+}

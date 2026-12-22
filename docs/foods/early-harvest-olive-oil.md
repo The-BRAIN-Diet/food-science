@@ -286,6 +286,10 @@ Early-harvest extra virgin olive oil can contain phenolics such as oleocanthal a
 
 <NutritionTable details={frontMatter} />
 
+### Codex grade and identity
+
+Early harvest describes the maturity of the olives at picking. It is not a separate Codex grade or a fixed nutrient profile. An early-harvest oil sold as extra virgin must meet the extra virgin grade criteria. See the [olive oil identity reference](/docs/foods/olive-oil/#olive-oil-composition-and-grade-in-codex) for the applicable fatty-acid and sterol criteria. [[5]](#food-source-5)
+
 </FoodNutrition>
 
 ## References
@@ -305,3 +309,7 @@ Early-harvest extra virgin olive oil can contain phenolics such as oleocanthal a
 <span id="food-source-4" />
 
 [4] Muñoz-García et al. (2022). [Effects of Oleacein, a New Epinutraceutical Bioproduct from Extra Virgin Olive Oil, in LPS-Activated Murine Immune Cells](/docs/papers/BRAIN-Diet-References#oleacein_murine_immune_cells_2022). Tested isolated oleacein in activated murine immune cells, including markers of oxidative activity.
+
+<span id="food-source-5" />
+
+[5] FAO and WHO (2024). [Standard for Olive Oils and Olive-Pomace Oils, CXS 33-1981](/docs/papers/BRAIN-Diet-References#fao_who_cxs33_2024). Sections 3.1–3.2 identify grades and purity criteria. Appendix I lists supplementary characteristics separately.

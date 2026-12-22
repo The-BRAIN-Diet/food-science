@@ -11,7 +11,7 @@ tags:
   - Substance
   - Nutrient
   - Indispensable amino acids
-list_image: /img/icons/nutrient.svg
+list_image: /img/icons/nutrients.svg
 identity_type: defined-substrate-class
 constituent_ids:
   - histidine

@@ -6,6 +6,123 @@ import {inspectBuild} from './lib/food-release-inventory.mjs';
 
 import {digest, validContract, viewports} from './lib/food-page-approval.mjs';
 
+// Reviewed technical exceptions are scoped to exact evidence IDs, not whole panels.
+const technicalEvidenceExceptions = {
+  rice: {
+    'rice-cooling-glycaemia': 'Contextual study of cooling and glycaemia in the tested rice preparation.',
+    'food-supply-brs5-fm2-pm5-pm5-dit-1': 'Technical resistant-starch context without a matched serving contribution.',
+  },
+};
+const evidenceTargetSelector = '.food-layout-matrix-row, details';
+const contributionSelector = 'tbody tr';
+const principalSelector = 'section[aria-labelledby="food-benefit-summary"]';
+const advancedSelector = 'section[aria-labelledby="additional-nutritional-contributions"]';
+
+async function verifyEvidenceCounterparts(page, slug, contract, result) {
+  const evidence = page.locator('#biological-exploration');
+  const route = '/docs/foods/' + slug;
+  const counterparts = new Set();
+
+  async function checkRows(scope, expected, reopen) {
+    const rows = scope.locator(contributionSelector);
+    if (expected?.length) await rows.first().waitFor({state:'visible'});
+    const links = await rows.evaluateAll(items => items.map(row =>
+      [...row.querySelectorAll('a.food-benefit-link')].map(link => link.getAttribute('href'))));
+    assert(links.every(row => row.length === 1), 'Each public contribution needs exactly one evidence link');
+    const ids = [];
+    for (const [index, [href]] of links.entries()) {
+      const url = new URL(href, page.url());
+      const id = decodeURIComponent(url.hash.slice(1));
+      assert(id && url.origin === new URL(page.url()).origin && url.pathname.replace(/\/$/, '') === route,
+        'Public contribution points outside its food evidence panel: ' + href);
+      if (expected) assert.equal(id, expected[index], 'Health Benefits evidence counterparts differ');
+      if (index && reopen) await reopen();
+      const target = evidence.locator(evidenceTargetSelector).and(page.locator('[id=' + JSON.stringify(id) + ']'));
+      assert.equal(await target.count(), 1, 'Evidence disclosure missing or ambiguous: ' + id);
+      await rows.nth(index).locator('a.food-benefit-link').click();
+      await target.waitFor({state:'visible'});
+      assert.equal(decodeURIComponent(new URL(page.url()).hash.slice(1)), id, 'Contribution click missed its evidence');
+      const trigger = target.locator(':scope > .food-layout-entity button[aria-expanded]');
+      if (await trigger.count()) {
+        await trigger.and(page.locator('[aria-expanded="true"]')).waitFor({state:'visible'});
+      } else if (await target.evaluate(node => node.matches('details'))) {
+        await target.and(page.locator('details[open]')).waitFor({state:'visible'});
+      }
+      counterparts.add(id);
+      ids.push(id);
+    }
+    if (expected) assert.deepEqual(ids, expected, 'Health Benefits evidence counterparts differ');
+    return ids;
+  }
+
+  const principal = await checkRows(page.locator(principalSelector), contract.evidenceCounterparts);
+  if (contract.evidenceCounterparts !== undefined) result.evidenceCounterparts = principal;
+  const advanced = page.locator(principalSelector).locator('.food-benefit-more');
+  const evidenceAdvanced = evidence.locator('[data-food-evidence-navigation] .food-benefit-more');
+  if (await advanced.count()) {
+    assert.equal(await advanced.count(), 1, 'Multiple Advanced contribution entrances');
+    const advancedUrl = await advanced.getAttribute('href');
+    const scope = page.locator(advancedSelector);
+    const reopen = async () => {
+      await page.goto(new URL(advancedUrl, page.url()).href);
+      await scope.locator(contributionSelector).first().waitFor({state:'visible'});
+    };
+    const count = Number(await advanced.getAttribute('data-food-advanced-count'));
+    assert(count > 0, 'Advanced overflow link lacks a positive count');
+    assert.equal(await evidenceAdvanced.count(), 1, 'Evidence lacks its Advanced overflow link');
+    assert.equal(await evidenceAdvanced.getAttribute('href'), advancedUrl, 'Advanced entrances disagree');
+    assert.equal(await evidenceAdvanced.getAttribute('data-food-advanced-count'), String(count));
+    await advanced.click();
+    await scope.locator(contributionSelector).first().waitFor({state:'visible'});
+    assert.equal(await scope.locator(contributionSelector).count(), count, 'Advanced count differs from rendered rows');
+    await page.goto(new URL(route + '/#biological-exploration', page.url()).href);
+    await evidenceAdvanced.click();
+    await scope.locator(contributionSelector).first().waitFor({state:'visible'});
+    result.advancedEvidenceCounterparts = await checkRows(scope, undefined, reopen);
+  }
+
+  if (!await advanced.count() && !result.advancedEvidenceCounterparts) {
+    assert.equal(await evidenceAdvanced.count(), 0, 'Evidence has an empty Advanced entrance');
+  }
+
+  const entries = await evidence.locator(evidenceTargetSelector).evaluateAll(nodes => nodes
+    .filter(node => node.matches('.food-layout-matrix-row') ||
+      !node.parentElement.closest('#biological-exploration .food-layout-matrix-row, #biological-exploration details'))
+    .map(node => node.id));
+  const exceptions = technicalEvidenceExceptions[slug] ?? {};
+  result.technicalEvidenceExceptions = {};
+  for (const id of entries) {
+    assert(id && entries.indexOf(id) === entries.lastIndexOf(id), 'Missing or duplicate evidence identity: ' + id);
+    if (counterparts.has(id)) continue;
+    assert(Object.hasOwn(exceptions, id), 'Orphan evidence has no public contribution or reviewed exception: ' + id);
+    result.technicalEvidenceExceptions[id] = exceptions[id];
+  }
+  const standalone = await evidence.locator(':scope > .food-layout-disclosure-panel').evaluateAll(panels =>
+    panels.flatMap(panel => {
+      const walker = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT);
+      const fragments = [];
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        const parent = node.parentElement;
+        const text = node.textContent.trim();
+        if (!text || parent.closest('.food-layout-matrix-row, details details, script, style')) continue;
+        const navigation = parent.closest('nav[data-food-evidence-navigation]');
+        if (navigation?.parentElement === panel && parent.matches('a.food-benefit-more, a.food-verified-inventory-link')) continue;
+        if (parent.closest('.food-layout-science-header, .food-layout-matrix-columns')?.closest('.food-layout-science-group')?.querySelector('.food-layout-matrix-row')) continue;
+        const section = parent.closest('section[aria-label="Food evidence"]');
+        if (section && parent.matches('h3') && parent.parentElement === section &&
+            text === 'Selected supporting evidence') continue;
+        const paragraph = parent.closest('p');
+        if (section && paragraph?.parentElement === section &&
+            paragraph.textContent.trim() === 'EFSA adult reference values · AI = adequate intake · PRI = population reference intake') continue;
+        fragments.push(text);
+      }
+      return fragments;
+    }));
+  assert(!standalone.length, 'Unsupported standalone evidence prose: ' + standalone.join(' ').slice(0, 180));
+
+}
+
 const [target, contractFile, output] = process.argv.slice(2);
 if (!target || !contractFile || !output) throw Error('Usage: probe-food-page-acceptance.mjs BASE_URL CONTRACT_JSON OUTPUT_DIR');
 const {candidateTree, contracts, buildDigest} = JSON.parse(await fs.readFile(contractFile, 'utf8'));
@@ -98,16 +215,54 @@ try {
         assert.equal(result.observedEvidence,contract.sections.includes('biological-exploration'),'Evidence landmark differs from contract');
         assert.equal(result.observedPatterns,contract.sections.includes('dietary-pattern-contributions'),'Pattern landmark differs from contract');
         const evidence = page.locator('#biological-exploration');
+        await verifyEvidenceCounterparts(page, slug, contract, result);
+        if (contract.substanceLinks) {
+          const substanceList = page.locator('#substances + .bok-tag-list');
+          const summary = substanceList.locator('details > summary');
+          if (await summary.count() && !await summary.evaluate(node => node.parentElement.open)) await summary.click();
+          const cards = substanceList.locator('details article');
+          const hrefs = await cards.evaluateAll(items => items.map(item =>
+            item.querySelector('a[href]')?.getAttribute('href')?.replace(/\/$/,'')).sort());
+          assert.deepEqual(hrefs,[...contract.substanceLinks].sort(),'Canonical Substance card destinations differ');
+          const labels = await substanceList.locator('details > div > div > strong')
+            .evaluateAll(items => items.map(item => item.textContent.trim()).sort());
+          assert.deepEqual(labels, [...(contract.substanceDescriptiveLabels ?? [])].sort(),
+            'Unexpected unlinked Substance label');
+          result.substanceDescriptiveLabels = labels;
+          if (hrefs.length) {
+            const destination = await browser.newPage({viewport});
+            try {
+              const foodUrl = new URL('/docs/foods/'+slug+'/',base).href;
+              for (const href of hrefs) {
+                await destination.goto(foodUrl,{waitUntil:'domcontentloaded'});
+                // Wait for React to attach before toggling the controlled details element.
+                await destination.locator('html[data-has-hydrated="true"]').waitFor({state:'attached'});
+                const disclosure = destination.locator('#substances + .bok-tag-list details');
+                await disclosure.locator('summary').waitFor();
+                if (!await disclosure.evaluate(node => node.open)) await disclosure.locator('summary').click();
+                await disclosure.locator('article a').filter({visible:true})
+                  .and(destination.locator('a[href='+JSON.stringify(href)+'],a[href='+JSON.stringify(href+'/')+']')).click();
+                await destination.waitForURL(url => url.origin === new URL(base).origin &&
+                  url.pathname.replace(/\/$/,'') === href);
+                await destination.locator('main h1').waitFor({state:'visible'});
+              }
+            } finally { await destination.close(); }
+          }
+          result.substanceLinks = hrefs;
+        }
         if (await evidence.count()) {
           const summary = evidence.locator(':scope > summary');
           if (!(await evidence.evaluate(node => node.hasAttribute('open')))) await summary.click();
+          for (const button of await evidence.locator('.food-layout-matrix-row button[aria-expanded]').all()) {
+            if (await button.getAttribute('aria-expanded') === 'false') await button.click();
+          }
           for (const summary of await evidence.locator('details > summary').all()) {
             if (await summary.isVisible() && !(await summary.evaluate(node => node.parentElement.open))) {
               await summary.click();
               assert.equal(await summary.evaluate(node => node.parentElement.open), true);
             }
           }
-          const observed = await evidence.locator('a[href]').filter({visible:true})
+          const observed = await evidence.locator('a[href]:not(.food-benefit-more, .food-verified-inventory-link)').filter({visible:true})
             .evaluateAll(links => [...new Set(links.map(link => link.getAttribute('href')))]);
           assert.deepEqual(observed.sort(),[...new Set(contract.evidenceLinks)].sort(),'Visible evidence destinations differ');
           for (const href of observed) {
@@ -119,16 +274,30 @@ try {
               assert.equal(new URL(page.url()).hash,href);
             } else {
               assert(await link.isVisible(), 'Evidence destination is not exposed: ' + href);
+              const url = new URL(href, base);
+              // External sources are pinned by the reviewed href roster. Only
+              // catalogue destinations have a local page and anchor contract.
+              if (url.origin !== new URL(base).origin) {
+                assert.equal(url.protocol, 'https:', 'External evidence uses an unsupported protocol');
+                result.evidenceLinks.push(href);
+                continue;
+              }
               const destination = await browser.newPage({viewport});
               try {
-                const url = new URL(href, base);
                 assert.equal((await destination.goto(url.href,{waitUntil:'domcontentloaded'}))?.status(),200);
                 const final = new URL(destination.url());
                 assert.equal(final.origin + final.pathname.replace(/\/$/,'') + final.hash,
                   url.origin + url.pathname.replace(/\/$/,'') + url.hash,'Evidence link resolved to the wrong route or anchor');
-                if (url.hash) await destination.locator('[id=' + JSON.stringify(decodeURIComponent(url.hash.slice(1))) + ']')
-                  .waitFor({state:'visible',timeout:5000});
-                else await destination.locator('main h1').waitFor({timeout:5000});
+                if (url.hash) {
+                  const anchor = destination.locator('[id=' + JSON.stringify(decodeURIComponent(url.hash.slice(1))) + ']');
+                  await anchor.waitFor({state:'attached'});
+                  // Some PM evidence IDs are zero-size anchors immediately before a heading.
+                  if (await anchor.evaluate(node => node.matches('span:empty') && node.nextElementSibling?.matches('h2,h3,h4,h5,h6'))) {
+                    await anchor.locator('xpath=following-sibling::*[1]').waitFor({state:'visible'});
+                  } else {
+                    await anchor.waitFor({state:'visible'});
+                  }
+                } else await destination.locator('main :is(h1,h2)').filter({visible:true}).first().waitFor({timeout:5000});
               } finally {
                 await destination.close();
               }

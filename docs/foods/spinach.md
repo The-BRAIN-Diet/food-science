@@ -495,9 +495,15 @@ export const benefitServing = {grams: 50, preparation: 'raw spinach', portionSou
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 50 g portion of raw spinach provides about 97 µg of folate, around 29% of the EFSA adult population reference intake [[6]](#food-source-6).
+- **Portions & frequency.** A 50 g portion of raw spinach provides about 97 µg of folate, around 29% of the EFSA adult population reference intake. Pair it with eggs or soy when you want to add choline, which supplies a different resource for membrane lipid synthesis [[6]](#food-source-6).
 
 - **Warfarin.** UK NHS guidance advises keeping vitamin K intake consistent if you take warfarin. Discuss significant changes with your anticoagulation team. [NHS guidance](https://www.nhs.uk/medicines/anticoagulants/considerations/).
+
+**Oxalate and cooking.** Across the vegetables tested, boiling reduced soluble oxalate by 30–87%, compared with 5–53% for steaming. Spinach was among the foods tested. The study did not measure mineral absorption or kidney stone outcomes [[1]](#food-source-1). Experimental work on oxalate and mitochondrial function concerns cell models and cannot establish an effect from eating spinach [[2]](#food-source-2).
+
+**Betaine and folate measurements.** Betaine supplies a chemical group used to recycle homocysteine into methionine through the [betaine-dependent pathway](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation/). The corrected paper reports about 337 mg per 50 g of its raw spinach, while USDA reports about 51 mg per 50 g for its raw sample. These distinct results do not give a single representative serving value. The cooked and frozen values concern separate preparations [[5]](#food-source-5) [[6]](#food-source-6). The supplementary records also distinguish form-specific 5-methyltetrahydrofolate assays from total folate. Those results should not be added together.
+
+**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[6]](#food-source-6) [[7]](#food-source-7).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -542,16 +548,8 @@ export const benefitServing = {grams: 50, preparation: 'raw spinach', portionSou
   "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps an antioxidant enzyme protect mitochondria as cells produce energy.",
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling."
 }}
-  patternContributions={[{"pattern": "plant-diversity", "explanation": "Spinach adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}]}
->
-
-**Oxalate and cooking.** Across the vegetables tested, boiling reduced soluble oxalate by 30–87%, compared with 5–53% for steaming. Spinach was among the foods tested. The study did not measure mineral absorption or kidney stone outcomes [[1]](#food-source-1). Experimental work on oxalate and mitochondrial function concerns cell models and cannot establish an effect from eating spinach [[2]](#food-source-2).
-
-**Betaine and folate measurements.** Betaine supplies a chemical group used to recycle homocysteine into methionine through the [betaine-dependent pathway](/docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation/). The corrected paper reports about 337 mg per 50 g of its raw spinach, while USDA reports about 51 mg per 50 g for its raw sample. These distinct results do not give a single representative serving value. The cooked and frozen values concern separate preparations [[5]](#food-source-5) [[6]](#food-source-6). The supplementary records also distinguish form-specific 5-methyltetrahydrofolate assays from total folate. Those results should not be added together.
-
-**Vitamin A reference basis.** The EFSA percentages use retinol equivalents derived from the carotenoids measured in the same USDA record [[6]](#food-source-6) [[7]](#food-source-7).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Spinach adds a leafy vegetable alongside other plant foods such as roots, grains and pulses."}, {"pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true, "explanation": "Spinach contributes folate alongside vitamin B12 from fish or fortified foods and choline from eggs or soy. These nutrients supply different resources for methyl-group transfer and membrane lipid synthesis."}]}
+></BiologicalContributions>
 
 ## References
 

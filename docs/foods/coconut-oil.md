@@ -82,6 +82,8 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
+import AdvancedNutrition from '@site/src/components/AdvancedNutrition';
+
 <FoodOverview>
 
 Coconut oil is a culinary fat rich in saturated fatty acids, including lauric and caprylic acids. The composition panel reports total fatty acids in the oil.
@@ -121,6 +123,16 @@ Coconut oil is a culinary fat rich in saturated fatty acids, including lauric an
 
 <NutritionTable details={frontMatter} />
 
+<AdvancedNutrition tabOnly>
+
+### Coconut oil identity in Codex
+
+Coconut oil comes from the kernel. Lauric acid (C12:0) is its main fatty acid, 45.1–53.2% of total fatty acids. Caprylic acid (C8:0) is 4.6–10.0%, and capric acid (C10:0) is 5.0–8.0%. Oleic acid is 5.0–10.0% and linoleic acid 1.0–2.5%. These identity ranges explain why coconut oil is compositionally distinct from concentrated C8/C10 MCT oil. [[3]](#food-source-3)
+
+In crude authentic samples, beta-sitosterol is 32.6–50.7% of total sterols, delta-5-avenasterol 20.0–40.7%, campesterol 6.0–11.2% and stigmasterol 11.4–15.6%. Other sterol fractions include cholesterol (ND–3.0%), brassicasterol (ND–0.3%), delta-7-stigmastenol and delta-7-avenasterol (each ND–3.0%) and other sterols (ND–3.6%). Total sterols are 400–1,200 mg/kg. In mg/kg, alpha-, beta- and gamma-tocopherol run from not detected up to 17, 11 and 14, respectively; delta-tocopherol was not detected. Alpha- and gamma-tocotrienol run from not detected up to 44 and 1, respectively; delta-tocotrienol was not detected. The total tocopherol and tocotrienol range is not detected to 50 mg/kg. Unsaponifiable matter has a supplementary upper value of 15 g/kg. These appendix figures describe crude oil rather than a quantified serving of a retail product. [[3]](#food-source-3)
+
+</AdvancedNutrition>
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -136,3 +148,7 @@ Coconut oil is a culinary fat rich in saturated fatty acids, including lauric an
 <span id="food-source-2" />
 
 [2] Not a preferred default cooking fat vs olive/avocado oils for cardiometabolic patterns. Schwingshackl & Hoffmann 2014. [Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies](/docs/papers/BRAIN-Diet-References#schwingshackl_monounsaturated_2014)
+
+<span id="food-source-3" />
+
+[3] FAO and WHO (2026). [Standard for Named Vegetable Oils, CXS 210-1999](/docs/papers/BRAIN-Diet-References#fao_who_cxs210_2026). Table 1 provides fatty-acid identity ranges. Appendix Tables A2–A4 describe supplementary characteristics and authentic crude-oil profiles.

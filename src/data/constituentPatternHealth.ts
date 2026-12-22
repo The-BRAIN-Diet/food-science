@@ -5,6 +5,7 @@ export type PatternContribution = {
   pattern: string;
   explanation: string;
   qualification?: string;
+  sourceReferences?: readonly number[];
   complementaryWhenCovered?: boolean;
   alternativeDhaProvision?: boolean;
 };

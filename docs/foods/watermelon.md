@@ -206,7 +206,7 @@ export const benefitServing = {grams: 150, preparation: 'raw watermelon flesh', 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try 150 g of raw edible flesh as a snack or alongside a meal. It provides about 12 mg vitamin C and 6.8 mg lycopene in the USDA record [[4]](#food-source-4).
+- **Portions & frequency.** A 150 g wedge portion of raw red flesh provides about 12 mg vitamin C (11–13% of EFSA adult population reference intakes) and 6.8 mg lycopene. Use it as one source of vitamin C and red-fruit carotenoids alongside other fruits and vegetables [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -233,6 +233,10 @@ export const benefitServing = {grams: 150, preparation: 'raw watermelon flesh', 
 
 <NutritionTable details={frontMatter} />
 
+**Citrulline and food form.** The fresh-flesh study reported cultivar means ranging from 109 to 452 mg per 100 g across its samples. This is a range of study means, not an estimate for the illustrated portion [[3]](#food-source-3). Citrulline can supply arginine for pathways that include nitric oxide synthesis. The measurements do not show that a serving changes vascular function or creatine status. The creatine review concerns supplementation, and the plant-protein review provides dietary context [[1]](#food-source-1) [[2]](#food-source-2).
+
+**Choline assay.** The supplementary result measures the choline portion of phosphatidylcholine. It should not be read as the amount of intact phosphatidylcholine [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -242,13 +246,7 @@ export const benefitServing = {grams: 150, preparation: 'raw watermelon flesh', 
   principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
   publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects the fats in cell membranes from oxidation."}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Watermelon adds a fresh fruit with a different pigment profile alongside vegetables, pulses and other fruits."}]}
->
-
-**Citrulline and food form.** The fresh-flesh study reported cultivar means ranging from 109 to 452 mg per 100 g across its samples. This is a range of study means, not an estimate for the illustrated portion [[3]](#food-source-3). Citrulline can supply arginine for pathways that include nitric oxide synthesis. The measurements do not show that a serving changes vascular function or creatine status. The creatine review concerns supplementation, and the plant-protein review provides dietary context [[1]](#food-source-1) [[2]](#food-source-2).
-
-**Choline assay.** The supplementary result measures the choline portion of phosphatidylcholine. It should not be read as the amount of intact phosphatidylcholine [[5]](#food-source-5).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

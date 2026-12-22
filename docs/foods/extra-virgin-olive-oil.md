@@ -323,6 +323,10 @@ The main USDA composition panel is for general olive oil. It is not an analysis 
 
 <NutritionTable details={frontMatter} />
 
+### Codex grade and identity
+
+Under Codex, extra virgin olive oil is a virgin grade with free acidity no higher than 0.8 g per 100 g as oleic acid and must also meet physicochemical and sensory criteria. Free acidity measures free fatty acids separately from the share of oleic acid in the oil. The [olive oil identity reference](/docs/foods/olive-oil/#olive-oil-composition-and-grade-in-codex) explains the grade and sterol criteria. The generic USDA panel below and the research measurements of individual phenolics describe different evidence. [[6]](#food-source-6)
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -354,3 +358,7 @@ The main USDA composition panel is for general olive oil. It is not an analysis 
 [4] Bendini et al. (2007). [Phenolic Molecules in Virgin Olive Oils](/docs/papers/BRAIN-Diet-References#food_composition_2751bd2d180f)
 
 [5] Zmitek, Rodríguez-Aguilera and Pravst (2014). [Factors Influencing the Contents of Coenzyme Q10 and Q9 in Olive Oils](/docs/papers/BRAIN-Diet-References#zmitek_factors_2014). HPLC of fresh extra-virgin and commercial olive oils. Cultivar and maturity changed CoQ10. The cited literature spans 4.1 to 160 mg/kg, and that range is shown rather than a single portion amount. <span id="food-source-5"></span>
+
+<span id="food-source-6" />
+
+[6] FAO and WHO (2024). [Standard for Olive Oils and Olive-Pomace Oils, CXS 33-1981](/docs/papers/BRAIN-Diet-References#fao_who_cxs33_2024). Sections 3.1–3.2 identify grades and purity criteria. Appendix I lists supplementary characteristics separately.

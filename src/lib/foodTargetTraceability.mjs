@@ -15,7 +15,7 @@ export function inputCoverageWarnings(relationships) {
   .map(f=>foodTargetCoverageWarning(f,f.substance_title||r.input))));
  return unique(relationships.flatMap(r=>r.coverage_warnings||[])).filter(w=>!foodWarnings.has(w));
 }
-export function projectFoodTargets({relationships=[],substances={},research=[],foodSources=[]}) {
+export function projectFoodTargets({relationships=[],substances={},research=[],foodSources=[],reviewedTargets={}}) {
  const queue=new Map(),rollup=[],projected=[];
  const identities=Array.isArray(substances)?Object.fromEntries(substances.map(s=>[s.id,s])):substances;
  for(const r of relationships) {
@@ -42,7 +42,25 @@ export function projectFoodTargets({relationships=[],substances={},research=[],f
    }
   }
   const reconciled=reconcileFoodTargets(targets);
-  const foods=reconciled.foods.map(f=>({...f,substance_title:identities[supplyId]?.title||supplyId})),warnings=[];
+  const scopedFoods = reconciled.foods.filter(food =>
+    food.mapping_status !== 'verified' || !Object.hasOwn(reviewedTargets, food.food_id));
+  for (const [foodId, review] of Object.entries(reviewedTargets)) {
+    const approved = review.bindings[r.id];
+    if (!approved) continue;
+    if (scientificStatus !== 'admitted' || r.dietary_input !== true ||
+        approved.some(food => food.food_id !== foodId || food.substance_id !== supplyId ||
+          food.mapping_status !== 'verified')) {
+      throw Error('Reviewed target lacks its existing admitted input: ' + foodId + ' ' + r.id);
+    }
+    for (const target of approved) {
+      // The exact reviewed material supersedes an inferred join for this food and input.
+      const duplicate = scopedFoods.findIndex(food => food.food_id === foodId &&
+        food.material === target.material);
+      if (duplicate >= 0) scopedFoods.splice(duplicate, 1);
+      scopedFoods.push(target);
+    }
+  }
+  const foods=scopedFoods.map(f=>({...f,substance_title:identities[supplyId]?.title||supplyId})),warnings=[];
   if(r.scientific_assessment?.review_required&&scientificStatus==='unresolved')warnings.push(`${r.input}: Scientific admission requires review. ${r.scientific_assessment.review_reason||'See the source assessment.'}`);
   if(!supplyId||!identities[supplyId])warnings.push(`${r.input}: canonical substance identity unresolved.`);
   const derived=(r.scientific_assessment?.classification||r.relationship_type?.classification)==='derived';

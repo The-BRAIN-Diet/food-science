@@ -425,7 +425,7 @@ The reference product supplies all nine indispensable amino acids, including leu
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try 100 g of firm tofu, weighed before cooking, as the protein component of a stir-fry or bowl. The estimates apply to the calcium sulfate-set product in the USDA table [[5]](#food-source-5).
+- **Portions & frequency.** A 100 g portion of the firm calcium sulfate-set tofu in the USDA record supplies about 17 g of protein and 683 mg of calcium (68–72% of EFSA adult population reference intakes). If using tofu partly for calcium, check the coagulant and calcium declaration on the label because the amount varies [[5]](#food-source-5).
 - **Soya allergy.** Tofu contains soya. If you have a soya allergy, check labels and ask about ingredients in prepared dishes [[6]](#food-source-6).
 
 </NutritionalGuidanceAndSafety>
@@ -457,6 +457,10 @@ The reference product supplies all nine indispensable amino acids, including leu
 
 <NutritionTable details={frontMatter} />
 
+**Soy isoflavones and food form.** The genistein sources describe soy-food measurements and experimental genistein research [[1]](#food-source-1) [[3]](#food-source-3). They do not establish a memory effect from a tofu meal. The USDA choline observations are kept separate by tofu form [[4]](#food-source-4).
+
+**Calcium-set tofu.** Calcium sulfate is the coagulant for the specific USDA product. Its calcium and protein figures should not be carried over to a product made with a different coagulant or a different water content [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -474,19 +478,8 @@ The reference product supplies all nine indispensable amino acids, including leu
   "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria while cells produce energy.",
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium is part of an enzyme that removes peroxides, helping to protect cells from oxidative damage."
 }}
-  patternContributions={[
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Tofu adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."
-  }
-]}
->
-
-**Soy isoflavones and food form.** The genistein sources describe soy-food measurements and experimental genistein research [[1]](#food-source-1) [[3]](#food-source-3). They do not establish a memory effect from a tofu meal. The USDA choline observations are kept separate by tofu form [[4]](#food-source-4).
-
-**Calcium-set tofu.** Calcium sulfate is the coagulant for the specific USDA product. Its calcium and protein figures should not be carried over to a product made with a different coagulant or a different water content [[5]](#food-source-5).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Tofu adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."}, {"pattern": "protein-diversity", "complementaryWhenCovered": true, "explanation": "Firm tofu contributes soy protein with lysine alongside grains. Calcium sulfate-set tofu can also contribute substantial calcium."}]}
+></BiologicalContributions>
 
 ## References
 

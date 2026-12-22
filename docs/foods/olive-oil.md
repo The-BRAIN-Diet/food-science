@@ -31,6 +31,8 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
+import AdvancedNutrition from '@site/src/components/AdvancedNutrition';
+
 <FoodOverview>
 
 Olive oil is rich in oleic acid, a monounsaturated fat. Using it in place of a fat high in saturated fat, such as butter, can help lower LDL cholesterol, which is relevant to cardiovascular health. Olive oil grades share a broadly similar fat profile, while phenolic compounds vary more with grade and processing.
@@ -65,6 +67,26 @@ Olive oil is rich in oleic acid, a monounsaturated fat. Using it in place of a f
 
 <NutritionTable details={frontMatter} />
 
+<AdvancedNutrition tabOnly>
+
+### Olive oil composition and grade in Codex
+
+The standard distinguishes virgin olive oils, refined olive oil, and blends of refined and virgin olive oils. Olive-pomace oils belong to separate categories. The generic composition panel on this page does not establish a bottle’s grade. [[4]](#food-source-4)
+
+| Identity measure | Codex criterion for olive oils covered here |
+| --- | --- |
+| Oleic acid (C18:1) | 53.0–85.0% of total fatty acids |
+| Palmitoleic acid (C16:1) | 0.3–3.5% of total fatty acids |
+| Linoleic acid (C18:2) | 2.5–21.0% of total fatty acids |
+| Linolenic acid (C18:3) | ≤1.0% of total fatty acids, with a specified virgin-oil exception |
+| Total 4α-desmethylsterols | ≥1,000 mg/kg |
+| Apparent beta-sitosterol | ≥93% of total 4α-desmethylsterols; a sum of specified compounds |
+| Unsaponifiable matter | ≤15 g/kg, supplementary |
+
+The sterol criteria include conditional exceptions for the individual markers used to judge authenticity. They are separate from the unsaponifiable fraction. For the individual criteria, cholesterol is ≤0.5%, brassicasterol ≤0.1%, campesterol ≤4.0% and delta-7-stigmastenol ≤0.5%, each as a percentage of total 4α-desmethylsterols; stigmasterol is below campesterol. CXS 33 supplies identity criteria rather than a vitamin E or phenolic profile. [[4]](#food-source-4)
+
+</AdvancedNutrition>
+
 </FoodNutrition>
 
 ## References
@@ -81,3 +103,7 @@ Olive oil is rich in oleic acid, a monounsaturated fat. Using it in place of a f
 <span id="food-source-3" />
 
 [3] World Health Organization (2023). [Saturated fatty acid and trans-fatty acid intake for adults and children: recommendations and supporting information](/docs/papers/BRAIN-Diet-References#who_saturated_fat_replacement_2023). Controlled-feeding evidence reviewed by WHO found lower LDL cholesterol when monounsaturated fat replaced saturated fat. This is a replacement comparison distinct from LDL oxidation.
+
+<span id="food-source-4" />
+
+[4] FAO and WHO (2024). [Standard for Olive Oils and Olive-Pomace Oils, CXS 33-1981](/docs/papers/BRAIN-Diet-References#fao_who_cxs33_2024). Sections 3.1–3.2 identify grades and purity criteria. Appendix I lists supplementary characteristics separately.

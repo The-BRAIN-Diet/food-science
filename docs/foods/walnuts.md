@@ -260,7 +260,7 @@ export const benefitServing = {grams: 30, preparation: 'English walnut kernels (
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a small handful (about 30 g) in porridge, yoghurt or a salad. The portion provides about 47 mg magnesium and 0.48 mg copper in the English walnut reference panel [[2]](#food-source-2).
+- **Portions & frequency.** A small handful (30 g) of English walnuts provides about 47 mg magnesium (14–16% of the EFSA adult adequate intakes) and 0.48 mg copper (30–37%). Use unsalted kernels in a meal when you want these minerals and plant omega-3 without adding salt [[2]](#food-source-2).
 - **Walnut allergy.** If you have a walnut allergy, check labels and ask about walnuts in prepared foods such as cakes, sauces and mixed nuts [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
@@ -288,6 +288,12 @@ export const benefitServing = {grams: 30, preparation: 'English walnut kernels (
 
 <NutritionTable details={frontMatter} />
 
+**Walnut composition and ALA.** The calculations use USDA’s English walnut entry. It does not specify roasting or another preparation. The ALA value follows the walnut-specific interpretation in the composition record [[2]](#food-source-2). ALA is distinct from the long-chain omega-3 fats EPA and DHA.
+
+**Ellagitannins and dietary patterns.** The kernel analysis establishes occurrence without a serving amount [[3]](#food-source-3). Ellagitannins can release ellagic acid, which some gut microbes can turn into urolithins. The cited kernel composition does not quantify urolithin exposure from a serving of walnuts. In DIRECT-PLUS, both Mediterranean-diet groups received 28 g/day of walnuts. The green Mediterranean group had greater visceral fat loss, but the study compared whole diets and cannot attribute that difference to walnuts [[1]](#food-source-1).
+
+**Choline source.** The supplementary phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -311,15 +317,7 @@ export const benefitServing = {grams: 30, preparation: 'English walnut kernels (
     "explanation": "Walnut kernels add ellagitannins alongside other families of polyphenols from fruit and vegetables."
   }
 ]}
->
-
-**Walnut composition and ALA.** The calculations use USDA’s English walnut entry. It does not specify roasting or another preparation. The ALA value follows the walnut-specific interpretation in the composition record [[2]](#food-source-2). ALA is distinct from the long-chain omega-3 fats EPA and DHA.
-
-**Ellagitannins and dietary patterns.** The kernel analysis establishes occurrence without a serving amount [[3]](#food-source-3). Ellagitannins can release ellagic acid, which some gut microbes can turn into urolithins. This [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation/#pm6-f1) refers to a different food matrix and does not establish a urolithin exposure from a walnut portion. In DIRECT-PLUS, both Mediterranean-diet groups received 28 g/day of walnuts. The green Mediterranean group had greater visceral fat loss, but the study compared whole diets and cannot attribute that difference to walnuts [[1]](#food-source-1).
-
-**Choline source.** The supplementary phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 

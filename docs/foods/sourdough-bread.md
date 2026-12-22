@@ -119,7 +119,7 @@ nutrition_unavailable: true
 substance_review_candidates: []
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -136,6 +136,13 @@ Sourdough fermentation transforms the grain matrix. Acids and enzymes can change
 - Sodium is a practical selection point; many loaves are high in salt.
 
 </FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Choosing a loaf.** Check which flour is used and compare fibre and salt on labels. Wholegrain sourdough can bring wholegrain fibre to the meal. The fermentation label alone cannot tell you the fibre content or predict the glucose response [[1]](#food-source-1) [[3]](#food-source-3).
+- **Coeliac disease and wheat allergy.** Wheat sourdough still contains gluten. Choose a suitable gluten-free loaf if you have coeliac disease, and check ingredients separately for wheat allergy. [Coeliac UK guidance](https://www.coeliac.org.uk/grains/).
+
+</NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -173,66 +180,22 @@ Time ranges such as 12–18 hours are sometimes used in artisan practice, but ti
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id}>
-
-### What sourdough fermentation changes
-
-#### Starch structure and glycaemic response
-
-Lactic and acetic acids, loaf structure, starch gelatinisation and retrogradation, flour type and fibre can influence starch digestion and postprandial glucose and insulin responses [[3]](#food-source-3) [[5]](#food-source-5). Some controlled studies report lower glucose or insulin responses for particular sourdough breads compared with selected yeast-leavened controls, but this is not universal [[1]](#food-source-1). Wholegrain content, grain type, bread structure, available-carbohydrate dose and the comparator loaf materially affect the result. A rodent study of several commercial-style sourdoughs found starter- and flour-specific glucose, insulin and mineral-absorption patterns rather than one sourdough effect [[2]](#food-source-2). Sourdough is not protection against a high refined-carbohydrate load. Meal context and portion remain relevant.
-
-#### Phytate and mineral availability
-
-Acidification can activate endogenous cereal phytases; microbial enzymes may contribute depending on the organisms and process. Sufficiently long, appropriately acidified fermentation can reduce phytate, particularly in wholegrain breads [[3]](#food-source-3) [[5]](#food-source-5). Reduced phytate, increased mineral bioaccessibility in laboratory digestion, and demonstrated improvement in human mineral absorption or status are three different claims and are not interchangeable. The strongest general statement is that sourdough fermentation **can improve the conditions for mineral availability**, especially for iron, zinc, magnesium and calcium already present in phytate-rich flours; magnitude and human relevance vary [[1]](#food-source-1) [[3]](#food-source-3) [[5]](#food-source-5). Fermentation does not create these minerals. The flour determines their underlying quantity.
-
-#### Protein, peptides and amino acids
-
-Cereal and microbial proteolysis can increase free amino acids and peptides and modify protein digestibility, flavour and dough properties [[4]](#food-source-4) [[5]](#food-source-5). Ordinary sourdough bread remains a carbohydrate and grain matrix, not a complete or high-quality protein source. It can accompany protein-rich foods. Grain–legume complementarity is a dietary-pattern way to cover lysine and methionine across meals; it is not a rule that every slice must be combined with legumes in the same sitting.
-
-#### FODMAPs, fructans and gastrointestinal tolerance
-
-Fermentation can reduce fructans and some other fermentable carbohydrates, but the outcome depends on grain, strains and conditions [[3]](#food-source-3) [[5]](#food-source-5). Some sourdoughs remain high in FODMAPs, especially certain rye or wholegrain formulations. Reduced FODMAP content may improve tolerance for some people with IBS; sourdough is not automatically low-FODMAP, and symptom tolerance is individual [[1]](#food-source-1) [[3]](#food-source-3). Wheat sourdough still contains gluten and is not suitable for coeliac disease unless specifically made and certified gluten-free. It is not appropriate for wheat allergy. Perceived digestibility is not gluten elimination.
-
-#### Fermentation metabolites, GABA and the microbiome
-
-Sourdough organisms can produce organic acids, peptides, exopolysaccharides and, under selected strain and process conditions, GABA and other metabolites [[5]](#food-source-5) [[6]](#food-source-6). GABA production is highly strain-, substrate- and fermentation-dependent. Measured GABA in an experimental dough or bread cannot be generalised to all sourdough. Bread-derived GABA should not be assumed to reach the brain or produce a neurological effect. Conventional baked sourdough should not be described as probiotic.
-
-### Flour matters more than the label suggests
-
-Refined-wheat sourdough, wholegrain wheat sourdough, rye or mixed-grain sourdough, loaves with [oats](/docs/foods/oats), [barley](/docs/foods/barley), legumes, seeds or [quinoa](/docs/foods/quinoa), and gluten-free sourdoughs are different foods. Whole grains can provide more fibre, minerals and bioactive compounds; fermentation may make that matrix more usable or palatable [[3]](#food-source-3) [[5]](#food-source-5). Alternative-grain additions change composition because of the added ingredient, not because sourdough fermentation creates those nutrients. A quinoa-enriched loaf is not representative of sourdough generally.
-
+<details>
+<summary>How flour and fermentation change the loaf</summary>
 
 <span id="brain-framework-relevance" />
 
-### Framework context
+**Starch and glucose response.** Studies compared specific flour, loaf and carbohydrate doses. Some breads made with sourdough produced a lower post-meal response than the comparison bread, but findings do not establish a universal sourdough effect [[1]](#food-source-1) [[2]](#food-source-2) [[7]](#food-source-7).
 
+**Phytate and protein.** Acidification can support enzymes that break down phytate already present in flour. Reducing phytate, improving mineral release in laboratory digestion and increasing mineral absorption in people are separate findings. Fermentation also changes the peptides and free amino acids present. The flour and process determine these changes [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
 
-These are food-matrix and preparation-level considerations, not clinical efficacy claims, and they are not mapped to ADHD symptoms or phenomes.
+**Fermentable carbohydrates and metabolites.** Some processes reduce fructans, but the result varies by loaf and individual tolerance. Experimental fermentation can produce GABA under selected conditions. A measured amount in dough does not establish a brain effect or a typical amount in bread [[3]](#food-source-3) [[5]](#food-source-5) [[6]](#food-source-6).
 
-- **BRS6:** bread matrix, available-carbohydrate dose and meal context may affect glucose appearance and insulin demand [[1]](#food-source-1) [[2]](#food-source-2).
-- **BRS5:** fermentation can modify fructans, fibre accessibility and gastrointestinal tolerance; baked sourdough is not automatically probiotic [[1]](#food-source-1) [[3]](#food-source-3).
-- **BRS2 / BRS3 / BRS4:** phytate degradation may alter access to mineral cofactors already present in the flour; proteolysis and fermentation metabolites may affect substrate availability [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
+</details>
 
-### Essential Amino Acid Profile
+</FoodNutrition>
 
-Sourdough bread contributes modest plant protein but is not used as a primary protein food. Wheat and related cereal proteins are typically lysine-limited. Include bread within meals that already contain protein-rich foods rather than treating the loaf as a complete amino-acid source.
-
-**Ancient wheat flour.** A bread study compared specific flour and fermentation formulations, measuring composition and starch digestion in the laboratory. Its results describe those loaves and do not establish a glucose response in people [[7]](#food-source-7).
-
-### Food note: quinoa-enriched sourdough formulation
-
-This note describes a formulation-specific example associated with BRAIN Diet recipe work. It is **not** a defining property of sourdough bread.
-
-- Nutrients contributed by [quinoa](/docs/foods/quinoa) or other added flours belong to those ingredients.
-- Changes produced by fermentation (acidification, phytate reduction, proteolysis, FODMAP modification) still depend on the process used in that loaf [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
-- Experimental breads that combine sourdough with pseudocereal or legume flours have been used to raise GABA under selected strain and fermentation conditions; those outcomes are study- and formulation-specific and do not establish a high GABA profile for sourdough generally [[6]](#food-source-6).
-- Do not infer that sourdough generally provides “very high nutrients,” an “optimised Maillard reaction product” profile, or reduced acrylamide.
-
-Salmon and beetroot toast is a meal implementation in the Recipes list below, not a nutritional definition of sourdough.
-
-</BiologicalContributions>
+<BiologicalContributions patternContributions={[{"pattern": "fermented-foods", "explanation": "Fermenting the grain before baking changes its acidity and can reduce phytate and fructans, depending on the loaf. This is a different fermented matrix from vegetables or cultured dairy."}, {"pattern": "plant-diversity", "explanation": "Sourdough made with wholegrain flour can add cereal fibre alongside the different fibres in vegetables and pulses. The flour determines whether a particular loaf makes that contribution."}]} foodId={frontMatter.id} />
 
 ## References
 

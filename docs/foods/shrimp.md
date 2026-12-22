@@ -158,7 +158,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of shrimp weighed before cooking provides roughly 14 g protein and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, just over half the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). The raw mixed-species reference contains 566 mg sodium in this amount and may include moisture-retaining additives. Compare labels when choosing packaged shrimp.
+- **Portions & frequency.** About {benefitServing.grams} g of shrimp weighed before cooking provides roughly 14 g protein, 30 µg selenium (42% of the EFSA adult adequate intake) and {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, just over half the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). The raw mixed-species reference contains 566 mg sodium in this amount, about 28% of the 2 g/day EFSA considers safe and adequate for adults [[6]](#food-source-6). The reference may include moisture-retaining additives. Compare labels when choosing packaged shrimp.
 - **Cooking.** Cook thoroughly until the flesh is firm and opaque [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
@@ -194,6 +194,8 @@ Shrimp can complement plant protein from peas or beans in a mixed meal. The raw 
 
 <NutritionTable details={frontMatter} />
 
+**Raw shrimp and canned shrimp.** The main panel describes raw mixed-species shrimp [[4]](#food-source-4). The separate betaine measurement concerns canned shrimp and cannot be carried across to the raw panel [[3]](#food-source-3). The omega-3 review and protein cohort study provide wider context, without determining a shrimp-specific dietary effect [[1]](#food-source-1) [[2]](#food-source-2).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -205,17 +207,13 @@ Shrimp can complement plant protein from peas or beans in a mixed meal. The raw 
   "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides, which can damage cells."
 }}
   patternContributions={[{"pattern": "marine-foods", "explanation": "Shrimp contribute lean protein, selenium and a moderate amount of EPA and DHA, complementing oily fish and other seafood."}, {"pattern": "protein-diversity", "explanation": "Shrimp supply shellfish protein that complements pulses or grains in a meal."}]}
->
-
-**Raw shrimp and canned shrimp.** The main panel describes raw mixed-species shrimp [[4]](#food-source-4). The separate betaine measurement concerns canned shrimp and cannot be carried across to the raw panel [[3]](#food-source-3). The omega-3 review and protein cohort study provide wider context, without determining a shrimp-specific dietary effect [[1]](#food-source-1) [[2]](#food-source-2).
-
-</BiologicalContributions>
+></BiologicalContributions>
 
 ## References
 
 <span id="food-source-1" />
 
-[1] Reviews long-chain omega-3 fats and brain function. McNamara & Carlson 2006. [Role of omega-3 fatty acids in brain development and function: Potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006)
+[1] McNamara & Carlson (2006). [Role of omega-3 fatty acids in brain development and function: Potential implications for the pathogenesis and prevention of psychopathology](/docs/papers/BRAIN-Diet-References#mcnamara_role_2006). Reviews long-chain omega-3 fats and brain function.
 
 <span id="food-source-2" />
 
@@ -232,3 +230,7 @@ Shrimp can complement plant protein from peas or beans in a mixed meal. The raw 
 <span id="food-source-5" />
 
 [5] US FDA (2024). [Selecting and serving fresh and frozen seafood safely](/docs/papers/BRAIN-Diet-References#fda_cook_shellfish_safely). Describes safe handling and cooking of shrimp and scallops.
+
+<span id="food-source-6" />
+
+[6] EFSA NDA Panel (2019). [Dietary Reference Values for sodium](/docs/papers/BRAIN-Diet-References#efsa_drv_sodium_2019). Adult safe-and-adequate intake of 2 g per day.

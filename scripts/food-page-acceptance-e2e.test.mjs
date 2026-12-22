@@ -75,7 +75,9 @@ test('headless browser command rejects empty, mobile-only omission and wrong des
       res.end();
       return;
     }
-    const evidence=req.url.includes('/unlisted/') || req.url.includes('/redirected/');
+    const orphan=req.url.includes('/orphan/');
+    const prose=req.url.includes('/orphan-prose/');
+    const evidence=orphan || prose || req.url.includes('/unlisted/') || req.url.includes('/redirected/');
     const redirected=req.url.includes('/redirected/');
     const bad=req.url.includes('/mobile-missing/');
     const wrong=req.url.includes('/wrong/');
@@ -85,7 +87,7 @@ test('headless browser command rejects empty, mobile-only omission and wrong des
       <main><section class="food-layout-food-hero" id="overview"><h1>Food</h1>
       <nav><a href="${wrong?'#incorrect':'#nutritional-composition'}">Nutrition</a>${evidence?'<a href="#biological-exploration">Evidence</a>':''}</nav></section>
       <section id="nutritional-composition">Preparation: raw</section>
-      ${evidence?`<details id="biological-exploration" open><summary>Evidence</summary><a href="${redirected?'/docs/biological-targets/expected/':'#unlisted-broken'}">PM</a></details>`:''}</main>`);
+      ${evidence?`<details id="biological-exploration" open><summary>Evidence</summary>${prose ? '<div class="food-layout-disclosure-panel"><div><p><strong>Unsupported</strong> preparation narrative.</p></div></div>' : orphan ? '<div class="food-layout-matrix-row" id="orphan-evidence">Unsupported standalone row</div>' : `<a href="${redirected?'/docs/biological-targets/expected/':'#unlisted-broken'}">PM</a>`}</details>`:''}</main>`);
   });
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   t.after(()=>new Promise(resolve=>server.close(resolve)));
@@ -113,6 +115,16 @@ test('headless browser command rejects empty, mobile-only omission and wrong des
   assert.equal(wrong.pages.wrong.desktop.passed,false);
   const study={...contract,sections:[...contract.sections,'biological-exploration'],
     heroLinks:[...contract.heroLinks,'#biological-exploration']};
+  const orphan=await run('orphan',{orphan:study});
+  assert.equal(orphan.success,false);
+  for (const result of Object.values(orphan.pages.orphan)) {
+    assert.match(result.failure,/Orphan evidence .*: orphan-evidence/);
+  }
+  const prose=await run('orphan-prose',{'orphan-prose':study});
+  assert.equal(prose.success,false);
+  for (const result of Object.values(prose.pages['orphan-prose'])) {
+    assert.match(result.failure,/Unsupported standalone evidence prose: Unsupported preparation narrative/);
+  }
   const unlisted=await run('unlisted',{unlisted:study});
   assert.equal(unlisted.success,false);
   assert.match(unlisted.pages.unlisted.desktop.failure,/Visible evidence destinations differ/);

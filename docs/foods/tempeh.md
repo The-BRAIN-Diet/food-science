@@ -312,7 +312,7 @@ export const benefitServing = {grams: 100, preparation: 'Tempeh (USDA 174272)', 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a 100 g portion sliced into a bowl or stir-fry. The figures refer to the USDA sample named “Tempeh”. That record does not specify a cooking method, and the USDA archive lists cooked tempeh separately [[6]](#food-source-6).
+- **Portions & frequency.** A 100 g portion weighed from a tempeh product similar to the USDA sample supplies about 20 g of protein and 266 mg of phosphorus (48% of the EFSA adult adequate intake). Use the label where the product differs. These figures are for the reference sample, before applying any cooking yield [[6]](#food-source-6).
 - **Soya allergy.** Tempeh contains soya. If you have a soya allergy, check labels and ask about ingredients in prepared dishes [[8]](#food-source-8).
 
 </NutritionalGuidanceAndSafety>
@@ -344,6 +344,10 @@ export const benefitServing = {grams: 100, preparation: 'Tempeh (USDA 174272)', 
 
 <NutritionTable details={frontMatter} />
 
+**Fermentation and composition.** A food can be fermented without a defined live microbial dose or a demonstrated probiotic effect. The reference composition measures the food, not live microbes or a gut effect [[6]](#food-source-6) [[7]](#food-source-7). The bacterial vitamin-production review does not establish the vitamin content of this tempeh. The USDA value for vitamin B12 is small and should not be counted on to meet B12 needs [[1]](#food-source-1) [[6]](#food-source-6).
+
+**Soy constituents.** The analytical records concern specific samples or preparations. They do not establish a product-specific dose or a food-level effect for genistein or spermidine [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -358,23 +362,8 @@ export const benefitServing = {grams: 100, preparation: 'Tempeh (USDA 174272)', 
   "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
   "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria while cells produce energy."
 }}
-  patternContributions={[
-  {
-    "pattern": "plant-diversity",
-    "explanation": "Tempeh adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."
-  },
-  {
-    "pattern": "fermented-foods",
-    "explanation": "Tempeh adds fermented soybeans to meals that would otherwise use unfermented pulses or grains."
-  }
-]}
->
-
-**Fermentation and composition.** A food can be fermented without a defined live microbial dose or a demonstrated probiotic effect. The reference composition measures the food, not live microbes or a gut effect [[6]](#food-source-6) [[7]](#food-source-7). The bacterial vitamin-production review does not establish the vitamin content of this tempeh. The USDA value for vitamin B12 is small and should not be counted on to meet B12 needs [[1]](#food-source-1) [[6]](#food-source-6).
-
-**Soy constituents.** The analytical records concern specific samples or preparations. They do not establish a product-specific dose or a food-level effect for genistein or spermidine [[2]](#food-source-2) [[3]](#food-source-3) [[4]](#food-source-4) [[5]](#food-source-5).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Tempeh adds soya in a distinct form alongside the different plant foods in pulses, grains and greens."}, {"pattern": "fermented-foods", "explanation": "Tempeh adds fermented soybeans to meals that would otherwise use unfermented pulses or grains."}, {"pattern": "protein-diversity", "explanation": "Tempeh contributes soybean protein with lysine, which complements grains that contain less lysine relative to their protein."}]}
+></BiologicalContributions>
 
 ## References
 

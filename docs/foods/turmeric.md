@@ -175,11 +175,17 @@ import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummary
 
 <FoodOverview>
 
-Turmeric contains a family of yellow pigments called curcuminoids, including curcumin. These compounds have been studied in concentrated preparations. Their amounts in a spoonful of the ground spice are uncertain, and extract findings do not establish the same effects for culinary turmeric [[1]](#food-source-1) [[3]](#food-source-3).
+Curcuminoids, including curcumin, give turmeric its characteristic yellow colour. They are one reason turmeric is studied in concentrated preparations. Spice amounts and extract formulations provide different exposures, so findings from an extract trial cannot predict a benefit from seasoning a meal [[1]](#food-source-1) [[3]](#food-source-3).
 
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<FoodKeyNutritionalHighlights>
+
+- **Turmeric and black pepper.** A study compared measured doses of isolated curcumin with and without isolated piperine. It does not show how much curcumin is absorbed from a meal seasoned with turmeric and pepper [[2]](#food-source-2).
+
+</FoodKeyNutritionalHighlights>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -206,11 +212,7 @@ Turmeric contains a family of yellow pigments called curcuminoids, including cur
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Turmeric adds a ground rhizome to meals containing other plant foods, such as pulses and vegetables."}]}>
-
-**Extract and absorption studies.** Research on specific extracts addresses their own formulations and doses [[1]](#food-source-1). The piperine experiment tested measured doses of isolated curcumin and piperine rather than a turmeric-and-pepper meal [[2]](#food-source-2). The composition review describes several curcuminoids and volatile compounds [[3]](#food-source-3).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Turmeric adds a ground rhizome to meals containing other plant foods, such as pulses and vegetables."}]}></BiologicalContributions>
 
 ## References
 

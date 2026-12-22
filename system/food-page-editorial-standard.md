@@ -79,7 +79,7 @@ A fact alone, such as “Bananas contain resistant starch” or “Almonds are r
 
 ## Editorial acceptance checklist
 
-- Verify that Health Benefits stops at six distinct contributions. Place qualifying nutritional overflow in Advanced and keep the same evidence and serving conventions. Link only when qualifying overflow exists. Other verified and proposed relationships do not count towards this total.
+- Reconcile the complete verified food–PM inventory independently of editorial eligibility. Apply the unrounded 10% EFSA adult AI or PRI threshold for quantitative nutrient selection and the existing evidence-qualified rules for relationships without an applicable reference value. Select at most six distinct principal contributions. Group supporting PM findings under each selected substance or coherent substance class. Place qualifying spillover in Advanced with the same evidence and serving conventions. Verify that Health Benefits and Explore the Evidence link to that matrix and give the same actual row count. Both links are conditional on qualifying spillover. Follow the food-specific Biology Explorer link to the complete verified inventory and check exact finding destinations. Keep Nutritional Composition focused on composition and provenance, and verify that Substance card images load and link to the correct hierarchy.
 
 - Does the Overview lead with the food’s distinctive contribution and use the BRAIN name only when it identifies something the reader needs to understand?
 
@@ -94,8 +94,9 @@ A fact alone, such as “Bananas contain resistant starch” or “Almonds are r
 - Where a quantity is presented, does an applicable dietary reference help explain its significance? Check the serving calculation, preparation basis, authority, reference type, population and applicable sex-specific differences. Keep adequacy and safety comparisons distinct and justify omissions during editorial review.
 - Are safety-critical preparation instructions visible in Guidance and attributed to the relevant authority and population?
 - Are essential safety and population qualifications visible in their appropriate section?
+- Does each Explore the Evidence item support a named biological contribution in Health Benefits or its linked qualifying Advanced matrix? Does each contribution lead to the exact supporting disclosure? Check the rendered links in both directions. Keep composition-only and pattern-only sources with the material they substantiate.
 - Does the page preserve admission decisions, pattern boundaries, rankings and evidence links?
 
-The Overview carries distinctive identity and essential qualifications. Highlights add new nutritional insight. Guidance covers dietary choices, nutritional pairings and safety. Food Context covers culinary selection, preparation, storage and serving ideas. Recipes make the food practical. Health Benefits and Dietary Pattern Contributions have separate evidential roles. Nutrition and Explore the Evidence carry technical provenance and study detail.
+The Overview carries distinctive identity and essential qualifications. Highlights add new nutritional insight. Guidance covers dietary choices, nutritional pairings and safety. Food Context covers culinary selection, preparation, storage and serving ideas. Recipes make the food practical. Health Benefits and Dietary Pattern Contributions have separate evidential roles. Nutrition carries composition provenance. Explore the Evidence carries the methods, findings and limitations supporting the biological contributions selected for Health Benefits and its linked qualifying Advanced matrix.
 
 For batch acceptance, retain exact original and proposed wording, link supporting evidence, record quantity and preparation logic, explain what changed or moved, and distinguish unresolved evidence from an accepted disposition. Verify the exact candidate at desktop and mobile widths before final presentation sign-off.
