@@ -27,7 +27,7 @@
     ]
   },
   "publication_exclusions": [],
-  "snapshot_id": "0901206da9da9c38abc3fcb4fa863f349692bee46a3395a54588b7ddfb4a454c",
+  "snapshot_id": "139767adfebde5f1fcb33e0a5b1cd30cbe305854a51cff67113cfc6e9f10066e",
   "policy": {
     "version": "2026-11-11-reference-pool-v1",
     "maximum": 10,
@@ -263,25 +263,25 @@
     "docs/foods/oregano.md": "83399519dddffeff883e8a1b4aa96d0665da472af6f34f933642a533f788eb9f",
     "docs/foods/oyster-mushroom.md": "8ac15eef87548087b0be50c1d4ff417ccd3eccfe5e5c0e87f2d363a9e27ef8d5",
     "docs/foods/oysters.md": "968e1a4b0858e09279c4e0091aff2839fba3ac3e2c87a021a73fec0e5b9e41ec",
-    "docs/foods/parmesan-cheese.md": "d353bd5a26a677a82e878aff0c74b240a13960e9a96366f7fd1f7c75cf433e0f",
-    "docs/foods/parsley.md": "85cf6b5a4ed35bd1cd72c4385c722f6decb995066f9ca012fa85a279ac4ce2dd",
-    "docs/foods/peanuts.md": "a80b39671ec099cb4a06dbf4aaa1f050b94c3d424d7f05f890dc0e67c61124db",
-    "docs/foods/pears.md": "23369a340b116e684a906facedd898676a6f1a55ab144bfc41ad1d068f2d4af1",
-    "docs/foods/peas.md": "ae098fb9f5acfed96a71965cb24f41b2a0c5fad775cd77e9ed3ff946c128dce9",
-    "docs/foods/peppermint.md": "c1bc34fa7d817fa80a3397f777f71da9f6a1711a6956b3376071b8ce1f6ccea1",
-    "docs/foods/pistachios.md": "ac816cc84d1f3be1ba16f73bfe461c743bbadb2cc16e4b002cf4af097421e87a",
-    "docs/foods/pomegranates.md": "99e0a77979fc78e4eb0f7cc02fc08564a2ebddbbc7bbed30f8f0302b2f80cc48",
-    "docs/foods/pork.md": "e81a9e5e0882c7b04de6cc5da088ad668e168955438b10ba450dbcc097219a18",
-    "docs/foods/potatoes.md": "d33e7d79d800295bc5e4e6a98a76e8640d4d8f8d5d62a2a259c9939a3e7f4844",
-    "docs/foods/psyllium-husk.md": "ee2a4bbc17aa4ea33ad62fb52190ef5b3b72be02e7509cb4d0ad70eebe91be42",
-    "docs/foods/pumpkin-seeds.md": "bb195235bbbdbae1a1daa976a02b696a527ca7b5114b859c7180d2e7b1e794b9",
-    "docs/foods/quinoa.md": "60880a93f01ac2be7259d635d29856464d6a2ece8cd19a86304066ca0aa9fcb8",
-    "docs/foods/radicchio.md": "829b66b12800bd53b76abaac0d3d24d1a23a68dfe01f4e27d46e359e456e7e38",
-    "docs/foods/raspberries.md": "fe54dcce9f68cd2d551fa98c4432c107ae2abb5404dafc075e8a77199cc30b32",
-    "docs/foods/reishi-mushroom.md": "e627e46ee5372a81e3e542136aa88a48f69f9ecf0e94ba51812965131b9eaa7d",
-    "docs/foods/rice.md": "d6a50b7546b86e9fd8fd440d3398591dafecc4d3db996f296192cdf34b82eaeb",
-    "docs/foods/romaine-lettuce.md": "36643a7c0b0215570426dddacebe317c968ef50c3930345f4d12414d8cffd744",
-    "docs/foods/rosemary.md": "736eadeb567f99a8bddbfdf74157c1f0564861769c04033f35f96677664b41a6",
+    "docs/foods/parmesan-cheese.md": "a0bb59aba79cd2f4d4880490bb9a12d97a7c3ebced4ace50f464e1729b0c5d94",
+    "docs/foods/parsley.md": "692cb8a672867373277c5b957833469c9cc946b23924067ef865e337713c8e47",
+    "docs/foods/peanuts.md": "63b07e5f1f14a88fe9e6f474f85c89d08fcdd2ba043468760038fb6212b1ef0e",
+    "docs/foods/pears.md": "98fdf1cf0a19821e11893c136f0593b013b1537d8f237477526802b5d5e5375e",
+    "docs/foods/peas.md": "a8a931dd3d397404b16909da7ac1160ab93acf04314a5621abb54391654ea4bd",
+    "docs/foods/peppermint.md": "8bb105bec56cadcc54e7bed5a93e3c2b33f2df77ae94fe3afaedc385ad43feea",
+    "docs/foods/pistachios.md": "21dc15e069c53ff9c642f56980a358a24bc5009082604c050e274c03b681d332",
+    "docs/foods/pomegranates.md": "9e4ba78a58a187cf55cb441df4707ba280b1e5ee8f7f2d3f7773be3d1ee50c21",
+    "docs/foods/pork.md": "d9c74da5099a184aa72bc4c5e0b035278974e08f6a630628ddd3e7134d1fb712",
+    "docs/foods/potatoes.md": "56527b73198bd7a89d09b11fa9e8019f225d016edcdca63004fd7b022f0103c8",
+    "docs/foods/psyllium-husk.md": "53e7c8673f746bd481291d9d263461932941f836cc59bab2d52e775635cd9459",
+    "docs/foods/pumpkin-seeds.md": "24a6d23c40f591f67e3ca7b0d4e36a12be4ea1b0b5fbf879c86a67fc13518103",
+    "docs/foods/quinoa.md": "86b0aa0d65265c58de2814c6ec921526593b8afadf26278a083035b081427445",
+    "docs/foods/radicchio.md": "111a88cfb24594023ab4fb782cea2a338cc81b542b13ba7c611c4ed3c1cc95b3",
+    "docs/foods/raspberries.md": "b3d6a509091e41c7738d9eb55c5e28fcd9d36de6dbd731e95707386aff1a55ee",
+    "docs/foods/reishi-mushroom.md": "72770ad724166e620a77da23747bb11b7b38c6ade91ed5f499ae59287485d0ec",
+    "docs/foods/rice.md": "a3a3f1e49e4a0a081ac26afed0c256688f892bbdba6eafab7394cf0764f98525",
+    "docs/foods/romaine-lettuce.md": "d503f07fd2581c00900db120fc4a581110bcaa1548b26d6080a3369675cb6909",
+    "docs/foods/rosemary.md": "86032ad9fb88482e9545c17f6cbc7616b7f9372918b4c1a41d612d441997a80e",
     "docs/foods/saffron.md": "23b1e82ccb32160dc526cadaeff7b39ff767725e804d429fdeaa34905f56a5ba",
     "docs/foods/sage.md": "fe741ad1871dbf177c9fb4304e89fb2f1ebab590187d95b6bc1162e0d09bb516",
     "docs/foods/salmon-roe.md": "ec2c5c2030d5658e30407ad102cc2c5b0a417ce08afa33cfff173ba00e3b3c95",
@@ -6737,6 +6737,16 @@
         {
           "food_id": "parmesan-cheese",
           "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "pistachios",
+          "record": "docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "pork",
+          "record": "docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818",
           "reason": "Canonical observation not rank-eligible"
         },
         {
@@ -14122,6 +14132,11 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -18818,6 +18833,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -20422,6 +20452,16 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "wheat-germ",
@@ -23765,6 +23805,16 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::copper::wheat sourdough breads::unspecified"
@@ -26953,6 +27003,11 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "rice",
@@ -31651,6 +31706,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -33257,6 +33327,16 @@
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "wheat-germ",
           "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
           "reason": "No authorised compatible comparison pool for this measurement basis"
@@ -34775,6 +34855,16 @@
         {
           "food_id": "brussels-sprouts",
           "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -39958,6 +40048,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -46153,6 +46258,16 @@
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "wheat-germ",
           "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
           "reason": "No authorised compatible comparison pool for this measurement basis"
@@ -51728,6 +51843,16 @@
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "wheat-germ",
           "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
           "reason": "No authorised compatible comparison pool for this measurement basis"
@@ -53319,6 +53444,11 @@
           "food_id": "extra-virgin-olive-oil",
           "record": "docs/foods/extra-virgin-olive-oil.md#nutrition_per_100g/potassium_mg",
           "reason": "Generic olive oil does not verify extra-virgin or early-harvest preparation. Qualified proxy ranking requires an explicit scoped exception to system/food-nutrition-schema.md#exact-food-source-matching."
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "sourdough-bread",
@@ -56502,6 +56632,11 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -58139,6 +58274,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -64221,6 +64371,16 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "wheat-germ",
@@ -71029,6 +71189,11 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -73451,6 +73616,11 @@
           "reason": "Generic olive oil does not verify extra-virgin or early-harvest preparation. Qualified proxy ranking requires an explicit scoped exception to system/food-nutrition-schema.md#exact-food-source-matching."
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::potassium::wheat sourdough breads::unspecified"
@@ -75090,6 +75260,16 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "wheat-germ",
@@ -82195,6 +82375,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -83799,6 +83994,16 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "wheat-germ",
@@ -87431,6 +87636,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -89677,6 +89897,11 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "rice",
@@ -94896,6 +95121,16 @@
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "wheat-germ",
           "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
           "reason": "No authorised compatible comparison pool for this measurement basis"
@@ -97753,6 +97988,16 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::copper::wheat sourdough breads::unspecified"
@@ -100595,6 +100840,16 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/manganese_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "rice",
@@ -109808,6 +110063,16 @@
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "amaranth",
           "record": "docs/foods/amaranth.md#nutrition_per_100g/vitamin_c_mg",
           "comparison_group": "edible-mass|vitamin-c|per 100 g edible portion",
@@ -118580,6 +118845,16 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::copper::wheat sourdough breads::unspecified"
@@ -121330,6 +121605,10 @@
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
+          "food_id": "peas",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
           "food_id": "peppermint",
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
@@ -121350,7 +121629,15 @@
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
+          "food_id": "potatoes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
           "food_id": "pumpkin-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "quinoa",
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
@@ -127061,6 +127348,16 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/manganese_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "rice",
@@ -135678,6 +135975,11 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "rice",

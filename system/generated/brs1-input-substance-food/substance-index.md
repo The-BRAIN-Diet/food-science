@@ -31,7 +31,7 @@ Generated from the same authoritative records as the PM disclosures. The preview
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (24)</summary>
+<summary>All mapped food sources (26)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -48,6 +48,8 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oats](http://localhost:3000/docs/foods/oats) | Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt — cooked | 1.005 g (per 100 g edible portion) | docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905; docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905 |
 | [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard — hard Parmesan, edible cheese | 17.169 g (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848; docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848 |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, dry-roasted, without salt — dry-roasted | 7.369 g (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806; docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806 |
+| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw edible portion | 7.807 g (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184; docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184 |
+| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw edible portion | 8.516 g (per 100 g edible portion) | docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818; docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818 |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 11.205 g (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_amino_acid_profiles/usda-sr-170556; docs/foods/pumpkin-seeds.md#nutrition_amino_acid_profiles/usda-sr-170556 |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 1.433 g (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_amino_acid_profiles/usda-sr-168917; docs/foods/quinoa.md#nutrition_amino_acid_profiles/usda-sr-168917 |
 | [Salmon](http://localhost:3000/docs/foods/salmon) | Fish, salmon, Atlantic, farmed, cooked, dry heat — cooked | 9.368 g (per 100 g edible portion) | docs/foods/salmon.md#nutrition_amino_acid_profiles/usda-sr-175168; docs/foods/salmon.md#nutrition_amino_acid_profiles/usda-sr-175168 |
@@ -289,7 +291,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (140)</summary>
+<summary>All mapped food sources (143)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -385,13 +387,16 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 0.09 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/vitamin_b6_mg |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 0.348 mg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/vitamin_b6_mg |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.029 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/vitamin_b6_mg |
+| [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, cooked, boiled, drained, without salt — boiled | 0.216 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6; docs/foods/peas.md#substance_relationships/Vitamin%20B6; docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6 |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 0.169 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/vitamin_b6_mg |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 0.129 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/vitamin_b6_mg |
-| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 1.7 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/vitamin_b6_mg |
+| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 1.7 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/vitamin_b6_mg; docs/foods/pistachios.md#substance_relationships/Vitamin%20B6 |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 0.075 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/vitamin_b6_mg |
-| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.472 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/vitamin_b6_mg |
+| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.472 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/vitamin_b6_mg; docs/foods/pork.md#substance_relationships/Vitamin%20B6 |
+| [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, boiled, cooked in skin, flesh, without salt — boiled | 0.299 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6; docs/foods/potatoes.md#substance_relationships/Vitamin%20B6; docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6 |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 0.298 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/vitamin_b6_mg; docs/foods/potatoes.md#substance_relationships/Vitamin%20B6 |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 0.143 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/vitamin_b6_mg |
+| [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 0.123 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6; docs/foods/quinoa.md#substance_relationships/Vitamin%20B6; docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6 |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 0.487 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/vitamin_b6_mg; docs/foods/quinoa.md#substance_relationships/Vitamin%20B6 |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 0.057 mg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/vitamin_b6_mg |
 | [Raspberries](http://localhost:3000/docs/foods/raspberries) | Raspberries, raw — raw | 0.055 mg (per 100 g edible portion) | docs/foods/raspberries.md#nutrition_per_100g/vitamin_b6_mg |
@@ -441,7 +446,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (142)</summary>
+<summary>All mapped food sources (144)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -538,6 +543,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 152 µg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/folate_ug; docs/foods/parsley.md#substance_relationships/Vitamin%20B9 |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 240 µg (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_per_100g/folate_ug; docs/foods/peanuts.md#substance_relationships/Vitamin%20B9 |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 7 µg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/folate_ug |
+| [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, cooked, boiled, drained, without salt — boiled | 63 µg (per 100 g edible portion) | docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9; docs/foods/peas.md#substance_relationships/Vitamin%20B9%20(folate); docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9 |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 65 µg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/folate_ug; docs/foods/peas.md#substance_relationships/Vitamin%20B9 |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 114 µg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/folate_ug |
 | [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 51 µg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/folate_ug |
@@ -545,6 +551,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 1 µg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/folate_ug |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 15 µg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/folate_ug |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 58 µg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/folate_ug |
+| [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 42 µg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9; docs/foods/quinoa.md#substance_relationships/Vitamin%20B9%20(folate); docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9 |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 184 µg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/folate_ug; docs/foods/quinoa.md#substance_relationships/Vitamin%20B9 |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 60 µg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/folate_ug |
 | [Raspberries](http://localhost:3000/docs/foods/raspberries) | Raspberries, raw — raw | 21 µg (per 100 g edible portion) | docs/foods/raspberries.md#nutrition_per_100g/folate_ug; docs/foods/raspberries.md#substance_relationships/Vitamin%20B9 |
@@ -701,7 +708,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 5.1 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/choline_mg |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 28.4 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/choline_mg |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 7.6 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/choline_mg |
-| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 69.7 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/choline_mg |
+| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 69.7 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/choline_mg; docs/foods/pork.md#substance_relationships/Choline |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 12.1 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/choline_mg |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 63 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/choline_mg |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 70.2 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/choline_mg; docs/foods/quinoa.md#substance_relationships/Choline |
@@ -856,7 +863,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 0.266 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 0.16 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 0.053 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/vitamin_b2_mg |
-| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.248 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/vitamin_b2_mg |
+| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.248 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/vitamin_b2_mg; docs/foods/pork.md#substance_relationships/Vitamin%20B2%20(riboflavin) |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 0.032 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/vitamin_b2_mg |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 0.153 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/vitamin_b2_mg |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 0.318 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/vitamin_b2_mg; docs/foods/quinoa.md#substance_relationships/Vitamin%20B2 |
@@ -907,7 +914,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (152)</summary>
+<summary>All mapped food sources (153)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -1009,11 +1016,12 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 7 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/magnesium_mg |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 33 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/magnesium_mg |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 80 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/magnesium_mg |
-| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 121 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/magnesium_mg |
+| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 121 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/magnesium_mg; docs/foods/pistachios.md#substance_relationships/Magnesium |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 12 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/magnesium_mg |
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 21 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/magnesium_mg |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 23 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/magnesium_mg |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 592 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg; docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium |
+| [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 64 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium; docs/foods/quinoa.md#substance_relationships/Magnesium; docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 197 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg; docs/foods/quinoa.md#substance_relationships/Magnesium |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 13 mg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/magnesium_mg |
 | [Raspberries](http://localhost:3000/docs/foods/raspberries) | Raspberries, raw — raw | 22 mg (per 100 g edible portion) | docs/foods/raspberries.md#nutrition_per_100g/magnesium_mg |
@@ -1071,7 +1079,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (136)</summary>
+<summary>All mapped food sources (138)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -1165,11 +1173,13 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 0.082 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/copper_mg |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 0.176 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/copper_mg |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 0.329 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/copper_mg |
-| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 1.3 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/copper_mg |
+| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 1.3 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/copper_mg; docs/foods/pistachios.md#substance_relationships/Copper |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 0.158 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/copper_mg |
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.056 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/copper_mg |
+| [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, boiled, cooked in skin, flesh, without salt — boiled | 0.188 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper; docs/foods/potatoes.md#substance_relationships/Copper; docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 0.11 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/copper_mg |
-| [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 1.343 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/copper_mg |
+| [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 1.343 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/copper_mg; docs/foods/pumpkin-seeds.md#substance_relationships/Copper |
+| [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 0.192 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper; docs/foods/quinoa.md#substance_relationships/Copper; docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 0.59 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/copper_mg |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 0.341 mg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/copper_mg |
 | [Raspberries](http://localhost:3000/docs/foods/raspberries) | Raspberries, raw — raw | 0.09 mg (per 100 g edible portion) | docs/foods/raspberries.md#nutrition_per_100g/copper_mg |
@@ -1219,7 +1229,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (92)</summary>
+<summary>All mapped food sources (94)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -1284,11 +1294,13 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Oranges](http://localhost:3000/docs/foods/oranges) | Oranges, raw, all commercial varieties — raw | 53.2 mg (per 100 g edible portion) | docs/foods/oranges.md#nutrition_per_100g/vitamin_c_mg; docs/foods/oranges.md#substance_relationships/Vitamin%20C |
 | [Parsley](http://localhost:3000/docs/foods/parsley) | Parsley, fresh | 133 mg (per 100 g edible portion) | docs/foods/parsley.md#nutrition_per_100g/vitamin_c_mg; docs/foods/parsley.md#substance_relationships/Vitamin%20C |
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 4.3 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/vitamin_c_mg |
+| [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, cooked, boiled, drained, without salt — boiled | 14.2 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c; docs/foods/peas.md#substance_relationships/Vitamin%20C; docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 40 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/vitamin_c_mg |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 31.8 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/vitamin_c_mg |
 | [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 5.6 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/vitamin_c_mg |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 10.2 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/vitamin_c_mg; docs/foods/pomegranates.md#substance_relationships/Vitamin%20C |
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 0.6 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/vitamin_c_mg |
+| [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, boiled, cooked in skin, flesh, without salt — boiled | 13 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c; docs/foods/potatoes.md#substance_relationships/Vitamin%20C; docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 19.7 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/vitamin_c_mg; docs/foods/potatoes.md#substance_relationships/Vitamin%20C |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 1.9 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/vitamin_c_mg |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 8 mg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/vitamin_c_mg |
@@ -1700,7 +1712,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (147)</summary>
+<summary>All mapped food sources (148)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -1805,7 +1817,8 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 569 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/potassium_mg |
 | [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 1025 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/potassium_mg |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 236 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/potassium_mg; docs/foods/pomegranates.md#substance_relationships/Potassium |
-| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 356 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/potassium_mg |
+| [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 356 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/potassium_mg; docs/foods/pork.md#substance_relationships/Potassium |
+| [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, boiled, cooked in skin, flesh, without salt — boiled | 379 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium; docs/foods/potatoes.md#substance_relationships/Potassium; docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 425 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/potassium_mg; docs/foods/potatoes.md#substance_relationships/Potassium |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 809 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/potassium_mg |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 563 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/potassium_mg |

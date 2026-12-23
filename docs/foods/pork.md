@@ -55,6 +55,13 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 substance_relationships:
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Selenium","substance_id": "selenium","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Vitamin B6","substance_id": "vitamin-b6","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Choline","substance_id": "choline","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Vitamin B2 (riboflavin)","substance_id": "vitamin-b2","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Vitamin B12 (cobalamin)","substance_id": "vitamin-b12","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Potassium","substance_id": "potassium","relationship": "contains","description": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.","evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","source_reference": "#food-source-4"}
   - substance: "Creatine"
     substance_id: "creatine"
     relationship: "contains"
@@ -214,6 +221,8 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Sample-specific food composition. The study did not identify a matching canonical cut or formulation."
 substance_review_candidates: []
+nutrition_amino_acid_profiles:
+  - {"id": "usda-sr-167818","material": "Pork, fresh, loin, whole, separable lean and fat, raw","preparation": "raw edible portion","food_group": "animal","basis": "per 100 g edible portion","unit": "g","source": {"database": "USDA FoodData Central SR Legacy, April 2018","fdc_id": 167818,"source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients","download_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"},"protein_g": 19.74,"protein_source_row_id": "1307069","amino_acids": {"isoleucine": {"value": 0.91,"source_row_id": "1307032","nutrient_id": "1212","data_points": 0},"leucine": {"value": 1.572,"source_row_id": "1307033","nutrient_id": "1213","data_points": 0},"lysine": {"value": 1.766,"source_row_id": "1307034","nutrient_id": "1214","data_points": 0},"valine": {"value": 1.064,"source_row_id": "1307036","nutrient_id": "1219","data_points": 0},"histidine": {"value": 0.77,"source_row_id": "1307038","nutrient_id": "1221","data_points": 0},"tryptophan": {"value": 0.244,"source_row_id": "1307060","nutrient_id": "1210","data_points": 0},"threonine": {"value": 0.891,"source_row_id": "1307061","nutrient_id": "1211","data_points": 0},"methionine": {"value": 0.514,"source_row_id": "1307062","nutrient_id": "1215","data_points": 0},"phenylalanine": {"value": 0.785,"source_row_id": "1307063","nutrient_id": "1217","data_points": 0}},"portion": {"label": "1 raw chop, excluding refuse","source_row_id": "82026","source_grams": 117,"multiplier": 1},"rank_eligible": false,"limitations": "USDA-reported composition with original derivation metadata. The USDA household measure is distinct from the illustrative 120 g dietary portion."}
 ---
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
@@ -224,9 +233,22 @@ Fresh pork loin provides thiamine, which helps cells use energy from carbohydrat
 
 </FoodOverview>
 
-export const benefitServing = {grams: 120, preparation: 'raw pork loin, weighed before cooking', portionSource: {kind: 'illustrative'}, observations: {
-  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
-}}
+export const benefitServing = {
+  grams: 120,
+  preparation: "Pork, fresh, loin, whole, separable lean and fat, raw",
+  portionSource: {kind: 'illustrative'},
+  observations: {
+    "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
+    "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: 'mg'},
+    "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
+    "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
+    "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: 'mg'},
+    "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+  },
+}
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
@@ -281,9 +303,9 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  consolidateByPm
-  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-2"]}
-  publicContributions={{"BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage."}}
+  principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-2","BRS4-FM1-PM1::PM1-DIT-6","BRS3-FM2-PM4::PM4-DIT-1","BRS1-FM1-PM3::PM3-DIT-3","BRS1-FM2-PM6::PM6-DIT-1","BRS1-FM1-PM1::PM1-DIT-1"]}
+  additionalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-3","BRS2-FM1-PM1::PM1-DIT-4","BRS2-FM1-PM3::PM3-DIT-4"]}
+  publicContributions={{"BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work.","BRS3-FM2-PM4::PM4-DIT-1": "Selenium is incorporated into proteins that help protect cells from oxidative damage.","BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.","BRS1-FM2-PM6::PM6-DIT-1": "Choline is a building block of acetylcholine, a chemical messenger used by nerve cells.","BRS4-FM1-PM1::PM1-DIT-3": "Cells use riboflavin to make cofactors that transfer electrons during energy production.","BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 helps cells recycle homocysteine into methionine for methylation, which regulates many cell processes.","BRS2-FM1-PM3::PM3-DIT-4": "Potassium helps maintain ion gradients that cells need for normal function.","BRS1-FM1-PM1::PM1-DIT-1": "This food supplies indispensable amino acids, the building blocks the body needs from food to make its proteins."}}
   patternContributions={[{"pattern": "protein-diversity", "explanation": "Pork adds a different animal protein alongside fish, eggs and legumes in a varied diet."}]}
 />
 

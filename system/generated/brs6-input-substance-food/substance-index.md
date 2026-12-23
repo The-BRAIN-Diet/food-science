@@ -14,7 +14,7 @@ Generated from the same authoritative records as the PM disclosures. The preview
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (152)</summary>
+<summary>All mapped food sources (153)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -116,11 +116,12 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Pears](http://localhost:3000/docs/foods/pears) | Pears, raw — raw | 7 mg (per 100 g edible portion) | docs/foods/pears.md#nutrition_per_100g/magnesium_mg |
 | [Peas](http://localhost:3000/docs/foods/peas) | Peas, green, raw — raw | 33 mg (per 100 g edible portion) | docs/foods/peas.md#nutrition_per_100g/magnesium_mg |
 | [Peppermint](http://localhost:3000/docs/foods/peppermint) | Peppermint, fresh | 80 mg (per 100 g edible portion) | docs/foods/peppermint.md#nutrition_per_100g/magnesium_mg |
-| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 121 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/magnesium_mg |
+| [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw | 121 mg (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_per_100g/magnesium_mg; docs/foods/pistachios.md#substance_relationships/Magnesium |
 | [Pomegranates](http://localhost:3000/docs/foods/pomegranates) | Pomegranates, raw — raw | 12 mg (per 100 g edible portion) | docs/foods/pomegranates.md#nutrition_per_100g/magnesium_mg |
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw | 21 mg (per 100 g edible portion) | docs/foods/pork.md#nutrition_per_100g/magnesium_mg |
 | [Potatoes](http://localhost:3000/docs/foods/potatoes) | Potatoes, flesh and skin, raw — raw | 23 mg (per 100 g edible portion) | docs/foods/potatoes.md#nutrition_per_100g/magnesium_mg |
 | [Pumpkin Seeds](http://localhost:3000/docs/foods/pumpkin-seeds) | Seeds, pumpkin and squash seed kernels, dried — dried | 592 mg (per 100 g edible portion) | docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg; docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium |
+| [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, cooked — cooked | 64 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium; docs/foods/quinoa.md#substance_relationships/Magnesium; docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium |
 | [Quinoa](http://localhost:3000/docs/foods/quinoa) | Quinoa, uncooked — uncooked | 197 mg (per 100 g edible portion) | docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg; docs/foods/quinoa.md#substance_relationships/Magnesium |
 | [Radicchio](http://localhost:3000/docs/foods/radicchio) | Radicchio, raw — raw | 13 mg (per 100 g edible portion) | docs/foods/radicchio.md#nutrition_per_100g/magnesium_mg |
 | [Raspberries](http://localhost:3000/docs/foods/raspberries) | Raspberries, raw — raw | 22 mg (per 100 g edible portion) | docs/foods/raspberries.md#nutrition_per_100g/magnesium_mg |

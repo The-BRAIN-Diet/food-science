@@ -1840,138 +1840,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "peas",
-      "food_title": "Peas",
-      "food_material": "Peas, green, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170419/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F1"
-        ],
-        "citation_keys": [
-          "froese_vitamin_2019"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b9",
-          "to": "5-methyltetrahydrofolate",
-          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
-          "dependencies": [],
-          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
-          "evidence": {
-            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
-            "sources": [
-              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM1",
-      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports folate in Quinoa, uncooked.  The recorded analyte is folate."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F1"
-        ],
-        "citation_keys": [
-          "froese_vitamin_2019"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b9",
-          "to": "5-methyltetrahydrofolate",
-          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
-          "dependencies": [],
-          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
-          "evidence": {
-            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
-            "sources": [
-              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM1",
-      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "raspberries",
       "food_title": "Raspberries",
       "food_material": "Raspberries, raw",
@@ -2869,6 +2737,270 @@
         ]
       },
       "preparation": "toasted",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports folate in Quinoa, uncooked.  The recorded analyte is folate."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, cooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B9%20(folate)",
+          "evidence": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "peas",
+      "food_title": "Peas",
+      "food_material": "Peas, green, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170419/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b9",
+          "to": "5-methyltetrahydrofolate",
+          "process": "Form-dependent folate processing and folate-cycle conversion supply 5-methyltetrahydrofolate; folic acid requires reduction.",
+          "dependencies": [],
+          "limitations": "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary folate, including folic acid reduced by dihydrofolate reductase, is converted through the folate cycle to 5-methyltetrahydrofolate, the methyl donor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "This conversion pathway does not show that increasing folate intake increases tissue remethylation flux. Folic acid lowers blood homocysteine, which is a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "peas",
+      "food_title": "Peas",
+      "food_material": "Peas, green, cooked, boiled, drained, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20B9%20(folate)",
+          "evidence": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "boiled",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -4410,6 +4542,72 @@
       "fm": "BRS2(FM1)",
       "pm": "BRS2-FM1-PM1",
       "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B12 (cobalamin)",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b12",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Vitamin%20B12%20(cobalamin)",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b12",
+          "to": "methylcobalamin",
+          "process": "Absorbed cobalamin undergoes intracellular processing to methylcobalamin used by methionine synthase.",
+          "dependencies": [],
+          "limitations": "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker. The primary source is a biochemical review, not a new human flux study. Reaction identity does not show that ordinary dietary intake controls tissue remethylation rate, and it does not assign clinical benefit. Phosphatidylethanolamine methylation is a later SAMe-consuming reaction, not part of this step.",
+          "evidence": {
+            "statement": "Dietary cobalamin is absorbed and processed intracellularly to the methylcobalamin cofactor used by methionine synthase.",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#froese_vitamin_2019"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Provision of vitamin B12 does not show that increasing intake raises tissue remethylation flux. Added vitamin B12 further lowered blood homocysteine beyond folic acid in pooled trials, which remains a circulating marker."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
       "dietary_input": "Vitamin B2",
       "type": "A",
       "classification": "derived",
@@ -5119,93 +5317,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F1"
-        ],
-        "citation_keys": [
-          "wolthers_msr_flavins_2007"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b2",
-          "to": "flavin-mononucleotide",
-          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
-          "dependencies": [
-            "Functional RFK",
-            "ATP and divalent metal availability"
-          ],
-          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
-          "evidence": {
-            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
-            "sources": [
-              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
-              "https://www.rhea-db.org/rhea/14357"
-            ]
-          }
-        },
-        {
-          "from": "flavin-mononucleotide",
-          "to": "flavin-adenine-dinucleotide",
-          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
-          "dependencies": [
-            "Functional FLAD1 FAD synthase",
-            "ATP and divalent metal availability"
-          ],
-          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
-          "evidence": {
-            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
-            "sources": [
-              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
-              "https://www.rhea-db.org/rhea/17237"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "Foundational human-enzyme cofactor provenance supports capacity; it is not a measurement of dietary riboflavin-induced remethylation flux, brain methylation or benefit above adequacy. FMN is also required; FAD is the endpoint of the displayed activation chain, not its sole functional cofactor."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM1",
-      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
-      "dietary_input": "Vitamin B2",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b2",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -5454,6 +5565,93 @@
     {
       "brs": "BRS2",
       "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM1",
+      "biological_mechanism": "Recycle homocysteine to methionine through folate and B12 so methyl-donor supply and homocysteine control stay supported.",
+      "dietary_input": "Vitamin B2",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F1"
+        ],
+        "citation_keys": [
+          "wolthers_msr_flavins_2007"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b2",
+          "to": "flavin-mononucleotide",
+          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
+          "dependencies": [
+            "Functional RFK",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
+          "evidence": {
+            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
+              "https://www.rhea-db.org/rhea/14357"
+            ]
+          }
+        },
+        {
+          "from": "flavin-mononucleotide",
+          "to": "flavin-adenine-dinucleotide",
+          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
+          "dependencies": [
+            "Functional FLAD1 FAD synthase",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
+          "evidence": {
+            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
+              "https://www.rhea-db.org/rhea/17237"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Foundational human-enzyme cofactor provenance supports capacity; it is not a measurement of dietary riboflavin-induced remethylation flux, brain methylation or benefit above adequacy. FMN is also required; FAD is the endpoint of the displayed activation chain, not its sole functional cofactor."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
       "pm": "BRS2-FM1-PM2",
       "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
       "dietary_input": "Betaine",
@@ -5502,63 +5700,6 @@
         ]
       },
       "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Supplemental betaine lowers plasma homocysteine in healthy adults, but that change does not measure tissue BHMT activity or show a clinical benefit. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Betaine",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "betaine",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Betaine",
-          "evidence": null,
-          "source_url": null,
-          "source_reference": null,
-          "citation_keys": [
-            "patterson_choline_2008"
-          ],
-          "relationship_type": "contains",
-          "presence_status": "supported-qualitative",
-          "limitations": "The corrected USDA choline database reports 630 mg betaine per 100 g in quinoa, from one sample. That assay is separate from this page’s other nutrients."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F1",
-          "PM2-IC1"
-        ],
-        "citation_keys": [
-          "evans_betaine_2002",
-          "breksa_zinc_1999",
-          "olthof_low_2003"
-        ]
-      },
-      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -6313,6 +6454,63 @@
       "fm": "BRS2(FM1)",
       "pm": "BRS2-FM1-PM2",
       "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Betaine",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "betaine",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Betaine",
+          "evidence": null,
+          "source_url": null,
+          "source_reference": null,
+          "citation_keys": [
+            "patterson_choline_2008"
+          ],
+          "relationship_type": "contains",
+          "presence_status": "supported-qualitative",
+          "limitations": "The corrected USDA choline database reports 630 mg betaine per 100 g in quinoa, from one sample. That assay is separate from this page’s other nutrients."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1",
+          "PM2-IC1"
+        ],
+        "citation_keys": [
+          "evans_betaine_2002",
+          "breksa_zinc_1999",
+          "olthof_low_2003"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Supplemental betaine lowers plasma homocysteine in healthy adults, but that change does not measure tissue BHMT activity or show a clinical benefit. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
       "dietary_input": "Choline",
       "type": "A",
       "classification": "derived",
@@ -6713,77 +6911,6 @@
         ]
       },
       "preparation": "raw",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "choline",
-          "to": "betaine",
-          "process": "Choline oxidation supplies betaine upstream of BHMT.",
-          "dependencies": [],
-          "limitations": "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved. Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. The enzyme evidence uses purified or recombinant human protein, not intact human metabolism. Loss of activity after removing zinc ligands does not show that dietary zinc usually limits the enzyme. The review statement that the pathway is independent of folate and vitamin B12 is not a new flux experiment. Quantitative claims in that review about choline deficiency and liver methionine were not re-checked in the primary animal papers. Purified, stable human choline dehydrogenase has been difficult to obtain, so some catalytic detail is inferred from related enzymes and from tissue activity rather than from a complete human kinetic characterisation. The reviews do not show that raising choline intake increases BHMT flux in people.",
-          "evidence": {
-            "statement": "Dietary precursor that can be oxidised to betaine, the methyl-donor substrate for BHMT",
-            "sources": [
-              "docs/papers/BRAIN-Diet-References#obeid_metabolic_2013",
-              "docs/papers/BRAIN-Diet-References#salvi_choline_2013",
-              "docs/papers/BRAIN-Diet-References#evans_betaine_2002"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Choline",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "choline",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Choline",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports choline in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F2",
-          "PM2-F1"
-        ],
-        "citation_keys": [
-          "obeid_metabolic_2013",
-          "salvi_choline_2013",
-          "evans_betaine_2002"
-        ]
-      },
-      "preparation": "uncooked",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -7423,6 +7550,148 @@
         ]
       },
       "preparation": "Beverages, Protein powder whey based",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "choline",
+          "to": "betaine",
+          "process": "Choline oxidation supplies betaine upstream of BHMT.",
+          "dependencies": [],
+          "limitations": "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved. Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. The enzyme evidence uses purified or recombinant human protein, not intact human metabolism. Loss of activity after removing zinc ligands does not show that dietary zinc usually limits the enzyme. The review statement that the pathway is independent of folate and vitamin B12 is not a new flux experiment. Quantitative claims in that review about choline deficiency and liver methionine were not re-checked in the primary animal papers. Purified, stable human choline dehydrogenase has been difficult to obtain, so some catalytic detail is inferred from related enzymes and from tissue activity rather than from a complete human kinetic characterisation. The reviews do not show that raising choline intake increases BHMT flux in people.",
+          "evidence": {
+            "statement": "Dietary precursor that can be oxidised to betaine, the methyl-donor substrate for BHMT",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#obeid_metabolic_2013",
+              "docs/papers/BRAIN-Diet-References#salvi_choline_2013",
+              "docs/papers/BRAIN-Diet-References#evans_betaine_2002"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Choline",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "choline",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Choline",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2",
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "obeid_metabolic_2013",
+          "salvi_choline_2013",
+          "evans_betaine_2002"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "choline",
+          "to": "betaine",
+          "process": "Choline oxidation supplies betaine upstream of BHMT.",
+          "dependencies": [],
+          "limitations": "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved. Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. The enzyme evidence uses purified or recombinant human protein, not intact human metabolism. Loss of activity after removing zinc ligands does not show that dietary zinc usually limits the enzyme. The review statement that the pathway is independent of folate and vitamin B12 is not a new flux experiment. Quantitative claims in that review about choline deficiency and liver methionine were not re-checked in the primary animal papers. Purified, stable human choline dehydrogenase has been difficult to obtain, so some catalytic detail is inferred from related enzymes and from tissue activity rather than from a complete human kinetic characterisation. The reviews do not show that raising choline intake increases BHMT flux in people.",
+          "evidence": {
+            "statement": "Dietary precursor that can be oxidised to betaine, the methyl-donor substrate for BHMT",
+            "sources": [
+              "docs/papers/BRAIN-Diet-References#obeid_metabolic_2013",
+              "docs/papers/BRAIN-Diet-References#salvi_choline_2013",
+              "docs/papers/BRAIN-Diet-References#evans_betaine_2002"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Choline oxidation can supply betaine, but increasing choline intake has not been shown to increase tissue BHMT flux. Human evidence is an eight-man depletion pilot, with the challenge response in four clinically depleted participants; tissue BHMT flux was not measured. Rat donor rescue and specific inhibition support the chain. This does not establish ordinary-diet limitation, response in every tissue or benefit above adequacy. Folate’s indirect constraint on BHMT remains unresolved."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Choline",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "choline",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Choline",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports choline in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2",
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "obeid_metabolic_2013",
+          "salvi_choline_2013",
+          "evans_betaine_2002"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -8787,165 +9056,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F1"
-        ],
-        "citation_keys": [
-          "evans_betaine_2002",
-          "breksa_zinc_1999"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F1"
-        ],
-        "citation_keys": [
-          "evans_betaine_2002",
-          "breksa_zinc_1999"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM2-F1"
-        ],
-        "citation_keys": [
-          "evans_betaine_2002",
-          "breksa_zinc_1999"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM2",
-      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -9294,6 +9404,165 @@
         ]
       },
       "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "evans_betaine_2002",
+          "breksa_zinc_1999"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "evans_betaine_2002",
+          "breksa_zinc_1999"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human purified-enzyme metal removal/reconstitution and ligand mutants establish zinc-dependent capacity. Dietary zinc supplies the same element, but no human extra-intake BHMT flux response, intake threshold or cognitive benefit is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM2",
+      "biological_mechanism": "Provide a parallel homocysteine clearance route so methionine and SAMe supply remain resilient when folate demand is high.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "evans_betaine_2002",
+          "breksa_zinc_1999"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -10778,110 +11047,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "murray_crystallography_2016"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM3",
-      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "murray_crystallography_2016"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM3",
-      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "rice",
       "food_title": "Rice",
       "food_material": "Brown basmati and white basmati, distinct CoFID entries",
@@ -11906,6 +12071,110 @@
       "fm": "BRS2(FM1)",
       "pm": "BRS2-FM1-PM3",
       "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structural and enzymological evidence establishes catalytic capacity. Ordinary food supply is distinct from measured MAT flux; no benefit from additional magnesium in replete people or universal methylation increase is asserted."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
       "dietary_input": "Potassium",
       "type": "A",
       "classification": "direct",
@@ -12645,58 +12914,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "potatoes",
-      "food_title": "Potatoes",
-      "food_material": "Potatoes, flesh and skin, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/potatoes.md#substance_relationships/Potassium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports potassium in Potatoes, flesh and skin, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F1"
-        ],
-        "citation_keys": [
-          "murray_crystallography_2016"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human MAT structures establish the specific ion relationship. Physiological potassium homeostasis and tissue uptake intervene; no claim that extra dietary potassium raises SAM flux or improves methylation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM3",
-      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
-      "dietary_input": "Potassium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "potassium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "sourdough-bread",
       "food_title": "Sourdough Bread",
       "food_material": "wheat sourdough breads",
@@ -13144,6 +13361,162 @@
         "Human MAT structures establish the specific ion relationship. Physiological potassium homeostasis and tissue uptake intervene; no claim that extra dietary potassium raises SAM flux or improves methylation is established."
       ],
       "missing_ontology_edge": "salmon-roe → potassium [Chum salmon (Oncorhynchus keta), salted roe (ikura); salted]"
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Potassium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "potassium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Potassium",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structures establish the specific ion relationship. Physiological potassium homeostasis and tissue uptake intervene; no claim that extra dietary potassium raises SAM flux or improves methylation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Potassium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "potassium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, flesh and skin, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Potassium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports potassium in Potatoes, flesh and skin, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structures establish the specific ion relationship. Physiological potassium homeostasis and tissue uptake intervene; no claim that extra dietary potassium raises SAM flux or improves methylation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM3",
+      "biological_mechanism": "Maintain methionine adenosyltransferase capacity to convert methionine and ATP into SAMe, sustaining the methyl-donor pool used by downstream methyltransferases.",
+      "dietary_input": "Potassium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "potassium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Potassium",
+          "evidence": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F1"
+        ],
+        "citation_keys": [
+          "murray_crystallography_2016"
+        ]
+      },
+      "preparation": "boiled",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human MAT structures establish the specific ion relationship. Physiological potassium homeostasis and tissue uptake intervene; no claim that extra dietary potassium raises SAM flux or improves methylation is established."
+      ],
+      "missing_ontology_edge": null
     },
     {
       "brs": "BRS2",
@@ -14640,116 +15013,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "peas",
-      "food_title": "Peas",
-      "food_material": "Peas, green, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170419/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-IC1"
-        ],
-        "citation_keys": [
-          "finkelstein_homocysteine_1998",
-          "froese_vitamin_2019",
-          "collaboration_lowering_1998"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B9",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports folate in Quinoa, uncooked.  The recorded analyte is folate."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-IC1"
-        ],
-        "citation_keys": [
-          "finkelstein_homocysteine_1998",
-          "froese_vitamin_2019",
-          "collaboration_lowering_1998"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B9 (folate)",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b9",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "raspberries",
       "food_title": "Raspberries",
       "food_material": "Raspberries, raw",
@@ -15474,6 +15737,116 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports folate in Quinoa, uncooked.  The recorded analyte is folate."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Folic acid can lower blood homocysteine concentration. That concentration change is not a measured change in remethylation or transsulfuration rate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B9 (folate)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b9",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "peas",
+      "food_title": "Peas",
+      "food_material": "Peas, green, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20B9",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170419/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-IC1"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "froese_vitamin_2019",
+          "collaboration_lowering_1998"
+        ]
+      },
+      "preparation": "raw",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -17305,116 +17678,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "potatoes",
-      "food_title": "Potatoes",
-      "food_material": "Potatoes, flesh and skin, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20B6",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B6 in Potatoes, flesh and skin, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-F2"
-        ],
-        "citation_keys": [
-          "finkelstein_homocysteine_1998",
-          "meier_cbs_structure_2001",
-          "lamers_vitamin_b6_methionine_cycle_2011"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "In nine healthy young adults, 28 days of vitamin B6 restriction lowered plasma pyridoxal phosphate and did not change mean postprandial remethylation, transmethylation, or total transsulfuration rates."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B6",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b6",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B6",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B6 in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-F2"
-        ],
-        "citation_keys": [
-          "finkelstein_homocysteine_1998",
-          "meier_cbs_structure_2001",
-          "lamers_vitamin_b6_methionine_cycle_2011"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "In nine healthy young adults, 28 days of vitamin B6 restriction lowered plasma pyridoxal phosphate and did not change mean postprandial remethylation, transmethylation, or total transsulfuration rates."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B6",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b6",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -17598,6 +17861,116 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports vitamin B6 in Turkey, whole, meat only, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F2"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "meier_cbs_structure_2001",
+          "lamers_vitamin_b6_methionine_cycle_2011"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In nine healthy young adults, 28 days of vitamin B6 restriction lowered plasma pyridoxal phosphate and did not change mean postprandial remethylation, transmethylation, or total transsulfuration rates."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B6",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b6",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B6",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B6 in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F2"
+        ],
+        "citation_keys": [
+          "finkelstein_homocysteine_1998",
+          "meier_cbs_structure_2001",
+          "lamers_vitamin_b6_methionine_cycle_2011"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In nine healthy young adults, 28 days of vitamin B6 restriction lowered plasma pyridoxal phosphate and did not change mean postprandial remethylation, transmethylation, or total transsulfuration rates."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B6",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b6",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, flesh and skin, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20B6",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B6 in Potatoes, flesh and skin, raw."
         }
       ],
       "pm_evidence": {
@@ -18061,59 +18434,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1"
-        ],
-        "citation_keys": [
-          "froese_vitamin_2019",
-          "finkelstein_homocysteine_1998"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Riboflavin supports formation of the methyl donor. It is not the cofactor at the methionine-synthase catalytic site, and it has not been shown to change human cycle rates."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM1)",
-      "pm": "BRS2-FM1-PM4",
-      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
-      "dietary_input": "Vitamin B2 (riboflavin)",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-b2",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -18197,6 +18517,59 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Riboflavin supports formation of the methyl donor. It is not the cofactor at the methionine-synthase catalytic site, and it has not been shown to change human cycle rates."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM1)",
+      "pm": "BRS2-FM1-PM4",
+      "biological_mechanism": "Maintain balanced methionine-cycle flux so methionine availability, SAM-dependent methylation, homocysteine recycling and transsulfuration remain coordinated across changing physiological demand.",
+      "dietary_input": "Vitamin B2 (riboflavin)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "froese_vitamin_2019",
+          "finkelstein_homocysteine_1998"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -21745,502 +22118,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "potatoes",
-      "food_title": "Potatoes",
-      "food_material": "Potatoes, flesh and skin, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20B6",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B6 in Potatoes, flesh and skin, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F1",
-          "PM5-IC1",
-          "PM5-F5"
-        ],
-        "citation_keys": [
-          "disalvo_plp_availability_2012",
-          "belew_cbs_kinetics_2009",
-          "zhu_cgl_kinetics_2008",
-          "lamers_vitamin_b6_methionine_cycle_2011"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b6",
-          "to": "pyridoxal-5-phosphate",
-          "kind": "alternative-vitamer-routes",
-          "process": "Vitamer-specific endogenous activation; alternative ordered routes, not one chemical reaction",
-          "dependencies": [
-            "B6 absorption and availability",
-            "Functional PDXK",
-            "PNPO and FMN for PNP/PMP routes"
-          ],
-          "limitations": "Alternative routes distinguish PL phosphorylation from PN/PM phosphorylation followed by oxidation. Total food vitamin B6 does not identify vitamer proportions, effective brain exposure or a predictable PLP yield.",
-          "evidence": {
-            "statement": "Human PDXK and PNPO enzymology supports distinct substrate-specific activation routes to the same canonical PLP target.",
-            "sources": [
-              "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-              "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/"
-            ]
-          },
-          "entities": {
-            "CHEBI:17310": {
-              "name": "Pyridoxal",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:16709": {
-              "name": "Pyridoxine",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:57761": {
-              "name": "Pyridoxamine",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:58589": {
-              "name": "Pyridoxine 5-prime phosphate (PNP)",
-              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
-            },
-            "CHEBI:58451": {
-              "name": "Pyridoxamine 5-prime phosphate (PMP)",
-              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
-            }
-          },
-          "substrates": [
-            "CHEBI:17310",
-            "CHEBI:16709",
-            "CHEBI:57761"
-          ],
-          "routes": [
-            {
-              "substrate": "CHEBI:17310",
-              "steps": [
-                {
-                  "from": "CHEBI:17310",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:10224",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/10224"
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "substrate": "CHEBI:16709",
-              "steps": [
-                {
-                  "from": "CHEBI:16709",
-                  "to": "CHEBI:58589",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:25108",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/25108"
-                    ]
-                  }
-                },
-                {
-                  "from": "CHEBI:58589",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "FMN-dependent oxidation to PLP",
-                  "enzyme": {
-                    "name": "PNPO",
-                    "uniprot": "Q9NVS9",
-                    "entry_version": 211,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:15149",
-                  "dependencies": [
-                    "Functional PNPO",
-                    "Enzyme-bound FMN",
-                    "Molecular oxygen"
-                  ],
-                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
-                  "evidence": {
-                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
-                    "sources": [
-                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
-                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
-                      "https://www.rhea-db.org/rhea/15149"
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "substrate": "CHEBI:57761",
-              "steps": [
-                {
-                  "from": "CHEBI:57761",
-                  "to": "CHEBI:58451",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:25104",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/25104"
-                    ]
-                  }
-                },
-                {
-                  "from": "CHEBI:58451",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "FMN-dependent oxidation to PLP",
-                  "enzyme": {
-                    "name": "PNPO",
-                    "uniprot": "Q9NVS9",
-                    "entry_version": 211,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:15817",
-                  "dependencies": [
-                    "Functional PNPO",
-                    "Enzyme-bound FMN",
-                    "Molecular oxygen"
-                  ],
-                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
-                  "evidence": {
-                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
-                    "sources": [
-                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
-                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
-                      "https://www.rhea-db.org/rhea/15817"
-                    ]
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "limitations": [
-        "Salvage of food vitamin B6 to pyridoxal 5'-phosphate does not show that higher vitamin B6 intake increases cystathionine beta-synthase or cystathionine gamma-lyase flux. Moderate B6 restriction changed cystathionine handling but did not significantly reduce total transsulfuration in the assessed human tracer study."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM2)",
-      "pm": "BRS2-FM2-PM5",
-      "biological_mechanism": "Divert homocysteine toward cysteine so methylation demand is balanced against sulfur amino-acid and redox needs.",
-      "dietary_input": "Vitamin B6",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b6",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B6",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B6 in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM5-F1",
-          "PM5-IC1",
-          "PM5-F5"
-        ],
-        "citation_keys": [
-          "disalvo_plp_availability_2012",
-          "belew_cbs_kinetics_2009",
-          "zhu_cgl_kinetics_2008",
-          "lamers_vitamin_b6_methionine_cycle_2011"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b6",
-          "to": "pyridoxal-5-phosphate",
-          "kind": "alternative-vitamer-routes",
-          "process": "Vitamer-specific endogenous activation; alternative ordered routes, not one chemical reaction",
-          "dependencies": [
-            "B6 absorption and availability",
-            "Functional PDXK",
-            "PNPO and FMN for PNP/PMP routes"
-          ],
-          "limitations": "Alternative routes distinguish PL phosphorylation from PN/PM phosphorylation followed by oxidation. Total food vitamin B6 does not identify vitamer proportions, effective brain exposure or a predictable PLP yield.",
-          "evidence": {
-            "statement": "Human PDXK and PNPO enzymology supports distinct substrate-specific activation routes to the same canonical PLP target.",
-            "sources": [
-              "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-              "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/"
-            ]
-          },
-          "entities": {
-            "CHEBI:17310": {
-              "name": "Pyridoxal",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:16709": {
-              "name": "Pyridoxine",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:57761": {
-              "name": "Pyridoxamine",
-              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
-            },
-            "CHEBI:58589": {
-              "name": "Pyridoxine 5-prime phosphate (PNP)",
-              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
-            },
-            "CHEBI:58451": {
-              "name": "Pyridoxamine 5-prime phosphate (PMP)",
-              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
-            }
-          },
-          "substrates": [
-            "CHEBI:17310",
-            "CHEBI:16709",
-            "CHEBI:57761"
-          ],
-          "routes": [
-            {
-              "substrate": "CHEBI:17310",
-              "steps": [
-                {
-                  "from": "CHEBI:17310",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:10224",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/10224"
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "substrate": "CHEBI:16709",
-              "steps": [
-                {
-                  "from": "CHEBI:16709",
-                  "to": "CHEBI:58589",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:25108",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/25108"
-                    ]
-                  }
-                },
-                {
-                  "from": "CHEBI:58589",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "FMN-dependent oxidation to PLP",
-                  "enzyme": {
-                    "name": "PNPO",
-                    "uniprot": "Q9NVS9",
-                    "entry_version": 211,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:15149",
-                  "dependencies": [
-                    "Functional PNPO",
-                    "Enzyme-bound FMN",
-                    "Molecular oxygen"
-                  ],
-                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
-                  "evidence": {
-                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
-                    "sources": [
-                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
-                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
-                      "https://www.rhea-db.org/rhea/15149"
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "substrate": "CHEBI:57761",
-              "steps": [
-                {
-                  "from": "CHEBI:57761",
-                  "to": "CHEBI:58451",
-                  "process": "ATP-dependent vitamer phosphorylation",
-                  "enzyme": {
-                    "name": "PDXK",
-                    "uniprot": "O00764",
-                    "entry_version": 219,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:25104",
-                  "dependencies": [
-                    "Functional PDXK",
-                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
-                  ],
-                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
-                  "evidence": {
-                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
-                    "sources": [
-                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
-                      "https://www.uniprot.org/uniprotkb/O00764/entry",
-                      "https://www.rhea-db.org/rhea/25104"
-                    ]
-                  }
-                },
-                {
-                  "from": "CHEBI:58451",
-                  "to": "pyridoxal-5-phosphate",
-                  "process": "FMN-dependent oxidation to PLP",
-                  "enzyme": {
-                    "name": "PNPO",
-                    "uniprot": "Q9NVS9",
-                    "entry_version": 211,
-                    "retrieved": "2026-10-24"
-                  },
-                  "reaction_id": "RHEA:15817",
-                  "dependencies": [
-                    "Functional PNPO",
-                    "Enzyme-bound FMN",
-                    "Molecular oxygen"
-                  ],
-                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
-                  "evidence": {
-                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
-                    "sources": [
-                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
-                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
-                      "https://www.rhea-db.org/rhea/15817"
-                    ]
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "limitations": [
-        "Salvage of food vitamin B6 to pyridoxal 5'-phosphate does not show that higher vitamin B6 intake increases cystathionine beta-synthase or cystathionine gamma-lyase flux. Moderate B6 restriction changed cystathionine handling but did not significantly reduce total transsulfuration in the assessed human tracer study."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM2)",
-      "pm": "BRS2-FM2-PM5",
-      "biological_mechanism": "Divert homocysteine toward cysteine so methylation demand is balanced against sulfur amino-acid and redox needs.",
-      "dietary_input": "Vitamin B6",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b6",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -23003,6 +22880,502 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports vitamin B6 in Turkey, whole, meat only, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1",
+          "PM5-IC1",
+          "PM5-F5"
+        ],
+        "citation_keys": [
+          "disalvo_plp_availability_2012",
+          "belew_cbs_kinetics_2009",
+          "zhu_cgl_kinetics_2008",
+          "lamers_vitamin_b6_methionine_cycle_2011"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b6",
+          "to": "pyridoxal-5-phosphate",
+          "kind": "alternative-vitamer-routes",
+          "process": "Vitamer-specific endogenous activation; alternative ordered routes, not one chemical reaction",
+          "dependencies": [
+            "B6 absorption and availability",
+            "Functional PDXK",
+            "PNPO and FMN for PNP/PMP routes"
+          ],
+          "limitations": "Alternative routes distinguish PL phosphorylation from PN/PM phosphorylation followed by oxidation. Total food vitamin B6 does not identify vitamer proportions, effective brain exposure or a predictable PLP yield.",
+          "evidence": {
+            "statement": "Human PDXK and PNPO enzymology supports distinct substrate-specific activation routes to the same canonical PLP target.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/"
+            ]
+          },
+          "entities": {
+            "CHEBI:17310": {
+              "name": "Pyridoxal",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:16709": {
+              "name": "Pyridoxine",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:57761": {
+              "name": "Pyridoxamine",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:58589": {
+              "name": "Pyridoxine 5-prime phosphate (PNP)",
+              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
+            },
+            "CHEBI:58451": {
+              "name": "Pyridoxamine 5-prime phosphate (PMP)",
+              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
+            }
+          },
+          "substrates": [
+            "CHEBI:17310",
+            "CHEBI:16709",
+            "CHEBI:57761"
+          ],
+          "routes": [
+            {
+              "substrate": "CHEBI:17310",
+              "steps": [
+                {
+                  "from": "CHEBI:17310",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:10224",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/10224"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "substrate": "CHEBI:16709",
+              "steps": [
+                {
+                  "from": "CHEBI:16709",
+                  "to": "CHEBI:58589",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:25108",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/25108"
+                    ]
+                  }
+                },
+                {
+                  "from": "CHEBI:58589",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "FMN-dependent oxidation to PLP",
+                  "enzyme": {
+                    "name": "PNPO",
+                    "uniprot": "Q9NVS9",
+                    "entry_version": 211,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:15149",
+                  "dependencies": [
+                    "Functional PNPO",
+                    "Enzyme-bound FMN",
+                    "Molecular oxygen"
+                  ],
+                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
+                  "evidence": {
+                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
+                    "sources": [
+                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
+                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
+                      "https://www.rhea-db.org/rhea/15149"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "substrate": "CHEBI:57761",
+              "steps": [
+                {
+                  "from": "CHEBI:57761",
+                  "to": "CHEBI:58451",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:25104",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/25104"
+                    ]
+                  }
+                },
+                {
+                  "from": "CHEBI:58451",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "FMN-dependent oxidation to PLP",
+                  "enzyme": {
+                    "name": "PNPO",
+                    "uniprot": "Q9NVS9",
+                    "entry_version": 211,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:15817",
+                  "dependencies": [
+                    "Functional PNPO",
+                    "Enzyme-bound FMN",
+                    "Molecular oxygen"
+                  ],
+                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
+                  "evidence": {
+                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
+                    "sources": [
+                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
+                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
+                      "https://www.rhea-db.org/rhea/15817"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Salvage of food vitamin B6 to pyridoxal 5'-phosphate does not show that higher vitamin B6 intake increases cystathionine beta-synthase or cystathionine gamma-lyase flux. Moderate B6 restriction changed cystathionine handling but did not significantly reduce total transsulfuration in the assessed human tracer study."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM5",
+      "biological_mechanism": "Divert homocysteine toward cysteine so methylation demand is balanced against sulfur amino-acid and redox needs.",
+      "dietary_input": "Vitamin B6",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b6",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B6",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B6 in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F1",
+          "PM5-IC1",
+          "PM5-F5"
+        ],
+        "citation_keys": [
+          "disalvo_plp_availability_2012",
+          "belew_cbs_kinetics_2009",
+          "zhu_cgl_kinetics_2008",
+          "lamers_vitamin_b6_methionine_cycle_2011"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b6",
+          "to": "pyridoxal-5-phosphate",
+          "kind": "alternative-vitamer-routes",
+          "process": "Vitamer-specific endogenous activation; alternative ordered routes, not one chemical reaction",
+          "dependencies": [
+            "B6 absorption and availability",
+            "Functional PDXK",
+            "PNPO and FMN for PNP/PMP routes"
+          ],
+          "limitations": "Alternative routes distinguish PL phosphorylation from PN/PM phosphorylation followed by oxidation. Total food vitamin B6 does not identify vitamer proportions, effective brain exposure or a predictable PLP yield.",
+          "evidence": {
+            "statement": "Human PDXK and PNPO enzymology supports distinct substrate-specific activation routes to the same canonical PLP target.",
+            "sources": [
+              "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/"
+            ]
+          },
+          "entities": {
+            "CHEBI:17310": {
+              "name": "Pyridoxal",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:16709": {
+              "name": "Pyridoxine",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:57761": {
+              "name": "Pyridoxamine",
+              "source": "https://www.uniprot.org/uniprotkb/O00764/entry"
+            },
+            "CHEBI:58589": {
+              "name": "Pyridoxine 5-prime phosphate (PNP)",
+              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
+            },
+            "CHEBI:58451": {
+              "name": "Pyridoxamine 5-prime phosphate (PMP)",
+              "source": "https://www.uniprot.org/uniprotkb/Q9NVS9/entry"
+            }
+          },
+          "substrates": [
+            "CHEBI:17310",
+            "CHEBI:16709",
+            "CHEBI:57761"
+          ],
+          "routes": [
+            {
+              "substrate": "CHEBI:17310",
+              "steps": [
+                {
+                  "from": "CHEBI:17310",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:10224",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/10224"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "substrate": "CHEBI:16709",
+              "steps": [
+                {
+                  "from": "CHEBI:16709",
+                  "to": "CHEBI:58589",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:25108",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/25108"
+                    ]
+                  }
+                },
+                {
+                  "from": "CHEBI:58589",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "FMN-dependent oxidation to PLP",
+                  "enzyme": {
+                    "name": "PNPO",
+                    "uniprot": "Q9NVS9",
+                    "entry_version": 211,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:15149",
+                  "dependencies": [
+                    "Functional PNPO",
+                    "Enzyme-bound FMN",
+                    "Molecular oxygen"
+                  ],
+                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
+                  "evidence": {
+                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
+                    "sources": [
+                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
+                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
+                      "https://www.rhea-db.org/rhea/15149"
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "substrate": "CHEBI:57761",
+              "steps": [
+                {
+                  "from": "CHEBI:57761",
+                  "to": "CHEBI:58451",
+                  "process": "ATP-dependent vitamer phosphorylation",
+                  "enzyme": {
+                    "name": "PDXK",
+                    "uniprot": "O00764",
+                    "entry_version": 219,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:25104",
+                  "dependencies": [
+                    "Functional PDXK",
+                    "ATP–divalent-metal substrate complex; metal effects depend on assay context"
+                  ],
+                  "limitations": "PN and PM phosphorylation produces PNP and PMP, not PLP directly. In-vitro metal efficacy does not establish a dietary zinc requirement.",
+                  "evidence": {
+                    "statement": "Human PDXK phosphorylates PL, PN and PM to their respective 5-prime phosphates.",
+                    "sources": [
+                      "https://pubmed.ncbi.nlm.nih.gov/17766369/",
+                      "https://www.uniprot.org/uniprotkb/O00764/entry",
+                      "https://www.rhea-db.org/rhea/25104"
+                    ]
+                  }
+                },
+                {
+                  "from": "CHEBI:58451",
+                  "to": "pyridoxal-5-phosphate",
+                  "process": "FMN-dependent oxidation to PLP",
+                  "enzyme": {
+                    "name": "PNPO",
+                    "uniprot": "Q9NVS9",
+                    "entry_version": 211,
+                    "retrieved": "2026-10-24"
+                  },
+                  "reaction_id": "RHEA:15817",
+                  "dependencies": [
+                    "Functional PNPO",
+                    "Enzyme-bound FMN",
+                    "Molecular oxygen"
+                  ],
+                  "limitations": "Applies to phosphorylated PN/PM; PL does not require this oxidation step. Enzymology does not quantify neuronal PLP occupancy or food-level conversion yield.",
+                  "evidence": {
+                    "statement": "Human PNPO oxidises PNP and PMP to PLP with enzyme-bound FMN.",
+                    "sources": [
+                      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2323923/",
+                      "https://www.uniprot.org/uniprotkb/Q9NVS9/entry",
+                      "https://www.rhea-db.org/rhea/15817"
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "limitations": [
+        "Salvage of food vitamin B6 to pyridoxal 5'-phosphate does not show that higher vitamin B6 intake increases cystathionine beta-synthase or cystathionine gamma-lyase flux. Moderate B6 restriction changed cystathionine handling but did not significantly reduce total transsulfuration in the assessed human tracer study."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM5",
+      "biological_mechanism": "Divert homocysteine toward cysteine so methylation demand is balanced against sulfur amino-acid and redox needs.",
+      "dietary_input": "Vitamin B6",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b6",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, flesh and skin, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20B6",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B6 in Potatoes, flesh and skin, raw."
         }
       ],
       "pm_evidence": {
@@ -25583,110 +25956,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F1"
-        ],
-        "citation_keys": [
-          "polekhina_gss_1999"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM2)",
-      "pm": "BRS2-FM2-PM6",
-      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F1"
-        ],
-        "citation_keys": [
-          "polekhina_gss_1999"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM2)",
-      "pm": "BRS2-FM2-PM6",
-      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "rice",
       "food_title": "Rice",
       "food_material": "Brown basmati and white basmati, distinct CoFID entries",
@@ -26711,6 +26980,110 @@
       "fm": "BRS2(FM2)",
       "pm": "BRS2-FM2-PM6",
       "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "polekhina_gss_1999"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human GSS crystallography and cofactor annotation support capacity. The structure contains two magnesium ions; this does not establish a dietary dose, increased blood or neuronal glutathione synthesis, or benefit above adequacy. Original one-per-subunit wording is retained in history rather than used as dietary stoichiometry."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM2)",
+      "pm": "BRS2-FM2-PM6",
+      "biological_mechanism": "Build glutathione from sulfur amino acids so cellular antioxidant defence stays connected to one-carbon metabolism.",
       "dietary_input": "Methionine",
       "type": "A",
       "classification": "derived",
@@ -27376,58 +27749,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Choline",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports choline in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM7-F7"
-        ],
-        "citation_keys": [
-          "bockmann_choline_supplements_2023"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS2",
-      "fm": "BRS2(FM3)",
-      "pm": "BRS2-FM3-PM7",
-      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
-      "dietary_input": "Choline",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "choline",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "salmon roe",
@@ -27873,6 +28194,58 @@
         ]
       },
       "preparation": "Beverages, Protein powder whey based",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Plasma tracing does not measure absolute hepatic flux, intermediary SAM, ordinary-food equivalence or benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS2",
+      "fm": "BRS2(FM3)",
+      "pm": "BRS2-FM3-PM7",
+      "biological_mechanism": "Maintain phosphatidylcholine formation through PEMT methylation and the choline-based Kennedy pathway.",
+      "dietary_input": "Choline",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "choline",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Choline",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports choline in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM7-F7"
+        ],
+        "citation_keys": [
+          "bockmann_choline_supplements_2023"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [

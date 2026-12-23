@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "canonical_snapshot": "0901206da9da9c38abc3fcb4fa863f349692bee46a3395a54588b7ddfb4a454c",
+  "canonical_snapshot": "139767adfebde5f1fcb33e0a5b1cd30cbe305854a51cff67113cfc6e9f10066e",
   "source_file": "static/explore/pm-explorer/pm-sources.json",
-  "source_sha256": "0e261396cfd3c2e17ef5b8d1900a2747b54551c9a530e28d2c95550634f0ced9",
+  "source_sha256": "8940b216b92493f13c60eb9e43733fcfb42f8295da1b635410191d836616a583",
   "foods": [
     {
       "id": "chicken",

@@ -69,6 +69,9 @@ main_image: /img/foods/pumpkin-seeds/pumpkin-seeds_medium.webp
 legacy_list_image: /img/foods/pumpkin-seeds/pumpkin-seeds_thumb.webp
 legacy_main_image: /img/foods/pumpkin-seeds/pumpkin-seeds_medium.webp
 substance_relationships:
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Seeds, pumpkin and squash seed kernels, dried","preparation_state": "dried","source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients","source_reference": "#food-source-2"}
+  - {"substance": "Manganese","substance_id": "manganese","relationship": "contains","description": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.","evidence_material": "Seeds, pumpkin and squash seed kernels, dried","preparation_state": "dried","source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients","source_reference": "#food-source-2"}
+  - {"substance": "Copper","substance_id": "copper","relationship": "contains","description": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.","evidence_material": "Seeds, pumpkin and squash seed kernels, dried","preparation_state": "dried","source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients","source_reference": "#food-source-2"}
   - substance: Tyrosine
     relationship: contains
     description: >-
@@ -279,12 +282,20 @@ Pumpkin seed kernels provide around 9 g of plant protein and 178 mg of magnesium
 
 </FoodOverview>
 
-export const benefitServing = {grams: 30, preparation: 'dried pumpkin and squash seed kernels', portionSource: {kind: 'illustrative'}, observations: {
-  "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
-  "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
-  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
-  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
-}}
+export const benefitServing = {
+  grams: 30,
+  preparation: "Seeds, pumpkin and squash seed kernels, dried",
+  portionSource: {kind: 'illustrative'},
+  observations: {
+    "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+    "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+    "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
+    "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+    "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+    "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+  },
+}
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
@@ -338,14 +349,9 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  consolidateByPm
-  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-2", "BRS4-FM1-PM1::PM1-DIT-1"]}
-  publicContributions={{
-    "BRS1-FM1-PM1::PM1-DIT-1": "The protein in pumpkin seeds provides indispensable amino acids, the building blocks we must get from food to make and renew the body’s proteins.",
-    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.",
-    "BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage.",
-    "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work."
-  }}
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM","BRS3-FM2-PM4::PM4-DIT-2","BRS4-FM1-PM1::PM1-DIT-1","BRS4-FM1-PM1::PM1-DIT-6","BRS3-FM2-PM4::PM4-DIT-4"]}
+  additionalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-3"]}
+  publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "The protein in pumpkin seeds provides indispensable amino acids, the building blocks we must get from food to make and renew the body’s proteins.","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium is needed by an enzyme that helps break down dopamine, one of the ways the body regulates dopamine signalling.","BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage.","BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work.","BRS3-FM2-PM4::PM4-DIT-4": "Manganese is part of an enzyme that helps protect mitochondria from reactive compounds made as cells produce energy.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen."}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Pumpkin seed kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}]}
 />
 

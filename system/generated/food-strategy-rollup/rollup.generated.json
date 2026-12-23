@@ -14174,6 +14174,106 @@
         },
         {
           "food_id": "peas",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin B9 (folate)",
+              "substance_id": "vitamin-b9",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "vitamin-c",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin C",
+              "substance_id": "vitamin-c",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
           "substance_id": "vitamin-b1",
           "provenance": {
             "file": "docs/foods/peas.md",
@@ -14232,6 +14332,106 @@
               "material_limitations": "Qualitative occurrence in native pea pectin. No as-eaten amount or cooking retention was established; this is not a dose-equivalent substitute for the experimental isolated pea-fibre preparation.",
               "food_delivery_notes": "Qualitative occurrence in native pea pectin. No as-eaten amount or cooking retention was established; this is not a dose-equivalent substitute for the experimental isolated pea-fibre preparation.",
               "chemical_form": "pectic (1→5)-alpha-L-arabinan"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
             }
           },
           "kind": "documented-composition"
@@ -14408,6 +14608,153 @@
         },
         {
           "food_id": "pork",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "choline",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Choline",
+              "substance_id": "choline",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b2",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B2 (riboflavin)",
+              "substance_id": "vitamin-b2",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B12 (cobalamin)",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "potassium",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Potassium",
+              "substance_id": "potassium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
           "substance_id": "creatine",
           "provenance": {
             "file": "docs/foods/pork.md",
@@ -14531,6 +14878,106 @@
         },
         {
           "food_id": "potatoes",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "potassium",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Potassium",
+              "substance_id": "potassium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "vitamin-c",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Vitamin C",
+              "substance_id": "vitamin-c",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
           "substance_id": "chlorogenic-acid",
           "provenance": {
             "file": "docs/foods/potatoes.md",
@@ -14634,6 +15081,69 @@
         },
         {
           "food_id": "pumpkin-seeds",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
           "substance_id": "tyrosine",
           "provenance": {
             "file": "docs/foods/pumpkin-seeds.md",
@@ -14728,6 +15238,132 @@
               "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
               "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
               "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Vitamin B9 (folate)",
+              "substance_id": "vitamin-b9",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
             }
           },
           "kind": "documented-composition"
@@ -22311,6 +22947,33 @@
             }
           },
           {
+            "food_id": "peas",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "pomegranates",
             "substance_id": "vitamin-c",
             "provenance": {
@@ -22335,6 +22998,33 @@
               "kind": "food",
               "title": "Pomegranates",
               "href": "/docs/foods/pomegranates",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "potatoes",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/potatoes.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "potatoes",
+              "kind": "food",
+              "title": "Potatoes",
+              "href": "/docs/foods/potatoes",
               "aliases": []
             }
           },
@@ -27248,6 +27938,34 @@
             }
           },
           {
+            "food_id": "pork",
+            "substance_id": "choline",
+            "provenance": {
+              "file": "docs/foods/pork.md",
+              "relationship": {
+                "substance": "Choline",
+                "substance_id": "choline",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+                "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "preparation_state": "raw",
+                "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "pork",
+              "kind": "food",
+              "title": "Pork",
+              "href": "/docs/foods/pork",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "quinoa",
             "substance_id": "choline",
             "provenance": {
@@ -29581,6 +30299,33 @@
             "provenance": {
               "file": "docs/foods/peas.md",
               "relationship": {
+                "substance": "Vitamin B9 (folate)",
+                "substance_id": "vitamin-b9",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "peas",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
                 "substance": "Vitamin B9",
                 "relationship": "contains",
                 "description": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate.",
@@ -29599,6 +30344,34 @@
               "kind": "food",
               "title": "Peas",
               "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "quinoa",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/quinoa.md",
+              "relationship": {
+                "substance": "Vitamin B9 (folate)",
+                "substance_id": "vitamin-b9",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+                "evidence_material": "Quinoa, cooked",
+                "preparation_state": "cooked",
+                "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "quinoa",
+              "kind": "food",
+              "title": "Quinoa",
+              "href": "/docs/foods/quinoa",
               "aliases": []
             }
           },
@@ -30358,6 +31131,34 @@
               "kind": "food",
               "title": "Parmesan Cheese",
               "href": "/docs/foods/parmesan-cheese",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "pork",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/pork.md",
+              "relationship": {
+                "substance": "Vitamin B12 (cobalamin)",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+                "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "preparation_state": "raw",
+                "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "pork",
+              "kind": "food",
+              "title": "Pork",
+              "href": "/docs/foods/pork",
               "aliases": []
             }
           },
@@ -31230,6 +32031,33 @@
             }
           },
           {
+            "food_id": "peas",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "pomegranates",
             "substance_id": "vitamin-c",
             "provenance": {
@@ -31254,6 +32082,33 @@
               "kind": "food",
               "title": "Pomegranates",
               "href": "/docs/foods/pomegranates",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "potatoes",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/potatoes.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "potatoes",
+              "kind": "food",
+              "title": "Potatoes",
+              "href": "/docs/foods/potatoes",
               "aliases": []
             }
           },
@@ -35498,6 +36353,27 @@
         "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
       },
       {
+        "from": "food:peas",
+        "to": "substance:vitamin-c",
+        "kind": "documented-composition",
+        "provenance": {
+          "file": "docs/foods/peas.md",
+          "relationship": {
+            "substance": "Vitamin C",
+            "substance_id": "vitamin-c",
+            "relationship": "contains",
+            "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+            "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+            "preparation_state": "boiled",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+          }
+        },
+        "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
+      },
+      {
         "from": "food:pomegranates",
         "to": "substance:vitamin-c",
         "kind": "documented-composition",
@@ -35515,6 +36391,27 @@
             "source_url": "https://fdc.nal.usda.gov/food-details/169134/nutrients",
             "presence_status": "presence_and_amount_supported",
             "source_reference": "#food-source-4"
+          }
+        },
+        "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
+      },
+      {
+        "from": "food:potatoes",
+        "to": "substance:vitamin-c",
+        "kind": "documented-composition",
+        "provenance": {
+          "file": "docs/foods/potatoes.md",
+          "relationship": {
+            "substance": "Vitamin C",
+            "substance_id": "vitamin-c",
+            "relationship": "contains",
+            "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+            "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+            "preparation_state": "boiled",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
           }
         },
         "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"

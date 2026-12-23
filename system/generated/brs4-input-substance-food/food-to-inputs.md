@@ -110,14 +110,14 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Parsley | 7 | vitamin-e; zinc; iron; magnesium; phosphorus; copper; manganese; vitamin-b2; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Peanuts | 7 | magnesium; phosphorus; copper; manganese; zinc; vitamin-e; coq10; vitamin-b2; iron; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Pears | 7 | iron; magnesium; phosphorus; zinc; copper; manganese; selenium; vitamin-b2; vitamin-e; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Peas | 7 | iron; magnesium; phosphorus; copper; manganese; vitamin-b2; vitamin-e; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Peas | 7 | phosphorus; manganese; iron; magnesium; copper; vitamin-b2; vitamin-e; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Peppermint | 6 | iron; magnesium; phosphorus; copper; manganese; vitamin-b2; zinc; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Pistachios | 7 | coq10; iron; vitamin-e; selenium; zinc; copper; manganese; magnesium; phosphorus; vitamin-b2; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Pistachios | 7 | copper; phosphorus; manganese; magnesium; coq10; iron; vitamin-e; selenium; zinc; vitamin-b2; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Pomegranates | 6 | vitamin-e; iron; magnesium; phosphorus; copper; manganese; vitamin-b2; zinc; selenium | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
-| Pork | 10 | creatine; tyrosine; zinc; l-carnitine; vitamin-e; iron; magnesium; phosphorus; copper; manganese; vitamin-b2; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5; BRS4-FM3-PM6 | BRS4(KC2) |
-| Potatoes | 7 | vitamin-e; vitamin-b2; magnesium; phosphorus; manganese; copper; iron; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Pumpkin Seeds | 10 | tyrosine; tryptophan; magnesium; iron; zinc; vitamin-e; phosphorus; copper; manganese; vitamin-b2; selenium; glycine; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM2; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
-| Quinoa | 7 | magnesium; phosphorus; iron; manganese; zinc; vitamin-b2; copper; selenium; vitamin-e; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Pork | 10 | phosphorus; selenium; vitamin-b2; creatine; tyrosine; zinc; l-carnitine; vitamin-e; iron; magnesium; copper; manganese; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5; BRS4-FM3-PM6 | BRS4(KC2) |
+| Potatoes | 7 | copper; phosphorus; vitamin-e; vitamin-b2; magnesium; manganese; iron; zinc; selenium; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Pumpkin Seeds | 10 | phosphorus; manganese; copper; tyrosine; tryptophan; magnesium; iron; zinc; vitamin-e; vitamin-b2; selenium; glycine; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM2; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
+| Quinoa | 7 | magnesium; phosphorus; copper; manganese; iron; zinc; vitamin-b2; selenium; vitamin-e; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Radicchio | 7 | zinc; selenium; copper; manganese; iron; magnesium; phosphorus; vitamin-e; vitamin-b2; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
 | Raspberries | 6 | zinc; selenium; vitamin-e; vitamin-b2; copper; manganese; iron; magnesium; phosphorus | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM2-PM5 | BRS4(KC2) |
 | Rice | 7 | manganese; magnesium; phosphorus; selenium; vitamin-e; iron; copper; vitamin-b2; zinc; arginine | BRS4-FM1-PM1; BRS4-FM1-PM10; BRS4-FM1-PM3; BRS4-FM2-PM5 | BRS4(KC2) |
