@@ -263,6 +263,7 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
+  - {"id": "usda-sr-172430", "material": "Peanuts, all types, raw", "preparation": "raw", "food_group": "plant", "basis": "per 100 g edible portion", "unit": "g", "source": {"database": "USDA FoodData Central SR Legacy, April 2018", "fdc_id": 172430, "source_url": "https://fdc.nal.usda.gov/food-details/172430/nutrients", "download_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"}, "protein_g": 25.8, "protein_source_row_id": "1694539", "amino_acids": {"tryptophan": {"value": 0.25, "source_row_id": "1694524", "nutrient_id": "1210", "data_points": 128, "derivation_id": null}, "threonine": {"value": 0.883, "source_row_id": "1694525", "nutrient_id": "1211", "data_points": 144, "derivation_id": null}, "isoleucine": {"value": 0.907, "source_row_id": "1694547", "nutrient_id": "1212", "data_points": 140, "derivation_id": null}, "leucine": {"value": 1.672, "source_row_id": "1694548", "nutrient_id": "1213", "data_points": 140, "derivation_id": null}, "lysine": {"value": 0.926, "source_row_id": "1694549", "nutrient_id": "1214", "data_points": 147, "derivation_id": null}, "methionine": {"value": 0.317, "source_row_id": "1694526", "nutrient_id": "1215", "data_points": 22, "derivation_id": null}, "phenylalanine": {"value": 1.377, "source_row_id": "1694527", "nutrient_id": "1217", "data_points": 141, "derivation_id": null}, "valine": {"value": 1.082, "source_row_id": "1694551", "nutrient_id": "1219", "data_points": 141, "derivation_id": null}, "histidine": {"value": 0.652, "source_row_id": "1694553", "nutrient_id": "1221", "data_points": 140, "derivation_id": null}}, "portion": {"label": "1 oz", "source_row_id": "90608", "source_grams": 28.35, "multiplier": 1}, "rank_eligible": false, "limitations": "The USDA household measure is distinct from the illustrative 30 g raw serving. Values are composition, with no digestibility adjustment."}
   - id: usda-sr-173806
     material: Peanuts, all types, dry-roasted, without salt
     preparation: dry-roasted
@@ -369,7 +370,7 @@ export const benefitServing = {grams: 30, preparation: 'raw peanuts', portionSou
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-The amino-acid profile below comes from [USDA dry-roasted, unsalted peanuts, FDC 173806](https://fdc.nal.usda.gov/food-details/173806/nutrients). The separate 30 g portion and its nutrient values use raw peanuts, FDC 172430 [[2]](#food-source-2).
+The raw peanut profile (FDC 172430) supports the 30 g serving used in Health Benefits [[2]](#food-source-2). The [USDA dry-roasted, unsalted profile (FDC 173806)](https://fdc.nal.usda.gov/food-details/173806/nutrients) is shown separately.
 
 </FoodAminoAcidProfile>
 </FoodKeyNutritionalHighlights>

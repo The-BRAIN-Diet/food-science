@@ -31,7 +31,7 @@ Generated from the same authoritative records as the PM disclosures. The preview
 Verified per-100 g observations, listed alphabetically. Preparations and measurement bases remain distinct; no common nutritional ranking is implied.
 
 <details>
-<summary>All mapped food sources (26)</summary>
+<summary>All mapped food sources (27)</summary>
 
 | Food + page | Material / preparation | Amount and measurement basis | Source-record reference |
 | --- | --- | --- | --- |
@@ -47,6 +47,7 @@ Verified per-100 g observations, listed alphabetically. Preparations and measure
 | [Mussels](http://localhost:3000/docs/foods/mussels) | Mollusks, mussel, blue, cooked, moist heat — cooked | 8.67 g (per 100 g edible portion) | docs/foods/mussels.md#nutrition_amino_acid_profiles/usda-sr-174217; docs/foods/mussels.md#nutrition_amino_acid_profiles/usda-sr-174217 |
 | [Oats](http://localhost:3000/docs/foods/oats) | Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt — cooked | 1.005 g (per 100 g edible portion) | docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905; docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905 |
 | [Parmesan Cheese](http://localhost:3000/docs/foods/parmesan-cheese) | Cheese, parmesan, hard — hard Parmesan, edible cheese | 17.169 g (per 100 g edible portion) | docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848; docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848 |
+| [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, raw — raw | 8.066 g (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-172430; docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-172430 |
 | [Peanuts](http://localhost:3000/docs/foods/peanuts) | Peanuts, all types, dry-roasted, without salt — dry-roasted | 7.369 g (per 100 g edible portion) | docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806; docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-173806 |
 | [Pistachios](http://localhost:3000/docs/foods/pistachios) | Nuts, pistachio nuts, raw — raw edible portion | 7.807 g (per 100 g edible portion) | docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184; docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184 |
 | [Pork](http://localhost:3000/docs/foods/pork) | Pork, fresh, loin, whole, separable lean and fat, raw — raw edible portion | 8.516 g (per 100 g edible portion) | docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818; docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818 |

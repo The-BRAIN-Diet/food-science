@@ -241,7 +241,7 @@ export const benefitServing = {
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3","BRS2-FM1-PM3::PM3-DIT-4","BRS3-FM2-PM4::PM4-DIT-3","BRS3-FM2-PM6::PM6-DIT-1","BRS4-FM1-PM1::PM1-DIT-6"]}
-  publicContributions={{"BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.","BRS2-FM1-PM3::PM3-DIT-4": "Potassium helps maintain ion gradients that cells need for normal function.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen.","BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects membrane fats from oxidation.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work."}}
+  publicContributions={{"BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.","BRS2-FM1-PM3::PM3-DIT-4": "Potassium helps the enzyme that uses methionine and ATP to make SAM, a molecule that donates methyl groups in cells.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen.","BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects membrane fats from oxidation.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work."}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Potatoes add a starchy tuber alongside the different food matrices of pulses, grains and leafy vegetables."}]}
 />
 
