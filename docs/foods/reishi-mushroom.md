@@ -76,10 +76,6 @@ Studies of reishi (*Ganoderma lucidum*) have isolated polysaccharides, including
 <FoodPageLeadSections>
 </FoodPageLeadSections>
 
-<FoodRecipes tag="Reishi Mushroom" withHeading />
-
-<FoodBenefitSummarySlot />
-
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
@@ -89,6 +85,10 @@ Studies of reishi (*Ganoderma lucidum*) have isolated polysaccharides, including
 **Isolated reishi polysaccharides.** The review brings together studies of selected fungal preparations and compounds [[3]](#food-source-3). The other historical references cover mushroom vitamin D [[1]](#food-source-1) and quercetin [[2]](#food-source-2), respectively. Neither supplies reishi-specific evidence for claims about energy or stress.
 
 </section>
+
+<FoodRecipes tag="Reishi Mushroom" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
