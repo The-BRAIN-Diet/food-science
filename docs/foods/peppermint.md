@@ -97,6 +97,10 @@ Menthol gives peppermint its characteristic cooling sensation. The composition t
 
 - Use fresh leaves in salads or steep them in hot water for a herbal infusion.
 
+### Research context
+
+**Herbal preparations and cognition.** The cited herbal review is broad [[1]](#food-source-1). The attention and memory trial tested sage extract [[2]](#food-source-2). Neither establishes an effect of drinking peppermint tea on attention.
+
 </section>
 
 <FoodRecipes tag="Peppermint" withHeading />
@@ -110,10 +114,6 @@ Menthol gives peppermint its characteristic cooling sensation. The composition t
 <FoodNutrition>
 
 <NutritionTable details={frontMatter} />
-
-### Context and limits of the research
-
-**Herbal preparations and cognition.** The cited herbal review is broad [[1]](#food-source-1). The attention and memory trial tested sage extract [[2]](#food-source-2). Neither establishes an effect of drinking peppermint tea on attention.
 
 </FoodNutrition>
 

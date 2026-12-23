@@ -275,6 +275,10 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 
 - Scatter the arils over salads, grains or yoghurt. Use them whole when you want to retain the fruit fibre.
 
+### Research context
+
+**Juice extraction and microbial conversion.** The analyses compared different juice products or extraction methods [[3]](#food-source-3) [[5]](#food-source-5). The measured juice tannins and ellagic acid cannot be used as aril amounts. Participants given pomegranate juice varied in how much urolithin A they produced; direct urolithin A supplementation was a separate exposure [[2]](#food-source-2) [[6]](#food-source-6). The [polyphenol biotransformation mechanism](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) distinguishes dietary precursors from compounds produced by gut microbes. The DIRECT-PLUS trial tested an overall dietary intervention, not pomegranate alone [[1]](#food-source-1).
+
 </section>
 
 <FoodRecipes tag="Pomegranates" withHeading />
@@ -290,8 +294,6 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 <NutritionTable details={frontMatter} />
 
 ### Composition and source context
-
-**Juice extraction and microbial conversion.** The analyses compared different juice products or extraction methods [[3]](#food-source-3) [[5]](#food-source-5). The measured juice tannins and ellagic acid cannot be used as aril amounts. Participants given pomegranate juice varied in how much urolithin A they produced; direct urolithin A supplementation was a separate exposure [[2]](#food-source-2) [[6]](#food-source-6). The [polyphenol biotransformation mechanism](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) distinguishes dietary precursors from compounds produced by gut microbes. The DIRECT-PLUS trial tested an overall dietary intervention, not pomegranate alone [[1]](#food-source-1).
 
 </FoodNutrition>
 

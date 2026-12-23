@@ -254,6 +254,10 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 
 - Choose fresh cuts for these comparisons. Cured, smoked or deli products have distinct composition and preparation.
 
+### Research context
+
+**Cut-specific creatine and carnitine.** Creatine helps buffer the supply of ATP during changes in energy demand. The measured result concerns raw longissimus muscle, a different material from the whole loin with separable lean and fat in the USDA panel [[4]](#food-source-4) [[6]](#food-source-6). The review of creatine supplementation did not test a pork portion [[2]](#food-source-2). Reported carnitine concerns its own pork sample and assay [[7]](#food-source-7).
+
 </section>
 
 <FoodRecipes tag="Pork" withHeading />
@@ -269,8 +273,6 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 <NutritionTable details={frontMatter} />
 
 ### Composition and source context
-
-**Cut-specific creatine and carnitine.** Creatine helps buffer the supply of ATP during changes in energy demand. The measured result concerns raw longissimus muscle, a different material from the whole loin with separable lean and fat in the USDA panel [[4]](#food-source-4) [[6]](#food-source-6). The review of creatine supplementation did not test a pork portion [[2]](#food-source-2). Reported carnitine concerns its own pork sample and assay [[7]](#food-source-7).
 
 **Cystine.** The raw loin panel contains 248 mg per 100 g, or about 298 mg in 120 g before cooking [[4]](#food-source-4).
 

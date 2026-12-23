@@ -199,6 +199,10 @@ export const benefitServing = {grams: 80, preparation: 'raw raspberries', portio
 
 - Serve fresh or frozen berries with oats or natural yoghurt, or add them to a fruit salad.
 
+### Research context
+
+**Raspberry composition and study scope.** The USDA flavonoid data describe the pigments in raw raspberries as anthocyanidin equivalents [[3]](#food-source-3). That does not establish a separate amount of free cyanidin or pelargonidin. The cited blueberry review and high-flavonoid diet studies do not establish a raspberry-specific cognitive effect [[1]](#food-source-1) [[2]](#food-source-2).
+
 </section>
 
 <FoodRecipes tag="Raspberries" withHeading />
@@ -214,8 +218,6 @@ export const benefitServing = {grams: 80, preparation: 'raw raspberries', portio
 <NutritionTable details={frontMatter} />
 
 ### Composition and source context
-
-**Raspberry composition and study scope.** The USDA flavonoid data describe the pigments in raw raspberries as anthocyanidin equivalents [[3]](#food-source-3). That does not establish a separate amount of free cyanidin or pelargonidin. The cited blueberry review and high-flavonoid diet studies do not establish a raspberry-specific cognitive effect [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodNutrition>
 

@@ -153,6 +153,10 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
 
 - Add chopped fresh parsley to pulses, salads or cooked dishes.
 
+### Research context
+
+**Parsley cooked with eggs.** A kitchen experiment measured cholesterol oxidation products in omelets cooked with or without parsley. Its results apply to the recipes and cooking methods tested. It did not measure health outcomes in people [[1]](#food-source-1). The separate review discusses food compounds and the gut microbiota more broadly [[2]](#food-source-2).
+
 </section>
 
 <FoodRecipes tag="Parsley" withHeading />
@@ -166,10 +170,6 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
 <FoodNutrition>
 
 <NutritionTable details={frontMatter} />
-
-### Context and limits of the research
-
-**Parsley cooked with eggs.** A kitchen experiment measured cholesterol oxidation products in omelets cooked with or without parsley. Its results apply to the recipes and cooking methods tested. It did not measure health outcomes in people [[1]](#food-source-1). The separate review discusses food compounds and the gut microbiota more broadly [[2]](#food-source-2).
 
 </FoodNutrition>
 

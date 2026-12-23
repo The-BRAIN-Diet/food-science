@@ -188,6 +188,10 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 
 - For cooked potatoes you plan to serve cold, refrigerate within two hours and eat within 48 hours or freeze, in line with UK Food Standards Agency guidance [[5]](#food-source-5).
 
+### Research context
+
+**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
+
 </section>
 
 <FoodRecipes tag="Potatoes" withHeading />
@@ -205,8 +209,6 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 ### Composition and source context
 
 **Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
-
-**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
 
 **Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
 
