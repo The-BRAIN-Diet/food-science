@@ -14338,6 +14338,26 @@
         },
         {
           "food_id": "pistachios",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "All nine indispensable amino acids are reported separately for this USDA food form.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA FoodData Central SR Legacy FDC 170184",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw edible portion",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
           "substance_id": "vitamin-b6",
           "provenance": {
             "file": "docs/foods/pistachios.md",
@@ -14602,6 +14622,26 @@
               "evidence_material": "pomegranate juice",
               "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8304681/",
               "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "All nine indispensable amino acids are reported separately for this USDA food form.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA FoodData Central SR Legacy FDC 167818",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw edible portion",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients"
             }
           },
           "kind": "documented-composition"
