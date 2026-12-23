@@ -300,7 +300,7 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A small handful of dried kernels (30 g) provides about 178 mg of magnesium, around 51–59% of the EFSA adult adequate intakes. Choose unsalted kernels if you want to add them to a meal without adding more salt [[2]](#food-source-2).
+- **Portions & frequency.** A small handful of dried kernels (30 g) provides about 178 mg of magnesium, around 51–59% of the EFSA adult adequate intakes. It also provides about 370 mg of phosphorus (67% of adult adequate intake) and 1.36 mg of manganese (45%). Phosphorus is part of ATP, which transfers energy in cells. Manganese helps an enzyme protect mitochondria as they produce energy. Choose unsalted kernels if you want to add them to a meal without adding more salt [[2]](#food-source-2).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -327,6 +327,12 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Composition and serving basis.** The calculations use USDA dried pumpkin and squash seed kernels. They do not describe kernels that have been soaked, sprouted, roasted or salted [[2]](#food-source-2).
+
+**Amino-acid provision.** Tryptophan and tyrosine are present in the dried kernels [[2]](#food-source-2). Their occurrence supports dietary provision. It does not show that eating the kernels changes brain serotonin or dopamine. The protein review supports complementarity across foods in the diet [[1]](#food-source-1).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -341,13 +347,7 @@ The dried kernels provide tryptophan, leucine and other indispensable amino acid
     "BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria move electrons as they produce ATP, the form of energy cells use to do work."
   }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Pumpkin seed kernels add a seed food alongside the different plant foods in pulses, grains and vegetables."}]}
->
-
-**Composition and serving basis.** The calculations use USDA dried pumpkin and squash seed kernels. They do not describe kernels that have been soaked, sprouted, roasted or salted [[2]](#food-source-2).
-
-**Amino-acid provision.** Tryptophan and tyrosine are present in the dried kernels [[2]](#food-source-2). Their occurrence supports dietary provision. It does not show that eating the kernels changes brain serotonin or dopamine. The protein review supports complementarity across foods in the diet [[1]](#food-source-1).
-
-</BiologicalContributions>
+/>
 
 ## References
 

@@ -389,6 +389,28 @@ CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in 
 
 These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
 
+### Cooling, reheating and the tested rice preparation
+
+<details id="rice-cooling-glycaemia">
+  <summary>Contextual study of cooled and reheated white rice</summary>
+<dl>
+      <dt>Input</dt>
+      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
+      <dt>Input type</dt>
+      <dd>Food preparation comparison.</dd>
+      <dt>Biological role</dt>
+      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt>
+      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
+      <dt>Dietary input</dt>
+      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
+    </dl>
+</details>
+
+The [resistant starch PM record](/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/) describes microbial fermentation. This technical relationship has no matched amount for the cooked brown basmati serving. The white-rice crossover study did not measure fermentation or establish the response of the brown basmati portion.
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -418,44 +440,13 @@ These entries report total dietary fibre. In a separate study, chilled and rehea
     'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps protect mitochondria from reactive by-products as cells produce energy.',
   }}
   principalRelationshipIds={[
-    'BRS5-FM2-PM5::PM5-DIT-1',
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM',
     'BRS3-FM2-PM4::PM4-DIT-4',
   ]}
   publicContributions={{
-    'BRS5-FM2-PM5::PM5-DIT-1': 'Resistant starch feeds gut bacteria that turn it into short-chain fatty acids. These compounds help cells in the gut communicate.',
     'BRS3-FM2-PM4::PM4-DIT-4': <>Manganese is part of an antioxidant enzyme that helps protect mitochondria from reactive oxygen by-products. This supports <a href="/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity">mitochondrial antioxidant defence</a> as cells produce energy.</>,
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': <>Magnesium helps an enzyme break down dopamine and <a href="/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation">noradrenaline</a>.</>,
   }}
-  rows={[{
-    id: 'rice-cooling-glycaemia',
-    brs: '6',
-    heading: 'Adaptive energy regulation',
-    preview: 'candidate for cooling and postprandial glycaemia',
-    context: '',
-    kind: 'Food',
-    title: 'Cooked, cooled and reheated white rice',
-    target: 'BRS6–FM1–PM2',
-    proposedTarget: true,
-    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/',
-    contribution: 'Cooling changes the structure of rice starch. Some becomes harder to digest, which can help moderate the rise in blood glucose after a meal.',
-    status: 'Contextual food-level evidence · PM evidence review pending',
-    reference: 3,
-    detail: <dl>
-      <dt>Input</dt>
-      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
-      <dt>Input type</dt>
-      <dd>Food preparation comparison.</dd>
-      <dt>Biological role</dt>
-      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
-      <dt>Evidence source</dt>
-      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
-      <dt>Limitation</dt>
-      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
-      <dt>Dietary input</dt>
-      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
-    </dl>,
-  }]}
 />
 
 ## References

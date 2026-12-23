@@ -225,7 +225,7 @@ export const benefitServing = {grams: 60, preparation: 'raw romaine lettuce', po
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 60 g salad portion provides about 82 µg of folate, around a quarter of the EFSA adult population reference intake, and 62 µg of vitamin K. Use it as the leafy part of a meal with beans, eggs or fish [[4]](#food-source-4).
+- **Portions & frequency.** A 60 g salad portion provides about 82 µg of folate, around a quarter of the EFSA adult population reference intake, and about 62 µg of vitamin K, or 88% of the [EFSA adult adequate intake](https://doi.org/10.2903/j.efsa.2017.4780). Use it as the leafy part of a meal with beans, eggs or fish [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -252,6 +252,12 @@ export const benefitServing = {grams: 60, preparation: 'raw romaine lettuce', po
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Combined and individual carotenoids.** The USDA figure combines lutein and zeaxanthin [[4]](#food-source-4). The raw romaine study reported trans-lutein and a zero for trans-zeaxanthin in the particular sample [[3]](#food-source-3) [[5]](#food-source-5); another study analysed a different crop sample [[6]](#food-source-6). The review explains why these pigments matter in the retina [[2]](#food-source-2). The salad experiment tested a mixture of vegetables, so it does not isolate a romaine effect [[1]](#food-source-1).
+
+**Vitamin A reference basis.** The USDA table reports retinol activity equivalents (RAE). The EFSA percentage uses retinol equivalents (RE), calculated from the individual precursors in the same USDA record [[4]](#food-source-4) [[7]](#food-source-7).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -263,14 +269,8 @@ export const benefitServing = {grams: 60, preparation: 'raw romaine lettuce', po
   "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine into methionine, which supports the methylation reactions cells use to regulate many of their processes.",
   "BRS5-FM1-PM1::PM1-DIT-4": "The body can convert beta-carotene from romaine into vitamin A, which helps maintain the cells that line the intestine."
 }}
-  patternContributions={[{"pattern": "plant-diversity", "explanation": "Romaine adds a leafy vegetable alongside other plants such as beans, roots and grains."}]}
->
-
-**Combined and individual carotenoids.** The USDA figure combines lutein and zeaxanthin [[4]](#food-source-4). The raw romaine study reported trans-lutein and a zero for trans-zeaxanthin in the particular sample [[3]](#food-source-3) [[5]](#food-source-5); another study analysed a different crop sample [[6]](#food-source-6). The review explains why these pigments matter in the retina [[2]](#food-source-2). The salad experiment tested a mixture of vegetables, so it does not isolate a romaine effect [[1]](#food-source-1).
-
-**Vitamin A reference basis.** The USDA table reports retinol activity equivalents (RAE). The EFSA percentage uses retinol equivalents (RE), calculated from the individual precursors in the same USDA record [[4]](#food-source-4) [[7]](#food-source-7).
-
-</BiologicalContributions>
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Romaine adds a leafy plant matrix with carotenoids and fibre alongside the different plant tissues in roots, grains and beans.", "complementaryWhenCovered": true}]}
+/>
 
 ## References
 

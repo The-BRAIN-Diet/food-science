@@ -67,13 +67,14 @@ Psyllium husk is a concentrated source of fibre. Its soluble fibre absorbs water
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id}>
+### Context and limits of the research
 
 **Dietary fibre evidence.** The cited synthesis compares higher and lower fibre intakes across a range of diets and foods. It does not establish a glycaemic effect for this psyllium product or a given recipe [[1]](#food-source-1).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id}
+/>
 
 ## References
 

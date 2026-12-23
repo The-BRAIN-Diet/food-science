@@ -213,6 +213,10 @@ export const benefitServing = {grams: 80, preparation: 'raw raspberries', portio
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Raspberry composition and study scope.** The USDA flavonoid data describe the pigments in raw raspberries as anthocyanidin equivalents [[3]](#food-source-3). That does not establish a separate amount of free cyanidin or pelargonidin. The cited blueberry review and high-flavonoid diet studies do not establish a raspberry-specific cognitive effect [[1]](#food-source-1) [[2]](#food-source-2).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -222,11 +226,7 @@ export const benefitServing = {grams: 80, preparation: 'raw raspberries', portio
   publicContributions={{"BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E interrupts oxidative damage to fats in cell membranes."}}
   consolidateByPm
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Raspberries add a fibre-rich berry alongside other fruit, pulses and grains."}, {"pattern": "polyphenol-rich-foods", "explanation": "Raspberry anthocyanins add a different pigment profile to polyphenols from cocoa, tea and other berries."}]}
->
-
-**Raspberry composition and study scope.** The USDA flavonoid data describe the pigments in raw raspberries as anthocyanidin equivalents [[3]](#food-source-3). That does not establish a separate amount of free cyanidin or pelargonidin. The cited blueberry review and high-flavonoid diet studies do not establish a raspberry-specific cognitive effect [[1]](#food-source-1) [[2]](#food-source-2).
-
-</BiologicalContributions>
+/>
 
 ## References
 

@@ -6,13 +6,6 @@ import {inspectBuild} from './lib/food-release-inventory.mjs';
 
 import {digest, validContract, viewports} from './lib/food-page-approval.mjs';
 
-// Reviewed technical exceptions are scoped to exact evidence IDs, not whole panels.
-const technicalEvidenceExceptions = {
-  rice: {
-    'rice-cooling-glycaemia': 'Contextual study of cooling and glycaemia in the tested rice preparation.',
-    'food-supply-brs5-fm2-pm5-pm5-dit-1': 'Technical resistant-starch context without a matched serving contribution.',
-  },
-};
 const evidenceTargetSelector = '.food-layout-matrix-row, details';
 const contributionSelector = 'tbody tr';
 const principalSelector = 'section[aria-labelledby="food-benefit-summary"]';
@@ -89,13 +82,9 @@ async function verifyEvidenceCounterparts(page, slug, contract, result) {
     .filter(node => node.matches('.food-layout-matrix-row') ||
       !node.parentElement.closest('#biological-exploration .food-layout-matrix-row, #biological-exploration details'))
     .map(node => node.id));
-  const exceptions = technicalEvidenceExceptions[slug] ?? {};
-  result.technicalEvidenceExceptions = {};
   for (const id of entries) {
     assert(id && entries.indexOf(id) === entries.lastIndexOf(id), 'Missing or duplicate evidence identity: ' + id);
-    if (counterparts.has(id)) continue;
-    assert(Object.hasOwn(exceptions, id), 'Orphan evidence has no public contribution or reviewed exception: ' + id);
-    result.technicalEvidenceExceptions[id] = exceptions[id];
+    assert(counterparts.has(id), 'Orphan evidence has no public contribution: ' + id);
   }
   const standalone = await evidence.locator(':scope > .food-layout-disclosure-panel').evaluateAll(panels =>
     panels.flatMap(panel => {
@@ -404,6 +393,16 @@ try {
         }
         assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),true,'Page overflows horizontally.');
         assert.deepEqual(errors,[]);
+
+        const evidenceHero = page.locator('.food-layout-food-hero nav a[href="#biological-exploration"]');
+        assert.equal(await evidenceHero.count(), Number(await evidence.count() > 0),
+          'Explore the Evidence hero link must match its evidence disclosure');
+        if (await evidence.count()) {
+          assert((result.evidenceCounterparts?.length ?? 0) > 0 ||
+            (result.advancedEvidenceCounterparts?.length ?? 0) > 0 ||
+            await page.locator(principalSelector).locator('a.food-benefit-link').count() > 0,
+            'Explore the Evidence has no eligible public contribution');
+        }
         result.passed = true;
       } catch(error) {
         result.failure = error.message;

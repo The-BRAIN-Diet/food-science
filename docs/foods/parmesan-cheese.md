@@ -194,6 +194,12 @@ More than a third of hard Parmesan’s weight is protein. It provides amino acid
 - **Maturation and flavour.** In Parmigiano Reggiano, enzymes break down milk proteins into peptides and free amino acids as the cheese matures. Glutamate released during maturation contributes to its savoury taste [[5]](#food-source-5).
 - **Vitamin K forms.** An Australian food analysis detected MK-4, a form of [vitamin K2](/docs/substances/nutrients/micronutrients/vitamins/vitamin-k2), in Parmesan. That result describes the sampled cheese. The amount in a typical topping is uncertain [[2]](#food-source-2).
 
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
+
+A 15 g topping contains about **5.36 g of protein**, including **2.58 g of the nine indispensable amino acids** reported in the same USDA hard Parmesan record. These amino acids are the building blocks we need to obtain from food [[3]](#food-source-3).
+
+</FoodAminoAcidProfile>
+
 </FoodKeyNutritionalHighlights>
 <NutritionalGuidanceAndSafety>
 
@@ -207,14 +213,6 @@ More than a third of hard Parmesan’s weight is protein. It provides amino acid
 <section className="food-layout-context-panel" aria-labelledby="food-context">
 
 ## Food Context
-
-### Synergies
-
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
-
-A 15 g topping contains about **5.36 g of protein**, including **2.58 g of the nine indispensable amino acids** reported in the same USDA hard Parmesan record. These amino acids are the building blocks we need to obtain from food [[3]](#food-source-3).
-
-</FoodAminoAcidProfile>
 
 ### Preparation
 

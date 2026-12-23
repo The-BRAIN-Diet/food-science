@@ -171,7 +171,7 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. The USDA table describes raw flesh and skin. Use it to compare raw ingredients; the cooked portion has no matched nutrient calculation here [[4]](#food-source-4).
+- **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. A 150 g serving of flesh from potatoes boiled in their skins without salt provides about 569 mg of potassium (16% of the EFSA adult adequate intake) and 0.45 mg of vitamin B6 (26–28% of the adult reference intakes). The raw flesh-and-skin panel remains separate. [USDA boiled potato flesh, FDC 170438](https://fdc.nal.usda.gov/food-details/170438/nutrients).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -202,6 +202,14 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
+
+**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
+
+**Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -210,15 +218,7 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
   consolidateByPm
   principalRelationshipIds={[]}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Potatoes add a starchy tuber alongside the different food matrices of pulses, grains and leafy vegetables."}]}
->
-
-**Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
-
-**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
-
-**Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
-
-</BiologicalContributions>
+/>
 
 ## References
 

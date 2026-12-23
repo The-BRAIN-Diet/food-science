@@ -144,7 +144,7 @@ substance_relationships:
 substance_review_candidates: []
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {NutritionalGuidanceAndSafety, BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -153,6 +153,12 @@ Pistachios provide unsaturated fats, fibre and plant protein. Coenzyme Q10 (CoQ1
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 30 g handful of raw pistachios provides about 6 g of protein, 0.51 mg of vitamin B6 (30–32% of EFSA adult reference intakes), 0.39 mg of copper (24–30% of adult adequate intakes) and 147 mg of phosphorus (27% of adult adequate intake). Choose unsalted kernels when you want to add them to a meal without extra salt. [USDA raw pistachios, FDC 170184](https://fdc.nal.usda.gov/food-details/170184/nutrients).
+
+</NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -177,13 +183,14 @@ Pistachios provide unsaturated fats, fibre and plant protein. Coenzyme Q10 (CoQ1
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."}, {"pattern": "protein-diversity", "explanation": "Pistachios add nut protein alongside other sources such as beans and lentils."}]}>
+### Composition and source context
 
 **CoQ10 in kernels and roasted pistachios.** The kernel analysis establishes occurrence in named samples [[1]](#food-source-1). The Linus Pauling Institute lists approximately 0.6 mg in a 28 g portion of roasted pistachios [[2]](#food-source-2). The roasted observation does not supply a value for the raw composition panel.
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."}, {"pattern": "protein-diversity", "explanation": "Pistachios add nut protein alongside other sources such as beans and lentils."}]}
+/>
 
 ## References
 

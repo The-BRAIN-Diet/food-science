@@ -216,13 +216,14 @@ Rosemary stands out among culinary herbs for two fat-soluble compounds, carnosic
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Rosemary adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}>
+### Context and limits of the research
 
 **Fresh leaves and extracts.** Analyses of fresh rosemary leaves found substantial variation in carnosic acid and carnosol. Laboratory work on antioxidant activity and preclinical work on carnosol concern the compounds or extracts tested [[1]](#food-source-1) [[2]](#food-source-2) [[3]](#food-source-3). The EMA assessment concerns specified herbal preparations [[4]](#food-source-4).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Rosemary adds a distinct culinary herb to the mix of plants used to season meals, even in small amounts."}]}
+/>
 
 ## References
 

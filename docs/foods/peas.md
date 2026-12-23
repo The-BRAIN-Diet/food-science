@@ -172,7 +172,7 @@ export const benefitServing = {grams: 80, preparation: 'cooked green peas', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try an illustrative 80 g cooked portion as a side dish or stir it into a grain dish. The composition table describes raw green peas. The cooked portion is a serving suggestion without a matched nutrient calculation here [[2]](#food-source-2).
+- **Portions & frequency.** Try an illustrative 80 g cooked portion as a side dish or stir it into a grain dish. In the separate USDA boiled and drained record, 80 g provides approximately 4.3 g of protein, 4.4 g of fibre and 50 µg of folate (about 15% of the EFSA adult reference intake). The main panel retains its raw preparation. [USDA cooked green peas, FDC 170420](https://fdc.nal.usda.gov/food-details/170420/nutrients).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -203,6 +203,12 @@ export const benefitServing = {grams: 80, preparation: 'cooked green peas', port
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Pea-fibre arabinan.** The cell-wall study identified pectic arabinan in developing pea seeds [[3]](#food-source-3). A separate experiment tested a pea-fibre preparation in mice carrying defined human-derived gut microbial communities. Which microbes could use the fibre depended on the community and its competitors. The [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/#pm4-f1) applies to that preparation and experiment. It does not establish a dose or a human effect for cooked green peas [[4]](#food-source-4).
+
+**Spermidine source.** The linked food analysis supports occurrence. Concentration depends on the sample and preparation [[1]](#food-source-1).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -211,13 +217,7 @@ export const benefitServing = {grams: 80, preparation: 'cooked green peas', port
   consolidateByPm
   principalRelationshipIds={[]}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Green peas add a legume and its cell-wall fibres alongside the different fibres in grains, roots and leafy vegetables."}]}
->
-
-**Pea-fibre arabinan.** The cell-wall study identified pectic arabinan in developing pea seeds [[3]](#food-source-3). A separate experiment tested a pea-fibre preparation in mice carrying defined human-derived gut microbial communities. Which microbes could use the fibre depended on the community and its competitors. The [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/#pm4-f1) applies to that preparation and experiment. It does not establish a dose or a human effect for cooked green peas [[4]](#food-source-4).
-
-**Spermidine source.** The linked food analysis supports occurrence. Concentration depends on the sample and preparation [[1]](#food-source-1).
-
-</BiologicalContributions>
+/>
 
 ## References
 

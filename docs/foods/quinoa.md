@@ -403,7 +403,7 @@ The cooked profile contains all nine indispensable amino acids. It shows nutrien
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use a cup of cooked quinoa (185 g) as the grain portion in a bowl or salad, or divide it when serving as a side. The cup weight comes from the same USDA cooked record as the protein value [[4]](#food-source-4).
+- **Portions & frequency.** Use a cup of cooked quinoa (185 g) as the grain portion in a bowl or salad, or divide it when serving as a side. The same cooked cup provides about 118 mg of magnesium (34–39% of EFSA adult adequate intakes) and 281 mg of phosphorus (51%). Use a smaller portion when it accompanies another grain or starch [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -436,6 +436,12 @@ The cooked profile contains all nine indispensable amino acids. It shows nutrien
 
 **DHA under review.** The uncooked USDA record contains a DHA observation that still needs independent confirmation. It is withheld from this nutrient panel and from the DHA rankings [[3]](#food-source-3).
 
+### Composition and source context
+
+**Serving provenance.** USDA assigns 185 g to one cup in its cooked record. The amino-acid profile uses that cooked material. The uncooked mineral panel does not supply a cooked-serving percentage here [[3]](#food-source-3) [[4]](#food-source-4).
+
+**Betaine and fatty-acid records.** USDA’s separate betaine measurement used one sample identified as uncooked through the food-record crosswalk. It is not a cooked-portion value [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -447,13 +453,7 @@ The cooked profile contains all nine indispensable amino acids. It shows nutrien
   patternContributions={[
     {"pattern": "plant-diversity", "explanation": "Quinoa adds a seed eaten as a grain alongside other staples, vegetables and pulses."}
   ]}
->
-
-**Serving provenance.** USDA assigns 185 g to one cup in its cooked record. The amino-acid profile uses that cooked material. The uncooked mineral panel does not supply a cooked-serving percentage here [[3]](#food-source-3) [[4]](#food-source-4).
-
-**Betaine and fatty-acid records.** USDA’s separate betaine measurement used one sample identified as uncooked through the food-record crosswalk. It is not a cooked-portion value [[5]](#food-source-5).
-
-</BiologicalContributions>
+/>
 
 ## References
 

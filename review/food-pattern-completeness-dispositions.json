@@ -697,7 +697,7 @@
         "reason": "Liquid and de-oiled sunflower lecithins are processing forms; the cited evidence does not establish a fermented food."
       }
     },
-    "parmesan-cheese": {"protein-diversity": {"disposition": "authored","reason": "Parmesan contributes milk protein as an accompaniment to other protein sources."},"marine-foods": {"disposition": "no-distinct-basis","reason": "Hard Parmesan is dairy, with no established marine fatty-acid provision."},"plant-diversity": {"disposition": "no-distinct-basis","reason": "Hard Parmesan does not add a plant food to the meal."},"one-carbon-and-phospholipid-support": {"disposition": "no-distinct-basis","reason": "The calcium and protein figures do not establish complementary one-carbon nutrient provision for a small grated serving."},"antioxidant-network-support": {"disposition": "no-distinct-basis","reason": "Product-specific menaquinone evidence does not establish antioxidant network complementarity for the generic hard-cheese panel."},"mitochondrial-nutrient-complementarity": {"disposition": "no-distinct-basis","reason": "The tyrosine precursor relationship does not establish provision of a distinctive mitochondrial nutrient combination in a topping portion."},"polyphenol-rich-foods": {"disposition": "no-distinct-basis","reason": "The cited Parmesan composition does not establish a distinct polyphenol contribution."},"fermented-foods": {"disposition": "authored","reason": "The PDO production specification documents a fermented whey starter for traditional Parmigiano Reggiano. The contribution is scoped to the documented process and does not infer a live culture count from the generic hard-cheese panel."}},
+    "parmesan-cheese": {"protein-diversity":{"disposition":"authored","reason":"Parmesan contributes milk protein as an accompaniment to other protein sources."},"marine-foods":{"disposition":"no-distinct-basis","reason":"Hard Parmesan is dairy, with no established marine fatty-acid provision."},"plant-diversity":{"disposition":"no-distinct-basis","reason":"Hard Parmesan does not add a plant food to the meal."},"one-carbon-and-phospholipid-support":{"disposition":"no-distinct-basis","reason":"The calcium and protein figures do not establish complementary one-carbon nutrient provision for a small grated serving."},"antioxidant-network-support":{"disposition":"no-distinct-basis","reason":"Product-specific menaquinone evidence does not establish antioxidant network complementarity for the generic hard-cheese panel."},"mitochondrial-nutrient-complementarity":{"disposition":"covered","reason":"The selected phosphorus contribution now explains normal cellular energy transfer through ATP. The small grated serving does not provide a separately demonstrated or distinctive mitochondrial complement beyond that direct contribution."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The cited Parmesan composition does not establish a distinct polyphenol contribution."},"fermented-foods":{"disposition":"authored","reason":"The PDO production specification documents a fermented whey starter for traditional Parmigiano Reggiano. The contribution is scoped to the documented process and does not infer a live culture count from the generic hard-cheese panel."}},
     "trout-roe": {
       "protein-diversity": {
         "disposition": "no-distinct-basis",
@@ -902,40 +902,7 @@
         "reason": "The represented fresh parsley is an unfermented herb."
       }
     },
-    "romaine-lettuce": {
-      "protein-diversity": {
-        "disposition": "no-distinct-basis",
-        "reason": "Romaine is a salad leaf and a 60 g portion contributes little protein."
-      },
-      "marine-foods": {
-        "disposition": "no-distinct-basis",
-        "reason": "Raw romaine contains no documented marine EPA or DHA."
-      },
-      "plant-diversity": {
-        "disposition": "authored",
-        "reason": "Romaine adds a leafy vegetable alongside other plants such as beans, roots and grains."
-      },
-      "one-carbon-and-phospholipid-support": {
-        "disposition": "covered",
-        "reason": "Its folate role is shown directly; the preparation-matched record does not establish a separate complementary contribution."
-      },
-      "antioxidant-network-support": {
-        "disposition": "no-distinct-basis",
-        "reason": "The combined pigment measurement and individual cultivar results do not establish complementary antioxidant provision in the illustrated portion."
-      },
-      "mitochondrial-nutrient-complementarity": {
-        "disposition": "no-distinct-basis",
-        "reason": "The raw lettuce record does not show a distinctive combination of mitochondrial nutrients at the stated portion."
-      },
-      "polyphenol-rich-foods": {
-        "disposition": "no-distinct-basis",
-        "reason": "The highlighted lettuce pigments are carotenoids, and the available records do not establish a distinct polyphenol contribution."
-      },
-      "fermented-foods": {
-        "disposition": "no-distinct-basis",
-        "reason": "The composition describes raw unfermented lettuce."
-      }
-    },
+    "romaine-lettuce": {"protein-diversity":{"disposition":"no-distinct-basis","reason":"Romaine is a salad leaf and a 60 g portion contributes little protein."},"marine-foods":{"disposition":"no-distinct-basis","reason":"Raw romaine contains no documented marine EPA or DHA."},"plant-diversity":{"disposition":"authored","reason":"Romaine adds a leafy matrix with carotenoids and fibre alongside the different plant tissues in roots, grains and beans. This food-specific contribution extends beyond the selected folate and vitamin A rows."},"one-carbon-and-phospholipid-support":{"disposition":"covered","reason":"Its folate role is shown directly; the preparation-matched record does not establish a separate complementary contribution."},"antioxidant-network-support":{"disposition":"no-distinct-basis","reason":"The combined pigment measurement and individual cultivar results do not establish complementary antioxidant provision in the illustrated portion."},"mitochondrial-nutrient-complementarity":{"disposition":"no-distinct-basis","reason":"The raw lettuce record does not show a distinctive combination of mitochondrial nutrients at the stated portion."},"polyphenol-rich-foods":{"disposition":"no-distinct-basis","reason":"The highlighted lettuce pigments are carotenoids, and the available records do not establish a distinct polyphenol contribution."},"fermented-foods":{"disposition":"no-distinct-basis","reason":"The composition describes raw unfermented lettuce."}},
     "watercress": {
       "protein-diversity": {
         "disposition": "no-distinct-basis",

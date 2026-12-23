@@ -369,14 +369,14 @@ export const benefitServing = {grams: 30, preparation: 'raw peanuts', portionSou
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-The peanut panel records lysine, leucine and several other indispensable amino acids [[2]](#food-source-2).
+The amino-acid profile below comes from [USDA dry-roasted, unsalted peanuts, FDC 173806](https://fdc.nal.usda.gov/food-details/173806/nutrients). The separate 30 g portion and its nutrient values use raw peanuts, FDC 172430 [[2]](#food-source-2).
 
 </FoodAminoAcidProfile>
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a small handful as a snack or chopped over a bowl. The 30 g figures use raw peanuts; roasting and added salt can change the panel [[2]](#food-source-2).
+- **Portions & frequency.** A small 30 g handful of raw peanuts provides about 7.7 g of protein, 50 mg of magnesium and 72 µg of folate. That is about 14–17% of EFSA’s adult magnesium adequate intakes and 22% of its adult folate reference intake. Choose unsalted peanuts to add these nutrients without extra salt, and use the pack label when comparing roasted products [[2]](#food-source-2).
 - **Peanut allergy.** If you have a peanut allergy, check labels for peanuts and ask about them in prepared foods. Groundnut is another name for peanut [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
@@ -404,6 +404,12 @@ The peanut panel records lysine, leucine and several other indispensable amino a
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Raw and roasted composition.** This serving calculation uses raw peanut kernels [[2]](#food-source-2). The cited CoQ10 table compiles a separate estimate of about 0.8 mg per ounce of roasted peanuts [[1]](#food-source-1). It does not establish a raw-kernel value.
+
+**Choline source.** The separate phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -422,13 +428,7 @@ The peanut panel records lysine, leucine and several other indispensable amino a
   "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
 }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Peanuts add a legume eaten as a kernel alongside the different plant foods in grains, leafy greens and roots."}]}
->
-
-**Raw and roasted composition.** This serving calculation uses raw peanut kernels [[2]](#food-source-2). The cited CoQ10 table compiles a separate estimate of about 0.8 mg per ounce of roasted peanuts [[1]](#food-source-1). It does not establish a raw-kernel value.
-
-**Choline source.** The separate phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
-
-</BiologicalContributions>
+/>
 
 ## References
 

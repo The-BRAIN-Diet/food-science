@@ -240,7 +240,7 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Allow around 120 g of edible loin per person, weighed raw before cooking. Serve with vegetables or pulses [[4]](#food-source-4).
+- **Portions & frequency.** A 120 g edible portion of fresh loin weighed raw provides about 24 g of protein, 40 µg of selenium (57% of the EFSA adult adequate intake) and 236 mg of phosphorus (43%). The same portion contributes around 0.57 mg of vitamin B6 (33–35% of EFSA adult reference intakes) and 84 mg of choline (21% of adult adequate intake). Serve it with vegetables or pulses for fibre [[4]](#food-source-4).
 - **Cooking.** Cook thoroughly. The Food Standards Agency gives 70°C for two minutes at the centre, or an equivalent time and temperature [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
@@ -268,6 +268,12 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Cut-specific creatine and carnitine.** Creatine helps buffer the supply of ATP during changes in energy demand. The measured result concerns raw longissimus muscle, a different material from the whole loin with separable lean and fat in the USDA panel [[4]](#food-source-4) [[6]](#food-source-6). The review of creatine supplementation did not test a pork portion [[2]](#food-source-2). Reported carnitine concerns its own pork sample and assay [[7]](#food-source-7).
+
+**Cystine.** The raw loin panel contains 248 mg per 100 g, or about 298 mg in 120 g before cooking [[4]](#food-source-4).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -277,13 +283,7 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
   principalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-2"]}
   publicContributions={{"BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage."}}
   patternContributions={[{"pattern": "protein-diversity", "explanation": "Pork adds a different animal protein alongside fish, eggs and legumes in a varied diet."}]}
->
-
-**Cut-specific creatine and carnitine.** Creatine helps buffer the supply of ATP during changes in energy demand. The measured result concerns raw longissimus muscle, a different material from the whole loin with separable lean and fat in the USDA panel [[4]](#food-source-4) [[6]](#food-source-6). The review of creatine supplementation did not test a pork portion [[2]](#food-source-2). Reported carnitine concerns its own pork sample and assay [[7]](#food-source-7).
-
-**Cystine.** The raw loin panel contains 248 mg per 100 g, or about 298 mg in 120 g before cooking [[4]](#food-source-4).
-
-</BiologicalContributions>
+/>
 
 ## References
 
