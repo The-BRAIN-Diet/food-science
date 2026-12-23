@@ -1,20 +1,11 @@
-## Current cumulative preview — P–R review
+## Current cumulative preview — P–R HOLD corrective candidate
 
-The authoritative [localhost:4300](http://127.0.0.1:4300/) artifact is built from `e411d5b7e74113b79d0385c7b4900db71084c7d4`. Artifact tree manifest SHA-256 `ed4f5382d0fdec10936212876a7923c7db8111955c3435f1876087fa12cda564`. All 19 P–R routes served exact validated HTML following atomic promotion. The 19 pages passed desktop and mobile viewport and interaction checks. Technical validation is complete; independent editorial acceptance remains pending. All ranks, SEC records, scientific admissions, recipes, patterns, S–U, V–Z and five Codex oils remain in the cumulative build. The Crab and Salmon Roe preparation checks are recorded PASS / PASS. No push or publication.
+The authoritative [localhost:4300](http://127.0.0.1:4300/) artifact is built from `e0f1d7e0394161c4d87a65299bc634e8155b53ff`. Artifact tree manifest SHA-256 `4c9802aa809002c79ae6a39d8f8bb46fb2b60fdc086eaa65dc52af0bdaf0481c`. The isolated production-equivalent build passed. All 19 exact HTML routes were rechecked after atomic promotion.
 
-**29 November 2026 — BRS Hypothesis EXECs and start of PM scoring.** The owner approved the revised packet. The local review checkout implements the approved Stage 2A/2B guidance, the PM1-H1 Key Constraints render and all eight dispositions and Limitation updates. [Implementation verification](review/hypothesis-execs-2026-11-29/implementation.md) records admission and projection checks. [BRS1–FM1–PM1 scoring](review/hypothesis-execs-2026-11-29/pm-scoring-start.md) starts with F5. Existing scores, admissions and SEC registry history remain in force.
+All 19 P–R foods passed scoped canonical and serving eligibility checks. Both widths passed 38/38 layout checks and 38/38 interaction checks; the six coverage foods passed 12/12 exact binding navigation checks. The local corrections close the reported evidence and editorial implementation issues. Final independent editorial acceptance of the corrected candidate is pending.
 
-**16 November 2026 — PR246 caffeine governance and link repairs:** [report](review/circadian-caffeine-2026-11-16/governance-repair/report.md). 105/105 focused tests; 67 PM governance checks pass. PM8 label and PM1 same-origin audit link verified locally. QC suspended; no merge/deployment.
+Mr Nosey approved 40 exact food–material–PM bindings covering 17 admitted PM input identities. All 40 are unranked. The seven projections preserve all 1,815 prior verified targets; 995 ranked connections and holds, 188 SEC snapshots and admissions were preserved. Crab and Salmon Roe retain their previously reviewed preparation decisions. The [closure register](project-knowledge/P-R-CLOSURE-REGISTER.md#corrected-candidate-and-scientific-decision) distinguishes accepted work and remaining review. No A–O work, push, merge, publication or gate activation.
 
-**16 November 2026 — PR246 PM8 test reconciliation:** [dispositions and validation](review/local-publication-2026-11-16/pm8-test-reconciliation/report.md). 55/55 affected checks pass; original historical tests preserved. Scientific records and QC suspension unchanged. Test/documentation-only update; no merge or deployment.
-
-# BRAIN Diet — current handoff
-
-**15 November 2026 — PM8 local association/Investigations pilot:** [report](review/pm8-association-pilot-2026-11-15/report.md). Scientific records preserved; 10/10 pilot tests pass. Desktop/mobile verification blocked by stalled local preview and critically low disk space. No publication or QC reactivation.
-
-**Latest checkpoint — 3 November 2026:** branch `review/brs5-pm4-sec-assessment`, HEAD `f1607fe5`, pushed and verified on remote `github`. Earlier uncommitted/not-pushed statements below are dated history, not current release state. No main merge or deployment was performed by this workstream. Use the [current handoff index](project-knowledge/handoffs/INDEX.md); this document retains detailed historical checkpoints. Current task is documentation consolidation only, with no commit/push/merge/deploy authorised.
-
-As inspected 3 November 2026. Draft knowledge-transfer entry for author review; uncommitted. Read [PROJECT-CONTEXT.md](PROJECT-CONTEXT.md), then the relevant authoritative contracts. Recheck Git and manifests on resumption: this file is a dated checkpoint, not live state.
 
 ## Checkout and release state
 

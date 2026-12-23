@@ -1,8 +1,21 @@
 # P–R closure register
 
-**Status: independent editorial HOLD.** Review artifact `e411d5b7e74113b79d0385c7b4900db71084c7d4` remains at http://127.0.0.1:4300/. The accepted scientific continuity baseline is `9557a3e0e04ef4a873bcd5c660cdab02f0f37740`. This is a reconciliation of instructions and evidence, with no change to the candidate or preview. [Independent reviewer thread](https://chatgpt.com/c/6b2aa2ac-7784-83ed-9958-5038e12ca23b). Exact received reviewer instructions and notes are in the appendix. **Outstanding** means the change or verification has not been demonstrated. **Blocked** means a subsequent stage or candidate row awaits a named prerequisite.
+**Status: scientific scope accepted; final independent editorial decision pending.** The original HOLD was raised against `e411d5b7e74113b79d0385c7b4900db71084c7d4`. The accepted scientific continuity baseline is `9557a3e0e04ef4a873bcd5c660cdab02f0f37740`. [Independent reviewer thread](https://chatgpt.com/c/6b2aa2ac-7784-83ed-9958-5038e12ca23b). Exact received reviewer instructions and notes are in the appendix. The original issue table records receipt of the HOLD. The corrected candidate section records current dispositions. The corrected artifact is live on [localhost:4300](http://127.0.0.1:4300/) for owner review.
 
 Artifact references below are filenames in the local `scientific-baseline-pr/` review workspace. Source paths are relative to the repository. Local technical checks and independent editorial acceptance are separate.
+
+## Corrected candidate and scientific decision
+
+The original HOLD inventory below is preserved as the receipt of instructions. The current corrective source is `e0f1d7e0394161c4d87a65299bc634e8155b53ff`. Final independent editorial verification is a separate outcome.
+
+| Requirements | Current outcome | Source or verification |
+|---|---|---|
+| E1–E4 | Source and rendered evidence corrections passed across all 19 foods. | `docs/foods/`, existing `scripts/probe-food-page-acceptance.mjs`, `scripts/food-page-acceptance-e2e.test.mjs`. Composition and study context moved to applicable sections. The two Rice exceptions were resolved without changing scientific records. |
+| N1–N3 | Scoped editorial corrections complete. | Serving context for all six named foods. Peanuts source-derived amino-acid profile distinguished from raw composition. Parmesan profile in Key Nutritional Highlights. |
+| P1 | Pattern decisions reconciled. | `review/food-pattern-completeness-dispositions.json`. Romaine’s distinct complementarity is retained. Parmesan’s mitochondrial disposition now reflects phosphorus. Reviewed eight patterns for each of the six coverage foods. |
+| S1–S3 | Six independent scope assessments complete. 40 exact food–material–PM bindings approved and integrated locally. | `PR-SIX-FOOD-COVERAGE.md`, `PR-SIX-FOOD-INDEPENDENT-VERDICT.md`, `pr-integrated-40-binding-identities.json`, `system/reviewed-food-targets.json`. Mr Nosey’s verdict `be23598b-b721-57a1-a7a8-625c4e28479e` approves the exact source-matched bindings with qualifications. |
+| BASE / PREP | PASS for source and projection continuity. | All 1,815 previously verified target payloads across the seven mappings retained exactly. 40 approved material-specific targets added. 995 ranked connections, ranking holds, admissions and 188 SEC snapshots preserved. Crab and Salmon Roe retain their previously reviewed correction. |
+| GATE | Local technical and independent editorial outcomes remain separate. | 19/19 canonical and serving-selection checks, 38/38 layout and 38/38 interaction runs, and 12/12 exact binding navigation runs passed. Final independent editorial verdict is pending on the corrected candidate. |
 
 ## Requirements and implementation status
 
