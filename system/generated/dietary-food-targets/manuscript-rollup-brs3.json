@@ -569,7 +569,7 @@
           "weydert_measurement_2010"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -1080,6 +1080,59 @@
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -1467,6 +1520,218 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "mushrooms",
+      "food_title": "White/Button Mushroom",
+      "food_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "range": null,
+          "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "comparison_group": null,
+          "low": 0.0119,
+          "high": 0.0119,
+          "display": "11.9 µg"
+        },
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": "mushrooms → selenium [Mushrooms, white, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F3"
+        ],
+        "citation_keys": [
+          "xia_selenoprotein_2010",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "In selenium-deficient adults, plasma glutathione peroxidase activity levelled off once intake reached about 35 micrograms a day. Intake above that plateau did not raise the enzyme further, and the study did not measure net oxidative pressure."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Selenium",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion."
         }
       ],
       "pm_evidence": {
@@ -2102,7 +2367,7 @@
           "weydert_measurement_2010"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -2802,162 +3067,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1"
-        ],
-        "citation_keys": [
-          "weydert_measurement_2010"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1"
-        ],
-        "citation_keys": [
-          "weydert_measurement_2010"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1"
-        ],
-        "citation_keys": [
-          "weydert_measurement_2010"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -3259,6 +3368,214 @@
       "fm": "BRS3(FM2)",
       "pm": "BRS3-FM2-PM4",
       "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Curated human SOD1 and experimental structural evidence support a structural capacity relationship, not zinc-dependent catalysis identical to copper. Human dietary SOD responses vary by isoform and status; extra zinc can disturb copper availability. No general oxidative-stress improvement or benefit above adequacy is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
       "dietary_input": "Copper",
       "type": null,
       "classification": "direct",
@@ -3500,6 +3817,59 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA SR Legacy, FDC 169993 reports 0.077 mg copper per 100 g edible portion in Chicory roots, raw (Cichorium intybus)."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "uauy_superoxide_1985",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Erythrocyte superoxide dismutase rose after copper repletion in infants with marginal copper status. That does not show that extra copper raises the enzyme when status is already adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Copper",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "liver",
+      "food_title": "Liver (beef)",
+      "food_material": "Beef, variety meats and by-products, liver, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/liver.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
         }
       ],
       "pm_evidence": {
@@ -4095,6 +4465,218 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Erythrocyte superoxide dismutase rose after copper repletion in infants with marginal copper status. That does not show that extra copper raises the enzyme when status is already adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Copper",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": "#food-source-2",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "uauy_superoxide_1985",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Erythrocyte superoxide dismutase rose after copper repletion in infants with marginal copper status. That does not show that extra copper raises the enzyme when status is already adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Copper",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "pistachios",
+      "food_title": "Pistachios",
+      "food_material": "Nuts, pistachio nuts, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pistachios.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "uauy_superoxide_1985",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Erythrocyte superoxide dismutase rose after copper repletion in infants with marginal copper status. That does not show that extra copper raises the enzyme when status is already adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Copper",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, cooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "uauy_superoxide_1985",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Erythrocyte superoxide dismutase rose after copper repletion in infants with marginal copper status. That does not show that extra copper raises the enzyme when status is already adequate."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Copper",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "copper",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Copper",
+          "evidence": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F4"
+        ],
+        "citation_keys": [
+          "uauy_superoxide_1985",
+          "weydert_measurement_2010"
+        ]
+      },
+      "preparation": "boiled",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -4874,60 +5456,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Manganese",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports manganese in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F1",
-          "PM4-F5"
-        ],
-        "citation_keys": [
-          "weydert_measurement_2010",
-          "paynter_manganese_sod_1980"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Manganese",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "manganese",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "rice",
       "food_title": "Rice",
       "food_material": "Brown basmati and white basmati, distinct CoFID entries",
@@ -5446,6 +5974,102 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "comparison_group": null,
+          "low": 0.57,
+          "high": 0.57,
+          "display": "0.57 mg"
+        },
+        {
+          "key": "manganese_cofid_11_867",
+          "label": "Manganese (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "manganese",
+          "value": 0.57,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -5499,6 +6123,330 @@
         "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
       ],
       "missing_ontology_edge": "salmon-roe → manganese [Chum salmon (Oncorhynchus keta), salted roe (ikura); salted]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Manganese",
+          "evidence": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": "#food-source-2",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pistachios",
+      "food_title": "Pistachios",
+      "food_material": "Nuts, pistachio nuts, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pistachios.md#substance_relationships/Manganese",
+          "evidence": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Manganese",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports manganese in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "uncooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, cooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Manganese",
+          "evidence": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Manganese",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "manganese",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "peas",
+      "food_title": "Peas",
+      "food_material": "Peas, green, cooked, boiled, drained, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peas.md#substance_relationships/Manganese",
+          "evidence": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F1",
+          "PM4-F5"
+        ],
+        "citation_keys": [
+          "weydert_measurement_2010",
+          "paynter_manganese_sod_1980"
+        ]
+      },
+      "preparation": "boiled",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human SOD2 requires manganese; dietary depletion experiments measured lower heart and kidney MnSOD activity in rats. This establishes a bounded enzyme-capacity dependency, not a human dose recommendation, universal tissue response, measured net ROS balance or benefit above adequate intake."
+      ],
+      "missing_ontology_edge": null
     },
     {
       "brs": "BRS3",
@@ -6766,6 +7714,58 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "kimchi",
+      "food_title": "Kimchi",
+      "food_material": "Cabbage, kimchi",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/kimchi.md#substance_relationships/Iron",
+          "evidence": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+          "source_reference": "#food-source-5",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "lamb",
       "food_title": "Lamb",
       "food_material": "Lamb, ground, raw",
@@ -7211,110 +8211,6 @@
         ]
       },
       "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Iron",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "iron",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Iron",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports iron in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F6"
-        ],
-        "citation_keys": [
-          "stangl_iron_enzyme_capacity_1998"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM4",
-      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
-      "dietary_input": "Iron",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "iron",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Iron",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports iron in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM4-F6"
-        ],
-        "citation_keys": [
-          "stangl_iron_enzyme_capacity_1998"
-        ]
-      },
-      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -7910,6 +8806,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "comparison_group": null,
+          "low": 2.1,
+          "high": 2.1,
+          "display": "2.1 mg"
+        },
+        {
+          "key": "amaranth_cooked_iron",
+          "label": "Iron",
+          "substance_id": "iron",
+          "value": 2.1,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -7954,6 +8944,110 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Iron",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports iron in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Rat diet and tissue context; the kidney result is not a uniform response across organs or a human intake threshold. Human catalase haem identity supports capacity, not benefit from extra iron. Iron can also promote non-enzymatic oxidation; higher catalase activity is not a clinical benefit."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM4",
+      "biological_mechanism": "Balance reactive oxygen species production and clearance so net oxidative pressure stays within tolerable limits.",
+      "dietary_input": "Iron",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "iron",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Iron",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports iron in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM4-F6"
+        ],
+        "citation_keys": [
+          "stangl_iron_enzyme_capacity_1998"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -8576,7 +9670,7 @@
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
+          "presence_status": "presence_and_amount_supported",
           "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
         }
       ],
@@ -8589,7 +9683,7 @@
           "traber_vitamin_2007"
         ]
       },
-      "preparation": null,
+      "preparation": "toasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -9005,7 +10099,7 @@
           "weitzel_selenium_phgpx_1990"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -9508,6 +10602,58 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -9888,6 +11034,215 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "mushrooms",
+      "food_title": "White/Button Mushroom",
+      "food_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "range": null,
+          "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "comparison_group": null,
+          "low": 0.0119,
+          "high": 0.0119,
+          "display": "11.9 µg"
+        },
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": "mushrooms → selenium [Mushrooms, white, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM5-F3"
+        ],
+        "citation_keys": [
+          "weitzel_selenium_phgpx_1990"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Mouse whole-organ enzyme assays do not identify mitochondrial isoforms, a human food dose or benefit above selenium adequacy. Repletion response depended on dose; antioxidant capacity does not establish clinical prevention."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM5",
+      "biological_mechanism": "Protect membrane fats from oxidative damage so vulnerable polyunsaturated fatty acids remain intact.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion."
         }
       ],
       "pm_evidence": {
@@ -10876,59 +12231,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "potatoes",
-      "food_title": "Potatoes",
-      "food_material": "Potatoes, flesh and skin, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20C",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin C in Potatoes, flesh and skin, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F1"
-        ],
-        "citation_keys": [
-          "packer_direct_1979",
-          "niki_vitamin_2014"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Pulse radiolysis shows ascorbate reacting with the vitamin E radical. It does not show that more vitamin C speeds recycling in people."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM6",
-      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
-      "dietary_input": "Vitamin C",
-      "type": null,
-      "classification": "direct",
-      "canonical_substance_id": "vitamin-c",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "raspberries",
       "food_title": "Raspberries",
       "food_material": "Raspberries, raw",
@@ -11195,7 +12497,7 @@
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "tart-cherry",
-      "food_title": "Tart Cherry",
+      "food_title": "Sour Cherries (Tart Cherries)",
       "food_material": "Cherries, sour, red, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -11383,6 +12685,261 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pulse radiolysis shows ascorbate reacting with the vitamin E radical. It does not show that more vitamin C speeds recycling in people."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin C",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-c",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "brussels-sprouts",
+      "food_title": "Brussels Sprouts",
+      "food_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "range": null,
+          "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy, NDB 11099.",
+          "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "comparison_group": null,
+          "low": 62,
+          "high": 62,
+          "display": "62 mg"
+        },
+        {
+          "key": "vitamin-c_cooked_usda_169971",
+          "label": "Vitamin C (boiled Brussels sprouts)",
+          "substance_id": "vitamin-c",
+          "value": 62,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+          "source_reference": "#food-source-2",
+          "source_note": "USDA SR Legacy, NDB 11099.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+          "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+          "evidence": "USDA SR Legacy, NDB 11099.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "packer_direct_1979",
+          "niki_vitamin_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pulse radiolysis shows ascorbate reacting with the vitamin E radical. It does not show that more vitamin C speeds recycling in people."
+      ],
+      "missing_ontology_edge": "brussels-sprouts → vitamin-c [Brussels sprouts, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin C",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-c",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "peas",
+      "food_title": "Peas",
+      "food_material": "Peas, green, cooked, boiled, drained, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/peas.md#substance_relationships/Vitamin%20C",
+          "evidence": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "packer_direct_1979",
+          "niki_vitamin_2014"
+        ]
+      },
+      "preparation": "boiled",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pulse radiolysis shows ascorbate reacting with the vitamin E radical. It does not show that more vitamin C speeds recycling in people."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin C",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-c",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, flesh and skin, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20C",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170026/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin C in Potatoes, flesh and skin, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "packer_direct_1979",
+          "niki_vitamin_2014"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Pulse radiolysis shows ascorbate reacting with the vitamin E radical. It does not show that more vitamin C speeds recycling in people."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin C",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "vitamin-c",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "potatoes",
+      "food_title": "Potatoes",
+      "food_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/potatoes.md#substance_relationships/Vitamin%20C",
+          "evidence": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F1"
+        ],
+        "citation_keys": [
+          "packer_direct_1979",
+          "niki_vitamin_2014"
+        ]
+      },
+      "preparation": "boiled",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -12005,7 +13562,7 @@
           "source_reference": "#food-source-4",
           "citation_keys": [],
           "relationship_type": "contains",
-          "presence_status": "presence_supported_amount_unavailable",
+          "presence_status": "presence_and_amount_supported",
           "limitations": "Vitamin E is documented in toasted wheat germ; content depends on preparation."
         }
       ],
@@ -12018,7 +13575,7 @@
           "niki_vitamin_2014"
         ]
       },
-      "preparation": null,
+      "preparation": "toasted",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -12748,94 +14305,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM6-F2",
-          "PM6-F3"
-        ],
-        "citation_keys": [
-          "beutler_riboflavin_gr_1969"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "precursor-source",
-      "conversion_pathway": [
-        {
-          "from": "vitamin-b2",
-          "to": "flavin-mononucleotide",
-          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
-          "dependencies": [
-            "Functional RFK",
-            "ATP and divalent metal availability"
-          ],
-          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
-          "evidence": {
-            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
-            "sources": [
-              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
-              "https://www.rhea-db.org/rhea/14357"
-            ]
-          }
-        },
-        {
-          "from": "flavin-mononucleotide",
-          "to": "flavin-adenine-dinucleotide",
-          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
-          "dependencies": [
-            "Functional FLAD1 FAD synthase",
-            "ATP and divalent metal availability"
-          ],
-          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
-          "evidence": {
-            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
-            "sources": [
-              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
-              "https://www.rhea-db.org/rhea/17237"
-            ]
-          }
-        }
-      ],
-      "limitations": [
-        "Human red-cell enzyme evidence supports flavin-dependent capacity. It does not establish neuronal or whole-body recycling flux, benefit above adequacy, or equivalence between an ordinary food and a 5 mg/day supplement."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS3",
-      "fm": "BRS3(FM2)",
-      "pm": "BRS3-FM2-PM6",
-      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
-      "dietary_input": "Vitamin B2",
-      "type": "A",
-      "classification": "derived",
-      "canonical_substance_id": "vitamin-b2",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "supported",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -12954,6 +14423,182 @@
         ]
       },
       "preparation": "raw",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b2",
+          "to": "flavin-mononucleotide",
+          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
+          "dependencies": [
+            "Functional RFK",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
+          "evidence": {
+            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
+              "https://www.rhea-db.org/rhea/14357"
+            ]
+          }
+        },
+        {
+          "from": "flavin-mononucleotide",
+          "to": "flavin-adenine-dinucleotide",
+          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
+          "dependencies": [
+            "Functional FLAD1 FAD synthase",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
+          "evidence": {
+            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
+              "https://www.rhea-db.org/rhea/17237"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Human red-cell enzyme evidence supports flavin-dependent capacity. It does not establish neuronal or whole-body recycling flux, benefit above adequacy, or equivalence between an ordinary food and a 5 mg/day supplement."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin B2",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_material": "Beverages, Protein powder whey based",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Vitamin B2",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F2",
+          "PM6-F3"
+        ],
+        "citation_keys": [
+          "beutler_riboflavin_gr_1969"
+        ]
+      },
+      "preparation": "Beverages, Protein powder whey based",
+      "delivery": "precursor-source",
+      "conversion_pathway": [
+        {
+          "from": "vitamin-b2",
+          "to": "flavin-mononucleotide",
+          "process": "Riboflavin kinase (RFK) phosphorylates riboflavin to FMN using ATP.",
+          "dependencies": [
+            "Functional RFK",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "Enzyme identity does not quantify tissue cofactor supply or flux after a meal.",
+          "evidence": {
+            "statement": "Human RFK catalyses riboflavin phosphorylation; UniProt Q969G6 entry 195 retrieved 2026-10-26, Rhea 14357.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q969G6/entry",
+              "https://www.rhea-db.org/rhea/14357"
+            ]
+          }
+        },
+        {
+          "from": "flavin-mononucleotide",
+          "to": "flavin-adenine-dinucleotide",
+          "process": "FLAD1 FAD synthase adenylates FMN with ATP to form FAD.",
+          "dependencies": [
+            "Functional FLAD1 FAD synthase",
+            "ATP and divalent metal availability"
+          ],
+          "limitations": "FAD production and enzyme loading depend on cellular context; no fixed food-to-FAD yield is inferred.",
+          "evidence": {
+            "statement": "Human FLAD1 catalyses FMN adenylation; UniProt Q8NFF5 entry 182 retrieved 2026-10-26, Rhea 17237.",
+            "sources": [
+              "https://www.uniprot.org/uniprotkb/Q8NFF5/entry",
+              "https://www.rhea-db.org/rhea/17237"
+            ]
+          }
+        }
+      ],
+      "limitations": [
+        "Human red-cell enzyme evidence supports flavin-dependent capacity. It does not establish neuronal or whole-body recycling flux, benefit above adequacy, or equivalence between an ordinary food and a 5 mg/day supplement."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Vitamin B2",
+      "type": "A",
+      "classification": "derived",
+      "canonical_substance_id": "vitamin-b2",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "supported",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Vitamin%20B2",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports vitamin B2 in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F2",
+          "PM6-F3"
+        ],
+        "citation_keys": [
+          "beutler_riboflavin_gr_1969"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "precursor-source",
       "conversion_pathway": [
         {
@@ -13404,7 +15049,7 @@
           "marcocci_selenium_thioredoxin_1997"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -13907,6 +15552,58 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -14287,6 +15984,215 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports selenium in Turkey, whole, meat only, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "mushrooms",
+      "food_title": "White/Button Mushroom",
+      "food_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "range": null,
+          "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation": "cooked",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "comparison_group": null,
+          "low": 0.0119,
+          "high": 0.0119,
+          "display": "11.9 µg"
+        },
+        {
+          "key": "selenium_cooked_usda_169252",
+          "label": "Selenium (boiled white mushrooms)",
+          "substance_id": "selenium",
+          "value": 11.9,
+          "unit": "µg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 169252,
+            "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": "mushrooms → selenium [Mushrooms, white, cooked, boiled, drained, without salt; cooked]"
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM6-F4"
+        ],
+        "citation_keys": [
+          "marcocci_selenium_thioredoxin_1997"
+        ]
+      },
+      "preparation": "toasted",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Culture selenium exposure is not an oral food dose. This supports the thioredoxin arm, not selenium dependence of glutathione reductase, universal tissue recycling flux or benefit above adequacy."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM2)",
+      "pm": "BRS3-FM2-PM6",
+      "biological_mechanism": "Regenerate vitamin and thiol antioxidants across networked systems so endogenous defence capacity is sustained.",
+      "dietary_input": "Selenium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "selenium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Selenium",
+          "evidence": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion."
         }
       ],
       "pm_evidence": {
@@ -14809,6 +16715,60 @@
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/EPA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F1",
+          "PM8-F2"
+        ],
+        "citation_keys": [
+          "serhan_resolvins_2011",
+          "barden_short-term_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM3)",
+      "pm": "BRS3-FM3-PM8",
+      "biological_mechanism": "Shift lipid mediator balance from pro-inflammatory eicosanoids toward pro-resolving signals that terminate inflammation.",
+      "dietary_input": "EPA",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -15006,6 +16966,113 @@
         "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM3)",
+      "pm": "BRS3-FM3-PM8",
+      "biological_mechanism": "Shift lipid mediator balance from pro-inflammatory eicosanoids toward pro-resolving signals that terminate inflammation.",
+      "dietary_input": "EPA",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 876,
+          "high": 876,
+          "display": "876 mg"
+        },
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F1",
+          "PM8-F2"
+        ],
+        "citation_keys": [
+          "serhan_resolvins_2011",
+          "barden_short-term_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
+      ],
+      "missing_ontology_edge": "oysters → epa-eicosapentaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     },
     {
       "brs": "BRS3",
@@ -15511,6 +17578,60 @@
       "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F1",
+          "PM8-F2"
+        ],
+        "citation_keys": [
+          "serhan_resolvins_2011",
+          "barden_short-term_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM3)",
+      "pm": "BRS3-FM3-PM8",
+      "biological_mechanism": "Shift lipid mediator balance from pro-inflammatory eicosanoids toward pro-resolving signals that terminate inflammation.",
+      "dietary_input": "DHA",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -15708,6 +17829,113 @@
         "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS3",
+      "fm": "BRS3(FM3)",
+      "pm": "BRS3-FM3-PM8",
+      "biological_mechanism": "Shift lipid mediator balance from pro-inflammatory eicosanoids toward pro-resolving signals that terminate inflammation.",
+      "dietary_input": "DHA",
+      "type": null,
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        },
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM8-F1",
+          "PM8-F2"
+        ],
+        "citation_keys": [
+          "serhan_resolvins_2011",
+          "barden_short-term_2014"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Five days of 2.4 g a day in healthy adults raised some pro-resolving mediators, not every mediator, and not a disease-resolution outcome."
+      ],
+      "missing_ontology_edge": "oysters → dha-docosahexaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     }
   ]
 }

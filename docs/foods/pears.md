@@ -167,7 +167,7 @@ Pears provide fibre, including pectin, a soluble fibre. In Bartlett pears, resea
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 150 g edible portion of raw pear provides about 4.7 g fibre [[1]](#food-source-1).
+- **Portions & frequency.** A 150 g edible portion of raw pear provides about 4.7 g of fibre, close to a fifth of the EFSA adult adequate intake. Serve it whole or sliced to keep the fibrous flesh in the portion [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -194,17 +194,17 @@ Pears provide fibre, including pectin, a soluble fibre. In Bartlett pears, resea
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Pear fibre and pectin.** The raw pear panel and the Bartlett ripening experiment measure different things [[1]](#food-source-1) [[2]](#food-source-2). Pear pectin can be considered in the context of [microbial fermentation](/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling). The Bartlett study did not use purified citrus pectin and does not establish a pectin dose or a fermentation outcome for this serving.
+
 </FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}
   consolidateByPm
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Whole pears add a different mix of fruit fibres, including pectin, alongside vegetables, pulses and grains."}]}
->
-
-**Pear fibre and pectin.** The raw pear panel and the Bartlett ripening experiment measure different things [[1]](#food-source-1) [[2]](#food-source-2). Pear pectin can be considered in the context of [microbial fermentation](/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling). The Bartlett study did not use purified citrus pectin and does not establish a pectin dose or a fermentation outcome for this serving.
-
-</BiologicalContributions>
+/>
 
 ## References
 

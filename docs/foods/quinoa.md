@@ -96,6 +96,12 @@ main_image: /img/foods/quinoa/quinoa_medium.webp
 legacy_list_image: /img/foods/quinoa/quinoa_thumb.webp
 legacy_main_image: /img/foods/quinoa/quinoa_medium.webp
 nutrition_supplementary_sources:
+  - {"key": "pr_usda_168917_magnesium","label": "Magnesium","substance_id": "magnesium","value": 64.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
+  - {"key": "pr_usda_168917_phosphorus","label": "Phosphorus","substance_id": "phosphorus","value": 152.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
+  - {"key": "pr_usda_168917_copper","label": "Copper","substance_id": "copper","value": 0.192,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
+  - {"key": "pr_usda_168917_manganese","label": "Manganese","substance_id": "manganese","value": 0.631,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
+  - {"key": "pr_usda_168917_vitamin_b9","label": "Vitamin B9 (folate)","substance_id": "vitamin-b9","value": 42.0,"unit": "µg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
+  - {"key": "pr_usda_168917_vitamin_b6","label": "Vitamin B6","substance_id": "vitamin-b6","value": 0.123,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 168917,"record_id": "usda-fdc:168917","source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table","source_reference": "#food-source-4"}
   - key: betaine_mg
     label: Betaine
     value: 630
@@ -175,6 +181,12 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 substance_relationships:
+  - {"substance": "Magnesium","substance_id": "magnesium","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Copper","substance_id": "copper","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Manganese","substance_id": "manganese","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Vitamin B9 (folate)","substance_id": "vitamin-b9","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
+  - {"substance": "Vitamin B6","substance_id": "vitamin-b6","relationship": "contains","description": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Quinoa, cooked","preparation_state": "cooked","source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients","source_reference": "#food-source-4"}
   - substance: Betaine
     relationship: contains
     description: >-
@@ -379,15 +391,19 @@ Quinoa is a seed used like a grain. A cup of cooked quinoa (185 g) provides abou
 
 export const benefitServing = {
   grams: 185,
-  preparation: 'Quinoa, cooked',
+  preparation: "Quinoa, cooked",
   portionSource: {kind: 'source-derived', record: 'usda-fdc:168917', portionId: '83990'},
   observations: {
-    'Indispensable amino-acid supply': {
-      value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-168917').protein_g,
-      unit: 'g protein',
-    },
+    "Indispensable amino-acid supply": {value: frontMatter.nutrition_amino_acid_profiles.find(profile => profile.id === 'usda-sr-168917').protein_g, unit: 'g protein'},
+    "Magnesium": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_magnesium'),
+    "Phosphorus": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_phosphorus'),
+    "Copper": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_copper'),
+    "Manganese": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_manganese'),
+    "Vitamin B9 (folate)": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_vitamin_b9'),
+    "Vitamin B6": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_168917_vitamin_b6'),
   },
 }
+
 
 <FoodPageLeadSections>
 <FoodKeyNutritionalHighlights>
@@ -403,7 +419,7 @@ The cooked profile contains all nine indispensable amino acids. It shows nutrien
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use a cup of cooked quinoa (185 g) as the grain portion in a bowl or salad, or divide it when serving as a side. The cup weight comes from the same USDA cooked record as the protein value [[4]](#food-source-4).
+- **Portions & frequency.** Use a cup of cooked quinoa (185 g) as the grain portion in a bowl or salad, or divide it when serving as a side. The same cooked cup provides about 118 mg of magnesium (34–39% of EFSA adult adequate intakes) and 281 mg of phosphorus (51%). Use a smaller portion when it accompanies another grain or starch [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -436,24 +452,24 @@ The cooked profile contains all nine indispensable amino acids. It shows nutrien
 
 **DHA under review.** The uncooked USDA record contains a DHA observation that still needs independent confirmation. It is withheld from this nutrient panel and from the DHA rankings [[3]](#food-source-3).
 
-</FoodNutrition>
-
-<BiologicalContributions
-  foodId={frontMatter.id}
-  serving={benefitServing}
-  consolidateByPm
-  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1"]}
-  publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "Quinoa supplies the indispensable amino acids the body needs to make and renew its own proteins."}}
-  patternContributions={[
-    {"pattern": "plant-diversity", "explanation": "Quinoa adds a seed eaten as a grain alongside other staples, vegetables and pulses."}
-  ]}
->
+### Composition and source context
 
 **Serving provenance.** USDA assigns 185 g to one cup in its cooked record. The amino-acid profile uses that cooked material. The uncooked mineral panel does not supply a cooked-serving percentage here [[3]](#food-source-3) [[4]](#food-source-4).
 
 **Betaine and fatty-acid records.** USDA’s separate betaine measurement used one sample identified as uncooked through the food-record crosswalk. It is not a cooked-portion value [[5]](#food-source-5).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM","BRS4-FM1-PM1::PM1-DIT-6","BRS3-FM2-PM4::PM4-DIT-3","BRS3-FM2-PM4::PM4-DIT-4","BRS2-FM1-PM1::PM1-DIT-2"]}
+  additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3"]}
+  publicContributions={{"BRS1-FM1-PM1::PM1-DIT-1": "Quinoa supplies the indispensable amino acids the body needs to make and renew its own proteins.","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme that breaks down dopamine and noradrenaline, two chemical messengers.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen.","BRS3-FM2-PM4::PM4-DIT-4": "Manganese is part of an enzyme that helps protect mitochondria from reactive compounds made as cells produce energy.","BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in recycling homocysteine into methionine for methylation.","BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine."}}
+  patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Quinoa adds a seed eaten as a grain alongside other staples, vegetables and pulses."}
+  ]}
+/>
 
 ## References
 

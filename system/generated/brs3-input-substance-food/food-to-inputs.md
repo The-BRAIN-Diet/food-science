@@ -81,13 +81,13 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Kefir | 8 | iron; magnesium; copper; manganese; vitamin-c; vitamin-b2; zinc; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Kidney Beans | 8 | magnesium; iron; vitamin-e; zinc; vitamin-c; vitamin-b2; copper; manganese; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Kidney | 8 | iron; zinc; magnesium; copper; manganese; vitamin-c; vitamin-b2; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Kimchi | 6 | zinc; selenium; vitamin-e; iron; magnesium; copper; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Kimchi | 6 | iron; zinc; selenium; vitamin-e; magnesium; copper; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Lamb | 7 | iron; zinc; vitamin-e; magnesium; copper; manganese; vitamin-b2; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Leeks | 8 | zinc; vitamin-c; vitamin-b2; iron; magnesium; copper; manganese; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Lemon | 8 | vitamin-c; vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Lentils | 9 | cysteine; iron; zinc; vitamin-e; vitamin-b2; copper; manganese; magnesium; vitamin-c; selenium | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
 | Lion's Mane Mushroom | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Liver (beef) | 9 | cysteine; iron; vitamin-c; zinc; selenium; vitamin-e; vitamin-b2; magnesium; copper; manganese | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
+| Liver (beef) | 9 | copper; cysteine; iron; vitamin-c; zinc; selenium; vitamin-e; vitamin-b2; magnesium; manganese | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
 | Lumpfish Roe | 2 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid | BRS3-FM3-PM8 |  |
 | Lupins | 7 | magnesium; iron; zinc; selenium; copper; manganese; vitamin-c; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Mackerel | 10 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; vitamin-e; zinc; iron; magnesium; copper; manganese; vitamin-c; vitamin-b2; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
@@ -107,18 +107,18 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Oregano | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Oyster Mushroom | 6 | copper; iron; magnesium; manganese; zinc; selenium; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Oysters | 9 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; iron; selenium; zinc; magnesium; copper; manganese; vitamin-b2; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
-| Parmesan Cheese | 7 | vitamin-e; copper; manganese; vitamin-b2; iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Parmesan Cheese | 7 | vitamin-b2; selenium; zinc; vitamin-e; copper; manganese; iron; magnesium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Parsley | 8 | vitamin-c; vitamin-e; zinc; iron; magnesium; copper; manganese; vitamin-b2; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Peanuts | 7 | magnesium; copper; manganese; zinc; vitamin-e; vitamin-b2; iron; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Pears | 8 | iron; magnesium; zinc; copper; manganese; selenium; vitamin-c; vitamin-b2; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Peas | 8 | iron; magnesium; copper; manganese; vitamin-c; vitamin-b2; vitamin-e; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Peas | 8 | manganese; vitamin-c; iron; magnesium; copper; vitamin-b2; vitamin-e; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Peppermint | 6 | iron; magnesium; copper; manganese; vitamin-c; vitamin-b2; zinc | BRS3-FM2-PM4; BRS3-FM2-PM6 |  |
-| Pistachios | 8 | iron; vitamin-c; vitamin-e; selenium; zinc; copper; manganese; magnesium; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Pistachios | 8 | copper; manganese; magnesium; iron; vitamin-c; vitamin-e; selenium; zinc; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Pomegranates | 8 | vitamin-c; vitamin-e; iron; magnesium; copper; manganese; vitamin-b2; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Pork | 9 | cysteine; zinc; vitamin-e; iron; magnesium; copper; manganese; vitamin-c; vitamin-b2; selenium | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
-| Potatoes | 8 | vitamin-c; vitamin-e; vitamin-b2; magnesium; manganese; copper; iron; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Pumpkin Seeds | 9 | magnesium; iron; zinc; vitamin-e; vitamin-c; copper; manganese; vitamin-b2; selenium; glycine | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
-| Quinoa | 7 | magnesium; iron; manganese; zinc; vitamin-b2; copper; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Pork | 9 | selenium; vitamin-b2; cysteine; zinc; vitamin-e; iron; magnesium; copper; manganese; vitamin-c | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
+| Potatoes | 8 | copper; vitamin-c; vitamin-e; vitamin-b2; magnesium; manganese; iron; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Pumpkin Seeds | 9 | manganese; copper; magnesium; iron; zinc; vitamin-e; vitamin-c; vitamin-b2; selenium; glycine | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 | BRS3(KC1) |
+| Quinoa | 7 | magnesium; copper; manganese; iron; zinc; vitamin-b2; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Radicchio | 8 | zinc; selenium; copper; manganese; iron; magnesium; vitamin-c; vitamin-e; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Raspberries | 8 | vitamin-c; zinc; selenium; vitamin-e; vitamin-b2; copper; manganese; iron; magnesium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Rice | 7 | manganese; magnesium; selenium; vitamin-e; iron; copper; vitamin-b2; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
@@ -127,7 +127,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Saffron | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Sage | 3 | iron; magnesium; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Salmon Roe | 9 | epa-eicosapentaenoic-acid; dha-docosahexaenoic-acid; iron; copper; vitamin-c; vitamin-b2; vitamin-e; zinc; magnesium; manganese | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
-| Salmon | 11 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; selenium; zinc; vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; vitamin-c; glycine | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 | BRS3(KC1) |
+| Salmon | 11 | epa-eicosapentaenoic-acid; dha-docosahexaenoic-acid; selenium; zinc; vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; vitamin-c; glycine | BRS3-FM1-PM1; BRS3-FM1-PM2; BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 | BRS3(KC1) |
 | Sardines | 9 | dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; selenium; vitamin-e; zinc; copper; manganese; iron; magnesium; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
 | Sauerkraut | 8 | vitamin-e; zinc; vitamin-c; vitamin-b2; iron; magnesium; copper; manganese; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Scallops | 8 | selenium; dha-docosahexaenoic-acid; epa-eicosapentaenoic-acid; vitamin-b2; iron; magnesium; copper; manganese; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6; BRS3-FM3-PM8 |  |
@@ -146,7 +146,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Sweet Potatoes | 8 | vitamin-c; selenium; zinc; vitamin-e; iron; magnesium; copper; manganese; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Swiss Chard | 8 | magnesium; iron; copper; manganese; vitamin-c; vitamin-b2; zinc; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Tahini | 7 | vitamin-e; selenium; zinc; vitamin-b2; iron; magnesium; copper; manganese | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Tart Cherry | 7 | vitamin-c; vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Sour Cherries (Tart Cherries) | 7 | vitamin-c; vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Tempeh | 5 | magnesium; copper; iron; manganese; vitamin-b2; zinc | BRS3-FM2-PM4; BRS3-FM2-PM6 |  |
 | Thyme | 8 | zinc; iron; magnesium; copper; manganese; vitamin-b2; selenium; vitamin-e; vitamin-c | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Tofu | 7 | magnesium; copper; iron; manganese; selenium; vitamin-c; vitamin-b2; zinc | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
@@ -161,7 +161,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Wasabi | 6 | zinc; vitamin-c; vitamin-b2; iron; magnesium; copper; manganese | BRS3-FM2-PM4; BRS3-FM2-PM6 |  |
 | Watercress | 8 | vitamin-c; zinc; selenium; copper; manganese; iron; magnesium; vitamin-e; vitamin-b2 | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Watermelon | 8 | vitamin-c; iron; magnesium; copper; manganese; vitamin-b2; zinc; selenium; vitamin-e | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Wheat Germ | 7 | vitamin-e; vitamin-b2; iron; magnesium; copper; manganese; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Wheat Germ | 7 | manganese; magnesium; selenium; zinc; vitamin-e; vitamin-b2; iron; copper | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Wheat | 7 | magnesium; iron; zinc; vitamin-e; vitamin-b2; copper; manganese; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
-| Whey Protein | 5 | iron; magnesium; copper; vitamin-b2; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
+| Whey Protein | 5 | vitamin-b2; magnesium; iron; copper; zinc; selenium | BRS3-FM2-PM4; BRS3-FM2-PM5; BRS3-FM2-PM6 |  |
 | Whole Grains | 2 | magnesium; iron; zinc | BRS3-FM2-PM4 |  |

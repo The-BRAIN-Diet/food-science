@@ -2,7 +2,7 @@ import {reuseInputMappingArtifact} from './input-mapping-artifact.mjs';
 import {resolveAminoAcidProfileSources} from '../../src/lib/aminoAcidProfileSources.mjs';
 import {resolveAggregateFoodSources} from '../../src/lib/aggregateFoodComposition.mjs';
 import {createHash} from 'node:crypto';
-import {projectFoodTargets} from '../../src/lib/foodTargetTraceability.mjs';
+import {projectFoodTargets, requiresReviewedFoodTargets} from '../../src/lib/foodTargetTraceability.mjs';
 import {historicalAdmission} from './dietary-input-governance.mjs';
 /** Generated joins only. PM/KC admissions, substance registry and food composition remain authoritative. */
 import fs from 'node:fs';
@@ -317,6 +317,9 @@ function computeInputSubstanceFood(root, {brs, additionalSubstanceIds, includePr
     const reviewedFile=path.join(root,'system/reviewed-food-targets.json');
     const reviewedTargets=fs.existsSync(reviewedFile) ? JSON.parse(fs.readFileSync(reviewedFile,'utf8')) : {};
     for (const [slug, review] of Object.entries(reviewedTargets)) {
+        if (review.bindingScope !== undefined && review.bindingScope !== 'listed-inputs') {
+            throw Error('Unknown reviewed food binding scope: ' + slug);
+        }
         const {nutrition_source,nutrition_per_100g,nutrition_supplementary_sources,substance_relationships} =
             matter(fs.readFileSync(path.join(root,'docs/foods',slug+'.md'),'utf8')).data;
         const source = {nutrition_source,nutrition_per_100g,nutrition_supplementary_sources,substance_relationships};
@@ -325,7 +328,7 @@ function computeInputSubstanceFood(root, {brs, additionalSubstanceIds, includePr
     }
     const foodTargets=projectFoodTargets({relationships,substances,research,foodSources,reviewedTargets});
     relationships.splice(0,relationships.length,...foodTargets.relationships);
-    const views = relationships.map(r => { const foods = r.substance_id ? bySub.get(r.substance_id) || [] : [], selected = selectQuantified(foods); return { ...r, foods, selected, qualitative_sources: selected.other_sources, pattern_candidates: r.input_type === 'dietary pattern' ? patternCandidates : [], gap: r.dietary_input !== true ? null : !r.substance_id ? (r.input_type === 'dietary pattern' ? 'Meal pattern retained; ingredient composition candidates available, no accepted meal-rule-to-food mapping.' : r.identity_status === 'pool' ? null : 'Identity/compound-class mapping unresolved; no dietary equivalent inferred.') : !foods.length ? 'No supported canonical food-source record found.' : null }; });
+    const views = relationships.map(r => { const foods = requiresReviewedFoodTargets(r.id) ? r.food_targets : r.substance_id ? bySub.get(r.substance_id) || [] : [], selected = selectQuantified(foods); return { ...r, foods, selected, qualitative_sources: selected.other_sources, pattern_candidates: r.input_type === 'dietary pattern' ? patternCandidates : [], gap: r.dietary_input !== true ? null : !r.substance_id ? (r.input_type === 'dietary pattern' ? 'Meal pattern retained; ingredient composition candidates available, no accepted meal-rule-to-food mapping.' : r.identity_status === 'pool' ? null : 'Identity/compound-class mapping unresolved; no dietary equivalent inferred.') : !foods.length ? 'No supported canonical food-source record found.' : null }; });
     const rows = views.flatMap(r => (r.foods.length ? r.foods : [null]).map(f => ({ ...r, foods: undefined, selected: undefined, qualitative_sources: undefined, pattern_candidates: undefined, row_id: r.id + '::' + (f?.id || 'gap'), food: f })));
     for (const r of views)
         if (r.gap)

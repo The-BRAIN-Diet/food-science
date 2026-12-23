@@ -263,6 +263,7 @@ substance_relationships:
     material_limitations: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_review_candidates: []
 nutrition_amino_acid_profiles:
+  - {"id": "usda-sr-172430", "material": "Peanuts, all types, raw", "preparation": "raw", "food_group": "plant", "basis": "per 100 g edible portion", "unit": "g", "source": {"database": "USDA FoodData Central SR Legacy, April 2018", "fdc_id": 172430, "source_url": "https://fdc.nal.usda.gov/food-details/172430/nutrients", "download_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"}, "protein_g": 25.8, "protein_source_row_id": "1694539", "amino_acids": {"tryptophan": {"value": 0.25, "source_row_id": "1694524", "nutrient_id": "1210", "data_points": 128, "derivation_id": null}, "threonine": {"value": 0.883, "source_row_id": "1694525", "nutrient_id": "1211", "data_points": 144, "derivation_id": null}, "isoleucine": {"value": 0.907, "source_row_id": "1694547", "nutrient_id": "1212", "data_points": 140, "derivation_id": null}, "leucine": {"value": 1.672, "source_row_id": "1694548", "nutrient_id": "1213", "data_points": 140, "derivation_id": null}, "lysine": {"value": 0.926, "source_row_id": "1694549", "nutrient_id": "1214", "data_points": 147, "derivation_id": null}, "methionine": {"value": 0.317, "source_row_id": "1694526", "nutrient_id": "1215", "data_points": 22, "derivation_id": null}, "phenylalanine": {"value": 1.377, "source_row_id": "1694527", "nutrient_id": "1217", "data_points": 141, "derivation_id": null}, "valine": {"value": 1.082, "source_row_id": "1694551", "nutrient_id": "1219", "data_points": 141, "derivation_id": null}, "histidine": {"value": 0.652, "source_row_id": "1694553", "nutrient_id": "1221", "data_points": 140, "derivation_id": null}}, "portion": {"label": "1 oz", "source_row_id": "90608", "source_grams": 28.35, "multiplier": 1}, "rank_eligible": false, "limitations": "The USDA household measure is distinct from the illustrative 30 g raw serving. Values are composition, with no digestibility adjustment."}
   - id: usda-sr-173806
     material: Peanuts, all types, dry-roasted, without salt
     preparation: dry-roasted
@@ -369,14 +370,14 @@ export const benefitServing = {grams: 30, preparation: 'raw peanuts', portionSou
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
-The peanut panel records lysine, leucine and several other indispensable amino acids [[2]](#food-source-2).
+The raw peanut profile (FDC 172430) supports the 30 g serving used in Health Benefits [[2]](#food-source-2). The [USDA dry-roasted, unsalted profile (FDC 173806)](https://fdc.nal.usda.gov/food-details/173806/nutrients) is shown separately.
 
 </FoodAminoAcidProfile>
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try a small handful as a snack or chopped over a bowl. The 30 g figures use raw peanuts; roasting and added salt can change the panel [[2]](#food-source-2).
+- **Portions & frequency.** A small 30 g handful of raw peanuts provides about 7.7 g of protein, 50 mg of magnesium and 72 µg of folate. That is about 14–17% of EFSA’s adult magnesium adequate intakes and 22% of its adult folate reference intake. Choose unsalted peanuts to add these nutrients without extra salt, and use the pack label when comparing roasted products [[2]](#food-source-2).
 - **Peanut allergy.** If you have a peanut allergy, check labels for peanuts and ask about them in prepared foods. Groundnut is another name for peanut [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
@@ -404,6 +405,12 @@ The peanut panel records lysine, leucine and several other indispensable amino a
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Raw and roasted composition.** This serving calculation uses raw peanut kernels [[2]](#food-source-2). The cited CoQ10 table compiles a separate estimate of about 0.8 mg per ounce of roasted peanuts [[1]](#food-source-1). It does not establish a raw-kernel value.
+
+**Choline source.** The separate phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -422,13 +429,7 @@ The peanut panel records lysine, leucine and several other indispensable amino a
   "BRS4-FM2-PM5::PM5-DIT-MN": "Manganese helps an antioxidant enzyme protect mitochondria, where cells produce much of their ATP."
 }}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Peanuts add a legume eaten as a kernel alongside the different plant foods in grains, leafy greens and roots."}]}
->
-
-**Raw and roasted composition.** This serving calculation uses raw peanut kernels [[2]](#food-source-2). The cited CoQ10 table compiles a separate estimate of about 0.8 mg per ounce of roasted peanuts [[1]](#food-source-1). It does not establish a raw-kernel value.
-
-**Choline source.** The separate phosphatidylcholine observation reports choline moiety rather than intact phosphatidylcholine mass [[6]](#food-source-6).
-
-</BiologicalContributions>
+/>
 
 ## References
 

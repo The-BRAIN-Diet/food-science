@@ -27,7 +27,7 @@
     ]
   },
   "publication_exclusions": [],
-  "snapshot_id": "eb9b5241c6ea5cd04c623ed82c94685bce975c3f969b78501a75779e2a3a407d",
+  "snapshot_id": "90e92c9a71165b8bde54e950b94af4ab8690707903f1f865fbfe4a60f91c0582",
   "policy": {
     "version": "2026-11-11-reference-pool-v1",
     "maximum": 10,
@@ -81,10 +81,10 @@
     "docs/biological-targets/brs1/sm/brs1-sm-snp2-apoe4-omega-3-brain-delivery-sensitivity.mdx": "927002997049110e387808508d9ad3b9db944b6c289a5c41e66bf681fd79764e",
     "docs/biological-targets/brs2/fm1/brs2-fm1-methylation-cycle-efficiency.mdx": "f98b56c59e8f232e5af93b171e780141ebe1aea74d0cb5b344cf00317af68a8a",
     "docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation.mdx": "99912e58dc747a9adc54919004af1ecab3c034b20ee1899e67a73354a9d1fe5e",
-    "docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation.mdx": "f83d95bed27ddfdadc12a1305acd3af8b6881b1d4e0ac0f96b02f5d93a091ddd",
+    "docs/biological-targets/brs2/fm1/brs2-fm1-pm2-betaine-bhmt-remethylation.mdx": "40505068f14f4d8f6f69b3cd3cf87ff0e6c8801962d3ed12064ba59e5d8f68fb",
     "docs/biological-targets/brs2/fm1/brs2-fm1-pm3-same-synthesis.mdx": "01a0fed11e68f2c22c5b8aade780003d32fc9afa491e0bd3384eaa5067aa1599",
-    "docs/biological-targets/brs2/fm1/brs2-fm1-pm4-methionine-cycle-flux.mdx": "dbf16725bbe8f780e9991d5cc5f5d5dc5b7e763bdb31e4e7d9ec28da5c34a114",
-    "docs/biological-targets/brs2/fm2/brs2-fm2-pm5-transsulfuration-pathway.mdx": "cdd3f5a92e7e060e3cb21782adb07d5c8070fa79126c20dcd903600bc3c6aff0",
+    "docs/biological-targets/brs2/fm1/brs2-fm1-pm4-methionine-cycle-flux.mdx": "ffefaff7a44e6e679fe665e716b524e4eb8252b436c1aedf5a526b19e31cbf5a",
+    "docs/biological-targets/brs2/fm2/brs2-fm2-pm5-transsulfuration-pathway.mdx": "5915cc41eed5ee5c348e933e21be957a09b62f61cfc17d37771404c9bb097e8b",
     "docs/biological-targets/brs2/fm2/brs2-fm2-pm6-glutathione-synthesis.mdx": "1fb12ab4abf5c7437d820066923947aa4790d4360b43accf3a0758c62ced32f8",
     "docs/biological-targets/brs2/fm2/brs2-fm2-transsulfuration-redox-coupling.mdx": "8648e0fb6341891df9f3620fad8fd2415286d13bbf47dae28ce33b9edd2b10e4",
     "docs/biological-targets/brs2/fm3/brs2-fm3-methylation-membrane-coupling.mdx": "f3948e9e4cd91ba30b8d9a8f88af4e20d0b32f6a6990060534588300940d1b23",
@@ -131,7 +131,7 @@
     "docs/biological-targets/brs5/fm3/brs5-fm3-gut-vagal-neuromodulation-and-ens-signalling.mdx": "290ee66e54e9d569fa07b0240a1fd0ef53216bce5c5088c0f1761c815b7122db",
     "docs/biological-targets/brs5/fm3/brs5-fm3-pm7-vagal-ens-signalling-modulation.mdx": "20b3dc09cc4a0165b7ed0cb0a662c8d244f255753baf6dd53c0eb187ddfce089",
     "docs/biological-targets/brs5/fm3/brs5-fm3-pm8-neurotransmitter-precursor-biotransformation-and-availability.mdx": "cff7af524d7634c92bab8065f3634143b3dcadaa4d6af9aa4dfab64a704f1ce2",
-    "docs/biological-targets/brs5/kc/brs5-kc1-fermentable-fibre-availability.mdx": "a42bbe3b360459dc795e4345e54a0b21ab43932b592c12b8238d28e24c8524b4",
+    "docs/biological-targets/brs5/kc/brs5-kc1-fermentable-fibre-availability.mdx": "da272865773adec5b6d1bd2809eeca0a49e5456e4d548ddae827782fd458fd6b",
     "docs/biological-targets/brs5/kc/brs5-kc2-polyphenol-and-plant-diversity-input-availability.mdx": "38c506915dd92936cae392d552624ad76417e5c2febd0b08bb5b10128bb0b7bc",
     "docs/biological-targets/brs6/fm1/brs6-fm1-glycaemic-insulin-stability-and-cognitive-energy-availability.mdx": "70469c3dddf764761b36bc0823695e3976cbc3e4641f1198558dc7c936ddd8bd",
     "docs/biological-targets/brs6/fm1/brs6-fm1-pm1-glucose-appearance-kinetics.mdx": "9eec2ebb664bf4aabe4123660374667b31412a4cb84e5f28975440e31bed02ed",
@@ -148,184 +148,184 @@
     "docs/biological-targets/brs6/fm4/brs6-fm4-stress-inflammation-metabolic-load-allocation.mdx": "f06df2c6093bad013e12b04e4cedb6405f31917487dfa360e040f6f0371f3d6d",
     "docs/biological-targets/brs6/kc/brs6-kc1-glucose-energy-substrate-availability.mdx": "39a8eba3970ff17eb7b66557635867291a05f4afffe6ac419055dafbb266547d",
     "docs/biological-targets/brs6/kc/brs6-kc2-stress-response-micronutrient-and-lipid-sufficiency.mdx": "7a9b71216e7c88c641265da80022c74521a6c4738e6582469b396680b886ec1c",
-    "docs/foods/algal-oil.md": "f255695d1cdf58cb48d5c3778b365da5a946fce1a748d65bea6f232f089e74f1",
-    "docs/foods/almonds.md": "7b81a4807f71d26c8e035fcb7999b60ae68c4fd091723611123e18aaca62f4b0",
-    "docs/foods/amaranth.md": "098338cc18fd08b314163f7d45c6a68fe02da8812893337f2c8e78429a6e1da4",
-    "docs/foods/anchovies.md": "9d24ceda6d2f11eb1fb72501fbf47d0215326bf2f618086ab32f139b293454a5",
-    "docs/foods/apples.md": "42130e76744ebc8326857df3972f7c8c74ca389769900f584bbd740c81574b14",
-    "docs/foods/asparagus.md": "bf877413f1b6213baf435e4bb01e237c0704b02228cb8ce1533616fd3acc4b85",
-    "docs/foods/aubergine.md": "9ade9c911f4671e35826f9b8e6f1ac3bdbae5fd1a71cf2ae15c4631a2dcfc779",
-    "docs/foods/avocado-oil.md": "844c5add337e6e663dd3b360686e0146794bff8eab5cc8d7b2b54a2bd9866906",
-    "docs/foods/avocado.md": "b084541ed36c9f7b7eec9fa85c1643088e25585a215a9ead34409a84a0768e1d",
-    "docs/foods/bananas.md": "e011e41b10ce14bd57c919599c2cc850f34f70a3ed98a4d41d3d2d8e60de87f9",
-    "docs/foods/barley.md": "2c4366850148d17e0605a350e7abbc829c8f355aa586dc5ceb7424f00d65f0b9",
-    "docs/foods/beef.md": "c26b4a4a3845c0cf9eed9a8c4a44bf55a16f678d948fc1632157b25044cb178e",
-    "docs/foods/beetroot.md": "7752ec20bac17df6044629ddf9bc068b4a99bac92ab340d55edfbd1a2f37ab1f",
-    "docs/foods/bell-peppers.md": "79b4d3c136e12655f28dc7272c3590e95cbdc215da01bcc15df0f48dfcf840df",
-    "docs/foods/black-beans.md": "b1566f4c9c7f569e7617b8fe4f4e0625de0caf8ff9076c43c692ce539abf90de",
+    "docs/foods/algal-oil.md": "b8681bec2ab916266ee5ea8bc3accb1ba8e720fcf6fbeed9064c2ffb82d6de1c",
+    "docs/foods/almonds.md": "bf41ed4041d9f8ac08c65ab5e509a8b871f43a35c3157e9e1ee3a528c96277bd",
+    "docs/foods/amaranth.md": "37ced8ef50110c662ad655213409adecc010ab40fccb5386a19b092b0badf11a",
+    "docs/foods/anchovies.md": "ba9aeb71ec92eb6cb079956aaeec34b7915322b5bffb5f1d7e24ac4ac97f1972",
+    "docs/foods/apples.md": "1a0c5c6216636ee1b8841d7fdef2453b00c6c4c15403b3d8f16b4703a775ce5c",
+    "docs/foods/asparagus.md": "5c6377ca41553cd275efd94add03a73e3b0a15a084c1d33a341b72d846a5f503",
+    "docs/foods/aubergine.md": "456141eaad40db2c4907885d4543f2bf849755c183fa915cc1422ae78c03afc5",
+    "docs/foods/avocado-oil.md": "d34d8c9e496004d6cad26d27c222306bec24b29f19b8500921433723867d08dc",
+    "docs/foods/avocado.md": "21df0e4d7a22099839733387b8cbb33a252f3d7b40573116b4d7ea978b0f978b",
+    "docs/foods/bananas.md": "cdc020418de873d86ad7f1f61b8859d3900a01c719fbc8334b40a0d4d8fcfb11",
+    "docs/foods/barley.md": "16aecfc64d40ad82bb7cc9b527929db946e0396b59ad058beab433b86485a808",
+    "docs/foods/beef.md": "21c95f14da3b6d3618fe182d5893d94a9ca1c306547db54f16bc698edc0189ff",
+    "docs/foods/beetroot.md": "8268a5d7e45e6d1984d8fbaa73972123f2b38c30d1be985aa7e4b93ccadafa0c",
+    "docs/foods/bell-peppers.md": "6067d289efcf8b3603b7609461c164da5cfcecffd54bc9d8f9065e00c25bccac",
+    "docs/foods/black-beans.md": "f1b99875608a867dd25ba1774f2e93eea21aea0eb17c6f8a9612c00455be3f8a",
     "docs/foods/black-goji.md": "7eb988fcb96d705c3eb8eb7db9abebd238e7fe06d1b80d8e7322f8174b740a93",
-    "docs/foods/black-pepper.md": "eda277d42beb37def8490f33fc68a529227651c97d805f48530e6eab1c7ae84e",
-    "docs/foods/black-tea.md": "1b69044df73f5349c6ded23cd2f988c2f83efe0d168d0035e3848ac205c7608c",
-    "docs/foods/blueberries.md": "0bf20367d471a80873c737da9238849d562af8eaebc6e34351b8343c9054aa7b",
-    "docs/foods/brazil-nuts.md": "a49587ffc729bbf149d8dcc354ffa1c79df12706c7def4b19ec39bfac46eef36",
-    "docs/foods/broccoli-sprouts.md": "d2a8c916b3a5a73c5839fed8d52fe5a25c102a27a0b5825de3f73d6eddaecf36",
-    "docs/foods/broccoli.md": "c6a197ad59e3b18aa5829051c18a5f3d71a4dff27fbe00d8e09f196d7052b2f4",
-    "docs/foods/brussels-sprouts.md": "eb1a9dc4f7ea86ae94c91f88f5bc965ac5613fad50bfed7a3e609a6958f602cf",
-    "docs/foods/buckwheat.md": "e199ae7c9b6d77efd0f969ac22a0aefc513ab6050a3801701310b8dcd47269ca",
-    "docs/foods/butter.md": "32b5e2f9e2eb1b29f85218205541dfdb58ebed8a24d6593ebf262a67dae48b9b",
-    "docs/foods/cabbage.md": "296893bcd49ab2e93dee7f7e9c76a4a46bfa62c251eb4b7cde02f97f0212e7eb",
-    "docs/foods/cacao-nibs-raw.md": "022d93c89c1877bb40cc8976dba4a2b43fc46522cdb63921231802b1d9179eee",
-    "docs/foods/cacao-powder.md": "bfb8c6ac1afc4fd7574333f2d6e2ba04d4561a26403586ec9f333aec8213dd48",
-    "docs/foods/capers.md": "41f62a435eb513d9f511ace64f912b5679f14994a03b8bec95da05547966a85e",
-    "docs/foods/carrots.md": "a5ddce0fd728b8b78bed536ac1a3fe32ecc21837b19025cc7b031fe71cf7c1fe",
-    "docs/foods/cashews.md": "1f4e96a17694d43b8f984bafc362a382b636ca5dc2ef6ff91c2484035ee4f989",
-    "docs/foods/cauliflower.md": "09744fdf5ba1b5b2f86fcb4244d533ff46410207312986021fc5203019a6c76b",
-    "docs/foods/chamomile-tea.md": "3751f76cc68492cb95e66ec19a113b06b27590d762021be45126a015d2f5ed81",
-    "docs/foods/cheddar-cheese.md": "7d81d6bd0367abf39f8ca033e1405cf5c367b451c8b0cdb205b66f4e6b6b9d73",
-    "docs/foods/cherries.md": "f804e7fa32b944c0080d21ecc70ca989bc363e4a9b44f118d54a76352b8fc167",
-    "docs/foods/chia-seeds.md": "8ed825d6c108a9d3dd570fa09cbfb5f08b275c824b13f81e474a83a3653cf000",
-    "docs/foods/chicken-liver.md": "b8c2d0bb983276ae1cca3e9d1f2aea6c44b2bf36373013459d8021279017cd88",
-    "docs/foods/chicken.md": "6805e12aa0671ae0464deaa85d1abdcabe635afed33fcd27e5e5d2b567f91bd1",
-    "docs/foods/chickpeas.md": "04f20350fa4bfcafc15894f191371796931f163f6165840857f459197c29cb54",
-    "docs/foods/chicory-root.md": "ff6c31416cc344ab32678f94dd1d753acae5a9fb9c5fd8ee8a7787780a466683",
-    "docs/foods/chlorella.md": "4ae829e936f8bac441b2e543ec6a6a784dd95d83e8ce9821872e91dadf2309b7",
-    "docs/foods/cilantro.md": "3b0fb7a49332b9a419b48b084d443ecaa2407c2b1a5dae85f397875208585ea9",
-    "docs/foods/cinnamon.md": "795b6bb43fae9ad7f264f2abbdfea84f57b4b6c0e1356c3da7eec3674c5fd530",
-    "docs/foods/clams.md": "4d22fe2a77c55ca3e5b618d27fa36a09f31dac4db5640ae08d23cad6da170c92",
-    "docs/foods/cloves.md": "bc5f541ff037b370388cee00be8d6012cfe4908ee87029301624f03fc3edaa11",
-    "docs/foods/cockles.md": "929174a7f8781c6ead734efee988033885904dabea8bb142fe9ba347b3059cb2",
-    "docs/foods/cocoa.md": "4d8372e4236909796749e3aebdef0eb0e4fb79e6fbb8167cd79f076594155df8",
-    "docs/foods/coconut-oil.md": "8f6abf5eae55dd195e1bd603ff16e4298235afeea8230d7f29d9fe1a98574782",
-    "docs/foods/cod.md": "1a9ea3d05add509a6c2641ee29e6e7ac3a0398e283c96a4733030daf49333a03",
-    "docs/foods/coffee.md": "eefb93d65edbd3e4bfa7a898497be4610523cd242c8d9e58cd9f372d864aae8f",
-    "docs/foods/cordyceps-mushroom.md": "3ca3554ed4baaf22ea50022007d3c8b0bfe44012955ea7ad815e05e9dbef9620",
-    "docs/foods/corn.md": "5ea844dde0292fa0f42313ce82a94e7b56576f1e042b54b7f90db5d0cd713be6",
-    "docs/foods/crab.md": "494293bd30ef7dbc9f7473762d5c29841b574cb70c01d7069a652e417838ec57",
-    "docs/foods/cranberries.md": "301d7d8ea9a0e82b264431c33671cc803da722aa497a729e2f7cf97c21f7aa8b",
-    "docs/foods/cucumber.md": "e1a237f8067289087b2e4bfce42501e211aee2357d670a98e87ce091ecb7b509",
-    "docs/foods/dandelion-greens.md": "406d770d9700754c41bf9b0c5164211c220d38093bb2fa5200111bcefc94ae4b",
-    "docs/foods/dark-chocolate.md": "1ea6d6f8608509081144e7c3951acaebb4e2b0eeefbb7ffe86c4ad6dfc1f8173",
-    "docs/foods/dark-meat-poultry.md": "12fafcc9126413b08d3df3434cf517c0d186e3ed25c07c2856b8016ed0337543",
-    "docs/foods/duck-fat.md": "3de6ce22e073d42d4aeb457bbf4691f820fdb26b680ef77537f37a4a302639d3",
-    "docs/foods/early-harvest-olive-oil.md": "6b06182c35a84473668140db9ee50bb5bc1858e251ddeac027709f074c087597",
-    "docs/foods/edamame.md": "e2611991b347148cc1cdc2359435cdcc8c74318a6bb54d51b58bddcafa9d4bc0",
-    "docs/foods/egg-yolks.md": "8540f2ba0fa317adc930ef711b94f47fdee58146e713958586cda5cb3d7c5f71",
-    "docs/foods/eggs.md": "def145b7349d65c806d65b4ce9db5241aef6f6a7e6038056d8ad4edd860e5d6f",
-    "docs/foods/extra-virgin-olive-oil.md": "1d22ce73bcbf5a9e421abd57d60a11b69688c43f0a788d7b04ef4e887a6445b9",
-    "docs/foods/fermented-hot-sauce.md": "ed2af21c08ec4bd30cf2a375b7236c8d245ce460d01bd333c573080293eb0f6c",
-    "docs/foods/fermented-vegetables.md": "278c4402423c9c3083a1b5a79cd99adaa8b01a1a79778b46619eea62282c6f7b",
-    "docs/foods/flax-seeds.md": "adbbdfdfceef73ee61dc627933784dc7b6f58e8779f2261c34af5da6142d1d00",
-    "docs/foods/fortified-plant-milks.md": "2c73dca5ecd8040e25afdd130d6e1e0d2d9958d6c93f3e142c701557ad1c5ab5",
-    "docs/foods/garlic.md": "cd40985bfde9349dcb116d8750a60c2cf1ae7bc49609230009f0bc56c9379ecf",
-    "docs/foods/ghee.md": "d445dd844d27bde068e66be2920b392f5bd442c786d2fbccc729dc8c18cb6c70",
-    "docs/foods/ginger.md": "b64b7f5b15cdda1438c94cb3c44eae2e2db8711e4f723bebf3a7b806a5a0fabe",
-    "docs/foods/grapes.md": "285cc63e31aadc71ea5242872a01b6563af45c6e276215495a28bcb59fbbf8be",
-    "docs/foods/grass-fed-butter.md": "02f8538a8b087dd4a145eb02a86ec7af15ef87d083232c544bb7e653a9dffb9a",
-    "docs/foods/greek-yogurt.md": "f84881f44a9cc735b26a11b1078cec94e9be2968d04c7e525520482348b41c25",
-    "docs/foods/green-tea.md": "979b1226fc181e77980e470a5cce03bdc0d89e351ba38318600ac2af78d8f447",
-    "docs/foods/heart.md": "f6889d968443da7deda7b92488b574020a880f1e5e3bfb2ea02f2a85165d068a",
-    "docs/foods/herring.md": "12cc6ca61d04894cbc87029721368a26057d6bb1c70fd8d2a885b384494b11c1",
+    "docs/foods/black-pepper.md": "297e0bb06d85ea0a1a383187fc17e35469bb3f68106b7e84766573d1b82d36fa",
+    "docs/foods/black-tea.md": "068310dba7f5cc4f71c1c4284597f7a5d6e209d6246c6910e9ab110e1b263143",
+    "docs/foods/blueberries.md": "949374e537bd0338bddb52f55b670e6ce62f362ff419d23481333cf2aadb6b6d",
+    "docs/foods/brazil-nuts.md": "01da99ff37e517c0f948297f4a056648ec4f7860f44902eb041456ccd8a72710",
+    "docs/foods/broccoli-sprouts.md": "6d134179cd943e8d8a79db5110b93e93bfc19f903225cbbc9c9491fbc93347db",
+    "docs/foods/broccoli.md": "13ef96d56774dc8a6932a082488c6ecfb0b911d9eeef83d2e900f852c6ddabdd",
+    "docs/foods/brussels-sprouts.md": "273376c0659c45534d2afa33b2a245fc671ad4f410a213682bb1c158be2889f0",
+    "docs/foods/buckwheat.md": "210ca25f0be8d026d6dc30668ab80c7b9ec2d7da6acd9614af5f66493face7ae",
+    "docs/foods/butter.md": "fad34c435f28f24a6e3c7d373356d3924879f01c38e1441c2cea0e48de0a9c09",
+    "docs/foods/cabbage.md": "cc28065c5fcf688d12f8bb9e262319d8b9826af6f4c91bd0c12e88dfd1ecb5e8",
+    "docs/foods/cacao-nibs-raw.md": "1986afc0cdc5d9ab869d8a68d711d8cd58f86ec6350269a3846b133221be1152",
+    "docs/foods/cacao-powder.md": "3a0a5bf095317b333a7a9eb7463a62c4f240ee73f410e61a13c1ed0f24756acf",
+    "docs/foods/capers.md": "505fcdc08549cbadd05f1169f6c081e7c5837187b87ea0cfe227c4a7b759ae8b",
+    "docs/foods/carrots.md": "2e299faf753bc45618295379c31dcaabfc141076559e9a0c57ae559c7ad80f43",
+    "docs/foods/cashews.md": "8d41a16133f53791e5ecbee86290c4cbdb6b906cf82488915b05b957220b58fd",
+    "docs/foods/cauliflower.md": "8d1351cc622243f012964d2b9691feefcce25f1b2d8885b41a3d47b469a1e2a0",
+    "docs/foods/chamomile-tea.md": "a05de19394870737275325be8e0b2d7c26e31ffabb1190c67d6d9ab5e6ac715b",
+    "docs/foods/cheddar-cheese.md": "7bd0a3017a4dd266678253b2c01a868f0dfb41ea12a547670ffa6d10575783f4",
+    "docs/foods/cherries.md": "e69ba78dfa010ef2df621941f087221fd527d681a6e0c21484a0e406243cda5e",
+    "docs/foods/chia-seeds.md": "efb11a58e4cd04210b47eb8624ba8ab807861c5db7c91043ba2d42b057b4bfd0",
+    "docs/foods/chicken-liver.md": "06aa3773f82ad7f7475ba5464ceea608c6e4a92db312dadeb872d3b421b3b6b6",
+    "docs/foods/chicken.md": "881290fab2ad216c251c9b44573df0b0c517b809423ff4503ccaa7d30b7f9688",
+    "docs/foods/chickpeas.md": "b21fed55d41d889727a25adfd37484f63a816ecf6b0222df03212c69c2b38959",
+    "docs/foods/chicory-root.md": "a1c9ea5b197a9665221a167eef7a2013330dbfb89382db0e1521369a5dd3c5b5",
+    "docs/foods/chlorella.md": "d2684028f28484f1a877ea3b7e4b81ca4ff67cac683a42354b1e303859ca7963",
+    "docs/foods/cilantro.md": "314c6f63de468f7134af7efb5404f59e4957747a1acea116a81620113209bac4",
+    "docs/foods/cinnamon.md": "c68daac18bc0aeafb352340c4dc8bcf30db23908d63dfa3f8f172b8506cdc41f",
+    "docs/foods/clams.md": "8f9c75e46ce4d8c1b52b83dddcae3d09c717928d7eecde693e40a814bff8b0cb",
+    "docs/foods/cloves.md": "5278db1e7e0f96707667def6cf80297a6b62cb8834efcd8857774538add66529",
+    "docs/foods/cockles.md": "fb09e7a43af67ef66b572941f5c27ef3359663141f621825f715c6bfb368f83b",
+    "docs/foods/cocoa.md": "5b0d0032062f0ab1308ffe06532c1e63282d13c04309c2eeec99d03dbbcf76af",
+    "docs/foods/coconut-oil.md": "67f754550eb3fa6ff14c68257c2c98eaadb9c02c8d2a18f0a20a8082b1a9d551",
+    "docs/foods/cod.md": "d619a796aeb8016414a725c422177df168c3db5711b0a39b15a622a7ab451698",
+    "docs/foods/coffee.md": "9d9e5bfea130c1faae5e7168d63b52882be8fbfdfa3e3bf08b28bffd0ac6b578",
+    "docs/foods/cordyceps-mushroom.md": "fc14a51d3081a0a5d039f7672d1d5c0772e417edb841c2b9cd84e245f5de7954",
+    "docs/foods/corn.md": "4af6fcace6bbf74a8cac40bb64a3f333a45db491afd337100e07248e14cb3c45",
+    "docs/foods/crab.md": "9525c609ae71afec27ff317a156b4fe0cf410c9a21a592201daf79835ed713bd",
+    "docs/foods/cranberries.md": "923a1e0ffde00dd915783af92524f1e82cf23c0f4d11f85f3b668677c07dee0c",
+    "docs/foods/cucumber.md": "e315305b20557d7e948703e7de79e4297188209934b7dfe0311dc144d1450ff8",
+    "docs/foods/dandelion-greens.md": "6cf9b0ee9305e115372515479efa7753b4b2ca10358188f5064c0435829a978c",
+    "docs/foods/dark-chocolate.md": "550d8c79535ed5d9c0f46c8348a89c7296b9a33fe33da5e22c532a2ac864fa89",
+    "docs/foods/dark-meat-poultry.md": "c2472fcd73b749a39ccfe39782816753cf78cf645c275b349e94d36e537a1a9b",
+    "docs/foods/duck-fat.md": "e32f9932a1af017081dc08e3414278bf80193c76fcc75c6bd06299fe44d00319",
+    "docs/foods/early-harvest-olive-oil.md": "538e2d59384cab73a2920d6476b9fc0c81382933b7765806581a4aeb0d1b73ee",
+    "docs/foods/edamame.md": "6dc9dfe49352d1a3abcb3400100c6a8bd377211c26510f91bd5be4c006791401",
+    "docs/foods/egg-yolks.md": "b38d98906f5c82730552071deefe6808f76cbbff2a52e9d290ac7d5d83c31d97",
+    "docs/foods/eggs.md": "cef85df8829d685da2bc38c3ec401287573b68fedeb01b04bb144434ba7ecdef",
+    "docs/foods/extra-virgin-olive-oil.md": "af8a4fb315a8ab20b8a5be76c471f7a180ec649d3bfd86056c21b99d2d7b812d",
+    "docs/foods/fermented-hot-sauce.md": "c2e2b903b50f688e2c65c0559591b2b0a51db1598f6c81f76d603f5f962b103d",
+    "docs/foods/fermented-vegetables.md": "a9ffd6d735482cf665e1a2a135fb8b0c38dd28cb8522cdcfc8789c361ab97e53",
+    "docs/foods/flax-seeds.md": "c1febb10b3b27e0a02f6bb4483dd4ee1ef7ee9ee4291c8f7f81fe09f0e1c5258",
+    "docs/foods/fortified-plant-milks.md": "b6cbe5d36f6f58f6d2a19bc1cb8cd241ad6c6cf1cb3c9392ee94a0f6d637591f",
+    "docs/foods/garlic.md": "b4e4a7833990f7551227f53ec95fc5c968b9c8bc4210cf8bb9b54085568188da",
+    "docs/foods/ghee.md": "cf3131c82c15bf0169c11a4ac871cc592eb14c3fbc7b7ce619d502d8e29b5f3a",
+    "docs/foods/ginger.md": "814a2a086380ada98e8f5025431147e94864cdb726376496a054d0b42a2d92e7",
+    "docs/foods/grapes.md": "0f6e93d5dd78acf9cc1ab6c64af967880dcd4d69155dd93613f018ab36181014",
+    "docs/foods/grass-fed-butter.md": "9eee12b2e524e445f6c400c24b4ecf7a225f3741a9c7e1a742e8793538d5b4e9",
+    "docs/foods/greek-yogurt.md": "f70bb351820319abf2026c29d903356a7d7c414810bc5f2b1803a715698b4b43",
+    "docs/foods/green-tea.md": "351859319a6a8feca82d7a4891f488c65ab8fd6fc88cbda82f46964cd0bbdd98",
+    "docs/foods/heart.md": "44012890281c392055bb249f443ef1997c91ce8f5f68415e130484aa1d3ab8fd",
+    "docs/foods/herring.md": "9f7f39dcc9a7636bf959f64917bb7b1d0c19b8d3bfbd0ad442fa7ea047b16cb1",
     "docs/foods/index.md": "f25e7b6bf0770a31e4cdb0df8f6125222bed58476fff60ea878e94d043f5d83c",
-    "docs/foods/jerusalem-artichokes.md": "192c4aaa211a77ecc2e9ddbfd5899abb0763bf3726a2069ef1c774987dac88e8",
-    "docs/foods/kale.md": "d20ee1c97bb4145f87ad5fdc502d9b1dfaade22aa326559109d9f1271230c214",
-    "docs/foods/kefir.md": "f1aaae694bdcd768cdc4a8b6c3e92ba4150f3b5063f21d887eb3fb0855771ef0",
-    "docs/foods/kidney-beans.md": "1446d9ecce745135ff3436921c6bf9ef3e9c92e1276825b361b4d467dca20204",
-    "docs/foods/kidney.md": "59f65caa3aef60a29aff681316c9a213bd72753828ca9fd980bf8cd58358709e",
-    "docs/foods/kimchi.md": "49e0e0f8e6d6be9f40f7a37612e68af2e63f17cd3b7042e32c6260c66b2aadca",
-    "docs/foods/kombucha.md": "84d3094778f9031ab1b128c0b3e5e86303041549046006faf9867fdb07e59447",
-    "docs/foods/lamb.md": "18e4d7478109d5c8606cc166e265477821498df4574432ea3f5a325af103b2ee",
-    "docs/foods/leeks.md": "f619d3dc8b9a7513ce8dcdd0863c69ff73e49fa2c59dcf695eddcf0d6d9f4591",
-    "docs/foods/lemon-balm-tea.md": "62ebfa8f9f09420db1bbe400d61c9f4c1aeb4ae3c1da849b7b923b1128dc9b53",
-    "docs/foods/lemon.md": "385b06573c305388ab512e3ecbd6287106fea0c1ffde24166bceb6f0a374f2cb",
-    "docs/foods/lentils.md": "999471444a453fe973d008b8ee4f8536847a1fb141f41a86d9e1271ce711f569",
-    "docs/foods/lions-mane-mushroom.md": "eca86238e26ce0e7a1d44e8412430ecf39c653aa9cfc915ec74bb5f290b80939",
-    "docs/foods/liver.md": "79bf6228fd61630f1053b895450faf513ed7b53bce68a6b88478e549f9fb935d",
-    "docs/foods/lumpfish-roe.md": "bab6f326d68118af09eed97fd62e3219be65e1ff1e69a49a1e2896a29e348763",
+    "docs/foods/jerusalem-artichokes.md": "0cdecc2331cee9d5083bb70ded118f6778f78980dc1940778bb1360c1d5cfa0e",
+    "docs/foods/kale.md": "95f120f3b1c95cb62ddb47ecda919f0163d423683819a107521edc5d6da99d48",
+    "docs/foods/kefir.md": "06c25bd52e8a85570d5b69274a49f6c7b19ca9345dd42f2e0ffaf81ebec28d2d",
+    "docs/foods/kidney-beans.md": "4167649342ccd12caa783dcfac3ffabf2e593079921026d9e9d37f083fceb981",
+    "docs/foods/kidney.md": "829924c5bf258d6d37c44a9d5a3003ef476c859961f56241a456be3fa70e2200",
+    "docs/foods/kimchi.md": "04983e2d37657250ca3c67290a36442783e80615b19f3f56fdc104313352abfc",
+    "docs/foods/kombucha.md": "3f5651dab61ffa26259602e113af2778589cc5d07da743d635fee2d159955a60",
+    "docs/foods/lamb.md": "a3c28a2de570bcbbd935027088a709773069e6cb246ae0e9b2e752bc8f594cd9",
+    "docs/foods/leeks.md": "53c0e7dcd0abf0e561ccacd7ecf8f1c597e218345ccf4db995682a399f2b1d91",
+    "docs/foods/lemon-balm-tea.md": "15717ebc7af90aa7833c1cb66889438fa5b51ccca09a993e8f21fd0d7ee203da",
+    "docs/foods/lemon.md": "502a6a6384f60570d22fb2e6217b78182c90c376858f3c57bd63201e6150470d",
+    "docs/foods/lentils.md": "2e9d120701fc35a9a475d47a9eaf1ffd3f9aa16b5ff91abd3867d60dd42c4b48",
+    "docs/foods/lions-mane-mushroom.md": "8519d22d5d005f9ed32c2b02ed009f1f202431e62d44d2c8c5aac46f9ebad62b",
+    "docs/foods/liver.md": "ec6dbe1949dab5ee50f29bcf118a1c9058a731a2d10b7309b63b267749d58dc5",
+    "docs/foods/lumpfish-roe.md": "bba6b0a2682a6aa8d148b20f498c367caf1ea2fabd43457d1a26d69a8eb6b054",
     "docs/foods/lupin-beans.md": "44913bb16c4df9aba87ad101857e0445d50755bad359c2ba9d0a0886d943f879",
-    "docs/foods/lupins.md": "662df9329bf36a2885fad6cce4a51d6f95c6683eda4b67263b09545037badf74",
-    "docs/foods/mackerel.md": "dce4bd00cd3dcccf1755e45c413e6de23deb01b1e1c0e46a6f5daaf5dcf850b9",
-    "docs/foods/maitake-mushroom.md": "860980081dd2625b8222225f38f43a08eda984a2e85ce392f7fa73bc495a26e7",
-    "docs/foods/mankai.md": "2101065eade4f3db4d74a078cdaaa8c662eca81bf2fff3fb7d87b1bcdf3c05e9",
-    "docs/foods/mct-oil.md": "f7c3f4b882ee5684e696bb9bb5a1d90bd5719369774d98a5af412be9df1e8d02",
-    "docs/foods/milk.md": "01102d9148df2de883ed1d24e634ebaafe853484d51f880a8df4e011c27d6044",
-    "docs/foods/miso.md": "11e3cc0a5271e16e9367df390dd9a2ce79540e57e0728455bde00f881e50a718",
-    "docs/foods/mucuna-beans.md": "ad024e294ae99b4683831a5ac7299f81f0855d9598bcb8a9e8491f9fb3ab4391",
-    "docs/foods/mushrooms.md": "35c655287cf45fdcdcb1d4df68b29bdf362dc9bbf34ca6ee84ac7b4be20c1837",
-    "docs/foods/mussels.md": "c85bbdcd75abf5e8b1bcb4f3fe10e3e6507265087de5377ce7b621d67f91403b",
-    "docs/foods/natto.md": "295a9a5f9c58f77f75255d9b63345cea91f8e3ec83d8305795a4b1abcf56e8c4",
-    "docs/foods/nori.md": "1a3f10c6834c2320f9da56ecc6ff0ffd51c3d805c236ab68cf1c980d9d1fa3de",
-    "docs/foods/nutritional-yeast.md": "75081cabb544cacc85de7c57dffdc38a7bc5afb4ec53881f4cbbc0b2224e9228",
-    "docs/foods/oats.md": "36b5413775169caacc4eacb51b5c709b88110ec1fc0c2c6e3bd2c258dbfb0c86",
-    "docs/foods/olive-oil.md": "be2747d6bdf7ff07a1ab00257fd086cee528697c3d829e2ba966fb086b6961df",
-    "docs/foods/olives.md": "fc83585c00b46b7e8b8a093021d313a31e16d3c22e71b78596d08f7289ead347",
-    "docs/foods/onions.md": "bcaf0a8ee192bd1479cd943f7ce20b51bb0b68a5fde3aa418b3fb9b4890ca579",
-    "docs/foods/oranges.md": "573fd4696f7e16cb277ee69c5d61ad971ec598484ede27423c261218572baeeb",
-    "docs/foods/oregano.md": "330fc73390d2be8be6062c84616d4cbdc1bcd47d3bbc8da161bfab40d2d0d583",
-    "docs/foods/oyster-mushroom.md": "f9b290c76ab1dcac6e3d3fbd09c4b9a7f3d253672b59354b83291fce65680fe9",
-    "docs/foods/oysters.md": "0df7a0816bf66647532747c23705a4c6a8a43943c8f207fabee0409025719786",
-    "docs/foods/parmesan-cheese.md": "9cb01e1a21b1acdc959233dbf38998a503d778973e5a7f657004993493e13213",
-    "docs/foods/parsley.md": "ed5e4383954c7fd02487d12e42c5afb456d6ce2a3117c9bd92c5c0959f6d2b43",
-    "docs/foods/peanuts.md": "fafb6ea5afc59e96a58e690708886073449a5d7441d51f3dbe6e1ea79e1f6836",
-    "docs/foods/pears.md": "eb99836c20b80ab7f910bb0b88acf631ac468a9a44c171aee53c035a5ac79ede",
-    "docs/foods/peas.md": "5416aa75e8d4d353569ccbd1607e2b790e462c272da48ef4b2a0dcef2a6cabb4",
-    "docs/foods/peppermint.md": "75e5fd2176ca47d6b59efc6751114a8919fd32c2b577c0e991552363282d6c0c",
-    "docs/foods/pistachios.md": "f7ada326920d4ae3ff8b57e247415141d4613daee6e53375f357eff045362406",
-    "docs/foods/pomegranates.md": "c4dc19d6da81941f716bfb7ae2be3fd720e3b02e310a6d4175ec3bcbf437a27a",
-    "docs/foods/pork.md": "7ca3d32fd7a3a5cfdfef2c54b835458c2d41d131bb04f15f21118455da11850f",
-    "docs/foods/potatoes.md": "c0a8963676705a230d3fc72e2568f9d3f65892fc9fea09cb9e13057ae9305464",
-    "docs/foods/psyllium-husk.md": "f730804352d445b5720b8d4e69450983a8942350134ab5ac98885fb801a9d44d",
-    "docs/foods/pumpkin-seeds.md": "44410b163d0a8ef5a2b9681aa4c8332d7e7ed8258a3ce55dfb5f771c58e27157",
-    "docs/foods/quinoa.md": "56fafef42f9b72efb9a21838a969992f70d5dd3b9487637e4a06bb5e078d5e05",
-    "docs/foods/radicchio.md": "5085cf3c51c4d2972463d992d1a9a601620060f79927da95609ecd3095016651",
-    "docs/foods/raspberries.md": "9fbd0001bd3491d8f8feb74d49572290b783480cc56910ae9b2eab7755a986ab",
-    "docs/foods/reishi-mushroom.md": "a9d4a2d5c088cc3b66fcf31b16f47cf2af586543ca82134277d2262e70fbc6e5",
-    "docs/foods/rice.md": "b1e565dfd294d230008555bf216ae4108451382162f4b721039e2100a7957400",
-    "docs/foods/romaine-lettuce.md": "3fb0364f2a4842c96cdacc5febc61d90250a90a3aaabbb1d9a9f78ef3fab1f71",
-    "docs/foods/rosemary.md": "f6204a897f72ebf72a0ba626fbb6259fa0793ecf05aeb612522d4b8995b028da",
-    "docs/foods/saffron.md": "665c1a16cbf5be94e0ae0020d17a1755c71063859f8151c15ff06b94bdd3fb1c",
-    "docs/foods/sage.md": "140691b61b0ade545768b91595ebf2108597b1286b1e8ff75ce1a4569a2cf665",
-    "docs/foods/salmon-roe.md": "2c1a43fd566ebe9ff0b8448319aada37ec1ecf129e0b2c905e236e582cc85971",
-    "docs/foods/salmon.md": "26f6767235313045c506ea047bf8e94a25204c1fecd91a1650ffbb6ac5a842be",
-    "docs/foods/sardines.md": "c5a04d62a9aa54a21a6a939d29eb1aaa273ec62fb3adf81f668ad287155dae58",
-    "docs/foods/sauerkraut.md": "f441f252dc310b653eef1d07b9a504285107e771d03d6908cb5240ef80e426c4",
-    "docs/foods/scallops.md": "e079585058798488cdec136d07c8a28ac820d3d4bf693483a2c7fda74015b3c2",
-    "docs/foods/seaweed.md": "97ce842f0d71997e7159d2fd977d7cc7730ce6098390a26dab006fc6d4356edd",
-    "docs/foods/sesame-seeds.md": "600f9cdae8633c101422cc287bf50affcd192de13e8a31a49ae0d84d14551af3",
-    "docs/foods/shiitake-mushroom.md": "00f82cc4610fd2a33cac59be01a8b31b770a64d1ab8936ad13ff0d5bb6999ea6",
+    "docs/foods/lupins.md": "ea5b04e33954d649e7c88e3a36fc5aa121e9ddd2698fd9591d80ef11a44401c9",
+    "docs/foods/mackerel.md": "76e58e0dd7a3134c8cc50e4445a7e04faecd0bc264b26a68d375545f4549dd89",
+    "docs/foods/maitake-mushroom.md": "8697b2f01423339d95a57655eff6edd3e94a94642dead8cbc9d7aef4d2893f1e",
+    "docs/foods/mankai.md": "0389e8bfd8ba77e67e1f740201aca290551313897949343e21a9c5cd1c86878d",
+    "docs/foods/mct-oil.md": "30112799de93419f468fbeef7847924e857a946aa479a920e0571e659c808373",
+    "docs/foods/milk.md": "9361bad1d1762382d60e7d332c813f6b23ce1fad658e33b92b51b0787f5bb467",
+    "docs/foods/miso.md": "7022b0eae3df23bf9cb0a960e9c5d50072b68800ab530f6bf6324a2d16550199",
+    "docs/foods/mucuna-beans.md": "439b3a7350e1792378e43e63b9e9a6b3bef93b3181ee4244b6e8303cf2890a50",
+    "docs/foods/mushrooms.md": "bfa8d3335fecb08b1ee71a821db95d8634929b2048ffc6c51b0f2f4d988a41c0",
+    "docs/foods/mussels.md": "c5af70ab46f6fe78b7a7e2b44bb6ce33184d05f548741349cfe4c8bba39bc78d",
+    "docs/foods/natto.md": "4587896dc8a7ab9d51512bca83db9c53cf23bf0085c011af89d57f4ca09c5b29",
+    "docs/foods/nori.md": "e28e79a6a03eb90dd1d6eae6815be845040ecf4fd13d213d2df0e195ac9e72e0",
+    "docs/foods/nutritional-yeast.md": "9c6abe57076cd659cb8629126c4eb79c7c21d41e99db264dabc72aa72657d2c3",
+    "docs/foods/oats.md": "6b9b4a471b1928739dc08c737f67b0ef21625af5e29ebb6798735807574669db",
+    "docs/foods/olive-oil.md": "bfe3816ebb19a1cc2fb2bc8f20f2a2ad3c26e8dc285db407a6afdc0b84546b64",
+    "docs/foods/olives.md": "b36a4821941ea7e3088fe1ecf3f7a50494d0883f6903659a7a528731793545e8",
+    "docs/foods/onions.md": "99cc7e87d63080c9b15e18a0c91709ae56e6647e667c5d5e4d0a2a73e5015086",
+    "docs/foods/oranges.md": "fec5f3033c388e4892f68dd13618e01d9ebb8c5e48891a0f494bfb42903bd01b",
+    "docs/foods/oregano.md": "83399519dddffeff883e8a1b4aa96d0665da472af6f34f933642a533f788eb9f",
+    "docs/foods/oyster-mushroom.md": "8ac15eef87548087b0be50c1d4ff417ccd3eccfe5e5c0e87f2d363a9e27ef8d5",
+    "docs/foods/oysters.md": "968e1a4b0858e09279c4e0091aff2839fba3ac3e2c87a021a73fec0e5b9e41ec",
+    "docs/foods/parmesan-cheese.md": "a0bb59aba79cd2f4d4880490bb9a12d97a7c3ebced4ace50f464e1729b0c5d94",
+    "docs/foods/parsley.md": "692cb8a672867373277c5b957833469c9cc946b23924067ef865e337713c8e47",
+    "docs/foods/peanuts.md": "9fa6884f6e29b883a952d326953fc9249a71d5327316efd254a69b8ceb315572",
+    "docs/foods/pears.md": "98fdf1cf0a19821e11893c136f0593b013b1537d8f237477526802b5d5e5375e",
+    "docs/foods/peas.md": "a8a931dd3d397404b16909da7ac1160ab93acf04314a5621abb54391654ea4bd",
+    "docs/foods/peppermint.md": "8bb105bec56cadcc54e7bed5a93e3c2b33f2df77ae94fe3afaedc385ad43feea",
+    "docs/foods/pistachios.md": "57e2212e8f913f16d1e9dd8b1d6d90e0ef63d42784e239ca699025b13ea8ac52",
+    "docs/foods/pomegranates.md": "9e4ba78a58a187cf55cb441df4707ba280b1e5ee8f7f2d3f7773be3d1ee50c21",
+    "docs/foods/pork.md": "04a25895e7b7ddfe601925920fcd99537d735a987d110f585eba526f0c4ad346",
+    "docs/foods/potatoes.md": "09ce951f342f078f2424ac99d292bf263110f4c0b00815aec66a26ae5c10fbd0",
+    "docs/foods/psyllium-husk.md": "53e7c8673f746bd481291d9d263461932941f836cc59bab2d52e775635cd9459",
+    "docs/foods/pumpkin-seeds.md": "24a6d23c40f591f67e3ca7b0d4e36a12be4ea1b0b5fbf879c86a67fc13518103",
+    "docs/foods/quinoa.md": "86b0aa0d65265c58de2814c6ec921526593b8afadf26278a083035b081427445",
+    "docs/foods/radicchio.md": "111a88cfb24594023ab4fb782cea2a338cc81b542b13ba7c611c4ed3c1cc95b3",
+    "docs/foods/raspberries.md": "b3d6a509091e41c7738d9eb55c5e28fcd9d36de6dbd731e95707386aff1a55ee",
+    "docs/foods/reishi-mushroom.md": "72770ad724166e620a77da23747bb11b7b38c6ade91ed5f499ae59287485d0ec",
+    "docs/foods/rice.md": "a3a3f1e49e4a0a081ac26afed0c256688f892bbdba6eafab7394cf0764f98525",
+    "docs/foods/romaine-lettuce.md": "d503f07fd2581c00900db120fc4a581110bcaa1548b26d6080a3369675cb6909",
+    "docs/foods/rosemary.md": "86032ad9fb88482e9545c17f6cbc7616b7f9372918b4c1a41d612d441997a80e",
+    "docs/foods/saffron.md": "23b1e82ccb32160dc526cadaeff7b39ff767725e804d429fdeaa34905f56a5ba",
+    "docs/foods/sage.md": "fe741ad1871dbf177c9fb4304e89fb2f1ebab590187d95b6bc1162e0d09bb516",
+    "docs/foods/salmon-roe.md": "ec2c5c2030d5658e30407ad102cc2c5b0a417ce08afa33cfff173ba00e3b3c95",
+    "docs/foods/salmon.md": "a2c9cefac29f58bb8251d31d8eb261d9bd313cc351ff4f9103d7aabcea235ef0",
+    "docs/foods/sardines.md": "9d89bc30f31805e57b1ade995aa8e669928c7dc699663a4bc623b3bfa1049383",
+    "docs/foods/sauerkraut.md": "4a9523ec6a6ef8fa9dac9cb56d7b6fa319c1d161aea85a6ee4af3c358858f500",
+    "docs/foods/scallops.md": "a4fe8d67c05177740a32ff454ea8a1af8554019b8c160b9e0b3996d66c748026",
+    "docs/foods/seaweed.md": "f31ae8b5b267d16a2250630b14ff73fbc1cfe0827db83ed7001920a9cb5f3730",
+    "docs/foods/sesame-seeds.md": "f39aeae6db675e96c5140899873cbb33710dc6d7b4f56905a34dd74706238c12",
+    "docs/foods/shiitake-mushroom.md": "016baace65ff21fb72bfa062c55614845effcd19cca9f9644d3cd4dd5979419a",
     "docs/foods/shopping-list.md": "d91be35fbb7ecd0fdbb21ced1948e003f45049fe7edc747b0f61308c523a3632",
-    "docs/foods/shrimp.md": "aad6d71d67587900b1c3a55d963c71bcbf86b1eac622f75914541d88021fedf1",
-    "docs/foods/sourdough-bread.md": "ca714976119ecd4652af37c84fcbf4c320abfc5076687a06994e8cf1aa5c20ba",
-    "docs/foods/soy-lecithin.md": "5b092e9bff67479fd845dd861ce7025653fff8fa01fa93c52cc86c09954a443e",
-    "docs/foods/soy.md": "ca7f1e6405a9da2bcd9ba37241e1f5c69984eda44689606a6345fb9e86783438",
-    "docs/foods/spelt.md": "c1bb605a5a9a094ba25920d57df19aea05e0b7ffc1c6ede4851d12ce003a7de6",
-    "docs/foods/spinach.md": "3d9ede7f8b6ea057c4ebcef56258d645d9b2b43633aafa336542ad49f4d24fa4",
-    "docs/foods/spirulina.md": "8a5a933f15d406a7dac69d36b8d616e38794ac62f76dc2457e153ffc80a629f5",
-    "docs/foods/strawberries.md": "50c40210859926aa9c6ee3e00903ded420dbbd8ccf096672eb3d628ca2e633b9",
-    "docs/foods/sunflower-lecithin.md": "195236e6cf9b6bda0b66211fbe3c51f5c9d59dbea29906303f5db5a468834f9e",
-    "docs/foods/sunflower-seeds.md": "7ceb0a2900426a8b737fbe80d714b6b4c2db1dea026ad3da92affc7167c60993",
-    "docs/foods/sweet-potatoes.md": "9899243237a57aa81a43a1e6321e7d50a56f50591b343ba657c3181dac5f9e44",
-    "docs/foods/swiss-chard.md": "389f7501b4dd1702b3cca50a914bda2aa58fdf2dd8f8bfae9142b34be1397b49",
-    "docs/foods/tahini.md": "17e4198c1c33c7411c9a1417a8a86f0b1224927ca1152566eefbe53e8680671d",
-    "docs/foods/tart-cherry.md": "fe6adc488507e9294458de54ee486021c2c54ea7d975aceec6d6eff278ba5ffd",
-    "docs/foods/tempeh.md": "193f94b4c424712fc44f3c08badb075a6c97128cd876c73d3700230a2f089010",
-    "docs/foods/thyme.md": "41a7cd9ca531c1dd9af8138d09324929d97f04a1f45cfeafcf90d856fd747b80",
-    "docs/foods/tofu.md": "943623efc1541844ce8bac7e37b9e0243b4eccfbe86de44d663e092b23e0d4fe",
-    "docs/foods/tomatoes.md": "6ab646000a449038c37819204f752742658c5a6c66672cacdb416961a701e865",
-    "docs/foods/trout-roe.md": "22bb64753491e51aed933640b6866e90f0be9b9f6fb81977324efbdf8a3e67b4",
-    "docs/foods/tuna.md": "5d242ccbf3d193d3b73f5caadaa70eac767cd1d5d29be16fc12a99326e6c0e00",
-    "docs/foods/turkey-tail-mushroom.md": "677538487111325657d3300a131a28ea8b7564bf58b152837223348f1e1f0c10",
-    "docs/foods/turkey.md": "b0b2395f78225b3fa422c9994c8fe1a81e729a90563e32660c2be90b98d425dc",
-    "docs/foods/turmeric.md": "81ba1438f2d3e732a9469a48d16fcb27a889b17bcb2b49892d023cda748cef27",
-    "docs/foods/vinegar-pickles.md": "aee0e32b9bb8d0b648971cf6dba61c17f00a4388ffe454797d55ccd57bf20484",
-    "docs/foods/vinegar.md": "f98d963b44b5a9a9cf5388d11e59374b8840122cb670ccc4c8249f93ff86c8e4",
-    "docs/foods/walnuts.md": "2623859660f4c0031d6ab909aa7df15b6b3ea0f1d8dc8a62bb3fc74e3a7ef5a7",
-    "docs/foods/wasabi.md": "da8fb6ea4f1de579e46a0e8a6b4f3831814125b5934708edc7a6fa4e3e29c369",
-    "docs/foods/watercress.md": "01fd5a4a85d4e168c5f50476d88b05ffa4c14317184cb01a40f0f7e3c756daf4",
-    "docs/foods/watermelon.md": "cd5d8f531b286ee2c3a0d60d6b87f08a372a15004cee96d7444f61205b69799d",
-    "docs/foods/wheat-germ.md": "6005912b9188a519d9265eb37c9780bdddf7a5dfd24380f2ef28ef47445d597d",
-    "docs/foods/wheat.md": "dd163249d7f256729a8b757311d7e000c5cc51a7e65fda867f1ccb12ca18a710",
-    "docs/foods/whey-protein.md": "ffafa78241f819ce7e6062635e8b8bda1d692aed3eca6dfc9b7d1ac4daacc8d9",
-    "docs/foods/whole-grains.md": "1565c436e2d088d91868be99082e74dfe6ff14791a3f85ba0ac67d7596b153f0",
+    "docs/foods/shrimp.md": "1c7c01e5911b2074218a1b1ebe843285d99bf62af2c8b5e5ff99669bda2f8b90",
+    "docs/foods/sourdough-bread.md": "c838f02ceb0c6c17b48510858ced6d7714a6c58afff0acc2b81c324afabaaeb3",
+    "docs/foods/soy-lecithin.md": "65fecfb5e89c82a77704bd325441ece2f442435af0ab97c59452ffbb52180a1e",
+    "docs/foods/soy.md": "03ad5bd9cb16002996598e47622c20b2750739aa71cc5acd4b8a85ac47cefdfc",
+    "docs/foods/spelt.md": "929fa980eaa645419d7c8e19d572a4d960e3046ff6d52329d1c863b6891f980d",
+    "docs/foods/spinach.md": "c4a91de978718e0d27b38d9bdd5cd7c1f1ee23fb6fc9d0fe21ba0d85dfcf141e",
+    "docs/foods/spirulina.md": "8077fec1d264f691c690feb1801f443eef8b2075a09570135a3b26ea31b26af6",
+    "docs/foods/strawberries.md": "26906e107f3a95685c52e66de998037a6c09bae4383bbc16710883817ab83545",
+    "docs/foods/sunflower-lecithin.md": "c7657d3df76552a2279d1cf44376632c7e82cf2baf80c2f4f170e93679c64804",
+    "docs/foods/sunflower-seeds.md": "93f96c3eae894619737842285e057564fe3797cd035227af3fa1ad095f681ada",
+    "docs/foods/sweet-potatoes.md": "259596e4318b998814a3c9cf4a6d004f78a433f4ba54271e767ec24f7f087a98",
+    "docs/foods/swiss-chard.md": "d579ac78f252275b11a20f235bbcae6683aff567e62ec0e72bae1636c19aba3f",
+    "docs/foods/tahini.md": "a79b20e8c687ad69aef38b65fda1d557a5c04906269799aae18da14d170646ca",
+    "docs/foods/tart-cherry.md": "3389a5d3158910eae676d3944236fd4624383d317c6fb4c00b5918e3b979cab7",
+    "docs/foods/tempeh.md": "1dc348819e49dc44c680248f5a2a0dbacb458e38743a5f62c46da5b0bf84b9bd",
+    "docs/foods/thyme.md": "f650e7e5a95a65c76d7c266785199b54ebcdc329256e620d5aa3687a11c7c674",
+    "docs/foods/tofu.md": "add42d47704a431bcb3dc79c75f9e55841405881b953b3966f7dd80b4ac50fd0",
+    "docs/foods/tomatoes.md": "06c6fa3c1080c73d2e4415e3fb6850633d79f885f7d9dd918637d141ddb38bcc",
+    "docs/foods/trout-roe.md": "26968f17806123c9e2e1d1e643fb92c92679c66ee15beb64c9d981d34a940b35",
+    "docs/foods/tuna.md": "0236560a6edc2d6e7c39a87d76590f1833ca49c5bf159a8b3980f5b3452dd965",
+    "docs/foods/turkey-tail-mushroom.md": "bff36bd066c2a6e88aa37112f6c54775e8d6f258523f3916492696012a6e7cf1",
+    "docs/foods/turkey.md": "579770c4e80efeb7a0e634442ec91299a219589283975f22eeb39f175bebba81",
+    "docs/foods/turmeric.md": "73cb98d6ee223e1508d561034409317c3910d1e86776beb9f3ccd07fb9b5225c",
+    "docs/foods/vinegar-pickles.md": "f693d2df620d45f6a4fdc80d7ea24eb78ae0dd67763eb9dc4525feeda15f7c15",
+    "docs/foods/vinegar.md": "1c2f001196b98cb2e3b5646c4aedfd7f746b637aaf2cd3eea306c7315ca644ac",
+    "docs/foods/walnuts.md": "8c7c1ec2e99972d0f3d7fcf4dc33c5e75caee869ef633c47e2bf5a0d0b1674ac",
+    "docs/foods/wasabi.md": "df77896e9b45e38f590b6d282154e390a2759eadda43dd5fdbd9267d68d50f1f",
+    "docs/foods/watercress.md": "3780856d2fda14cbda16dee596da4388df9499d9dbd8d3b2c90c330dce505318",
+    "docs/foods/watermelon.md": "7a397af714391ce184d89100637c5b3ce2ec1a506f41dff88a7abc27509ae38e",
+    "docs/foods/wheat-germ.md": "b1ae90f6f57e31413c5718c1e580102aa9245b7c8fe7ffcb464540e979f59615",
+    "docs/foods/wheat.md": "0f4c8125f3ee6834ce862b437a59c7cd6c9bf0a3f214aee78f05872e5322c9b4",
+    "docs/foods/whey-protein.md": "2167579397ff51f4b7083133550256cf1be23628f50b401f62dfe2d776450265",
+    "docs/foods/whole-grains.md": "e7a92f2f45911b3f915d46c4684105970fef74fab24b1a954d909ede26e9baed",
     "docs/substances/bifidobacterium-longum.md": "6d738dacc00379e57bea827be5654eecaa782297ab525df18823418e7ce19a30",
     "docs/substances/bioactive-compounds/acetic-acid.md": "74e0530050e8734a29911e4373e9c0321c5b4959dc55ad7a028f1f40b68761db",
     "docs/substances/bioactive-compounds/alkaloids/berberine.md": "73f248dc97667ffc5761c0b38e785a49d4c98509c966eaeb7953eff2e2dd6659",
@@ -413,7 +413,7 @@
     "docs/substances/nutrients/macronutrients/amino-acids/essential/threonine.md": "faf841aefd0a0b91fac5a7bdfc72e5f4a74f55a6a85caac261dd9a3e07395945",
     "docs/substances/nutrients/macronutrients/amino-acids/essential/tryptophan.md": "823342a7acad7768b942e624040f99ff9ceea98f42ee43d1bdee6100c9c1ae5e",
     "docs/substances/nutrients/macronutrients/amino-acids/essential/valine.md": "58bd399d4e1155f7fad3f35c98a087ab3fc2020b3151b728ba924eac369473bc",
-    "docs/substances/nutrients/macronutrients/amino-acids/indispensable-amino-acids.md": "eabe4d0b7af90d69cfebda07a75ff995a5fd45bd8539cc67019085d8caf30a90",
+    "docs/substances/nutrients/macronutrients/amino-acids/indispensable-amino-acids.md": "f5516fed176217810aa9aca0f13671f7a2126593d9e624601d6ff326f9602e27",
     "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/arabinan.md": "76a6e9b4dd2b0c9ae39abc29c39ab00df19b6a6b8198fd6c8d64fd8e458806c0",
     "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructans/inulin.md": "011feaa29717836bfde592ba19925d1c7b5b09b00d6472693f60e8beabe9dce4",
     "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/fructans/oligofructose.md": "5e597696b81519a77102106651588ab498c01e9b7445b094cb692622fad76e38",
@@ -421,7 +421,7 @@
     "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/pectin.md": "dfe76350b2754e2d7a0e93f4e8fa6bdc31eae53ca374b910e2fa5317efa21bdf",
     "docs/substances/nutrients/macronutrients/carbohydrates/dietary-fibre/resistant-starch.md": "3396c699def631f4311ddadffed98054ba1f940d6146de0bc2c0f76b0c57f853",
     "docs/substances/nutrients/macronutrients/carbohydrates/glucose.md": "1b0e03aec94d5b3dce8fd73997ebe3c6d43e702de7ac7d6ebe75fcda35eb865d",
-    "docs/substances/nutrients/macronutrients/fatty-acids/mufas/oleic-acid.md": "0b9492123545ed0d72a13510a7192ad824571011cbcee454331edb6005bffca3",
+    "docs/substances/nutrients/macronutrients/fatty-acids/mufas/oleic-acid.md": "4d0b95c77ef13be0002ae35aaf811244cf18a469ae9226a0064ff32d476b702c",
     "docs/substances/nutrients/macronutrients/fatty-acids/phospholipids/phosphatidylcholine.md": "1a89a8188695474ffbbb22acff966cf008a63fa2aa70453ea1408ab755e99d8e",
     "docs/substances/nutrients/macronutrients/fatty-acids/phospholipids/phosphatidylethanolamine.md": "4e8bdcf24d1745a089f82e76eb3ad82b05ac1b7f789f75735283ee611dce59e0",
     "docs/substances/nutrients/macronutrients/fatty-acids/phospholipids/phosphatidylserine.md": "1816374707e0ab47bac833b103f1369134adc8ecdaf03c704de196e3a872f352",
@@ -469,15 +469,15 @@
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-d.md": "3fe7b1b3307172ddd1b3ee60819745b13338532f8fdf3ffb9796fdc55a24fa0e",
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-e.md": "e2a5d5ebb6d43fc9051798b17e3db49f936bdc5c7fe8e1ea4363d6491e0fdcf7",
     "docs/substances/nutrients/micronutrients/vitamins/vitamin-k2.md": "a28876abfac9fe7dd1bb4f0fdc67cee1754987f29f3c06dcc50e7f933c329c05",
-    "registry/substances.json": "fcff582a5da7859fc9480d3b0215f5a6ffaa0c12612fade12c671ed1dce79b07",
+    "registry/substances.json": "b679c03a27a27f91f1425639828813c5d7c3d2f0e30ebee7dc24eba6fe066b15",
     "scripts/generate-ranked-food-sources.mjs": "f0681467189dbaf4bb9082ecf1ff8f7c4be0cd2b650c3c48165deea2f3b818e2",
-    "scripts/lib/input-substance-food.mjs": "75e516c21a9d1e5d710f2fb657cc9852e04c3e968e20a3033fd000cc4e2c7f15",
+    "scripts/lib/input-substance-food.mjs": "45d0de669162c2ee5ed0cf147d0ccc2cbf238bdbbf96c57d09a97db4be3512a0",
     "scripts/lib/ranked-publication-sources.mjs": "4b6826bf930e6d64bf9659522aa54a37bdcd28200e74e76816fcec3fdb8bde5c",
     "scripts/lib/shared-reference-attribution.mjs": "8aad3982993fa02a68711d80139be0770b95d58f9ee44b49436241f1ff7d5b11",
     "src/data/nutritionTableMapping.ts": "64533382ab26b8a958b0ab4e1b10d0861615baa5f38be5ff7493ebee72dc0ff1",
     "src/data/rankedFoodSources.mjs": "b4d6c3bbb16e933b00f1be1414a70c7caf10f8ab5b73ebfdf1895c56ba826d56",
     "src/data/relatedSubstanceRelationships.mjs": "e376a72f73bfba545c883b948dfc2003764d16babd1b43579da8d7ab764c0f8b",
-    "src/lib/aggregateFoodComposition.mjs": "04498017c55965fc4964adc0bf8440f5b9ad74de145b4f1d96935578fa6ffdbc",
+    "src/lib/aggregateFoodComposition.mjs": "10f2229fbed3bf0be65bfdfb546949f837e076268dc8e7e30f2f317d75e409da",
     "src/lib/aminoAcidProfileSources.mjs": "0f640bfeb3139eb44406ff3aaaf4811bd106b2fd5711a22e08a5acbb3af10811",
     "system/food-target-research.json": "78e4429dce5634a15c672e9aba66ffe9cc9599261f6efd924364ad127e39e971",
     "system/ranked-food-publication-sources.json": "3993d60705cbc904486026317c6ed56d8bc0caa23090bd07dc5969a103cf11f0",
@@ -1404,12 +1404,17 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::zinc::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -2782,7 +2787,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -3490,7 +3495,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -4409,12 +4414,17 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::zinc::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -6724,6 +6734,41 @@
         }
       ],
       "excluded": [
+        {
+          "food_id": "parmesan-cheese",
+          "record": "docs/foods/parmesan-cheese.md#nutrition_amino_acid_profiles/usda-sr-170848",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "peanuts",
+          "record": "docs/foods/peanuts.md#nutrition_amino_acid_profiles/usda-sr-172430",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "pistachios",
+          "record": "docs/foods/pistachios.md#nutrition_amino_acid_profiles/usda-sr-170184",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "pork",
+          "record": "docs/foods/pork.md#nutrition_amino_acid_profiles/usda-sr-167818",
+          "reason": "Canonical observation not rank-eligible"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/eaa_usda_173896",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpc_indispensable-amino-acids",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "record": "docs/foods/whey-protein.md#nutrition_supplementary_sources/mathai_wpi_indispensable-amino-acids",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
         {
           "food_id": "oats",
           "record": "docs/foods/oats.md#nutrition_amino_acid_profiles/usda-sr-173905",
@@ -10319,8 +10364,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -10989,7 +11034,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -11018,8 +11063,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -12396,6 +12446,11 @@
         }
       ],
       "excluded": [
+        {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
         {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
@@ -14062,6 +14117,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -14077,9 +14137,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -14090,6 +14160,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -17216,6 +17296,11 @@
         },
         {
           "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
+        },
+        {
+          "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
         },
@@ -18751,6 +18836,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -20334,6 +20434,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -20352,6 +20457,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -21548,8 +21668,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -22218,7 +22338,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -22247,8 +22367,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -23683,6 +23808,16 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/copper_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "sourdough-bread",
@@ -25184,6 +25319,11 @@
         }
       ],
       "excluded": [
+        {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
         {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
@@ -26850,6 +26990,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -26865,9 +27010,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -26878,6 +27033,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -30004,6 +30169,11 @@
         },
         {
           "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
+        },
+        {
+          "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
         },
@@ -31539,6 +31709,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -33122,6 +33307,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -33140,6 +33330,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -34658,6 +34863,16 @@
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "amaranth",
           "record": "docs/foods/amaranth.md#nutrition_per_100g/vitamin_c_mg",
           "comparison_group": "edible-mass|vitamin-c|per 100 g edible portion",
@@ -35889,6 +36104,11 @@
         }
       ],
       "excluded": [
+        {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
         {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
@@ -38293,6 +38513,11 @@
         },
         {
           "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
+        },
+        {
+          "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
         },
@@ -39830,6 +40055,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -41251,7 +41491,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -41280,8 +41520,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -42064,7 +42309,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::phosphatidylcholine::salmon roe::salted"
+          "source_id": "salmon-roe::phosphatidylcholine::salmon roe::unspecified"
         },
         {
           "food_id": "salmon",
@@ -45993,6 +46238,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -46011,6 +46261,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -47207,8 +47472,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -47877,7 +48142,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -47906,8 +48171,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -49095,7 +49365,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -51553,6 +51823,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -51571,6 +51846,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -53159,6 +53449,11 @@
           "food_id": "extra-virgin-olive-oil",
           "record": "docs/foods/extra-virgin-olive-oil.md#nutrition_per_100g/potassium_mg",
           "reason": "Generic olive oil does not verify extra-virgin or early-harvest preparation. Qualified proxy ranking requires an explicit scoped exception to system/food-nutrition-schema.md#exact-food-source-matching."
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "sourdough-bread",
@@ -56322,6 +56617,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -56337,9 +56637,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -56350,6 +56660,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -57961,6 +58281,21 @@
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b6_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
@@ -59382,7 +59717,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -59411,8 +59746,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -60600,7 +60940,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -61476,7 +61816,7 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::vitamin-b12::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::vitamin-b12::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "fortified-plant-milks",
@@ -61497,6 +61837,11 @@
           "food_id": "salmon",
           "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b12::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -62462,6 +62807,11 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -64003,6 +64353,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -64021,6 +64376,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -65217,8 +65587,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -65887,7 +66257,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -65916,8 +66286,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -67394,12 +67769,17 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::zinc::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -68650,8 +69030,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -69320,7 +69700,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -69349,8 +69729,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -70789,6 +71174,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -70804,9 +71194,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -70817,6 +71217,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -73211,6 +73621,11 @@
           "reason": "Generic olive oil does not verify extra-virgin or early-harvest preparation. Qualified proxy ranking requires an explicit scoped exception to system/food-nutrition-schema.md#exact-food-source-matching."
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_potassium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::potassium::wheat sourdough breads::unspecified"
@@ -74827,6 +75242,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -74845,6 +75265,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -76041,8 +76476,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -76711,7 +77146,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -76740,8 +77175,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -79404,7 +79844,7 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::vitamin-b12::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::vitamin-b12::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "fortified-plant-milks",
@@ -79425,6 +79865,11 @@
           "food_id": "salmon",
           "record": "docs/foods/salmon.md#nutrition_supplementary_sources/vitamin_b12_cooked_usda_175168",
           "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b12::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -80390,6 +80835,11 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -81928,6 +82378,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -83511,6 +83976,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -83529,6 +83999,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -85853,6 +86338,11 @@
           "reason": "Unverified or held canonical quantity"
         },
         {
+          "food_id": "wheat-germ",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "wheat-germ::serine::wheat germ crude::unspecified"
+        },
+        {
           "food_id": "apples",
           "record": "docs/foods/apples.md#nutrition_supplementary_sources/serine_usda_171688",
           "comparison_group": "edible-mass|serine|per 100 g edible portion",
@@ -87149,6 +87639,21 @@
           "food_id": "nutritional-yeast",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nutritional-yeast::vitamin-b6::marigold engevita nutritional yeast flakes with b12::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b6",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -89379,6 +89884,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -89394,9 +89904,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -89407,6 +89927,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -91407,8 +91937,8 @@
         },
         {
           "food_id": "wheat-germ",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::betaine::wheat germ crude::unspecified"
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "chicken-liver",
@@ -92077,7 +92607,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::choline::salmon roe::salted"
+          "source_id": "salmon-roe::choline::salmon roe::unspecified"
         },
         {
           "food_id": "soy-lecithin",
@@ -92106,8 +92636,13 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_choline",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "wheat-germ::choline::cereals ready to eat wheat germ toasted plain::unspecified"
+          "source_id": "whey-protein::choline::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -93658,7 +94193,7 @@
         {
           "food_id": "salmon-roe",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "salmon-roe::phosphatidylcholine::salmon roe::salted"
+          "source_id": "salmon-roe::phosphatidylcholine::salmon roe::unspecified"
         },
         {
           "food_id": "salmon",
@@ -94566,6 +95101,11 @@
       ],
       "excluded": [
         {
+          "food_id": "asparagus",
+          "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+          "reason": "Unsupported unit conversion"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::vitamin-b9::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -94584,6 +95124,21 @@
           "food_id": "nori",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "nori::vitamin-b9::dried toasted purple laver nori::dried"
+        },
+        {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_vitamin_b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_vitamin-b9",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -97438,6 +97993,16 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::copper::wheat sourdough breads::unspecified"
@@ -98938,6 +99503,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::iron::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -100277,14 +100847,34 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::manganese::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
         },
         {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::manganese::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "almonds",
@@ -101280,7 +101870,7 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "duck-fat",
@@ -101298,6 +101888,11 @@
           "source_id": "grass-fed-butter::selenium::butter without salt::unspecified"
         },
         {
+          "food_id": "mushrooms",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -101305,6 +101900,11 @@
         {
           "food_id": "salmon",
           "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -102890,12 +103490,17 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::zinc::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -103949,7 +104554,7 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "duck-fat",
@@ -103967,6 +104572,11 @@
           "source_id": "grass-fed-butter::selenium::butter without salt::unspecified"
         },
         {
+          "food_id": "mushrooms",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -103974,6 +104584,11 @@
         {
           "food_id": "salmon",
           "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -105512,6 +106127,11 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified"
         },
@@ -106395,7 +107015,7 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::selenium::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "duck-fat",
@@ -106413,6 +107033,11 @@
           "source_id": "grass-fed-butter::selenium::butter without salt::unspecified"
         },
         {
+          "food_id": "mushrooms",
+          "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::selenium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
@@ -106420,6 +107045,11 @@
         {
           "food_id": "salmon",
           "record": "docs/foods/salmon.md#nutrition_supplementary_sources/selenium_cooked_usda_175168",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_selenium",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -107953,6 +108583,11 @@
         },
         {
           "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
+        },
+        {
+          "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
         },
@@ -109433,6 +110068,16 @@
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_vitamin_c",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "amaranth",
           "record": "docs/foods/amaranth.md#nutrition_per_100g/vitamin_c_mg",
           "comparison_group": "edible-mass|vitamin-c|per 100 g edible portion",
@@ -110717,6 +111362,11 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified"
         },
@@ -111919,7 +112569,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -112627,7 +113277,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
@@ -113446,6 +114096,11 @@
         }
       ],
       "excluded": [
+        {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
         {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
@@ -116661,6 +117316,11 @@
         },
         {
           "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
+        },
+        {
+          "food_id": "whey-protein",
           "record": "docs/foods/whey-protein.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Whey-based beverage mix; undiluted formulation, separate product pool."
         },
@@ -118190,6 +118850,16 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "potatoes",
+          "record": "docs/foods/potatoes.md#nutrition_supplementary_sources/pr_usda_170438_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_copper",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::copper::wheat sourdough breads::unspecified"
@@ -119715,6 +120385,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::iron::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -120935,6 +121610,10 @@
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
+          "food_id": "peas",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
           "food_id": "peppermint",
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
@@ -120955,7 +121634,15 @@
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
+          "food_id": "potatoes",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
           "food_id": "pumpkin-seeds",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "quinoa",
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
@@ -121115,7 +121802,15 @@
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
+          "food_id": "wheat-germ",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
           "food_id": "wheat",
+          "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
+        },
+        {
+          "food_id": "whey-protein",
           "reason": "The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked."
         },
         {
@@ -121919,6 +122614,11 @@
           "food_id": "cacao-powder",
           "record": "docs/foods/cacao-powder.md#nutrition_per_100g/vitamin_b2_mg",
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::vitamin-b2::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -124269,6 +124969,11 @@
           "food_id": "turmeric",
           "record": "docs/foods/turmeric.md#nutrition_supplementary_sources/arginine_usda_172231",
           "reason": "Unverified or held canonical quantity"
+        },
+        {
+          "food_id": "wheat-germ",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "wheat-germ::arginine::wheat germ crude::unspecified"
         },
         {
           "food_id": "apples",
@@ -126650,14 +127355,34 @@
           "reason": "Shared reference observation attributed once to cocoa; not an independent measurement of cacao-powder"
         },
         {
+          "food_id": "peas",
+          "record": "docs/foods/peas.md#nutrition_supplementary_sources/pr_usda_170420_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::manganese::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
         },
         {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::manganese::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_manganese",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "almonds",
@@ -128214,6 +128939,11 @@
         },
         {
           "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/vitamin_e_qual",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "wheat-germ",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "wheat-germ::vitamin-e::cereals ready to eat wheat germ toasted plain::unspecified"
         },
@@ -128967,11 +129697,6 @@
       "selected": [],
       "comparisons": [],
       "excluded": [
-        {
-          "food_id": "apples",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "apples::pectin::apples raw with skin includes foods for usdas food distribution program::raw"
-        },
         {
           "food_id": "apples",
           "reason": "Presence-only: no quantitative observation",
@@ -131016,12 +131741,17 @@
         {
           "food_id": "crab",
           "reason": "Presence-only: no quantitative observation",
-          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen"
+          "source_id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat"
         },
         {
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::zinc::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "whey-protein",
@@ -131905,10 +132635,6 @@
           "reason": "Canonical input is specifically citrus pectin. Four general-food total-pectic measurements do not establish the admitted citrus material."
         },
         {
-          "food_id": "apples",
-          "reason": "Canonical input is specifically citrus pectin. Four general-food total-pectic measurements do not establish the admitted citrus material."
-        },
-        {
           "food_id": "lemon",
           "reason": "Canonical input is specifically citrus pectin. Four general-food total-pectic measurements do not establish the admitted citrus material."
         },
@@ -132010,11 +132736,6 @@
       "selected": [],
       "comparisons": [],
       "excluded": [
-        {
-          "food_id": "apples",
-          "reason": "Presence-only: no quantitative observation",
-          "source_id": "apples::pectin::apples raw with skin includes foods for usdas food distribution program::raw"
-        },
         {
           "food_id": "apples",
           "reason": "Presence-only: no quantitative observation",
@@ -135241,6 +135962,11 @@
       ],
       "excluded": [
         {
+          "food_id": "amaranth",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "broccoli-sprouts",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "broccoli-sprouts::magnesium::broccoli sprouts raw sprout material not mature broccoli::raw"
@@ -135256,9 +135982,19 @@
           "source_id": "nori::magnesium::dried toasted purple laver nori::dried"
         },
         {
+          "food_id": "quinoa",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
           "food_id": "rice",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water"
+        },
+        {
+          "food_id": "rice",
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {
           "food_id": "seaweed",
@@ -135269,6 +136005,16 @@
           "food_id": "sourdough-bread",
           "reason": "Presence-only: no quantitative observation",
           "source_id": "sourdough-bread::magnesium::wheat sourdough breads::unspecified"
+        },
+        {
+          "food_id": "wheat-germ",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "reason": "No authorised compatible comparison pool for this measurement basis"
+        },
+        {
+          "food_id": "whey-protein",
+          "reason": "Presence-only: no quantitative observation",
+          "source_id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based"
         },
         {
           "food_id": "whey-protein",
@@ -136663,7 +137409,7 @@
         },
         {
           "food_id": "oysters",
-          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_mg",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
           "reason": "No authorised compatible comparison pool for this measurement basis"
         },
         {

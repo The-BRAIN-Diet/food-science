@@ -130,6 +130,12 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 substance_relationships:
+  - {"substance":"Indispensable amino acids","substance_id":"indispensable-amino-acids","relationship":"contains","description":"All nine indispensable amino acids are reported separately for this USDA food form.","evidence_status":"supported","presence_status":"presence_and_amount_supported","evidence_source":"USDA FoodData Central SR Legacy FDC 170184","evidence_material":"Nuts, pistachio nuts, raw","preparation_state":"raw edible portion","source_url":"https://fdc.nal.usda.gov/food-details/170184/nutrients"}
+  - {"substance": "Vitamin B6","substance_id": "vitamin-b6","relationship": "contains","description": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Nuts, pistachio nuts, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"}
+  - {"substance": "Copper","substance_id": "copper","relationship": "contains","description": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_material": "Nuts, pistachio nuts, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"}
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Nuts, pistachio nuts, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"}
+  - {"substance": "Manganese","substance_id": "manganese","relationship": "contains","description": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_material": "Nuts, pistachio nuts, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"}
+  - {"substance": "Magnesium","substance_id": "magnesium","relationship": "contains","description": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.","evidence_material": "Nuts, pistachio nuts, raw","preparation_state": "raw","source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"}
   - substance: CoQ10
     relationship: contains
     description: Reported in pistachio kernels.
@@ -142,9 +148,11 @@ substance_relationships:
     source_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9920066/
     source_reference: '#food-source-1'
 substance_review_candidates: []
+nutrition_amino_acid_profiles:
+  - {"id": "usda-sr-170184","material": "Nuts, pistachio nuts, raw","preparation": "raw edible portion","food_group": "plant","basis": "per 100 g edible portion","unit": "g","source": {"database": "USDA FoodData Central SR Legacy, April 2018","fdc_id": 170184,"source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients","download_sha256": "b80817294b8850530aaedf2e515c02593b1824f763a0ff356e5c2081643e6fd0"},"protein_g": 20.16,"protein_source_row_id": "1501574","amino_acids": {"isoleucine": {"value": 0.917,"source_row_id": "1501541","nutrient_id": "1212","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"leucine": {"value": 1.604,"source_row_id": "1501542","nutrient_id": "1213","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"lysine": {"value": 1.138,"source_row_id": "1501543","nutrient_id": "1214","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"valine": {"value": 1.249,"source_row_id": "1501545","nutrient_id": "1219","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"histidine": {"value": 0.512,"source_row_id": "1501547","nutrient_id": "1221","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"tryptophan": {"value": 0.251,"source_row_id": "1501563","nutrient_id": "1210","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"threonine": {"value": 0.684,"source_row_id": "1501564","nutrient_id": "1211","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"methionine": {"value": 0.36,"source_row_id": "1501565","nutrient_id": "1215","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"},"phenylalanine": {"value": 1.092,"source_row_id": "1501566","nutrient_id": "1217","data_points": 0,"derivation_id": "1","derivation_code": "A","derivation_description": "Analytical"}},"portion": {"label": "1 oz (49 kernels)","source_row_id": "86193","source_grams": 28.35,"multiplier": 1},"rank_eligible": false,"limitations": "USDA-reported composition with original derivation metadata. The USDA household measure is distinct from the illustrative 30 g dietary portion."}
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {FoodAminoAcidProfile, FoodKeyNutritionalHighlights, NutritionalGuidanceAndSafety, BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -152,7 +160,31 @@ Pistachios provide unsaturated fats, fibre and plant protein. Coenzyme Q10 (CoQ1
 
 </FoodOverview>
 
+export const benefitServing = {
+  grams: 30,
+  preparation: "Nuts, pistachio nuts, raw",
+  portionSource: {kind: 'illustrative'},
+  observations: {
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
+    "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
+    "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: 'mg'},
+    "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: 'mg'},
+    "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
+  },
+}
+
+
 <FoodPageLeadSections>
+<FoodKeyNutritionalHighlights>
+<FoodAminoAcidProfile details={frontMatter} headingLevel="h3" />
+</FoodKeyNutritionalHighlights>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 30 g handful of raw pistachios provides about 6 g of protein, 0.51 mg of vitamin B6 (30–32% of EFSA adult reference intakes), 0.39 mg of copper (24–30% of adult adequate intakes) and 147 mg of phosphorus (27% of adult adequate intake). Choose unsalted kernels when you want to add them to a meal without extra salt. [USDA raw pistachios, FDC 170184](https://fdc.nal.usda.gov/food-details/170184/nutrients).
+
+</NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -177,13 +209,19 @@ Pistachios provide unsaturated fats, fibre and plant protein. Coenzyme Q10 (CoQ1
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."}, {"pattern": "protein-diversity", "explanation": "Pistachios add nut protein alongside other sources such as beans and lentils."}]}>
+### Composition and source context
 
 **CoQ10 in kernels and roasted pistachios.** The kernel analysis establishes occurrence in named samples [[1]](#food-source-1). The Linus Pauling Institute lists approximately 0.6 mg in a 28 g portion of roasted pistachios [[2]](#food-source-2). The roasted observation does not supply a value for the raw composition panel.
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3","BRS3-FM2-PM4::PM4-DIT-3","BRS4-FM1-PM1::PM1-DIT-6","BRS3-FM2-PM4::PM4-DIT-4","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM","BRS1-FM1-PM1::PM1-DIT-1"]}
+  publicContributions={{"BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work.","BRS3-FM2-PM4::PM4-DIT-4": "Manganese is part of an enzyme that helps protect mitochondria from reactive compounds made as cells produce energy.","BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme that breaks down dopamine and noradrenaline, two chemical messengers.","BRS1-FM1-PM1::PM1-DIT-1": "This food supplies indispensable amino acids, the building blocks the body needs from food to make its proteins."}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Pistachios add another whole nut to meals that include vegetables, grains and pulses."}, {"pattern": "protein-diversity", "explanation": "Pistachios add nut protein alongside other sources such as beans and lentils."}]}
+/>
 
 ## References
 

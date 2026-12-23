@@ -102,13 +102,13 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Oregano | 1 | magnesium; zinc | BRS5-FM1-PM1 |  |
 | Oyster Mushroom | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Oysters | 3 | zinc; magnesium; vitamin-a; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Parmesan Cheese | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Parmesan Cheese | 3 | zinc; vitamin-a; magnesium; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Parsley | 3 | vitamin-a; zinc; linoleic-acid; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Peanuts | 2 | linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Pears | 4 | pectin; magnesium; zinc; vitamin-a; linoleic-acid | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM2-PM5; BRS5-FM3-PM7 | BRS5(KC1) |
 | Peas | 4 | arabinan; vitamin-a; magnesium; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM3-PM7 |  |
 | Peppermint | 3 | magnesium; linoleic-acid; zinc; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Pistachios | 3 | linoleic-acid; vitamin-a; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Pistachios | 3 | magnesium; linoleic-acid; vitamin-a; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Pomegranates | 4 | ellagic-acid; ellagitannins; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM2-PM6; BRS5-FM3-PM7 |  |
 | Pork | 3 | zinc; vitamin-a; linoleic-acid; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Potatoes | 3 | resistant-starch; linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM2-PM4; BRS5-FM2-PM5; BRS5-FM3-PM7 | BRS5(KC1) |
@@ -141,7 +141,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Sweet Potatoes | 3 | vitamin-a; linoleic-acid; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Swiss Chard | 3 | magnesium; vitamin-a; linoleic-acid; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tahini | 3 | linoleic-acid; vitamin-a; zinc; magnesium | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
-| Tart Cherry | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
+| Sour Cherries (Tart Cherries) | 3 | vitamin-a; magnesium; zinc; linoleic-acid | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tempeh | 2 | linoleic-acid; magnesium; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Thyme | 3 | zinc; linoleic-acid; magnesium; vitamin-a | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |
 | Tofu | 3 | linoleic-acid; magnesium; glutamine; glutamate; zinc | BRS5-FM1-PM1; BRS5-FM3-PM7 |  |

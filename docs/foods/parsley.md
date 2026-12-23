@@ -140,7 +140,7 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 5 g of fresh parsley provides about 82 µg vitamin K and 7 mg vitamin C [[3]](#food-source-3).
+- **Portions & frequency.** A small 5 g garnish of fresh parsley provides about 82 µg of vitamin K, or 117% of the [EFSA adult adequate intake](https://doi.org/10.2903/j.efsa.2017.4780). Vitamin K helps the body make proteins used in normal blood clotting. Sprinkle parsley over beans or vegetables to add it in an ordinary culinary amount [[3]](#food-source-3).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -152,6 +152,10 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
 ### Preparation
 
 - Add chopped fresh parsley to pulses, salads or cooked dishes.
+
+### Research context
+
+**Parsley cooked with eggs.** A kitchen experiment measured cholesterol oxidation products in omelets cooked with or without parsley. Its results apply to the recipes and cooking methods tested. It did not measure health outcomes in people [[1]](#food-source-1). The separate review discusses food compounds and the gut microbiota more broadly [[2]](#food-source-2).
 
 </section>
 
@@ -176,11 +180,7 @@ export const benefitServing = {grams: 5, preparation: 'fresh parsley, raw', port
   principalRelationshipIds={[]}
   publicContributions={{}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Fresh parsley adds a distinct herb to meals, typically as a small seasoning."}]}
->
-
-**Parsley cooked with eggs.** A kitchen experiment measured cholesterol oxidation products in omelets cooked with or without parsley. Its results apply to the recipes and cooking methods tested. It did not measure health outcomes in people [[1]](#food-source-1). The separate review discusses food compounds and the gut microbiota more broadly [[2]](#food-source-2).
-
-</BiologicalContributions>
+/>
 
 ## References
 

@@ -4593,7 +4593,7 @@
         {
           "id": "tart-cherry",
           "kind": "food",
-          "title": "Tart Cherry",
+          "title": "Sour Cherries (Tart Cherries)",
           "href": "/docs/foods/tart-cherry",
           "aliases": []
         },
@@ -5135,24 +5135,6 @@
         },
         {
           "food_id": "apples",
-          "substance_id": "pectin",
-          "provenance": {
-            "file": "docs/foods/apples.md",
-            "relationship": {
-              "substance": "Pectin",
-              "relationship": "contains",
-              "evidence_status": "supported",
-              "presence_status": "supported-qualitative",
-              "evidence_source": "Liu et al. (2023), pectin isolated from thirteen apple cultivars.",
-              "source_url": "https://doi.org/10.1016/j.ijbiomac.2023.125410",
-              "source_reference": "/docs/papers/BRAIN-Diet-References#liu_apple_pectin_2023",
-              "material_limitations": "Cultivar, plant part and extraction method affect the isolated fractions. No edible-food concentration is established; total fibre is not pectin quantity. Not equivalent to citrus pectin or a studied isolated apple-pectin protocol."
-            }
-          },
-          "kind": "documented-composition"
-        },
-        {
-          "food_id": "apples",
           "substance_id": "vitamin-c",
           "provenance": {
             "file": "docs/foods/apples.md",
@@ -5211,7 +5193,7 @@
               ],
               "presence_status": "presence_supported_amount_unavailable",
               "chemical_form": "Plant cell-wall pectin",
-              "food_delivery_notes": "Qualitative presence in apple cell walls. No per-100 g pectin amount is established. This is not a standardised pectin dose."
+              "food_delivery_notes": "Cultivar, fruit part and extraction affect analytical fractions. Qualitative presence in apple cell walls. No per-100 g pectin amount is established. This is not a standardised pectin dose."
             }
           },
           "kind": "documented-composition"
@@ -9415,6 +9397,7 @@
               "presence_status": "presence_and_amount_supported",
               "evidence_source": "USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)",
               "evidence_material": "Crustaceans, crab, alaska king, cooked, moist heat",
+              "preparation_state": "cooked, moist heat",
               "source_url": "https://fdc.nal.usda.gov/food-details/174202/nutrients",
               "source_reference": "#food-source-5"
             }
@@ -9436,6 +9419,7 @@
               "presence_status": "presence_and_amount_supported",
               "evidence_source": "USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)",
               "evidence_material": "Crustaceans, crab, alaska king, cooked, moist heat",
+              "preparation_state": "cooked, moist heat",
               "source_url": "https://fdc.nal.usda.gov/food-details/174202/nutrients",
               "source_reference": "#food-source-5"
             }
@@ -9457,6 +9441,7 @@
               "presence_status": "presence_and_amount_supported",
               "evidence_source": "USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)",
               "evidence_material": "Crustaceans, crab, alaska king, cooked, moist heat",
+              "preparation_state": "cooked, moist heat",
               "source_url": "https://fdc.nal.usda.gov/food-details/174202/nutrients",
               "source_reference": "#food-source-5"
             }
@@ -11587,6 +11572,42 @@
           "kind": "documented-composition"
         },
         {
+          "food_id": "kimchi",
+          "substance_id": "iron",
+          "provenance": {
+            "file": "docs/foods/kimchi.md",
+            "relationship": {
+              "substance": "Iron",
+              "relationship": "contains",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+              "evidence_material": "Cabbage, kimchi",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "kimchi",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/kimchi.md",
+            "relationship": {
+              "substance": "Vitamin B9",
+              "relationship": "contains",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+              "evidence_material": "Cabbage, kimchi",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
           "food_id": "lamb",
           "substance_id": "tyrosine",
           "provenance": {
@@ -11878,6 +11899,28 @@
               "source_url": "https://www.sciencedirect.com/science/article/abs/pii/S0048969725017334",
               "description": "Reported in Hericium erinaceus fruiting body.",
               "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "liver",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/liver.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Beef, variety meats and by-products, liver, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients",
+              "source_reference": "#food-source-4",
+              "description": "USDA reports 9.755 mg copper per 100 g edible portion of raw beef liver.",
+              "material_limitations": "USDA SR Legacy (April 2018), food-nutrient row 1443311, nutrient 1098. Applies to raw beef liver on an edible-weight basis."
             }
           },
           "kind": "documented-composition"
@@ -13685,6 +13728,126 @@
           "kind": "documented-composition"
         },
         {
+          "food_id": "parmesan-cheese",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Phosphorus in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "vitamin-b2",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Vitamin B2 (riboflavin)",
+              "substance_id": "vitamin-b2",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Vitamin B2 (riboflavin) in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Selenium in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "zinc",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Zinc",
+              "substance_id": "zinc",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Zinc in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Vitamin B12 (cobalamin)",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Vitamin B12 (cobalamin) in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "parmesan-cheese",
+          "substance_id": "sodium",
+          "provenance": {
+            "file": "docs/foods/parmesan-cheese.md",
+            "relationship": {
+              "substance": "Sodium",
+              "substance_id": "sodium",
+              "relationship": "contains",
+              "description": "USDA FoodData Central reports Sodium in Cheese, parmesan, hard.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Cheese, parmesan, hard",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "source_reference": "#food-source-3"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
           "food_id": "parsley",
           "substance_id": "vitamin-b9",
           "provenance": {
@@ -14011,6 +14174,106 @@
         },
         {
           "food_id": "peas",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin B9 (folate)",
+              "substance_id": "vitamin-b9",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "vitamin-c",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin C",
+              "substance_id": "vitamin-c",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/peas.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "peas",
           "substance_id": "vitamin-b1",
           "provenance": {
             "file": "docs/foods/peas.md",
@@ -14069,6 +14332,126 @@
               "material_limitations": "Qualitative occurrence in native pea pectin. No as-eaten amount or cooking retention was established; this is not a dose-equivalent substitute for the experimental isolated pea-fibre preparation.",
               "food_delivery_notes": "Qualitative occurrence in native pea pectin. No as-eaten amount or cooking retention was established; this is not a dose-equivalent substitute for the experimental isolated pea-fibre preparation.",
               "chemical_form": "pectic (1→5)-alpha-L-arabinan"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "All nine indispensable amino acids are reported separately for this USDA food form.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA FoodData Central SR Legacy FDC 170184",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw edible portion",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501582 (Vitamin B-6). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501585 (Copper, Cu). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501588 (Phosphorus, P). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501586 (Manganese, Mn). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pistachios",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/pistachios.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+              "evidence_material": "Nuts, pistachio nuts, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients"
             }
           },
           "kind": "documented-composition"
@@ -14245,6 +14628,173 @@
         },
         {
           "food_id": "pork",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "All nine indispensable amino acids are reported separately for this USDA food form.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA FoodData Central SR Legacy FDC 167818",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw edible portion",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307053 (Phosphorus, P). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307077 (Selenium, Se). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307023 (Vitamin B-6). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "choline",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Choline",
+              "substance_id": "choline",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b2",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B2 (riboflavin)",
+              "substance_id": "vitamin-b2",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307059 (Riboflavin). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Vitamin B12 (cobalamin)",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
+          "substance_id": "potassium",
+          "provenance": {
+            "file": "docs/foods/pork.md",
+            "relationship": {
+              "substance": "Potassium",
+              "substance_id": "potassium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307030 (Potassium, K). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+              "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation_state": "raw",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pork",
           "substance_id": "creatine",
           "provenance": {
             "file": "docs/foods/pork.md",
@@ -14368,6 +14918,106 @@
         },
         {
           "food_id": "potatoes",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "potassium",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Potassium",
+              "substance_id": "potassium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "vitamin-c",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Vitamin C",
+              "substance_id": "vitamin-c",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/potatoes.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+              "preparation_state": "boiled",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "potatoes",
           "substance_id": "chlorogenic-acid",
           "provenance": {
             "file": "docs/foods/potatoes.md",
@@ -14471,6 +15121,69 @@
         },
         {
           "food_id": "pumpkin-seeds",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532906 (Phosphorus, P). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532909 (Manganese, Mn). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/pumpkin-seeds.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 170556, food-nutrient row 1532908 (Copper, Cu). Applies to Seeds, pumpkin and squash seed kernels, dried, per 100 g edible portion.",
+              "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation_state": "dried",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": "#food-source-2"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "pumpkin-seeds",
           "substance_id": "tyrosine",
           "provenance": {
             "file": "docs/foods/pumpkin-seeds.md",
@@ -14565,6 +15278,132 @@
               "evidence_material": "Seeds, pumpkin and squash seed kernels, dried",
               "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
               "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398913 (Phosphorus, P). Applies to Quinoa, cooked, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "copper",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Copper",
+              "substance_id": "copper",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398915 (Copper, Cu). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398916 (Manganese, Mn). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Vitamin B9 (folate)",
+              "substance_id": "vitamin-b9",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "quinoa",
+          "substance_id": "vitamin-b6",
+          "provenance": {
+            "file": "docs/foods/quinoa.md",
+            "relationship": {
+              "substance": "Vitamin B6",
+              "substance_id": "vitamin-b6",
+              "relationship": "contains",
+              "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398922 (Vitamin B-6). Applies to Quinoa, cooked, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.",
+              "evidence_material": "Quinoa, cooked",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+              "source_reference": "#food-source-4"
             }
           },
           "kind": "documented-composition"
@@ -15286,6 +16125,7 @@
               "presence_status": "presence_supported_amount_unavailable",
               "evidence_source": "Phospholipids of Animal and Marine Origin: Structure and Function (2018)",
               "evidence_material": "salmon roe",
+              "preparation_state": null,
               "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/",
               "source_reference": "#food-source-5"
             }
@@ -15305,6 +16145,7 @@
               "presence_status": "presence_supported_amount_unavailable",
               "evidence_source": "Phospholipids of Animal and Marine Origin: Structure and Function (2018)",
               "evidence_material": "salmon roe",
+              "preparation_state": null,
               "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/",
               "description": "Contains choline bound in phosphatidylcholine; a separate total-choline amount is unavailable.",
               "source_reference": "#food-source-5"
@@ -15506,6 +16347,48 @@
               "evidence_source": "MEXT Standard Tables of Food Composition in Japan (2023 supplement), food 10140",
               "evidence_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
               "source_url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "salmon",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/salmon.md",
+            "relationship": {
+              "substance": "Vitamin B12",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "description": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "salmon",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/salmon.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "evidence_status": "supported",
+              "presence_status": "presence_and_amount_supported",
+              "evidence_source": "USDA SR Legacy April 2018",
+              "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+              "preparation_state": "cooked",
+              "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+              "source_reference": "#food-source-6",
+              "description": "USDA reports Selenium in the edible portion of dry-heat cooked farmed Atlantic salmon."
             }
           },
           "kind": "documented-composition"
@@ -18952,7 +19835,7 @@
               "evidence_status": "supported",
               "recovery_audit": "watermelon|Citrulline",
               "presence_status": "presence_and_amount_supported",
-              "evidence_source": "Wehner et al. (2011), L-citrulline levels in watermelon cultigens tested in two environments",
+              "evidence_source": "Davis et al. (2011), L-citrulline levels in watermelon cultigens tested in two environments",
               "evidence_material": "fresh watermelon flesh",
               "source_url": "https://cucurbitbreeding.wordpress.ncsu.edu/files/2016/04/l-citrulline-levels-in-watermelon-cultigens-tested-in-two-environments.pdf",
               "source_reference": "#food-source-3"
@@ -18982,21 +19865,172 @@
         },
         {
           "food_id": "wheat-germ",
-          "substance_id": "vitamin-e",
+          "substance_id": "arginine",
           "provenance": {
             "file": "docs/foods/wheat-germ.md",
             "relationship": {
-              "substance": "Vitamin E",
+              "substance": "Arginine",
+              "substance_id": "arginine",
               "relationship": "contains",
-              "description": "Vitamin E is documented in toasted wheat germ; content depends on preparation.",
-              "recovery_origin": "legacy-tag-migration",
+              "description": "Covered by USDA SR Legacy row 1396907 in crude wheat germ. This earlier observation is separate from toasted profiles.",
               "evidence_status": "supported",
-              "recovery_audit": "wheat-germ|Vitamin E",
-              "presence_status": "presence_supported_amount_unavailable",
-              "evidence_source": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+              "evidence_source": "USDA SR Legacy, FDC 168892",
+              "evidence_material": "Wheat germ, crude",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168892/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "arginine_usda_168892"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "serine",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Serine",
+              "substance_id": "serine",
+              "relationship": "contains",
+              "description": "Covered by USDA SR Legacy row 1396910 in crude wheat germ. This earlier observation is separate from toasted profiles.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA SR Legacy, FDC 168892",
+              "evidence_material": "Wheat germ, crude",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168892/nutrients",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "serine_usda_168892"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "manganese",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Manganese",
+              "substance_id": "manganese",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814359. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
               "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-              "source_reference": "#food-source-4"
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_manganese"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814356. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_phosphorus"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_magnesium"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "vitamin-b9",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Vitamin B9",
+              "substance_id": "vitamin-b9",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_vitamin-b9"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "selenium",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Selenium",
+              "substance_id": "selenium",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814408. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_selenium"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "zinc",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Zinc",
+              "substance_id": "zinc",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_zinc"
             }
           },
           "kind": "documented-composition"
@@ -19008,12 +20042,78 @@
             "file": "docs/foods/wheat-germ.md",
             "relationship": {
               "substance": "Choline",
+              "substance_id": "choline",
               "relationship": "contains",
-              "description": "Choline is documented in toasted wheat germ; a separate raw-germ amount is unavailable.",
+              "description": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "usda_173896_choline"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "betaine",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Betaine",
+              "substance_id": "betaine",
+              "relationship": "contains",
+              "description": "Erratum-corrected Table 1, NDB 08084. Separate from USDA Release Two; no combined concentration.",
+              "evidence_status": "supported",
+              "evidence_source": "Zeisel et al. (2003), corrected Table 1",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://doi.org/10.1093/jn/133.5.1302",
+              "source_reference": "#food-source-6",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "betaine_qual"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "Sum of nine amino acids individually reported by FDC 173896; 1.47896 g per illustrative 14 g toasted portion. Sum is distinct from 29.1 g total protein per 100 g.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+              "preparation_state": "toasted",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "eaa_usda_173896"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "wheat-germ",
+          "substance_id": "vitamin-e",
+          "provenance": {
+            "file": "docs/foods/wheat-germ.md",
+            "relationship": {
+              "substance": "Vitamin E",
+              "relationship": "contains",
+              "description": "Vitamin E is documented in toasted wheat germ; content depends on preparation.",
               "recovery_origin": "legacy-tag-migration",
               "evidence_status": "supported",
-              "recovery_audit": "wheat-germ|Choline",
-              "presence_status": "presence_supported_amount_unavailable",
+              "recovery_audit": "wheat-germ|Vitamin E",
+              "presence_status": "presence_and_amount_supported",
               "evidence_source": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
               "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
               "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
@@ -19084,21 +20184,214 @@
         },
         {
           "food_id": "whey-protein",
+          "substance_id": "phosphorus",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Phosphorus",
+              "substance_id": "phosphorus",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757558. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "vitamin-b2",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Vitamin B2",
+              "substance_id": "vitamin-b2",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757571. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "choline",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Choline",
+              "substance_id": "choline",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "magnesium",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Magnesium",
+              "substance_id": "magnesium",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "vitamin-b12",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Vitamin B12",
+              "substance_id": "vitamin-b12",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "calcium",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Calcium",
+              "substance_id": "calcium",
+              "relationship": "contains",
+              "description": "SR Legacy FDC 173180 food-nutrient row 1757594. USDA formulation estimate (FLC) for this reference powder.",
+              "evidence_status": "supported",
+              "evidence_source": "USDA FoodData Central SR Legacy",
+              "evidence_material": "Beverages, Protein powder whey based",
+              "preparation_state": "Beverages, Protein powder whey based",
+              "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+              "source_reference": "#food-source-4",
+              "presence_status": "presence_and_amount_supported"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
+              "evidence_status": "supported",
+              "evidence_source": "Mathai et al. (2017), Table 1",
+              "evidence_material": "Whey protein concentrate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "mathai_wpc_indispensable-amino-acids"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
           "substance_id": "leucine",
           "provenance": {
             "file": "docs/foods/whey-protein.md",
             "relationship": {
               "substance": "Leucine",
+              "substance_id": "leucine",
               "relationship": "contains",
-              "description": "Reported in whey protein concentrate and isolate.",
-              "recovery_origin": "legacy-tag-migration",
+              "description": "Table 1, separate analysed concentrate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
               "evidence_status": "supported",
-              "recovery_audit": "whey-protein|Leucine",
-              "presence_status": "presence_supported_amount_unavailable",
-              "evidence_source": "Practical applications of whey protein (2021)",
-              "evidence_material": "whey protein concentrate and isolate",
-              "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8075117/",
-              "source_reference": "#food-source-3"
+              "evidence_source": "Mathai et al. (2017), Table 1",
+              "evidence_material": "Whey protein concentrate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "mathai_wpc_leucine"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "indispensable-amino-acids",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Indispensable amino acids",
+              "substance_id": "indispensable-amino-acids",
+              "relationship": "contains",
+              "description": "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
+              "evidence_status": "supported",
+              "evidence_source": "Mathai et al. (2017), Table 1",
+              "evidence_material": "Whey protein isolate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "mathai_wpi_indispensable-amino-acids"
+            }
+          },
+          "kind": "documented-composition"
+        },
+        {
+          "food_id": "whey-protein",
+          "substance_id": "leucine",
+          "provenance": {
+            "file": "docs/foods/whey-protein.md",
+            "relationship": {
+              "substance": "Leucine",
+              "substance_id": "leucine",
+              "relationship": "contains",
+              "description": "Table 1, separate analysed isolate; as-fed ingredient mass. This material is distinct from FDC 173180. No digestibility or neurotransmitter effect inferred.",
+              "evidence_status": "supported",
+              "evidence_source": "Mathai et al. (2017), Table 1",
+              "evidence_material": "Whey protein isolate ingredient analysed by Mathai et al. (2017)",
+              "preparation_state": "as-fed powder",
+              "source_url": "https://doi.org/10.1017/S0007114517000125",
+              "source_reference": "#food-source-5",
+              "presence_status": "presence_and_amount_supported",
+              "requires_supplementary_key": "mathai_wpi_leucine"
             }
           },
           "kind": "documented-composition"
@@ -20605,6 +21898,31 @@
             }
           },
           {
+            "food_id": "kimchi",
+            "substance_id": "iron",
+            "provenance": {
+              "file": "docs/foods/kimchi.md",
+              "relationship": {
+                "substance": "Iron",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+                "evidence_material": "Cabbage, kimchi",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+                "source_reference": "#food-source-5",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "kimchi",
+              "kind": "food",
+              "title": "Kimchi",
+              "href": "/docs/foods/kimchi",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "lamb",
             "substance_id": "iron",
             "provenance": {
@@ -21669,6 +22987,33 @@
             }
           },
           {
+            "food_id": "peas",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "pomegranates",
             "substance_id": "vitamin-c",
             "provenance": {
@@ -21693,6 +23038,33 @@
               "kind": "food",
               "title": "Pomegranates",
               "href": "/docs/foods/pomegranates",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "potatoes",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/potatoes.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "potatoes",
+              "kind": "food",
+              "title": "Potatoes",
+              "href": "/docs/foods/potatoes",
               "aliases": []
             }
           },
@@ -21879,7 +23251,7 @@
             "food": {
               "id": "tart-cherry",
               "kind": "food",
-              "title": "Tart Cherry",
+              "title": "Sour Cherries (Tart Cherries)",
               "href": "/docs/foods/tart-cherry",
               "aliases": []
             }
@@ -22846,6 +24218,31 @@
               "kind": "food",
               "title": "Kidney",
               "href": "/docs/foods/kidney",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "kimchi",
+            "substance_id": "iron",
+            "provenance": {
+              "file": "docs/foods/kimchi.md",
+              "relationship": {
+                "substance": "Iron",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+                "evidence_material": "Cabbage, kimchi",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+                "source_reference": "#food-source-5",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "kimchi",
+              "kind": "food",
+              "title": "Kimchi",
+              "href": "/docs/foods/kimchi",
               "aliases": []
             }
           },
@@ -24303,6 +25700,31 @@
             }
           },
           {
+            "food_id": "kimchi",
+            "substance_id": "iron",
+            "provenance": {
+              "file": "docs/foods/kimchi.md",
+              "relationship": {
+                "substance": "Iron",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+                "evidence_material": "Cabbage, kimchi",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+                "source_reference": "#food-source-5",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "kimchi",
+              "kind": "food",
+              "title": "Kimchi",
+              "href": "/docs/foods/kimchi",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "lamb",
             "substance_id": "iron",
             "provenance": {
@@ -25714,6 +27136,31 @@
             }
           },
           {
+            "food_id": "kimchi",
+            "substance_id": "iron",
+            "provenance": {
+              "file": "docs/foods/kimchi.md",
+              "relationship": {
+                "substance": "Iron",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1089",
+                "evidence_material": "Cabbage, kimchi",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+                "source_reference": "#food-source-5",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "kimchi",
+              "kind": "food",
+              "title": "Kimchi",
+              "href": "/docs/foods/kimchi",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "lamb",
             "substance_id": "iron",
             "provenance": {
@@ -26531,6 +27978,34 @@
             }
           },
           {
+            "food_id": "pork",
+            "substance_id": "choline",
+            "provenance": {
+              "file": "docs/foods/pork.md",
+              "relationship": {
+                "substance": "Choline",
+                "substance_id": "choline",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307079 (Choline, total). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion. Total choline, with no measured phosphatidylcholine or betaine amount.",
+                "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "preparation_state": "raw",
+                "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "pork",
+              "kind": "food",
+              "title": "Pork",
+              "href": "/docs/foods/pork",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "quinoa",
             "substance_id": "choline",
             "provenance": {
@@ -26570,6 +28045,7 @@
                 "presence_status": "presence_supported_amount_unavailable",
                 "evidence_source": "Phospholipids of Animal and Marine Origin: Structure and Function (2018)",
                 "evidence_material": "salmon roe",
+                "preparation_state": null,
                 "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/",
                 "description": "Contains choline bound in phosphatidylcholine; a separate total-choline amount is unavailable.",
                 "source_reference": "#food-source-5"
@@ -26758,16 +28234,17 @@
               "file": "docs/foods/wheat-germ.md",
               "relationship": {
                 "substance": "Choline",
+                "substance_id": "choline",
                 "relationship": "contains",
-                "description": "Choline is documented in toasted wheat germ; a separate raw-germ amount is unavailable.",
-                "recovery_origin": "legacy-tag-migration",
+                "description": "SR Legacy FDC 173896 food-nutrient row 1814339. Plain toasted germ, separate from the crude panel.",
                 "evidence_status": "supported",
-                "recovery_audit": "wheat-germ|Choline",
-                "presence_status": "presence_supported_amount_unavailable",
-                "evidence_source": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
+                "evidence_source": "USDA FoodData Central SR Legacy",
                 "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+                "preparation_state": "toasted",
                 "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
-                "source_reference": "#food-source-4"
+                "source_reference": "#food-source-4",
+                "presence_status": "presence_and_amount_supported",
+                "requires_supplementary_key": "usda_173896_choline"
               }
             },
             "kind": "documented-composition",
@@ -26776,6 +28253,34 @@
               "kind": "food",
               "title": "Wheat Germ",
               "href": "/docs/foods/wheat-germ",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "whey-protein",
+            "substance_id": "choline",
+            "provenance": {
+              "file": "docs/foods/whey-protein.md",
+              "relationship": {
+                "substance": "Choline",
+                "substance_id": "choline",
+                "relationship": "contains",
+                "description": "SR Legacy FDC 173180 food-nutrient row 1757604. USDA formulation estimate (FLC) for this reference powder.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy",
+                "evidence_material": "Beverages, Protein powder whey based",
+                "preparation_state": "Beverages, Protein powder whey based",
+                "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+                "source_reference": "#food-source-4",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "whey-protein",
+              "kind": "food",
+              "title": "Whey Protein",
+              "href": "/docs/foods/whey-protein",
               "aliases": []
             }
           },
@@ -27525,6 +29030,7 @@
                 "presence_status": "presence_supported_amount_unavailable",
                 "evidence_source": "Phospholipids of Animal and Marine Origin: Structure and Function (2018)",
                 "evidence_material": "salmon roe",
+                "preparation_state": null,
                 "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6150200/",
                 "source_reference": "#food-source-5"
               }
@@ -28639,6 +30145,31 @@
             }
           },
           {
+            "food_id": "kimchi",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/kimchi.md",
+              "relationship": {
+                "substance": "Vitamin B9",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy, FDC 170392, nutrient 1190",
+                "evidence_material": "Cabbage, kimchi",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170392/nutrients",
+                "source_reference": "#food-source-5",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "kimchi",
+              "kind": "food",
+              "title": "Kimchi",
+              "href": "/docs/foods/kimchi",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "lentils",
             "substance_id": "vitamin-b9",
             "provenance": {
@@ -28808,6 +30339,33 @@
             "provenance": {
               "file": "docs/foods/peas.md",
               "relationship": {
+                "substance": "Vitamin B9 (folate)",
+                "substance_id": "vitamin-b9",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "peas",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
                 "substance": "Vitamin B9",
                 "relationship": "contains",
                 "description": "USDA FoodData Central reports folate in Peas, green, raw.  The recorded analyte is folate.",
@@ -28826,6 +30384,34 @@
               "kind": "food",
               "title": "Peas",
               "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "quinoa",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/quinoa.md",
+              "relationship": {
+                "substance": "Vitamin B9 (folate)",
+                "substance_id": "vitamin-b9",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 168917, food-nutrient row 1398909 (Folate, total). Applies to Quinoa, cooked, per 100 g edible portion.",
+                "evidence_material": "Quinoa, cooked",
+                "preparation_state": "cooked",
+                "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "quinoa",
+              "kind": "food",
+              "title": "Quinoa",
+              "href": "/docs/foods/quinoa",
               "aliases": []
             }
           },
@@ -29043,6 +30629,35 @@
               "kind": "food",
               "title": "Swiss Chard",
               "href": "/docs/foods/swiss-chard",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "wheat-germ",
+            "substance_id": "vitamin-b9",
+            "provenance": {
+              "file": "docs/foods/wheat-germ.md",
+              "relationship": {
+                "substance": "Vitamin B9",
+                "substance_id": "vitamin-b9",
+                "relationship": "contains",
+                "description": "SR Legacy FDC 173896 food-nutrient row 1814340. Plain toasted germ, separate from the crude panel.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy",
+                "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+                "preparation_state": "toasted",
+                "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+                "source_reference": "#food-source-4",
+                "presence_status": "presence_and_amount_supported",
+                "requires_supplementary_key": "usda_173896_vitamin-b9"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "wheat-germ",
+              "kind": "food",
+              "title": "Wheat Germ",
+              "href": "/docs/foods/wheat-germ",
               "aliases": []
             }
           }
@@ -29325,6 +30940,7 @@
                 "presence_status": "presence_and_amount_supported",
                 "evidence_source": "USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat (FDC 174202)",
                 "evidence_material": "Crustaceans, crab, alaska king, cooked, moist heat",
+                "preparation_state": "cooked, moist heat",
                 "source_url": "https://fdc.nal.usda.gov/food-details/174202/nutrients",
                 "source_reference": "#food-source-5"
               }
@@ -29532,6 +31148,61 @@
             }
           },
           {
+            "food_id": "parmesan-cheese",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/parmesan-cheese.md",
+              "relationship": {
+                "substance": "Vitamin B12 (cobalamin)",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "description": "USDA FoodData Central reports Vitamin B12 (cobalamin) in Cheese, parmesan, hard.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA SR Legacy April 2018",
+                "evidence_material": "Cheese, parmesan, hard",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+                "presence_status": "presence_and_amount_supported",
+                "source_reference": "#food-source-3"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "parmesan-cheese",
+              "kind": "food",
+              "title": "Parmesan Cheese",
+              "href": "/docs/foods/parmesan-cheese",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "pork",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/pork.md",
+              "relationship": {
+                "substance": "Vitamin B12 (cobalamin)",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 167818, food-nutrient row 1307071 (Vitamin B-12). Applies to Pork, fresh, loin, whole, separable lean and fat, raw, per 100 g edible portion.",
+                "evidence_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "preparation_state": "raw",
+                "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+                "source_reference": "#food-source-4"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "pork",
+              "kind": "food",
+              "title": "Pork",
+              "href": "/docs/foods/pork",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "salmon-roe",
             "substance_id": "vitamin-b12",
             "provenance": {
@@ -29553,6 +31224,34 @@
               "kind": "food",
               "title": "Salmon Roe",
               "href": "/docs/foods/salmon-roe",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "salmon",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/salmon.md",
+              "relationship": {
+                "substance": "Vitamin B12",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy April 2018",
+                "evidence_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+                "preparation_state": "cooked",
+                "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+                "source_reference": "#food-source-6",
+                "description": "USDA reports Vitamin B12 in the edible portion of dry-heat cooked farmed Atlantic salmon."
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "salmon",
+              "kind": "food",
+              "title": "Salmon",
+              "href": "/docs/foods/salmon",
               "aliases": []
             }
           },
@@ -29664,6 +31363,34 @@
               "kind": "food",
               "title": "Turkey",
               "href": "/docs/foods/turkey",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "whey-protein",
+            "substance_id": "vitamin-b12",
+            "provenance": {
+              "file": "docs/foods/whey-protein.md",
+              "relationship": {
+                "substance": "Vitamin B12",
+                "substance_id": "vitamin-b12",
+                "relationship": "contains",
+                "description": "SR Legacy FDC 173180 food-nutrient row 1757573. USDA formulation estimate (FLC) for this reference powder.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA FoodData Central SR Legacy",
+                "evidence_material": "Beverages, Protein powder whey based",
+                "preparation_state": "Beverages, Protein powder whey based",
+                "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+                "source_reference": "#food-source-4",
+                "presence_status": "presence_and_amount_supported"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "whey-protein",
+              "kind": "food",
+              "title": "Whey Protein",
+              "href": "/docs/foods/whey-protein",
               "aliases": []
             }
           }
@@ -30344,6 +32071,33 @@
             }
           },
           {
+            "food_id": "peas",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/peas.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+                "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "peas",
+              "kind": "food",
+              "title": "Peas",
+              "href": "/docs/foods/peas",
+              "aliases": []
+            }
+          },
+          {
             "food_id": "pomegranates",
             "substance_id": "vitamin-c",
             "provenance": {
@@ -30368,6 +32122,33 @@
               "kind": "food",
               "title": "Pomegranates",
               "href": "/docs/foods/pomegranates",
+              "aliases": []
+            }
+          },
+          {
+            "food_id": "potatoes",
+            "substance_id": "vitamin-c",
+            "provenance": {
+              "file": "docs/foods/potatoes.md",
+              "relationship": {
+                "substance": "Vitamin C",
+                "substance_id": "vitamin-c",
+                "relationship": "contains",
+                "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_status": "supported",
+                "presence_status": "presence_and_amount_supported",
+                "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+                "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+                "preparation_state": "boiled",
+                "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "potatoes",
+              "kind": "food",
+              "title": "Potatoes",
+              "href": "/docs/foods/potatoes",
               "aliases": []
             }
           },
@@ -30554,7 +32335,7 @@
             "food": {
               "id": "tart-cherry",
               "kind": "food",
-              "title": "Tart Cherry",
+              "title": "Sour Cherries (Tart Cherries)",
               "href": "/docs/foods/tart-cherry",
               "aliases": []
             }
@@ -30948,7 +32729,7 @@
                 "recovery_origin": "legacy-tag-migration",
                 "evidence_status": "supported",
                 "recovery_audit": "wheat-germ|Vitamin E",
-                "presence_status": "presence_supported_amount_unavailable",
+                "presence_status": "presence_and_amount_supported",
                 "evidence_source": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
                 "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
                 "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
@@ -32999,6 +34780,33 @@
               "href": "/docs/foods/watermelon",
               "aliases": []
             }
+          },
+          {
+            "food_id": "wheat-germ",
+            "substance_id": "arginine",
+            "provenance": {
+              "file": "docs/foods/wheat-germ.md",
+              "relationship": {
+                "substance": "Arginine",
+                "substance_id": "arginine",
+                "relationship": "contains",
+                "description": "Covered by USDA SR Legacy row 1396907 in crude wheat germ. This earlier observation is separate from toasted profiles.",
+                "evidence_status": "supported",
+                "evidence_source": "USDA SR Legacy, FDC 168892",
+                "evidence_material": "Wheat germ, crude",
+                "source_url": "https://fdc.nal.usda.gov/food-details/168892/nutrients",
+                "presence_status": "presence_and_amount_supported",
+                "requires_supplementary_key": "arginine_usda_168892"
+              }
+            },
+            "kind": "documented-composition",
+            "food": {
+              "id": "wheat-germ",
+              "kind": "food",
+              "title": "Wheat Germ",
+              "href": "/docs/foods/wheat-germ",
+              "aliases": []
+            }
           }
         ],
         "unresolved": [],
@@ -34585,6 +36393,27 @@
         "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
       },
       {
+        "from": "food:peas",
+        "to": "substance:vitamin-c",
+        "kind": "documented-composition",
+        "provenance": {
+          "file": "docs/foods/peas.md",
+          "relationship": {
+            "substance": "Vitamin C",
+            "substance_id": "vitamin-c",
+            "relationship": "contains",
+            "description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.",
+            "evidence_material": "Peas, green, cooked, boiled, drained, without salt",
+            "preparation_state": "boiled",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"
+          }
+        },
+        "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
+      },
+      {
         "from": "food:pomegranates",
         "to": "substance:vitamin-c",
         "kind": "documented-composition",
@@ -34602,6 +36431,27 @@
             "source_url": "https://fdc.nal.usda.gov/food-details/169134/nutrients",
             "presence_status": "presence_and_amount_supported",
             "source_reference": "#food-source-4"
+          }
+        },
+        "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
+      },
+      {
+        "from": "food:potatoes",
+        "to": "substance:vitamin-c",
+        "kind": "documented-composition",
+        "provenance": {
+          "file": "docs/foods/potatoes.md",
+          "relationship": {
+            "substance": "Vitamin C",
+            "substance_id": "vitamin-c",
+            "relationship": "contains",
+            "description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.",
+            "evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt",
+            "preparation_state": "boiled",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"
           }
         },
         "record": "BRS3-FM2-PM6::PM6-SOP-VITAMIN-C-RETENTION-1"
@@ -35058,7 +36908,7 @@
             "recovery_origin": "legacy-tag-migration",
             "evidence_status": "supported",
             "recovery_audit": "wheat-germ|Vitamin E",
-            "presence_status": "presence_supported_amount_unavailable",
+            "presence_status": "presence_and_amount_supported",
             "evidence_source": "USDA FoodData Central, Cereals ready-to-eat, wheat germ, toasted, plain (FDC 173896)",
             "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
             "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",

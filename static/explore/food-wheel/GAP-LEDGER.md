@@ -18,6 +18,7 @@ Unranked canonical relationships remain intact. This diagnostic ledger is not an
 |BRS3-FM1-PM2|oligofructose|Both PM records own a defined experimental oligofructose exposure and explicitly disclaim ordinary-food equivalence. Do not rank food fructans as equivalent to that exposure.|
 |BRS3-FM2-PM3|sulforaphane|Presence-only: no quantitative observation|
 |BRS4-FM1-PM1|flavin-mononucleotide|Presence-only: no quantitative observation|
+|BRS4-FM1-PM1|phosphorus|The approved PM1 phosphorus sources document total dietary provision. No phosphorus food ranking has been approved. Keep verified dietary sources available unranked.|
 |BRS4-FM1-PM2|nicotinamide|No authorised compatible comparison pool for this measurement basis|
 |BRS4-FM1-PM2|nicotinamide-riboside|Presence-only: no quantitative observation|
 |BRS4-FM1-PM2|nicotinic-acid|No authorised compatible comparison pool for this measurement basis|

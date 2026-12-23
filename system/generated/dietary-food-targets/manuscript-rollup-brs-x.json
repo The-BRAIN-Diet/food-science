@@ -658,7 +658,7 @@
           "magotti_nape_pld_2015"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -1358,162 +1358,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -1803,6 +1647,162 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -2296,6 +2296,58 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/DHA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports DHA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "kevala_synaptamide_precursors_2020"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -2485,6 +2537,111 @@
         "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "DHA (Docosahexaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "dha-docosahexaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 500,
+          "high": 500,
+          "display": "500 mg"
+        },
+        {
+          "key": "dha_cooked_usda_174250",
+          "label": "DHA (cooked Pacific oysters)",
+          "substance_id": "dha-docosahexaenoic-acid",
+          "value": 500,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F1"
+        ],
+        "citation_keys": [
+          "kevala_synaptamide_precursors_2020"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Labelled neural-cell precursor experiments support formation; controlled oral-oil studies support corresponding plasma ethanolamide availability. Plasma concentration is not neuronal synthesis flux or receptor engagement, and no ordinary-food effective dose or clinical benefit is established. Direct is relative to this biosynthetic operation, not direct food content of synaptamide."
+      ],
+      "missing_ontology_edge": "oysters → dha-docosahexaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     },
     {
       "brs": "BRS-X",
@@ -2981,6 +3138,59 @@
       "admission_basis": "versioned-assessment",
       "food_target": "salmon",
       "food_title": "Salmon",
+      "food_material": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/salmon.md#substance_relationships/EPA",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+          "source_reference": "#food-source-6",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA reports EPA in the edible portion of dry-heat cooked farmed Atlantic salmon."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2"
+        ],
+        "citation_keys": [
+          "pu_fatty_acid_ethanolamides_2016",
+          "yang_omega3_endocannabinoids_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "EPA (Eicosapentaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "salmon",
+      "food_title": "Salmon",
       "food_material": "Fish, salmon, Atlantic, farmed, raw",
       "material_equivalence_status": null,
       "material_equivalence_reason": null,
@@ -3174,6 +3384,112 @@
         "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
       ],
       "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM2)",
+      "biological_mechanism": "Sustain omega-3-derived ethanolamide production so endocannabinoidome neuromodulation stays supplied from dietary fat status.",
+      "dietary_input": "EPA (Eicosapentaenoic Acid)",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "epa-eicosapentaenoic-acid",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "oysters",
+      "food_title": "Oysters",
+      "food_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "material_equivalence_status": "distinct",
+      "material_equivalence_reason": "Different raw/cooked state; contexts retained separately.",
+      "ontology_relationship_status": "missing-context-edge",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "range": null,
+          "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation": "cooked",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "comparison_group": null,
+          "low": 876,
+          "high": 876,
+          "display": "876 mg"
+        },
+        {
+          "key": "epa_cooked_usda_174250",
+          "label": "EPA (cooked Pacific oysters)",
+          "substance_id": "epa-eicosapentaenoic-acid",
+          "value": 876,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+          "preparation_state": "cooked",
+          "nutrition_source": {
+            "database": "USDA FoodData Central",
+            "fdc_id": 174250,
+            "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+          },
+          "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+          "source_reference": "#food-source-3",
+          "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+          "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+          "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM2-F2"
+        ],
+        "citation_keys": [
+          "pu_fatty_acid_ethanolamides_2016",
+          "yang_omega3_endocannabinoids_2019"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "The oral EPA/DHA intervention evidence measures circulating corresponding ethanolamides, not neuronal synthesis rates or independent clinical mediation. Preserve active-arm, formulation and mixture limits. Direct refers to substrate provision to production; food EPA content is not food EPEA content or a quantified conversion yield."
+      ],
+      "missing_ontology_edge": "oysters → epa-eicosapentaenoic-acid [Mollusks, oyster, Pacific, cooked, moist heat; cooked]"
     },
     {
       "brs": "BRS-X",
@@ -3767,7 +4083,7 @@
           "shaffer_androgen_dbd_2004"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -4441,156 +4757,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -4868,6 +5034,156 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [

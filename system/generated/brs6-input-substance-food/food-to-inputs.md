@@ -134,7 +134,7 @@ Generated from all eligible links, not top-ten selections. Connection counts are
 | Sweet Potatoes | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Swiss Chard | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Tahini | 1 | magnesium | BRS6-FM1-PM3 |  |
-| Tart Cherry | 1 | magnesium | BRS6-FM1-PM3 |  |
+| Sour Cherries (Tart Cherries) | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Tempeh | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Thyme | 1 | magnesium | BRS6-FM1-PM3 |  |
 | Tofu | 1 | magnesium | BRS6-FM1-PM3 |  |

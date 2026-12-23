@@ -657,7 +657,7 @@
           "magotti_nape_pld_2015"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -1357,162 +1357,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM1-F2"
-        ],
-        "citation_keys": [
-          "magotti_nape_pld_2015"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(ECS-FM1)",
-      "pm": "BRS-X(ECS-PM1)",
-      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -1802,6 +1646,162 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Human enzyme structure and catalysis establish the metal dependency, not dietary zinc-driven brain NAE flux or benefit above adequacy. Cellular zinc homeostasis and membrane substrate access constrain loading; no extra-zinc recommendation is established."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(ECS-FM1)",
+      "pm": "BRS-X(ECS-PM1)",
+      "biological_mechanism": "Enable NAPE-to-NAE biosynthesis so endocannabinoidome signalling lipids remain available for stress and motivation regulation.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM1-F2"
+        ],
+        "citation_keys": [
+          "magotti_nape_pld_2015"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -4082,7 +4082,7 @@
           "shaffer_androgen_dbd_2004"
         ]
       },
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -4756,156 +4756,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
-      "food_target": "pork",
-      "food_title": "Pork",
-      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pork.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-          "source_reference": "#food-source-4",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "raw",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [],
-        "citation_keys": [
-          "shaffer_androgen_dbd_2004"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS-X",
-      "fm": "BRS-X(Hormones-FM1)",
-      "pm": "BRS-X(Hormones-PM5)",
-      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
-      "dietary_input": "Zinc",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "zinc",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
       "food_target": "salmon-roe",
       "food_title": "Salmon Roe",
       "food_material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
@@ -5183,6 +5033,156 @@
         ]
       },
       "preparation": null,
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "pork",
+      "food_title": "Pork",
+      "food_material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pork.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "This Type A relationship concerns the receptor DNA-binding domain, not stimulation of testosterone production, tissue receptor occupancy, motivation or benefit from extra zinc. Cellular zinc homeostasis and receptor expression constrain metal availability. The primary crystal used an engineered rat receptor domain; human domain identity is curated. A zinc-finger mutation study tested an arginine substitution, not dietary zinc depletion."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS-X",
+      "fm": "BRS-X(Hormones-FM1)",
+      "pm": "BRS-X(Hormones-PM5)",
+      "biological_mechanism": "Maintain androgen receptor signalling so motivation, stamina, and goal-directed effort remain well supported.",
+      "dietary_input": "Zinc",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "zinc",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [],
+        "citation_keys": [
+          "shaffer_androgen_dbd_2004"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -6720,14 +6720,14 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "zinc",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -7746,228 +7746,6 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "pork::zinc::pork fresh loin whole separable lean and fat raw::raw",
-          "substance_id": "zinc",
-          "food_id": "pork",
-          "food_title": "Pork",
-          "food_page": "/docs/foods/pork",
-          "food_record": "docs/foods/pork.md",
-          "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Pork, fresh, loin, whole, separable lean and fat, raw",
-                "fdc_id": 167818,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 1.74,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-              "preparation": "raw",
-              "record": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/pork.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::raw",
-              "low": 1.74,
-              "high": 1.74,
-              "display": "1.74 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/pork.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/pork.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
-          "id": "pumpkin-seeds::zinc::seeds pumpkin and squash seed kernels dried::dried",
-          "substance_id": "zinc",
-          "food_id": "pumpkin-seeds",
-          "food_title": "Pumpkin Seeds",
-          "food_page": "/docs/foods/pumpkin-seeds",
-          "food_record": "docs/foods/pumpkin-seeds.md",
-          "material": "Seeds, pumpkin and squash seed kernels, dried",
-          "preparation": "dried",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
-                "fdc_id": 170556,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 7.81,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Seeds, pumpkin and squash seed kernels, dried",
-              "preparation": "dried",
-              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::dried",
-              "low": 7.81,
-              "high": 7.81,
-              "display": "7.81 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
-          "id": "quinoa::zinc::quinoa uncooked::uncooked",
-          "substance_id": "zinc",
-          "food_id": "quinoa",
-          "food_title": "Quinoa",
-          "food_page": "/docs/foods/quinoa",
-          "food_record": "docs/foods/quinoa.md",
-          "material": "Quinoa, uncooked",
-          "preparation": "uncooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Quinoa, uncooked",
-                "fdc_id": 168874,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 3.1,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Quinoa, uncooked",
-              "preparation": "uncooked",
-              "record": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/quinoa.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::uncooked",
-              "low": 3.1,
-              "high": 3.1,
-              "display": "3.1 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
           "id": "salmon-roe::zinc::chum salmon oncorhynchus keta salted roe ikura::salted",
           "substance_id": "zinc",
           "food_id": "salmon-roe",
@@ -8352,6 +8130,228 @@
               "relationship_type": "contains",
               "presence_status": "presence_supported_amount_unavailable",
               "limitations": "Documented in whole wheat; content varies among whole grains."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "pumpkin-seeds::zinc::seeds pumpkin and squash seed kernels dried::dried",
+          "substance_id": "zinc",
+          "food_id": "pumpkin-seeds",
+          "food_title": "Pumpkin Seeds",
+          "food_page": "/docs/foods/pumpkin-seeds",
+          "food_record": "docs/foods/pumpkin-seeds.md",
+          "material": "Seeds, pumpkin and squash seed kernels, dried",
+          "preparation": "dried",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
+                "fdc_id": 170556,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 7.81,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation": "dried",
+              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::dried",
+              "low": 7.81,
+              "high": 7.81,
+              "display": "7.81 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "pork::zinc::pork fresh loin whole separable lean and fat raw::raw",
+          "substance_id": "zinc",
+          "food_id": "pork",
+          "food_title": "Pork",
+          "food_page": "/docs/foods/pork",
+          "food_record": "docs/foods/pork.md",
+          "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "fdc_id": 167818,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 1.74,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation": "raw",
+              "record": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/pork.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::raw",
+              "low": 1.74,
+              "high": 1.74,
+              "display": "1.74 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/pork.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/pork.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "quinoa::zinc::quinoa uncooked::uncooked",
+          "substance_id": "zinc",
+          "food_id": "quinoa",
+          "food_title": "Quinoa",
+          "food_page": "/docs/foods/quinoa",
+          "food_record": "docs/foods/quinoa.md",
+          "material": "Quinoa, uncooked",
+          "preparation": "uncooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Quinoa, uncooked",
+                "fdc_id": 168874,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 3.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Quinoa, uncooked",
+              "preparation": "uncooked",
+              "record": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/quinoa.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::uncooked",
+              "low": 3.1,
+              "high": 3.1,
+              "display": "3.1 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
             }
           ],
           "delivery": "direct-input-source",
@@ -12457,14 +12457,14 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+          "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
           "substance_id": "zinc",
           "food_id": "crab",
           "food_title": "Crab",
           "food_page": "/docs/foods/crab",
           "food_record": "docs/foods/crab.md",
           "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-          "preparation": "frozen",
+          "preparation": "cooked, moist heat",
           "species": null,
           "product": null,
           "edible_part": null,
@@ -13483,228 +13483,6 @@
           "substance_title": "Zinc"
         },
         {
-          "id": "pork::zinc::pork fresh loin whole separable lean and fat raw::raw",
-          "substance_id": "zinc",
-          "food_id": "pork",
-          "food_title": "Pork",
-          "food_page": "/docs/foods/pork",
-          "food_record": "docs/foods/pork.md",
-          "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-          "preparation": "raw",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Pork, fresh, loin, whole, separable lean and fat, raw",
-                "fdc_id": 167818,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 1.74,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
-              "preparation": "raw",
-              "record": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/pork.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::raw",
-              "low": 1.74,
-              "high": 1.74,
-              "display": "1.74 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/pork.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/pork.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
-              "source_reference": "#food-source-4",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
-          "id": "pumpkin-seeds::zinc::seeds pumpkin and squash seed kernels dried::dried",
-          "substance_id": "zinc",
-          "food_id": "pumpkin-seeds",
-          "food_title": "Pumpkin Seeds",
-          "food_page": "/docs/foods/pumpkin-seeds",
-          "food_record": "docs/foods/pumpkin-seeds.md",
-          "material": "Seeds, pumpkin and squash seed kernels, dried",
-          "preparation": "dried",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
-                "fdc_id": 170556,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 7.81,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Seeds, pumpkin and squash seed kernels, dried",
-              "preparation": "dried",
-              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::dried",
-              "low": 7.81,
-              "high": 7.81,
-              "display": "7.81 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
-          "id": "quinoa::zinc::quinoa uncooked::uncooked",
-          "substance_id": "zinc",
-          "food_id": "quinoa",
-          "food_title": "Quinoa",
-          "food_page": "/docs/foods/quinoa",
-          "food_record": "docs/foods/quinoa.md",
-          "material": "Quinoa, uncooked",
-          "preparation": "uncooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Quinoa, uncooked",
-                "fdc_id": 168874,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 3.1,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Quinoa, uncooked",
-              "preparation": "uncooked",
-              "record": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
-              "source_record": "docs/foods/quinoa.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::uncooked",
-              "low": 3.1,
-              "high": 3.1,
-              "display": "3.1 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Zinc"
-        },
-        {
           "id": "salmon-roe::zinc::chum salmon oncorhynchus keta salted roe ikura::salted",
           "substance_id": "zinc",
           "food_id": "salmon-roe",
@@ -14089,6 +13867,228 @@
               "relationship_type": "contains",
               "presence_status": "presence_supported_amount_unavailable",
               "limitations": "Documented in whole wheat; content varies among whole grains."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "pumpkin-seeds::zinc::seeds pumpkin and squash seed kernels dried::dried",
+          "substance_id": "zinc",
+          "food_id": "pumpkin-seeds",
+          "food_title": "Pumpkin Seeds",
+          "food_page": "/docs/foods/pumpkin-seeds",
+          "food_record": "docs/foods/pumpkin-seeds.md",
+          "material": "Seeds, pumpkin and squash seed kernels, dried",
+          "preparation": "dried",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
+                "fdc_id": 170556,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 7.81,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation": "dried",
+              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::dried",
+              "low": 7.81,
+              "high": 7.81,
+              "display": "7.81 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "pork::zinc::pork fresh loin whole separable lean and fat raw::raw",
+          "substance_id": "zinc",
+          "food_id": "pork",
+          "food_title": "Pork",
+          "food_page": "/docs/foods/pork",
+          "food_record": "docs/foods/pork.md",
+          "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Pork, fresh, loin, whole, separable lean and fat, raw",
+                "fdc_id": 167818,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 1.74,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Pork, fresh, loin, whole, separable lean and fat, raw",
+              "preparation": "raw",
+              "record": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/pork.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/pork.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::raw",
+              "low": 1.74,
+              "high": 1.74,
+              "display": "1.74 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/pork.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/pork.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/167818/nutrients",
+              "source_reference": "#food-source-4",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Pork, fresh, loin, whole, separable lean and fat, raw."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Zinc"
+        },
+        {
+          "id": "quinoa::zinc::quinoa uncooked::uncooked",
+          "substance_id": "zinc",
+          "food_id": "quinoa",
+          "food_title": "Quinoa",
+          "food_page": "/docs/foods/quinoa",
+          "food_record": "docs/foods/quinoa.md",
+          "material": "Quinoa, uncooked",
+          "preparation": "uncooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Quinoa, uncooked",
+                "fdc_id": 168874,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 3.1,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Quinoa, uncooked",
+              "preparation": "uncooked",
+              "record": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
+              "source_record": "docs/foods/quinoa.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/quinoa.md#nutrition_per_100g/zinc_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::uncooked",
+              "low": 3.1,
+              "high": 3.1,
+              "display": "3.1 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Zinc",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports zinc in Quinoa, uncooked."
             }
           ],
           "delivery": "direct-input-source",
@@ -17304,14 +17304,14 @@
       "qualification": []
     },
     {
-      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+      "id": "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
       "substance_id": "zinc",
       "food_id": "crab",
       "food_title": "Crab",
       "food_page": "/docs/foods/crab",
       "food_record": "docs/foods/crab.md",
       "material": "Crustaceans, crab, alaska king, cooked, moist heat",
-      "preparation": "frozen",
+      "preparation": "cooked, moist heat",
       "species": null,
       "product": null,
       "edible_part": null,
@@ -20709,7 +20709,18 @@
           "display": "2.75 mg"
         }
       ],
-      "presence_records": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/parmesan-cheese.md#substance_relationships/Zinc",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170848/nutrients",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports Zinc in Cheese, parmesan, hard."
+        }
+      ],
       "qualification": []
     },
     {
@@ -24470,6 +24481,91 @@
       "qualification": []
     },
     {
+      "id": "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "zinc",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "comparison_group": null,
+          "low": 16.67,
+          "high": 16.67,
+          "display": "16.67 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Zinc",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_zinc",
+          "label": "Zinc",
+          "substance_id": "zinc",
+          "value": 16.67,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814373",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_zinc",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814373. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "wheat-germ::zinc::wheat germ crude::unspecified",
       "substance_id": "zinc",
       "food_id": "wheat-germ",
@@ -25710,7 +25806,7 @@
       ],
       "shared_pools": [],
       "sources": [
-        "crab::zinc::crustaceans crab alaska king cooked moist heat::frozen",
+        "crab::zinc::crustaceans crab alaska king cooked moist heat::cooked moist heat",
         "crab::zinc::snow crab legs only frozen::frozen"
       ]
     },
@@ -27926,6 +28022,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::zinc::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::zinc::wheat germ crude::unspecified"
       ]
     },
@@ -28260,9 +28357,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 206,
-    "quantified_observations": 190,
-    "qualitative_materials": 20,
+    "food_source_materials": 207,
+    "quantified_observations": 191,
+    "qualitative_materials": 21,
     "gaps": 25,
     "conflicts": 0
   }

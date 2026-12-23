@@ -1212,110 +1212,6 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "pumpkin-seeds",
-      "food_title": "Pumpkin Seeds",
-      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F2"
-        ],
-        "citation_keys": [
-          "suarez_magnesium_insulin_1995"
-        ]
-      },
-      "preparation": "dried",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS6",
-      "fm": "BRS6(FM1)",
-      "pm": "BRS6-FM1-PM3",
-      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
-      "food_target": "quinoa",
-      "food_title": "Quinoa",
-      "food_material": "Quinoa, uncooked",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
-          "evidence": "USDA SR Legacy April 2018",
-          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-          "source_reference": null,
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "presence_and_amount_supported",
-          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F2"
-        ],
-        "citation_keys": [
-          "suarez_magnesium_insulin_1995"
-        ]
-      },
-      "preparation": "uncooked",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS6",
-      "fm": "BRS6(FM1)",
-      "pm": "BRS6-FM1-PM3",
-      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
-      "dietary_input": "Magnesium",
-      "type": "A",
-      "classification": "direct",
-      "canonical_substance_id": "magnesium",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "rice",
       "food_title": "Rice",
       "food_material": "Brown basmati and white basmati, distinct CoFID entries",
@@ -1992,6 +1888,100 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "amaranth",
+      "food_title": "Amaranth",
+      "food_material": "Amaranth grain, cooked",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        },
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "cooked",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
       "food_target": "nori",
       "food_title": "Nori",
       "food_material": "Purple laver (Porphyra spp.), dried, toasted",
@@ -2036,6 +2026,204 @@
         ]
       },
       "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "cooked brown basmati rice",
+      "material_equivalence_status": "review-required",
+      "material_equivalence_reason": "Preparation equivalence is not established.",
+      "ontology_relationship_status": "material-equivalence-review",
+      "reconciled_sources": [],
+      "mapping_status": "research-supported-provisional",
+      "food_evidence": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        },
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "raw",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "pumpkin-seeds",
+      "food_title": "Pumpkin Seeds",
+      "food_material": "Seeds, pumpkin and squash seed kernels, dried",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "dried",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Dietary-depletion evidence is preclinical; extra intake in magnesium-replete humans is not shown here."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Magnesium",
+      "type": "A",
+      "classification": "direct",
+      "canonical_substance_id": "magnesium",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "historical-decision-pending-reconciliation",
+      "food_target": "quinoa",
+      "food_title": "Quinoa",
+      "food_material": "Quinoa, uncooked",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy April 2018",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F2"
+        ],
+        "citation_keys": [
+          "suarez_magnesium_insulin_1995"
+        ]
+      },
+      "preparation": "uncooked",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -2287,6 +2475,59 @@
       },
       "scientific_admission": "admitted",
       "admission_basis": "versioned-assessment",
+      "food_target": "rice",
+      "food_title": "Rice",
+      "food_material": "Tested white rice cooked, refrigerated and reheated",
+      "material_equivalence_status": null,
+      "material_equivalence_reason": null,
+      "ontology_relationship_status": null,
+      "reconciled_sources": [],
+      "mapping_status": "verified",
+      "food_evidence": [
+        {
+          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+          "evidence": "Sonia et al. (2015)",
+          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+          "source_reference": "#food-source-3",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "product_or_preparation_dependent",
+          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+        }
+      ],
+      "pm_evidence": {
+        "finding_ids": [
+          "PM3-F5"
+        ],
+        "citation_keys": [
+          "robertson_resistant_starch_clamp_2005",
+          "bodinham_resistant_starch_diabetes_2014"
+        ]
+      },
+      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+      "delivery": "direct-input-source",
+      "conversion_pathway": [],
+      "limitations": [
+        "Preparation-, dose- and population-specific. The positive study used 30 g/day for four weeks in ten healthy participants; this is not an effective whole-food dose. Preserve the later 40 g/day type-2-diabetes null. SCFA mediation and universal benefit are unestablished; no brain or ADHD inference."
+      ],
+      "missing_ontology_edge": null
+    },
+    {
+      "brs": "BRS6",
+      "fm": "BRS6(FM1)",
+      "pm": "BRS6-FM1-PM3",
+      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
+      "dietary_input": "Resistant starch",
+      "type": "B",
+      "classification": "direct",
+      "canonical_substance_id": "resistant-starch",
+      "ontology_connections": {
+        "identity": "resolved",
+        "conversion": "not-applicable",
+        "food": "supported"
+      },
+      "scientific_admission": "admitted",
+      "admission_basis": "versioned-assessment",
       "food_target": "potatoes",
       "food_title": "Potatoes",
       "food_material": "Yukon Gold, Dark Red Norland and Russet Burbank potatoes",
@@ -2340,59 +2581,6 @@
         ]
       },
       "preparation": "Baked or boiled, then chilled to 4°C; distinguish reheated material",
-      "delivery": "direct-input-source",
-      "conversion_pathway": [],
-      "limitations": [
-        "Preparation-, dose- and population-specific. The positive study used 30 g/day for four weeks in ten healthy participants; this is not an effective whole-food dose. Preserve the later 40 g/day type-2-diabetes null. SCFA mediation and universal benefit are unestablished; no brain or ADHD inference."
-      ],
-      "missing_ontology_edge": null
-    },
-    {
-      "brs": "BRS6",
-      "fm": "BRS6(FM1)",
-      "pm": "BRS6-FM1-PM3",
-      "biological_mechanism": "Sustain insulin-sensitive glucose disposal so post-meal glucose clears efficiently without prolonged metabolic strain.",
-      "dietary_input": "Resistant starch",
-      "type": "B",
-      "classification": "direct",
-      "canonical_substance_id": "resistant-starch",
-      "ontology_connections": {
-        "identity": "resolved",
-        "conversion": "not-applicable",
-        "food": "supported"
-      },
-      "scientific_admission": "admitted",
-      "admission_basis": "versioned-assessment",
-      "food_target": "rice",
-      "food_title": "Rice",
-      "food_material": "Tested white rice cooked, refrigerated and reheated",
-      "material_equivalence_status": null,
-      "material_equivalence_reason": null,
-      "ontology_relationship_status": null,
-      "reconciled_sources": [],
-      "mapping_status": "verified",
-      "food_evidence": [
-        {
-          "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
-          "evidence": "Sonia et al. (2015)",
-          "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
-          "source_reference": "#food-source-3",
-          "citation_keys": [],
-          "relationship_type": "contains",
-          "presence_status": "product_or_preparation_dependent",
-          "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
-        }
-      ],
-      "pm_evidence": {
-        "finding_ids": [
-          "PM3-F5"
-        ],
-        "citation_keys": [
-          "robertson_resistant_starch_clamp_2005",
-          "bodinham_resistant_starch_diabetes_2014"
-        ]
-      },
-      "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
       "delivery": "direct-input-source",
       "conversion_pathway": [],
       "limitations": [
@@ -3464,6 +3652,80 @@
   ],
   "cursor_queue": [
     {
+      "source_entity": "amaranth",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "comparison_group": null,
+            "low": 65,
+            "high": 65,
+            "display": "65 mg"
+          },
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "nori",
       "target_entity": "magnesium",
       "relationship_type": "material-equivalence-review",
@@ -3507,6 +3769,80 @@
         "BRS6-FM1-PM3"
       ],
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "rice",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "comparison_group": null,
+            "low": 44,
+            "high": 44,
+            "display": "44 mg"
+          },
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
     },
@@ -3822,6 +4158,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -5346,154 +5683,6 @@
           "substance_title": "Magnesium"
         },
         {
-          "id": "pumpkin-seeds::magnesium::seeds pumpkin and squash seed kernels dried::dried",
-          "substance_id": "magnesium",
-          "food_id": "pumpkin-seeds",
-          "food_title": "Pumpkin Seeds",
-          "food_page": "/docs/foods/pumpkin-seeds",
-          "food_record": "docs/foods/pumpkin-seeds.md",
-          "material": "Seeds, pumpkin and squash seed kernels, dried",
-          "preparation": "dried",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
-                "fdc_id": 170556,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 592,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Seeds, pumpkin and squash seed kernels, dried",
-              "preparation": "dried",
-              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg",
-              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::dried",
-              "low": 592,
-              "high": 592,
-              "display": "592 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Magnesium"
-        },
-        {
-          "id": "quinoa::magnesium::quinoa uncooked::uncooked",
-          "substance_id": "magnesium",
-          "food_id": "quinoa",
-          "food_title": "Quinoa",
-          "food_page": "/docs/foods/quinoa",
-          "food_record": "docs/foods/quinoa.md",
-          "material": "Quinoa, uncooked",
-          "preparation": "uncooked",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "nutrition_source": {
-                "database": "USDA FoodData Central",
-                "food_name": "Quinoa, uncooked",
-                "fdc_id": 168874,
-                "retrieval_method": "SR Legacy bulk (April 2018)",
-                "basis": "per 100 g edible portion",
-                "last_checked": "2026-08-15"
-              },
-              "value": 197,
-              "unit": "mg",
-              "basis": "per 100 g edible portion",
-              "source_url": null,
-              "source_reference": null,
-              "material": "Quinoa, uncooked",
-              "preparation": "uncooked",
-              "record": "docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg",
-              "source_record": "docs/foods/quinoa.md#nutrition_source",
-              "verified": true,
-              "id": "docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg",
-              "rank_eligible": true,
-              "comparison_group": "edible::uncooked",
-              "low": 197,
-              "high": 197,
-              "display": "197 mg"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
-            }
-          ],
-          "qualification": [],
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
-              "evidence": "USDA SR Legacy April 2018",
-              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
-              "source_reference": null,
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "presence_and_amount_supported",
-              "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
-            }
-          ],
-          "delivery": "direct-input-source",
-          "substance_title": "Magnesium"
-        },
-        {
           "id": "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
           "substance_id": "magnesium",
           "food_id": "rice",
@@ -5539,6 +5728,7 @@
             }
           ],
           "delivery": "direct-input-source",
+          "display_material_context": true,
           "substance_title": "Magnesium"
         },
         {
@@ -6352,6 +6542,142 @@
           "substance_title": "Magnesium"
         },
         {
+          "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+          "substance_id": "magnesium",
+          "food_id": "amaranth",
+          "food_title": "Amaranth",
+          "food_page": "/docs/foods/amaranth",
+          "food_record": "docs/foods/amaranth.md",
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "range": null,
+              "material": "Amaranth grain, cooked",
+              "preparation": "cooked",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "nutrition_value_reviews": [],
+              "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "comparison_group": null,
+              "low": 65,
+              "high": 65,
+              "display": "65 mg"
+            },
+            {
+              "key": "amaranth_cooked_magnesium",
+              "label": "Magnesium",
+              "substance_id": "magnesium",
+              "value": 65,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "evidence_material": "Amaranth grain, cooked",
+              "preparation_state": "cooked",
+              "rank_eligible": false,
+              "nutrition_panel_eligible": true,
+              "public_display": "table",
+              "source_reference": "#food-source-5",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+              "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+              "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
+        },
+        {
           "id": "nori::magnesium::purple laver porphyra spp dried toasted::dried",
           "substance_id": "magnesium",
           "food_id": "nori",
@@ -6431,11 +6757,297 @@
           "display_material_context": true,
           "material_equivalence_reason": "Material, brand/fortification, cultivar or analytical-sample equivalence is not established by the recorded provenance.",
           "substance_title": "Magnesium"
+        },
+        {
+          "id": "rice::magnesium::cooked brown basmati rice::raw",
+          "substance_id": "magnesium",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "research-supported-provisional",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "raw",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "range": null,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "nutrition_value_reviews": [],
+              "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "comparison_group": null,
+              "low": 44,
+              "high": 44,
+              "display": "44 mg"
+            },
+            {
+              "key": "magnesium_cofid_11_867",
+              "label": "Magnesium (cooked brown basmati)",
+              "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "substance_id": "magnesium",
+              "value": 44,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "verified": true,
+              "evidence_status": "supported",
+              "material": "cooked brown basmati rice",
+              "preparation": "Boiled in unsalted water",
+              "record_id": "cofid:11-867",
+              "source_reference": "#food-source-4",
+              "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+              "rank_eligible": false,
+              "public_display": "internal",
+              "exclude_from_recipe_sum": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+              "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+              "presence_status": "qualitative",
+              "limitations": null
+            }
+          ],
+          "delivery": "direct-input-source",
+          "material_equivalence_status": "review-required",
+          "ontology_relationship_status": "material-equivalence-review",
+          "display_material_context": true,
+          "material_equivalence_reason": "Preparation equivalence is not established.",
+          "substance_title": "Magnesium"
+        },
+        {
+          "id": "pumpkin-seeds::magnesium::seeds pumpkin and squash seed kernels dried::dried",
+          "substance_id": "magnesium",
+          "food_id": "pumpkin-seeds",
+          "food_title": "Pumpkin Seeds",
+          "food_page": "/docs/foods/pumpkin-seeds",
+          "food_record": "docs/foods/pumpkin-seeds.md",
+          "material": "Seeds, pumpkin and squash seed kernels, dried",
+          "preparation": "dried",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Seeds, pumpkin and squash seed kernels, dried",
+                "fdc_id": 170556,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 592,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Seeds, pumpkin and squash seed kernels, dried",
+              "preparation": "dried",
+              "record": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg",
+              "source_record": "docs/foods/pumpkin-seeds.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/pumpkin-seeds.md#nutrition_per_100g/magnesium_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::dried",
+              "low": 592,
+              "high": 592,
+              "display": "592 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/pumpkin-seeds.md#substance_relationships/Magnesium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/170556/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports magnesium in Seeds, pumpkin and squash seed kernels, dried."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
+        },
+        {
+          "id": "quinoa::magnesium::quinoa uncooked::uncooked",
+          "substance_id": "magnesium",
+          "food_id": "quinoa",
+          "food_title": "Quinoa",
+          "food_page": "/docs/foods/quinoa",
+          "food_record": "docs/foods/quinoa.md",
+          "material": "Quinoa, uncooked",
+          "preparation": "uncooked",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "nutrition_source": {
+                "database": "USDA FoodData Central",
+                "food_name": "Quinoa, uncooked",
+                "fdc_id": 168874,
+                "retrieval_method": "SR Legacy bulk (April 2018)",
+                "basis": "per 100 g edible portion",
+                "last_checked": "2026-08-15"
+              },
+              "value": 197,
+              "unit": "mg",
+              "basis": "per 100 g edible portion",
+              "source_url": null,
+              "source_reference": null,
+              "material": "Quinoa, uncooked",
+              "preparation": "uncooked",
+              "record": "docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg",
+              "source_record": "docs/foods/quinoa.md#nutrition_source",
+              "verified": true,
+              "id": "docs/foods/quinoa.md#nutrition_per_100g/magnesium_mg",
+              "rank_eligible": true,
+              "comparison_group": "edible::uncooked",
+              "low": 197,
+              "high": 197,
+              "display": "197 mg"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
+            }
+          ],
+          "qualification": [],
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+              "evidence": "USDA SR Legacy April 2018",
+              "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients",
+              "source_reference": null,
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "presence_and_amount_supported",
+              "limitations": "USDA FoodData Central reports magnesium in Quinoa, uncooked."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Magnesium"
         }
       ],
       "food_target_reconciliations": [],
       "coverage_warnings": [
-        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
+        "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+        "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context."
       ]
     },
     {
@@ -6923,6 +7535,110 @@
           "substance_title": "Resistant starch"
         },
         {
+          "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
+          "substance_id": "resistant-starch",
+          "food_id": "rice",
+          "food_title": "Rice",
+          "food_page": "/docs/foods/rice",
+          "food_record": "docs/foods/rice.md",
+          "material": "Tested white rice cooked, refrigerated and reheated",
+          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+          "species": null,
+          "product": null,
+          "edible_part": null,
+          "chemical_form": null,
+          "food_matrix": null,
+          "preparation_effects": null,
+          "absorption_evidence": null,
+          "observations": [
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "range": null,
+              "material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "verified": true,
+              "nutrition_value_reviews": [],
+              "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "comparison_group": null,
+              "low": 1650,
+              "high": 1650,
+              "display": "1.65 g"
+            }
+          ],
+          "presence_records": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            },
+            {
+              "key": "resistant_starch_reheated_white_rice",
+              "label": "Resistant starch",
+              "substance_id": "resistant-starch",
+              "value": 1.65,
+              "unit": "g",
+              "basis": "per 100 g cooked, refrigerated and reheated rice",
+              "measurement_kind": "measured",
+              "rank_eligible": false,
+              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
+              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
+              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
+              "source_reference": "#food-source-3",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
+              "public_display": "table",
+              "omit_substance_card": true,
+              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
+              "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
+              "presence_status": "qualitative",
+              "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
+            }
+          ],
+          "qualification": [],
+          "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
+          "mapping_status": "verified",
+          "relationship": "contains",
+          "evidence": [
+            {
+              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
+              "evidence": "Sonia et al. (2015)",
+              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
+              "source_reference": "#food-source-3",
+              "citation_keys": [],
+              "relationship_type": "contains",
+              "presence_status": "product_or_preparation_dependent",
+              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
+            }
+          ],
+          "delivery": "direct-input-source",
+          "substance_title": "Resistant starch"
+        },
+        {
           "id": "potatoes::resistant-starch::yukon gold dark red norland and russet burbank potatoes::baked or boiled then chilled to 4 c distinguish reheated material",
           "substance_id": "resistant-starch",
           "food_id": "potatoes",
@@ -7048,110 +7764,6 @@
               "reason": "Same canonical identities, material, preparation and composition source."
             }
           ],
-          "substance_title": "Resistant starch"
-        },
-        {
-          "id": "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
-          "substance_id": "resistant-starch",
-          "food_id": "rice",
-          "food_title": "Rice",
-          "food_page": "/docs/foods/rice",
-          "food_record": "docs/foods/rice.md",
-          "material": "Tested white rice cooked, refrigerated and reheated",
-          "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
-          "species": null,
-          "product": null,
-          "edible_part": null,
-          "chemical_form": null,
-          "food_matrix": null,
-          "preparation_effects": null,
-          "absorption_evidence": null,
-          "observations": [
-            {
-              "key": "resistant_starch_reheated_white_rice",
-              "label": "Resistant starch",
-              "substance_id": "resistant-starch",
-              "value": 1.65,
-              "unit": "g",
-              "basis": "per 100 g cooked, refrigerated and reheated rice",
-              "measurement_kind": "measured",
-              "rank_eligible": false,
-              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
-              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
-              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
-              "source_reference": "#food-source-3",
-              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
-              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
-              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
-              "public_display": "table",
-              "omit_substance_card": true,
-              "range": null,
-              "material": "Tested white rice cooked, refrigerated and reheated",
-              "preparation": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
-              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
-              "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
-              "verified": true,
-              "nutrition_value_reviews": [],
-              "limitations": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
-              "id": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
-              "comparison_group": null,
-              "low": 1650,
-              "high": 1650,
-              "display": "1.65 g"
-            }
-          ],
-          "presence_records": [
-            {
-              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
-              "evidence": "Sonia et al. (2015)",
-              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "product_or_preparation_dependent",
-              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
-            },
-            {
-              "key": "resistant_starch_reheated_white_rice",
-              "label": "Resistant starch",
-              "substance_id": "resistant-starch",
-              "value": 1.65,
-              "unit": "g",
-              "basis": "per 100 g cooked, refrigerated and reheated rice",
-              "measurement_kind": "measured",
-              "rank_eligible": false,
-              "unranked_reason": "Preparation-specific assay with no approved comparable food pool.",
-              "evidence_material": "Tested white rice cooked, refrigerated and reheated",
-              "preparation_state": "Refrigerated at 4°C for 24 hours after cooking, then reheated",
-              "source_reference": "#food-source-3",
-              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
-              "source_note": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
-              "notes": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g.",
-              "public_display": "table",
-              "omit_substance_card": true,
-              "record": "docs/foods/rice.md#nutrition_supplementary_sources/resistant_starch_reheated_white_rice",
-              "evidence": "Sonia et al. (2015) measured 1.65 g per 100 g after cooling and reheating.",
-              "presence_status": "qualitative",
-              "limitations": "Tested white rice, refrigerated at 4°C for 24 hours and reheated. Freshly cooked comparator was 0.64 g per 100 g."
-            }
-          ],
-          "qualification": [],
-          "food_delivery_notes": "White rice refrigerated at 4°C for 24 hours and reheated contained 1.65 g per 100 g in the tested preparation.",
-          "mapping_status": "verified",
-          "relationship": "contains",
-          "evidence": [
-            {
-              "record": "docs/foods/rice.md#substance_relationships/Resistant%20starch",
-              "evidence": "Sonia et al. (2015)",
-              "source_url": "https://doi.org/10.6133/apjcn.2015.24.4.13",
-              "source_reference": "#food-source-3",
-              "citation_keys": [],
-              "relationship_type": "contains",
-              "presence_status": "product_or_preparation_dependent",
-              "limitations": "In one study of white rice, resistant starch was 0.64 g per 100 g freshly cooked and 1.65 g per 100 g after refrigeration at 4°C for 24 hours and reheating. The measured values apply to the tested preparation."
-            }
-          ],
-          "delivery": "direct-input-source",
           "substance_title": "Resistant starch"
         }
       ],
@@ -9282,6 +9894,80 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Amaranth grain, uncooked."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "amaranth::magnesium::amaranth grain cooked::cooked",
+      "substance_id": "magnesium",
+      "food_id": "amaranth",
+      "food_title": "Amaranth",
+      "food_page": "/docs/foods/amaranth",
+      "food_record": "docs/foods/amaranth.md",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "range": null,
+          "material": "Amaranth grain, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "comparison_group": null,
+          "low": 65,
+          "high": 65,
+          "display": "65 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "amaranth_cooked_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 65,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "evidence_material": "Amaranth grain, cooked",
+          "preparation_state": "cooked",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": true,
+          "public_display": "table",
+          "source_reference": "#food-source-5",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+          "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+          "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+          "presence_status": "qualitative",
+          "limitations": null
         }
       ],
       "qualification": []
@@ -15108,7 +15794,18 @@
           "display": "121 mg"
         }
       ],
-      "presence_records": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/pistachios.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/170184/nutrients",
+          "source_reference": null,
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 170184, food-nutrient row 1501587 (Magnesium, Mg). Applies to Nuts, pistachio nuts, raw, per 100 g edible portion."
+        }
+      ],
       "qualification": []
     },
     {
@@ -15485,6 +16182,128 @@
       "qualification": []
     },
     {
+      "id": "quinoa::magnesium::quinoa cooked::cooked",
+      "substance_id": "magnesium",
+      "food_id": "quinoa",
+      "food_title": "Quinoa",
+      "food_page": "/docs/foods/quinoa",
+      "food_record": "docs/foods/quinoa.md",
+      "material": "Quinoa, cooked",
+      "preparation": "cooked",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "pr_usda_168917_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 64,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "fdc_id": 168917,
+          "record_id": "usda-fdc:168917",
+          "source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "evidence_material": "Quinoa, cooked",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "verified": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": false,
+          "public_display": "table",
+          "source_reference": "#food-source-4",
+          "range": null,
+          "material": "Quinoa, cooked",
+          "preparation": "cooked",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "source_record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "nutrition_value_reviews": [
+            {
+              "title": "DHA observation: independent confirmation unresolved",
+              "section": "Fatty acids",
+              "correction_status": "pending",
+              "substance_id": "dha-docosahexaenoic-acid",
+              "nutrient_key": "dha_mg",
+              "exclude_from_food_lists": true,
+              "original_observation": {
+                "source": "USDA SR Legacy April 2018",
+                "fdc_id": 168874,
+                "food_name": "Quinoa, uncooked",
+                "nutrient_id": 1272,
+                "nutrient_name": "PUFA 22:6 n-3 (DHA)",
+                "value": 0.047,
+                "unit": "g",
+                "basis": "per 100 g edible portion",
+                "data_points": 3,
+                "range": [
+                  0.03,
+                  0.06
+                ],
+                "derivation": "Analytical",
+                "source_url": "https://fdc.nal.usda.gov/food-details/168874/nutrients"
+              },
+              "description": "The archived USDA record reports DHA at 47 mg/100 g. Identity and unit conversion are verified, but independent confirmation of this amount in edible quinoa remains unresolved. The database observation is retained here, not replaced with zero or relabelled as ALA.",
+              "decision": "Temporarily withhold quinoa from DHA food lists and quantified rankings. The former 47 mg omega-3 total depended entirely on this held observation and is withheld too. Unqualified 18:3 remains separately unresolved. Reinstate only after review of supporting analytical identity and food basis.",
+              "independent_review_sources": [
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC7500770/",
+                "https://pmc.ncbi.nlm.nih.gov/articles/PMC9025313/",
+                "https://www.matvaretabellen.no/en/quinoa-black-uncooked/"
+              ]
+            }
+          ],
+          "limitations": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "id": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "comparison_group": null,
+          "low": 64,
+          "high": 64,
+          "display": "64 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/quinoa.md#substance_relationships/Magnesium",
+          "evidence": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion."
+        },
+        {
+          "key": "pr_usda_168917_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 64,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "fdc_id": 168917,
+          "record_id": "usda-fdc:168917",
+          "source_note": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "evidence_material": "Quinoa, cooked",
+          "preparation_state": "cooked",
+          "source_url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+          "verified": true,
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "rank_eligible": false,
+          "nutrition_panel_eligible": false,
+          "public_display": "table",
+          "source_reference": "#food-source-4",
+          "record": "docs/foods/quinoa.md#nutrition_supplementary_sources/pr_usda_168917_magnesium",
+          "evidence": "USDA SR Legacy FDC 168917, food-nutrient row 1398912 (Magnesium, Mg). Applies to Quinoa, cooked, per 100 g edible portion.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "quinoa::magnesium::quinoa uncooked::uncooked",
       "substance_id": "magnesium",
       "food_id": "quinoa",
@@ -15801,6 +16620,80 @@
         }
       ],
       "presence_records": [],
+      "qualification": []
+    },
+    {
+      "id": "rice::magnesium::cooked brown basmati rice::raw",
+      "substance_id": "magnesium",
+      "food_id": "rice",
+      "food_title": "Rice",
+      "food_page": "/docs/foods/rice",
+      "food_record": "docs/foods/rice.md",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "raw",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "range": null,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "nutrition_value_reviews": [],
+          "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "comparison_group": null,
+          "low": 44,
+          "high": 44,
+          "display": "44 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "key": "magnesium_cofid_11_867",
+          "label": "Magnesium (cooked brown basmati)",
+          "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "substance_id": "magnesium",
+          "value": 44,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "verified": true,
+          "evidence_status": "supported",
+          "material": "cooked brown basmati rice",
+          "preparation": "Boiled in unsalted water",
+          "record_id": "cofid:11-867",
+          "source_reference": "#food-source-4",
+          "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "rank_eligible": false,
+          "public_display": "internal",
+          "exclude_from_recipe_sum": true,
+          "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+          "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+          "presence_status": "qualitative",
+          "limitations": null
+        }
+      ],
       "qualification": []
     },
     {
@@ -18162,6 +19055,91 @@
       "qualification": []
     },
     {
+      "id": "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
+      "substance_id": "magnesium",
+      "food_id": "wheat-germ",
+      "food_title": "Wheat Germ",
+      "food_page": "/docs/foods/wheat-germ",
+      "food_record": "docs/foods/wheat-germ.md",
+      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+      "preparation": "toasted",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "range": null,
+          "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation": "toasted",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "nutrition_value_reviews": [],
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "comparison_group": null,
+          "low": 320,
+          "high": 320,
+          "display": "320 mg"
+        }
+      ],
+      "presence_records": [
+        {
+          "record": "docs/foods/wheat-germ.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel."
+        },
+        {
+          "key": "usda_173896_magnesium",
+          "label": "Magnesium",
+          "substance_id": "magnesium",
+          "value": 320,
+          "unit": "mg",
+          "basis": "per 100 g edible portion",
+          "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
+          "preparation_state": "toasted",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173896/nutrients",
+          "source_reference": "#food-source-4",
+          "source_note": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "evidence_status": "supported",
+          "presence_status": "presence_and_amount_supported",
+          "verified": true,
+          "rank_eligible": false,
+          "exclude_from_recipe_sum": true,
+          "source_row_id": "1814355",
+          "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/usda_173896_magnesium",
+          "evidence": "SR Legacy FDC 173896 food-nutrient row 1814355. Plain toasted germ, separate from the crude panel.",
+          "limitations": null
+        }
+      ],
+      "qualification": []
+    },
+    {
       "id": "wheat-germ::magnesium::wheat germ crude::unspecified",
       "substance_id": "magnesium",
       "food_id": "wheat-germ",
@@ -18262,6 +19240,37 @@
           "relationship_type": "contains",
           "presence_status": "presence_and_amount_supported",
           "limitations": "USDA FoodData Central reports magnesium in Wheat, hard red winter."
+        }
+      ],
+      "qualification": []
+    },
+    {
+      "id": "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
+      "substance_id": "magnesium",
+      "food_id": "whey-protein",
+      "food_title": "Whey Protein",
+      "food_page": "/docs/foods/whey-protein",
+      "food_record": "docs/foods/whey-protein.md",
+      "material": "Beverages, Protein powder whey based",
+      "preparation": "Beverages, Protein powder whey based",
+      "species": null,
+      "product": null,
+      "edible_part": null,
+      "chemical_form": null,
+      "food_matrix": null,
+      "preparation_effects": null,
+      "absorption_evidence": null,
+      "observations": [],
+      "presence_records": [
+        {
+          "record": "docs/foods/whey-protein.md#substance_relationships/Magnesium",
+          "evidence": "USDA FoodData Central SR Legacy",
+          "source_url": "https://fdc.nal.usda.gov/food-details/173180/nutrients",
+          "source_reference": "#food-source-4",
+          "citation_keys": [],
+          "relationship_type": "contains",
+          "presence_status": "presence_and_amount_supported",
+          "limitations": "SR Legacy FDC 173180 food-nutrient row 1757557. USDA formulation estimate (FLC) for this reference powder."
         }
       ],
       "qualification": []
@@ -18403,7 +19412,8 @@
       ],
       "shared_pools": [],
       "sources": [
-        "amaranth::magnesium::amaranth grain uncooked::uncooked"
+        "amaranth::magnesium::amaranth grain uncooked::uncooked",
+        "amaranth::magnesium::amaranth grain cooked::cooked"
       ]
     },
     {
@@ -20494,6 +21504,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "quinoa::magnesium::quinoa cooked::cooked",
         "quinoa::magnesium::quinoa uncooked::uncooked"
       ]
     },
@@ -20558,7 +21569,8 @@
       "sources": [
         "rice::magnesium::brown basmati and white basmati distinct cofid entries::boiled in unsalted water",
         "rice::resistant-starch::tested white rice cooked refrigerated and reheated::refrigerated at 4 c for 24 hours after cooking then reheated",
-        "rice::magnesium::rice white long grain regular raw unenriched::raw"
+        "rice::magnesium::rice white long grain regular raw unenriched::raw",
+        "rice::magnesium::cooked brown basmati rice::raw"
       ]
     },
     {
@@ -21371,6 +22383,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "wheat-germ::magnesium::cereals ready to eat wheat germ toasted plain::toasted",
         "wheat-germ::magnesium::wheat germ crude::unspecified"
       ]
     },
@@ -21411,6 +22424,7 @@
       ],
       "shared_pools": [],
       "sources": [
+        "whey-protein::magnesium::beverages protein powder whey based::beverages protein powder whey based",
         "whey-protein::magnesium::beverages protein powder whey based::unspecified"
       ]
     },
@@ -21555,9 +22569,9 @@
     },
     "unique_dietary_substances": 4,
     "unique_shared_pools": 0,
-    "food_source_materials": 181,
-    "quantified_observations": 170,
-    "qualitative_materials": 19,
+    "food_source_materials": 186,
+    "quantified_observations": 174,
+    "qualitative_materials": 24,
     "gaps": 9,
     "conflicts": 0
   }

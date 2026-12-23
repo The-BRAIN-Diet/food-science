@@ -59,6 +59,7 @@ complementary_pairings: >-
 nutrition_supplementary_sources:
   - key: manganese_cofid_11_867
     label: Manganese (cooked brown basmati)
+    source_note: CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.
     substance_id: manganese
     value: 0.57
     unit: mg
@@ -75,6 +76,7 @@ nutrition_supplementary_sources:
     exclude_from_recipe_sum: true
   - key: magnesium_cofid_11_867
     label: Magnesium (cooked brown basmati)
+    source_note: CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.
     substance_id: magnesium
     value: 44
     unit: mg
@@ -315,8 +317,8 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. It provides fibre and magnesium [[4]](#food-source-4).
-- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion above. White rice can complement an otherwise fibre-rich diet [[4]](#food-source-4).
+- **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. That portion of brown basmati provides about 66 mg of magnesium, around 19–22% of the EFSA adult adequate intakes, compared with about 9 mg in the same weight of white basmati [[4]](#food-source-4).
+- **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion. Pair either with pulses and vegetables for additional fibre [[4]](#food-source-4).
 - **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
 - **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
 
@@ -387,6 +389,28 @@ CoFID basmati entries **11-867** (brown) and **11-858** (white), both boiled in 
 
 These entries report total dietary fibre. In a separate study, chilled and reheated white rice contained 1.65 g of resistant starch per 100 g, compared with 0.64 g in freshly cooked rice [[3]](#food-source-3).
 
+### Cooling, reheating and the tested rice preparation
+
+<details id="rice-cooling-glycaemia">
+  <summary>Contextual study of cooled and reheated white rice</summary>
+<dl>
+      <dt>Input</dt>
+      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
+      <dt>Input type</dt>
+      <dd>Food preparation comparison.</dd>
+      <dt>Biological role</dt>
+      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
+      <dt>Evidence source</dt>
+      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
+      <dt>Limitation</dt>
+      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
+      <dt>Dietary input</dt>
+      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
+    </dl>
+</details>
+
+The [resistant starch PM record](/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/) describes microbial fermentation. This technical relationship has no matched amount for the cooked brown basmati serving. The white-rice crossover study did not measure fermentation or establish the response of the brown basmati portion.
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -407,50 +431,22 @@ These entries report total dietary fibre. In a separate study, chilled and rehea
     "BRS6-FM1-PM3::PM3-DIT-RECOVERY-RESISTANT-STARCH": {"robertson_resistant_starch_clamp_2005":[{"findingId":"PM3-F5","label":"Robertson et al. (2005)"}],"bodinham_resistant_starch_diabetes_2014":[{"findingId":"PM3-F5","label":"Bodinham et al. (2014)"}]},
   }}
   serving={benefitServing}
+  patternContributions={[
+    {"pattern": "plant-diversity", "explanation": "Brown basmati adds a whole grain whose bran provides fibre alongside the different plant tissues in beans and leafy vegetables.", "complementaryWhenCovered": true}
+  ]}
   foodId={frontMatter.id}
   summaryBenefits={{
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': 'Magnesium helps an enzyme break down dopamine and noradrenaline.',
     'BRS3-FM2-PM4::PM4-DIT-4': 'Manganese helps protect mitochondria from reactive by-products as cells produce energy.',
   }}
   principalRelationshipIds={[
-    'BRS5-FM2-PM5::PM5-DIT-1',
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM',
     'BRS3-FM2-PM4::PM4-DIT-4',
   ]}
   publicContributions={{
-    'BRS5-FM2-PM5::PM5-DIT-1': 'Resistant starch feeds gut bacteria that turn it into short-chain fatty acids. These compounds help cells in the gut communicate.',
     'BRS3-FM2-PM4::PM4-DIT-4': <>Manganese is part of an antioxidant enzyme that helps protect mitochondria from reactive oxygen by-products. This supports <a href="/docs/biological-targets/brs4/fm2/brs4-fm2-pm5-mitochondrial-protection-redox-integrity">mitochondrial antioxidant defence</a> as cells produce energy.</>,
     'BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM': <>Magnesium helps an enzyme break down dopamine and <a href="/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation">noradrenaline</a>.</>,
   }}
-  rows={[{
-    id: 'rice-cooling-glycaemia',
-    brs: '6',
-    heading: 'Adaptive energy regulation',
-    preview: 'candidate for cooling and postprandial glycaemia',
-    context: '',
-    kind: 'Food',
-    title: 'Cooked, cooled and reheated white rice',
-    target: 'BRS6–FM1–PM2',
-    proposedTarget: true,
-    url: '/docs/biological-targets/brs6/fm1/brs6-fm1-pm2-glycaemic-variability-regulation/',
-    contribution: 'Cooling changes the structure of rice starch. Some becomes harder to digest, which can help moderate the rise in blood glucose after a meal.',
-    status: 'Contextual food-level evidence · PM evidence review pending',
-    reference: 3,
-    detail: <dl>
-      <dt>Input</dt>
-      <dd>Cooked white rice, refrigerated at 4 °C for 24 hours and reheated.</dd>
-      <dt>Input type</dt>
-      <dd>Food preparation comparison.</dd>
-      <dt>Biological role</dt>
-      <dd>Cooling allows some cooked starch to reorganise into a form that resists digestion. The contribution of resistant starch to the measured glucose response remains unresolved.</dd>
-      <dt>Evidence source</dt>
-      <dd><a href="#food-source-3">Sonia et al. (2015)</a>{' '}<FoodStudyDetails><p>The cooled and reheated rice produced a lower two-hour post-meal glucose response than freshly cooked white rice in a small crossover study of healthy adults.</p></FoodStudyDetails></dd>
-      <dt>Limitation</dt>
-      <dd>The result applies to the preparation tested. The study did not measure fermentation, microbiota, gut barrier function or butyrate production.</dd>
-      <dt>Dietary input</dt>
-      <dd>Contextual food-level evidence. The <a href="/docs/biological-targets/brs5/fm2/brs5-fm2-pm5-scfa-production-and-signalling/#cooled-reheated-starch">admitted BRS5 cooling and reheating practice</a> concerns measured resistant starch.</dd>
-    </dl>,
-  }]}
 />
 
 ## References

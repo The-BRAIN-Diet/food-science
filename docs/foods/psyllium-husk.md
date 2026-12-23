@@ -53,6 +53,10 @@ Psyllium husk is a concentrated source of fibre. Its soluble fibre absorbs water
 
 - Use psyllium as a thickener where a recipe calls for it.
 
+### Research context
+
+**Dietary fibre evidence.** The cited synthesis compares higher and lower fibre intakes across a range of diets and foods. It does not establish a glycaemic effect for this psyllium product or a given recipe [[1]](#food-source-1).
+
 </section>
 
 <FoodRecipes tag="Psyllium Husk" withHeading />
@@ -69,11 +73,8 @@ Psyllium husk is a concentrated source of fibre. Its soluble fibre absorbs water
 
 </FoodNutrition>
 
-<BiologicalContributions foodId={frontMatter.id}>
-
-**Dietary fibre evidence.** The cited synthesis compares higher and lower fibre intakes across a range of diets and foods. It does not establish a glycaemic effect for this psyllium product or a given recipe [[1]](#food-source-1).
-
-</BiologicalContributions>
+<BiologicalContributions foodId={frontMatter.id}
+/>
 
 ## References
 

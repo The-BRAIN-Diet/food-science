@@ -992,9 +992,9 @@
     "ontology_connections": {
       "identity": "resolved",
       "conversion": "not-applicable",
-      "food": "supported"
+      "food": "unresolved"
     },
-    "food_target_mapping": "verified",
+    "food_target_mapping": "unresolved",
     "action": "Historical admission preserved. Reconcile only in an approved PM-specific assessment."
   },
   {

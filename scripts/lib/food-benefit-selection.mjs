@@ -274,6 +274,7 @@ const reviewedInlineServing = {
 // This list records food-specific source decisions. It does not authorise other forms.
 const saltedIkuraMaterial = 'Chum salmon (Oncorhynchus keta), salted roe (ikura)';
 const reviewedPanelPairs = {
+  'parmesan-cheese': ['hard Parmesan, grated, edible portion', 'Cheese, parmesan, hard', 170848],
   'whey-protein': ['of the USDA reference whey-based powder', 'Beverages, Protein powder whey based', 173180],
   tempeh: ["Tempeh (USDA 174272)", "Tempeh", 174272],
   walnuts: ["English walnut kernels (USDA 170187)", "Nuts, walnuts, english", 170187],

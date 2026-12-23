@@ -30,6 +30,85 @@
       "verification_status": "pending-independent-verification"
     },
     {
+      "source_entity": "amaranth",
+      "target_entity": "iron",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "iron"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_iron",
+            "label": "Iron",
+            "substance_id": "iron",
+            "value": 2.1,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "comparison_group": null,
+            "low": 2.1,
+            "high": 2.1,
+            "display": "2.1 mg"
+          },
+          {
+            "key": "amaranth_cooked_iron",
+            "label": "Iron",
+            "substance_id": "iron",
+            "value": 2.1,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_iron",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM1-PM3",
+        "BRS1-FM1-PM4",
+        "BRS1-FM1-PM5",
+        "BRS3-FM2-PM4",
+        "BRS4-FM1-PM1",
+        "BRS4-FM1-PM10"
+      ],
+      "missing_edge": "Amaranth → Iron [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "nori",
       "target_entity": "iron",
       "relationship_type": "material-equivalence-review",
@@ -78,6 +157,85 @@
         "BRS4-FM1-PM10"
       ],
       "missing_edge": "Nori → Iron [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "amaranth",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "amaranth",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Amaranth",
+      "material": "Amaranth grain, cooked",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "range": null,
+            "material": "Amaranth grain, cooked",
+            "preparation": "cooked",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "source_record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "id": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "comparison_group": null,
+            "low": 65,
+            "high": 65,
+            "display": "65 mg"
+          },
+          {
+            "key": "amaranth_cooked_magnesium",
+            "label": "Magnesium",
+            "substance_id": "magnesium",
+            "value": 65,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Amaranth grain, cooked",
+            "preparation_state": "cooked",
+            "rank_eligible": false,
+            "nutrition_panel_eligible": true,
+            "public_display": "table",
+            "source_reference": "#food-source-5",
+            "source_url": "https://fdc.nal.usda.gov/food-details/170683/nutrients",
+            "source_note": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "record": "docs/foods/amaranth.md#nutrition_supplementary_sources/amaranth_cooked_magnesium",
+            "evidence": "USDA SR Legacy FDC 170683, separate cooked observation.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM1-PM3",
+        "BRS1-FM1-PM4",
+        "BRS1-FM4-PM11",
+        "BRS2-FM1-PM3",
+        "BRS2-FM2-PM6",
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Amaranth → Magnesium [Amaranth grain, cooked; cooked]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
     },
@@ -132,6 +290,161 @@
       "missing_edge": "Nori → Magnesium [Purple laver (Porphyra spp.), dried, toasted; dried]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "rice",
+      "target_entity": "magnesium",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "magnesium"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "comparison_group": null,
+            "low": 44,
+            "high": 44,
+            "display": "44 mg"
+          },
+          {
+            "key": "magnesium_cofid_11_867",
+            "label": "Magnesium (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "magnesium",
+            "value": 44,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/magnesium_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM1-PM3",
+        "BRS1-FM1-PM4",
+        "BRS1-FM4-PM11",
+        "BRS2-FM1-PM3",
+        "BRS2-FM2-PM6",
+        "BRS6-FM1-PM3"
+      ],
+      "missing_edge": "Rice → Magnesium [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
+      "source_entity": "brussels-sprouts",
+      "target_entity": "vitamin-c",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "brussels-sprouts",
+        "substance": "vitamin-c"
+      },
+      "candidate_food": "Brussels Sprouts",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "vitamin-c_cooked_usda_169971",
+            "label": "Vitamin C (boiled Brussels sprouts)",
+            "substance_id": "vitamin-c",
+            "value": 62,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "comparison_group": null,
+            "low": 62,
+            "high": 62,
+            "display": "62 mg"
+          },
+          {
+            "key": "vitamin-c_cooked_usda_169971",
+            "label": "Vitamin C (boiled Brussels sprouts)",
+            "substance_id": "vitamin-c",
+            "value": 62,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-c_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM1-PM4",
+        "BRS3-FM2-PM6"
+      ],
+      "missing_edge": "docs/foods/brussels-sprouts.md#substance_relationships: contains vitamin-c (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
     },
     {
       "source_entity": "chicory-root",
@@ -558,6 +871,95 @@
       "verification_status": "pending-independent-verification"
     },
     {
+      "source_entity": "oysters",
+      "target_entity": "dha-docosahexaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "dha-docosahexaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 500,
+            "high": 500,
+            "display": "500 mg"
+          },
+          {
+            "key": "dha_cooked_usda_174250",
+            "label": "DHA (cooked Pacific oysters)",
+            "substance_id": "dha-docosahexaenoic-acid",
+            "value": 500,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/dha_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843335.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS1-FM3-PM7",
+        "BRS1-FM5-PM12",
+        "BRS3-FM3-PM8",
+        "BRS6-FM4-PM8",
+        "BRS-X(ECS-PM2)"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains dha-docosahexaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
       "source_entity": "chicory-root",
       "target_entity": "potassium",
       "relationship_type": "contains",
@@ -837,6 +1239,395 @@
       "missing_edge": "docs/foods/spinach.md#substance_relationships: contains 5-methyltetrahydrofolate (unspecified)",
       "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
       "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "asparagus",
+      "target_entity": "vitamin-b9",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "asparagus",
+        "substance": "vitamin-b9"
+      },
+      "candidate_food": "Asparagus",
+      "material": "Asparagus, cooked, boiled, drained",
+      "preparation": "boiled and drained",
+      "evidence": [
+        [
+          {
+            "key": "asparagus_cooked_folate_168390",
+            "label": "Folate (cooked, boiled and drained)",
+            "substance_id": "vitamin-b9",
+            "value": 149,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Asparagus, cooked, boiled, drained",
+            "preparation_state": "boiled and drained",
+            "source_reference": "#food-source-3",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+            "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "rank_eligible": false,
+            "public_display": "table",
+            "nutrition_panel_eligible": true,
+            "range": null,
+            "material": "Asparagus, cooked, boiled, drained",
+            "preparation": "boiled and drained",
+            "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "source_record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "id": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "149 µg DFE"
+          },
+          {
+            "key": "asparagus_cooked_folate_168390",
+            "label": "Folate (cooked, boiled and drained)",
+            "substance_id": "vitamin-b9",
+            "value": 149,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Asparagus, cooked, boiled, drained",
+            "preparation_state": "boiled and drained",
+            "source_reference": "#food-source-3",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+            "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "rank_eligible": false,
+            "public_display": "table",
+            "nutrition_panel_eligible": true,
+            "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "evidence": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "asparagus_cooked_folate_168390",
+            "label": "Folate (cooked, boiled and drained)",
+            "substance_id": "vitamin-b9",
+            "value": 149,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Asparagus, cooked, boiled, drained",
+            "preparation_state": "boiled and drained",
+            "source_reference": "#food-source-3",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+            "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "rank_eligible": false,
+            "public_display": "table",
+            "nutrition_panel_eligible": true,
+            "range": null,
+            "material": "Asparagus, cooked, boiled, drained",
+            "preparation": "boiled and drained",
+            "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "source_record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "id": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "149 µg DFE"
+          },
+          {
+            "key": "asparagus_cooked_folate_168390",
+            "label": "Folate (cooked, boiled and drained)",
+            "substance_id": "vitamin-b9",
+            "value": 149,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "evidence_material": "Asparagus, cooked, boiled, drained",
+            "preparation_state": "boiled and drained",
+            "source_reference": "#food-source-3",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168390/nutrients",
+            "source_note": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "rank_eligible": false,
+            "public_display": "table",
+            "nutrition_panel_eligible": true,
+            "record": "docs/foods/asparagus.md#nutrition_supplementary_sources/asparagus_cooked_folate_168390",
+            "evidence": "USDA SR Legacy FDC 168390, food folate expressed as dietary folate equivalents in the cooked and drained material.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS2-FM1-PM1",
+        "BRS2-FM1-PM4"
+      ],
+      "missing_edge": "docs/foods/asparagus.md#substance_relationships: contains vitamin-b9 (boiled and drained)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "brussels-sprouts",
+      "target_entity": "vitamin-b9",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "brussels-sprouts",
+        "substance": "vitamin-b9"
+      },
+      "candidate_food": "Brussels Sprouts",
+      "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "60 µg DFE"
+          },
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "range": null,
+            "material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "source_record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy, NDB 11099.",
+            "id": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "comparison_group": null,
+            "low": null,
+            "high": null,
+            "display": "60 µg DFE"
+          },
+          {
+            "key": "vitamin-b9_cooked_usda_169971",
+            "label": "Folate (boiled Brussels sprouts)",
+            "substance_id": "vitamin-b9",
+            "value": 60,
+            "unit": "µg DFE",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Brussels sprouts, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "source_url": "https://fdc.nal.usda.gov/food-details/169971/nutrients",
+            "source_reference": "#food-source-2",
+            "source_note": "USDA SR Legacy, NDB 11099.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Preparation-specific observation used for the cooked serving presentation.",
+            "record": "docs/foods/brussels-sprouts.md#nutrition_supplementary_sources/vitamin-b9_cooked_usda_169971",
+            "evidence": "USDA SR Legacy, NDB 11099.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS2-FM1-PM1",
+        "BRS2-FM1-PM4"
+      ],
+      "missing_edge": "docs/foods/brussels-sprouts.md#substance_relationships: contains vitamin-b9 (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "edamame",
+      "target_entity": "vitamin-b9",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "edamame",
+        "substance": "vitamin-b9"
+      },
+      "candidate_food": "Edamame",
+      "material": "Edamame, frozen, prepared",
+      "preparation": "frozen, prepared",
+      "evidence": [
+        [
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "range": null,
+            "material": "Edamame, frozen, prepared",
+            "preparation": "frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "verified": true,
+            "nutrition_value_reviews": [],
+            "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "low": 0.311,
+            "high": 0.311,
+            "display": "311 µg"
+          },
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "source_reference": null,
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "range": null,
+            "material": "Edamame, frozen, prepared",
+            "preparation": "frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "source_record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "verified": true,
+            "nutrition_value_reviews": [],
+            "limitations": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "id": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "low": 0.311,
+            "high": 0.311,
+            "display": "311 µg"
+          },
+          {
+            "key": "usda_168411_vitamin_b9",
+            "label": "Folate",
+            "substance_id": "vitamin-b9",
+            "value": 311,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Edamame, frozen, prepared",
+            "preparation_state": "frozen, prepared",
+            "source_url": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+            "source_note": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "public_display": "table",
+            "exclude_from_recipe_sum": true,
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "rank_eligible": true,
+            "comparison_group": "edible::frozen, prepared",
+            "record": "docs/foods/edamame.md#nutrition_supplementary_sources/usda_168411_vitamin_b9",
+            "evidence": "FoodData Central SR Legacy, FDC 168411, nutrient 1177, source row 1358445.",
+            "source_reference": null,
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS2-FM1-PM1",
+        "BRS2-FM1-PM4"
+      ],
+      "missing_edge": "Edamame → Vitamin B9 (Folate) [Edamame, frozen, prepared; frozen, prepared]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
     },
     {
       "source_entity": "nori",
@@ -1362,90 +2153,6 @@
         "BRS2-FM1-PM2"
       ],
       "missing_edge": "Spinach → Betaine [Spinach, frozen, chopped or leaf, unprepared; frozen, unprepared]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
-      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
-      "verification_status": "requires-material-equivalence-review"
-    },
-    {
-      "source_entity": "wheat-germ",
-      "target_entity": "betaine",
-      "relationship_type": "material-equivalence-review",
-      "canonical_ids": {
-        "food": "wheat-germ",
-        "substance": "betaine"
-      },
-      "candidate_food": "Wheat Germ",
-      "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-      "preparation": "toasted",
-      "evidence": [
-        [
-          {
-            "key": "betaine_usda_review01_08084",
-            "label": "Betaine",
-            "substance_id": "betaine",
-            "value": 410,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "original_source_basis": "per 100 g food",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
-            "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
-            "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "verified": true,
-            "evidence_status": "supported",
-            "rank_eligible": true,
-            "comparison_group": "edible::source-specific",
-            "composition_review_status": "author-approved-review-01",
-            "ndb_id": "08084",
-            "source_sample_count": 2,
-            "source_printed_page": 17,
-            "range": null,
-            "material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation": "toasted",
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
-            "source_record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
-            "nutrition_value_reviews": [],
-            "limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "id": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
-            "low": 410,
-            "high": 410,
-            "display": "410 mg"
-          },
-          {
-            "key": "betaine_usda_review01_08084",
-            "label": "Betaine",
-            "substance_id": "betaine",
-            "value": 410,
-            "unit": "mg",
-            "basis": "per 100 g edible portion",
-            "original_source_basis": "per 100 g food",
-            "evidence_material": "Cereals ready-to-eat, wheat germ, toasted, plain",
-            "preparation_state": "toasted",
-            "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf",
-            "source_group": "USDA Choline Content of Common Foods Release Two (2008); source-specific observation",
-            "source_note": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "material_limitations": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "verified": true,
-            "evidence_status": "supported",
-            "rank_eligible": true,
-            "comparison_group": "edible::source-specific",
-            "composition_review_status": "author-approved-review-01",
-            "ndb_id": "08084",
-            "source_sample_count": 2,
-            "source_printed_page": 17,
-            "record": "docs/foods/wheat-germ.md#nutrition_supplementary_sources/betaine_usda_review01_08084",
-            "evidence": "Single historical analytical dataset; retain sample context. Not a universal concentration. Printed confidence code applies to total choline only, NOT betaine. N is the row sample count; it does not establish national representativeness. Different material from the canonical base nutrient panel. Publish only as a separately labelled supplementary observation, not replacement of the raw/crude panel. Author-approved source attribution, 9 November 2026. Food composition only; no digestibility, conversion yield, brain delivery or clinical effect inferred.",
-            "source_reference": null,
-            "presence_status": "qualitative",
-            "limitations": null
-          }
-        ]
-      ],
-      "affected_pms": [
-        "BRS2-FM1-PM2"
-      ],
-      "missing_edge": "Wheat Germ → Betaine [Cereals ready-to-eat, wheat germ, toasted, plain; toasted]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
       "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
       "verification_status": "requires-material-equivalence-review"
     },
@@ -2207,6 +2914,223 @@
       "verification_status": "requires-identity-reconciliation"
     },
     {
+      "source_entity": "mushrooms",
+      "target_entity": "selenium",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "mushrooms",
+        "substance": "selenium"
+      },
+      "candidate_food": "White/Button Mushroom",
+      "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "range": null,
+            "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "comparison_group": null,
+            "low": 0.0119,
+            "high": 0.0119,
+            "display": "11.9 µg"
+          },
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "range": null,
+            "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "comparison_group": null,
+            "low": 0.0119,
+            "high": 0.0119,
+            "display": "11.9 µg"
+          },
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "limitations": null
+          }
+        ],
+        [
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "range": null,
+            "material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation": "cooked",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "source_record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "id": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "comparison_group": null,
+            "low": 0.0119,
+            "high": 0.0119,
+            "display": "11.9 µg"
+          },
+          {
+            "key": "selenium_cooked_usda_169252",
+            "label": "Selenium (boiled white mushrooms)",
+            "substance_id": "selenium",
+            "value": 11.9,
+            "unit": "µg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mushrooms, white, cooked, boiled, drained, without salt",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 169252,
+              "food_name": "Mushrooms, white, cooked, boiled, drained, without salt"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/169252/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate boiled-mushroom observation for the illustrative cooked portion.",
+            "record": "docs/foods/mushrooms.md#nutrition_supplementary_sources/selenium_cooked_usda_169252",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1427548.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS3-FM2-PM4",
+        "BRS3-FM2-PM5",
+        "BRS3-FM2-PM6"
+      ],
+      "missing_edge": "docs/foods/mushrooms.md#substance_relationships: contains selenium (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
       "source_entity": "chicory-root",
       "target_entity": "manganese",
       "relationship_type": "contains",
@@ -2305,6 +3229,81 @@
       "verification_status": "pending-independent-verification"
     },
     {
+      "source_entity": "rice",
+      "target_entity": "manganese",
+      "relationship_type": "material-equivalence-review",
+      "canonical_ids": {
+        "food": "rice",
+        "substance": "manganese"
+      },
+      "candidate_food": "Rice",
+      "material": "cooked brown basmati rice",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "key": "manganese_cofid_11_867",
+            "label": "Manganese (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "manganese",
+            "value": 0.57,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "raw",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "range": null,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "source_record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "nutrition_value_reviews": [],
+            "limitations": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "id": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "comparison_group": null,
+            "low": 0.57,
+            "high": 0.57,
+            "display": "0.57 mg"
+          },
+          {
+            "key": "manganese_cofid_11_867",
+            "label": "Manganese (cooked brown basmati)",
+            "source_note": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "substance_id": "manganese",
+            "value": 0.57,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "verified": true,
+            "evidence_status": "supported",
+            "material": "cooked brown basmati rice",
+            "preparation": "Boiled in unsalted water",
+            "record_id": "cofid:11-867",
+            "source_reference": "#food-source-4",
+            "source_url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+            "rank_eligible": false,
+            "public_display": "internal",
+            "exclude_from_recipe_sum": true,
+            "record": "docs/foods/rice.md#nutrition_supplementary_sources/manganese_cofid_11_867",
+            "evidence": "CoFID 2021 inorganics sheet, food 11-867, brown basmati boiled in unsalted water.",
+            "presence_status": "qualitative",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS3-FM2-PM4",
+        "BRS4-FM2-PM5"
+      ],
+      "missing_edge": "Rice → Manganese [cooked brown basmati rice; raw]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
+    },
+    {
       "source_entity": "salmon-roe",
       "target_entity": "manganese",
       "relationship_type": "contains",
@@ -2350,6 +3349,236 @@
         "BRS4-FM2-PM5"
       ],
       "missing_edge": "docs/foods/salmon-roe.md#substance_relationships: contains manganese (salted)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "oysters",
+      "target_entity": "epa-eicosapentaenoic-acid",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "oysters",
+        "substance": "epa-eicosapentaenoic-acid"
+      },
+      "candidate_food": "Oysters",
+      "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+      "preparation": "cooked",
+      "evidence": [
+        [
+          {
+            "key": "epa_cooked_usda_174250",
+            "label": "EPA (cooked Pacific oysters)",
+            "substance_id": "epa-eicosapentaenoic-acid",
+            "value": 876,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "range": null,
+            "material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation": "cooked",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "source_record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "nutrition_value_reviews": [],
+            "limitations": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "id": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "comparison_group": null,
+            "low": 876,
+            "high": 876,
+            "display": "876 mg"
+          },
+          {
+            "key": "epa_cooked_usda_174250",
+            "label": "EPA (cooked Pacific oysters)",
+            "substance_id": "epa-eicosapentaenoic-acid",
+            "value": 876,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "evidence_material": "Mollusks, oyster, Pacific, cooked, moist heat",
+            "preparation_state": "cooked",
+            "nutrition_source": {
+              "database": "USDA FoodData Central",
+              "fdc_id": 174250,
+              "food_name": "Mollusks, oyster, Pacific, cooked, moist heat"
+            },
+            "source_url": "https://fdc.nal.usda.gov/food-details/174250/nutrients",
+            "source_reference": "#food-source-3",
+            "source_note": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "evidence_status": "supported",
+            "presence_status": "presence_and_amount_supported",
+            "verified": true,
+            "rank_eligible": false,
+            "exclude_from_recipe_sum": true,
+            "unranked_reason": "Separate cooked Pacific composition panel. The approved ranking uses the raw wild Eastern record.",
+            "record": "docs/foods/oysters.md#nutrition_supplementary_sources/epa_cooked_usda_174250",
+            "evidence": "USDA SR Legacy (April 2018), food-nutrient row 1843337.",
+            "limitations": null
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS3-FM3-PM8",
+        "BRS-X(ECS-PM2)"
+      ],
+      "missing_edge": "docs/foods/oysters.md#substance_relationships: contains epa-eicosapentaenoic-acid (cooked)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "chicory-root",
+      "target_entity": "phosphorus",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "chicory-root",
+        "substance": "phosphorus"
+      },
+      "candidate_food": "Chicory Root",
+      "material": "Chicory roots, raw (Cichorium intybus)",
+      "preparation": "raw",
+      "evidence": [
+        [
+          {
+            "nutrition_source": {
+              "database": "USDA SR Legacy, FDC 169993",
+              "food_name": "Chicory roots, raw (Cichorium intybus)",
+              "fdc_id": 169993,
+              "basis": "per 100 g edible portion; dietary fibre does not include inulin",
+              "source_url": "https://tools.myfooddata.com/nutrition-facts/169993/wt1",
+              "source_reference": "#food-source-3",
+              "last_checked": "2026-10-12"
+            },
+            "value": 61,
+            "unit": "mg",
+            "basis": "per 100 g edible portion; dietary fibre does not include inulin",
+            "source_url": "https://tools.myfooddata.com/nutrition-facts/169993/wt1",
+            "source_reference": "#food-source-3",
+            "material": "Chicory roots, raw (Cichorium intybus)",
+            "preparation": "raw",
+            "record": "docs/foods/chicory-root.md#nutrition_per_100g/phosphorus_mg",
+            "source_record": "docs/foods/chicory-root.md#nutrition_source",
+            "verified": true,
+            "id": "docs/foods/chicory-root.md#nutrition_per_100g/phosphorus_mg",
+            "rank_eligible": true,
+            "comparison_group": "edible::raw",
+            "low": 61,
+            "high": 61,
+            "display": "61 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS4-FM1-PM1"
+      ],
+      "missing_edge": "docs/foods/chicory-root.md#substance_relationships: contains phosphorus (raw)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "nori",
+      "target_entity": "phosphorus",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "nori",
+        "substance": "phosphorus"
+      },
+      "candidate_food": "Nori",
+      "material": "Purple laver (Porphyra spp.), dried, toasted",
+      "preparation": "dried",
+      "evidence": [
+        [
+          {
+            "nutrition_source": {
+              "database": "MEXT Standard Tables of Food Composition in Japan (2023 supplement), food 09004",
+              "food_name": "Purple laver (Porphyra spp.), dried, toasted",
+              "basis": "per 100 g edible dried, toasted nori; not a typical serving",
+              "source_url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09004_7&MODE=0&TYPE=print&WEIGHT=100",
+              "source_reference": "#food-source-3"
+            },
+            "value": 700,
+            "unit": "mg",
+            "basis": "per 100 g edible dried, toasted nori; not a typical serving",
+            "source_url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=9_09004_7&MODE=0&TYPE=print&WEIGHT=100",
+            "source_reference": "#food-source-3",
+            "material": "Purple laver (Porphyra spp.), dried, toasted",
+            "preparation": "dried",
+            "record": "docs/foods/nori.md#nutrition_per_100g/phosphorus_mg",
+            "source_record": "docs/foods/nori.md#nutrition_source",
+            "verified": true,
+            "id": "docs/foods/nori.md#nutrition_per_100g/phosphorus_mg",
+            "rank_eligible": true,
+            "comparison_group": "dry::dried",
+            "low": 700,
+            "high": 700,
+            "display": "700 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS4-FM1-PM1"
+      ],
+      "missing_edge": "docs/foods/nori.md#substance_relationships: contains phosphorus (dried)",
+      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
+      "verification_status": "pending-independent-verification"
+    },
+    {
+      "source_entity": "salmon-roe",
+      "target_entity": "phosphorus",
+      "relationship_type": "contains",
+      "canonical_ids": {
+        "food": "salmon-roe",
+        "substance": "phosphorus"
+      },
+      "candidate_food": "Salmon Roe",
+      "material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
+      "preparation": "salted",
+      "evidence": [
+        [
+          {
+            "nutrition_source": {
+              "database": "MEXT Standard Tables of Food Composition in Japan (2023 supplement), food 10140",
+              "food_name": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
+              "basis": "per 100 g edible portion",
+              "source_url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7",
+              "source_reference": "#food-source-8",
+              "last_checked": "2026-10-12"
+            },
+            "value": 530,
+            "unit": "mg",
+            "basis": "per 100 g edible portion",
+            "source_url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10140_7",
+            "source_reference": "#food-source-8",
+            "material": "Chum salmon (Oncorhynchus keta), salted roe (ikura)",
+            "preparation": "salted",
+            "record": "docs/foods/salmon-roe.md#nutrition_per_100g/phosphorus_mg",
+            "source_record": "docs/foods/salmon-roe.md#nutrition_source",
+            "verified": true,
+            "id": "docs/foods/salmon-roe.md#nutrition_per_100g/phosphorus_mg",
+            "rank_eligible": true,
+            "comparison_group": "edible::salted",
+            "low": 530,
+            "high": 530,
+            "display": "530 mg"
+          }
+        ]
+      ],
+      "affected_pms": [
+        "BRS4-FM1-PM1"
+      ],
+      "missing_edge": "docs/foods/salmon-roe.md#substance_relationships: contains phosphorus (salted)",
       "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
       "verification_status": "pending-independent-verification"
     },
@@ -9018,7 +10247,7 @@
     {
       "source_entity": "wheat-germ",
       "target_entity": "arginine",
-      "relationship_type": "contains",
+      "relationship_type": "material-equivalence-review",
       "canonical_ids": {
         "food": "wheat-germ",
         "substance": "arginine"
@@ -9082,9 +10311,9 @@
       "affected_pms": [
         "BRS4-FM1-PM3"
       ],
-      "missing_edge": "docs/foods/wheat-germ.md#substance_relationships: contains arginine (as described by USDA)",
-      "required_action": "Cursor must independently verify evidence, food material and preparation before creating or modifying a canonical edge.",
-      "verification_status": "pending-independent-verification"
+      "missing_edge": "Wheat Germ → Arginine [Wheat germ, crude; as described by USDA]: material equivalence review required; an existing structured edge has a different or unconfirmed material context.",
+      "required_action": "Compare the existing edge with this source material, brand/fortification, cultivar, preparation and analytical context. Do not create a new food edge unless independently established as necessary.",
+      "verification_status": "requires-material-equivalence-review"
     },
     {
       "source_entity": "wheat",

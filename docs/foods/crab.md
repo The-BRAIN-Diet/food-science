@@ -47,6 +47,7 @@ substance_relationships:
       USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat
       (FDC 174202)
     evidence_material: Crustaceans, crab, alaska king, cooked, moist heat
+    preparation_state: cooked, moist heat
     source_url: https://fdc.nal.usda.gov/food-details/174202/nutrients
     source_reference: '#food-source-5'
   - substance: Zinc
@@ -62,6 +63,7 @@ substance_relationships:
       USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat
       (FDC 174202)
     evidence_material: Crustaceans, crab, alaska king, cooked, moist heat
+    preparation_state: cooked, moist heat
     source_url: https://fdc.nal.usda.gov/food-details/174202/nutrients
     source_reference: '#food-source-5'
   - substance: Vitamin B12
@@ -77,6 +79,7 @@ substance_relationships:
       USDA FoodData Central, Crustaceans, crab, alaska king, cooked, moist heat
       (FDC 174202)
     evidence_material: Crustaceans, crab, alaska king, cooked, moist heat
+    preparation_state: cooked, moist heat
     source_url: https://fdc.nal.usda.gov/food-details/174202/nutrients
     source_reference: '#food-source-5'
 substance_review_candidates: []

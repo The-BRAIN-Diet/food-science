@@ -120,7 +120,7 @@ nutrition_supplementary_sources:
     evidence_status: "supported"
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {NutritionalGuidanceAndSafety, BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -129,6 +129,12 @@ Raw radicchio provides vitamin K and the carotenoids lutein and zeaxanthin. The 
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Portions & frequency.** A 40 g handful of raw radicchio provides about 102 µg of vitamin K, or 146% of the [EFSA adult adequate intake](https://doi.org/10.2903/j.efsa.2017.4780), and about 3.5 mg of lutein and zeaxanthin combined. Add the bitter leaves to a mixed salad to include a different leafy vegetable [[3]](#food-source-3).
+
+</NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">
@@ -157,13 +163,14 @@ Raw radicchio provides vitamin K and the carotenoids lutein and zeaxanthin. The 
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Radicchio brings a red chicory leaf to meals alongside other leafy vegetables, pulses and grains."}]}>
+### Composition and source context
 
 **Radicchio carotenoids.** The USDA result is a combined value for raw radicchio [[3]](#food-source-3). A separate experiment identified lutein and zeaxanthin in the Indigo cultivar under defined growing conditions [[4]](#food-source-4). The individual results from that cultivar do not establish individual amounts in the USDA record. The mixed-salad absorption study did not isolate radicchio [[1]](#food-source-1).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions foodId={frontMatter.id} patternContributions={[{"pattern": "plant-diversity", "explanation": "Radicchio brings a red chicory leaf to meals alongside other leafy vegetables, pulses and grains."}]}
+/>
 
 ## References
 

@@ -262,7 +262,7 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 100 g portion of raw arils provides about 4 g fibre and 10 mg vitamin C [[4]](#food-source-4). The nutrient figures describe the raw fruit rather than juice.
+- **Portions & frequency.** A 100 g portion of raw arils provides about 4 g of fibre (16% of the EFSA adult adequate intake) and 10 mg of vitamin C (about 9–11% of the adult population reference intakes) [[4]](#food-source-4). Choose the arils when you want the fibre of the whole edible fruit.
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -274,6 +274,10 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 ### Preparation
 
 - Scatter the arils over salads, grains or yoghurt. Use them whole when you want to retain the fruit fibre.
+
+### Research context
+
+**Juice extraction and microbial conversion.** The analyses compared different juice products or extraction methods [[3]](#food-source-3) [[5]](#food-source-5). The measured juice tannins and ellagic acid cannot be used as aril amounts. Participants given pomegranate juice varied in how much urolithin A they produced; direct urolithin A supplementation was a separate exposure [[2]](#food-source-2) [[6]](#food-source-6). The [polyphenol biotransformation mechanism](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) distinguishes dietary precursors from compounds produced by gut microbes. The DIRECT-PLUS trial tested an overall dietary intervention, not pomegranate alone [[1]](#food-source-1).
 
 </section>
 
@@ -289,6 +293,8 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -299,11 +305,7 @@ export const benefitServing = {grams: 100, preparation: 'raw pomegranates', port
     {"pattern":"plant-diversity","explanation":"Whole pomegranate arils add a different fruit matrix alongside berries, grains and pulses."},
     {"pattern":"polyphenol-rich-foods","explanation":"Pomegranate adds anthocyanin pigments to the mix of dietary polyphenols. The mix in juice depends on which parts of the fruit are pressed."}
   ]}
->
-
-**Juice extraction and microbial conversion.** The analyses compared different juice products or extraction methods [[3]](#food-source-3) [[5]](#food-source-5). The measured juice tannins and ellagic acid cannot be used as aril amounts. Participants given pomegranate juice varied in how much urolithin A they produced; direct urolithin A supplementation was a separate exposure [[2]](#food-source-2) [[6]](#food-source-6). The [polyphenol biotransformation mechanism](/docs/biological-targets/brs5/fm2/brs5-fm2-pm6-polyphenol-biotransformation-and-mitochondrial-relevant-metabolite-generation) distinguishes dietary precursors from compounds produced by gut microbes. The DIRECT-PLUS trial tested an overall dietary intervention, not pomegranate alone [[1]](#food-source-1).
-
-</BiologicalContributions>
+/>
 
 ## References
 

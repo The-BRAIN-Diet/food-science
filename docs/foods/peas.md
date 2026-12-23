@@ -60,6 +60,11 @@ main_image: /img/foods/peas/peas_medium.webp
 legacy_list_image: /img/foods/peas/peas_thumb.webp
 legacy_main_image: /img/foods/peas/peas_medium.webp
 nutrition_supplementary_sources:
+  - {"key": "pr_usda_170420_vitamin_b9","label": "Vitamin B9 (folate)","substance_id": "vitamin-b9","value": 63.0,"unit": "µg","basis": "per 100 g edible portion","fdc_id": 170420,"record_id": "usda-fdc:170420","source_note": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170420_phosphorus","label": "Phosphorus","substance_id": "phosphorus","value": 117.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170420,"record_id": "usda-fdc:170420","source_note": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170420_manganese","label": "Manganese","substance_id": "manganese","value": 0.525,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170420,"record_id": "usda-fdc:170420","source_note": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170420_vitamin_c","label": "Vitamin C","substance_id": "vitamin-c","value": 14.2,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170420,"record_id": "usda-fdc:170420","source_note": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170420_vitamin_b6","label": "Vitamin B6","substance_id": "vitamin-b6","value": 0.216,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170420,"record_id": "usda-fdc:170420","source_note": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
   - key: spermidine_qual
     label: Spermidine
     status: Present — quantity not established
@@ -106,6 +111,11 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 substance_relationships:
+  - {"substance": "Vitamin B9 (folate)","substance_id": "vitamin-b9","relationship": "contains","description": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522378 (Folate, total). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"}
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522385 (Phosphorus, P). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"}
+  - {"substance": "Manganese","substance_id": "manganese","relationship": "contains","description": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522388 (Manganese, Mn). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"}
+  - {"substance": "Vitamin C","substance_id": "vitamin-c","relationship": "contains","description": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522375 (Vitamin C, total ascorbic acid). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"}
+  - {"substance": "Vitamin B6","substance_id": "vitamin-b6","relationship": "contains","description": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170420, food-nutrient row 1522343 (Vitamin B-6). Applies to Peas, green, cooked, boiled, drained, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Peas, green, cooked, boiled, drained, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170420/nutrients"}
   - substance: Spermidine
     relationship: contains
     description: >-
@@ -167,12 +177,25 @@ Green peas provide plant protein, fibre and thiamine. Unlike many starchy side d
 
 </FoodOverview>
 
-export const benefitServing = {grams: 80, preparation: 'cooked green peas', portionSource: {kind: 'illustrative'}, observations: {}}
+export const benefitServing = {
+  grams: 80,
+  preparation: "Peas, green, cooked, boiled, drained, without salt",
+  portionSource: {kind: 'illustrative'},
+  observations: {
+    "Vitamin B9 (folate)": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170420_vitamin_b9'),
+    "Phosphorus": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170420_phosphorus'),
+    "Manganese": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170420_manganese'),
+    "Vitamin C": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170420_vitamin_c'),
+    "Vitamin B6": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170420_vitamin_b6'),
+  },
+}
+
+
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try an illustrative 80 g cooked portion as a side dish or stir it into a grain dish. The composition table describes raw green peas. The cooked portion is a serving suggestion without a matched nutrient calculation here [[2]](#food-source-2).
+- **Portions & frequency.** Try an illustrative 80 g cooked portion as a side dish or stir it into a grain dish. In the separate USDA boiled and drained record, 80 g provides approximately 4.3 g of protein, 4.4 g of fibre and 50 µg of folate (about 15% of the EFSA adult reference intake). The main panel retains its raw preparation. [USDA cooked green peas, FDC 170420](https://fdc.nal.usda.gov/food-details/170420/nutrients).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -203,21 +226,21 @@ export const benefitServing = {grams: 80, preparation: 'cooked green peas', port
 
 <NutritionTable details={frontMatter} />
 
-</FoodNutrition>
-
-<BiologicalContributions
-  foodId={frontMatter.id}
-  serving={benefitServing}
-  consolidateByPm
-  principalRelationshipIds={[]}
-  patternContributions={[{"pattern": "plant-diversity", "explanation": "Green peas add a legume and its cell-wall fibres alongside the different fibres in grains, roots and leafy vegetables."}]}
->
+### Composition and source context
 
 **Pea-fibre arabinan.** The cell-wall study identified pectic arabinan in developing pea seeds [[3]](#food-source-3). A separate experiment tested a pea-fibre preparation in mice carrying defined human-derived gut microbial communities. Which microbes could use the fibre depended on the community and its competitors. The [scientific finding](/docs/biological-targets/brs5/fm2/brs5-fm2-pm4-microbial-ecological-turnover-and-competitive-selection/#pm4-f1) applies to that preparation and experiment. It does not establish a dose or a human effect for cooked green peas [[4]](#food-source-4).
 
 **Spermidine source.** The linked food analysis supports occurrence. Concentration depends on the sample and preparation [[1]](#food-source-1).
 
-</BiologicalContributions>
+</FoodNutrition>
+
+<BiologicalContributions
+  foodId={frontMatter.id}
+  serving={benefitServing}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2","BRS4-FM1-PM1::PM1-DIT-6","BRS3-FM2-PM4::PM4-DIT-4","BRS3-FM2-PM6::PM6-DIT-1","BRS1-FM1-PM3::PM3-DIT-3"]}
+  publicContributions={{"BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in recycling homocysteine into methionine for methylation.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work.","BRS3-FM2-PM4::PM4-DIT-4": "Manganese is part of an enzyme that helps protect mitochondria from reactive compounds made as cells produce energy.","BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects membrane fats from oxidation.","BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine."}}
+  patternContributions={[{"pattern": "plant-diversity", "explanation": "Green peas add a legume and its cell-wall fibres alongside the different fibres in grains, roots and leafy vegetables."}]}
+/>
 
 ## References
 

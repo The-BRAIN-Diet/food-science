@@ -54,6 +54,11 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 nutrition_supplementary_sources:
+  - {"key": "pr_usda_170438_vitamin_b6","label": "Vitamin B6","substance_id": "vitamin-b6","value": 0.299,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170438,"record_id": "usda-fdc:170438","source_note": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170438_potassium","label": "Potassium","substance_id": "potassium","value": 379.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170438,"record_id": "usda-fdc:170438","source_note": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170438_copper","label": "Copper","substance_id": "copper","value": 0.188,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170438,"record_id": "usda-fdc:170438","source_note": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170438_vitamin_c","label": "Vitamin C","substance_id": "vitamin-c","value": 13.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170438,"record_id": "usda-fdc:170438","source_note": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
+  - {"key": "pr_usda_170438_phosphorus","label": "Phosphorus","substance_id": "phosphorus","value": 44.0,"unit": "mg","basis": "per 100 g edible portion","fdc_id": 170438,"record_id": "usda-fdc:170438","source_note": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients","verified": true,"evidence_status": "supported","presence_status": "presence_and_amount_supported","rank_eligible": false,"nutrition_panel_eligible": false,"public_display": "table"}
   - key: resistant_starch_qual
     label: Resistant starch
     range: [2.2, 5.4]
@@ -103,6 +108,11 @@ main_image: /img/foods/potatoes/potatoes_medium.webp
 legacy_list_image: /img/foods/potatoes/potatoes_thumb.webp
 legacy_main_image: /img/foods/potatoes/potatoes_medium.webp
 substance_relationships:
+  - {"substance": "Vitamin B6","substance_id": "vitamin-b6","relationship": "contains","description": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523873 (Vitamin B-6). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Dietary vitamin B6 is upstream provision and does not establish a PLP or neurotransmitter response.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"}
+  - {"substance": "Potassium","substance_id": "potassium","relationship": "contains","description": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523884 (Potassium, K). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"}
+  - {"substance": "Copper","substance_id": "copper","relationship": "contains","description": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523898 (Copper, Cu). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"}
+  - {"substance": "Vitamin C","substance_id": "vitamin-c","relationship": "contains","description": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523886 (Vitamin C, total ascorbic acid). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"}
+  - {"substance": "Phosphorus","substance_id": "phosphorus","relationship": "contains","description": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_status": "supported","presence_status": "presence_and_amount_supported","evidence_source": "USDA SR Legacy FDC 170438, food-nutrient row 1523896 (Phosphorus, P). Applies to Potatoes, boiled, cooked in skin, flesh, without salt, per 100 g edible portion. Total phosphorus does not identify absorbed phosphate or account for phytate binding.","evidence_material": "Potatoes, boiled, cooked in skin, flesh, without salt","preparation_state": "boiled","source_url": "https://fdc.nal.usda.gov/food-details/170438/nutrients"}
   - substance: Chlorogenic Acid
     substance_id: chlorogenic-acid
     relationship: contains
@@ -166,12 +176,25 @@ Potatoes supply starch, potassium and vitamin C. How they are prepared also chan
 
 </FoodOverview>
 
-export const benefitServing = {grams: 150, preparation: 'cooked potatoes', portionSource: {kind: 'illustrative'}, observations: {}}
+export const benefitServing = {
+  grams: 150,
+  preparation: "Potatoes, boiled, cooked in skin, flesh, without salt",
+  portionSource: {kind: 'illustrative'},
+  observations: {
+    "Vitamin B6": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170438_vitamin_b6'),
+    "Potassium": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170438_potassium'),
+    "Copper": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170438_copper'),
+    "Vitamin C": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170438_vitamin_c'),
+    "Phosphorus": frontMatter.nutrition_supplementary_sources.find(item => item.key === 'pr_usda_170438_phosphorus'),
+  },
+}
+
+
 
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. The USDA table describes raw flesh and skin. Use it to compare raw ingredients; the cooked portion has no matched nutrient calculation here [[4]](#food-source-4).
+- **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. A 150 g serving of flesh from potatoes boiled in their skins without salt provides about 569 mg of potassium (16% of the EFSA adult adequate intake) and 0.45 mg of vitamin B6 (26–28% of the adult reference intakes). The raw flesh-and-skin panel remains separate. [USDA boiled potato flesh, FDC 170438](https://fdc.nal.usda.gov/food-details/170438/nutrients).
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
@@ -188,6 +211,10 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 
 - For cooked potatoes you plan to serve cold, refrigerate within two hours and eat within 48 hours or freeze, in line with UK Food Standards Agency guidance [[5]](#food-source-5).
 
+### Research context
+
+**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
+
 </section>
 
 <FoodRecipes tag="Potatoes" withHeading />
@@ -202,23 +229,21 @@ export const benefitServing = {grams: 150, preparation: 'cooked potatoes', porti
 
 <NutritionTable details={frontMatter} />
 
+### Composition and source context
+
+**Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
+
+**Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
+
 </FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}
   serving={benefitServing}
-  consolidateByPm
-  principalRelationshipIds={[]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3","BRS2-FM1-PM3::PM3-DIT-4","BRS3-FM2-PM4::PM4-DIT-3","BRS3-FM2-PM6::PM6-DIT-1","BRS4-FM1-PM1::PM1-DIT-6"]}
+  publicContributions={{"BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.","BRS2-FM1-PM3::PM3-DIT-4": "Potassium helps the enzyme that uses methionine and ATP to make SAM, a molecule that donates methyl groups in cells.","BRS3-FM2-PM4::PM4-DIT-3": "Copper is part of an enzyme that helps protect cells by neutralising a reactive form of oxygen.","BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps renew vitamin E after vitamin E protects membrane fats from oxidation.","BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus contributes to the phosphate supply cells need to make ATP, which transfers energy for cellular work."}}
   patternContributions={[{"pattern": "plant-diversity", "explanation": "Potatoes add a starchy tuber alongside the different food matrices of pulses, grains and leafy vegetables."}]}
->
-
-**Cooling and resistant starch.** Raatz et al. measured 2.2–5.4 g per 100 g on a moisture-corrected basis across the tested cooking methods and serving temperatures. The chilled samples were held at 4°C for six days under the study protocol. The analysis did not measure blood glucose, and the range does not give a per-serving amount for home-cooked potatoes [[3]](#food-source-3).
-
-**Fermentation evidence.** The resistant-starch experiment in mice and the study of gut bacteria in children did not test a potato meal [[1]](#food-source-1) [[2]](#food-source-2).
-
-**Polyphenols and variety.** The cooked tuber study measured 5-caffeoylquinic acid separately from related isomers in the potato genotypes tested [[6]](#food-source-6). That result does not provide a general concentration for potatoes or an anthocyanin value for purple cultivars.
-
-</BiologicalContributions>
+/>
 
 ## References
 
