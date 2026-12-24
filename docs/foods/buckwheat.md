@@ -119,7 +119,7 @@ Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 104 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 104 mg of magnesium before preparation losses (30–35% of the EFSA adult adequate intake). The cooked weight depends on how much water the grain absorbs.
 
 </NutritionalGuidanceAndSafety>
 

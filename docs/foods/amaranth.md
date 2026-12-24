@@ -243,11 +243,12 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodAminoAcidProfile, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
+import {FoodOverview, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, FoodStudyDetails, BiologicalContributions} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
-Amaranth is a naturally gluten-free grain. The varieties studied provided **more lysine relative to their protein** than is typical of cereals such as wheat or rice. Cooked amaranth also supplies magnesium and iron, minerals the body uses in energy metabolism [[1]](#food-source-1) [[5]](#food-source-5).
+Amaranth stands out among grains for its lysine content. Lysine is often the limiting amino acid in cereal proteins, meaning insufficient availability can restrict the body's ability to use other amino acids for protein synthesis. Three amaranth varieties studied contained 65–74 mg of lysine per gram of protein, compared with 22–37 mg/g reported for common cereals. This makes amaranth a useful complement to wheat and rice [[1]](#food-source-1) [[4]](#food-source-4).
+
 
 </FoodOverview>
 
@@ -260,31 +261,15 @@ export const benefitServing = {grams: 150, preparation: 'cooked amaranth', porti
 
 <FoodKeyNutritionalHighlights>
 
-- **Plant-protein variety.** Amaranth offers a different amino-acid profile from wheat or rice and can complement these grains in meals [[1]](#food-source-1).
+- **A naturally gluten-free pseudocereal.** Use the cooked seeds as a grain or use amaranth flour as part of a flour blend.
 - **Minerals in cooked grain.** Magnesium supports energy metabolism, and iron helps carry oxygen. Phytate can limit how much mineral is absorbed [[2]](#food-source-2) [[3]](#food-source-3) [[5]](#food-source-5).
 
-<FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
-
-Amaranth provides a useful plant protein source with a relatively balanced indispensable amino-acid profile compared with conventional cereals.
-
-Notable amino acids:
-
-- Lysine (comparatively rich versus wheat, rice, maize and similar cereals)
-- Methionine and cysteine (also relatively well represented in analysed samples)
-
-No universal limiting amino acid is assigned here. Some genotypes and scoring methods have implicated tryptophan, leucine or other residues; those findings are sample-specific and are not treated as a property of all amaranth [[1]](#food-source-1).
-
-Protein pairing strategy:
-
-Amaranth does not need legumes as a lysine rescue in the way ordinary cereal proteins do. Combining it with legumes or other grains remains a practical way to diversify plant-protein intake across a day.
-
-</FoodAminoAcidProfile>
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About 150 g cooked makes a side or porridge base and provides approximately 98 mg magnesium and 3.2 mg iron in the USDA cooked record [[5]](#food-source-5).
+- **Portions & frequency.** About 150 g cooked makes a side or porridge base and provides approximately 98 mg magnesium (28–33% of the EFSA adult adequate intake) and 3.2 mg iron (20–29% of the adult population reference intake) in the USDA cooked record [[5]](#food-source-5).
 
 </NutritionalGuidanceAndSafety>
 
@@ -296,8 +281,11 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 ### Preparation
 
-- Simmer in water until tender. Use as a porridge or spoon into a bowl with beans and greens.
-- If using popped, germinated or fermented amaranth, expect a different composition. The available studies report preparation-specific changes in digestibility, lysine and phytate [[1]](#food-source-1) [[3]](#food-source-3).
+- **Simmer for porridge or a grain bowl.** Cook the seeds in water until tender. Try cooked amaranth alongside rice, or serve it with beans and greens.
+- **Use popped amaranth for crunch.** In Amare’s experiment, dry-pan popping reduced lysine per gram of protein by about 36% and reduced laboratory protein digestibility by 8.3–17.1% relative to porridge made from unprocessed flour of the same variety. Heat-related Maillard reactions may have contributed. Keep popped seeds as a topping when lysine is the reason you are choosing amaranth [[1]](#food-source-1).
+- **Fermented flour behaves differently.** The study’s spontaneously fermented flour gave porridge with 4.8–7.5% higher laboratory protein digestibility, while total lysine per gram of protein fell about 20%. Fermentation retained more lysine than popping in this experiment. These results apply to the study preparations [[1]](#food-source-1).
+- **Culinary context.** Amaranth flour can be blended with other flours for sourdough. Ethiopian accounts also describe amaranth flour in mixed-grain injera. A wheat-based sourdough blend still contains gluten [[10]](#food-source-10) [[11]](#food-source-11).
+
 
 </section>
 
@@ -313,17 +301,46 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 <NutritionTable details={frontMatter} />
 
+### Lysine and protein quality
+
+Lysine concentration per gram of protein indicates how lysine-rich the protein is. It does not show how much protein a serving supplies, how much lysine is absorbed, or whether the other indispensable amino acids are supplied in useful proportions.
+
+| Food or analytical sample | Protein per 100 g | Lysine per 100 g | Lysine per g protein |
+| --- | ---: | ---: | ---: |
+| Ground beef, 85% lean, raw [[6]](#food-source-6) | 18.59 g | 1,540 mg | 83 mg |
+| Amaranth grain, uncooked [[7]](#food-source-7) | 13.56 g | 747 mg | 55 mg |
+| Three Ethiopian amaranth varieties, raw [[1]](#food-source-1) | — | — | 65–74 mg |
+| Common cereal range reported by Amare [[1]](#food-source-1) | — | — | 22–37 mg |
+| Hard red winter wheat, uncooked [[8]](#food-source-8) | 12.61 g | 335 mg | 27 mg |
+| White long-grain rice, unenriched, raw [[9]](#food-source-9) | 7.13 g | 258 mg | 36 mg |
+
+The Ethiopian varieties in Amare’s Table 1 supplied about 78–89% of the raw beef reference’s lysine per gram of protein, using the study’s rounded range. The USDA amaranth entry describes a different sample. These comparisons concern unprocessed composition. They do not compare absorbed lysine or overall protein quality. Amare measured free tryptophan while total tryptophan was undetermined, so the results do not establish a universal limiting amino acid for amaranth [[1]](#food-source-1).
+
+<FoodStudyDetails id="amaranth-preparation-research" title="Preparation studies: protein digestion and fermentation">
+
+**How digestibility was measured.** Amare’s Figure 1 gives laboratory digestibility for porridges made from unprocessed white (82.4%), red (77.6%) and brown (71.2%) flour. All three groups were boiled as porridges before testing with pepsin and pancreatin. The flour inputs were unprocessed, dry-pan popped, or spontaneously fermented for 48 hours and then dried. Table 2 reports total lysine for the flour, while Table 3 shows that free lysine rose from 1.1 to 2.0 mg/g protein after fermentation even though total lysine fell from 68.6 to 55.0 mg/g. In Table 4, improved digestibility did not offset the lower lysine score for the brown variety [[1]](#food-source-1).
+
+**Human context.** Oberli and colleagues measured true ileal nitrogen digestibility in adults using labelled beef. It was 94.1% in the lower-temperature cooking arm and 90.1% in the higher-temperature arm. Their human measurements and Amare’s laboratory enzyme assay are different methods from separate studies. They cannot establish a controlled comparison of beef and amaranth or the amount of lysine absorbed [[12]](#food-source-12).
+
+**Fermentation and minerals.** In a separate flour experiment, a defined *Lactiplantibacillus plantarum* 299v starter acidified amaranth flour faster than spontaneous fermentation. At 36 hours, phytate fell by 64% with the starter and 80% with spontaneous fermentation. The study also measured increased mineral accessibility in vitro in starter-fermented flour. It did not measure mineral absorption in people [[13]](#food-source-13).
+
+**Microbes and vitamins.** Cultures isolated from spontaneous amaranth sourdough included *L. plantarum*, *Latilactobacillus sakei* and *Pediococcus pentosaceus*. Separate isolates produced riboflavin and folate in laboratory media. Those results do not establish vitamin enrichment in a serving of fermented amaranth. In a separate rice–amaranth steamed-bread experiment, cooking sharply reduced viable counts of the added bacteria. Fermentation alone does not establish that the cooked food delivers live cultures [[14]](#food-source-14) [[15]](#food-source-15) [[16]](#food-source-16).
+
+</FoodStudyDetails>
+
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   patternContributions={[
     {
       "pattern": "protein-diversity",
-      "explanation": "Amaranth adds a grain with comparatively lysine-rich protein to a varied mix of plant foods."
+      "explanation": "Amaranth brings more lysine per gram of protein than the wheat and rice examples, making a mix of these grains less reliant on lower-lysine cereal protein alone.",
+      "sourceReferences": [1, 7, 8, 9]
     },
     {
       "pattern": "plant-diversity",
-      "explanation": "Amaranth adds a whole pseudograin alongside pulses and other grains."
+      "explanation": "Whole amaranth adds a pseudocereal to the mix of grains and pulses, with an amino-acid profile that differs from common cereal proteins."
     },
     {
       "pattern": "mitochondrial-nutrient-complementarity",
@@ -354,6 +371,54 @@ Amaranth does not need legumes as a lysine rescue in the way ordinary cereal pro
 
 [3] Hejazi et al. (2016). [Improvement of the in vitro protein digestibility of amaranth grain through optimization of the malting process](/docs/papers/BRAIN-Diet-References#hejazi_amaranth_malting_2016). Optimized germination reduced phytic acid by about 30% and oxalate by about 38% in amaranth grain and improved in-vitro protein digestibility; tannin increased, so processing is not uniformly beneficial.
 
+<span id="food-source-4" />
+
+[4] [Review of Lysine Metabolism with a Focus on Humans](https://pubmed.ncbi.nlm.nih.gov/33000162/) (2020). Background on lysine metabolism and its nutritional role.
+
 <span id="food-source-5" />
 
 [5] USDA Agricultural Research Service (2018). [Amaranth grain, cooked, NDB 20002](/docs/papers/BRAIN-Diet-References#usda_amaranth_cooked_170683). FoodData Central SR Legacy 170683. Per 100 g cooked: 65 mg magnesium and 2.10 mg iron. Raw and cooked records are separate samples and do not measure true cooking retention.
+
+<span id="food-source-6" />
+
+[6] USDA SR Legacy. [Ground beef, 85% lean, raw, FDC 171796](https://fdc.nal.usda.gov/food-details/171796/nutrients). Protein and lysine rows 1641420 and 1641410.
+
+<span id="food-source-7" />
+
+[7] USDA SR Legacy. [Amaranth grain, uncooked, FDC 170682](https://fdc.nal.usda.gov/food-details/170682/nutrients), NDB 20001. Protein and lysine rows 1542932 and 1543018.
+
+<span id="food-source-8" />
+
+[8] USDA SR Legacy. [Wheat, hard red winter, FDC 168890](https://fdc.nal.usda.gov/food-details/168890/nutrients). Protein and lysine rows 1396755 and 1396777.
+
+<span id="food-source-9" />
+
+[9] USDA SR Legacy. [White long-grain rice, regular, raw, unenriched, FDC 169756](https://fdc.nal.usda.gov/food-details/169756/nutrients). Protein and lysine rows 1467237 and 1467231.
+
+<span id="food-source-10" />
+
+[10] Amare et al. (2016). [Popping and fermentation of Ethiopian grain amaranth](https://pmc.ncbi.nlm.nih.gov/articles/PMC5052166/). Records traditional mixed-flour preparations and measures phytate in experimental samples.
+
+<span id="food-source-11" />
+
+[11] [Use of selected lactobacilli in sourdough bread enriched with amaranth flour](https://doi.org/10.3390/foods8060218) (2019). The study tested an 80:20 wheat–amaranth blend and measured GABA in the finished bread.
+
+<span id="food-source-12" />
+
+[12] Oberli et al. (2015). [True ileal digestibility of bovine meat protein in humans](https://pubmed.ncbi.nlm.nih.gov/26290008/). Primary labelled-beef feeding study. The 94.1% result pertains to the lower-temperature arm.
+
+<span id="food-source-13" />
+
+[13] Castro-Alba et al. (2019). [Fermentation and mineral accessibility in pseudocereals](https://doi.org/10.1002/jsfa.9793). See Tables 1–3 and Figure 4 for amaranth flour and grain.
+
+<span id="food-source-14" />
+
+[14] [Evaluation of lactic acid bacteria for sourdough fermentation of amaranth](https://pubmed.ncbi.nlm.nih.gov/19783060/) (2009). Isolates were identified in spontaneous sourdough and tested subsequently as defined starters.
+
+<span id="food-source-15" />
+
+[15] [Lactic acid bacteria from Andean grain amaranth](https://pubmed.ncbi.nlm.nih.gov/29166640/) (2017). Vitamin production and phytase activity were measured in isolates.
+
+<span id="food-source-16" />
+
+[16] Hernández-Figueroa et al. (2026). [Gluten-free steamed bread formulated with rice–amaranth flours](https://doi.org/10.3390/fermentation12010065). Figure 1 gives viable counts after steaming for the tested cultures.

@@ -59,7 +59,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Fresh cilantro, also called coriander leaf, is usually used for its citrus-like flavour. The leaves and dried seeds have different flavours and composition.
+Cilantro is the fresh leaf of the coriander plant. Its composition differs from the dried seeds, and a few sprigs contribute much less than the 100 g leaf panel suggests.
 
 </FoodOverview>
 

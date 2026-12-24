@@ -149,7 +149,7 @@ Capers are flower buds usually preserved in salt or brine. A few buds add sharpn
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 5 g portion of the canned reference provides about 117 mg sodium. Taste before adding more salt, especially when using other brined ingredients.
+- **Portions & frequency.** A 5 g portion of the canned reference provides about 117 mg sodium, around 6% of EFSA’s safe and adequate intake for adults. Taste before adding more salt, especially when using other brined ingredients.
 
 </NutritionalGuidanceAndSafety>
 

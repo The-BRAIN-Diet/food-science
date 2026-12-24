@@ -224,14 +224,15 @@ Juice the fruit for acidity, grate the zest for aroma, or use flesh and pith whe
 
 <NutritionTable details={frontMatter} />
 
+**Pectin in the tested material.** The recovered observation applies to processed Meyer lemon tissues. A serving amount for raw lemon without peel or strained juice remains unknown [[4]](#food-source-4).
+
 </FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}
   patternContributions={[{pattern: 'polyphenol-rich-foods', explanation: 'Lemon brings citrus flavanones to the diet. The mix differs between juice and peel and complements polyphenols from other plant foods.'}]}
->
-  <p>The recovered pectin observation applies to processed Meyer lemon tissues. A serving amount for raw lemon without peel or strained juice remains unknown <a href="#food-source-4">[4]</a>.</p>
-</BiologicalContributions>
+/>
+
 
 ## References
 

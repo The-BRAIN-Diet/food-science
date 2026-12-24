@@ -245,6 +245,16 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
 
 - For flavan-3-ol-rich drinks, prefer a lower-PPO base than banana [[1]](#food-source-1).
 
+<details id="banana-ppo-smoothie">
+<summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
+
+
+In a crossover study of eight men, peak concentrations of flavan-3-ol metabolites were about 84% lower after the banana-based smoothie than after the control capsule. The low-PPO mixed-berry smoothie did not show that reduction. A separate experiment in 11 participants found a lower response even when the banana drink and flavan-3-ols had no blender contact. That suggests the enzyme could act after swallowing [[1]](#food-source-1).
+
+**Practical implication:** when a smoothie is intended to deliver flavan-3-ols, use a low-PPO base rather than banana. The study did not establish the same effect for every polyphenol class or every way of eating banana [[1]](#food-source-1).
+
+</details>
+
 ### Preparation
 
 - **Ripe:** eat when yellow with brown speckling, or mash into meals for sweetness.
@@ -291,19 +301,8 @@ export const benefitServing = {grams: 100, preparation: 'raw peeled banana', por
     "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",
   "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
 }}
->
+/>
 
-<details id="banana-ppo-smoothie">
-<summary>Polyphenol oxidase (PPO) and smoothie pairing</summary>
-
-
-In a crossover study of eight men, peak concentrations of flavan-3-ol metabolites were about 84% lower after the banana-based smoothie than after the control capsule. The low-PPO mixed-berry smoothie did not show that reduction. A separate experiment in 11 participants found a lower response even when the banana drink and flavan-3-ols had no blender contact. That suggests the enzyme could act after swallowing [[1]](#food-source-1).
-
-**Practical implication:** when a smoothie is intended to deliver flavan-3-ols, use a low-PPO base rather than banana. The study did not establish the same effect for every polyphenol class or every way of eating banana [[1]](#food-source-1).
-
-</details>
-
-</BiologicalContributions>
 
 ## References
 

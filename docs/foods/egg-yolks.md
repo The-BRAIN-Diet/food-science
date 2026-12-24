@@ -137,6 +137,8 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Egg, yolk, raw, fresh", "source_url": "https://fdc.nal.usda.gov/food-details/172184/nutrients", "description": "Phosphorus measured in Egg, yolk, raw, fresh.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Egg, yolk, raw, fresh", "source_url": "https://fdc.nal.usda.gov/food-details/172184/nutrients", "description": "Selenium measured in Egg, yolk, raw, fresh.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -260,6 +262,8 @@ food_page_layout: integrated
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 17, preparation: "one yolk, weighed raw before cooking", observations: {
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
 }}
 
@@ -280,6 +284,8 @@ The yolk concentrates much of an egg’s choline and supplies carotenoids such a
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One yolk weighs about 17 g before cooking. The raw reference supplies about 139 mg choline at that weight [[5]](#food-source-5).
+
+The 17 g raw yolk also supplies about 66 mg phosphorus and 9.5 µg selenium, approximately 12% and 14% of their adult EFSA adequate intakes. Cells use phosphate to make ATP, and selenium supports protective enzymes. Use the whole-egg record when the white is included. [Composition source](https://fdc.nal.usda.gov/food-details/172184/nutrients)
 - **Cooking safety (US FDA guidance).** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
@@ -320,9 +326,12 @@ The vitamin K and carotenoid studies used different samples and analytical metho
     "explanation": "Yolk contributes choline alongside foods providing folate and vitamin B12."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6", "BRS3-FM2-PM4::PM4-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+
   "BRS1-FM2-PM6::PM6-DIT-1": "Choline is used to make acetylcholine, a brain messenger involved in attention and memory."
 }}
 />

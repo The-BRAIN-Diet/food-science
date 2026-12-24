@@ -86,6 +86,8 @@ nutrition_supplementary_sources:
     notes: clam or scallop edible tissue, or dark poultry meat
     source_reference: '#food-source-3'
 substance_relationships:
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Mollusks, clam, mixed species, raw", "source_url": "https://fdc.nal.usda.gov/food-details/174214/nutrients", "description": "Phosphorus measured in Mollusks, clam, mixed species, raw.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Mollusks, clam, mixed species, raw", "source_url": "https://fdc.nal.usda.gov/food-details/174214/nutrients", "description": "Selenium measured in Mollusks, clam, mixed species, raw.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -140,6 +142,8 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 85, preparation: "edible clam meat, weighed raw before cooking", observations: {
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
   "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
 }}
 
@@ -170,6 +174,8 @@ Clams supply all nine indispensable amino acids.
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** A portion of about {benefitServing.grams} g of mixed-species clam meat, weighed before cooking, is a substantial source of vitamin B12 (about 9.6 µg) and adds around {Math.round(omega3Serving.amountMg)} mg EPA plus DHA, a little over a third of the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[2]](#food-source-2). Include other seafood, such as oily fish, for a larger omega-3 contribution across meals.
+
+The 85 g raw-weight clam portion also provides about 26 µg selenium, around 37% of the EFSA adult adequate intake. Selenium supports enzymes involved in clearing peroxides. Use the edible meat weight and a matched record if it is weighed after cooking. [Composition source](https://fdc.nal.usda.gov/food-details/174214/nutrients)
 - **Shellfish safety (US CDC guidance).** Cook thoroughly. For shell-on shellfish, boil for a further 3–5 minutes after the shells open, or steam in an already steaming pot for 4–9 minutes. Discard any that fail to open fully. [CDC guidance](https://www.cdc.gov/vibrio/prevention/#cdc_prevention_prevent-tips-for-cooking-seafood).
 
 </NutritionalGuidanceAndSafety>
@@ -217,9 +223,12 @@ Clams supply all nine indispensable amino acids.
     "explanation": "Clams add a shellfish protein source to a varied rotation."
   }
 ]}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4"]}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4", "BRS4-FM1-PM1::PM1-DIT-6", "BRS3-FM2-PM4::PM4-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+
   "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 helps the body recycle homocysteine."
 }}
 />

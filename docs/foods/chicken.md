@@ -73,6 +73,7 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 substance_relationships:
+  - {"substance": "Choline", "substance_id": "choline", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA Database for the Choline Content of Common Foods, Release Two", "evidence_material": "Chicken, broilers or fryers, meat and skin, raw", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=14", "description": "Choline measured in Chicken, broilers or fryers, meat and skin, raw.", "material_limitations": "USDA Release Two measured total choline and reported free choline and phosphatidylcholine-derived choline separately. The phosphatidylcholine result is expressed as choline moiety mass. The analysis does not quantify intact phosphatidylcholine mass or establish conversion to betaine or tissue pathway flux. Scope to upstream dietary precursor supply only."}
   - substance: "Creatine"
     substance_id: "creatine"
     relationship: "contains"
@@ -323,6 +324,7 @@ nutrition_amino_acid_profiles:
       amino-acid-specific digestibility correction; illustrative USDA household portion, not an
       intake recommendation. Missing values are not treated as zero.
 nutrition_supplementary_sources:
+  - {"key": "usda_release_two_total_choline", "label": "Choline", "substance_id": "choline", "value": 60.0, "unit": "mg", "basis": "per 100 g edible portion", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=14", "source_note": "USDA Release Two. Matched independent choline-moiety assay; the free and phosphatidylcholine-derived fractions are reported separately.", "evidence_material": "Chicken, broilers or fryers, meat and skin, raw", "preparation_state": "raw", "verified": true, "evidence_status": "supported", "rank_eligible": false, "public_display": "substance-only", "omit_substance_card": true}
   - key: "creatine_raw_minced_leg_processes_2025"
     label: "Creatine"
     substance_id: "creatine"
@@ -484,6 +486,8 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 100, preparation: "chicken meat and skin, weighed raw before cooking", observations: {
+    "Choline": frontMatter.nutrition_supplementary_sources.find(record => record.key === 'usda_release_two_total_choline'),
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
@@ -518,6 +522,7 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 - **Portions & frequency.** The reference raw meat-and-skin panel supplies about 19 g protein per 100 g weighed before cooking. Use a cooked record for a serving weighed after cooking.
 
+The matched USDA Release Two analysis gives about 60 mg total choline per 100 g of raw meat and skin, 15% of the EFSA adult adequate intake. Choline supplies a building block for a nerve messenger. Use the cut and skin status that match what you are weighing. [Composition source](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=14)
 
 - **Cooking chicken.** Undercooked chicken can contain bacteria that cause foodborne illness. Use a food thermometer to check that the thickest part reaches 74 °C (165 °F). [USDA cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
@@ -562,6 +567,8 @@ Chicken supplies cystine, which contributes to cysteine availability. This raw m
 
 Food-composition values are representative, not fixed. Variety, preparation and source can change the amount.
 
+**Choline forms in the reference sample.** USDA Release Two reports 60 mg total choline per 100 g, including 6 mg free choline and 41 mg of choline contributed by phosphatidylcholine. The last figure expresses choline mass within the compound. [USDA choline analysis](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=14)
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -589,9 +596,12 @@ Food-composition values are representative, not fixed. Variety, preparation and 
     "explanation": "Chicken adds poultry protein alongside fish, eggs and pulses."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6", "BRS1-FM2-PM6::PM6-DIT-1"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM2-PM6::PM6-DIT-1": "Dietary choline supplies a building block for acetylcholine, a chemical messenger used by nerve cells.",
+
+    "BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus in food contributes to the phosphate supply. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
 
   "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 helps the body make and process brain messenger molecules.",

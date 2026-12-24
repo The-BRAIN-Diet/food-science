@@ -124,7 +124,7 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About {benefitServing.grams} g of cabbage kimchi is a small portion. Compare sodium on labels if you eat it regularly.
+- **Portions & frequency.** About {benefitServing.grams} g of cabbage kimchi is a small portion. Compare sodium on labels if you eat it regularly. Studies of whole kimchi have yet to establish an effective serving or frequency [[2]](#food-source-2) [[3]](#food-source-3).
 - **Sodium.** That serving provides about {Math.round(frontMatter.nutrition_per_100g.sodium_mg * benefitServing.grams / 100)} mg of sodium in the USDA cabbage-kimchi reference. Sodium varies by product.
 - **Ingredients.** If you avoid fish or shellfish, check the label for fish sauce or fermented seafood. The formulation studied by Jung et al. included fermented seafood [[1]](#food-source-1).
 
@@ -187,9 +187,8 @@ export const benefitServing = {grams: 30, preparation: 'chilled cabbage kimchi'}
     'BRS2-FM1-PM1::PM1-DIT-2': {froese_vitamin_2019: [{findingId: 'PM1-F1', label: 'Froese et al. (2019)'}]},
     'BRS4-FM1-PM1::PM1-DIT-1': {vercellino_respiratory_chain_2022: [{findingId: 'PM1-F1', label: 'Vercellino and Sazanov (2022)'}]},
   }}
->
-  <p>The whole-kimchi studies have yet to establish an effective serving or frequency <a href="#food-source-2">[2]</a> <a href="#food-source-3">[3]</a>.</p>
-</BiologicalContributions>
+/>
+
 
 ## References
 

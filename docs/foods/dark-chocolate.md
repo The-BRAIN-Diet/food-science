@@ -256,6 +256,10 @@ food_page_layout: integrated
 
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
+export const benefitServing = {grams: 15, preparation: "Chocolate, dark, 70-85% cacao solids", portionSource: {kind: "illustrative"}, observations: {
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
+}}
+
 <FoodOverview>
 
 Dark chocolate contributes cocoa flavanols, including epicatechin. Cocoa percentage gives the proportion of cocoa ingredients; processing also affects how much flavanol remains [[5]](#food-source-5).
@@ -306,6 +310,11 @@ The indicative epicatechin, catechin and procyanidin amounts have pending source
 
 <BiologicalContributions
   foodId={frontMatter.id}
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS1-FM1-PM3::PM3-DIT-1": "Iron helps an enzyme make L-DOPA, a precursor to dopamine. This food supplies non-haem iron, and the amount absorbed varies with the meal.",
+  }}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1"]}
   studyTopics={{'dark-chocolate-epicatechin-provision': 'Epicatechin'}}
   studySummaries={{'dark-chocolate-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}
   rows={[{

@@ -317,7 +317,7 @@ function computeInputSubstanceFood(root, {brs, additionalSubstanceIds, includePr
     const reviewedFile=path.join(root,'system/reviewed-food-targets.json');
     const reviewedTargets=fs.existsSync(reviewedFile) ? JSON.parse(fs.readFileSync(reviewedFile,'utf8')) : {};
     for (const [slug, review] of Object.entries(reviewedTargets)) {
-        if (review.bindingScope !== undefined && review.bindingScope !== 'listed-inputs') {
+        if (review.bindingScope !== undefined && !['listed-inputs', 'admitted-inputs'].includes(review.bindingScope)) {
             throw Error('Unknown reviewed food binding scope: ' + slug);
         }
         const {nutrition_source,nutrition_per_100g,nutrition_supplementary_sources,substance_relationships} =

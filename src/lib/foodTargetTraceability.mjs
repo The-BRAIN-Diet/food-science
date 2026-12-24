@@ -48,7 +48,9 @@ export function projectFoodTargets({relationships=[],substances={},research=[],f
   const scopedFoods = reconciled.foods.filter(food => {
     const review = Object.hasOwn(reviewedTargets, food.food_id) && reviewedTargets[food.food_id];
     return food.mapping_status !== 'verified' || !review ||
-      (review.bindingScope === 'listed-inputs' && !Object.hasOwn(review.bindings, r.id));
+      (review.bindingScope === 'listed-inputs' && !Object.hasOwn(review.bindings, r.id)) ||
+      // Newly reviewed dietary inventories leave established hypothesis context intact.
+      (review.bindingScope === 'admitted-inputs' && (scientificStatus !== 'admitted' || r.dietary_input !== true));
   });
   for (const [foodId, review] of Object.entries(reviewedTargets)) {
     const approved = review.bindings[r.id];

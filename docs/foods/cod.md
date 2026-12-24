@@ -124,7 +124,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Cod is a lean fish with mild flavour and a flaky texture. It adds protein and some marine omega-3s, with a different fat profile from oily fish.
+Atlantic cod supplies protein with relatively little fat. It also provides EPA and DHA, in smaller amounts than many oily fish. The raw reference here describes Atlantic cod fillet, so a cooked portion needs its own composition basis.
 
 </FoodOverview>
 

@@ -93,7 +93,7 @@ substance_review_candidates: []
 food_page_layout: integrated
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodStudyDetails, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodKeyNutritionalHighlights, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -113,6 +113,7 @@ Mankai is a cultivated duckweed studied as a source of plant protein. A human fe
 
 - Check the identity and composition of the product. Whole duckweed and powders have separate preparation and composition records.
 
+
 </section>
 
 <FoodRecipes tag="Mankai" withHeading />
@@ -125,14 +126,18 @@ Mankai is a cultivated duckweed studied as a source of plant protein. A human fe
 
 <NutritionTable details={frontMatter} />
 
+**Iron in the tested material.** The freshwater-plant analysis identifies iron [[3]](#food-source-3). It does not establish a serving amount for cultivated Mankai.
+
 </FoodNutrition>
 
+
+
 <BiologicalContributions foodId={frontMatter.id}>
-
-**Cultivated Mankai and post-meal amino acids.** In an equal-protein meal comparison in 36 men, researchers measured blood amino acids after meals containing Mankai, soft cheese or peas. Several indispensable amino acids rose after Mankai. The branched-chain amino-acid response was larger after cheese [[1]](#food-source-1). The test meal does not establish a usual serving for other duckweed products.
-
-**Iron.** The cited composition work identifies iron in freshwater plant samples [[3]](#food-source-3). The known roles of iron in [catecholamine synthesis](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation) and [cellular energy production](/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function) do not establish the amount provided by a serving of Mankai.
-
+<FoodStudyDetails id="mankai-equal-protein-feeding-study" title="Study details · Post-meal amino acids and vitamin B12">
+  <p>In a feeding study with 36 men, meals containing cultivated Mankai, peas or soft cheese each supplied 30 g of protein. Several indispensable amino acids rose in the blood after the Mankai meal. The branched-chain amino-acid response was larger after soft cheese. <a href="#food-source-1">[1]</a></p>
+  <p>At 180 minutes, the exploratory serum B12 change was greater after Mankai than after the other meals, while the change from baseline within the Mankai group was statistically inconclusive. This acute assay did not establish the active cobalamin forms or long-term B12 adequacy. <a href="#food-source-1">[1]</a></p>
+  <p>The 30 g figure is protein in the experimental meal. The separate dry-weight cobalamin assay and ordinary wet-food composition use different materials and denominators.</p>
+</FoodStudyDetails>
 </BiologicalContributions>
 
 ## References

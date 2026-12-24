@@ -1,3 +1,4 @@
+import {pmDietaryInputAnchor} from "../utils/pmInputAnchor.mjs";
 import interventionRollup from '../data/foodStrategyRollup.generated.json';
 import {attachInterventionLinks} from '../lib/interventionFoodSubstanceDisplay.mjs';
 import {renderDietaryConfidence} from "@site/src/lib/dietaryConfidence.mjs";
@@ -65,7 +66,7 @@ type HypothesisPresentation = {
   presentation_input?: {label: string; type: string; reader_description?: string; disposition: string};
 };
 
-function buildDetailHtml(d: DietaryLeverDisclosure, hypothesis?: HypothesisLever, upstreamAuditHref?: string): string {
+function buildSixAtomsHtml(d: DietaryLeverDisclosure, hypothesis?: HypothesisLever, upstreamAuditHref?: string): string {
   const hypothesisLinks = hypothesis
     ? ` · <a href="#${escapeHtml(hypothesis.hypothesis_id.toLowerCase())}">Hypothesis-${escapeHtml(hypothesis.hypothesis_id.split("-H")[1])} (${escapeHtml(hypothesis.status)})</a> · <a href="#${escapeHtml(hypothesis.assessment.id)}">Hypothesis SEC assessment</a>`
     : "";
@@ -77,18 +78,22 @@ function buildDetailHtml(d: DietaryLeverDisclosure, hypothesis?: HypothesisLever
     : "";
 
   return `
-    <div class="brs-dietary-lever-detail-inner">
-      ${buildDescriptionHtml(d)}
-      ${renderDietaryConfidence(d.dietaryConfidence)}
       <p><span class="brs-dietary-lever-detail-k">Input</span> = ${renderInputValue(d)}</p>
       <p><span class="brs-dietary-lever-detail-k">Input type</span> = ${escapeHtml(d.inputType)}</p>
       <p><span class="brs-dietary-lever-detail-k">Biological role</span> = ${renderInlineMarkdownLinks(d.biologicalRole)}</p>
       <p class="brs-dietary-lever-detail-evidence"><span class="brs-dietary-lever-detail-k">Evidence source</span> = ${hypothesis?.disposition ? hypothesisLinks.replace(/^ · /, "") : renderEvidenceLinks(d.evidenceReferences) + upstreamLink + hypothesisLinks}</p>
       ${limitation}
       ${hypothesis?.disposition ? `<p><span class="brs-dietary-lever-detail-k">Dietary input</span> = ${escapeHtml(hypothesis.disposition)}</p>` : d.dietaryInput !== undefined ? `<p><span class="brs-dietary-lever-detail-k">Dietary input</span> = ${d.dietaryInput === true ? "Yes" : d.dietaryInput === false ? "No" : "Unset — clarification required"}${d.dietaryInputNote ? `<br />${escapeHtml(d.dietaryInputNote)}` : ""}</p>` : ""}
-      ${buildResearchLinkHtml(d)}
-    </div>
   `.trim();
+}
+
+function buildDetailHtml(d: DietaryLeverDisclosure, hypothesis?: HypothesisLever, upstreamAuditHref?: string): string {
+  return `<div class="brs-dietary-lever-detail-inner">
+    ${buildDescriptionHtml(d)}
+    ${renderDietaryConfidence(d.dietaryConfidence)}
+    ${buildSixAtomsHtml(d, hypothesis, upstreamAuditHref)}
+    ${buildResearchLinkHtml(d)}
+  </div>`.trim();
 }
 
 function escapeHtml(s: string): string {
@@ -500,12 +505,47 @@ export default function PmDietaryLeverEnhancer({ frontMatter }: Props): React.Re
         enhanceListItem(li, disclosure, root, undefined,
           hypothesisRef?.input_atom_id === disclosure.atomId ? upstreamAuditHref : undefined);
         attachInputFoodDisclosure(li, inputFoodData, String(frontMatter.pm_id || ""), parsed.label, section);
+        if (disclosure.atomId) li.dataset.pmInputDestination = disclosure.atomId;
       }
     });
 
+    function openLinkedInput() {
+      const hash = window.location.hash.slice(1);
+      const li = [...root.querySelectorAll<HTMLElement>("[data-pm-input-destination]")].find(element =>
+        pmDietaryInputAnchor(element.dataset.pmInputDestination!) === hash);
+      const trigger = li?.querySelector<HTMLButtonElement>(".brs-dietary-lever-trigger");
+      if (!li || !trigger) return;
+      const panels: HTMLElement[] = [];
+      for (let parent = li.parentElement; parent && parent !== root; parent = parent.parentElement) {
+        if (parent.matches(".brs-fm-hub-panel")) panels.push(parent);
+        if (parent instanceof HTMLDetailsElement) parent.open = true;
+      }
+      panels.reverse().forEach(panel => {
+        if (panel.hidden) (panel.previousElementSibling as HTMLElement | null)?.click();
+      });
+      if (trigger.getAttribute("aria-expanded") !== "true") trigger.click();
+      li.scrollIntoView({block: "center"});
+    }
+    const initialInput = requestAnimationFrame(openLinkedInput);
+    window.addEventListener("hashchange", openLinkedInput);
     const removeInterventionLinks = attachInterventionLinks(root, interventionRollup.intervention_mapping.records.filter(record => record.pm === frontMatter.pm_id));
-    return () => { removeInterventionLinks(); document.removeEventListener("click", onDocClick); };
+    return () => {
+      cancelAnimationFrame(initialInput);
+      window.removeEventListener("hashchange", openLinkedInput);
+      removeInterventionLinks();
+      document.removeEventListener("click", onDocClick);
+    };
   }, [frontMatter, canonicalPmUrl, inputFoodData]);
 
-  return null;
+  if (!frontMatter.pm_id) return null;
+  const atoms = new Map<string, string>();
+  for (const disclosure of buildDietaryLeverDisclosureMap(frontMatter).values()) {
+    if (!disclosure.atomId || disclosure.dietaryInput !== true || atoms.has(disclosure.atomId)) continue;
+    const inputHref = disclosure.inputHref ? new URL(disclosure.inputHref, canonicalPmUrl).href : undefined;
+    atoms.set(disclosure.atomId, buildSixAtomsHtml({...disclosure, inputHref}));
+  }
+  if (!atoms.size) return null;
+  // Escape every opening bracket so serialized text cannot end the inert script element.
+  const source = JSON.stringify(Object.fromEntries(atoms)).replace(/</g, "\\u003c");
+  return <script type="application/json" data-pm-six-atoms dangerouslySetInnerHTML={{__html: source}} />;
 }

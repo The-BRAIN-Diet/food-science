@@ -209,7 +209,7 @@ A whole apple provides **pectin**, a fibre that gut microbes can ferment, and fl
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 180 g edible portion with the skin provides about 4.3 g fibre and 8.3 mg vitamin C, about 10% of the EU labelling reference value for vitamin C [[7]](#food-source-7) [[8]](#food-source-8).
+- **Portions & frequency.** A 180 g edible portion with the skin provides about 4.3 g fibre and 8.3 mg vitamin C, about 8–9% of the [EFSA adult population reference intake](https://doi.org/10.2903/j.efsa.2013.3418) [[7]](#food-source-7). The EU labelling comparison is about 10% [[8]](#food-source-8).
 
 </NutritionalGuidanceAndSafety>
 
@@ -240,6 +240,7 @@ A whole apple provides **pectin**, a fibre that gut microbes can ferment, and fl
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   patternContributions={[
     {
       "pattern": "plant-diversity",

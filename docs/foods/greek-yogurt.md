@@ -136,7 +136,7 @@ Plain Greek yoghurt combines fermented milk with a thick texture and relatively 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 150 g bowl of the plain reference yoghurt provides about 13.5 g protein, 150 mg calcium, 1.13 µg vitamin B12 and 0.42 mg riboflavin. Choose unsweetened yoghurt when you want to control added sugar.
+- **Portions & frequency.** A 150 g bowl of the plain reference yoghurt provides about 13.5 g of protein, 150 mg of calcium (16% of the EFSA population reference intake for adults aged 25 and over), 1.13 µg of vitamin B12 and 0.42 mg of riboflavin. Choose unsweetened yoghurt when you want to control added sugar.
 
 </NutritionalGuidanceAndSafety>
 

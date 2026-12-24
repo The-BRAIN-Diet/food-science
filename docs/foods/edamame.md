@@ -51,6 +51,7 @@ main_image: /img/foods/edamame/edamame_medium.webp
 legacy_list_image: /img/foods/edamame/edamame_thumb.webp
 legacy_main_image: /img/foods/edamame/edamame_medium.webp
 nutrition_supplementary_sources:
+  - {"key": "usda_release_two_total_choline", "label": "Choline", "substance_id": "choline", "value": 56.0, "unit": "mg", "basis": "per 100 g edible portion", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=22", "source_note": "USDA Release Two. Matched independent choline-moiety assay; the free and phosphatidylcholine-derived fractions are reported separately.", "evidence_material": "Edamame, frozen, unprepared", "preparation_state": "frozen unprepared", "verified": true, "evidence_status": "supported", "rank_eligible": false, "public_display": "substance-only", "omit_substance_card": true}
   - key: usda_168411_vitamin_b9
     label: "Folate"
     substance_id: "vitamin-b9"
@@ -132,6 +133,13 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
+  - {"substance": "Choline", "substance_id": "choline", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA Database for the Choline Content of Common Foods, Release Two", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=22", "description": "Choline measured in Edamame, frozen, unprepared.", "material_limitations": "USDA Release Two measured total choline and reported free choline and phosphatidylcholine-derived choline separately. The phosphatidylcholine result is expressed as choline moiety mass. The analysis does not quantify intact phosphatidylcholine mass or establish conversion to betaine or tissue pathway flux. Scope to upstream dietary precursor supply only."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Vitamin B2 measured in Edamame, frozen, unprepared.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Phosphorus measured in Edamame, frozen, unprepared.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Magnesium", "substance_id": "magnesium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Magnesium measured in Edamame, frozen, unprepared.", "material_limitations": "Total magnesium. No free Mg²⁺ at the reaction site, tissue delivery or change in catalytic flux."}
+  - {"substance": "Potassium", "substance_id": "potassium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Potassium measured in Edamame, frozen, unprepared.", "material_limitations": "Total potassium. No measure of free K⁺ at the catalytic site or of downstream response."}
+  - {"substance": "Copper", "substance_id": "copper", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Copper measured in Edamame, frozen, unprepared.", "material_limitations": "Total copper. No absorbed delivery, enzyme occupancy or response above adequacy."}
+  - {"substance": "Manganese", "substance_id": "manganese", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Edamame, frozen, unprepared", "source_url": "https://fdc.nal.usda.gov/food-details/168410/nutrients", "description": "Manganese measured in Edamame, frozen, unprepared.", "material_limitations": "Total manganese. No measured mitochondrial delivery, metal occupancy or oxidative response."}
   - substance: Iron
     relationship: contains
     description: USDA FoodData Central reports iron in Edamame, frozen, unprepared.
@@ -186,12 +194,20 @@ food_page_layout: integrated
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 80, preparation: "shelled edamame, weighed frozen before cooking", observations: {
+    "Choline": frontMatter.nutrition_supplementary_sources.find(record => record.key === 'usda_release_two_total_choline'),
+    "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
+    "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
+    "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+    "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
+  "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
   "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
 }}
 
 <FoodOverview>
 
-Edamame are young soybeans. A serving provides plant protein and folate, and the beans add a distinct texture to salads and grain bowls [[4]](#food-source-4).
+Edamame are young soybeans that combine plant protein with substantial folate. Folate helps cells recycle homocysteine into methionine. Shelled beans also supply iron and magnesium, with amounts tied to the preparation in the composition record [[4]](#food-source-4).
 
 </FoodOverview>
 
@@ -206,6 +222,8 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** An 80 g portion of shelled beans weighed frozen before cooking contains about 242 µg folate in the unprepared reference record [[4]](#food-source-4). Folate retained after cooking was not measured in that record. Follow the pack instructions and discard the pods.
+
+In the frozen unprepared record, 80 g supplies about 129 mg phosphorus, around 23% of the EFSA adult adequate intake. The body uses absorbed phosphate in making ATP, which supplies energy for cellular work. Some seed phosphorus is bound in phytate. These figures describe the beans weighed before cooking. [Composition source](https://fdc.nal.usda.gov/food-details/168410/nutrients)
 - **Allergen.** Edamame is soy.
 
 </NutritionalGuidanceAndSafety>
@@ -234,9 +252,12 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
 
 <NutritionTable details={frontMatter} />
 
+**Choline forms in the reference sample.** USDA Release Two reports 56 mg total choline per 100 g, including 9.2 mg free choline and 43 mg of choline contributed by phosphatidylcholine. The last figure expresses choline mass within the compound. [USDA choline analysis](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=22)
+
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS2-FM1-PM3::PM3-DIT-4", "BRS3-FM2-PM4::PM4-DIT-3", "BRS3-FM2-PM4::PM4-DIT-4"]}
   foodId={frontMatter.id}
   patternContributions={[
     {"pattern": "plant-diversity", "explanation": "Shelled edamame adds a soy pulse alongside vegetables, whole grains and other pulses, broadening the plant foods and fibres in a meal."},
@@ -249,9 +270,18 @@ Edamame are young soybeans. A serving provides plant protein and folate, and the
     "explanation": "Edamame contributes folate alongside foods providing vitamin B12 or choline."
   }
 ]}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2"]}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS4-FM1-PM1::PM1-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM2-PM6::PM6-DIT-1": "Dietary choline supplies a building block for acetylcholine, a chemical messenger used by nerve cells.",
+    "BRS4-FM1-PM1::PM1-DIT-3": "Riboflavin supplies a cofactor used by mitochondria as they transfer electrons and release energy from food.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work. Some of the phosphorus in soybeans is bound in phytate.",
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
+    "BRS2-FM1-PM3::PM3-DIT-4": "Potassium supports the enzyme that makes SAM, a compound cells use to transfer methyl groups.",
+    "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme convert superoxide into hydrogen peroxide for further breakdown.",
+    "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy.",
+
+    "BRS1-FM1-PM3::PM3-DIT-1": "Iron helps an enzyme make L-DOPA, a precursor to dopamine. This food supplies non-haem iron, and the amount absorbed varies with the meal.",
   "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in the recycling of homocysteine."
 }}
 />

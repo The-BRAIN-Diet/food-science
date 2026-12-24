@@ -1,3 +1,5 @@
+import {FoodBiologicalWheel, FoodSubstanceMatrix, beefSubstanceGroups, beefSubstanceOrder, algalOilSubstanceGroups} from "./BeefSubstancePilot";
+import {groupFoodSubstances, systemFor} from "./substanceModel.mjs";
 import foodPresentation from '@generated/category-listing/default/food-presentation.json';
 import recipePresentation from '@generated/category-listing/default/recipe-presentation.json';
 import {recipePresentationKey} from '@site/src/utils/recipePresentationKey.mjs';
@@ -232,9 +234,15 @@ export function FoodNutrition({children}: {children: ReactNode}) {
     preview={<span>Nutrient amounts and reference intakes</span>}>{children}</FoodDisclosure>;
 }
 
-export function FoodStudyDetails({children}: {children: ReactNode}) {
-  return <details className="food-layout-study-details">
-    <summary>Study details</summary>
+export function FoodStudyDetails({children, id, title = 'Study details'}: {
+  children: ReactNode;
+  id?: string;
+  title?: string;
+}) {
+  const {collectAnchor} = useBrokenLinks();
+  if (id) collectAnchor(id);
+  return <details className="food-layout-study-details" id={id}>
+    <summary>{title}</summary>
     {children}
   </details>;
 }
@@ -580,7 +588,9 @@ function FoodVerifiedInventoryLink({foodId}: {foodId: string}) {
   </a>;
 }
 
-function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits, patternContributions = [], additionalRelationshipIds = []}: {
+function QualifiedStudySummary({rows, summaries, topics, relationships, serving, benefits, patternContributions = [], additionalRelationshipIds = [], integrated, integratedOverflow}: {
+  integrated?: ReactNode;
+  integratedOverflow?: ReactNode;
   rows: readonly FoodEvidenceRow[];
   topics?: Readonly<Record<string, string>>;
   relationships: readonly VerifiedFoodRelationship[];
@@ -614,7 +624,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
     a.brs.localeCompare(b.brs, undefined, {numeric: true});
   const visibleRows = principal.slice(0, 6).sort(bySystem);
   overflow.sort(bySystem);
-  if (!slot || (!eligibleRows.length && !patterns.length)) return null;
+  if (!slot || (!integrated && !eligibleRows.length && !patterns.length)) return null;
 
   const matrix = (entries: typeof eligibleRows, evidencePage = '') =>
     <table className="food-benefit-underlay scientific-matrix">
@@ -649,6 +659,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
   const healthBenefits = <>
     <header className="food-layout-context-panel">
       <h2 id="food-benefit-summary"><PlatformIcon name="healthBenefits" />Health Benefits</h2>
+      {!integrated && <>
       <p>The nutritional contributions described below form part of broader dietary support for the six Biological Regulatory Systems identified in the BRAIN Framework. Their significance should be understood within this comprehensive biological context rather than as isolated effects of individual foods.</p>
       {selected.length > 0 && <p>{topics ? 'Explore the evidence for the tested preparations and what the studies measured.'
         : 'These findings apply to the foods or formulations, doses and populations studied.'}</p>}
@@ -656,18 +667,20 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
         <p><strong>{serving.grams} g</strong> {serving.preparation}.</p>
         <p><FoodReferenceNote /></p>
       </>}
+      </>}
+      {integrated && serving && <><p><strong>{serving.grams} g</strong> {serving.preparation}.</p><p><FoodReferenceNote /></p></>}
     </header>
-    {matrix(visibleRows)}
-    <FoodAdvancedLink count={overflow.length} />
+    {integrated || matrix(visibleRows)}
+    {(!integrated || integratedOverflow) && <FoodAdvancedLink count={overflow.length} />}
   </>;
   return <>
     {createPortal(<div className="food-benefit-preview">
-      {visibleRows.length > 0 && <section className="food-benefit-card" aria-labelledby="food-benefit-summary">
+      {(integrated || visibleRows.length > 0) && <section className="food-benefit-card" aria-labelledby="food-benefit-summary">
         {healthBenefits}
       </section>}
       {patterns.length > 0 && <PatternContributionsBlock patterns={patterns} />}
     </div>, slot)}
-    {overflow.length > 0 && <AdvancedNutrition tabOnly>
+    {(!integrated || integratedOverflow) && overflow.length > 0 && <AdvancedNutrition tabOnly>
       <div className="food-benefit-preview">
         <section className="food-benefit-card" aria-labelledby="additional-nutritional-contributions">
           <header className="food-layout-context-panel">
@@ -675,7 +688,7 @@ function QualifiedStudySummary({rows, summaries, topics, relationships, serving,
             {serving && <p><strong>{serving.grams} g</strong> {serving.preparation}.</p>}
             <p><FoodReferenceNote /></p>
           </header>
-          {matrix(overflow, metadata.permalink)}
+          {integratedOverflow ?? matrix(overflow, metadata.permalink)}
         </section>
       </div>
     </AdvancedNutrition>}
@@ -690,7 +703,7 @@ export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof
   </FoodPmEvidence.Provider>;
 }
 
-function FoodBiologicalContributions({rows = [], foodId, children, principalRelationshipIds, publicContributions, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, additionalRelationshipIds = []}: {
+function FoodBiologicalContributions({rows = [], foodId, children, presentation, principalRelationshipIds, publicContributions, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, additionalRelationshipIds = []}: {
   serving?: BenefitServing;
   summaryBenefits?: Readonly<Record<string, ReactNode>>;
   studySummaries?: Readonly<Record<string, ReactNode>>;
@@ -703,6 +716,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
   principalRelationshipIds?: readonly string[];
   additionalRelationshipIds?: readonly string[];
   foodId: string;
+  presentation?: 'substance-first';
   children?: ReactNode;
 }) {
   const relationships = foodDietaryRelationships(scopes, foodId);
@@ -729,6 +743,83 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
         ? [[relationship.id, publicContributions[relationship.id]]] : [])),
     ...summaryBenefits,
   } : publicContributions;
+  if (foodId === 'beef' && serving) {
+    const groups = beefSubstanceGroups(relationships, serving);
+    return <>
+      <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics}
+        patternContributions={patternContributions} relationships={summaryRelationships}
+        serving={serving} benefits={benefits} additionalRelationshipIds={additionalRelationshipIds}
+        integrated={<FoodSubstanceMatrix groups={groups} order={beefSubstanceOrder} />} />
+      <FoodBiologicalWheel groups={groups} foodName="Beef" preserveOverflowAnchor />
+      {children}
+    </>;
+  }
+  if (foodId === 'algal-oil' && relationships.length) {
+    const groups = algalOilSubstanceGroups(relationships);
+    return <>
+      <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics}
+        patternContributions={patternContributions} relationships={summaryRelationships}
+        integrated={<FoodSubstanceMatrix groups={groups} />} />
+      <FoodBiologicalWheel groups={groups} foodName="Algal Oil" servingViews={false}
+        formulationNote="These connections depend on the product’s formulation. EPA links apply only to oils with documented EPA. Check the label for the amount of each fatty acid in your serving." />
+      {children}
+    </>;
+  }
+  if (presentation === 'substance-first') {
+    const groups = groupFoodSubstances(relationships, serving);
+    const groupKey = (relationship: VerifiedFoodRelationship) => relationship.substance_page || relationship.input;
+    const displayedGroups = groups.flatMap(group => {
+      const representative = summaryRelationships.find(relationship =>
+        groupKey(relationship) === groupKey(group.rows[0]) && benefits?.[relationship.id]);
+      if (!representative || !serving) return [];
+      const label = representative.input === 'Indispensable amino-acid supply'
+        ? 'Protein and indispensable amino acids' : representative.input;
+      const summaries = Object.fromEntries(group.rows.flatMap(row =>
+        benefits?.[row.id] ? [[systemFor(row), benefits[row.id]]] : []));
+      return [{
+        ...group,
+        label,
+        principal: true,
+        summaries,
+        overflow: additionalRelationshipIds.includes(representative.id),
+        provision: <ServingProvision relationship={representative} serving={serving} showQuantity={false} />,
+      }];
+    });
+    const studyRows = rows.filter(row => studySummaries?.[row.id]);
+    const principalGroups = displayedGroups.filter(group => !group.overflow);
+    const overflowGroups = displayedGroups.filter(group => group.overflow);
+    const studySummariesMatrix = studyRows.map(row => <tr key={row.id} data-contextual-study={row.id}>
+      <td><strong>{studyTopics?.[row.id] ?? row.preview}</strong></td>
+      <td data-brs={row.accent ?? row.brs}>
+        <strong className="beef-system-label">{row.heading}</strong> — {studySummaries?.[row.id]}{' '}
+        <a href={'#'+row.id}>Study evidence</a>
+      </td>
+      <td>{row.provision}</td>
+    </tr>);
+    const integrated = principalGroups.length || studyRows.length
+      ? <FoodSubstanceMatrix groups={principalGroups} studyRows={studySummariesMatrix} /> : undefined;
+    const wheelGroups = groups.map(group => group.id === 'indispensable-amino-acids'
+      ? {...group, label: 'Indispensable amino acids',
+          band: displayedGroups.some(displayed => displayed.id === group.id) && group.band === 'unquantified' ? 'approved' : group.band}
+      : displayedGroups.some(displayed => displayed.id === group.id) && group.band === 'unquantified'
+        ? {...group, band: 'approved'} : group);
+    const foodName = foodId === 'avocado-oil' ? 'Avocado Oil' : foodId[0].toUpperCase()+foodId.slice(1);
+    return <>
+      <QualifiedStudySummary rows={rows} summaries={studySummaries ?? {}} topics={studyTopics}
+        patternContributions={patternContributions} relationships={summaryRelationships}
+        serving={serving} benefits={benefits} additionalRelationshipIds={additionalRelationshipIds}
+        integrated={integrated} integratedOverflow={overflowGroups.length ? <FoodSubstanceMatrix groups={overflowGroups} /> : undefined} />
+      {relationships.length > 0 && <FoodBiologicalWheel foodName={foodName} groups={wheelGroups} servingViews={Boolean(serving)} />}
+      <span id="food-dietary-relationships" />
+      {studyRows.map(row => <FoodDisclosure key={row.id} id={row.id} title={row.title}>
+        {row.context && <p>{row.context}</p>}
+        <p>{row.status}{row.url && <> · <a href={row.url}>{row.target}</a></>}</p>
+        <p>{row.contribution}{row.evidence && <> {row.evidence}</>}</p>
+        {row.detail}
+      </FoodDisclosure>)}
+      {children}
+    </>;
+  }
   const hasEvidence = Boolean(rows.length || selected.length || Children.toArray(children).length);
   const overflowCount = serving ? summaryRelationships.filter(relationship =>
     additionalRelationshipIds.includes(relationship.id) && benefits?.[relationship.id]).length : 0;
@@ -755,6 +846,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, principalRela
       </nav>}
     </FoodDisclosure>}
     {!hasEvidence && hasInventory && <p><FoodVerifiedInventoryLink foodId={foodId} /></p>}
+
   </>;
 }
 

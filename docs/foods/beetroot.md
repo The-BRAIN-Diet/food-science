@@ -306,7 +306,7 @@ export const benefitServing = {grams: 80, preparation: 'raw beetroot', observati
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 80 g raw portion provides folate. Cooked beetroot and concentrated products have separate composition bases.
+- **Portions & frequency.** An 80 g raw portion provides about 87 µg of folate, around 26% of the EFSA adult population reference intake. Cooked beetroot and concentrated products have separate composition bases.
 
 </NutritionalGuidanceAndSafety>
 

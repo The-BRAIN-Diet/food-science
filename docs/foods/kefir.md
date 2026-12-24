@@ -97,7 +97,7 @@ Kefir is a fermented milk drink with a tangy flavour. It retains milk nutrients 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 150 g glass of the plain reference kefir supplies about 5.7 g protein and 195 mg calcium.
+- **Portions & frequency.** A 150 g glass of the plain reference kefir supplies about 5.7 g of protein and 195 mg of calcium, around 21% of the EFSA population reference intake for adults aged 25 and over.
 
 </NutritionalGuidanceAndSafety>
 

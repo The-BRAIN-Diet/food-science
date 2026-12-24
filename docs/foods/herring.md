@@ -140,6 +140,10 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 substance_relationships:
+  - {"substance": "Vitamin B12", "substance_id": "vitamin-b12", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, herring, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175116/nutrients", "description": "Vitamin B12 in the USDA raw Atlantic reference fish.", "material_limitations": "Food vitamin B12 amount. No derivation of active intracellular cobalamin, absorption or supplementation response. USDA SR28 NDB 15039, nutrient 418, source code 1 (analytical or derived from analytical), 6 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, herring, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175116/nutrients", "description": "Vitamin B6 in the USDA raw Atlantic reference fish.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response. USDA SR28 NDB 15039, nutrient 415, source code 1 (analytical or derived from analytical), 17 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, herring, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175116/nutrients", "description": "Phosphorus in the USDA raw Atlantic reference fish.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold. USDA SR28 NDB 15039, nutrient 305, source code 1 (analytical or derived from analytical), 4 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, herring, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175116/nutrients", "description": "Vitamin B2 in the USDA raw Atlantic reference fish.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy. USDA SR28 NDB 15039, nutrient 405, source code 1 (analytical or derived from analytical), 32 data point(s). Original study and laboratory methods are unavailable."}
   - substance: "Creatine"
     substance_id: "creatine"
     relationship: "contains"
@@ -223,6 +227,10 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 100, preparation: "herring, weighed raw before cooking", observations: {
+    "Vitamin B12 (cobalamin)": {value: 13.67, unit: "µg"},
+    "Vitamin B6": {value: 0.302, unit: "mg"},
+    "Phosphorus": {value: 236.0, unit: "mg"},
+    "Vitamin B2": {value: 0.233, unit: "mg"},
   "DHA": {value: frontMatter.nutrition_per_100g.dha_mg, unit: "mg"},
   "EPA": {value: frontMatter.nutrition_per_100g.epa_mg, unit: "mg"},
 }}
@@ -233,7 +241,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <FoodOverview>
 
-Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and DHA alongside protein, vitamin B12 and selenium. Fresh, smoked and pickled herring have different nutritional profiles.
+Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and DHA alongside protein and vitamin B12. A 100 g raw-weight comparison supplies 13.7 µg B12, around 342% of the EFSA adult adequate intake. The body uses B12 in one-carbon metabolism and to maintain normal nervous system function. [[5]](#food-source-5)
 
 </FoodOverview>
 
@@ -249,7 +257,7 @@ Herring is a small oily fish that supplies the long-chain omega-3 fats EPA and D
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A {benefitServing.grams} g Atlantic herring fillet, weighed raw, supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g of EPA and DHA combined, several times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). When choosing between fresh and preserved herring, check the salt content of smoked and pickled products.
+- **Portions & frequency.** An illustrative {benefitServing.grams} g of edible Atlantic herring, weighed raw before cooking, supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g of EPA and DHA combined, several times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). When choosing between fresh and preserved herring, check the salt content of smoked and pickled products.
 
 </NutritionalGuidanceAndSafety>
 
@@ -269,9 +277,9 @@ Bake fresh herring and serve it with vegetables and whole grains.
 
 </section>
 
-<FoodBenefitSummarySlot />
-
 <FoodRecipes tag="Herring" withHeading />
+
+<FoodBenefitSummarySlot />
 
 ## Substances
 
@@ -303,11 +311,22 @@ Bake fresh herring and serve it with vegetables and whole grains.
     detail: <p>Hughes reported a measured range of 350–420 mg per 100 g of fresh British Atlantic herring flesh. The range remains unranked and is not assigned to a serving. The observation does not establish that eating the food changes tissue creatine or clinical outcomes.</p>,
   }]}
   serving={benefitServing}
-  principalRelationshipIds={["BRS1-FM3-PM7::PM7-DIT-1", "BRS3-FM3-PM8::PM8-DIT-1"]}
-  summaryBenefits={{"BRS1-FM3-PM7::PM7-DIT-1": "DHA is a structural fat in nerve-cell membranes.", "BRS3-FM3-PM8::PM8-DIT-1": "Cells can use EPA to make signals involved in regulating inflammation."}}
+  principalRelationshipIds={["BRS1-FM3-PM7::PM7-DIT-1", "BRS3-FM3-PM8::PM8-DIT-1", "BRS2-FM1-PM1::PM1-DIT-4", "BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2"]}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "The body converts dietary vitamin B12 into cofactors used in one-carbon metabolism, including recycling homocysteine into methionine.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "The body converts dietary vitamin B6 into PLP, which helps enzymes make neurotransmitters and process amino acids, including homocysteine.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed phosphate contributes to the supply that cells use to make ATP, which provides energy for cellular work.",
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2": "The body converts riboflavin into flavin cofactors used in energy metabolism and antioxidant recycling.",
+"BRS1-FM3-PM7::PM7-DIT-1": "DHA is a structural fat in nerve-cell membranes.", "BRS3-FM3-PM8::PM8-DIT-1": "Cells can use EPA to make signals involved in regulating inflammation."}}
   patternContributions={[
+  {"pattern": "protein-diversity", "complementaryWhenCovered": true, "explanation": "Herring supplies all nine indispensable amino acids. Beans add another protein source and fibre to the same meal."},
+  {"pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true, "explanation": "Pair herring with lentils or leafy greens to add folate alongside the fish’s vitamin B12 and B6."},
+  {"pattern": "mitochondrial-nutrient-complementarity", "complementaryWhenCovered": true, "explanation": "Herring supplies riboflavin for flavin cofactors and phosphorus for ATP. Whole grains or pulses can bring magnesium alongside those nutrients."},
+
   {
     "pattern": "marine-foods",
+    "complementaryWhenCovered": true,
     "explanation": "Herring provides preformed EPA and DHA alongside other oily fish such as salmon, sardines and mackerel."
   }
 ]}
@@ -322,7 +341,7 @@ Bake fresh herring and serve it with vegetables and whole grains.
 
 <span id="food-source-2" />
 
-[2] DHA supplementation improved both memory and reaction time in healthy young adults: a randomized controlled trial. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
+[2] This randomised trial studied supplemental DHA in healthy young adults. It did not test herring. Stonehouse et al. 2013. [DHA supplementation and cognitive performance in healthy adults](/docs/papers/BRAIN-Diet-References#stonehouse_dha_2013)
 
 <span id="food-source-3" />
 

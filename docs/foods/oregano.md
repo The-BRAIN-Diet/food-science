@@ -139,6 +139,8 @@ Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmar
 
 <NutritionTable details={frontMatter} />
 
+**Phosphatidylcholine and extract measurements.** The USDA record measures choline from phosphatidylcholine, rather than the mass of the intact molecule, and does not establish a meaningful contribution from a pinch [[4]](#food-source-4). The oregano extract experiments concern the compounds detected in the tested extract [[3]](#food-source-3).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -149,11 +151,8 @@ Analyses of dried common oregano (*Origanum vulgare*) extracts identified rosmar
     "explanation": "Culinary oregano adds an herb to a varied plant diet, typically in small seasoning quantities."
   }
 ]}
->
+/>
 
-**Phosphatidylcholine in dried oregano.** USDA measured the choline portion of phosphatidylcholine, rather than the mass of the intact molecule [[4]](#food-source-4). Dietary phosphatidylcholine can supply choline for [acetylcholine synthesis](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation). The measurement does not establish a nutritionally significant contribution from a pinch of oregano. The oregano extract experiments concern the compounds detected in the tested extract [[3]](#food-source-3).
-
-</BiologicalContributions>
 
 ## References
 

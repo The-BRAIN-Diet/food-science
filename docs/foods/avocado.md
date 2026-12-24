@@ -67,6 +67,8 @@ main_image: /img/foods/avocado/avocado_medium.webp
 legacy_list_image: /img/foods/avocado/avocado_thumb.webp
 legacy_main_image: /img/foods/avocado/avocado_medium.webp
 substance_relationships:
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Avocados, raw, all commercial varieties", "source_url": "https://fdc.nal.usda.gov/food-details/171705/nutrients", "description": "Vitamin B6 measured in Avocados, raw, all commercial varieties.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response."}
+  - {"substance": "Vitamin B9", "substance_id": "vitamin-b9", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Avocados, raw, all commercial varieties", "source_url": "https://fdc.nal.usda.gov/food-details/171705/nutrients", "description": "Vitamin B9 measured in Avocados, raw, all commercial varieties.", "material_limitations": "Verified total folate basis. Retain the recorded folate/DFE identity and food matrix. Do not equate the amount to supplemental folic acid or altered one-carbon flux."}
   - substance: Beta-Carotene
     relationship: contains
     description: >-
@@ -201,7 +203,9 @@ Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** About half a medium avocado (75 g edible flesh) provides 364 mg potassium and about 1.6 mg vitamin E [[3]](#food-source-3).
+- **Portions & frequency.** About half a medium avocado (75 g edible flesh) provides 364 mg potassium (10% of the EFSA adult adequate intake) and about 1.6 mg vitamin E (12–14% of its adult adequate intake) [[3]](#food-source-3).
+
+75 g of raw avocado flesh supplies about 61 µg dietary folate, around 18% of the EFSA adult population reference intake. Folate helps recycle homocysteine into methionine. Avocado can complement foods that supply vitamin B12, such as eggs or dairy. [Composition source](https://fdc.nal.usda.gov/food-details/171705/nutrients)
 
 </NutritionalGuidanceAndSafety>
 
@@ -238,20 +242,26 @@ Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It
 </FoodNutrition>
 
 export const benefitServing = {grams: 75, preparation: "raw avocado flesh", portionSource: {kind: 'illustrative'}, observations: {
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+    "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
   "Potassium": {value: frontMatter.nutrition_per_100g.potassium_mg, unit: "mg"},
   "Vitamin E": {value: frontMatter.nutrition_per_100g.vitamin_e_mg, unit: "mg"},
 }}
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 provides precursors for PLP, which an enzyme uses to make dopamine from L-DOPA.",
+    "BRS2-FM1-PM1::PM1-DIT-2": "Food folate supplies the methyl donor used to recycle homocysteine into methionine.",
+
   "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Potassium helps glutamate transporters reset so they can keep clearing this messenger after a signal.",
   "BRS3-FM2-PM5::PM5-DIT-1": "Vitamin E helps protect the fats in cell membranes from oxidation.",
   }}
-  principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS3-FM2-PM5::PM5-DIT-1", "BRS1-FM1-PM3::PM3-DIT-3", "BRS2-FM1-PM1::PM1-DIT-2"]}
   serving={benefitServing}
   patternContributions={[
     {
-      "pattern": "one-carbon-and-phospholipid-support",
+      "pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true,
       "explanation": "Raw avocado contributes folate which complements vitamin B12 from eggs or yoghurt in the One-carbon and Phospholipid Support pattern."
     },
     {

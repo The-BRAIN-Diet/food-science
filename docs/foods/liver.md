@@ -153,6 +153,10 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, liver, raw", "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients", "description": "Vitamin B6 measured in Beef, variety meats and by-products, liver, raw.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, liver, raw", "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients", "description": "Vitamin B2 measured in Beef, variety meats and by-products, liver, raw.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, liver, raw", "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients", "description": "Phosphorus measured in Beef, variety meats and by-products, liver, raw.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, liver, raw", "source_url": "https://fdc.nal.usda.gov/food-details/169451/nutrients", "description": "Selenium measured in Beef, variety meats and by-products, liver, raw.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
   - substance: Copper
     substance_id: copper
     relationship: contains
@@ -295,13 +299,15 @@ import {FoodOverview, FoodPageLeadSections, FoodKeyNutritionalHighlights, Nutrit
 
 <FoodOverview>
 
-A little beef liver goes a long way. Even a small portion provides plenty of vitamin B12 and vitamin A. Its strong flavour pairs well with sweet, caramelised onions.
-
-Liver fits best as an occasional addition to a varied diet. Serve a small portion alongside vegetables and whole grains.
+Beef liver provides substantial vitamin B12 and preformed vitamin A even in a small portion. B12 helps maintain myelin around nerve fibres, and vitamin A supports vision. The concentrated preformed vitamin A makes portion and frequency especially important.
 
 </FoodOverview>
 
 export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw before cooking', observations: {
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+    "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
   Choline: {value: frontMatter.nutrition_per_100g.choline_mg, unit: 'mg'},
   'Vitamin B9 (folate)': {value: frontMatter.nutrition_per_100g.folate_ug, unit: 'µg'},
   'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
@@ -331,6 +337,7 @@ export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw 
 <NutritionalGuidanceAndSafety>
 
 - **Portion.** Keep portions small, around 30 g weighed raw before cooking. That provides about 17.79 µg vitamin B12 (445% of the EFSA adult adequate intake) and 0.83 mg riboflavin (52% of the adult population reference intake). B12 helps maintain myelin around nerve fibres, and riboflavin supplies cofactors cells use to release energy from food [[4]](#food-source-4).
+
 - **Preformed vitamin A (retinol).** A 30 g portion weighed raw provides approximately 1,484 µg of retinol, equivalent to **198–228% of the EFSA adult population reference intake** and **49% of the 3,000 µg/day adult tolerable upper intake level**. Plant foods such as carrots provide provitamin A carotenoids, which the body can convert into retinol. The body stores retinol primarily in the liver. Excessive intake over time can cause liver damage, fatigue and joint pain. Excess during pregnancy can cause birth defects. The upper level is for habitual intake from all sources. It is separate from the reference intake used to assess nutritional adequacy. A 100 g raw-weight portion alone provides **165%** of the adult upper level, which is why routinely eating larger portions can raise habitual intake too far [[4]](#food-source-4) [[6]](#food-source-6). [NIH vitamin A safety review](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/#h18)
 - **Copper.** The same 30 g portion provides **2.93 mg**, about **183–225% of the EFSA adult adequate intake** and **60% of the safe level for a 70 kg adult** (4.9 mg/day). Sustained excessive copper exposure can lead to copper retention in the liver and eventually liver damage. Consider all food and supplement sources when deciding portion size and frequency [[4]](#food-source-4) [[7]](#food-source-7).
 - **Frequency and supplements.** EFSA’s 2024 exposure assessment found that European populations were unlikely to exceed the preformed vitamin A upper level when they ate liver, other offal and related products once a month or less. That is a more conservative population estimate than the NHS advice to eat liver no more than once a week. The NHS also advises against vitamin A supplements, including fish liver oil, if you eat liver weekly. [[6]](#food-source-6).
@@ -384,6 +391,7 @@ Kaneko et al. (2014) measured **219.8 mg of total purines per 100 g** in raw bee
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS3-FM2-PM4::PM4-DIT-1"]}
   pmStudies={{
     "BRS1-FM1-PM1::PM1-DIT-4": {"matthews_phenylalanine_2007":[{"findingId":"PM1-F3","label":"Matthews (2007)"}],"stage2-ref-pm1-extrusion2024":[{"findingId":"PM1-F5","label":"High-moisture extrusion crossover (2024)"}]},
     "BRS1-FM1-PM3::PM3-DIT-1": {"erikson_iron_2000":[{"findingId":"PM3-F1","label":"Erikson et al. (2000)"}]},
@@ -412,6 +420,11 @@ Kaneko et al. (2014) measured **219.8 mg of total purines per 100 g** in raw bee
   serving={benefitServing}
   foodId={frontMatter.id}
   publicContributions={{
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 provides precursors for PLP, which an enzyme uses to make dopamine from L-DOPA.",
+    "BRS4-FM1-PM1::PM1-DIT-3": "Riboflavin supplies a cofactor used by mitochondria as they transfer electrons and release energy from food.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+
     'BRS1-FM2-PM6::PM6-DIT-1': 'Choline is a building block for acetylcholine, a brain messenger involved in attention, learning and memory.',
     'BRS2-FM1-PM1::PM1-DIT-2': 'Folate works with vitamin B12 to recycle homocysteine into methionine. This helps keep methylation, a basic process cells use to modify molecules, running.',
     'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 helps cells recycle homocysteine into methionine, supporting the methylation reactions that cells, including nerve cells, rely on.',

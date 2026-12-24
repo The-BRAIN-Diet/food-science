@@ -92,7 +92,7 @@ export const benefitServing = {grams: 5, preparation: "fresh ginger", observatio
 
 <FoodOverview>
 
-Ginger is a pungent rhizome used fresh, dried or infused. Its aroma and warmth make it useful in both savoury dishes and drinks.
+Ginger contains pungent compounds called gingerols and related shogaols. Drying changes their profile, so a piece of fresh ginger and a measured amount of powder or extract represent different exposures.
 
 </FoodOverview>
 

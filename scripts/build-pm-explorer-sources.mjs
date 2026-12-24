@@ -42,6 +42,11 @@ if(pms.length!==pmIds.size)throw Error('PM registry/file mismatch '+pms.length+'
 const systems=wheel.network.systems.map((id,i)=>({id,name:({'BRS-X/circadian':'Circadian regulation','BRS-X/ecs':'Endocannabinoid system','BRS-X/hormones':'Hormonal regulation'}[id]||wheel.network.names[i]),color:wheel.network.colors[i]}));
 const registry=JSON.parse(fs.readFileSync('registry/substances.json'));
 const identities=Object.fromEntries(Object.entries(registry).filter(([k,v])=>v&&typeof v==='object').map(([k,v])=>[k,{name:v.title||v.label||v.name||k,page:v.path?'/docs/substances/'+v.path.replace(/\.mdx?$/,'')+(v.page_anchor?'#'+v.page_anchor:''):v.page||null}]));
+if (!review) {
+  const mechanisms = Object.fromEntries(pms.map(({id, group, title, mission}) => [id, {group, title, mission}]));
+  const systemNames = Object.fromEntries(systems.map(({id, name}) => [id, name]));
+  fs.writeFileSync('src/data/pm-context.generated.json', JSON.stringify({mechanisms, systems: systemNames}, null, 2)+'\n');
+}
 fs.writeFileSync(explorerOut+'titles.json',JSON.stringify(Object.fromEntries(pms.map(p=>[p.id,p.title])),null,2)+'\n');
 fs.writeFileSync(explorerOut+'pm-sources.json',JSON.stringify({source:'PM dropdown shared selectors; all seven generated scope mappings + rankedFoodSources.generated.json',snapshot:snapshot.snapshot_id,foods,relationships,historicalRelationships,pms,systems,identities},null,2)+'\n');
 console.log(JSON.stringify({sourceRecords:foods.length}));

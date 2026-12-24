@@ -12,3 +12,20 @@ export function wheelExportStyle(day){
   ? '.brs-label{fill:#111827;stroke:#f5f7fb;stroke-width:4px;paint-order:stroke}.wheel-ground{fill:#f5f7fb}.wheel-hub{fill:#eaf0f7}.food-link,.link{filter:none}text{fill:#172338;paint-order:stroke;stroke:#f5f7fb;stroke-width:.5px}.food text,.entity text{fill:#080f19;stroke-width:0}'
   : '.brs-label{fill:#edf3ff;stroke:#090d16;stroke-width:4px;paint-order:stroke}.wheel-ground{fill:#090d16}.wheel-hub{fill:#090d16}';
 }
+
+// Route a connection between concentric rings using the Food Wheel geometry.
+const tau = 2 * Math.PI;
+const point = (radius, angle) => [radius * Math.cos(angle), radius * Math.sin(angle)];
+const coordinates = (radius, angle) => point(radius, angle).map(value => value.toFixed(2)).join(' ');
+const arc = (radius, a, b) => `A ${radius} ${radius} 0 ${Math.abs(b-a) > Math.PI ? 1 : 0} ${b > a ? 1 : 0} ${coordinates(radius,b)}`;
+const shortest = (a, b) => ((b - a + 3 * Math.PI) % tau) - Math.PI;
+
+export function wheelRibbon(outer, inner, foodRadius, substanceRadius) {
+  const delta = shortest(outer, inner);
+  const departure = outer + delta * .22;
+  const arrival = outer + delta * .78;
+  const middle = (foodRadius + substanceRadius) / 2;
+  const outerControl = (foodRadius + middle) / 2;
+  const innerControl = substanceRadius + (middle - substanceRadius) * .4;
+  return `M ${coordinates(foodRadius,outer)} C ${coordinates(outerControl,outer)} ${coordinates(middle,departure)} ${coordinates(middle,departure)} ${arc(middle,departure,arrival)} C ${coordinates(middle,inner)} ${coordinates(innerControl,inner)} ${coordinates(substanceRadius,inner)}`;
+}

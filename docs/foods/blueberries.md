@@ -391,7 +391,7 @@ import EvidencePresentation from '@site/src/components/EvidencePresentation';
 
 Blueberries are rich in **anthocyanins**, a family of polyphenols responsible for their distinctive blue-purple colour [[1]](#food-source-1). They also provide dietary fibre, vitamin C and manganese.
 
-During digestion and metabolism, anthocyanins are transformed into a range of bioactive metabolites, partly through the activity of the gut microbiota [[9]](#food-source-9). Human research suggests that blueberry consumption may support vascular health, particularly the ability of blood vessels to dilate in response to increased blood flow [[6]](#food-source-6).
+Human research suggests that blueberry consumption may support vascular health, particularly the ability of blood vessels to dilate in response to increased blood flow [[6]](#food-source-6).
 
 </FoodOverview>
 
