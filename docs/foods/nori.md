@@ -280,7 +280,7 @@ composition_technical_provenance:
 food_page_layout: integrated
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodStudyDetails, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -318,6 +318,7 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
 
 - Use dried toasted nori as a wrapper or garnish. Compare the actual product when substituting a different seaweed.
 
+
 </section>
 
 <FoodRecipes tag="Nori" withHeading />
@@ -332,6 +333,8 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
 
 <NutritionTable details={frontMatter} />
 
+**Iodine in the tested material.** The Japanese panel represents dried, toasted purple laver. Iodine varies among products [[3]](#food-source-3) [[5]](#food-source-5).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -343,11 +346,10 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
   }
 ]}
 >
-
-**Vitamin B12 in the tested roasted laver.** In a four-week trial in vegetarians, 5 g daily of the tested roasted purple laver increased serum B12 and holotranscobalamin compared with the control group [[4]](#food-source-4). The study used a specific product and measured blood markers. It does not establish a B12 amount for the Japanese composition panel or a serving recommendation for other nori products.
-
-**Iodine is a separate measurement.** The Japanese panel represents dried, toasted purple laver. Iodine varies among products, so the value applies to the reported material [[3]](#food-source-3) [[5]](#food-source-5).
-
+<FoodStudyDetails id="nori-roasted-laver-b12-trial" title="Study details · Vitamin B12 in the tested roasted purple laver">
+  <p>In a four-week randomised trial in vegetarians, 5 g daily of the tested roasted purple laver increased serum vitamin B12 and holotranscobalamin compared with the control group. The between-group result for methylmalonic acid (MMA), another marker of B12 status, was inconclusive. <a href="#food-source-4">[4]</a></p>
+  <p>The intervention batch measured 38.6 µg vitamin B12 per 100 g, equivalent to 1.93 µg in the 5 g intervention. This batch measurement is separate from the MEXT composition panel and supplies no generic nori value or dietary recommendation. <a href="#food-source-4">[4]</a></p>
+</FoodStudyDetails>
 </BiologicalContributions>
 
 ## References

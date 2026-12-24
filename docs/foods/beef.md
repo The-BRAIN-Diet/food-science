@@ -75,6 +75,7 @@ nutrition_source:
   last_checked: '2026-08-15'
   source_reference: '#food-source-6'
 nutrition_supplementary_sources:
+  - {"key": "usda_release_two_total_choline", "label": "Choline", "substance_id": "choline", "value": 61.0, "unit": "mg", "basis": "per 100 g edible portion", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=25", "source_note": "USDA Release Two. Matched independent choline-moiety assay; the free and phosphatidylcholine-derived fractions are reported separately.", "evidence_material": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)", "preparation_state": "raw", "verified": true, "evidence_status": "supported", "rank_eligible": false, "public_display": "substance-only", "omit_substance_card": true}
   - key: "creatine_polak_longissimus_24h"
     label: "Creatine"
     substance_id: "creatine"
@@ -276,6 +277,7 @@ main_image: /img/foods/beef/beef_medium.webp
 legacy_list_image: /img/foods/beef/beef_thumb.webp
 legacy_main_image: /img/foods/beef/beef_medium.webp
 substance_relationships:
+  - {"substance": "Choline", "substance_id": "choline", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA Database for the Choline Content of Common Foods, Release Two", "evidence_material": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)", "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=25", "description": "Choline measured in Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program).", "material_limitations": "USDA Release Two measured total choline and reported free choline and phosphatidylcholine-derived choline separately. The phosphatidylcholine result is expressed as choline moiety mass. The analysis does not quantify intact phosphatidylcholine mass or establish conversion to betaine or tissue pathway flux. Scope to upstream dietary precursor supply only."}
   - substance: "Creatine"
     substance_id: "creatine"
     relationship: "contains"
@@ -592,16 +594,18 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-A serving of beef combines protein with vitamin B12, iron and zinc. Beef also contains creatine and CoQ10, whose amounts vary with the cut and tissue. The composition table uses a representative cut [[3]](#food-source-3).
+Beef combines protein with vitamin B12, iron and zinc. Its haem iron contributes to the iron supply needed to carry oxygen in blood. The reference ground-beef panel represents one lean-to-fat ratio, while the separate creatine and CoQ10 findings concern specific tissues or cuts [[3]](#food-source-3).
 
 </FoodOverview>
 
 export const benefitServing = {grams: 100, preparation: 'ground beef, weighed raw before cooking', observations: {
+    "Choline": frontMatter.nutrition_supplementary_sources.find(record => record.key === 'usda_release_two_total_choline'),
   "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: 'mg'},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Zinc': {value: frontMatter.nutrition_per_100g.zinc_mg, unit: 'mg'},
   'Selenium': {value: frontMatter.nutrition_per_100g.selenium_ug, unit: 'µg'},
   'Vitamin B6': {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: 'mg'},
+  'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
   'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
   'Iron': {value: frontMatter.nutrition_per_100g.iron_mg, unit: 'mg'},
 }}
@@ -624,6 +628,7 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 - **Portions & frequency.** A 100 g raw-weight portion of the representative ground beef provides protein, iron and B12.
 
+The 100 g raw-weight ground-beef example provides about 61 mg total choline in the matched USDA Release Two analysis, about 15% of the EFSA adult adequate intake. Choline is a building block for acetylcholine, a nerve messenger. Add pulses or leafy vegetables to the meal for fibre and folate. [Composition source](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=25)
 
 - **Cooking ground beef.** Undercooked ground beef can contain bacteria that cause foodborne illness. Use a food thermometer to check that the centre reaches 71 °C (160 °F). [USDA cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
@@ -664,33 +669,21 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <NutritionTable details={frontMatter} />
 
+**Choline forms in the reference sample.** USDA Release Two reports 61 mg total choline per 100 g, including 2.6 mg free choline and 50 mg of choline contributed by phosphatidylcholine. The last figure expresses choline mass within the compound. [USDA choline analysis](https://www.ars.usda.gov/ARSUserFiles/80400525/Data/Choline/Choln02.pdf#page=25)
+
+<p id="beef-creatine-energy-buffering"><strong>Creatine in beef muscle.</strong> The measured raw muscle sample is separate from the ground-beef panel. The amount varies by cut and preparation. The evidence does not establish that eating beef increases brain creatine. <a href="https://doi.org/10.1007/s00217-006-0491-x">Polak et al. (2007)</a></p>
+
 </FoodNutrition>
 
 <BiologicalContributions
-  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS4-FM1-PM1::PM1-DIT-6", "BRS1-FM2-PM6::PM6-DIT-1"]}
   foodId={frontMatter.id}
-  studyTopics={{'beef-creatine-energy-buffering': 'Creatine'}}
-  studySummaries={{'beef-creatine-energy-buffering': 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
-  rows={[{
-    id: 'beef-creatine-energy-buffering',
-    brs: '4',
-    heading: 'Mitochondrial function',
-    preview: 'Creatine',
-    context: 'Verified composition · Biological role',
-    kind: 'Substance',
-    title: 'Creatine in beef muscle',
-    target: 'BRS4–FM1–PM3',
-    url: '/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1',
-    contribution: 'Beef contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.',
-    status: 'Verified composition · Biological role',
-    evidence: <><a href="/docs/biological-targets/brs4/fm1/brs4-fm1-pm3-creatine-phosphocreatine-buffer/#pm3-f1">Read the PM evidence</a>{' · '}<a href="https://doi.org/10.1007/s00217-006-0491-x">Polak et al. (2007)</a></>,
-    detail: <p>The measured raw muscle sample is separate from the ground-beef panel. The amount varies by cut and preparation. The evidence does not establish that eating beef increases brain creatine.</p>,
-  }]}
   principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-4', 'BRS1-FM1-PM3::PM3-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-1', 'BRS5-FM1-PM1::PM1-DIT-5', "BRS1-FM1-PM3::PM3-DIT-1"]}
   patternContributions={[
     {
       "pattern": "protein-diversity",
-      "explanation": "Beef muscle supplies indispensable amino acids alongside fish, eggs and legumes."
+      "complementaryWhenCovered": true,
+      "explanation": "Beef supplies indispensable amino acids together with haem iron. Beans and lentils bring plant protein and fibre, while fish offer different fats."
     },
     {
       "pattern": "one-carbon-and-phospholipid-support",
@@ -699,11 +692,14 @@ Beef provides the essential amino acids expected from an animal muscle protein.
     },
     {
       "pattern": "mitochondrial-nutrient-complementarity",
-      "explanation": "Beef adds creatine to a varied diet that also supplies energy-related nutrients from foods such as pulses and whole grains."
+      "complementaryWhenCovered": true,
+      "explanation": "Beef supplies phosphorus for ATP and iron for proteins involved in cellular energy transfer. Pairing it with beans or whole grains adds magnesium, which helps enzymes use ATP."
     }
   ]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM2-PM6::PM6-DIT-1": "Dietary choline supplies a building block for acetylcholine, a chemical messenger used by nerve cells.",
+
   "BRS4-FM1-PM1::PM1-DIT-6": "The body uses phosphorus to make ATP, which supplies energy for work inside cells.",
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
 

@@ -116,7 +116,7 @@ Black tea develops much of its colour and flavour as the leaves oxidise, produci
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 200 g cup of the reference brewed black tea contains about 0.44 mg of manganese. Brew strength varies and changes the amount supplied.
+- **Portions & frequency.** A 200 g cup of the reference brewed black tea contains about 0.44 mg of manganese, around 15% of the EFSA adult adequate intake. Brew strength varies and changes the amount supplied.
 
 </NutritionalGuidanceAndSafety>
 

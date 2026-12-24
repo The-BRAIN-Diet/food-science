@@ -1,0 +1,73 @@
+.food-benefit-preview .beef-substance-matrix td p {margin: 0 0 .4rem}
+.food-benefit-preview .beef-substance-matrix td p:last-child {margin-bottom: 0}
+.food-benefit-preview .beef-substance-matrix a {text-decoration: underline; text-underline-offset: .15em}
+.beef-system-label {border-inline-start: .2rem solid var(--brs-accent-identity); padding-inline-start: .35rem}
+.beef-biological-chord {margin-block: 2rem}
+.beef-chord-controls, .beef-chord-key {display: flex; flex-wrap: wrap; gap: .55rem 1rem}
+.beef-chord-controls label {display: grid; gap: .25rem; max-width: 100%}
+.beef-chord-controls select, .beef-wheel-reset {
+  max-width: 100%;
+  padding: .5rem;
+  border: 1px solid var(--ifm-color-emphasis-500);
+  border-radius: 0;
+  color: inherit;
+  background: var(--ifm-background-surface-color);
+}
+.beef-wheel-reset {cursor: pointer}
+.beef-wheel-reset:hover {background: var(--ifm-color-emphasis-100)}
+.beef-chord-controls select:focus-visible, .beef-wheel-reset:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+.beef-biological-chord svg {display: block; width: min(100%, 36rem); margin-inline: auto; overflow: visible}
+.beef-biological-chord svg text {fill: currentColor; font-size: 15px}
+.beef-chord-node {fill: var(--ifm-background-surface-color); stroke: var(--ifm-color-emphasis-500)}
+.beef-biological-chord li {border-inline-start: .2rem solid var(--brs-accent-identity); padding-inline-start: .4rem; margin-block: .35rem}
+.beef-chord-controls {align-items: end; margin-block: 1rem}
+.beef-wheel-scroll {overflow: auto; margin-block: 1rem}
+.beef-biological-chord .beef-wheel-scroll svg {width: 100%; min-width: 39rem; max-width: 58rem; overflow: hidden}
+.beef-wheel-rim {fill: none; stroke: var(--ifm-color-emphasis-300); stroke-width: 2}
+.beef-wheel-segment {fill: none; stroke: var(--brs-accent-identity); stroke-width: 8}
+.beef-wheel-substance {cursor: pointer}
+.beef-wheel-substance text {font-weight: 600}
+.beef-wheel-substance rect {fill: transparent; stroke: transparent}
+.beef-wheel-substance:focus-visible rect, .beef-wheel-substance[aria-pressed=true] rect {stroke: var(--brs-accent-identity)}
+.beef-wheel-mechanism {cursor: pointer}
+.beef-wheel-mechanism-target {fill: none; stroke: transparent; stroke-width: 24}
+.beef-wheel-substance text {
+  text-decoration: underline dotted var(--brs-accent-identity);
+  text-underline-offset: .15em;
+}
+.beef-wheel-pm-underline {
+  stroke: var(--brs-accent-identity);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-dasharray: 0 4;
+}
+.beef-wheel-context {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  width: min(34rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1rem;
+  color: var(--ifm-font-color-base);
+  background: var(--ifm-background-surface-color);
+}
+.beef-wheel-context::backdrop {background: rgb(0 0 0 / 48%)}
+.beef-wheel-context-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .75rem;
+}
+.beef-wheel-context-header h4 {margin: 0}
+.beef-wheel-context > :last-child {margin-bottom: 0}
+.beef-wheel-context-system {
+  border-inline-start: .25rem solid var(--brs-accent-identity);
+  padding-inline-start: .5rem;
+  font-weight: 600;
+}
+.beef-wheel-mechanism:focus-visible .beef-wheel-segment, .beef-wheel-mechanism[aria-pressed=true] .beef-wheel-segment {stroke-width: 12}
+.food-wheel-material {display: block}

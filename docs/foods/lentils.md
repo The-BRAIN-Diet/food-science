@@ -288,7 +288,7 @@ Lentils provide plant protein, fibre, folate and non-haem iron. Whole lentils ge
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 50 g dry ingredient portion supplies about 240 µg folate and 3.26 mg iron on the dry panel. These figures do not represent measured retention after cooking.
+- **Portions & frequency.** A 50 g dry ingredient portion supplies about 240 µg of folate (73% of the EFSA adult population reference intake) and 3.26 mg of iron on the dry panel. These figures do not represent measured retention after cooking.
 
 </NutritionalGuidanceAndSafety>
 

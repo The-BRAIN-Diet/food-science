@@ -1,3 +1,4 @@
+import {wheelRibbon} from '../ribbon-presentation.mjs';
 const systems = ['BRS1', 'BRS2', 'BRS3', 'BRS4', 'BRS5', 'BRS6'];
 const interventionLabels = new Map([
   ['PM3-SOP-1', 'Vitamin C with non-haem iron'],
@@ -193,17 +194,7 @@ function assignFoodHomes(foods, substances) {
 const point = (radius, angle) => [radius * Math.cos(angle), radius * Math.sin(angle)];
 const coordinates = (radius, angle) => point(radius, angle).map(value => value.toFixed(2)).join(' ');
 const arc = (radius, a, b) => `A ${radius} ${radius} 0 ${Math.abs(b-a) > Math.PI ? 1 : 0} ${b > a ? 1 : 0} ${coordinates(radius,b)}`;
-const shortest = (a, b) => ((b - a + 3 * Math.PI) % tau) - Math.PI;
-
-function ribbon(outer, inner) {
-  const delta = shortest(outer, inner);
-  const departure = outer + delta * .22;
-  const arrival = outer + delta * .78;
-  const middle = (foodRadius + substanceRadius) / 2;
-  const outerControl = (foodRadius + middle) / 2;
-  const innerControl = substanceRadius + (middle - substanceRadius) * .4;
-  return `M ${coordinates(foodRadius,outer)} C ${coordinates(outerControl,outer)} ${coordinates(middle,departure)} ${coordinates(middle,departure)} ${arc(middle,departure,arrival)} C ${coordinates(middle,inner)} ${coordinates(innerControl,inner)} ${coordinates(substanceRadius,inner)}`;
-}
+const ribbon = (outer, inner) => wheelRibbon(outer, inner, foodRadius, substanceRadius);
 
 export function matchesPatternTarget(pattern, pair) {
   return pattern.targetSubstances.includes(pair.substance) &&

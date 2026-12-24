@@ -104,7 +104,7 @@ import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAn
 
 <FoodOverview>
 
-Rendered duck fat is used to roast vegetables and brown foods. The composition record reflects the rendered fat; it does not describe duck meat [[3]](#food-source-3).
+Rendered duck fat is a concentrated cooking fat. A teaspoon (about 5 g) supplies roughly 1.7 g of saturated fat in the reference sample. These values describe rendered fat rather than duck meat [[3]](#food-source-3).
 
 </FoodOverview>
 

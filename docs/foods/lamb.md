@@ -170,7 +170,7 @@ Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats i
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g portion weighed raw provides around 3.4 mg zinc and 2.3 µg vitamin B12 in the reference panel.
+- **Portions & frequency.** A 100 g portion weighed raw provides around 3.4 mg zinc and 2.3 µg of vitamin B12 (about 58% of the EFSA adult adequate intake) in the reference panel.
 
 - **Frequency and colorectal cancer risk.** Plain ground lamb remains red meat after mincing. IARC classifies red meat as probably carcinogenic to humans (Group 2A), and the strongest evidence links higher habitual intake to colorectal cancer [[9]](#food-source-9). If you eat red meat, the World Cancer Research Fund recommends limiting habitual intake to about three portions per week, equivalent to **350–500 g cooked weight in total across all red meats** [[10]](#food-source-10). IARC classifies processed meats such as bacon and ham as carcinogenic to humans (Group 1) [[9]](#food-source-9). The World Cancer Research Fund advises eating very little processed meat, if any. The BRAIN Diet excludes processed meats.
 

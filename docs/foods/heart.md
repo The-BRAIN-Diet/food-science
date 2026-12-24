@@ -88,6 +88,13 @@ nutrition_supplementary_sources:
     notes: Beef heart tissue
 protein_profile_note: Complete essential amino acid profile.
 substance_relationships:
+  - {"substance": "Vitamin B12", "substance_id": "vitamin-b12", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Vitamin B12 measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Food vitamin B12 amount. No derivation of active intracellular cobalamin, absorption or supplementation response."}
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Vitamin B6 measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Vitamin B2 measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Phosphorus measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Selenium measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
+  - {"substance": "Copper", "substance_id": "copper", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Copper measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Total copper. No absorbed delivery, enzyme occupancy or response above adequacy."}
+  - {"substance": "Zinc", "substance_id": "zinc", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Beef, variety meats and by-products, heart, raw", "source_url": "https://fdc.nal.usda.gov/food-details/168625/nutrients", "description": "Zinc measured in Beef, variety meats and by-products, heart, raw.", "material_limitations": "Total zinc. No quantification of bioavailability or site occupancy. Dietary provision cannot establish response above adequacy."}
   - substance: "Creatine"
     substance_id: "creatine"
     relationship: "contains"
@@ -128,12 +135,19 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodAminoAcidProfile, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from '@site/src/components/FoodPagePresentation';
 
 export const benefitServing = {grams: 100, preparation: "beef heart, weighed raw before cooking", observations: {
+    "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+    "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+    "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
+    "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
 }}
 
 <FoodOverview>
 
-Beef heart is an organ meat with a firm, muscular texture. It supplies protein, iron and vitamin B12. The page also records separate evidence on creatine and CoQ10 in defined materials [[1]](#food-source-1) [[2]](#food-source-2).
+Beef heart supplies protein, iron and substantial vitamin B12. A 100 g portion weighed raw provides about 8.55 µg of B12, just over twice the EFSA adult adequate intake. B12 helps maintain the insulation around nerve fibres. The page also records separate evidence on creatine and CoQ10 in defined materials [[1]](#food-source-1) [[2]](#food-source-2).
 
 </FoodOverview>
 
@@ -149,7 +163,9 @@ Beef heart is an organ meat with a firm, muscular texture. It supplies protein, 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g portion weighed raw provides about 4.3 mg iron, 8.55 µg vitamin B12 and 0.91 mg riboflavin on the beef-heart panel. Cook before serving and pair with vegetables or pulses to add fibre.
+- **Portions & frequency.** Cook the reference portion thoroughly and pair it with vegetables or pulses to add fibre. A portion weighed after cooking needs a cooked composition record.
+
+The 100 g raw-weight portion provides about 0.91 mg riboflavin, 57% of the EFSA adult population reference intake. Cells turn riboflavin into cofactors used in energy metabolism. Choose the raw or cooked panel according to when the portion is weighed. [Composition source](https://fdc.nal.usda.gov/food-details/168625/nutrients)
 
 </NutritionalGuidanceAndSafety>
 
@@ -180,6 +196,7 @@ Trim tough connective tissue before cooking.
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3", "BRS3-FM2-PM4::PM4-DIT-2"]}
   foodId={frontMatter.id}
   studyTopics={{'heart-creatine-provision': 'Creatine'}}
   studySummaries={{'heart-creatine-provision': 'Uncooked ox heart contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}
@@ -199,11 +216,19 @@ Trim tough connective tissue before cooking.
     detail: <p>Harris et al. reported 22.5 mmol/kg, approximately 295 mg per 100 g. The published ranking hold remains in place. The observation does not establish that eating the food changes tissue creatine or clinical outcomes.</p>,
   }]}
   serving={benefitServing}
-  principalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-1"]}
-  summaryBenefits={{"BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria release energy from food."}}
+  principalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-1", "BRS2-FM1-PM1::PM1-DIT-4", "BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 supplies the cofactor that works with folate to recycle homocysteine into methionine.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 provides precursors for PLP, which an enzyme uses to make dopamine from L-DOPA.",
+    "BRS4-FM1-PM1::PM1-DIT-3": "Riboflavin supplies a cofactor used by mitochondria as they transfer electrons and release energy from food.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+    "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme convert superoxide into hydrogen peroxide for further breakdown.",
+    "BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps maintain the structure of an antioxidant enzyme that handles superoxide.",
+"BRS4-FM1-PM1::PM1-DIT-1": "Iron helps mitochondria release energy from food."}}
   patternContributions={[
   {
-    "pattern": "protein-diversity",
+    "pattern": "protein-diversity", "complementaryWhenCovered": true,
     "explanation": "Heart adds another animal protein option within a varied diet that also includes plant protein sources."
   },
   {

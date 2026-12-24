@@ -120,7 +120,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Cacao nibs are pieces of cacao bean with a firm texture and bitter flavour. Origin and processing influence their flavanols.
+Cacao nibs are pieces of cacao bean that contain flavanols. Origin, fermentation and roasting affect their composition. A cocoa-powder measurement cannot tell you how much a serving of these nibs provides.
 
 </FoodOverview>
 

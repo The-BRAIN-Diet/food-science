@@ -80,6 +80,9 @@ nutrition_source:
   basis: per 100 g edible portion
   last_checked: '2026-08-15'
 substance_relationships:
+  - {"substance": "Vitamin B12", "substance_id": "vitamin-b12", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Egg, whole, raw, fresh", "source_url": "https://fdc.nal.usda.gov/food-details/171287/nutrients", "description": "Vitamin B12 measured in Egg, whole, raw, fresh.", "material_limitations": "Food vitamin B12 amount. No derivation of active intracellular cobalamin, absorption or supplementation response."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Egg, whole, raw, fresh", "source_url": "https://fdc.nal.usda.gov/food-details/171287/nutrients", "description": "Vitamin B2 measured in Egg, whole, raw, fresh.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Egg, whole, raw, fresh", "source_url": "https://fdc.nal.usda.gov/food-details/171287/nutrients", "description": "Phosphorus measured in Egg, whole, raw, fresh.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -371,6 +374,9 @@ import NutritionTable from "@site/src/components/NutritionTable";
 import {FoodOverview, FoodPageLeadSections, FoodNutrition, NutritionalGuidanceAndSafety, BiologicalContributions, FoodKeyNutritionalHighlights, FoodBenefitSummarySlot, FoodAminoAcidProfile} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 50, preparation: "whole egg, weighed raw before cooking", observations: {
+    "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
+    "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
   "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
@@ -395,6 +401,8 @@ Eggs supply protein and choline. Lutein and zeaxanthin are concentrated in the y
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** One large egg is about 50 g edible weight before cooking. The raw reference provides about 147 mg choline at that weight [[6]](#food-source-6); cooked weights and nutrient values can differ.
+
+One 50 g egg also provides about 99 mg phosphorus, around 18% of the EFSA adult adequate intake. Cells use absorbed phosphate in making ATP. A whole-egg serving combines the yolk’s micronutrients with protein from both the yolk and white. [Composition source](https://fdc.nal.usda.gov/food-details/171287/nutrients)
 - **Cooking safety (US FDA guidance).** For dishes that will be served raw or lightly cooked, use pasteurised shell eggs or pasteurised egg products, such as pasteurised yolk. Otherwise, cook shell eggs until the whites and yolks are firm. [FDA egg safety guidance](https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety).
 
 </NutritionalGuidanceAndSafety>
@@ -433,17 +441,21 @@ The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g
   foodId={frontMatter.id}
   patternContributions={[
   {
-    "pattern": "protein-diversity",
+    "pattern": "protein-diversity", "complementaryWhenCovered": true,
     "explanation": "Adds a protein option alongside pulses, fish and other foods."
   },
   {
-    "pattern": "one-carbon-and-phospholipid-support",
+    "pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true,
     "explanation": "Whole eggs contribute choline alongside other foods supplying folate and vitamin B12."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1"]}
+  principalRelationshipIds={["BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-1", "BRS1-FM1-PM1::PM1-DIT-1", "BRS2-FM1-PM1::PM1-DIT-4", "BRS4-FM1-PM1::PM1-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "Vitamin B12 supplies the cofactor that works with folate to recycle homocysteine into methionine.",
+    "BRS4-FM1-PM1::PM1-DIT-3": "Riboflavin supplies a cofactor used by mitochondria as they transfer electrons and release energy from food.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
 
   "BRS1-FM2-PM6::PM6-DIT-1": "Choline is used to make acetylcholine, a brain messenger involved in attention and memory.",

@@ -227,7 +227,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Even a small amount of anchovy used to season a meal can make a substantial omega-3 contribution. About {benefitServing.grams} g of drained canned fillets supplies around {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, more than the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). It also adds about 550 mg sodium (about 1.4 g salt equivalent), so taste the dish before adding salt. The same portion provides about 3 mg niacin and 35 mg calcium [[4]](#food-source-4).
+- **Portions & frequency.** Even a small amount of anchovy used to season a meal can make a substantial omega-3 contribution. About {benefitServing.grams} g of drained canned fillets supplies around {Math.round(omega3Serving.amountMg)} mg of EPA plus DHA, more than the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[4]](#food-source-4). It also adds about 550 mg sodium (28% of EFSA’s safe and adequate intake for adults), so taste the dish before adding salt. The same portion provides about 3 mg niacin and 35 mg calcium [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 
@@ -265,6 +265,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
   "BRS3-FM2-PM4::PM4-DIT-1": "The body uses selenium to make proteins that help protect cells from oxidative damage.",
   }}

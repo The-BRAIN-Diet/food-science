@@ -165,7 +165,7 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 80 g raw portion provides about 29 mg vitamin C. Use preparation-matched values for cooked or fermented cabbage.
+- **Portions & frequency.** An 80 g raw portion provides about 29 mg of vitamin C, around 26–31% of the EFSA adult population reference intake. Use preparation-matched values for cooked or fermented cabbage.
 
 </NutritionalGuidanceAndSafety>
 

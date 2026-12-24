@@ -151,7 +151,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Carrots bring sweetness and orange carotenoids to meals. Beta-carotene from carrots can contribute to vitamin A provision.
+Orange carrots contain beta-carotene, the pigment that gives them their colour. The body can convert some of it into vitamin A, which supports normal vision.
 
 </FoodOverview>
 

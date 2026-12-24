@@ -141,6 +141,14 @@ nutrition_supplementary_sources:
     public_display: "table"
     evidence_status: "supported"
 substance_relationships:
+  - {"substance": "Vitamin B12", "substance_id": "vitamin-b12", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Vitamin B12 in the USDA raw Atlantic reference fish.", "material_limitations": "Food vitamin B12 amount. No derivation of active intracellular cobalamin, absorption or supplementation response. USDA SR28 NDB 15046, nutrient 418, source code 1 (analytical or derived from analytical), 9 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Vitamin B6 in the USDA raw Atlantic reference fish.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response. USDA SR28 NDB 15046, nutrient 415, source code 1 (analytical or derived from analytical), 16 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Phosphorus in the USDA raw Atlantic reference fish.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold. USDA SR28 NDB 15046, nutrient 305, source code 1 (analytical or derived from analytical), 8 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Vitamin B2", "substance_id": "vitamin-b2", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Vitamin B2 in the USDA raw Atlantic reference fish.", "material_limitations": "Dietary riboflavin. Limit to precursor supply. No direct FAD/FMN measurement or response above adequacy. USDA SR28 NDB 15046, nutrient 405, source code 1 (analytical or derived from analytical), 7 data point(s). Original study and laboratory methods are unavailable."}
+  - {"substance": "Iron", "substance_id": "iron", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Iron in the USDA raw Atlantic reference fish.", "material_limitations": "Total iron. Haem and non-haem fractions and absorption are not established by this observation. USDA SR28 NDB 15046, nutrient 303, source code 1 (analytical or derived from analytical), 3 data point(s). Original study and laboratory methods are unavailable. Independent UK and Norwegian values are lower. Retain the USDA composition and unranked scientific bindings without public matrix selection."}
+  - {"substance": "Magnesium", "substance_id": "magnesium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Magnesium in the USDA raw Atlantic reference fish.", "material_limitations": "Total magnesium. No free Mg²⁺ at the reaction site, tissue delivery or change in catalytic flux. USDA SR28 NDB 15046, nutrient 304, source code 1 (analytical or derived from analytical), 1 data point(s). Original study and laboratory methods are unavailable. Separate UK raw flesh composite: 37 mg/100 g compared with USDA 76 mg/100 g."}
+  - {"substance": "Potassium", "substance_id": "potassium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA SR Legacy with SR28 analytical provenance", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Potassium in the USDA raw Atlantic reference fish.", "material_limitations": "Total potassium. No measure of free K⁺ at the catalytic site or of downstream response. USDA SR28 NDB 15046, nutrient 306, source code 1 (analytical or derived from analytical), 10 data point(s). Original study and laboratory methods are unavailable. The exact 112 g serving gives 10.048% of the adult AI."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Fish, mackerel, Atlantic, raw", "source_url": "https://fdc.nal.usda.gov/food-details/175119/nutrients", "description": "Selenium measured in Fish, mackerel, Atlantic, raw.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -242,6 +250,13 @@ export const benefitServing = {
   preparation: 'Fish, mackerel, Atlantic, raw',
   portionSource: {kind: 'source-derived', record: 'usda-fdc:175119', portionId: '95677'},
   observations: {
+    "Vitamin B12 (cobalamin)": {value: 8.71, unit: "µg"},
+    "Vitamin B6": {value: 0.399, unit: "mg"},
+    "Phosphorus": {value: 217.0, unit: "mg"},
+    "Vitamin B2": {value: 0.312, unit: "mg"},
+    "Magnesium": {value: 76.0, unit: "mg"},
+    "Potassium": {value: 314.0, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
     DHA: {value: frontMatter.nutrition_per_100g.dha_mg, unit: 'mg'},
     EPA: {value: frontMatter.nutrition_per_100g.epa_mg, unit: 'mg'},
   },
@@ -253,7 +268,7 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 <FoodKeyNutritionalHighlights>
 
-- **Product differences.** The panel describes Atlantic mackerel. Other species and cured or smoked products differ in composition, including salt.
+- **Vitamin B12.** The 112 g raw Atlantic fillet supplies about 9.8 µg, around 244% of the EFSA adult adequate intake. Cells use B12 in one-carbon metabolism, which helps recycle homocysteine into methionine. [[5]](#food-source-5)
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 
@@ -267,6 +282,7 @@ Atlantic mackerel provides all nine indispensable amino acids.
 
 - **Portions & frequency.** An Atlantic mackerel fillet is a concentrated source of marine omega-3s. The reference fillet ({benefitServing.grams} g edible weight before cooking) supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA and DHA combined, roughly ten times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). That makes it a substantial contribution in a varied seafood rotation. Use a matching record for fillets weighed after cooking or smoking.
 
+The 112 g raw Atlantic fillet also provides around 49 µg selenium, 71% of the EFSA adult adequate intake. Selenium supports enzymes that help clear peroxides. Keep the raw fillet comparison separate from smoked and cooked preparations. [Composition source](https://fdc.nal.usda.gov/food-details/175119/nutrients)
 
 - **Species and mercury.** Excessive methylmercury exposure can harm the developing brain and nervous system. Check the species on the label. For children and anyone planning pregnancy, pregnant or breastfeeding, US FDA and EPA advice lists Atlantic mackerel among the lower-mercury choices and king mackerel among fish to avoid. Follow local fish advice. [FDA and EPA fish advice](https://www.fda.gov/food/consumers/advice-about-eating-fish)
 
@@ -286,7 +302,7 @@ Atlantic mackerel provides all nine indispensable amino acids.
 ### Preparation
 
 - Bake, steam or stew the fillet.
-- Use mackerel in modest portions within meals that also contain vegetables and whole grains, so the oily fish contributes marine omega-3s and B12 without dominating total energy or saturated fat intake.
+- Serve baked mackerel with greens and whole grains.
 
 </section>
 
@@ -306,6 +322,10 @@ Atlantic mackerel provides all nine indispensable amino acids.
 
 <BiologicalContributions
   patternContributions={[
+  {"pattern": "protein-diversity", "complementaryWhenCovered": true, "explanation": "Mackerel supplies all nine indispensable amino acids. Beans add another protein source and fibre to the same meal."},
+  {"pattern": "one-carbon-and-phospholipid-support", "complementaryWhenCovered": true, "explanation": "Pair mackerel with lentils or leafy greens to add folate alongside the fish’s vitamin B12 and B6."},
+  {"pattern": "mitochondrial-nutrient-complementarity", "complementaryWhenCovered": true, "explanation": "Mackerel supplies riboflavin for flavin cofactors and phosphorus for ATP. Whole grains or pulses can bring magnesium alongside those nutrients."},
+
   {
     "pattern": "marine-foods",
     "complementaryWhenCovered": true,
@@ -314,12 +334,22 @@ Atlantic mackerel provides all nine indispensable amino acids.
 ]}
   foodId={frontMatter.id}
   serving={benefitServing}
-  principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1', 'BRS3-FM3-PM8::PM8-DIT-1']}
+  principalRelationshipIds={['BRS1-FM3-PM7::PM7-DIT-1', 'BRS3-FM3-PM8::PM8-DIT-1', "BRS3-FM2-PM4::PM4-DIT-1", "BRS2-FM1-PM1::PM1-DIT-4", "BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6"]}
   consolidateByPm
   supportingPms={{
     'BRS1-FM3-PM7::PM7-DIT-1': ['BRS1-FM5-PM12'],
   }}
+  additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM"]}
   summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "The body converts dietary vitamin B12 into cofactors used in one-carbon metabolism, including recycling homocysteine into methionine.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "The body converts dietary vitamin B6 into PLP, which helps enzymes make neurotransmitters and process amino acids, including homocysteine.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed phosphate contributes to the supply that cells use to make ATP, which provides energy for cellular work.",
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-VITAMIN-B2": "The body converts riboflavin into flavin cofactors used in energy metabolism and antioxidant recycling.",
+    "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps stabilise ATP and supports enzymes involved in methyl-group metabolism. The USDA value comes from one data point. A separate UK composite provided about 41 mg per 112 g, around 12% of the conservative adult adequate intake.",
+    "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM": "Cells use potassium gradients for electrical signalling. Potassium also supports the enzyme that makes SAM, a methyl-group donor.",
+
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+
     'BRS1-FM3-PM7::PM7-DIT-1': 'DHA forms part of the fats in nerve-cell membranes, where proteins that carry signals sit.',
     'BRS3-FM3-PM8::PM8-DIT-1': 'EPA provides a starting material for signals that help regulate and resolve inflammation.',
   }}

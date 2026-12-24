@@ -104,3 +104,7 @@ Follow [system/presentation-change-control.md](system/presentation-change-contro
 ## Canonical science and generated views
 
 Follow [canonical scientific projections](system/canonical-scientific-projections.md) for all future PM creation, revision, presentation generation and release. One current mission lives in PM frontmatter; projections derive it. Preserve historical assessments and canonical scientific decisions. Public explanatory prose may expand explanation but not conclusions. Run consistency tests and report conflicting source records before publication.
+
+## Food editorial acceptance
+
+Reuse the successful S–U prospective editorial acceptance method and its preserved V–Z execution for every food task, including targeted scientific recovery. Read both canonical food standards and consult the ten approved reference pages. Before drafting, assess the complete food, its preparation-matched composition and realistic serving, applicable adult EFSA comparisons, physiological relevance, practical complementarity, safety and all eight dietary patterns. Apply Fact → Why → Relevance across the page. Record per-food calculations, provenance, all eight pattern decisions and justified omissions. Record scientific, editorial and technical acceptance separately and verify desktop and mobile in the cumulative preview before owner review.

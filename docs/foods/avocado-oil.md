@@ -103,7 +103,7 @@ Like olive oil, avocado oil is rich in oleic acid. Its fatty-acid profile typica
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** One tablespoon (about 14 g in the USDA record) is an illustrative amount for a dressing or for sharing over vegetables. Using the published cold-pressed range, it would provide about 1.0–2.7 mg alpha-tocopherol, around 8–20% of the EFSA adult adequate intake for men and 9–24% for women. An oil within the Codex crude-oil sterol range would contribute 42–105 mg total sterols per tablespoon. Cholesterol-lowering trials assessed daily intakes of 1,500–2,400 mg of plant sterols or stanols, well above this illustration [[5]](#food-source-5) [[6]](#food-source-6) [[8]](#food-source-8) [[11]](#food-source-11) [[12]](#food-source-12).
+- **Portions & frequency.** One tablespoon (about 14 g in the USDA record) is an illustrative amount for a dressing or for sharing over vegetables. Using the published cold-pressed range, it would provide about 1.0–2.7 mg alpha-tocopherol, around 8–20% of the EFSA adult adequate intake for men and 9–24% for women. An oil within the Codex crude-oil sterol range would contribute 42–105 mg total sterols per tablespoon. Cholesterol-lowering trials assessed daily intakes of 1,500–2,400 mg of plant sterols or stanols, well above this illustration. These ranges do not establish that a generic tablespoon reaches the vitamin E selection threshold or lowers cholesterol [[5]](#food-source-5) [[6]](#food-source-6) [[8]](#food-source-8) [[11]](#food-source-11) [[12]](#food-source-12).
 - **Choosing and storing.** Use a flavourful unrefined oil for dressings or a milder refined grade if preferred for cooking. Follow the producer’s heat guidance and keep the bottle tightly closed, away from light and heat. A high smoke point alone does not establish how well an oil resists oxidation; in one small comparison, the sampled avocado oils had shorter oxidative induction times than the sampled extra virgin olive oils under the study’s accelerated test conditions [[3]](#food-source-3) [[8]](#food-source-8) [[10]](#food-source-10).
 
 </NutritionalGuidanceAndSafety>
@@ -193,6 +193,7 @@ Rodríguez-Juan and colleagues found 27.36–292.27 mg/kg alpha-tocopherol acros
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   studyTopics={{'avocado-oil-salad-carotenoids': 'Carotenoid absorption from salad'}}
   studySummaries={{'avocado-oil-salad-carotenoids': 'Adding avocado oil to the tested salad helped people absorb more lutein, alpha-carotene and beta-carotene from the meal.'}}
@@ -219,18 +220,8 @@ Rodríguez-Juan and colleagues found 27.36–292.27 mg/kg alpha-tocopherol acros
     pattern: 'antioxidant-network-support',
     explanation: 'Alpha-tocopherol in avocado oil contributes to protection of membrane lipids from oxidation. Using the oil with vitamin C-rich peppers or tomatoes brings complementary antioxidant nutrients into the same meal.',
   }]}
->
+/>
 
-<details>
-
-<summary>Vitamin E, sterols and carotenoid absorption</summary>
-
-- The existing [BRS3 vitamin E relationship](/docs/biological-targets/brs3/fm2/brs3-fm2-pm5-lipid-peroxidation-control) concerns limiting lipid oxidation in membranes. The oil’s alpha-tocopherol varies by product. The available ranges do not establish a qualifying amount for a generic serving.
-- Plant sterols compete with cholesterol during intestinal absorption. Avocado oil’s naturally occurring sterols contribute to intake; this serving has no demonstrated cholesterol-lowering effect [[12]](#food-source-12).
-
-</details>
-
-</BiologicalContributions>
 
 ## References
 

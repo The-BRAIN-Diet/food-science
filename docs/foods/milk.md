@@ -76,6 +76,7 @@ main_image: /img/foods/milk/milk_medium.webp
 legacy_list_image: /img/foods/milk/milk_thumb.webp
 legacy_main_image: /img/foods/milk/milk_medium.webp
 substance_relationships:
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Milk, whole, 3.25% milkfat, with added vitamin D", "source_url": "https://fdc.nal.usda.gov/food-details/171265/nutrients", "description": "Selenium measured in Milk, whole, 3.25% milkfat, with added vitamin D.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
   - substance: Tyrosine
     substance_id: tyrosine
     relationship: contains
@@ -373,6 +374,7 @@ export const benefitServing = {
   preparation: 'Milk, whole, 3.25% milkfat, with added vitamin D',
   portionSource: {kind: 'source-derived', record: 'usda-fdc:171265', portionId: '88314'},
   observations: {
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
     'Indispensable amino-acid supply': {value: frontMatter.nutrition_per_100g.protein_g, unit: 'g protein'},
     'Vitamin B12 (cobalamin)': {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: 'µg'},
     'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
@@ -396,6 +398,8 @@ Milk protein provides all essential amino acids and is used as a high-quality re
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** The 244 g cup refers to whole cow’s milk with 3.25% milk fat and added vitamin D. Check fortification on your own product. Lactose-free dairy and plant drinks should be compared using their own panels [[3]](#food-source-3).
+
+The 244 g reference cup also provides about 9 µg selenium, around 13% of the EFSA adult adequate intake. Selenium supports enzymes that help clear peroxides. The amount belongs to this whole-milk panel, so use the matching record for other milk products. [Composition source](https://fdc.nal.usda.gov/food-details/171265/nutrients)
 
 </NutritionalGuidanceAndSafety>
 
@@ -425,23 +429,21 @@ Milk protein provides all essential amino acids and is used as a high-quality re
     'BRS1-FM1-PM1::PM1-DIT-1',
     'BRS2-FM1-PM1::PM1-DIT-4',
     'BRS3-FM2-PM6::PM6-DIT-3',
-    'BRS4-FM1-PM1::PM1-DIT-6',
-  ]}
+    'BRS4-FM1-PM1::PM1-DIT-6', "BRS3-FM2-PM4::PM4-DIT-1"]}
   consolidateByPm
   supportingPms={{
     'BRS2-FM1-PM1::PM1-DIT-4': ['BRS2-FM1-PM4'],
   }}
   summaryBenefits={{
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+
     'BRS1-FM1-PM1::PM1-DIT-1': 'Milk protein supplies all nine amino acids the body must obtain from food. Some also supply building blocks for brain messengers.',
     'BRS2-FM1-PM1::PM1-DIT-4': 'Vitamin B12 works with folate to recycle homocysteine into methionine. Cells use methionine in processes that help regulate how they function.',
     'BRS3-FM2-PM6::PM6-DIT-3': 'Riboflavin helps cells recycle glutathione so it can continue protecting them against oxidative damage.',
     'BRS4-FM1-PM1::PM1-DIT-6': 'Cells use phosphate to make ATP, which supplies energy for processes such as transport and movement.',
   }}
->
+/>
 
-**Riboflavin across biological systems.** Cells use riboflavin to make flavin cofactors that help enzymes work. These cofactors support the breakdown of messengers such as [dopamine](/docs/biological-targets/brs1/fm1/brs1-fm1-pm3-dopaminergic-signalling-regulation), [noradrenaline](/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation) and [serotonin](/docs/biological-targets/brs1/fm1/brs1-fm1-pm5-serotonergic-signalling-regulation). They also contribute to [recycling homocysteine](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation), [the methionine cycle](/docs/biological-targets/brs2/fm1/brs2-fm1-pm4-methionine-cycle-flux), [mitochondrial electron transfer](/docs/biological-targets/brs4/fm1/brs4-fm1-pm1-electron-transport-chain-function) and [making coenzyme Q](/docs/biological-targets/brs4/fm1/brs4-fm1-pm10-coenzyme-q-biosynthesis-and-pool-availability). These are roles of the same riboflavin supply.
-
-</BiologicalContributions>
 
 ## References
 

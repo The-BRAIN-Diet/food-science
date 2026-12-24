@@ -280,7 +280,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Unsweetened cocoa powder brings chocolate flavour without the added sugar of many drinking mixes. It contains cocoa flavanols, and alkalisation can change their concentration.
+Unsweetened cocoa powder contains flavanols. Alkalisation can change the amount that remains, so the generic powder panel cannot tell you the flavanol content of a particular product. The panel describes plain cocoa powder, separate from cacao nibs and sweetened drinking mixes.
 
 </FoodOverview>
 

@@ -280,6 +280,8 @@ White onions contain fermentable carbohydrates that gut bacteria can use. Fermen
 
 <NutritionTable details={frontMatter} />
 
+**Carbohydrate and lipid measurements.** Analysis of white onion identified oligosaccharides without establishing an inulin amount or estimating butyrate formation from a serving [[3]](#food-source-3). The USDA phosphatidylcholine observation measures its choline moiety; it does not quantify the mass of intact phosphatidylcholine [[4]](#food-source-4).
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -294,13 +296,8 @@ White onions contain fermentable carbohydrates that gut bacteria can use. Fermen
     "explanation": "Onion quercetin compounds complement the different polyphenols found in berries and greens."
   }
 ]}
->
+/>
 
-**Carbohydrate identity.** Analysis of white onion identified oligosaccharides [[3]](#food-source-3). It did not establish an inulin amount or estimate how much butyrate gut bacteria would produce from a serving.
-
-**Vitamin C and phosphatidylcholine.** Vitamin C participates in [noradrenaline synthesis](/docs/biological-targets/brs1/fm1/brs1-fm1-pm4-noradrenergic-signalling-attention-executive-modulation) and [vitamin E recycling](/docs/biological-targets/brs3/fm2/brs3-fm2-pm6-antioxidant-network-recycling). The USDA onion phosphatidylcholine record measures the choline portion of the molecule [[4]](#food-source-4). The [acetylcholine](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support) and [phosphatidylcholine formation](/docs/biological-targets/brs2/fm3/brs2-fm3-pm7-phosphatidylcholine-formation) links describe the roles of choline derived from dietary phospholipids. The onion record does not quantify intact phosphatidylcholine in a serving.
-
-</BiologicalContributions>
 
 ## References
 

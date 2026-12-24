@@ -138,7 +138,7 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 60 mg of magnesium before preparation losses. The cooked weight depends on how much water the grain absorbs.
+- **Portions & frequency.** A 45 g dry portion, weighed before cooking, supplies about 60 mg of magnesium before preparation losses (17–20% of the EFSA adult adequate intake). The cooked weight depends on how much water the grain absorbs.
 
 </NutritionalGuidanceAndSafety>
 

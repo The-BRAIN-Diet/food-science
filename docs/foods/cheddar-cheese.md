@@ -252,7 +252,7 @@ Animal cheese provides a **complete** essential amino acid profile with high dig
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 30 g portion provides about 6.9 g protein and 213 mg calcium. It also provides about 196 mg sodium and 5.7 g saturated fat.
+- **Portions & frequency.** A 30 g portion provides about 6.9 g of protein and 213 mg of calcium (22% of the EFSA population reference intake for adults aged 25 and over). It also supplies 196 mg of sodium (about 10% of EFSA’s safe and adequate intake for adults) and 5.7 g of saturated fat.
 
 </NutritionalGuidanceAndSafety>
 

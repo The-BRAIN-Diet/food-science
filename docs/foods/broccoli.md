@@ -534,7 +534,7 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
     contribution: 'In the tested preparations, adding active mustard powder to cooked broccoli increased sulforaphane formation in the food.',
     status: 'Admitted preparation practice · Food formation',
     evidence: <><a href="/docs/biological-targets/brs3/fm2/brs3-fm2-pm3-nrf2-are-antioxidant-activation/#mustard-with-cooked-broccoli">Read the PM evidence</a>{' · '}<a href="#food-source-4">Food source</a></>,
-    detail: <p>This finding concerns sulforaphane formed in the tested broccoli. Urinary metabolite exposure is assessed separately. The study does not establish a health outcome or a typical serving amount.</p>,
+    detail: <p>In the cooked-floret comparison, adding 1 g brown mustard powder increased measured sulforaphane from 1.06 to 8.58 µmol/g dry weight <a href="#food-source-4">[4]</a>. A separate experiment using 2% mustard powder measured an increase from 0.58 to 10.90 µmol/g dry weight <a href="#food-source-6">[6]</a>. Food formation and urinary metabolite exposure are separate outcomes. Neither comparison establishes a clinical effect or an amount for a typical serving.</p>,
   }]}
   principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}
   patternContributions={[
@@ -556,14 +556,8 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
     "BRS2-FM1-PM1::PM1-DIT-2": "Folate works with vitamin B12 in one-carbon metabolism.",
     "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps maintain the body\u2019s antioxidant defences."
   }}
->
+/>
 
-### Mustard powder and sulforaphane formation
-
-
-Adding active mustard seed powder after cooking increased measured sulforaphane formation in separate broccoli preparations. One cooked comparison rose from 1.06 to 8.58 µmol/g dry weight, while a separate experiment using 2% mustard powder rose from 0.58 to 10.90 µmol/g dry weight. The amounts apply to the respective preparations. Food sulforaphane formation and urinary metabolite exposure are assessed separately. [Okunade et al.](https://pubmed.ncbi.nlm.nih.gov/29806738/) · [Abukhabta et al.](#food-source-6)
-
-</BiologicalContributions>
 
 ## References
 <span id="food-source-1" />

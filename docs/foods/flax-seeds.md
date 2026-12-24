@@ -246,9 +246,10 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
     "explanation": "Adds a seed with a different fibre profile alongside grains, fruit and pulses."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS3-FM2-PM4::PM4-DIT-4": "Manganese is part of mitochondrial superoxide dismutase, which converts superoxide to hydrogen peroxide for further processing.",
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules."
 }}
 />

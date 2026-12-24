@@ -289,6 +289,7 @@ const reviewedPanelPairs = {
   cashews: ['plain cashews', 'Nuts, cashew nuts, raw', 170162],
   'cheddar-cheese': ['Cheddar cheese', "Cheese, cheddar (Includes foods for USDA's Food Distribution Program)", 173414],
   chickpeas: ['chickpeas, weighed dry before cooking', 'Chickpeas (garbanzo beans, bengal gram), mature seeds, raw', 173756],
+  'dark-chocolate': ['Chocolate, dark, 70-85% cacao solids', 'Chocolate, dark, 70-85% cacao solids', 170273],
   'flax-seeds': ['flax seeds, weighed before milling or cooking', 'Seeds, flaxseed', 169414],
   'kidney-beans': ['kidney beans, weighed dry before cooking', 'Beans, kidney, all types, mature seeds, raw', 175193],
   lentils: ['lentils, weighed dry before cooking', 'Lentils, raw', 172420],
@@ -401,18 +402,28 @@ function selectedServingAssessment(relationship, page, slug) {
   const panel = reviewedPanelPairs[slug];
   const reviewedPair = panelSourceIdentity(source) === panel?.[2] ? panel : undefined;
   const matchesPreparation = servingPreparationMatches(page.preparation, source?.food_name, reviewedPair);
+  const verifiedEngevitaLabel = slug === 'nutritional-yeast' && page.grams === 5 &&
+    source?.database === 'Marigold Health Foods label' &&
+    source?.food_name === 'Marigold Engevita Nutritional Yeast Flakes with B12, dried inactive Saccharomyces cerevisiae' &&
+    source?.source_url === 'https://www.marigoldhealthfoods.co.uk/engevita' &&
+    source?.source_reference === '#food-source-3' &&
+    source?.basis === 'per 100 g dry product; the label serving is 5 g' &&
+    page.preparation === source.food_name;
   const verifiedObservation = relationship.foods.flatMap(food => food.observations ?? []).some(observation =>
     (source?.fdc_id != null || Boolean(source?.source_url && observation.nutrition_source?.source_url === source.source_url &&
       observation.nutrition_source?.database === source.database)) &&
     observation.verified && observation.record === `docs/foods/${slug}.md#nutrition_per_100g/${key}` &&
-    observation.value === authored?.value && observation.basis === 'per 100 g edible portion' &&
+    observation.value === authored?.value &&
+    (observation.basis === 'per 100 g edible portion' ||
+      (verifiedEngevitaLabel && observation.basis === source.basis &&
+        observation.source_url === source.source_url && observation.source_reference === source.source_reference)) &&
     observation.nutrition_source?.fdc_id === source?.fdc_id &&
     observation.nutrition_source?.food_name === source?.food_name);
   // Brazil nuts have an admitted presence edge and a separately cited USDA amount.
   const citedBrazilNutPanel = slug === 'brazil-nuts' && key === 'selenium_ug' &&
     source?.fdc_id === 170569 && reviewedPair && page.grams === 5 &&
     authored?.value === 1917 && page.content.includes('#usda_brazil_nuts_170569');
-  if (authored?.mainKey === key && source?.basis === 'per 100 g edible portion' &&
+  if (authored?.mainKey === key && (source?.basis === 'per 100 g edible portion' || verifiedEngevitaLabel) &&
       matchesPreparation && portionSourceMatches(page, slug, source, source.food_name, reviewedPair) &&
       (verifiedObservation || citedBrazilNutPanel) && Number.isFinite(authored.value)) {
     if (name === 'Vitamin A' && (authored.vitaminAForm !== undefined ||

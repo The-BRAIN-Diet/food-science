@@ -168,7 +168,7 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use miso as a seasoning and taste before adding salt. An illustrative 10 g portion from the composition panel contains about 373 mg sodium. Check the label for your paste because sodium varies between products.
+- **Portions & frequency.** Use miso as a seasoning and taste before adding salt. An illustrative 10 g portion from the composition panel contains about 373 mg sodium, or 19% of [EFSA’s safe and adequate intake for adults](https://doi.org/10.2903/j.efsa.2019.5778) (2 g/day). Check the label for your paste because sodium varies between products.
 
 </NutritionalGuidanceAndSafety>
 
@@ -196,6 +196,8 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
 
 <NutritionTable details={frontMatter} />
 
+**L-carnitine in the tested paste.** Furusho and colleagues measured free L-carnitine in Japanese rice-koji miso [[5]](#food-source-5). The measurement does not establish an amount for the 10 g serving of a different paste or an effect of eating it.
+
 </FoodNutrition>
 
 <BiologicalContributions
@@ -206,13 +208,8 @@ Miso provide a relatively complete plant protein (higher in lysine than most gra
     "explanation": "Miso adds fermented soybean paste in condiment-sized amounts. Salt content and preparation matter."
   }
 ]}
->
+/>
 
-**Sodium in context.** The paste contributes sodium even when used as a seasoning. Sodium gradients help cells [take up choline](/docs/biological-targets/brs1/fm2/brs1-fm2-pm6-acetylcholine-synthesis-support), [transport a form of DHA](/docs/biological-targets/brs1/fm3/brs1-fm3-pm7-neuronal-membrane-dha-incorporation) and [clear glutamate](/docs/biological-targets/brs1/fm4/brs1-fm4-pm10-glutamate-clearance-and-recycling). These mechanisms do not show that consuming more sodium improves these functions.
-
-**L-carnitine in the tested paste.** Furusho and colleagues measured free L-carnitine in a Japanese rice-koji miso sample [[5]](#food-source-5). L-carnitine participates in [transporting long-chain fatty acids into mitochondria](/docs/biological-targets/brs4/fm3/brs4-fm3-pm6-carnitine-mediated-fat-transport). The sample measurement does not establish an amount for the 10 g serving of a different paste or an effect of eating it.
-
-</BiologicalContributions>
 
 ## References
 

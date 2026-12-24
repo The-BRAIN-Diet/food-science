@@ -255,6 +255,7 @@ In the tested green Primens variety, the basal spear by-product and edible spear
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   patternContributions={[
     {
       "pattern": "plant-diversity",

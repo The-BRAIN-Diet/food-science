@@ -73,7 +73,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Dandelion greens are bitter leaves that can add variety to salads and cooked greens. The raw leaf record contains fibre, carotenoids and vitamin K [[3]](#food-source-3).
+Dandelion greens supply vitamin K, which the body uses to make proteins involved in normal blood clotting. The raw leaves also contain fibre and carotenoids [[3]](#food-source-3).
 
 </FoodOverview>
 

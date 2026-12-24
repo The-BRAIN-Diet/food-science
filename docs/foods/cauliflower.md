@@ -226,7 +226,7 @@ Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 80 g raw portion provides about 39 mg vitamin C. A cooked portion needs a cooked composition record.
+- **Portions & frequency.** An 80 g raw portion provides about 39 mg of vitamin C, around 35–41% of the EFSA adult population reference intake. A cooked portion needs a cooked composition record.
 
 </NutritionalGuidanceAndSafety>
 

@@ -137,6 +137,13 @@ food_page_layout: integrated
 
 import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodAminoAcidProfile, FoodKeyNutritionalHighlights, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
+export const benefitServing = {grams: 5, preparation: "Marigold Engevita Nutritional Yeast Flakes with B12, dried inactive Saccharomyces cerevisiae", portionSource: {kind: "illustrative"}, observations: {
+  "Vitamin B12 (cobalamin)": {value: frontMatter.nutrition_per_100g.vitamin_b12_ug, unit: "µg"},
+  "Vitamin B2 (riboflavin)": {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: "mg"},
+  "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+  "Zinc": {value: frontMatter.nutrition_per_100g.zinc_mg, unit: "mg"},
+}}
+
 <FoodOverview>
 
 A 5 g sprinkle of Marigold Engevita nutritional yeast with added B12 provides 2.2 µg, about 55% of the EFSA adult adequate intake. Vitamin B12 helps maintain myelin, the protective insulation around nerve fibres. Fortification can make this a useful source when animal foods are absent from the diet. Check the label, as unfortified nutritional yeast has a different profile.
@@ -186,6 +193,8 @@ Nutritional Yeast contribute plant protein. Pair with complementary protein sour
 
 <FoodRecipes tag="Nutritional Yeast" withHeading />
 
+<FoodBenefitSummarySlot />
+
 ## Substances
 
 <FoodSubstancesFromTable details={frontMatter} initiallyOpen={false} />
@@ -194,17 +203,21 @@ Nutritional Yeast contribute plant protein. Pair with complementary protein sour
 
 <NutritionTable details={frontMatter} />
 
+**Added B12 in the named product.** Marigold Engevita flakes with added B12 declare cyanocobalamin at 44 µg per 100 g of dry product, or 2.2 µg in a 5 g serving [[3]](#food-source-3). Check other products separately.
+
 </FoodNutrition>
 
 <BiologicalContributions
   foodId={frontMatter.id}
->
-
-**Added B12 in the named product.** The Marigold Engevita label for flakes with added B12 declares cyanocobalamin at 44 µg per 100 g of dry product, or 2.2 µg in its 5 g serving [[3]](#food-source-3). Other fortified formulations and unfortified flakes have their own composition.
-
-**What vitamin B12 does.** Cells convert dietary cobalamin into a cofactor for [homocysteine remethylation](/docs/biological-targets/brs2/fm1/brs2-fm1-pm1-folate-b12-dependent-homocysteine-remethylation). The label measures provision from a specified formulation. It does not measure a change in this pathway after eating the flakes.
-
-</BiologicalContributions>
+  serving={benefitServing}
+  summaryBenefits={{
+    "BRS2-FM1-PM1::PM1-DIT-4": "Added vitamin B12 helps an enzyme recycle homocysteine into methionine for methylation reactions.",
+    "BRS4-FM1-PM1::PM1-DIT-3": "Added riboflavin supplies the building blocks for cofactors that transfer electrons during cellular energy production.",
+    "BRS1-FM1-PM3::PM3-DIT-3": "The body converts vitamin B6 into PLP, which helps enzymes make chemical messengers including dopamine.",
+    "BRS3-FM2-PM4::PM4-DIT-2": "Zinc helps stabilise an antioxidant enzyme that protects cells from oxidative damage.",
+  }}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-4", "BRS4-FM1-PM1::PM1-DIT-3", "BRS1-FM1-PM3::PM3-DIT-3", "BRS3-FM2-PM4::PM4-DIT-2"]}
+/>
 
 ## References
 

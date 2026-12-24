@@ -158,6 +158,7 @@ food_page_layout: integrated
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 20, preparation: "chia seeds, weighed dry", observations: {
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
   "Magnesium": {value: frontMatter.nutrition_per_100g.magnesium_mg, unit: "mg"},
   "Manganese": {value: frontMatter.nutrition_per_100g.manganese_mg, unit: "mg"},
 }}
@@ -193,7 +194,7 @@ Use chia alongside a variety of protein foods.
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 20 g dry portion mixed into food provides about 6.9 g fibre, 3.6 g ALA and 67 mg magnesium. ALA is counted separately from EPA and DHA.
+- **Portions & frequency.** A 20 g dry portion mixed into food provides about 6.9 g of fibre (28% of the EFSA adult adequate intake), 3.6 g of ALA and 67 mg of magnesium (19–22% of its adult adequate intake). ALA is counted separately from EPA and DHA.
 
 </NutritionalGuidanceAndSafety>
 
@@ -236,9 +237,10 @@ Use chia alongside a variety of protein foods.
     "explanation": "Chia adds seed fibre alongside the different fibres in fruit, oats and pulses."
   }
 ]}
-  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM", "BRS3-FM2-PM4::PM4-DIT-4", "BRS4-FM1-PM1::PM1-DIT-6"]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus in food contributes to the phosphate supply. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work. Some phosphorus in this food is bound in phytate.",
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps an enzyme break down dopamine and related signalling molecules.",
   "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps a mitochondrial antioxidant enzyme protect cells as they produce energy."
 }}

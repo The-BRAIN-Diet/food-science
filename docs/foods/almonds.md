@@ -337,6 +337,7 @@ A small handful of raw almonds (28 g) provides **more than half the EFSA daily v
 </FoodOverview>
 
 export const benefitServing = {grams: 28, preparation: 'raw almonds', portionSource: {kind: 'illustrative'}, observations: {
+  "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
   "Indispensable amino-acid supply": {value: frontMatter.nutrition_per_100g.protein_g, unit: "g protein"},
   'Copper': {value: frontMatter.nutrition_per_100g.copper_mg, unit: 'mg'},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
@@ -397,6 +398,7 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   patternContributions={[
     {
       "pattern": "protein-diversity",
@@ -419,7 +421,9 @@ Almond protein is relatively low in lysine. See the pairing guidance in [Food Co
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM', 'BRS3-FM2-PM4::PM4-DIT-4', 'BRS3-FM2-PM5::PM5-DIT-1', 'BRS4-FM1-PM10::PM10-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-3', "BRS1-FM1-PM1::PM1-DIT-1"]}
+  additionalRelationshipIds={["BRS4-FM1-PM1::PM1-DIT-6"]}
   summaryBenefits={{
+    "BRS4-FM1-PM1::PM1-DIT-6": "Phosphorus in food contributes to the phosphate supply. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work. Some phosphorus in this food is bound in phytate.",
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
 
     "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps antioxidant enzymes protect cells against oxidative damage.",

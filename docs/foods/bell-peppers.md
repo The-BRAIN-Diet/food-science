@@ -57,6 +57,8 @@ main_image: /img/foods/bell-peppers/bell-peppers_medium.webp
 legacy_list_image: /img/foods/bell-peppers/bell-peppers_thumb.webp
 legacy_main_image: /img/foods/bell-peppers/bell-peppers_medium.webp
 substance_relationships:
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Peppers, sweet, red, raw", "source_url": "https://fdc.nal.usda.gov/food-details/170108/nutrients", "description": "Vitamin B6 measured in Peppers, sweet, red, raw.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response."}
+  - {"substance": "Vitamin B9", "substance_id": "vitamin-b9", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Peppers, sweet, red, raw", "source_url": "https://fdc.nal.usda.gov/food-details/170108/nutrients", "description": "Vitamin B9 measured in Peppers, sweet, red, raw.", "material_limitations": "Verified total folate basis. Retain the recorded folate/DFE identity and food matrix. Do not equate the amount to supplemental folic acid or altered one-carbon flux."}
   - substance: Beta-Carotene
     relationship: contains
     description: 'USDA FoodData Central reports beta-carotene in Peppers, sweet, red, raw.'
@@ -134,6 +136,8 @@ Red bell peppers provide vitamin C and carotenoids, while yellow and orange vari
 </FoodOverview>
 
 export const benefitServing = {grams: 75, preparation: 'raw red bell pepper', observations: {
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+    "Vitamin B9 (folate)": {value: frontMatter.nutrition_per_100g.folate_ug, unit: "µg DFE"},
   'Vitamin C': {value: frontMatter.nutrition_per_100g.vitamin_c_mg, unit: 'mg'},
 }}
 
@@ -147,7 +151,9 @@ export const benefitServing = {grams: 75, preparation: 'raw red bell pepper', ob
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An illustrative 75 g portion of raw red pepper provides vitamin C.
+- **Portions & frequency.** A 75 g portion of raw red pepper provides about 96 mg of vitamin C, around 87–101% of the EFSA adult population reference intake. Pair it with beans or lentils to help the body absorb their iron.
+
+That same 75 g raw red pepper also provides about 35 µg dietary folate, just over 10% of the EFSA adult population reference intake. Folate helps recycle homocysteine into methionine. Red pepper complements pulses with vitamin C and contributes additional folate. [Composition source](https://fdc.nal.usda.gov/food-details/170108/nutrients)
 
 </NutritionalGuidanceAndSafety>
 
@@ -186,7 +192,7 @@ export const benefitServing = {grams: 75, preparation: 'raw red bell pepper', ob
 
 <BiologicalContributions
   foodId={frontMatter.id}
-  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1"]}
+  principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS1-FM1-PM3::PM3-DIT-3", "BRS2-FM1-PM1::PM1-DIT-2"]}
   patternContributions={[
     {
       "pattern": "plant-diversity",
@@ -199,6 +205,9 @@ export const benefitServing = {grams: 75, preparation: 'raw red bell pepper', ob
   ]}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 provides precursors for PLP, which an enzyme uses to make dopamine from L-DOPA.",
+    "BRS2-FM1-PM1::PM1-DIT-2": "Food folate supplies the methyl donor used to recycle homocysteine into methionine.",
+
     "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps maintain the body\u2019s antioxidant defences."
   }}
 />

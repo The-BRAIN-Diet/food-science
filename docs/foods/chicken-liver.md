@@ -152,6 +152,10 @@ nutrition_supplementary_sources:
     presence_status: "presence_and_amount_supported"
     notes: "Values are expressed as choline moiety; intact phosphatidylcholine mass was not reported."
 substance_relationships:
+  - {"substance": "Vitamin B6", "substance_id": "vitamin-b6", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Chicken, liver, all classes, raw", "source_url": "https://fdc.nal.usda.gov/food-details/171060/nutrients", "description": "Vitamin B6 measured in Chicken, liver, all classes, raw.", "material_limitations": "Total dietary vitamin B6. Limit to upstream precursor provision. Neither measured PLP nor a neurotransmitter response."}
+  - {"substance": "Phosphorus", "substance_id": "phosphorus", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Chicken, liver, all classes, raw", "source_url": "https://fdc.nal.usda.gov/food-details/171060/nutrients", "description": "Phosphorus measured in Chicken, liver, all classes, raw.", "material_limitations": "Total phosphorus. No absorbed inorganic phosphate amount. Plant phytate and preparation can change bioavailability. No change to existing ranking hold."}
+  - {"substance": "Selenium", "substance_id": "selenium", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Chicken, liver, all classes, raw", "source_url": "https://fdc.nal.usda.gov/food-details/171060/nutrients", "description": "Selenium measured in Chicken, liver, all classes, raw.", "material_limitations": "Total selenium. No measured selenium species, selenocysteine concentration, enzyme activity or dose equivalence."}
+  - {"substance": "Copper", "substance_id": "copper", "relationship": "contains", "evidence_status": "supported", "presence_status": "presence_and_amount_supported", "evidence_source": "USDA FoodData Central SR Legacy", "evidence_material": "Chicken, liver, all classes, raw", "source_url": "https://fdc.nal.usda.gov/food-details/171060/nutrients", "description": "Copper measured in Chicken, liver, all classes, raw.", "material_limitations": "Total copper. No absorbed delivery, enzyme occupancy or response above adequacy."}
   - substance: Vitamin A
     relationship: contains
     description: >-
@@ -245,6 +249,10 @@ export const safetyServing = {grams: 44, preparation: "chicken liver, weighed ra
 import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNutrition, FoodAminoAcidProfile, NutritionalGuidanceAndSafety, BiologicalContributions, FoodBenefitSummarySlot} from "@site/src/components/FoodPagePresentation";
 
 export const benefitServing = {grams: 44, preparation: "chicken liver, weighed raw before cooking", observations: {
+    "Vitamin B6": {value: frontMatter.nutrition_per_100g.vitamin_b6_mg, unit: "mg"},
+    "Phosphorus": {value: frontMatter.nutrition_per_100g.phosphorus_mg, unit: "mg"},
+    "Selenium": {value: frontMatter.nutrition_per_100g.selenium_ug, unit: "µg"},
+    "Copper": {value: frontMatter.nutrition_per_100g.copper_mg, unit: "mg"},
   'Vitamin B2': {value: frontMatter.nutrition_per_100g.vitamin_b2_mg, unit: 'mg'},
   "Iron": {value: frontMatter.nutrition_per_100g.iron_mg, unit: "mg"},
   "Choline": {value: frontMatter.nutrition_per_100g.choline_mg, unit: "mg"},
@@ -278,6 +286,8 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Try {safetyServing.grams} g {safetyServing.preparation} as a small, occasional meal component. One liver is about this size in the USDA record. Pan-fry it thoroughly and serve it with mushrooms and wholegrain toast for a meal that includes folate, vitamin B12 and iron [[1]](#food-source-1).
+
+The 44 g raw-weight comparison supplies about 24 µg selenium, around a third of the EFSA adult adequate intake. Selenium supports enzymes that clear peroxides. The serving remains an occasional small addition because it also supplies concentrated preformed vitamin A. [Composition source](https://fdc.nal.usda.gov/food-details/171060/nutrients)
 - **Preformed vitamin A (retinol).** One chicken liver (about 44 g weighed raw) provides approximately **1,448 µg of retinol**, about **193–223% of the EFSA adult population reference intake** and **48% of the 3,000 µg/day adult tolerable upper intake level**. Plants such as carrots instead provide provitamin A carotenoids that the body can convert into retinol. The body stores retinol primarily in the liver. Excessive intake over time can cause liver damage, fatigue and joint pain. Excess during pregnancy can cause birth defects. The upper level is for habitual intake from all sources. It is separate from the reference intake used to assess nutritional adequacy. A 100 g raw-weight portion provides about **110%** of the adult upper level [[1]](#food-source-1) [[2]](#food-source-2). [EFSA 2024 assessment](https://doi.org/10.2903/j.efsa.2024.8814)
 - **Frequency and supplements.** EFSA’s 2024 exposure assessment found that European populations were unlikely to exceed the preformed vitamin A upper level when they ate liver, other offal and related products once a month or less. That is a more conservative population estimate than the NHS advice to eat liver no more than once a week. The NHS also advises against vitamin A supplements, including fish liver oil, if you eat liver weekly. [[3]](#food-source-3). [EFSA 2024 assessment](https://doi.org/10.2903/j.efsa.2024.8814)
 - **Pregnancy.** UK NHS guidance advises avoiding liver and liver products during pregnancy or when planning pregnancy [[3]](#food-source-3).
@@ -319,6 +329,7 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
 </FoodNutrition>
 
 <BiologicalContributions
+  additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3"]}
   foodId={frontMatter.id}
   patternContributions={[
   {
@@ -335,6 +346,11 @@ Chicken liver supplies preformed vitamin A. Plant foods such as carrots supply b
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM1::PM1-DIT-4", "BRS5-FM1-PM1::PM1-DIT-4", 'BRS4-FM1-PM10::PM10-DIT-3']}
   serving={benefitServing}
   summaryBenefits={{
+    "BRS1-FM1-PM3::PM3-DIT-3": "Vitamin B6 provides precursors for PLP, which an enzyme uses to make dopamine from L-DOPA.",
+    "BRS4-FM1-PM1::PM1-DIT-6": "Absorbed dietary phosphate contributes to the phosphate pool. Cells use inorganic phosphate to make ATP, which supplies energy for cellular work.",
+    "BRS3-FM2-PM4::PM4-DIT-1": "Selenium supports enzymes that clear hydroperoxides and help protect cells from oxidative damage.",
+    "BRS3-FM2-PM4::PM4-DIT-3": "Copper helps an antioxidant enzyme convert superoxide into hydrogen peroxide for further breakdown.",
+
     "BRS4-FM1-PM10::PM10-DIT-3": "Riboflavin helps cells release energy from food.",
   "BRS1-FM1-PM3::PM3-DIT-1": "Iron supports an enzyme used in the production of dopamine.",
   "BRS1-FM2-PM6::PM6-DIT-1": "Choline provides a building block for acetylcholine, a brain messenger involved in attention and memory.",

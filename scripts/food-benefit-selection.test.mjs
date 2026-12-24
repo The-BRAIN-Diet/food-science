@@ -574,3 +574,31 @@ test('EFSA calcium compares both adult age groups while sodium remains safe-and-
   assert.equal(efsaAdultComparison('sodium_mg', 176.25), null);
   assert.equal(referenceFor('calcium_mg').basis, 'rda');
 });
+test('C1 accepted selections retain exact placement and verified serving observations', () => {
+  const phosphorus = 'BRS4-FM1-PM1::PM1-DIT-6';
+  const iron = 'BRS1-FM1-PM3::PM3-DIT-1';
+  const expected = {
+    almonds: [phosphorus],
+    cashews: [phosphorus],
+    'chia-seeds': [phosphorus],
+    chicken: [phosphorus],
+    'dark-chocolate': [iron],
+    edamame: [iron],
+    'flax-seeds': ['BRS3-FM2-PM4::PM4-DIT-4'],
+    'nutritional-yeast': [
+      'BRS2-FM1-PM1::PM1-DIT-4', 'BRS4-FM1-PM1::PM1-DIT-3',
+      'BRS1-FM1-PM3::PM3-DIT-3', 'BRS3-FM2-PM4::PM4-DIT-2',
+    ],
+  };
+  const inventory = selectionInventory(fileURLToPath(root), foodsDir, Object.keys(expected));
+  for (const [food, ids] of Object.entries(expected)) {
+    const {contributions, invalidAdditional, principalServingGaps} = inventory[food];
+    const dispositions = new Map(contributions);
+    for (const id of ids) {
+      assert.equal(dispositions.get(id), food === 'almonds' ? 'selected-additional' : 'selected-nutrient');
+    }
+    assert.deepEqual(invalidAdditional, []);
+    assert.deepEqual(principalServingGaps, []);
+    assert.deepEqual(runHealthBenefitSelectionValidation(foodsDir, food), []);
+  }
+});

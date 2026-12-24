@@ -2,7 +2,7 @@
 id: zeaxanthin
 title: Zeaxanthin
 sidebar_label: Zeaxanthin
-description: Neuroprotective carotenoid; accumulates in neural tissues and retina; supports cognitive performance
+description: Carotenoid found in the macular pigment of the retina.
 tags:
   - Substance
   - Bioactive
