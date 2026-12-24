@@ -627,6 +627,8 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 - **Cooking ground beef.** Undercooked ground beef can contain bacteria that cause foodborne illness. Use a food thermometer to check that the centre reaches 71 °C (160 °F). [USDA cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
+- **Frequency and colorectal cancer risk.** Plain ground beef remains red meat after mincing. IARC classifies red meat as probably carcinogenic to humans (Group 2A), and the strongest evidence links higher habitual intake to colorectal cancer [[8]](#food-source-8). If you eat red meat, the World Cancer Research Fund recommends limiting habitual intake to about three portions per week, equivalent to **350–500 g cooked weight in total across all red meats** [[9]](#food-source-9). IARC classifies processed meats such as bacon and ham as carcinogenic to humans (Group 1) [[8]](#food-source-8). The World Cancer Research Fund advises eating very little processed meat, if any. The BRAIN Diet excludes processed meats.
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -637,7 +639,6 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 ### Sourcing
 
-- Prefer **minimally processed cuts of beef** over processed meat products such as cured or smoked meats.
 - **Grass-fed beef** may provide modestly higher omega-3 fatty acids and some antioxidant compounds than grain-fed beef, although the magnitude varies [[1]](#food-source-1).
 
 ### Synergies
@@ -740,3 +741,11 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 [6] USDA (2018). [FoodData Central: Beef, ground, 85% lean meat / 15% fat, raw (FDC 171796)](/docs/papers/BRAIN-Diet-References#usda_beef_ground_raw_171796). Composition baseline for raw ground beef containing 15% fat; the bioactive estimates use separate sources.
 
 [7] Linus Pauling Institute, Oregon State University (2018). [Coenzyme Q10](/docs/papers/BRAIN-Diet-References#lpi_coq10_2018). Table 1 lists 2.6 mg coenzyme Q10 per 3 oz fried beef. The table compiles Mattila and Kumpulainen (2001), Kamei et al. (1986) and Weber et al. (1997). The figure is a fried serving, not the raw ground-beef panel on this page. <span id="food-source-7"></span>
+
+<span id="food-source-8" />
+
+[8] WHO/IARC (2026). [Carcinogenicity of red and processed meat](https://www.who.int/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat). Scope, hazard classifications and colorectal cancer evidence.
+
+<span id="food-source-9" />
+
+[9] World Cancer Research Fund. [Limit consumption of red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/). Weekly cooked-weight recommendation across red meats.

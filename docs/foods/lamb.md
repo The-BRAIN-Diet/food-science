@@ -172,6 +172,8 @@ Lamb combines protein with zinc, vitamin B12 and iron. Like other muscle meats i
 
 - **Portions & frequency.** A 100 g portion weighed raw provides around 3.4 mg zinc and 2.3 µg vitamin B12 in the reference panel.
 
+- **Frequency and colorectal cancer risk.** Plain ground lamb remains red meat after mincing. IARC classifies red meat as probably carcinogenic to humans (Group 2A), and the strongest evidence links higher habitual intake to colorectal cancer [[9]](#food-source-9). If you eat red meat, the World Cancer Research Fund recommends limiting habitual intake to about three portions per week, equivalent to **350–500 g cooked weight in total across all red meats** [[10]](#food-source-10). IARC classifies processed meats such as bacon and ham as carcinogenic to humans (Group 1) [[9]](#food-source-9). The World Cancer Research Fund advises eating very little processed meat, if any. The BRAIN Diet excludes processed meats.
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -270,3 +272,11 @@ Pair lamb with lentils, vegetables and whole grains for variety and fibre.
 <span id="food-source-8" />
 
 [8] USDA (2018). [FoodData Central 174370, raw ground lamb](/docs/papers/BRAIN-Diet-References#usda_lamb_raw_174370). Preparation basis for the main composition panel.
+
+<span id="food-source-9" />
+
+[9] WHO/IARC (2026). [Carcinogenicity of red and processed meat](https://www.who.int/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat). Scope, hazard classifications and colorectal cancer evidence.
+
+<span id="food-source-10" />
+
+[10] World Cancer Research Fund. [Limit consumption of red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/). Weekly cooked-weight recommendation across red meats.
