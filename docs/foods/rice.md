@@ -320,7 +320,7 @@ Manganese is an essential mineral involved in energy metabolism and the body's a
 - **Portions & frequency.** Allow about {benefitServing.grams} g of cooked brown basmati per portion. That portion of brown basmati provides about 66 mg of magnesium, around 19–22% of the EFSA adult adequate intakes, compared with about 9 mg in the same weight of white basmati [[4]](#food-source-4).
 - **Choosing rice.** Brown basmati provides considerably more manganese than white basmati: approximately 0.86 mg versus 0.30 mg per cooked portion. Pair either with pulses and vegetables for additional fibre [[4]](#food-source-4).
 - **Arsenic.** Brown rice generally contains more inorganic arsenic. Cooking rice in plenty of low-arsenic water and draining it can reduce exposure [[5]](#food-source-5) [[6]](#food-source-6).
-- **Leftovers.** Cool cooked rice quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
+- **Leftovers.** Bacillus cereus spores can survive cooking. If rice sits warm, bacteria can multiply and produce toxins that cause food poisoning. Cool leftovers quickly, ideally within an hour. Refrigerate and consume within 24 hours. If reheating, do it only once and heat until steaming throughout [[8]](#food-source-8).
 
 </NutritionalGuidanceAndSafety>
 

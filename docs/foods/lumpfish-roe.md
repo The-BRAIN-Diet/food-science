@@ -134,6 +134,8 @@ Lumpfish roe is commonly sold salted and sometimes coloured. It is usually serve
 
 - **Portions & frequency.** A teaspoon, around 5 g, is a practical garnish. Check the label for salt and follow the storage instructions after opening.
 
+- **Roe and food safety.** This page describes salted lumpfish roe. Check the label for pasteurisation, as treatment varies by product. Raw or unpasteurised roe can carry Listeria, which can cause severe infection in vulnerable people and harm a pregnancy. The Finnish Food Authority advises pregnant people, older adults and people with weakened immunity to eat unpasteurised roe only after heating it to at least 70 °C throughout. Follow the product’s storage and use-by instructions. [Finnish Food Authority guidance](https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/ruokavirasto-taulukko1_englanti._web.pdf#page=2)
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>

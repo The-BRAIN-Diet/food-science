@@ -330,10 +330,12 @@ export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw 
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Keep portions small, around {benefitServing.grams} g weighed raw before cooking. Even that portion provides substantial amounts of vitamin B12, folate, choline and vitamin A. The UK NHS advises eating liver no more than once a week [[4]](#food-source-4) [[6]](#food-source-6).
-- **Vitamin A and copper.** Even modest portions provide substantial amounts of both. Consider your intake of both from other foods and supplements [[6]](#food-source-6) [[7]](#food-source-7).
+- **Portion.** Keep portions small, around 30 g weighed raw before cooking. That provides about 17.79 µg vitamin B12 (445% of the EFSA adult adequate intake) and 0.83 mg riboflavin (52% of the adult population reference intake). B12 helps maintain myelin around nerve fibres, and riboflavin supplies cofactors cells use to release energy from food [[4]](#food-source-4).
+- **Preformed vitamin A (retinol).** A 30 g portion weighed raw provides approximately 1,484 µg of retinol, equivalent to **198–228% of the EFSA adult population reference intake** and **49% of the 3,000 µg/day adult tolerable upper intake level**. Plant foods such as carrots provide provitamin A carotenoids, which the body can convert into retinol. The body stores retinol primarily in the liver. Excessive intake over time can cause liver damage, fatigue and joint pain. Excess during pregnancy can cause birth defects. The upper level is for habitual intake from all sources. It is separate from the reference intake used to assess nutritional adequacy. A 100 g raw-weight portion alone provides **165%** of the adult upper level, which is why routinely eating larger portions can raise habitual intake too far [[4]](#food-source-4) [[6]](#food-source-6). [NIH vitamin A safety review](https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/#h18)
+- **Copper.** The same 30 g portion provides **2.93 mg**, about **183–225% of the EFSA adult adequate intake** and **60% of the safe level for a 70 kg adult** (4.9 mg/day). Sustained excessive copper exposure can lead to copper retention in the liver and eventually liver damage. Consider all food and supplement sources when deciding portion size and frequency [[4]](#food-source-4) [[7]](#food-source-7).
+- **Frequency and supplements.** EFSA’s 2024 exposure assessment found that European populations were unlikely to exceed the preformed vitamin A upper level when they ate liver, other offal and related products once a month or less. That is a more conservative population estimate than the NHS advice to eat liver no more than once a week. The NHS also advises against vitamin A supplements, including fish liver oil, if you eat liver weekly. [[6]](#food-source-6).
 - **Pregnancy.** UK NHS guidance advises avoiding liver and liver products during pregnancy or when planning pregnancy [[6]](#food-source-6).
-- **Gout.** UK NHS guidance advises limiting or avoiding liver if you have gout [[8]](#food-source-8).
+- **Gout.** Liver is rich in purines, which the body breaks down into uric acid. If you have gout, follow NHS advice to limit offal such as liver [[8]](#food-source-8).
 - **Cooking.** US USDA guidance advises cooking organ meats to an internal temperature of 71 °C (160 °F) [[14]](#food-source-14).
 
 </NutritionalGuidanceAndSafety>
@@ -373,8 +375,6 @@ export const benefitServing = {grams: 30, preparation: 'beef liver, weighed raw 
 <span id="cooked-liver-a-150-g-comparison" />
 
 ### Portion and preparation notes
-
-The {benefitServing.grams} g beef liver portion weighed raw provides about {Math.round(benefitServing.observations['Vitamin A'].value * benefitServing.grams / 100).toLocaleString('en-GB')} µg of retinol and {(benefitServing.observations.Copper.value * benefitServing.grams / 100).toFixed(2)} mg of copper before cooking. EFSA’s adult upper level for preformed vitamin A is 3,000 µg per day. Its safe level for copper corresponds to 4.9 mg per day for a 70 kg adult. Both concern habitual intake from all sources [[4]](#food-source-4) [[6]](#food-source-6) [[7]](#food-source-7).
 
 USDA values for braised beef liver and pan-fried chicken liver come from separate samples. A portion weighed after cooking needs a preparation-matched record [[5]](#food-source-5) [[12]](#food-source-12).
 

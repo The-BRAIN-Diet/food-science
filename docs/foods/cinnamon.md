@@ -171,7 +171,7 @@ Cinnamon adds warmth and sweetness without adding sugar. Ceylon and cassia cinna
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** Use cinnamon in culinary quantities. For regular use, choose Ceylon cinnamon, which is usually lower in coumarin. About 2 g of cassia of average coumarin content reaches the tolerable daily intake for an adult weighing 60 kg [[1]](#food-source-1).
+- **Portions & frequency.** Use cinnamon in culinary quantities. For regular use, choose Ceylon cinnamon, which is usually lower in coumarin. Regularly consuming large amounts of coumarin can harm the liver in susceptible people. About 2 g of cassia of average coumarin content reaches the tolerable daily intake for an adult weighing 60 kg [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 

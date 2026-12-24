@@ -350,6 +350,8 @@ export const omega3Serving = foodEpaDhaServing(frontMatter.nutrition_per_100g.ep
 
 - **Portions & frequency.** Even a garnish-sized spoonful of salted chum salmon roe ({benefitServing.grams} g) supplies more than twice the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461), with about {Math.round(omega3Serving.amountMg)} mg EPA plus DHA. It also provides about 7 µg vitamin B12 (176% of the EFSA adult adequate intake) and adds about 137 mg sodium [[8]](#food-source-8), around 7% of the 2 g/day EFSA considers safe and adequate for adults [[9]](#food-source-9). Compare product labels for salt.
 
+- **Roe and food safety.** Salted chum salmon roe (ikura) may be sold unpasteurised. Salting alone does not establish pasteurisation. Raw or unpasteurised roe can carry Listeria, which can cause severe infection in vulnerable people and harm a pregnancy. The Finnish Food Authority advises pregnant people, older adults and people with weakened immunity to eat unpasteurised roe only after heating it to at least 70 °C throughout. Follow the product’s storage and use-by instructions. [Finnish Food Authority guidance](https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/ruokavirasto-taulukko1_englanti._web.pdf#page=2)
+
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 

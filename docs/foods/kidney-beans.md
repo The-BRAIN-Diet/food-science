@@ -233,7 +233,7 @@ Kidney beans supply plant protein, fibre, folate and non-haem iron. Their firm t
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** Use around 50 g weighed dry for a cooked serving, or choose ready-to-eat canned kidney beans.
-- **Cooking dried beans.** EFSA advises soaking for 6–12 hours until softened. Discard the soaking water, then boil in fresh water at 100 °C for at least 30 minutes. Undercooked beans can cause acute illness [[1]](#food-source-1).
+- **Cooking dried beans.** EFSA advises soaking for 6–12 hours until softened. Discard the soaking water, then boil in fresh water at 100 °C for at least 30 minutes. Undercooked beans can retain active lectins, which can cause nausea, vomiting and diarrhoea [[1]](#food-source-1).
 
 </NutritionalGuidanceAndSafety>
 

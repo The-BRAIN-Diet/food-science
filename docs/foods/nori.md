@@ -304,6 +304,8 @@ Nori contribute plant protein. Pair with complementary protein sources (e.g. gra
 
 - **Portions & frequency.** Use the product label and actual sheet weight when assessing iodine. Iodine levels vary between seaweeds and products, and repeated high intakes can affect thyroid function [[3]](#food-source-3) [[5]](#food-source-5).
 
+- **Iodine precautions.** Excess iodine over time can disrupt thyroid function. ANSES advises people with thyroid disorders, heart disease or kidney failure and those taking iodine-containing medicines or lithium to avoid seaweed foods and supplements unless medically advised. Seek medical advice before using these products during pregnancy or breastfeeding. Check the iodine amount on your nori label where available and account for any seaweed supplements. [ANSES seaweed guidance](https://www.anses.fr/en/news/seaweed-consumption-remain-vigilant-risk-excess-iodine-intake)
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>

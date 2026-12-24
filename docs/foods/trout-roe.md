@@ -113,7 +113,7 @@ composition_withdrawn:
 substance_review_candidates: []
 ---
 
-import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections} from '@site/src/components/FoodPagePresentation';
+import {BiologicalContributions, FoodOverview, FoodNutrition, FoodBenefitSummarySlot, FoodPageLeadSections, NutritionalGuidanceAndSafety} from '@site/src/components/FoodPagePresentation';
 
 <FoodOverview>
 
@@ -122,6 +122,13 @@ Rainbow trout roe contains **DHA and EPA** as well as phosphatidylcholine, a lip
 </FoodOverview>
 
 <FoodPageLeadSections>
+
+<NutritionalGuidanceAndSafety>
+
+- **Roe and food safety.** The studies describe specific rainbow trout roe products. Check your product’s label for its treatment, including whether it was pasteurised. Raw or unpasteurised roe can carry Listeria, which can cause severe infection in vulnerable people and harm a pregnancy. The Finnish Food Authority advises pregnant people, older adults and people with weakened immunity to eat unpasteurised roe only after heating it to at least 70 °C throughout. Follow the product’s storage and use-by instructions. [Finnish Food Authority guidance](https://www.ruokavirasto.fi/globalassets/teemat/terveytta-edistava-ruokavalio/ravitsemus--ja-ruokasuositukset/ruokavirasto-taulukko1_englanti._web.pdf#page=2)
+
+</NutritionalGuidanceAndSafety>
+
 </FoodPageLeadSections>
 
 <section className="food-layout-context-panel" aria-labelledby="food-context">

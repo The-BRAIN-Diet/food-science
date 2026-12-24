@@ -196,6 +196,9 @@ export const benefitServing = {
 
 - **Portions & frequency.** Try an illustrative 150 g cooked portion as the starchy part of a meal. A 150 g serving of flesh from potatoes boiled in their skins without salt provides about 569 mg of potassium (16% of the EFSA adult adequate intake) and 0.45 mg of vitamin B6 (26–28% of the adult reference intakes). The raw flesh-and-skin panel remains separate. [USDA boiled potato flesh, FDC 170438](https://fdc.nal.usda.gov/food-details/170438/nutrients).
 
+- **Green or sprouted potatoes.** Cut away small green areas and remove sprouts from otherwise sound potatoes. Discard extensively green, strongly sprouting, shrivelled or bitter potatoes. Glycoalkaloids can concentrate in green or sprouted parts and cause abdominal pain, vomiting or diarrhoea. Store potatoes in the fridge or in a cool, dark, dry place. [UK Food Standards Agency guidance](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker) · [German BfR guidance](https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/frequently-asked-questions-about-solanine-glycoalkaloids-in-potatoes/)
+- **Leftovers.** Refrigerate cooked potatoes within two hours. Eat within 48 hours or freeze [[5]](#food-source-5).
+
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
@@ -207,9 +210,6 @@ export const benefitServing = {
 
 - Boil until tender for a potato salad, or roast and serve warm.
 
-### Food Preservation
-
-- For cooked potatoes you plan to serve cold, refrigerate within two hours and eat within 48 hours or freeze, in line with UK Food Standards Agency guidance [[5]](#food-source-5).
 
 ### Research context
 
