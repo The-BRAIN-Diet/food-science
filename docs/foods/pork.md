@@ -266,6 +266,8 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 - **Portions & frequency.** A 120 g edible portion of fresh loin weighed raw provides about 24 g of protein, 40 µg of selenium (57% of the EFSA adult adequate intake) and 236 mg of phosphorus (43%). The same portion contributes around 0.57 mg of vitamin B6 (33–35% of EFSA adult reference intakes) and 84 mg of choline (21% of adult adequate intake). Serve it with vegetables or pulses for fibre [[4]](#food-source-4).
 - **Cooking.** Cook thoroughly. The Food Standards Agency gives 70°C for two minutes at the centre, or an equivalent time and temperature [[5]](#food-source-5).
 
+- **Frequency and colorectal cancer risk.** Fresh pork loin is red meat. IARC classifies red meat as probably carcinogenic to humans (Group 2A), and the strongest evidence links higher habitual intake to colorectal cancer [[8]](#food-source-8). If you eat red meat, the World Cancer Research Fund recommends limiting habitual intake to about three portions per week, equivalent to **350–500 g cooked weight in total across all red meats** [[9]](#food-source-9). IARC classifies processed meats such as bacon and ham as carcinogenic to humans (Group 1) [[8]](#food-source-8). The World Cancer Research Fund advises eating very little processed meat, if any. The BRAIN Diet excludes processed meats.
+
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>
 
@@ -339,3 +341,11 @@ The reference meat supplies indispensable amino acids [[4]](#food-source-4).
 <span id="food-source-7" />
 
 [7] Furusho et al. (2026). [Measurement of free carnitine in foods](/docs/papers/BRAIN-Diet-References#furusho_carnitine_2026). Analytical result from a specific pork sample.
+
+<span id="food-source-8" />
+
+[8] WHO/IARC (2026). [Carcinogenicity of red and processed meat](https://www.who.int/news-room/questions-and-answers/item/cancer-carcinogenicity-of-the-consumption-of-red-meat-and-processed-meat). Scope, hazard classifications and colorectal cancer evidence.
+
+<span id="food-source-9" />
+
+[9] World Cancer Research Fund. [Limit consumption of red and processed meat](https://www.wcrf.org/research-policy/evidence-for-our-recommendations/limit-red-processed-meat/). Weekly cooked-weight recommendation across red meats.
