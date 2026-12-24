@@ -72,7 +72,7 @@ Mucuna, or velvet bean, is unusual among legumes because its seeds contain levod
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Preparation and safety.** Seed assays and descriptions of soaking or boiling do not establish a safe residual levodopa level in cooked beans. A Dutch safety review identified concerns for Mucuna supplements, which have a different exposure from cooked food [[2]](#food-source-2) [[4]](#food-source-4).
+- **Preparation and safety.** Mucuna seeds contain levodopa, a pharmacologically active substance also used as a medicine. The available evidence does not establish a safe home-prepared serving or a safe residual levodopa level. Do not prepare or eat the beans at home based on the processing examples described here. The Dutch RIVM assessment concerns seed-extract supplements and does not establish the safety of cooked beans [[2]](#food-source-2) [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>
 

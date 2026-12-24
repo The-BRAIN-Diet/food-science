@@ -516,7 +516,10 @@ This food provides a complete essential amino acid profile typical of animal pro
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** The reference raw meat-and-skin panel supplies about 19 g protein per 100 g weighed before cooking. Cook thoroughly and use a cooked record for a serving weighed after cooking.
+- **Portions & frequency.** The reference raw meat-and-skin panel supplies about 19 g protein per 100 g weighed before cooking. Use a cooked record for a serving weighed after cooking.
+
+
+- **Cooking chicken.** Undercooked chicken can contain bacteria that cause foodborne illness. Use a food thermometer to check that the thickest part reaches 74 °C (165 °F). [USDA cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
 </NutritionalGuidanceAndSafety>
 

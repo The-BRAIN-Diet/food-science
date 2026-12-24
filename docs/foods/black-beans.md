@@ -275,6 +275,8 @@ Black Beans are rich in lysine but relatively low in sulfur-containing amino aci
 
 - **Portions & frequency.** Use cooked beans as part of a meal. The main composition figures are for dry beans before cooking, so they cannot be read as amounts per cooked serving.
 
+- **Dried black beans.** Raw or undercooked beans can retain active lectins and cause digestive illness. EFSA advises soaking dried beans for 6–12 hours until softened, discarding the soaking water, then boiling them in fresh water at 100 °C for at least 30 minutes. Cook until tender. Ready-to-eat canned beans have already been cooked. [EFSA guidance on lectins in food](https://www.efsa.europa.eu/en/news/lectins-food-undercooked-beans-pose-health-risk-says-efsa)
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -291,7 +293,6 @@ Black Beans are rich in lysine but relatively low in sulfur-containing amino aci
 ### Preparation
 
 - In the cited controlled processing study, endogenous phytase performed best near 60°C and pH 6.0; this is not equivalent to a validated household lemon-or-vinegar recipe [[1]](#food-source-1).
-- Cook beans thoroughly after soaking.
 
 </section>
 

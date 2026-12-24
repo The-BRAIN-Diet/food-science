@@ -622,7 +622,10 @@ Beef provides the essential amino acids expected from an animal muscle protein.
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A 100 g raw-weight portion of the representative ground beef provides protein, iron and B12. Cook it thoroughly before eating.
+- **Portions & frequency.** A 100 g raw-weight portion of the representative ground beef provides protein, iron and B12.
+
+
+- **Cooking ground beef.** Undercooked ground beef can contain bacteria that cause foodborne illness. Use a food thermometer to check that the centre reaches 71 °C (160 °F). [USDA cooking guidance](https://ask.fsis.usda.gov/article/What-is-a-safe-internal-temperature-for-cooking-meat-and-poultry)
 
 </NutritionalGuidanceAndSafety>
 

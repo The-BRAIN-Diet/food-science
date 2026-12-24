@@ -90,6 +90,8 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 
 - **Portions & frequency.** Use the serving size of the actual brew when considering caffeine. Cup size and coffee strength vary, and decaffeinated coffee is a separate option.
 
+- **Caffeine.** During pregnancy, EFSA identifies up to 200 mg daily from all sources as a level that does not raise safety concerns for the fetus. Count tea, energy drinks and other sources as well as coffee. The amount in a cup varies with the brew. If it disrupts sleep, try a smaller or earlier coffee or choose decaffeinated. [EFSA caffeine assessment](https://www.efsa.europa.eu/en/topics/topic/caffeine)
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -100,7 +102,6 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 
 ### Preparation
 
-- If caffeine affects sleep, choose a smaller or earlier caffeinated drink, or a decaffeinated option later in the day.
 
 </section>
 

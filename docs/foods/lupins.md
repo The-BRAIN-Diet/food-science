@@ -153,7 +153,7 @@ Lupins are legumes rich in plant protein and fibre. They can be used as ready-to
 <NutritionalGuidanceAndSafety>
 
 - **Portions & frequency.** A small side portion, around 75 g drained, refers to ready-to-eat lupins. Check salt on the brine product label.
-- **Bitter lupins.** Choose ready-to-eat or commercially debittered food-grade products. Avoid untreated bitter seeds [[4]](#food-source-4).
+- **Bitter lupins.** Untreated bitter lupin seeds can contain toxic quinolizidine alkaloids. These can affect the nervous, circulatory and digestive systems. Choose food-grade lupins sold ready to eat or commercially debittered, and avoid untreated bitter seeds [[4]](#food-source-4). [BfR lupin assessment](https://www.bfr.bund.de/cm/349/risk-assessment-of-the-occurrence-of-alkaloids-in-lupin-seeds.pdf)
 - **Allergy.** People with lupin allergy should avoid lupin. Some people with peanut allergy can also react to lupin, so check food labels [[4]](#food-source-4).
 
 </NutritionalGuidanceAndSafety>

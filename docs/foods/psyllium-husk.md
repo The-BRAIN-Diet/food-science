@@ -40,7 +40,7 @@ Psyllium husk is a concentrated source of fibre. Its soluble fibre absorbs water
 <FoodPageLeadSections>
 <NutritionalGuidanceAndSafety>
 
-- **Mix with liquid.** Follow the product’s mixing directions and avoid swallowing the dry powder. Psyllium swells with water [[2]](#food-source-2).
+- **Mix with liquid.** Psyllium can swell without enough liquid and obstruct the throat or oesophagus, causing choking. Follow the product’s mixing directions and avoid swallowing dry powder. If you have difficulty swallowing, avoid taking psyllium unless a healthcare professional advises it [[2]](#food-source-2). [Psyllium safety information](https://medlineplus.gov/druginfo/meds/a601104.html)
 
 </NutritionalGuidanceAndSafety>
 </FoodPageLeadSections>

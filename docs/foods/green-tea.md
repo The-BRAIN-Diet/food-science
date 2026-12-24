@@ -290,7 +290,9 @@ Green tea contains catechins, including EGCG, and the amino acid L-theanine. The
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** A cup of around 200 ml is a useful serving example, but strength varies. Brewed tea and concentrated catechin extracts have separate safety considerations [[4]](#food-source-4).
+- **Portions & frequency.** A cup of around 200 ml is a useful serving example, but strength varies.
+
+- **Concentrated extracts.** EFSA generally considers brewed green tea safe. Daily supplemental doses of 800 mg EGCG or more have been linked to signs of liver injury. EFSA could not establish a safe supplement dose [[4]](#food-source-4). EU warnings for concentrated green tea extracts apply to children and adolescents under 18 and to people who are pregnant or breastfeeding, who should avoid these extracts. Avoid taking them on an empty stomach or on the same day as other green tea products. [EU green tea extract rules](https://eur-lex.europa.eu/eli/reg/2022/2340/oj/eng)
 
 </NutritionalGuidanceAndSafety>
 

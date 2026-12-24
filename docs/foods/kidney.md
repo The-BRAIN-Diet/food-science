@@ -93,7 +93,10 @@ Beef kidney is an organ meat that supplies vitamin B12, selenium and iron. It ha
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An occasional 75 g portion weighed raw provides about 3.45 mg iron, 20.6 µg vitamin B12 and 106 µg selenium before cooking. Consider other concentrated selenium sources and supplements in the wider diet.
+- **Portions & frequency.** An occasional 75 g portion weighed raw provides about 3.45 mg iron, 20.6 µg vitamin B12 and 106 µg selenium before cooking.
+
+- **Selenium.** The 75 g raw-weight portion provides about 106 µg, around 42% of EFSA’s adult tolerable upper intake level (255 µg/day from all sources). Habitually excessive selenium can cause hair loss. Consider other concentrated selenium sources and supplements. [EFSA selenium assessment](https://doi.org/10.2903/j.efsa.2023.7704)
+- **Gout.** Kidney is an organ meat. Its purines contribute to uric acid production, so follow NHS advice on limiting offal if you have gout. [NHS gout guidance](https://www.nhs.uk/conditions/gout/)
 
 </NutritionalGuidanceAndSafety>
 

@@ -267,6 +267,9 @@ Atlantic mackerel provides all nine indispensable amino acids.
 
 - **Portions & frequency.** An Atlantic mackerel fillet is a concentrated source of marine omega-3s. The reference fillet ({benefitServing.grams} g edible weight before cooking) supplies about {(omega3Serving.amountMg / 1000).toFixed(1)} g EPA and DHA combined, roughly ten times the [EFSA adult adequate intake for EPA and DHA combined](https://www.efsa.europa.eu/en/efsajournal/pub/1461) [[5]](#food-source-5). That makes it a substantial contribution in a varied seafood rotation. Use a matching record for fillets weighed after cooking or smoking.
 
+
+- **Species and mercury.** Excessive methylmercury exposure can harm the developing brain and nervous system. Check the species on the label. For children and anyone planning pregnancy, pregnant or breastfeeding, US FDA and EPA advice lists Atlantic mackerel among the lower-mercury choices and king mackerel among fish to avoid. Follow local fish advice. [FDA and EPA fish advice](https://www.fda.gov/food/consumers/advice-about-eating-fish)
+
 </NutritionalGuidanceAndSafety>
 
 </FoodPageLeadSections>
@@ -277,7 +280,7 @@ Atlantic mackerel provides all nine indispensable amino acids.
 
 ### Sourcing
 
-- Choose mackerel from well-managed fisheries that monitor stock status and contaminant levels; check current local species-specific advice because mercury levels differ among mackerel species.
+- Choose mackerel from well-managed fisheries that publish stock assessments.
 - Where possible, prefer products with transparent sustainability certification or independent fishery assessments to support long-term availability and ecosystem health.
 
 ### Preparation
