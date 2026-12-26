@@ -703,7 +703,7 @@ export function BiologicalContributions({pmStudies, ...props}: Parameters<typeof
   </FoodPmEvidence.Provider>;
 }
 
-function FoodBiologicalContributions({rows = [], foodId, children, presentation, wheelLabels, principalRelationshipIds, publicContributions, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, additionalRelationshipIds = []}: {
+function FoodBiologicalContributions({rows = [], foodId, children, presentation, wheelLabels, prospects, principalRelationshipIds, publicContributions, serving, summaryBenefits, studySummaries, studyTopics, patternContributions, additionalRelationshipIds = []}: {
   serving?: BenefitServing;
   summaryBenefits?: Readonly<Record<string, ReactNode>>;
   studySummaries?: Readonly<Record<string, ReactNode>>;
@@ -717,6 +717,7 @@ function FoodBiologicalContributions({rows = [], foodId, children, presentation,
   additionalRelationshipIds?: readonly string[];
   foodId: string;
   presentation?: 'substance-first';
+  prospects?: React.ComponentProps<typeof FoodSubstanceMatrix>['prospects'];
   wheelLabels?: Readonly<Record<string, string>>;
   children?: ReactNode;
 }) {
@@ -799,8 +800,8 @@ function FoodBiologicalContributions({rows = [], foodId, children, presentation,
       </td>
       <td>{row.provision}</td>
     </tr>);
-    const integrated = displayedGroups.length || studyRows.length
-      ? <FoodSubstanceMatrix groups={principalGroups} expandableGroups={overflowGroups} studyRows={studySummariesMatrix} /> : undefined;
+    const integrated = displayedGroups.length || studyRows.length || prospects?.length
+      ? <FoodSubstanceMatrix groups={principalGroups} expandableGroups={overflowGroups} studyRows={studySummariesMatrix} prospects={prospects} /> : undefined;
     const wheelGroups = groups.map(group => ({
       ...group,
       label: wheelLabels?.[group.id] ?? (group.id === 'indispensable-amino-acids' ? 'Indispensable amino acids' : group.label),

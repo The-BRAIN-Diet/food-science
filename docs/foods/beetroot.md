@@ -287,7 +287,7 @@ import {FoodOverview, FoodKeyNutritionalHighlights, FoodPageLeadSections, FoodNu
 
 <FoodOverview>
 
-Beetroot gets its red-violet colour from betalain pigments. It also provides folate and naturally occurring nitrate, both of which vary with the food and preparation. Whole beetroot adds these compounds as part of a vegetable rather than a concentrated juice or supplement [[1]](#food-source-1).
+Beetroot stands out for its nitrate, which oral bacteria help convert to nitrite on the pathway to nitric oxide, a signal that helps blood vessels relax. A large food-composition database puts the median at about 99 mg nitrate in an 80 g portion of raw beetroot. The amount varies considerably. Beetroot also supplies folate, which complements vitamin B12 in one-carbon metabolism [[3]](#food-source-3) [[5]](#food-source-5).
 
 </FoodOverview>
 
@@ -300,13 +300,15 @@ export const benefitServing = {grams: 80, preparation: 'raw beetroot', observati
 
 <FoodKeyNutritionalHighlights>
 
-- **Food form.** Cultivar, growing conditions and processing affect nitrate and pigments. The composition of whole beetroot differs from that of concentrated products [[1]](#food-source-1).
+- **Nitrate and blood vessels.** Some nitrate-rich beetroot juice trials found lower blood pressure, while another found no change despite higher circulating nitrate and nitrite. The trials used specific juices and doses [[6]](#food-source-6) [[7]](#food-source-7).
 
 </FoodKeyNutritionalHighlights>
 
 <NutritionalGuidanceAndSafety>
 
-- **Portions & frequency.** An 80 g raw portion provides about 87 µg of folate, around 26% of the EFSA adult population reference intake. Cooked beetroot and concentrated products have separate composition bases.
+- **Portions & frequency.** An 80 g raw portion provides about 87 µg of folate, around 26% of the EFSA adult population reference intake. Serve it with lentils or leafy vegetables for a wider range of plant foods, or alongside foods that provide vitamin B12.
+
+- **Juice and concentrates.** Check the declared nitrate amount if comparing products. A concentrated shot can supply several times the nitrate in an ordinary portion of the root. Nitrate has no established nutritional adequacy target [[8]](#food-source-8) [[10]](#food-source-10).
 
 </NutritionalGuidanceAndSafety>
 
@@ -316,12 +318,10 @@ export const benefitServing = {grams: 80, preparation: 'raw beetroot', observati
 
 ## Food Context
 
-Use beetroot as a whole vegetable rather than treating it as equivalent to a concentrated nitrate product.
-
 ### Preparation
 
-- Preparation can change nitrate and pigment content; published values vary substantially among cultivars and products [[1]](#food-source-1).
-- Roasting is useful for flavour; it does not turn beetroot into a nitrate extract.
+- Grate raw beetroot into a salad with lentils and herbs, or roast it and serve with yoghurt or beans.
+- Nitrate can pass into boiling water. If you use the cooking liquid in a soup, some of that nitrate remains in the dish. The amount depends on the preparation [[3]](#food-source-3) [[9]](#food-source-9).
 
 </section>
 
@@ -339,10 +339,26 @@ Use beetroot as a whole vegetable rather than treating it as equivalent to a con
 
 <NutritionTable details={frontMatter} />
 
+### Nitrate in beetroot
+
+| Material and source | Nitrate per 100 g | Nitrate per 80 g of the stated material |
+| --- | ---: | ---: |
+| Raw beetroot, Zhong et al. database median (57 sources) [[3]](#food-source-3) | 124.3 mg | 99.4 mg |
+| Raw beetroot, Raczułk et al. mean (20 retail samples) [[4]](#food-source-4) | 130.6 mg | 104.5 mg |
+| Raw beetroot, observed range in the same retail study [[4]](#food-source-4) | 48–200 mg | 38.4–160 mg |
+| Cooked beetroot, Zhong et al. database median (3 sources) [[3]](#food-source-3) | 82.4 mg | 65.9 mg |
+
+The cooked value describes an 80 g **cooked-weight** portion. These are different sets of samples. Their median concentrations cannot tell us how much nitrate remains after cooking a particular raw portion.
+
 </FoodNutrition>
 
 <BiologicalContributions
   presentation="substance-first"
+  prospects={[{
+    substance: 'Nitrate',
+    href: '/docs/substances/bioactive-compounds/nitrate/',
+    contribution: 'Provides a precursor to nitric oxide, which helps regulate blood vessel tone. Its potential role in brain responses to exercise is under study.',
+  }]}
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM2::PM2-DIT-1"]}
   patternContributions={[
@@ -378,3 +394,35 @@ Use beetroot as a whole vegetable rather than treating it as equivalent to a con
 <span id="food-source-4" />
 
 [4] Zeisel et al. (2003). [Concentrations of Choline-Containing Compounds and Betaine in Common Foods](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003). Table 1, corrected by the [erratum](/docs/papers/BRAIN-Diet-References#zeisel_choline_betaine_2003_erratum), reports **128.63 mg betaine per 100 g of raw beets**, NDB 11080, shown as 129 mg. Canned beets in that table are 333.69 mg per 100 g. USDA Release 2 reports 130 mg per 100 g for the same raw NDB. This is separate from the main nutrient panel.
+
+<span id="food-source-3" />
+
+[3] Zhong et al. (2025). [Nitrate and nitrite food composition database, Table 1](https://doi.org/10.1016/j.ajcnut.2025.01.031). Raw and cooked beetroot medians in mg/kg fresh weight.
+
+<span id="food-source-4" />
+
+[4] Raczułk et al. (2014). [Nitrates and nitrites in selected vegetables purchased at supermarkets in Siedlce, Poland, Table 1](https://roczniki.pzh.gov.pl/pdf-182297-102796#page=3). Mean and observed range for 20 fresh beetroot samples.
+
+<span id="food-source-5" />
+
+[5] Lundberg et al. (2008). [The nitrate–nitrite–nitric oxide pathway in physiology and therapeutics](https://doi.org/10.1038/nrd2466).
+
+<span id="food-source-6" />
+
+[6] Kapil et al. (2015). [Four-week beetroot juice trial in adults with hypertension](https://pubmed.ncbi.nlm.nih.gov/25421976/).
+
+<span id="food-source-7" />
+
+[7] Bondonno et al. (2015). [One-week beetroot juice crossover trial in treated hypertension](https://doi.org/10.3945/ajcn.114.101188).
+
+<span id="food-source-8" />
+
+[8] Petrie et al. (2017). [Beet Root Juice: An Ergogenic Aid for Exercise and the Aging Brain](https://doi.org/10.1093/gerona/glw219).
+
+<span id="food-source-9" />
+
+[9] Kaack (1988). [Leaching of water soluble substances during cooking of red beets](https://dcapub.au.dk/pub/planteavl_92_335.pdf).
+
+<span id="food-source-10" />
+
+[10] EFSA (2017). [Nitrates and nitrites in food](https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/nitrates-nitrites-170614.pdf).

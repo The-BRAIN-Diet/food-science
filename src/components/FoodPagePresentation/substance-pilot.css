@@ -71,3 +71,5 @@
 }
 .beef-wheel-mechanism:focus-visible .beef-wheel-segment, .beef-wheel-mechanism[aria-pressed=true] .beef-wheel-segment {stroke-width: 12}
 .food-wheel-material {display: block}
+
+.beef-substance-matrix .food-benefit-prospect > td {border-block: 1px solid #fff}

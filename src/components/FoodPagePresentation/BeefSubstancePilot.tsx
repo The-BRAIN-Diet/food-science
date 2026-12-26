@@ -36,11 +36,12 @@ type MatrixSubstance = Groups[number] & {
   supportingStudies?: readonly {id: string; title: string}[];
 };
 
-export function FoodSubstanceMatrix({groups, expandableGroups = [], order, studyRows}: {
+export function FoodSubstanceMatrix({groups, expandableGroups = [], order, studyRows, prospects = []}: {
   groups: readonly MatrixSubstance[];
   expandableGroups?: readonly MatrixSubstance[];
   order?: readonly string[];
   studyRows?: React.ReactNode;
+  prospects?: readonly {substance: string; href: string; contribution: string}[];
 }) {
   const [expanded, setExpanded] = useState(false);
   const overflowId = useId();
@@ -73,6 +74,11 @@ export function FoodSubstanceMatrix({groups, expandableGroups = [], order, study
       {expandableGroups.length > 0 && <tbody id={overflowId} hidden={!expanded}>
         {expanded && renderRows(expandableGroups)}
       </tbody>}
+      {prospects.length > 0 && <tbody>{prospects.map(prospect => <tr key={prospect.href} className="food-benefit-prospect">
+        <td><strong><a href={prospect.href}>{prospect.substance}</a></strong></td>
+        <td>{prospect.contribution}</td>
+        <td>Prospect</td>
+      </tr>)}</tbody>}
     </table>
     {expandableGroups.length > 0 && <button type="button" className="food-benefit-more"
       aria-expanded={expanded} aria-controls={overflowId} onClick={() => setExpanded(!expanded)}>

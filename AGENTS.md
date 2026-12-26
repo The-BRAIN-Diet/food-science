@@ -108,3 +108,7 @@ Follow [canonical scientific projections](system/canonical-scientific-projection
 ## Food editorial acceptance
 
 Reuse the successful S–U prospective editorial acceptance method and its preserved V–Z execution for every food task, including targeted scientific recovery. Read both canonical food standards and consult the ten approved reference pages. Before drafting, assess the complete food, its preparation-matched composition and realistic serving, applicable adult EFSA comparisons, physiological relevance, practical complementarity, safety and all eight dietary patterns. Apply Fact → Why → Relevance across the page. Record per-food calculations, provenance, all eight pattern decisions and justified omissions. Record scientific, editorial and technical acceptance separately and verify desktop and mobile in the cumulative preview before owner review.
+
+## Prospective biological contributions
+
+Show prospective biological contributions as compact, thin white-bordered rows at the end of the shared substance-first Health Benefits matrix. Use the public label “Prospect”, link the substance to its canonical page and keep detailed studies, doses, limitations and Proposed PM connections there. Proposed remains the scientific governance status. Keep prospects out of verified relationships, wheel, mappings, rankings and established row counts.
