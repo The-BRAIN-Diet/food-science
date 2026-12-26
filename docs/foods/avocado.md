@@ -205,7 +205,7 @@ Unlike most fruits, avocado is particularly rich in **monounsaturated fats**. It
 
 - **Portions & frequency.** About half a medium avocado (75 g edible flesh) provides 364 mg potassium (10% of the EFSA adult adequate intake) and about 1.6 mg vitamin E (12–14% of its adult adequate intake) [[3]](#food-source-3).
 
-75 g of raw avocado flesh supplies about 61 µg dietary folate, around 18% of the EFSA adult population reference intake. Folate helps recycle homocysteine into methionine. Avocado can complement foods that supply vitamin B12, such as eggs or dairy. [Composition source](https://fdc.nal.usda.gov/food-details/171705/nutrients)
+75 g of raw avocado flesh supplies about 61 µg dietary folate, around 18% of the EFSA adult population reference intake. Folate helps recycle homocysteine into methionine. Avocado can complement foods that supply vitamin B12, such as eggs or dairy.
 
 </NutritionalGuidanceAndSafety>
 

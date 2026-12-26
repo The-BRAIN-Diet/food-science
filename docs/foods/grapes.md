@@ -336,6 +336,7 @@ Add whole grapes to a fruit salad or eat them with plain yoghurt.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {"pattern": "plant-diversity", "explanation": "Whole grapes add the plant fibre of another fruit alongside berries, apples and other whole fruits."},

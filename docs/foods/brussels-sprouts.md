@@ -200,6 +200,7 @@ export const benefitServing = {grams: 84, preparation: 'boiled, drained Brussels
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   serving={benefitServing}
   principalRelationshipIds={['BRS2-FM1-PM1::PM1-DIT-2', 'BRS3-FM2-PM6::PM6-DIT-1']}

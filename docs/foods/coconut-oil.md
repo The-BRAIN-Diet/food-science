@@ -136,6 +136,7 @@ In crude authentic samples, beta-sitosterol is 32.6–50.7% of total sterols, de
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

@@ -349,6 +349,7 @@ export const benefitServing = {grams: 10, preparation: "unsweetened cocoa powder
 }}
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
   "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM": "Magnesium helps enzymes use the energy that cells need for their everyday work.",
   }}

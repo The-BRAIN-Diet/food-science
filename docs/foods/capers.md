@@ -184,6 +184,7 @@ Capers are flower buds usually preserved in salt or brine. A few buds add sharpn
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

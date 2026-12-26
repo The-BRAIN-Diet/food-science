@@ -300,6 +300,7 @@ export const benefitServing = {grams: 30, preparation: "Cheddar cheese", observa
 }}
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
     "BRS1-FM1-PM1::PM1-DIT-1": "Provides amino acids the body must obtain from food, including building blocks used in neurotransmitter pathways.",
     "BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps the body make enzymes that protect cells from oxidative damage.",

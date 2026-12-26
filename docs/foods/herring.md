@@ -292,6 +292,7 @@ Bake fresh herring and serve it with vegetables and whole grains.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   studyTopics={{'herring-creatine-provision': 'Creatine'}}
   studySummaries={{'herring-creatine-provision': 'Raw Atlantic herring flesh contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}

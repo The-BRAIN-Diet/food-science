@@ -257,7 +257,8 @@ In the frozen unprepared record, 80 g supplies about 129 mg phosphorus, around 2
 </FoodNutrition>
 
 <BiologicalContributions
-  additionalRelationshipIds={["BRS2-FM1-PM3::PM3-DIT-4", "BRS3-FM2-PM4::PM4-DIT-3", "BRS3-FM2-PM4::PM4-DIT-4"]}
+  presentation="substance-first"
+  additionalRelationshipIds={["BRS2-FM1-PM3::PM3-DIT-4", "BRS3-FM2-PM4::PM4-DIT-3", "BRS4-FM1-PM1::PM1-DIT-3"]}
   foodId={frontMatter.id}
   patternContributions={[
     {"pattern": "plant-diversity", "explanation": "Shelled edamame adds a soy pulse alongside vegetables, whole grains and other pulses, broadening the plant foods and fibres in a meal."},
@@ -270,7 +271,7 @@ In the frozen unprepared record, 80 g supplies about 129 mg phosphorus, around 2
     "explanation": "Edamame contributes folate alongside foods providing vitamin B12 or choline."
   }
 ]}
-  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS4-FM1-PM1::PM1-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
+  principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS1-FM1-PM3::PM3-DIT-1", "BRS1-FM2-PM6::PM6-DIT-1", "BRS3-FM2-PM4::PM4-DIT-4", "BRS4-FM1-PM1::PM1-DIT-6", "BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
   serving={benefitServing}
   summaryBenefits={{
     "BRS1-FM2-PM6::PM6-DIT-1": "Dietary choline supplies a building block for acetylcholine, a chemical messenger used by nerve cells.",

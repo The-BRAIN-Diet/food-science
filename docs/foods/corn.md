@@ -176,6 +176,7 @@ Sweetcorn is a starchy vegetable that adds fibre and sweetness to meals. Yellow 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

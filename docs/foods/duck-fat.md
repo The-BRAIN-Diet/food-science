@@ -147,6 +147,7 @@ Rendered duck fat is a concentrated cooking fat. A teaspoon (about 5 g) supplies
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

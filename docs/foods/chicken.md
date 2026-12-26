@@ -572,6 +572,7 @@ Food-composition values are representative, not fixed. Variety, preparation and 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   studyTopics={{'chicken-creatine-provision': 'Creatine'}}
   studySummaries={{'chicken-creatine-provision': 'Chicken muscle contains creatine, which cells use to form phosphocreatine, a short-term energy reserve.'}}

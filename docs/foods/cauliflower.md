@@ -262,6 +262,7 @@ Cauliflower is a mild crucifer that supplies vitamin C, folate and fibre. It can
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

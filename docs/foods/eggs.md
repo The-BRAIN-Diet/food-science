@@ -438,6 +438,7 @@ The raw whole-egg reference reports 272 mg cystine per 100 g, or 136 mg per 50 g
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

@@ -131,6 +131,7 @@ Chlorella contribute plant protein. Pair with complementary protein sources (e.g
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

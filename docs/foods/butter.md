@@ -218,6 +218,7 @@ Butter is a concentrated dairy fat used in small quantities for flavour and text
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

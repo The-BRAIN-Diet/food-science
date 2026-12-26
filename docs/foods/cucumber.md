@@ -183,6 +183,7 @@ Cucumber is a water-rich vegetable with a crisp texture. Keeping the peel matche
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

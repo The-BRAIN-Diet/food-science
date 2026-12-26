@@ -194,6 +194,7 @@ Use a little to sauté spices or vegetables.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

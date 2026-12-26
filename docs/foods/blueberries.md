@@ -451,18 +451,16 @@ export const benefitServing = {grams: 80, preparation: 'whole blueberries', obse
 
 <EvidencePresentation
   kind="spotlight"
-  title="What did the wild blueberry trial measure?"
+  title="Blood vessel response to wild blueberry powder"
   exposureContext="Freeze-dried whole wild blueberry powder"
-  summary={<>The trial found a stronger artery-widening response, mixed results on cognitive tasks and greater urinary excretion of phenolic metabolites <a href="#food-source-6">[6]</a> <a href="#food-source-10">[10]</a>.</>}
+  summary={<>The trial found a stronger artery-widening response <a href="#food-source-6">[6]</a>.</>}
 >
 
 Healthy adults aged 65–80 received 26 g of freeze-dried wild blueberry powder daily or a matched placebo for 12 weeks. Of 66 randomised participants, 54 contributed to the per-protocol analysis [[6]](#food-source-6).
 
-- **Vascular function.** Brachial flow-mediated dilation was 0.86 percentage points higher with blueberry powder (95% CI 0.56 to 1.17). Average 24-hour systolic blood pressure, a secondary outcome, was 3.59 mmHg lower (95% CI 0.23 to 6.95 lower). Cerebral blood-flow velocity showed no detectable difference [[6]](#food-source-6).
-- **Cognitive tasks.** Immediate recall was 0.85 words higher (95% CI 0.03 to 1.68), while delayed recall was 1.51 words lower (95% CI 0.16 to 2.86 lower). After correction for a missed outlier, task-switching accuracy still favoured blueberries (F(1,45) = 4.08, p = .049). The corrigendum does not give a revised effect size or confidence interval. These are individual results from a battery of tests and leave overall cognitive benefit unresolved [[6]](#food-source-6) [[10]](#food-source-10).
-- **Phenolic metabolite exposure.** Urinary excretion rose by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma phenolic metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor and the microbial contribution unresolved [[6]](#food-source-6).
+Brachial flow-mediated dilation was 0.86 percentage points higher with blueberry powder (95% CI 0.56 to 1.17). Average 24-hour systolic blood pressure, a secondary outcome, was 3.59 mmHg lower (95% CI 0.23 to 6.95 lower). Cerebral blood-flow velocity showed no detectable difference [[6]](#food-source-6).
 
-The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
+See the separate study disclosures for [cognitive tasks](#blueberries-task-performance) and [phenolic metabolite exposure](#blueberries-phenolic-exposure). The trial tested whole blueberry powder. The contribution of individual anthocyanins and the mechanisms behind the measured effects remain open [[6]](#food-source-6).
 
 </EvidencePresentation>
 
@@ -472,11 +470,12 @@ The trial tested whole blueberry powder. The contribution of individual anthocya
   summary={<>Brain blood-flow velocity and regional brain perfusion measure different things <a href="#food-source-7">[7]</a>.</>}
 >
 
-Brain blood-flow velocity and regional brain perfusion measure different things. A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
+A separate trial in older adults reported higher perfusion in one brain region, with no detectable change in brain glutathione, one of the brain’s own antioxidants [[7]](#food-source-7).
 
 </EvidencePresentation>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
     {
@@ -501,8 +500,8 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
     'blueberries-insulin-sensitivity': 'Whole-blueberry powder and insulin sensitivity',
   }}
   studySummaries={{
-    'blueberries-task-performance': 'In the human study, immediate recall and task-switching accuracy were better with blueberry powder, while delayed recall was worse. Overall cognitive benefit remains uncertain.',
-    'blueberries-phenolic-exposure': 'The body transforms blueberry polyphenols during digestion and metabolism. The study tracked compounds in urine, which shows exposure to metabolites.',
+    'blueberries-task-performance': 'A human trial found mixed results on cognitive tasks, leaving overall cognitive benefit uncertain.',
+    'blueberries-phenolic-exposure': 'A human trial tracked polyphenol metabolites in urine after blueberry powder intake.',
     'blueberries-insulin-sensitivity': 'The admitted six-week blueberry powder protocol improved insulin sensitivity in adults with obesity and insulin resistance. The evidence applies to the tested preparation and population.',
   }}
   rows={[{
@@ -510,7 +509,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
     brs: '1',
     heading: 'Neurotransmitter regulation',
     preview: 'Mixed cognitive results',
-    context: 'Recall and task switching provide functional context for neural signalling. The study measured performance, and the mechanism remains open.',
+    context: 'The trial measured recall and task-switching performance.',
     kind: 'Food',
     title: 'Wild blueberry powder and cognitive tasks',
     target: 'BRS1',
@@ -519,7 +518,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       <dt>Input</dt><dd>Wild blueberry powder</dd>
       <dt>Input type</dt><dd>Food-level placebo comparison</dd>
       <dt>Biological role</dt><dd>Task performance gives functional context for neural signalling.</dd>
-      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Immediate recall favoured the blueberry group and delayed recall favoured placebo.</p></FoodStudyDetails></div><div><a href="#food-source-10">Wood et al. corrigendum</a>{' '}<FoodStudyDetails><p>Task-switching accuracy still favoured blueberries after the correction for a missed outlier.</p></FoodStudyDetails></div></dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Immediate recall was 0.85 words higher (95% CI 0.03 to 1.68), while delayed recall was 1.51 words lower (95% CI 0.16 to 2.86 lower).</p></FoodStudyDetails></div><div><a href="#food-source-10">Wood et al. corrigendum</a>{' '}<FoodStudyDetails><p>After correction for a missed outlier, task-switching accuracy still favoured blueberries (F(1,45) = 4.08, p = .049). The corrigendum gives no revised effect size or confidence interval. These are individual results from a battery of tests.</p></FoodStudyDetails></div></dd>
       <dt>Limitation</dt><dd>The neural mechanism behind the mixed results remains unresolved.</dd>
       <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
     </dl>,
@@ -530,7 +529,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
     brs: '5',
     heading: 'Gut–brain axis',
     preview: 'Phenolic metabolite exposure',
-    context: 'Phenolic metabolites help trace what happens to dietary polyphenols after ingestion. The role of gut microbes remains open.',
+    context: 'The trial measured phenolic metabolites in urine and fasting plasma.',
     kind: 'Food',
     title: 'Wild blueberry powder and phenolic metabolites',
     target: 'BRS5',
@@ -539,7 +538,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       <dt>Input</dt><dd>Wild blueberry powder</dd>
       <dt>Input type</dt><dd>Food-level placebo comparison</dd>
       <dt>Biological role</dt><dd>Phenolic metabolites reflect processing and elimination of dietary compounds.</dd>
-      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Urinary phenolic metabolites increased by 1,235 µmol over 24 hours (95% CI 600 to 1,870). Total fasting plasma metabolites and faecal microbial composition showed no detectable change.</p></FoodStudyDetails></div></dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-6">Wood et al. (2023)</a>{' '}<FoodStudyDetails><p>Urinary phenolic metabolites increased by 1,235 µmol over 24 hours (95% CI 600 to 1,870). The model residuals departed from normality. Total fasting plasma metabolites and faecal microbial composition showed no detectable difference. An exploratory plasma pyrogallol-O-sulfate signal leaves the precursor unresolved.</p></FoodStudyDetails></div></dd>
       <dt>Limitation</dt><dd>The contribution of gut microbes remains unresolved. The 4/8 proposal applies to urinary excretion.</dd>
       <dt>Dietary input</dt><dd>Contextual food-level evidence.</dd>
     </dl>,
@@ -560,7 +559,7 @@ Brain blood-flow velocity and regional brain perfusion measure different things.
       <dt>Input</dt><dd>Freeze-dried whole-blueberry powder</dd>
       <dt>Input type</dt><dd>Dietary protocol</dd>
       <dt>Biological role</dt><dd>Insulin-sensitive tissues respond to insulin by taking up glucose.</dd>
-      <dt>Evidence source</dt><dd><div><a href="#food-source-3">Stull et al. (2010)</a>{' '}<FoodStudyDetails><p>After six weeks, insulin sensitivity improved in adults with obesity and insulin resistance who received the tested blueberry powder. See the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1-evidence">PM protocol and evidence breakdown</a>.</p></FoodStudyDetails></div><div><a href="#food-source-4">Curtis et al. (2019)</a>{' '}<FoodStudyDetails><p>A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance with the preparations tested. See the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-f6">PM3-F6 study comparison</a>.</p></FoodStudyDetails></div></dd>
+      <dt>Evidence source</dt><dd><div><a href="#food-source-3">Stull et al. (2010)</a>{' '}<FoodStudyDetails><p>For the serving, methods and outcome measurements, see the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-sop-blueberry-1-evidence">PM protocol and evidence breakdown</a>.</p></FoodStudyDetails></div><div><a href="#food-source-4">Curtis et al. (2019)</a>{' '}<FoodStudyDetails><p>A separate six-month trial in adults with metabolic syndrome found no improvement in insulin resistance with the preparations tested. See the <a href="/docs/biological-targets/brs6/fm1/brs6-fm1-pm3-insulin-sensitivity-and-glucose-disposal/#pm3-f6">PM3-F6 study comparison</a>.</p></FoodStudyDetails></div></dd>
       <dt>Limitation</dt><dd>The result applies to the tested formulation, study duration and population.</dd>
       <dt>Dietary input</dt><dd>Admitted tested protocol. 4/8 provisional.</dd>
     </dl>,

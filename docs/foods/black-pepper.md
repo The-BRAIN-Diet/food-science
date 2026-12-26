@@ -169,6 +169,7 @@ Black pepper is a seasoning whose pungency comes in part from piperine. Ordinary
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

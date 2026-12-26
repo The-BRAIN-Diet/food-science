@@ -200,6 +200,7 @@ Cabbage is a crisp crucifer with vitamin C, fibre and glucosinolates. Raw, cooke
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

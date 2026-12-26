@@ -329,6 +329,7 @@ The 44 g raw-weight comparison supplies about 24 µg selenium, around a third of
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   additionalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-3", "BRS4-FM1-PM1::PM1-DIT-6", "BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3"]}
   foodId={frontMatter.id}
   patternContributions={[

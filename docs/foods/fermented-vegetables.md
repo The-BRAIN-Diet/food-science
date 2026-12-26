@@ -67,6 +67,7 @@ Fermented vegetables, such as sauerkraut and kimchi, vary by ingredients, microb
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {"pattern": "plant-diversity", "explanation": "Fermented vegetables add the plant fibre of the vegetables themselves alongside whole grains, pulses and fresh vegetables. The mix depends on the product."},

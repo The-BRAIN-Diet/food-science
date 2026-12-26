@@ -148,6 +148,7 @@ export const benefitServing = {grams: 5, preparation: 'Brazil nut, illustrative 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   serving={benefitServing}
   summaryBenefits={{"BRS3-FM2-PM4::PM4-DIT-1": "Selenium helps antioxidant enzymes break down peroxides. The amount varies considerably between nuts."}}
@@ -161,6 +162,7 @@ export const benefitServing = {grams: 5, preparation: 'Brazil nut, illustrative 
   ]}
   rows={[{
     id: 'brazil-nuts-cardoso-pilot',
+    supportingRelationshipId: 'BRS3-FM2-PM4::PM4-DIT-1',
     brs: '3',
     heading: 'Inflammation & oxidative stress',
     preview: 'Selenium status and peroxide clearance',

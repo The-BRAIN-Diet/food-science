@@ -230,6 +230,7 @@ Use chia alongside a variety of protein foods.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

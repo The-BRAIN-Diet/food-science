@@ -157,6 +157,7 @@ Buckwheat contributes plant protein. A buckwheat-specific amino-acid analysis is
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
   serving={benefitServing}

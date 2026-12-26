@@ -124,6 +124,7 @@ Cordyceps products can contain different species, fungal materials and extracts.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

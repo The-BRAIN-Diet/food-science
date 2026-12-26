@@ -225,6 +225,7 @@ Crush or chop the clove before adding it to the dish. Raw garlic tastes sharper 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

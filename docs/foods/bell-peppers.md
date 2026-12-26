@@ -191,6 +191,7 @@ That same 75 g raw red pepper also provides about 35 µg dietary folate, just ov
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS3-FM2-PM6::PM6-DIT-1", "BRS1-FM1-PM3::PM3-DIT-3", "BRS2-FM1-PM1::PM1-DIT-2"]}
   patternContributions={[

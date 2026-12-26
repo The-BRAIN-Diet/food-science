@@ -230,6 +230,7 @@ Cashews contribute plant protein alongside other protein foods.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {"pattern": "plant-diversity", "explanation": "Whole cashews add the fibre and food matrix of a tree nut alongside the different plant foods in grains, pulses and vegetables."},

@@ -94,6 +94,7 @@ Fermented chilli sauces bring heat and acidity to a meal. Ingredients and proces
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

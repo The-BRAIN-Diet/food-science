@@ -309,6 +309,7 @@ The indicative epicatechin, catechin and procyanidin amounts have pending source
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   serving={benefitServing}
   summaryBenefits={{

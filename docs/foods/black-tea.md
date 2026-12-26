@@ -152,6 +152,7 @@ export const benefitServing = {grams: 200, preparation: "brewed black tea", obse
 }}
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
   "BRS3-FM2-PM4::PM4-DIT-4": "Manganese helps antioxidant enzymes protect cells from oxidative damage.",
   }}

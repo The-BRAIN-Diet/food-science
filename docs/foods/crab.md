@@ -159,6 +159,7 @@ The U.S. FDA and EPA publish [joint advice on fish and shellfish mercury](https:
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

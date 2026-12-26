@@ -217,6 +217,7 @@ Sweet cherries are a juicy stone fruit with fibre and red-purple pigments. This 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

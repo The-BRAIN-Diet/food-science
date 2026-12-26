@@ -174,6 +174,7 @@ Plant drinks made from soy, oats, nuts and other ingredients vary in protein and
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

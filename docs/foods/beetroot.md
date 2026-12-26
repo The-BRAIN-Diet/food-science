@@ -342,6 +342,7 @@ Use beetroot as a whole vegetable rather than treating it as equivalent to a con
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS2-FM1-PM1::PM1-DIT-2", "BRS2-FM1-PM2::PM2-DIT-1"]}
   patternContributions={[
