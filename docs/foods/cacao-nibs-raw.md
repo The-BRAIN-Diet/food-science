@@ -175,6 +175,7 @@ Cacao nibs are pieces of cacao bean that contain flavanols. Origin, fermentation
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   studyTopics={{'cacao-nibs-raw-epicatechin-provision': 'Epicatechin'}}
   studySummaries={{'cacao-nibs-raw-epicatechin-provision': 'Gut microbes can transform this cocoa flavanol into other compounds. Its concentration varies with processing and cocoa content.'}}

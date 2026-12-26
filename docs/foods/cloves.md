@@ -190,6 +190,7 @@ Cloves are aromatic flower buds used as a spice. Their intense flavour comes in 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

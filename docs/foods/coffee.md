@@ -120,6 +120,7 @@ Brewed coffee contains caffeine and plant compounds including chlorogenic acids.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

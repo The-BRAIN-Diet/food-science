@@ -212,6 +212,7 @@ The 85 g raw-weight clam portion also provides about 26 µg selenium, around 37%
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

@@ -518,6 +518,7 @@ export const benefitServing = {grams: 80, preparation: 'raw broccoli', observati
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   studyTopics={{'broccoli-mustard-sulforaphane': 'Sulforaphane formation with mustard'}}
   studySummaries={{'broccoli-mustard-sulforaphane': 'In the tested preparations, adding active mustard powder to cooked broccoli increased sulforaphane formation in the food.'}}

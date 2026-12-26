@@ -330,6 +330,7 @@ Under Codex, extra virgin olive oil is a virgin grade with free acidity no highe
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

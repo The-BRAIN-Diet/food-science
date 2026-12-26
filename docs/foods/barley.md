@@ -169,6 +169,7 @@ Barley contributes plant protein, but its amino-acid profile and digestibility s
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   principalRelationshipIds={["BRS1-FM1-PM3::PM3-DIT-RECOVERY-MAGNESIUM"]}
   serving={benefitServing}

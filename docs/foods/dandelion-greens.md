@@ -119,6 +119,7 @@ Dandelion greens supply vitamin K, which the body uses to make proteins involved
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

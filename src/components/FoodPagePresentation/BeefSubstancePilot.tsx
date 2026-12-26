@@ -33,16 +33,19 @@ type Relationship = Groups[number]['rows'][number];
 type MatrixSubstance = Groups[number] & {
   summaries?: Readonly<Record<string, React.ReactNode>>;
   provision?: React.ReactNode;
+  supportingStudies?: readonly {id: string; title: string}[];
 };
 
-export function FoodSubstanceMatrix({groups, order, studyRows}: {
+export function FoodSubstanceMatrix({groups, expandableGroups = [], order, studyRows}: {
   groups: readonly MatrixSubstance[];
+  expandableGroups?: readonly MatrixSubstance[];
   order?: readonly string[];
   studyRows?: React.ReactNode;
 }) {
-  return <table className="food-benefit-underlay scientific-matrix beef-substance-matrix">
-    <thead><tr><th scope="col">Substance</th><th scope="col">Biological contribution</th><th scope="col">Per serving</th></tr></thead>
-    <tbody>{groups.filter(group=>group.principal).sort((a,b)=>order ? order.indexOf(a.id)-order.indexOf(b.id) : 0).map(group=>{
+  const [expanded, setExpanded] = useState(false);
+  const overflowId = useId();
+  const renderRows = (items: readonly MatrixSubstance[]) =>
+    items.filter(group=>group.principal).sort((a,b)=>order ? order.indexOf(a.id)-order.indexOf(b.id) : 0).map(group=>{
       const systems = [...new Set<string>(group.rows.map(systemFor))];
       return <tr key={group.id} data-substance={group.id}>
         <td><strong>{group.label}</strong>{group.rows.map(row=><span id={anchor(row.id)} key={row.id} />)}</td>
@@ -54,13 +57,28 @@ export function FoodSubstanceMatrix({groups, order, studyRows}: {
               {index>0 && ', '}<a href={pmInputDestination(row)} aria-label={pmLabel(row)+' — '+group.label}>{group.rows.indexOf(row)+1}</a>
             </React.Fragment>)}{')'}</p>;
         })}
+        {group.supportingStudies?.map(study => <p key={study.id}>
+          <a href={'#'+study.id}>{study.title}</a>
+        </p>)}
         {group.id==='zinc' && group.copy && <p>Comparison uses the highest adult reference, which varies with dietary phytate.</p>}
         </td>
         <td>{group.provision ?? (group.percent!==null ? <><strong>{group.percent}%</strong> <small>{group.basis}</small></> :
           <small>{group.copy?.servingLabel ?? (group.id==='creatine'?'Separate muscle sample':group.scaled.status==='numeric' ? Number(group.scaled.value.toPrecision(3))+' g total protein' : 'No adult reference')}</small>)}</td>
       </tr>;
-    })}{studyRows}</tbody>
-  </table>;
+    });
+  return <>
+    <table className="food-benefit-underlay scientific-matrix beef-substance-matrix">
+    <thead><tr><th scope="col">Substance</th><th scope="col">Biological contribution</th><th scope="col">Per serving</th></tr></thead>
+      <tbody>{renderRows(groups)}{studyRows}</tbody>
+      {expandableGroups.length > 0 && <tbody id={overflowId} hidden={!expanded}>
+        {expanded && renderRows(expandableGroups)}
+      </tbody>}
+    </table>
+    {expandableGroups.length > 0 && <button type="button" className="food-benefit-more"
+      aria-expanded={expanded} aria-controls={overflowId} onClick={() => setExpanded(!expanded)}>
+      {expanded ? 'Show fewer contributions' : `Show ${expandableGroups.length} more nutritional contributions`}
+    </button>}
+  </>;
 }
 
 export const beefSubstanceOrder = Object.keys(copy);

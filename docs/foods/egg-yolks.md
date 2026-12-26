@@ -319,6 +319,7 @@ The vitamin K and carotenoid studies used different samples and analytical metho
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

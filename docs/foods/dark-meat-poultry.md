@@ -113,6 +113,7 @@ Poultry thighs and legs provide another protein option alongside fish, eggs and 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

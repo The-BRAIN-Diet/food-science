@@ -614,7 +614,6 @@ export const benefitServing = {grams: 100, preparation: 'ground beef, weighed ra
 
 <FoodKeyNutritionalHighlights>
 
-- **CoQ10 varies by cut.** Measurements from a particular tissue or cut cannot be applied to all beef [[3]](#food-source-3).
 
 <FoodAminoAcidProfile details={frontMatter} headingLevel="h3">
 

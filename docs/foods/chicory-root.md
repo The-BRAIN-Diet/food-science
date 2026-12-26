@@ -230,6 +230,7 @@ Chicory root contains fructans, fermentable carbohydrates that gut microbes can 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[{
     pattern: 'plant-diversity',

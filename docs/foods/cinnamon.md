@@ -206,6 +206,7 @@ Cinnamon bark contains cinnamaldehyde and other compounds; their concentrations 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

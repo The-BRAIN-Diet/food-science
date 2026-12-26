@@ -284,6 +284,7 @@ In a crossover study of eight men, peak concentrations of flavan-3-ol metabolite
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   principalRelationshipIds={['BRS1-FM1-PM3::PM3-DIT-3', "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM"]}
   patternContributions={[

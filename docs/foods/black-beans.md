@@ -313,6 +313,7 @@ Black Beans are rich in lysine but relatively low in sulfur-containing amino aci
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
     {

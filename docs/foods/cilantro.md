@@ -113,6 +113,7 @@ Cilantro is the fresh leaf of the coriander plant. Its composition differs from 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

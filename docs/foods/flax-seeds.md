@@ -239,6 +239,7 @@ Flax seeds provide alpha-linolenic acid (ALA), fibre and lignans. ALA is a plant
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

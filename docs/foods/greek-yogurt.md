@@ -171,6 +171,7 @@ Try it with fruit, oats and nuts.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

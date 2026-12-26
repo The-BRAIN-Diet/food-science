@@ -137,6 +137,7 @@ Grate fresh ginger into dressings or slice it for an infusion. Fresh and powdere
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

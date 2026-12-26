@@ -152,6 +152,7 @@ Add it near the end of cooking to bring out its flavour.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

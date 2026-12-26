@@ -196,6 +196,7 @@ Trim tough connective tissue before cooking.
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   additionalRelationshipIds={["BRS3-FM2-PM4::PM4-DIT-1", "BRS3-FM2-PM4::PM4-DIT-3", "BRS3-FM2-PM4::PM4-DIT-2"]}
   foodId={frontMatter.id}
   studyTopics={{'heart-creatine-provision': 'Creatine'}}

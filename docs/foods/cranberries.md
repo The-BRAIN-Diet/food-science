@@ -248,6 +248,7 @@ export const benefitServing = {grams: 80, preparation: "raw whole cranberries", 
 }}
 
 <BiologicalContributions
+  presentation="substance-first"
   summaryBenefits={{
   "BRS3-FM2-PM6::PM6-DIT-1": "Vitamin C helps protect cells from oxidative damage.",
   }}

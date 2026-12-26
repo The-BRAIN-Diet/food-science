@@ -206,6 +206,7 @@ Orange carrots contain beta-carotene, the pigment that gives them their colour. 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
   patternContributions={[
   {

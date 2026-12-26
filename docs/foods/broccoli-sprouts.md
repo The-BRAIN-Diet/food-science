@@ -273,6 +273,8 @@ Broccoli sprouts contain glucoraphanin and the enzyme myrosinase, which can act 
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
+  wheelLabels={{"vitamin-c": "Vitamin C"}}
   foodId={frontMatter.id}
   studyTopics={{'broccoli-sprouts-sulforaphane-airway': 'Sulforaphane — cellular antioxidant defence'}}
   studySummaries={{

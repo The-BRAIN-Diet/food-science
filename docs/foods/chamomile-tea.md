@@ -95,6 +95,7 @@ Chamomile tea is a floral infusion. Its composition depends on the plant materia
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   foodId={frontMatter.id}
 />
 

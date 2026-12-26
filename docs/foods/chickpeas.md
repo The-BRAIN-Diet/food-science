@@ -467,6 +467,7 @@ Chickpeas are rich in lysine but relatively low in sulfur-containing amino acids
 </FoodNutrition>
 
 <BiologicalContributions
+  presentation="substance-first"
   additionalRelationshipIds={["BRS1-FM1-PM1::PM1-DIT-1", "BRS1-FM4-PM10::PM10-DIT-RECOVERY-POTASSIUM", "BRS4-FM1-PM1::PM1-DIT-6"]}
   foodId={frontMatter.id}
   patternContributions={[
